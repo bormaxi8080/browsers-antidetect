@@ -4,7 +4,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
 
-[Version 0.4.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 0.5.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
 
 ## Three ways into the guide
 
@@ -37,7 +37,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 One dashboard widget showed ten links in its preview and 107 after expansion. A parser could read every visible link correctly and still capture only **9.3%** of the list.
 
-[Reproduce the example](docs/research/dashboard-coverage.md) with two small, synthetic pages. The examples work locally and require no accounts or network access. They cover missing records, duplicate destinations and the difference between a saved file and a captured page state.
+[Reproduce the count](docs/research/dashboard-coverage.md) on a synthetic bookmark page, then [compare both states](docs/preservation/evidence.md) with the [expected results](docs/examples/expected.json). A separate [article exercise](docs/extraction/content.md) checks titles, dates and paragraphs. Both examples work offline.
 
 ## How to read the evidence
 
@@ -49,7 +49,7 @@ The guide focuses on privacy, authorized browser testing and responsible collect
 
 [Track the 153 bookmarks](drafts/STATUS.md) from discovery to publication. The [catalog data](data/README.md) links each published resource to the source used in its article. Review dates describe the editorial check.
 
-The [draft archive](drafts/README.md) preserves the [original project concept](drafts/2026-12-15/browser-field-guide.md) and the [OSINTech source inventory](drafts/2026-12-15/osintech-source-inventory.md) with editorial notes on 153 bookmarks. Both are dated working documents from 15 December 2026.
+The [draft archive](drafts/README.md) preserves the [original project concept](drafts/2026-12-15/browser-field-guide.md) and the [OSINTech source inventory](drafts/2026-12-15/osintech-source-inventory.md) as they appeared on 15 December 2026.
 
 ## Read locally
 

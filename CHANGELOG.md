@@ -4,33 +4,35 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.5.0) · 2026-12-15
+
 ### Added
 
-- Added a [structured catalog](data/README.md) of resources with stable identifiers, evidence links, review dates and bookmark provenance.
-- Added the generated [resource catalog](docs/research/catalog.md) and [publication tracker](drafts/STATUS.md), with offline checks for sources, navigation, examples and release metadata.
-- Configured GitHub Actions to run the checks, tests and strict site build on pull requests and pushes to main.
+- Indexed 158 resources in [eight YAML files](data/README.md) with stable identifiers, evidence links, review dates and bookmark provenance.
+- Generated the [reader catalog](docs/research/catalog.md) and [publication tracker](drafts/STATUS.md) for all 153 original bookmarks. Added offline checks for article citations, navigation, examples and release metadata.
+- Configured [GitHub Actions](.github/workflows/guide.yml) to run the checks, tests and strict site build on pull requests and pushes to main.
 
 ## [0.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.4.0) · 2026-12-15
 
 ### Added
 
-- Mapped the extraction workflow from permitted sources and browser rendering to structured records and field checks.
-- Added an extension review checklist covering identity, permissions, capture scope and export quality.
-- Added five guides to web archiving, change monitoring, content extraction, formats and reproducibility with a downloadable reference record for the bookmark exercise.
+- Mapped the [extraction workflow](docs/extraction/ecosystem.md) from permitted sources and browser rendering to structured records and field checks.
+- Added an [extension review checklist](docs/research/extensions.md) covering identity, permissions, capture scope and export quality.
+- Added five guides to [web archiving](docs/preservation/archiving.md), [change monitoring](docs/preservation/monitoring.md), [content extraction](docs/extraction/content.md), [formats](docs/preservation/formats.md) and [reproducibility](docs/preservation/evidence.md) with a [downloadable reference record](docs/examples/expected.json) for the bookmark exercise.
 
 ## [0.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.3.0) · 2026-12-15
 
 ### Added
 
-- Explained profile storage, partitioning, managed-browser architecture and six browser privacy models.
-- Added a research tool selector and a method for assessing browser updates and downstream patch evidence.
+- Explained [profile storage and partitioning](docs/browsers/profile-storage.md), [managed browser architecture](docs/antidetect/architecture.md) and [six browser privacy models](docs/fingerprinting/privacy-comparison.md).
+- Added a [research tool selector](docs/fingerprinting/research-tools.md) and a method for assessing [browser updates](docs/browsers/update-maintenance.md) and downstream patch evidence.
 
 ## [0.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.2.0) · 2026-12-15
 
 ### Added
 
-- Compared seven remote browser options by execution location, session ownership and retention questions.
-- Added a framework comparison and a protocol map for WebDriver, BiDi, CDP and MCP.
+- Compared [seven remote browser options](docs/automation/remote-browsers.md) by execution location, session ownership and retention questions.
+- Added a [framework comparison](docs/automation/frameworks.md) and a [protocol map](docs/automation/protocols.md) for WebDriver, BiDi, CDP and MCP.
 - Mapped AI browsers, page agents, extensions and MCP servers to a reproducible, read-only exercise.
 
 ## [0.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.1.0) · 2026-12-15
