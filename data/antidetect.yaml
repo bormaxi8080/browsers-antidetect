@@ -9,6 +9,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/kameleo.md
   inventory: ["B054"]
+  details:
+    summary: "Manage local and cloud browser profiles with team workspaces and group roles."
+    publisher: "Kameleo"
+    variants: [{"platforms": ["Windows", "macOS", "Docker"], "engine": null,"javascript": null}]
+    storage: ["Local", "Cloud"]
+    sources: ["https://kameleo.io/downloads", "https://developer.kameleo.io/getting-started/installation/", "https://help.kameleo.io/article/54-multikernel", "https://developer.kameleo.io/concepts/teamwork/", "https://kameleo.io/release-notes"]
 
 - id: cloakbrowser-manager
   name: "CloakBrowser Manager"
@@ -21,6 +27,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/cloakbrowser.md
   inventory: []
+  details:
+    summary: "Self-hosted manager for persistent profiles with desktop and server deployments."
+    publisher: "CloakHQ"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
+    storage: ["Self-hosted"]
+    sources: ["https://cloakbrowser.dev/manager/", "https://cloakbrowser.dev/legal/"]
 
 - id: aliasmode
   name: AliasMode
@@ -33,6 +45,13 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/aliasmode.md
   inventory: ["B003"]
+  details:
+    summary: "Offers local profiles and a cloud workspace with member roles and a local cache."
+    publisher: "AliasMode"
+    variants: [{"platforms": ["Windows", "macOS"], "engine": null,"javascript": null}]
+    storage: ["Local", "Cloud"]
+    releases: "https://aliasmode.com/changelog/"
+    sources: ["https://aliasmode.com/", "https://aliasmode.com/docs/macos/", "https://aliasmode.com/changelog/", "https://aliasmode.com/privacy/", "https://github.com/aliasmode/aliasmode"]
 
 - id: adspower
   name: AdsPower
@@ -45,6 +64,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/adspower.md
   inventory: ["B002"]
+  details:
+    summary: "Profile manager with separate permissions to receive and publish synchronized changes."
+    publisher: "AdsPower"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    storage: ["Cloud"]
+    sources: ["https://www.adspower.com/download", "https://help.adspower.com/docs/creating_browser_profiles", "https://help.adspower.com/docs/global_settings", "https://www.adspower.com/release"]
 
 - id: gologin
   name: GoLogin
@@ -57,6 +82,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/gologin.md
   inventory: ["B044"]
+  details:
+    summary: "Synchronizes saved profile state after a normal close using the Orbita browser."
+    publisher: "GoLogin"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    storage: ["Cloud"]
+    sources: ["https://support.gologin.com/en/articles/3452486-supported-platforms-installation", "https://support.gologin.com/en/articles/14853789-orbita-browser", "https://support.gologin.com/en/articles/14404855-profile-synchronization", "https://support.gologin.com/en/articles/15451176-gologin-app-and-orbita-browser-updates"]
 
 - id: multilogin
   name: Multilogin
@@ -69,6 +100,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/multilogin.md
   inventory: []
+  details:
+    summary: "Offers local and cloud storage options and separate browser core release histories."
+    publisher: "Multilogin"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    storage: ["Local", "Cloud"]
+    sources: ["https://multilogin.com/help/install-and-set-up-multilogin-desktop-app/", "https://multilogin.com/help/minimum-system-requirements/", "https://multilogin.com/help/core-updates-and-how-they-work/", "https://multilogin.com/help/cloud-and-local-storage/", "https://multilogin.com/help/how-to-understand-browser-profiles/"]
 
 - id: octo-browser
   name: "Octo Browser"
@@ -81,6 +118,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/octo-browser.md
   inventory: ["B071"]
+  details:
+    summary: "Manages profiles across devices with configurable categories of synchronized data."
+    publisher: "Octo Browser"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    releases: "https://docs.octobrowser.net/en/changelog/octium-changelog/"
+    sources: ["https://docs.octobrowser.net/en/start/system-requirements/", "https://docs.octobrowser.net/en/changelog/octium-changelog/", "https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/", "https://docs.octobrowser.net/en/mobile/install/"]
 
 - id: incogniton
   name: Incogniton
@@ -93,6 +136,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/incogniton.md
   inventory: []
+  details:
+    summary: "Supports local profile storage and operator-managed backups."
+    publisher: "Incogniton"
+    variants: [{"platforms": ["Windows", "macOS"], "engine": null,"javascript": null}]
+    storage: ["Local", "Cloud"]
+    sources: ["https://docs.incogniton.com/getting-started/download-and-install-incogniton", "https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data"]
 
 - id: dolphin-anty
   name: "Dolphin Anty"
@@ -105,6 +154,11 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/dolphin-anty.md
   inventory: []
+  details:
+    summary: "Team profile manager with separate sharing, transfer and launch permissions."
+    publisher: "Dolphin Anty"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
+    sources: ["https://dolphin-anty.com/", "https://docs.dolphin-anty.com/en/getting-started/quick-start-in-dolphin-anty", "https://dolphin-anty.com/download/"]
 
 - id: donut-browser
   name: "Donut Browser"
@@ -117,6 +171,12 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/products/donut-browser.md
   inventory: ["B035"]
+  details:
+    summary: "Desktop profile manager with optional encrypted and self-hosted synchronization."
+    publisher: "Donut Browser"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    storage: ["Local", "Self-hosted"]
+    sources: ["https://donutbrowser.com/", "https://donutbrowser.com/docs/install/", "https://github.com/donutbrowser/donutbrowser"]
 
 - id: morelogin
   name: MoreLogin
@@ -129,6 +189,8 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/directory.md
   inventory: []
+  details:
+    summary: "Combines managed browser profiles, team permissions and hosted mobile devices."
 
 - id: camoucat
   name: Camoucat
@@ -142,6 +204,8 @@
   article: docs/antidetect/directory.md
   inventory: ["B028"]
   aliases: ["Camoufox"]
+  details:
+    summary: "Firefox-based browser project previously known as Camoufox."
 
 - id: sessionbox
   name: SessionBox
@@ -154,6 +218,8 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/directory.md
   inventory: []
+  details:
+    summary: "Separate browsing sessions in a single browser window."
 
 - id: ghost-browser
   name: "Ghost Browser"
@@ -166,6 +232,8 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/directory.md
   inventory: []
+  details:
+    summary: "View different application roles side by side during authorized QA work."
 
 - id: firefox-multi-account-containers
   name: "Firefox Multi-Account Containers"
@@ -178,3 +246,5 @@
   reviewed: "2026-12-15"
   article: docs/antidetect/directory.md
   inventory: []
+  details:
+    summary: "Mozilla extension for isolating site state across color-coded Firefox tabs."

@@ -9,6 +9,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/remote-browsers.md
   inventory: ["B019"]
+  details:
+    summary: "Hosted or self-managed browser sessions for software clients."
 
 - id: browser-lol
   name: Browser.lol
@@ -21,6 +23,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/remote-browsers.md
   inventory: ["B020"]
+  details:
+    summary: "Access a remotely hosted browsing session from an existing browser."
 
 - id: browserling
   name: Browserling
@@ -33,6 +37,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/remote-browsers.md
   inventory: ["B021"]
+  details:
+    summary: "Interactive browser testing across remote browser and OS combinations."
 
 - id: hyperbrowser
   name: Hyperbrowser
@@ -45,6 +51,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/remote-browsers.md
   inventory: ["B049"]
+  details:
+    summary: "Hosted browser environments for programmatic testing."
 
 - id: n-eko
   name: n.eko
@@ -57,6 +65,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/remote-browsers.md
   inventory: ["B065"]
+  details:
+    summary: "Share a self-hosted browser view over WebRTC."
 
 - id: networkchuck-cloud-browser
   name: "NetworkChuck Cloud Browser"
@@ -69,6 +79,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/remote-browsers.md
   inventory: ["B067"]
+  details:
+    summary: "Container-based remote browser workspaces."
 
 - id: testmu-ai
   name: "TestMu AI"
@@ -81,3 +93,5 @@
   reviewed: "2026-12-15"
   article: docs/automation/remote-browsers.md
   inventory: ["B095"]
+  details:
+    summary: "Cross-browser testing across hosted devices and operating systems."

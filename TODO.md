@@ -12,6 +12,11 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 - [ ] **Partial coverage.** Resolve the package provenance question for B030. The [CloakBrowser Manager review](docs/antidetect/products/cloakbrowser.md) covers the manager and storage boundary.
 - [ ] Review [missing metadata](reports/0.12.0/missing-metadata.md) against named platform builds and repository revisions. Keep a null value where no defensible answer exists.
 
+## Product evidence
+
+- [ ] Review mobile editions separately where the publisher only documents desktop builds. Confirm the app, engine and profile storage for each affected build before adding missing facets.
+- [ ] Check publisher and ownership changes against dated announcements. Preserve conflicting reports with their review dates.
+
 ## Research queue
 
 - [ ] Resolve pending bookmark identities in small batches. Preserve the original ID and attach a primary source, a dated review and a guide link before marking an entry published.
@@ -32,7 +37,7 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Fingerprinting
 
-- [ ] Add a second aggregate exercise on sample bias and confidence intervals. Include observations with unavailable and permission-restricted values as separate categories.
+- [x] Add a [synthetic sampling exercise](docs/fingerprinting/measurement.md) with missing outcomes and confidence intervals.
 
 ## Automation and extraction
 

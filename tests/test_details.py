@@ -23,3 +23,17 @@ class DetailTests(unittest.TestCase):
                         {"unknown": "value"}):
             with self.subTest(details=details), self.assertRaises(ValueError):
                 check_details(details, "item")
+
+    def test_published_summaries_and_sources(self):
+        from scripts.maintenance import citations
+
+        _, records = load_catalog()
+        sources = citations()
+        for key, record in records.items():
+            info = record["details"]
+            self.assertTrue(info["summary"].strip(), key)
+            if "variants" in info:
+                self.assertTrue(info["sources"], key)
+            for url in [*info.get("sources", []), info.get("releases")]:
+                if url:
+                    self.assertTrue(any(p.startswith("data/") for p in sources[url.split("#")[0]]), key)

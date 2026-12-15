@@ -20,6 +20,8 @@
     limitation: "Standards guidance supplies design criteria. Implementations need separate evaluation."
     code: null
     dataset: null
+  details:
+    summary: "Describes how web features can increase recognition risk and suggests questions for specification authors."
 
 - id: fp-stalker-2018
   name: "FP-STALKER · 2018"
@@ -43,6 +45,8 @@
     limitation: "The follow-up period and the returning population constrain the result."
     code: null
     dataset: null
+  details:
+    summary: "Repeated observations of the same instances show why a single snapshot cannot describe changes across visits."
 
 - id: fp-scanner-usenix-security-2018
   name: "FP-Scanner · USENIX Security 2018"
@@ -66,6 +70,8 @@
     limitation: "The result concerns the evaluated configurations and historical versions."
     code: null
     dataset: null
+  details:
+    summary: "Changes intended to improve privacy can produce discrepancies between related observations."
 
 - id: taming-the-shape-shifter-2020
   name: "Taming the Shape Shifter · 2020"
@@ -89,6 +95,8 @@
     limitation: "The selection and date preclude a ranking of current software."
     code: null
     dataset: null
+  details:
+    summary: "A comparison of four historical products illustrates why claims need version-specific evidence."
 
 - id: assessing-web-fingerprinting-risk-www-2024
   name: "Assessing Web Fingerprinting Risk · WWW 2024"
@@ -112,6 +120,8 @@
     limitation: "The estimates depend on the population and collection design. Individual API estimates cannot simply be added."
     code: null
     dataset: null
+  details:
+    summary: "The study uses observed web feature use and accounts for dependence among measurements when estimating information."
 
 - id: mozilla-fingerprinting-in-the-wild-2026
   name: "Mozilla · Fingerprinting in the Wild · 2026"
@@ -135,6 +145,8 @@
     limitation: "The sample and attacker model constrain the estimate. It cannot stand in for an individual visitor’s risk."
     code: "https://github.com/tomrittervg/fingerprinting_paper_artifacts"
     dataset: "https://fingerprinting.study/download.html"
+  details:
+    summary: "The study reports a lower singleton share under the evaluated Firefox protections. Its companion site supplies aggregate data and analysis materials."
 
 - id: state-of-the-krawlers-usenix-security-2024
   name: "State of the Krawlers, USENIX Security 2024"
@@ -158,6 +170,8 @@
     limitation: "A high count under one metric cannot establish coverage under another."
     code: null
     dataset: null
+  details:
+    summary: "Different coverage metrics capture different aspects of a crawl, including links and code."
 
 - id: beyond-the-crawl-www-2025
   name: "Beyond the Crawl, WWW 2025"
@@ -181,3 +195,5 @@
     limitation: "The gap depends on the population, sites, dates and crawl design."
     code: null
     dataset: null
+  details:
+    summary: "User sessions exposed activity absent from the compared crawls. Interaction and page selection changed the observed sample."

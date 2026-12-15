@@ -10,9 +10,10 @@
   article: docs/browsers/directory.md
   inventory: ["B045"]
   details:
+    summary: "Google’s Chromium-based browser with built-in developer tools and cross-device sync."
     publisher: "Google"
     model: "Proprietary"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"],"engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://chromereleases.googleblog.com/"
     sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/"]
@@ -28,6 +29,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B096"]
+  details:
+    summary: "Open-source browser project behind Chrome, Edge and a family of desktop applications."
+    publisher: "Chromium Project"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    releases: "https://chromiumdash.appspot.com/releases"
+    sources: ["https://www.chromium.org/getting-involved/download-chromium/"]
 
 - id: mozilla-firefox
   name: "Mozilla Firefox"
@@ -41,9 +49,10 @@
   article: docs/browsers/directory.md
   inventory: ["B040"]
   details:
+    summary: "Mozilla’s independent browser with tracking protection and customizable privacy controls."
     publisher: "Mozilla"
     model: "Open source"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"],"engine": "Gecko", "javascript": "SpiderMonkey"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     channels: ["Stable", "Beta", "Nightly", "ESR"]
     releases: "https://www.firefox.com/en-US/releases/"
     sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/"]
@@ -60,9 +69,10 @@
   article: docs/browsers/directory.md
   inventory: ["B087"]
   details:
+    summary: "Apple’s WebKit browser with tab groups, profiles and integrated privacy reporting."
     publisher: "Apple"
     model: "Proprietary"
-    variants: [{"platforms": ["macOS", "iOS", "iPadOS"],"engine": "WebKit", "javascript": "JavaScriptCore"}]
+    variants: [{"platforms": ["macOS", "iOS", "iPadOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     channels: ["Stable"]
     releases: "https://developer.apple.com/documentation/safari-release-notes"
     sources: ["https://webkit.org/project/"]
@@ -79,9 +89,10 @@
   article: docs/browsers/directory.md
   inventory: ["B037"]
   details:
+    summary: "Microsoft’s Chromium-based browser with vertical tabs and workspace features."
     publisher: "Microsoft"
     model: "Proprietary"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
     sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/"]
@@ -97,6 +108,12 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B074"]
+  details:
+    summary: "Organize related tabs into islands and keep common tools in a sidebar."
+    publisher: "Opera"
+    model: "Proprietary"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    sources: ["https://www.opera.com/download"]
 
 - id: opera-gx
   name: "Opera GX"
@@ -109,6 +126,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B075"]
+  details:
+    summary: "Opera edition with controls for memory, processor use and visual customization."
 
 - id: vivaldi
   name: Vivaldi
@@ -121,6 +140,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B101"]
+  details:
+    summary: "Arrange research in tab stacks, split views, workspaces and a built-in feed reader."
+    publisher: "Vivaldi Technologies"
+    model: "Mixed"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    channels: ["Stable"]
+    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/"]
 
 - id: samsung-browser
   name: "Samsung Browser"
@@ -134,6 +160,8 @@
   article: docs/browsers/directory.md
   inventory: []
   aliases: ["Samsung Internet"]
+  details:
+    summary: "Samsung’s browser with Secret Mode and content blocking on supported devices."
 
 - id: yandex-browser
   name: "Yandex Browser"
@@ -146,6 +174,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B106"]
+  details:
+    summary: "Browser with built-in checks for suspected phishing pages."
 
 - id: duckduckgo
   name: DuckDuckGo
@@ -159,8 +189,9 @@
   article: docs/browsers/directory.md
   inventory: ["B036"]
   details:
+    summary: "Privacy browser with tracker blocking and a different web component on each platform."
     publisher: "DuckDuckGo"
-    variants: [{"platforms": ["macOS"],"engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"],"engine": "Android WebView", "javascript": null}]
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"], "engine": "Android WebView", "javascript": null}]
     releases: "https://github.com/duckduckgo/apple-browsers/releases"
     sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases"]
 
@@ -176,9 +207,10 @@
   article: docs/browsers/directory.md
   inventory: ["B013"]
   details:
+    summary: "Chromium-based browser with built-in ad blocking and fingerprinting protections."
     publisher: "Brave Software"
     model: "Open source"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Nightly"]
     releases: "https://brave.com/latest/"
     sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/"]
@@ -194,6 +226,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B097"]
+  details:
+    summary: "Privacy browser that routes traffic through Tor and reduces differences between users."
+    publisher: "Tor Project"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux", "Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    channels: ["Stable"]
+    sources: ["https://www.torproject.org/download/"]
 
 - id: mullvad-browser
   name: "Mullvad Browser"
@@ -206,6 +245,12 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Desktop browser developed with the Tor Project to reduce browser fingerprinting."
+    publisher: "Mullvad and Tor Project"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    sources: ["https://mullvad.net/en/download/browser/"]
 
 - id: firefox-focus
   name: "Firefox Focus"
@@ -218,6 +263,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Minimal mobile browser with a prominent control for clearing browsing data."
 
 - id: onion-browser
   name: "Onion Browser"
@@ -230,6 +277,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B072"]
+  details:
+    summary: "Tor browsing on Apple mobile devices with controls for short-lived tabs."
 
 - id: librewolf
   name: LibreWolf
@@ -242,6 +291,12 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B056"]
+  details:
+    summary: "Firefox derivative with stricter privacy defaults and reduced telemetry."
+    publisher: "LibreWolf"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    sources: ["https://librewolf.net/installation/"]
 
 - id: waterfox
   name: Waterfox
@@ -254,6 +309,11 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B103"]
+  details:
+    summary: "Customizable browser with ad blocking and DNS privacy options."
+    publisher: "Waterfox"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    sources: ["https://www.waterfox.net/download/"]
 
 - id: epic-privacy-browser
   name: "Epic Privacy Browser"
@@ -266,6 +326,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B039"]
+  details:
+    summary: "Chromium-based distribution with ad and tracker blocking."
 
 - id: helium
   name: Helium
@@ -278,6 +340,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B047"]
+  details:
+    summary: "Browser with tracker protection and support for Chromium extensions."
 
 - id: cromite
   name: Cromite
@@ -290,6 +354,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Bromite fork with content blocking and privacy changes."
+    publisher: "Cromite"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "Linux", "Android"], "engine": "Blink", "javascript": "V8"}]
+    releases: "https://github.com/uazo/cromite/releases"
+    sources: ["https://github.com/uazo/cromite"]
 
 - id: ungoogled-chromium
   name: ungoogled-chromium
@@ -302,6 +373,12 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B100"]
+  details:
+    summary: "Community project that reduces Chromium’s dependencies on Google web services."
+    publisher: "ungoogled-chromium"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    sources: ["https://github.com/ungoogled-software/ungoogled-chromium"]
 
 - id: floorp
   name: Floorp
@@ -314,6 +391,12 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B041"]
+  details:
+    summary: "Firefox-based browser with split views, workspaces and container integration."
+    publisher: "Floorp"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    sources: ["https://floorp.app/en/download/"]
 
 - id: zen
   name: Zen
@@ -326,6 +409,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B107"]
+  details:
+    summary: "Firefox-based browser organized around workspaces, vertical tabs and split views."
+    publisher: "Zen Browser"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    releases: "https://github.com/zen-browser/desktop/releases"
+    sources: ["https://zen-browser.app/download/"]
 
 - id: orion
   name: Orion
@@ -338,6 +428,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B076"]
+  details:
+    summary: "WebKit browser for Apple devices with support for multiple extension formats."
 
 - id: sigmaos
   name: SigmaOS
@@ -350,6 +442,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Workspace browser with split-screen views and optional profile separation."
 
 - id: dia
   name: Dia
@@ -362,6 +456,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B033"]
+  details:
+    summary: "Browser with a built-in assistant that can work across tabs."
 
 - id: min
   name: Min
@@ -374,6 +470,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B062"]
+  details:
+    summary: "Groups tabs into tasks and supports local full-text search over visited pages."
 
 - id: gnome-web-epiphany
   name: "GNOME Web / Epiphany"
@@ -387,6 +485,8 @@
   article: docs/browsers/directory.md
   inventory: ["B043"]
   aliases: ["Epiphany"]
+  details:
+    summary: "GNOME’s WebKitGTK browser for the Linux desktop."
 
 - id: falkon
   name: Falkon
@@ -399,6 +499,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "KDE browser with themes, extension support and a built-in ad blocker."
 
 - id: seamonkey
   name: SeaMonkey
@@ -411,6 +513,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B091"]
+  details:
+    summary: "A single desktop suite for browsing, mail, feeds and HTML editing."
 
 - id: arc
   name: Arc
@@ -423,6 +527,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B007"]
+  details:
+    summary: "Workspace browser with an announced desktop transition. Check the dated support notice."
 
 - id: qutebrowser
   name: qutebrowser
@@ -435,6 +541,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B084"]
+  details:
+    summary: "Keyboard-driven browser with a minimal interface and configurable commands."
 
 - id: nyxt
   name: Nyxt
@@ -447,6 +555,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B070"]
+  details:
+    summary: "Programmable browser with searchable commands and operations across tabs."
 
 - id: lynx
   name: Lynx
@@ -459,6 +569,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B059"]
+  details:
+    summary: "Text browser for checking whether content remains useful without visual layout."
 
 - id: netsurf
   name: NetSurf
@@ -471,6 +583,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B066"]
+  details:
+    summary: "Compact cross-platform browser with its own layout engine."
 
 - id: pale-moon
   name: "Pale Moon"
@@ -483,6 +597,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B077"]
+  details:
+    summary: "Desktop browser built on Goanna with a separate extension ecosystem."
 
 - id: basilisk
   name: Basilisk
@@ -495,6 +611,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B010"]
+  details:
+    summary: "Desktop browser built on the Unified XUL Platform with classic extension support."
 
 - id: ladybird
   name: Ladybird
@@ -507,6 +625,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B055"]
+  details:
+    summary: "Independent browser and engine under development. Compare named revisions."
 
 - id: firefox-developer-edition
   name: "Firefox Developer Edition"
@@ -519,6 +639,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Developer-oriented Firefox edition for testing tools and upcoming changes."
+    publisher: "Mozilla"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    channels: ["Developer Edition"]
+    sources: ["https://www.firefox.com/en-US/channel/desktop/"]
 
 - id: chrome-for-testing
   name: "Chrome for Testing"
@@ -531,6 +658,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Versioned Chrome builds for repeatable testing on supported platforms."
+    publisher: "Google"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    channels: ["Stable", "Beta", "Dev", "Canary"]
+    releases: "https://googlechromelabs.github.io/chrome-for-testing/"
+    sources: ["https://developer.chrome.com/blog/chrome-for-testing"]
 
 - id: safari-technology-preview
   name: "Safari Technology Preview"
@@ -543,6 +677,12 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Preview edition for examining upcoming Safari and WebKit changes."
+    publisher: "Apple"
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
+    channels: ["Preview"]
+    sources: ["https://developer.apple.com/safari/technology-preview/"]
 
 - id: polypane
   name: Polypane
@@ -555,6 +695,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: []
+  details:
+    summary: "Development browser for comparing layouts and accessibility across viewports."
 
 - id: blisk
   name: Blisk
@@ -567,6 +709,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B011"]
+  details:
+    summary: "Preview desktop and mobile layouts side by side in an emulated environment."
 
 - id: icab
   name: "iCab for Mac"
@@ -579,6 +723,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B050"]
+  details:
+    summary: "Mac browser with kiosk mode for controlled public workstations."
 
 - id: maxthon
   name: "Maxthon"
@@ -591,6 +737,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B060"]
+  details:
+    summary: "Cross-device browser with optional synchronization across operating systems."
 
 - id: srware-iron
   name: "SRWare Iron for Linux"
@@ -603,6 +751,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B092"]
+  details:
+    summary: "Linux browser distribution whose release notes identify the Chromium baseline."
 
 - id: lunascape
   name: "Lunascape"
@@ -615,6 +765,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B058"]
+  details:
+    summary: "Desktop and mobile browser editions with distinct distribution histories."
 
 - id: uc-browser
   name: "UC Browser"
@@ -627,6 +779,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B098"]
+  details:
+    summary: "Browser with separate desktop and mobile distribution channels."
 
 - id: gnu-icecat
   name: "GNU IceCat (Fedora package)"
@@ -639,6 +793,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B051"]
+  details:
+    summary: "Fedora’s package of GNU IceCat combines a Firefox ESR base with extra extensions."
 
 - id: bromite
   name: "Bromite"
@@ -651,6 +807,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/graveyard.md
   inventory: ["B014"]
+  details:
+    summary: "Historical distribution with public release records and a documented link to Cromite."
 
 - id: free-browser
   name: "FREE Browser"
@@ -663,6 +821,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B042"]
+  details:
+    summary: "Community browser with script support and controls for cookie banners."
 
 - id: nook-browser
   name: "Nook"
@@ -675,3 +835,5 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B069"]
+  details:
+    summary: "Mac browser with separate beta and release channels for Apple Silicon."

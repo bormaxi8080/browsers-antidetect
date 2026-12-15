@@ -9,6 +9,8 @@
   reviewed: "2026-12-15"
   article: docs/research/extensions.md
   inventory: ["E003"]
+  details:
+    summary: "Inspect extension source files, package identity and declared permissions."
 
 - id: hunchly
   name: Hunchly
@@ -21,6 +23,8 @@
   reviewed: "2026-12-15"
   article: docs/research/extensions.md
   inventory: ["E005"]
+  details:
+    summary: "Organize captured web research alongside a browsing session."
 
 - id: zeeschuimer
   name: Zeeschuimer
@@ -33,6 +37,8 @@
   reviewed: "2026-12-15"
   article: docs/research/extensions.md
   inventory: ["E013"]
+  details:
+    summary: "Preserve observations from supported pages during a research session."
 
 - id: wayback-machine
   name: "Wayback Machine"
@@ -45,6 +51,8 @@
   reviewed: "2026-12-15"
   article: docs/research/extensions.md
   inventory: ["E010"]
+  details:
+    summary: "Look up historical snapshots of a page in the Internet Archive."
 
 - id: resurrect-pages
   name: "Resurrect Pages"
@@ -57,6 +65,8 @@
   reviewed: "2026-12-15"
   article: docs/research/extensions.md
   inventory: ["E008"]
+  details:
+    summary: "Find alternate archived copies when a page is unavailable."
 
 - id: awesome-browser-extensions-for-osint
   name: "Awesome Browser Extensions for OSINT"
@@ -69,3 +79,5 @@
   reviewed: "2026-12-15"
   article: docs/index.md
   inventory: ["E002"]
+  details:
+    summary: "Discovery list for browser extensions used in public-source research."

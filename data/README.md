@@ -54,3 +54,9 @@ The `details` mapping supplements the original fields. The stable `id`, original
 | `releases`, `sources` | Release reference and supplementary evidence URLs. Use HTTPS and retain the primary citation in the guide. |
 
 An omitted field means unrecorded or inapplicable. Filters must match operating system, renderer and script engine within the same variant. For example, the DuckDuckGo record ties Android to its WebView and macOS to WebKit. Matching a field from each of those rows would invent an unsupported combination.
+
+## Editorial coverage
+
+Every published item has a short English summary. The linked article supplies context and limitations. For records with platform evidence, inspect the additional primary sources in `details.sources`. The publisher field may identify a project or brand. It does not establish beneficial ownership. A model describes the product distribution, while a license may apply to one named repository only.
+
+A platform records an environment documented for a named edition. A controller may run on one system and manage a browser elsewhere. Leave its engine blank if the deployment relationship is unclear. Storage labels describe available modes across the product, with plan and component limitations in the linked review. Review dates track editorial review, independently of automated availability checks.

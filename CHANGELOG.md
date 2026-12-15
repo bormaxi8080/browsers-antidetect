@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.14.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.14.0) · 2026-12-16
+
+### Added
+
+- Write a summary for every catalog entry and add sourced platform or storage details for 31 records. Include those references in the weekly checks.
+- Add a [sampling exercise](docs/fingerprinting/measurement.md) with separate calculations for uncertainty and missing observations.
+
 ## [0.13.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.13.0) · 2026-12-16
 
 ### Added

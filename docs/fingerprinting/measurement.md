@@ -31,3 +31,13 @@ At the second observation one A changes to B and D is missing. Six of seven retu
 If a decision rule proposes ten pairs and eight are correct, precision is 8/10. If twelve true pairs existed in that separate evaluation, recall is 8/12. These questions require known pair identities. The original eight labels alone cannot establish either rate.
 
 [Recalculate from synthetic records](../examples/measurements.json) · [Assessing Web Fingerprinting Risk](https://research.google/pubs/assessing-web-fingerprinting-risk/) · [Research library](../research/reading-list.md)
+
+## Exercise 2 · Who was observable?
+
+Suppose 100 volunteers arrive from a privacy forum. A browser setting is readable for 80, permission-restricted for 12 and unavailable for eight. Among the 80 readable observations, 20 have the setting enabled.
+
+- The observed proportion is 20/80, or 25%. The approximate 95% Wilson interval is 16.8% to 35.5%, assuming independent observations from a common population.
+- Across all 100 volunteers the possible range is 20% to 40% if the setting is binary for everyone. These bounds address missing outcomes. They answer a different question from the confidence interval.
+- Recruitment on a forum can select for people interested in privacy. Even a very narrow interval would leave that selection bias unresolved.
+
+Recalculate the interval with the [offline example](../examples/interval.py). Change the two missing counts independently. If an unavailable setting does not exist on a given platform, define the eligible population before quoting a percentage.

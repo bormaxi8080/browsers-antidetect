@@ -9,6 +9,13 @@
   reviewed: "2026-12-15"
   article: docs/automation/frameworks.md
   inventory: ["B079"]
+  details:
+    summary: "Cross-browser testing framework with Chromium, Firefox and WebKit targets."
+    publisher: "Microsoft"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
+    releases: "https://github.com/microsoft/playwright/releases"
+    sources: ["https://playwright.dev/docs/intro"]
 
 - id: puppeteer
   name: Puppeteer
@@ -21,6 +28,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/frameworks.md
   inventory: ["B081"]
+  details:
+    summary: "JavaScript library for controlling Chrome and Firefox in automated tests."
 
 - id: selenium-webdriver
   name: "Selenium WebDriver"
@@ -33,6 +42,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/frameworks.md
   inventory: ["B089"]
+  details:
+    summary: "Browser automation through language bindings and browser-specific drivers."
 
 - id: seleniumbase
   name: SeleniumBase
@@ -45,6 +56,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/frameworks.md
   inventory: ["B088"]
+  details:
+    summary: "Python testing framework with high-level assertions and browser fixtures."
 
 - id: pydoll
   name: Pydoll
@@ -57,6 +70,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/frameworks.md
   inventory: ["B083"]
+  details:
+    summary: "Python client for controlling Chromium-based browsers through the DevTools protocol."
 
 - id: selenium-wire
   name: "Selenium Wire"
@@ -69,6 +84,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/frameworks.md
   inventory: ["B090"]
+  details:
+    summary: "Archived Selenium integration for working with HTTP traffic in test sessions."
 
 - id: webdriver-classic
   name: "WebDriver Classic"
@@ -81,6 +98,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/protocols.md
   inventory: []
+  details:
+    summary: "Standard interface for sending commands to a browser during automated tests."
 
 - id: webdriver-bidi
   name: "WebDriver BiDi"
@@ -93,6 +112,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/protocols.md
   inventory: []
+  details:
+    summary: "Bidirectional WebDriver protocol for commands and browser events."
 
 - id: chrome-devtools-protocol
   name: "Chrome DevTools Protocol"
@@ -105,6 +126,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/protocols.md
   inventory: []
+  details:
+    summary: "Protocol reference for debugging and inspecting Chromium targets."
 
 - id: model-context-protocol
   name: "Model Context Protocol"
@@ -117,6 +140,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/protocols.md
   inventory: []
+  details:
+    summary: "Architecture specification for connecting model hosts to external tools."
 
 - id: chatgpt-atlas
   name: "ChatGPT Atlas"
@@ -129,6 +154,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B009"]
+  details:
+    summary: "Browser with an integrated assistant that can use page context."
 
 - id: comet
   name: Comet
@@ -141,6 +168,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B031"]
+  details:
+    summary: "Browser assistant for tasks that span the current browsing context."
 
 - id: ego-lite
   name: "ego(lite)"
@@ -153,6 +182,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B038"]
+  details:
+    summary: "Assistant-oriented browser for exploring how session context is shared."
 
 - id: alibaba-page-agent
   name: "Alibaba Page Agent"
@@ -165,6 +196,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B004"]
+  details:
+    summary: "In-page controller for connecting page actions to an assistant."
 
 - id: nanobrowser
   name: NanoBrowser
@@ -177,6 +210,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P015"]
+  details:
+    summary: "Browser extension for model-assisted workflows and page interaction."
 
 - id: hyperagent
   name: HyperAgent
@@ -189,6 +224,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B048"]
+  details:
+    summary: "Framework for model-guided browser tasks."
 
 - id: skyvern
   name: Skyvern
@@ -201,6 +238,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P026"]
+  details:
+    summary: "Model-assisted workflow tool for browser-based processes."
 
 - id: opentabs
   name: OpenTabs
@@ -213,6 +252,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B073"]
+  details:
+    summary: "Application integration that can use an existing browser session."
 
 - id: playwright-computer-use
   name: "Playwright Computer Use"
@@ -225,6 +266,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B080"]
+  details:
+    summary: "Visual interaction project for testing model-driven browser tasks."
 
 - id: cuawright
   name: CUAWright
@@ -238,6 +281,8 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B105"]
   aliases: ["Webwright"]
+  details:
+    summary: "Computer-use research project from Microsoft, previously called Webwright."
 
 - id: microsoft-playwright-mcp
   name: "Microsoft Playwright MCP"
@@ -250,6 +295,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: []
+  details:
+    summary: "Microsoft’s browser integration based on Playwright and accessibility snapshots."
 
 - id: executeautomation-playwright-mcp
   name: "ExecuteAutomation Playwright MCP"
@@ -262,6 +309,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B063"]
+  details:
+    summary: "Independent MCP server that connects hosts to Playwright."
 
 - id: browserbase-mcp-example
   name: "Browserbase MCP example"
@@ -274,6 +323,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B064"]
+  details:
+    summary: "Archived Browserbase server example for understanding earlier MCP integrations."
 
 - id: vibetest-mcp
   name: "Vibetest MCP"
@@ -286,6 +337,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P031"]
+  details:
+    summary: "Exploratory testing project for turning interface observations into reviewable reports."
 
 - id: lightpanda
   name: Lightpanda
@@ -298,6 +351,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engines-and-products.md
   inventory: ["B057"]
+  details:
+    summary: "Independent headless browser for workloads that need a programmatic web runtime."
 
 - id: rom
   name: ROM
@@ -310,6 +365,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engines-and-products.md
   inventory: ["B086"]
+  details:
+    summary: "Browser-like runtime for evaluating task-specific rendering requirements."
 
 - id: puppeteer-examples
   name: "Puppeteer examples"
@@ -322,6 +379,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/runtime-comparison.md
   inventory: ["B082"]
+  details:
+    summary: "Example collection for matching Puppeteer use cases to browser versions."
 
 - id: browser-harness
   name: "Browser Harness"
@@ -334,6 +393,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agent-review.md
   inventory: ["B016"]
+  details:
+    summary: "Agent integration for evaluating the scope of existing browser sessions."
 
 - id: mini-browser
   name: "Mini-browser"
@@ -346,6 +407,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agent-review.md
   inventory: ["B061"]
+  details:
+    summary: "Command-line browser interface for agent-oriented tasks."
 
 - id: noi
   name: "Noi"
@@ -358,6 +421,8 @@
   reviewed: "2026-12-15"
   article: docs/automation/agent-review.md
   inventory: ["B068"]
+  details:
+    summary: "AI workspace with an upstream project and a separately tracked fork."
 
 - id: tandem-browser
   name: "Tandem Browser"
@@ -370,3 +435,5 @@
   reviewed: "2026-12-15"
   article: docs/automation/agent-review.md
   inventory: ["B094"]
+  details:
+    summary: "Browser project exploring shared interaction between a person and an agent."

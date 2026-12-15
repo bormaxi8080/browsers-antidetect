@@ -9,6 +9,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/research-tools.md
   inventory: []
+  details:
+    summary: "Inspect third-party tracking behavior reported for a public page."
 
 - id: creepjs
   name: CreepJS
@@ -21,6 +23,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/research-tools.md
   inventory: []
+  details:
+    summary: "Study browser-exposed characteristics and the limits of a diagnostic reading."
 
 - id: eff-cover-your-tracks
   name: "EFF Cover Your Tracks"
@@ -33,6 +37,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/research-tools.md
   inventory: []
+  details:
+    summary: "Compare observations with a volunteer sample using EFF’s published methodology."
 
 - id: amiunique
   name: AmIUnique
@@ -45,6 +51,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/research-tools.md
   inventory: []
+  details:
+    summary: "Research project studying the diversity of browser characteristics."
 
 - id: privacytests
   name: PrivacyTests
@@ -57,6 +65,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/research-tools.md
   inventory: []
+  details:
+    summary: "Open test suite for comparing specific browser privacy mechanisms."
 
 - id: openwpm
   name: OpenWPM
@@ -69,6 +79,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/research-tools.md
   inventory: []
+  details:
+    summary: "Browser measurement framework for reproducible web privacy research."
 
 - id: isbot
   name: isbot
@@ -81,6 +93,8 @@
   reviewed: "2026-12-15"
   article: docs/research/dashboard-coverage.md
   inventory: ["B053", "P009"]
+  details:
+    summary: "User-agent classification library and an example of a duplicate inventory source."
 
 - id: ja3
   name: JA3
@@ -93,6 +107,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/ja3-ja4.md
   inventory: []
+  details:
+    summary: "Historical method for summarizing a TLS handshake from a network observer’s perspective."
 
 - id: ja4-plus
   name: JA4+
@@ -105,6 +121,8 @@
   reviewed: "2026-12-15"
   article: docs/fingerprinting/ja3-ja4.md
   inventory: []
+  details:
+    summary: "Family of summaries for different TLS, HTTP and transport observations."
 
 - id: internet-archive-wayback-machine
   name: "Internet Archive Wayback Machine"
@@ -117,6 +135,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/archiving.md
   inventory: []
+  details:
+    summary: "Search preserved pages by address and snapshot date."
 
 - id: perma-cc
   name: Perma.cc
@@ -129,6 +149,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/archiving.md
   inventory: []
+  details:
+    summary: "Preserve and cite a specific copy of an online source."
 
 - id: archivebox
   name: ArchiveBox
@@ -141,6 +163,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/archiving.md
   inventory: []
+  details:
+    summary: "Self-hosted collection manager supporting multiple capture formats."
 
 - id: browsertrix-crawler
   name: "Browsertrix Crawler"
@@ -153,6 +177,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/archiving.md
   inventory: []
+  details:
+    summary: "Browser-based crawler with tools for comparing capture and replay."
 
 - id: visualping
   name: Visualping
@@ -165,6 +191,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/monitoring.md
   inventory: []
+  details:
+    summary: "Compare a selected region of a rendered page over time."
 
 - id: page-deltas
   name: "Page Deltas"
@@ -177,6 +205,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/monitoring.md
   inventory: []
+  details:
+    summary: "Track differences between successive page observations."
 
 - id: stillio
   name: Stillio
@@ -189,6 +219,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/monitoring.md
   inventory: []
+  details:
+    summary: "Schedule screenshots to retain a visual history of a page."
 
 - id: huginn
   name: Huginn
@@ -201,6 +233,8 @@
   reviewed: "2026-12-15"
   article: docs/preservation/monitoring.md
   inventory: []
+  details:
+    summary: "Build event-driven workflows for monitoring and comparing source changes."
 
 - id: chromium-dash
   name: "Chromium Dash"
@@ -213,6 +247,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: ["B052"]
+  details:
+    summary: "Lookup for Chromium release milestones, branches and schedules."
 
 - id: chrome-releases
   name: "Chrome Releases"
@@ -225,6 +261,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: []
+  details:
+    summary: "Official Chrome release announcements by platform and channel."
 
 - id: chrome-versionhistory-api
   name: "Chrome VersionHistory API"
@@ -237,6 +275,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: []
+  details:
+    summary: "Reference for querying Chrome versions and rollout history."
 
 - id: chrome-for-testing-data
   name: "Chrome for Testing data files"
@@ -249,6 +289,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: []
+  details:
+    summary: "Machine-readable manifests of test builds and matching downloads."
 
 - id: firefox-release-archive
   name: "Firefox release archive"
@@ -261,6 +303,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: []
+  details:
+    summary: "Release and maintenance notes for desktop Firefox and ESR."
 
 - id: firefox-release-calendar
   name: "Firefox Release Calendar"
@@ -273,6 +317,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: []
+  details:
+    summary: "Mozilla’s calendar for upcoming release milestones."
 
 - id: safari-release-notes
   name: "Safari release notes"
@@ -285,6 +331,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: []
+  details:
+    summary: "Apple’s release notes for Safari and its web platform changes."
 
 - id: microsoft-edge-stable-channel-notes
   name: "Microsoft Edge stable channel notes"
@@ -297,6 +345,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: []
+  details:
+    summary: "Microsoft’s history of published stable Edge builds."
 
 - id: browser-release-calendar
   name: "Browser Release Calendar"
@@ -309,6 +359,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: ["B022"]
+  details:
+    summary: "Independent calendar for comparing browser release schedules."
 
 - id: browser-versions
   name: "Browser Versions"
@@ -321,6 +373,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/releases.md
   inventory: ["B024"]
+  details:
+    summary: "Historical version lookup across browser families."
 
 - id: browserslist
   name: Browserslist
@@ -333,6 +387,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engines-and-products.md
   inventory: ["B046"]
+  details:
+    summary: "Shared browser target queries for development tools."
 
 - id: mdn-browser-compatibility-data
   name: "MDN browser compatibility data"
@@ -345,6 +401,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engines-and-products.md
   inventory: []
+  details:
+    summary: "Structured browser support data for individual web features."
 
 - id: web-platform-tests
   name: web-platform-tests
@@ -357,6 +415,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engines-and-products.md
   inventory: []
+  details:
+    summary: "Cross-browser conformance tests and implementation results."
 
 - id: browsersl-ist
   name: Browsersl.ist
@@ -369,6 +429,8 @@
   reviewed: "2026-12-15"
   article: docs/index.md
   inventory: ["B018"]
+  details:
+    summary: "Interactive tool for inspecting the browsers matched by a target query."
 
 - id: blink
   name: Blink
@@ -381,6 +443,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engine-documentation.md
   inventory: []
+  details:
+    summary: "Chromium’s rendering engine and its engineering documentation."
 
 - id: v8
   name: V8
@@ -393,6 +457,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engine-documentation.md
   inventory: []
+  details:
+    summary: "JavaScript and WebAssembly engine used by Chromium."
 
 - id: gecko
   name: Gecko
@@ -405,6 +471,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engine-documentation.md
   inventory: []
+  details:
+    summary: "Mozilla’s rendering platform for Firefox and related applications."
 
 - id: spidermonkey
   name: SpiderMonkey
@@ -417,6 +485,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engine-documentation.md
   inventory: []
+  details:
+    summary: "Mozilla’s JavaScript engine and developer manuals."
 
 - id: webkit
   name: WebKit
@@ -429,6 +499,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engine-documentation.md
   inventory: []
+  details:
+    summary: "Documentation for the engine behind Safari and several embedded browser ports."
 
 - id: javascriptcore
   name: JavaScriptCore
@@ -441,6 +513,8 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engine-documentation.md
   inventory: []
+  details:
+    summary: "WebKit’s JavaScript engine and implementation notes."
 
 - id: public-api-lists
   name: "Public API Lists"
@@ -453,3 +527,5 @@
   reviewed: "2026-12-15"
   article: docs/research/public-data.md
   inventory: ["P018"]
+  details:
+    summary: "Discovery directory for public APIs and publisher documentation."

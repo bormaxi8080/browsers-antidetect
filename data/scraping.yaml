@@ -9,6 +9,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["B085"]
+  details:
+    summary: "Python HTTP client for retrieving permitted resources and inspecting responses."
 
 - id: pipet
   name: Pipet
@@ -21,6 +23,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P017"]
+  details:
+    summary: "Command-line transformations for small HTML and JSON documents."
 
 - id: scrapy
   name: Scrapy
@@ -33,6 +37,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P025"]
+  details:
+    summary: "Python crawling framework for structured data collection and processing."
 
 - id: colly
   name: Colly
@@ -45,6 +51,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P006"]
+  details:
+    summary: "Go framework for visiting linked pages and extracting records."
 
 - id: crawlee
   name: Crawlee
@@ -57,6 +65,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P003"]
+  details:
+    summary: "Crawler framework with HTTP and browser-backed processing options."
 
 - id: apify
   name: Apify
@@ -69,6 +79,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P002"]
+  details:
+    summary: "Hosted platform for scheduling, storing and reviewing collection runs."
 
 - id: rsshub
   name: RSSHub
@@ -81,6 +93,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P019"]
+  details:
+    summary: "Feed generator for turning published material into subscribable updates."
 
 - id: readability
   name: Readability
@@ -93,6 +107,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: []
+  details:
+    summary: "Mozilla library for selecting a readable article from a document."
 
 - id: trafilatura
   name: Trafilatura
@@ -105,6 +121,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: []
+  details:
+    summary: "Text and metadata extraction from web documents."
 
 - id: xberg
   name: Xberg
@@ -118,6 +136,8 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P011"]
   aliases: ["Kreuzberg"]
+  details:
+    summary: "Document extraction pipeline for HTML and other formats. Formerly Kreuzberg."
 
 - id: firecrawl
   name: Firecrawl
@@ -130,6 +150,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: []
+  details:
+    summary: "Web content conversion for structured and model-ready output."
 
 - id: firecrawl-simple
   name: "Firecrawl Simple"
@@ -142,6 +164,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P005"]
+  details:
+    summary: "A separate implementation for lightweight web content conversion."
 
 - id: scrapegraphai
   name: ScrapeGraphAI
@@ -154,6 +178,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P021"]
+  details:
+    summary: "Model-assisted pipeline for extracting structured fields from documents."
 
 - id: scrapeserv
   name: ScrapeServ
@@ -166,6 +192,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/ecosystem.md
   inventory: ["P022"]
+  details:
+    summary: "Self-hosted screenshot service for capturing visible page content."
 
 - id: webmainbench
   name: WebMainBench
@@ -178,6 +206,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/content.md
   inventory: []
+  details:
+    summary: "Benchmark for evaluating main-content extraction across web pages."
 
 - id: beautiful-soup
   name: "Beautiful Soup"
@@ -190,6 +220,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/parsers.md
   inventory: []
+  details:
+    summary: "Python library for navigating parsed HTML and XML trees."
 
 - id: lxml
   name: "lxml"
@@ -202,6 +234,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/parsers.md
   inventory: []
+  details:
+    summary: "Python toolkit for processing XML and HTML with XPath support."
 
 - id: cheerio
   name: "Cheerio"
@@ -214,6 +248,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/parsers.md
   inventory: []
+  details:
+    summary: "JavaScript library for loading, selecting and transforming HTML and XML."
 
 - id: searchapi
   name: "SearchApi"
@@ -226,6 +262,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/source-types.md
   inventory: ["P023"]
+  details:
+    summary: "Service returning search result fields, snippets and associated metadata."
 
 - id: thunderbit
   name: "Thunderbit"
@@ -238,6 +276,8 @@
   reviewed: "2026-12-15"
   article: docs/extraction/source-types.md
   inventory: ["P029"]
+  details:
+    summary: "Browser and cloud workflows for selecting and exporting page fields."
 
 - id: zapier
   name: "Zapier"
@@ -250,3 +290,5 @@
   reviewed: "2026-12-15"
   article: docs/extraction/source-types.md
   inventory: ["P032"]
+  details:
+    summary: "Connect triggers, processing steps and downstream actions in a workflow."

@@ -77,6 +77,13 @@ def citations():
     for page in pages:
         for url in re.findall(r"\]\((https://[^)\s]+)\)", page.read_text(encoding="utf-8")):
             sources[urldefrag(url).url].add(page.relative_to(ROOT).as_posix())
+    for key in catalog.GROUPS:
+        path = f"data/{key}.yaml"
+        for record in catalog.read_yaml(path):
+            details = record.get("details", {})
+            for url in [*details.get("sources", []), details.get("releases")]:
+                if url:
+                    sources[urldefrag(url).url].add(path)
     return sources
 
 
