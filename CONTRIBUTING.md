@@ -33,6 +33,8 @@ Update the relevant [YAML file](data/README.md) when you add or revise a resourc
 
 Run `.venv/bin/python scripts/catalog.py --write` after changing the inputs. Check the [catalog](docs/research/catalog.md) and [tracker](drafts/STATUS.md) before committing. Run `.venv/bin/python scripts/catalog.py` and `.venv/bin/python -m unittest discover -s tests` to check the results. Review external links separately.
 
+The [Guide checks workflow](.github/workflows/guide.yml) runs the same validation, tests and strict site build for pull requests and pushes to main. It has read-only repository access and does not deploy the site.
+
 ## Examples and review
 
 Use synthetic data, owned sites or explicitly authorized test environments. Keep examples small enough for someone else to inspect. Never commit real session exports, tokens, personal records or raw browsing histories. Avoid bypass recipes, target-specific evasion tests and unsupported product rankings.

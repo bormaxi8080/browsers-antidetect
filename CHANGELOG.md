@@ -8,6 +8,7 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 - Added a [structured catalog](data/README.md) of resources with stable identifiers, evidence links, review dates and bookmark provenance.
 - Added the generated [resource catalog](docs/research/catalog.md) and [publication tracker](drafts/STATUS.md), with offline checks for sources, navigation, examples and release metadata.
+- Configured GitHub Actions to run the checks, tests and strict site build on pull requests and pushes to main.
 
 ## [0.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.4.0) · 2026-12-15
 
