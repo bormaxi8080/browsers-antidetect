@@ -4,6 +4,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
 
+[Version 0.1.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
+
 ## Three ways into the guide
 
 | Your question | Read first | Then try |

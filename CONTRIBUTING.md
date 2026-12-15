@@ -34,3 +34,13 @@ Use synthetic data, owned sites or explicitly authorized test environments. Keep
 Install the documentation dependencies as described in the [README](README.md). Run `.venv/bin/python -m zensical build --strict`, inspect the changed pages, and follow their source links. A successful build checks internal references. Review external sources separately to confirm that they still support the text.
 
 If the sample pages change, check both states of the [dashboard exercise](docs/research/dashboard-coverage.md) and the [static article](docs/extraction/html-or-browser.md). Update expected results alongside the examples. Keep generated site files out of commits.
+
+## Releases
+
+[VERSION](VERSION) holds the most recent published version. We adapt [semantic versioning](https://semver.org/) to the guide. The public interface consists of article paths, stable catalog identifiers and the meaning of data fields.
+
+- A patch corrects wording, citations, broken links or data without changing that interface.
+- A minor release adds compatible chapters, records or optional fields. During the initial 0.x series, document any breaking change and its migration under a new minor version.
+- Version 1.0.0 marks the first stable interface. After that, removing paths or changing required data incompatibly calls for a major version.
+
+Add reader-facing changes under **Unreleased** in the [changelog](CHANGELOG.md). For a release, move those notes to a dated section, update VERSION and the README version link, then run the checks above. Commit the tested tree and create an annotated Git tag using the version prefixed with `v`. Publish the commit and tag together. If a published version needs a correction, make a new release and leave the existing tag in place.

@@ -1,0 +1,15 @@
+# Changelog
+
+This log tracks changes to the English field guide and its data. Versions follow the [project release policy](CONTRIBUTING.md#releases). Each numbered heading links to an immutable snapshot.
+
+## Unreleased
+
+## [0.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.1.0) · 2026-12-15
+
+### Added
+
+- Established the first versioned baseline for the English field guide, its browser and fingerprint references, two offline exercises and the searchable documentation site.
+- Preserved the two [original drafts](drafts/README.md) and their 153 bookmark records.
+- Introduced `VERSION`, this changelog and annotated Git tags.
+
+The original [guide](https://github.com/bormaxi8080/browsers-antidetect/commit/2e795bf00e6dc62bc7829511efb8be1cff521ac3), [reference pages](https://github.com/bormaxi8080/browsers-antidetect/commit/fcb915dfe7830d920b6863ecf587a4017bfa1e03) and [archive](https://github.com/bormaxi8080/browsers-antidetect/commit/e2e91f4d7b39027a2502e0019d1e747857d01c1e) were published before versioning began.
