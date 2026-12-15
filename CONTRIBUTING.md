@@ -21,6 +21,12 @@ Write in English. Begin with a question a reader can actually answer, then give 
 
 Preserve contrary evidence. If two sources disagree, compare versions, defaults, account type and sample first. Mark a missing check as **unknown**. Reserve **archived** for a repository its owner has actually archived.
 
+## Maintaining the reference guides
+
+Add a product to the [browser directory](docs/browsers/directory.md) or [profile manager directory](docs/antidetect/directory.md) according to its primary role. Link the publisher, describe a specific capability and name any platform limitation. Keep former names findable. Mark a retirement or change of ownership with its source and date.
+
+Use the [release directory](docs/browsers/releases.md) for live version sources. Avoid a manually maintained list of “latest” build numbers. When changing a reference, verify its destination and date the review of that entry. For diagnostics, name the observer and the unit being counted.
+
 ## Examples and review
 
 Use synthetic data, owned sites or explicitly authorized test environments. Keep examples small enough for someone else to inspect. Never commit real session exports, tokens, personal records or raw browsing histories. Avoid bypass recipes, target-specific evasion tests and unsupported product rankings.

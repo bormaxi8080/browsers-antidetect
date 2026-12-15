@@ -12,6 +12,17 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 | Which browser did my test cover? | [Understand engines, products and builds](docs/browsers/engines-and-products.md) | [Compare WebKit, Safari and automation protocols](docs/automation/webkit-and-safari.md) |
 | Did I collect the whole page? | [Choose between HTML parsing and rendering](docs/extraction/html-or-browser.md) | [Verify a capture and its replay](docs/preservation/verify-a-capture.md) |
 
+## Reference shelf
+
+| Directory | What you can look up |
+| --- | --- |
+| [Browsers and specialized editions](docs/browsers/directory.md) | Product features, platform differences and official links |
+| [Antidetect browsers and profile managers](docs/antidetect/directory.md) | Kameleo, CloakBrowser, AliasMode and other products, with storage and team access questions |
+| [Versions and release calendars](docs/browsers/releases.md) | Chrome and Firefox histories, ESR, Safari, Edge, other release channels and test builds |
+| [Engine documentation](docs/browsers/engine-documentation.md) | Blink, Gecko, WebKit, JavaScript engines, WebViews and testing references |
+| [Browser signals and privacy tests](docs/fingerprinting/browser-signals.md) | HTTP headers, browser APIs, storage and measurement limits |
+| [JA3, JA4 and related fingerprints](docs/fingerprinting/ja3-ja4.md) | TLS, QUIC, HTTP and the difference between connections, requests and users |
+
 ## A parser can be correct and still miss 97 links
 
 One dashboard widget showed ten links in its preview and 107 after expansion. A parser could read every visible link correctly and still capture only **9.3%** of the list.

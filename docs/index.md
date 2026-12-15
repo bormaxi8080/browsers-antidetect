@@ -13,6 +13,16 @@ What can a site observe about a browser? What can a browser observe about a site
 
 Try the [static article](examples/article.html) and [interactive bookmark list](examples/bookmarks.html) with invented data. When reading on GitHub, download the HTML files to open them in a browser.
 
+## Reference guides
+
+| Start from | Follow the evidence |
+| --- | --- |
+| A product name | [Browser directory](browsers/directory.md) → [Versions and release dates](browsers/releases.md) → [Engine manuals](browsers/engine-documentation.md) |
+| A profile or sync claim | [Antidetect browser directory](antidetect/directory.md) → [Storage boundaries](antidetect/profile-boundaries.md) |
+| A diagnostic result | [Browser signals](fingerprinting/browser-signals.md) → [JA3 and JA4](fingerprinting/ja3-ja4.md) → [Interpreting the sample](fingerprinting/reading-a-study.md) |
+
+**Example.** If a report names DuckDuckGo, first identify the platform and app version. Then check the relevant web component. A network fingerprint describes a connection seen by an observer and cannot substitute for the browser build number.
+
 ## Tool and project index
 
 The index groups projects by the question they can help answer. Entries link to upstream sources. The starting collection came from the [OSINTech Dashboard](https://start.me/p/nRz81L/osintech-dashboard). This selection prioritizes projects used in the guide and records important naming or scope differences. Sources were reviewed on 15 December 2026.

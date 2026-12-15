@@ -2,6 +2,8 @@
 
 “Tested in Chromium” is useful until a reader needs to reproduce a problem in a particular version of Chrome or Edge. Record the executable you ran and the environment it ran in. Use engine names to organize comparisons.
 
+**Look up a test environment** · [Browser directory](directory.md) · [Release histories](releases.md) · [Official engine manuals](engine-documentation.md)
+
 ## Start with the right layer
 
 | Layer | Example | What it tells a reviewer |

@@ -4,6 +4,8 @@
 
 [Playwright’s browser guide](https://playwright.dev/docs/browsers) explains how it distributes patched builds and why its WebKit target differs from branded Safari. Even a project named *Desktop Safari* may use a device preset with Playwright WebKit. Record the actual product behind the project name.
 
+Use the [release directory](../browsers/releases.md) for version evidence and the [engine manuals](../browsers/engine-documentation.md) to distinguish the WebKit port from the host application.
+
 ## Choose a control path
 
 | Question | Useful starting point | Record in the report |

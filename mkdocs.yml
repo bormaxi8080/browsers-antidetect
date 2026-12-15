@@ -27,6 +27,13 @@ validation:
 nav:
   - Guide and tool index: index.md
   - Case study: research/dashboard-coverage.md
+  - Reference:
+      - Browser directory: browsers/directory.md
+      - Antidetect browsers and profiles: antidetect/directory.md
+      - Versions and releases: browsers/releases.md
+      - Engine documentation: browsers/engine-documentation.md
+      - Browser signals and tests: fingerprinting/browser-signals.md
+      - JA3, JA4 and network fingerprints: fingerprinting/ja3-ja4.md
   - Browser privacy:
       - Profile boundaries: antidetect/profile-boundaries.md
       - Reading a fingerprinting study: fingerprinting/reading-a-study.md

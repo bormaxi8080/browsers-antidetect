@@ -4,6 +4,8 @@ A fingerprint is a set of observations about a browser and its environment. A un
 
 The [W3C guidance](https://www.w3.org/TR/fingerprinting-guidance/) distinguishes information available during ordinary communication from information a site obtains by actively querying the browser. [WebKit’s policy](https://webkit.org/tracking-prevention-policy/) also distinguishes tracking through stored state from techniques that rely on observable characteristics. Clearing saved data addresses only part of the problem.
 
+Before comparing measurements, decide whether the observer sees [browser APIs and storage](browser-signals.md) or [network fingerprints such as JA3 and JA4](ja3-ja4.md). The denominator might be browser instances, connections or individual requests.
+
 ## Four measurements that often get confused
 
 | Measurement | Question | Minimum evidence |

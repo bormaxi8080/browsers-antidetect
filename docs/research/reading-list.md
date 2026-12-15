@@ -15,6 +15,10 @@ Use this annotated reading list to decide which claims a source can support. The
 
 **Reading exercise.** Compare the unit of analysis in FP-STALKER and Mozilla’s study. Which source could help explain changes between two visits, and which estimates the fraction of a population distinguishable under a given model? Try the [five-browser example](../fingerprinting/reading-a-study.md).
 
+## Where was the observation made?
+
+[Browser signals and privacy tests](../fingerprinting/browser-signals.md) groups the relevant API references by what a page or server can observe. [JA3, JA4 and related fingerprints](../fingerprinting/ja3-ja4.md) covers the network view and links to protocol standards. In a study that reports unique clients, check whether the authors actually counted browsers, TLS connections or requests.
+
 ## What does an automated crawl miss?
 
 [State of the Krawlers, USENIX Security 2024](https://www.usenix.org/conference/usenixsecurity24/presentation/stafeev) evaluated several kinds of coverage, including links, code and JavaScript sources. The relative performance of crawling strategies depended on the study and its resources. A crawler selected for link discovery might perform differently on a task that requires a specific interaction.

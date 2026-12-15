@@ -4,6 +4,8 @@ An isolated profile can keep one session’s cookies and storage separate from a
 
 The term *antidetect browser* covers products with several independent features. Someone choosing a product for research should ask which data crosses which boundary, who controls it and how long it persists.
 
+See the [antidetect browser and profile manager directory](directory.md) for Kameleo, CloakBrowser, AliasMode and other products. The comparison below focuses on one question about stored data.
+
 ## Follow one piece of state
 
 Imagine a research team using a demonstration site that saves a fictitious preference, *compact view*. The team wants to know whether a second research session can see that preference.

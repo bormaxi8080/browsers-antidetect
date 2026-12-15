@@ -1,0 +1,80 @@
+# Browser directory
+
+Choose a product by the behavior you need to examine, then look up its [release history](releases.md) and [engine documentation](engine-documentation.md). For managed profiles, see the separate [antidetect browser directory](../antidetect/directory.md).
+
+Each name links to a publisher or project source reviewed on 15 December 2026. The descriptions summarize documented capabilities. Availability can depend on platform, channel and settings. Check current release notes and independent evidence before relying on a security claim.
+
+## Everyday browsers and platforms
+
+| Browser | Distinctive capability | Useful comparison |
+| --- | --- | --- |
+| [Google Chrome](https://www.google.com/chrome/) | Memory Saver and Energy Saver manage resource use. | Compare a background tab with the same page in the foreground. |
+| [Chromium](https://www.chromium.org/chromium-projects/) | Open-source browser project behind Chrome and several other distributions. | Identify what came from upstream and what the distributor added. |
+| [Mozilla Firefox](https://www.firefox.com/en-US/) | Reader View simplifies articles. Picture-in-Picture detaches video from a tab. | Compare extracted article text with the original page. |
+| [Apple Safari](https://www.apple.com/safari/) | Tab Groups organize pages. Profiles separate browsing contexts. | Test a named Apple OS and Safari release together. |
+| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Vertical tabs move tab management into a side pane. | Check how much horizontal space remains for a page. |
+| [Opera](https://www.opera.com/features) | Tab Islands, workspaces and sidebar apps group related work. | Distinguish tab organization from storage separation. |
+| [Opera GX](https://www.opera.com/gx) | Offers CPU and memory limits alongside a customizable sidebar. | Record resource settings when comparing page performance. |
+| [Vivaldi](https://vivaldi.com/features/) | Workspaces, tab stacks and a feed reader support research across many sources. | Compare an article delivered by a feed with the web version. |
+| [Samsung Browser](https://www.samsung.com/us/apps/samsung-internet/) | Cross-device browsing, Secret Mode and content blocking on supported devices. | Distinguish the Samsung app from a WebView embedded in another app. |
+| [Yandex Browser](https://browser.yandex.com/) | The publisher describes built-in warnings about suspected phishing pages. | Record whether a message comes from the browser or the page itself. |
+
+## Privacy and storage
+
+| Browser | Design choice | Question to carry into a review |
+| --- | --- | --- |
+| [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) | Documents tracker and cookie protections separately for each platform. | Which behavior comes from the app and which comes from the system web component? |
+| [Brave](https://brave.com/shields/) | Shields combines tracker blocking, cross-site cookie controls and fingerprinting protections. | Which controls were active for this site? |
+| [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Uses shared browser characteristics to reduce how easily users stand out. | Which group is the comparison population? |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Developed with the Tor Project to reduce fingerprinting without requiring the Tor network. | Which findings concern the browser and which concern the network path? |
+| [Firefox Focus](https://www.firefox.com/en-US/browsers/mobile/focus/) | Mobile browser with a prominent control to erase browsing data. | Which data disappears on erasure and which survives elsewhere? |
+| [Onion Browser](https://onionbrowser.com/) | Provides Tor browsing on iOS and describes short-lived tabs. | Which results are specific to the iOS app? |
+| [LibreWolf](https://librewolf.net/) | Firefox derivative with privacy-oriented settings and changes to telemetry. | Which defaults differ from the corresponding Firefox build? |
+| [Waterfox](https://www.waterfox.com/) | Combines interface customization, built-in ad blocking and DNS privacy options. | Which protections apply to this release by default? |
+| [Epic Privacy Browser](https://epicbrowser.com/) | Chromium-based browser with integrated ad and tracker blocking. | Which features does the publisher document for the tested platform? |
+| [Helium](https://helium.computer/) | Blocks ads and trackers by default and supports Chromium extensions. | Does the result hold in a clean profile without extra extensions? |
+| [Cromite](https://github.com/uazo/cromite) | A Bromite fork with content blocking and privacy changes. | Is the cited feature from Cromite or its predecessor? |
+| [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Modifies Chromium to reduce dependencies on Google web services. | Who distributed the tested binary and which revision was used? |
+
+## Workspaces, reading and research
+
+| Browser | What makes it useful |
+| --- | --- |
+| [Floorp](https://floorp.app/) | Firefox-based browser with workspaces, container integration and split views. |
+| [Zen](https://zen-browser.app/) | Workspaces, Compact Mode and Split View organize a research session. |
+| [Orion](https://kagi.com/orion/) | Combines WebKit with support for extensions from several browser ecosystems. Confirm compatibility extension by extension. |
+| [SigmaOS](https://sigmaos.com/) | Offers split-screen workspaces and optional separate profiles. |
+| [Dia](https://www.diabrowser.com/) | Integrates an assistant that can work across tabs. Review which page content a task shares. |
+| [Min](https://minbrowser.org/) | Groups tabs into tasks and offers local full-text search over visited pages. |
+| [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Integrates web browsing into the GNOME desktop. Useful when comparing a Linux application with other WebKit ports. |
+| [Falkon](https://www.falkon.org/) | KDE browser with themes, extensions and an integrated ad blocker. |
+| [SeaMonkey](https://www.seamonkey-project.org/) | Bundles a browser, mail and news clients, feeds and an HTML editor. Identify which component produced an observation. |
+| [Arc](https://arc.net/) | **Transition notice.** The publisher announced a 22 December 2026 sunset for Arc on macOS and Windows and describes migration to Dia. Retain the product name when interpreting older reports. |
+
+## Alternative interfaces and engines
+
+| Browser | What it lets you examine |
+| --- | --- |
+| [qutebrowser](https://qutebrowser.org/) | Keyboard-driven navigation with a minimal interface. |
+| [Nyxt](https://nyxt.atlas.engineer/) | Searchable commands and operations across several tabs. |
+| [Lynx](https://lynx.invisible-island.net/) | Text-oriented browsing. Check whether essential content remains understandable without a visual layout. |
+| [NetSurf](https://www.netsurf-browser.org/) | Compact, cross-platform browser with its own layout engine. |
+| [Pale Moon](https://www.palemoon.org/) | Desktop browser built on Goanna, with its own extension ecosystem. |
+| [Basilisk](https://www.basilisk-browser.org/) | Uses the Unified XUL Platform and supports classic extensions. Verify assumptions inherited from older Firefox documentation. |
+| [Ladybird](https://ladybird.org/) | Independent browser and engine under development. Tie compatibility findings to a specific revision. |
+
+## Development and testing
+
+| Browser or edition | Typical use |
+| --- | --- |
+| [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Explore developer tools and upcoming changes separately from release Firefox. |
+| [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/) | Select a versioned Chrome build for a repeatable test. Check availability for the intended platform. |
+| [Safari Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) | Examine upcoming WebKit behavior and compare it with released Safari. |
+| [Polypane](https://polypane.app/) | Inspect multiple viewport sizes and accessibility findings side by side. |
+| [Blisk](https://blisk.io/) | Preview mobile and desktop layouts together. Record emulation separately from a physical-device run. |
+
+## A practical example
+
+A report says “broken in DuckDuckGo.” Start with the operating system. DuckDuckGo’s [platform comparison](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) describes WebKit behavior on Mac and Android WebView behavior on Android. Record the app release and system version before comparing the result with another browser.
+
+[Look up a version](releases.md) · [Identify the engine](engines-and-products.md) · [Compare browser-visible signals](../fingerprinting/browser-signals.md)
