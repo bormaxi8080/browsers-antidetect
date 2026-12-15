@@ -1,0 +1,127 @@
+"""Assemble the public Pages artifact from a clean Zensical build and reviewed data."""
+import csv
+from collections import Counter
+from html import unescape
+import json
+from pathlib import Path
+import re
+import shutil
+import tempfile
+
+from scripts import catalog
+
+ROOT = catalog.ROOT
+SITE = ROOT / "site"
+WEB = ROOT / "web"
+DIST = ROOT / "dist"
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide".split()
+
+
+def route(article):
+    stem = Path(article).relative_to("docs").with_suffix("").as_posix()
+    return "guide/" if stem == "index" else f"guide/{stem}/"
+
+
+def dataset():
+    groups, _ = catalog.load_catalog()
+    records = []
+    for slug, label in catalog.GROUPS.items():
+        for row in groups[label]:
+            records.append(dict(row, group=slug, guide=route(row["article"])))
+    log = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    history = [{"version": v, "url": url, "date": day} for v, url, day in
+               re.findall(r"^## \[([\d.]+)\]\((https://[^)]+)\) · ([\d-]+)", log, re.M)]
+    version = (ROOT / "VERSION").read_text().strip()
+    catalog.require(history and history[0]["version"] == version, "Missing release history")
+    return {"schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
+            "columns": FIELDS, "records": records}
+
+
+def statistics(data):
+    records = data["records"]
+    return {"version": data["version"], "total": len(records),
+            "repositories": sum(bool(r["github"]) for r in records),
+            "variants": sum(bool(r["details"].get("variants")) for r in records),
+            "groups": Counter(r["group"] for r in records),
+            "status": Counter(r["status"] for r in records)}
+
+
+def cell(value):
+    if value is None:
+        return ""
+    if isinstance(value, list):
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    return "'" + value if value.lstrip().startswith(("=", "+", "-", "@")) else value
+
+
+def write_csv(records, stream):
+    writer = csv.writer(stream, quoting=csv.QUOTE_ALL)
+    writer.writerow(FIELDS)
+    for row in records:
+        values = row | row["details"]
+        writer.writerow([cell(values.get(field)) for field in FIELDS])
+
+
+def clean_text(markup):
+    return " ".join(unescape(re.sub("<[^>]*>", " ", markup)).split())
+
+
+def search_sections(items, pages):
+    labels = {route(p): label for p, label in pages.items()}
+    sections, found = [], set()
+    for item in items:
+        href = "guide/" + item["location"]
+        page = href.split("#")[0]
+        found.add(page)
+        sections.append({"href": href, "page": labels[page], "title": clean_text(item["title"]),
+                         "text": clean_text(item["text"])})
+    catalog.require(found == labels.keys(), f"Unindexed pages {labels.keys() - found}")
+    return sections
+
+
+def write_json(target, value):
+    target.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def assemble(out):
+    data = dataset()
+    pages = catalog.navigation()
+    shutil.copytree(SITE, out / "guide", ignore=shutil.ignore_patterns("*.pyc", "__pycache__", ".*"))
+    for path in pages:
+        page = out / route(path) / "index.html"
+        html = page.read_text(encoding="utf-8")
+        marker = '<div class="md-header__title"'
+        catalog.require(marker in html, f"Missing guide header in {path}")
+        back = "../" * len(page.parent.relative_to(out).parts)
+        link = f'<a class="md-header__button" style="font-size:.72rem" href="{back}">← Catalog</a>'
+        page.write_text(html.replace(marker, link + marker, 1), encoding="utf-8")
+
+    downloads = out / "downloads"
+    downloads.mkdir()
+    write_json(downloads / "catalog.json", data)
+    write_json(downloads / "statistics.json", statistics(data))
+    with (downloads / "catalog.csv").open("w", newline="", encoding="utf-8-sig") as stream:
+        write_csv(data["records"], stream)
+    for slug in data["groups"]:
+        shutil.copyfile(ROOT / "data" / f"{slug}.yaml", downloads / f"{slug}.yaml")
+    shutil.copyfile(ROOT / "docs/research/references.bib", downloads / "references.bib")
+    index = json.loads((SITE / "search.json").read_text(encoding="utf-8"))
+    sections = search_sections(index["items"], pages)
+    write_json(out / "sections.json", sections)
+    (out / ".nojekyll").touch()
+    print(f"Prepared {len(data['records'])} resources and {len(sections)} sections across {len(pages)} pages.")
+
+
+def main():
+    # A failed build must leave a previous usable preview intact.
+    with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
+        out = Path(tmp)
+        assemble(out)
+        if DIST.exists():
+            catalog.require((DIST / ".nojekyll").is_file(), "Refusing to overwrite unrelated dist/")
+            shutil.rmtree(DIST)
+        out.rename(DIST)
+
+
+if __name__ == "__main__":
+    main()

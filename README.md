@@ -4,7 +4,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [BibTeX](docs/research/references.bib) · [Contribute](CONTRIBUTING.md)
 
-[Version 0.14.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 0.15.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Release policy](CONTRIBUTING.md#releases)
 
 ## Three ways into the guide
 
@@ -78,3 +78,5 @@ python3 -m venv .venv
 Open [localhost:8000](http://127.0.0.1:8000/) while the server is running. On Windows, use `.venv\Scripts\python.exe` for the virtual environment’s interpreter. To check navigation and generate the static site, run `.venv/bin/python -m zensical build --strict`.
 
 [Zensical](https://zensical.org/docs/compatibility/mkdocs/migration/) reads the same `mkdocs.yml` as MkDocs Material. The guide also builds with MkDocs 1.6.1 and Material 9.8.2.
+
+For the complete public build and data downloads, follow the [site guide](SITE.md).

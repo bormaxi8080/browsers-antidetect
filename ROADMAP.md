@@ -19,7 +19,7 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | --- | --- | --- |
 | [0.13.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.13.0) | Catalog schema | Compare documented operating systems, runtimes and editions without mixing platforms. |
 | [0.14.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.14.0) | Editorial review | Review published descriptions, source boundaries and unknowns. |
-| 0.15.0 | Data releases | Download machine-readable records and search the guide. |
+| [0.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.15.0) | Data releases | Download machine-readable records and search the guide. |
 | 0.16.0 | Interactive catalog | Browse, filter, save and share records. |
 | 0.17.0 | Comparisons | Compare selected resources and export the active selection. |
 | 0.18.0 | Ecosystem | Explore family relationships, ownership, the timeline and statistics. |

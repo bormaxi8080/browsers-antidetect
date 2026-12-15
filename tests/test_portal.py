@@ -1,0 +1,37 @@
+import csv
+import io
+import json
+import unittest
+
+from scripts import portal
+
+
+class PortalTests(unittest.TestCase):
+    def test_dataset_joins_and_denominators(self):
+        data = portal.dataset()
+        stats = portal.statistics(data)
+        pages = {portal.route(path) for path in portal.catalog.navigation()}
+        self.assertEqual(stats["total"], sum(stats["groups"].values()))
+        self.assertEqual(stats["total"], sum(stats["status"].values()))
+        self.assertEqual(stats["total"], len({r["id"] for r in data["records"]}))
+        self.assertTrue(all(r["guide"] in pages for r in data["records"]))
+        self.assertEqual(data["version"], data["history"][0]["version"])
+
+    def test_csv_round_trip_and_spreadsheet_safety(self):
+        stream = io.StringIO()
+        variants = [{"platforms": ["macOS", "Windows"], "engine": None}]
+        portal.write_csv([{"name": 'A, "B"', "details": {"variants": variants}}], stream)
+        row, = csv.DictReader(io.StringIO(stream.getvalue()))
+        self.assertEqual(row["name"], 'A, "B"')
+        self.assertEqual(json.loads(row["variants"]), variants)
+        self.assertEqual(row["github"], "")
+        for formula in ("+2", " @test", "=3", "\t-1"):
+            self.assertEqual(portal.cell(formula), "'" + formula)
+
+    def test_sections_preserve_anchors_and_require_full_coverage(self):
+        items = [{"location": "#abc", "title": "A &amp; B", "text": "<p>Two</p> words."}]
+        pages = {"docs/index.md": "Home"}
+        entry, = portal.search_sections(items, pages)
+        self.assertEqual(entry, {"page": "Home", "title": "A & B", "href": "guide/#abc", "text": "Two words."})
+        with self.assertRaises(ValueError):
+            portal.search_sections([], pages)

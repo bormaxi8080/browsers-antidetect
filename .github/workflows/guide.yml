@@ -29,3 +29,5 @@ jobs:
         run: python -m scripts.maintenance
       - name: Build the guide
         run: python -m zensical build --strict --clean
+      - name: Package the guide and public datasets
+        run: python -m scripts.portal

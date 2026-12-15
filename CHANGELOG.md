@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.15.0) · 2026-12-16
+
+### Added
+
+- Build a [public data package](SITE.md) with JSON, CSV, YAML, BibTeX, coverage counts and an index of all guide sections.
+- Validate the correspondence between articles, navigation, records and search targets on every build.
+
 ## [0.14.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.14.0) · 2026-12-16
 
 ### Added
