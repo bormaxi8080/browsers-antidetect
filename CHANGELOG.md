@@ -4,6 +4,9 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+### Added
+- Mapped browser families, platform-specific engines, mobile applications and embedded runtimes in the [engine matrix](docs/browsers/engine-matrix.md). Added six editions to the directory.
+
 ## [0.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.5.0) · 2026-12-15
 
 ### Added

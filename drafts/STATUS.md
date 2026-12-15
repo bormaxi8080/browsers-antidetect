@@ -8,9 +8,9 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 
 | Status | Bookmarks |
 | --- | ---: |
-| [Published](#published) | 93 |
+| [Published](#published) | 99 |
 | [Partial](#partial) | 2 |
-| [Pending](#pending) | 45 |
+| [Pending](#pending) | 39 |
 | [Excluded](#excluded) | 13 |
 
 ## Published
@@ -48,13 +48,17 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B047 | Helium | [Helium](../docs/browsers/directory.md) |
 | B048 | HyperAgent | [HyperAgent](../docs/automation/agents-and-mcp.md) |
 | B049 | HyperBrowser | [Hyperbrowser](../docs/automation/remote-browsers.md) |
+| B050 | iCab | [iCab for Mac](../docs/browsers/directory.md) |
+| B051 | IceCat | [GNU IceCat (Fedora package)](../docs/browsers/directory.md) |
 | B052 | Chromium Dash | [Chromium Dash](../docs/browsers/releases.md) |
 | B053 | isbot | [isbot](../docs/research/dashboard-coverage.md) |
 | B054 | Kameleo | [Kameleo](../docs/antidetect/directory.md) |
 | B055 | Ladybird | [Ladybird](../docs/browsers/directory.md) |
 | B056 | LibreWolf | [LibreWolf](../docs/browsers/directory.md) |
 | B057 | Lightpanda | [Lightpanda](../docs/browsers/engines-and-products.md) |
+| B058 | Lunascape | [Lunascape](../docs/browsers/directory.md) |
 | B059 | Lynx | [Lynx](../docs/browsers/directory.md) |
+| B060 | Maxthon | [Maxthon](../docs/browsers/directory.md) |
 | B062 | Min | [Min](../docs/browsers/directory.md) |
 | B063 | Playwright MCP by ExecuteAutomation | [ExecuteAutomation Playwright MCP](../docs/automation/agents-and-mcp.md) |
 | B064 | Browserbase MCP server | [Browserbase MCP example](../docs/automation/agents-and-mcp.md) |
@@ -81,9 +85,11 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B089 | Selenium | [Selenium WebDriver](../docs/automation/frameworks.md) |
 | B090 | Selenium Wire | [Selenium Wire](../docs/automation/frameworks.md) |
 | B091 | SeaMonkey | [SeaMonkey](../docs/browsers/directory.md) |
+| B092 | SRWare Iron | [SRWare Iron for Linux](../docs/browsers/directory.md) |
 | B095 | TestMu AI | [TestMu AI](../docs/automation/remote-browsers.md) |
 | B096 | The Chromium Projects | [Chromium](../docs/browsers/directory.md) |
 | B097 | Tor Browser | [Tor Browser](../docs/browsers/directory.md) |
+| B098 | UC Browser | [UC Browser](../docs/browsers/directory.md) |
 | B100 | Ungoogled Chromium | [ungoogled-chromium](../docs/browsers/directory.md) |
 | B101 | Vivaldi | [Vivaldi](../docs/browsers/directory.md) |
 | B103 | Waterfox | [Waterfox](../docs/browsers/directory.md) |
@@ -133,18 +139,12 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B029 | CCleaner Browser | Verify the publisher’s update policy. Remove unsupported safety labels. |
 | B032 | Comodo IceDragon | Check the date of the last shipping build before treating IceDragon as current. |
 | B042 | Free Browser | Keep the repository owner in the record because the product name is generic. |
-| B050 | iCab | Specify mobile or desktop before citing support for a feature. |
-| B051 | IceCat | Check distribution provenance against GNU’s own site. |
-| B058 | Lunascape | Confirm which generation of the product a multi-engine claim describes. |
-| B060 | Maxthon | Compare local state and the optional account sync boundary. |
 | B061 | Mini-browser for agents | Compare its page representation with a full browser’s rendered output. |
 | B068 | Noi | The board points to the owner’s fork. Preserve upstream attribution to lencx/Noi. |
 | B069 | Nook Browser | Check which builds are distributed and which platforms they cover. |
 | B078 | Patchright | Review as a derivative project. Keep protocol comparisons on upstream documentation. |
 | B082 | Puppeteer Official Examples | Useful source of examples. Check each example against a pinned release. |
-| B092 | SRWare Iron | Retain the corrected product spelling and date any privacy claims. |
 | B094 | Tandem Browser | Review where the user can intervene in a running task. |
-| B098 | UC Browser | Record platform and region. Avoid extrapolating desktop behavior to mobile. |
 | B102 | Wannabrowser | Check what this diagnostic actually reports before citing it. |
 | B104 | Web-Use | Confirm the current repository and project scope before citing. |
 | P001 | AIL Project | Specialized analysis platform. Consider only if a later chapter covers downstream analysis. |

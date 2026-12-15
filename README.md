@@ -33,6 +33,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **Web intelligence** · [Scraping ecosystem](docs/extraction/ecosystem.md) · [Research extensions](docs/research/extensions.md) · [Web archiving](docs/preservation/archiving.md) · [Change monitoring](docs/preservation/monitoring.md) · [Content extraction](docs/extraction/content.md) · [Research data formats](docs/preservation/formats.md) · [Evidence and reproducibility](docs/preservation/evidence.md)
 
+**Browser ecosystems** · [Browser family tree](docs/browsers/family-tree.md) · [Browser engine matrix](docs/browsers/engine-matrix.md) · [Embedded browsers](docs/browsers/embedded.md) · [Mobile browsers](docs/browsers/mobile.md)
+
 ## A parser can be correct and still miss 97 links
 
 One dashboard widget showed ten links in its preview and 107 after expansion. A parser could read every visible link correctly and still capture only **9.3%** of the list.

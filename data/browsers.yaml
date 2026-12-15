@@ -124,7 +124,7 @@
   category: "Privacy and storage"
   website: https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections
   github: null
-  engine: null
+  engine: "WebKit (macOS), Android WebView (Android)"
   license: null
   status: listed
   reviewed: "2026-12-15"
@@ -527,3 +527,75 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B011"]
+
+- id: icab
+  name: "iCab for Mac"
+  category: "Additional edition"
+  website: https://www.icab.de/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B050"]
+
+- id: maxthon
+  name: "Maxthon"
+  category: "Additional edition"
+  website: https://www.maxthon.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B060"]
+
+- id: srware-iron
+  name: "SRWare Iron for Linux"
+  category: "Additional edition"
+  website: https://www.srware.net/forum/topic/4816
+  github: null
+  engine: "Blink (Linux)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B092"]
+
+- id: lunascape
+  name: "Lunascape"
+  category: "Additional edition"
+  website: https://www.lunascape.org/en/download
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B058"]
+
+- id: uc-browser
+  name: "UC Browser"
+  category: "Additional edition"
+  website: https://www.ucweb.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B098"]
+
+- id: gnu-icecat
+  name: "GNU IceCat (Fedora package)"
+  category: "Additional edition"
+  website: https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html
+  github: null
+  engine: "Gecko (Fedora)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B051"]

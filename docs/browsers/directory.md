@@ -73,8 +73,19 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Polypane](https://polypane.app/) | Inspect multiple viewport sizes and accessibility findings side by side. |
 | [Blisk](https://blisk.io/) | Preview mobile and desktop layouts together. Record emulation separately from a physical-device run. |
 
+## Additional distributions and editions
+
+| Browser | What to record |
+| --- | --- |
+| [iCab for Mac](https://www.icab.de/) | The publisher documents kiosk mode. Keep the Mac edition separate from iCab Mobile. |
+| [Maxthon](https://www.maxthon.com/) | Offers cross-device synchronization. Record the account setting and platform of each copy. |
+| [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | The Linux release notice identifies a Chromium baseline. Check every other platform against its own notice. |
+| [Lunascape](https://www.lunascape.org/en/download) | The publisher separates desktop and mobile downloads. Identify the edition before citing historical features. |
+| [UC Browser](https://www.ucweb.com/) | The publisher offers desktop and mobile entry points. Record the store, region and edition with a feature claim. |
+| [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Fedora describes a Firefox ESR derivative with bundled extensions. Record the distribution revision separately. |
+
 ## A practical example
 
 A report says “broken in DuckDuckGo.” Start with the operating system. DuckDuckGo’s [platform comparison](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) describes WebKit behavior on Mac and Android WebView behavior on Android. Record the app release and system version before comparing the result with another browser.
 
-[Look up a version](releases.md) · [Identify the engine](engines-and-products.md) · [Compare browser-visible signals](../fingerprinting/browser-signals.md)
+[Family tree](family-tree.md) · [Engine matrix](engine-matrix.md) · [Look up a version](releases.md) · [Identify the engine](engines-and-products.md) · [Compare browser-visible signals](../fingerprinting/browser-signals.md)
