@@ -13,6 +13,15 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [0.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.11.0) | [Web intelligence](docs/research/web-intelligence.md) | Document changes, provenance and reproducibility in a reviewable evidence bundle. |
 | [0.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.12.0) | [Maintenance](reports/README.md) | Check references and metadata on a schedule and triage the reports. |
 
-## Later
+## Public catalog
 
-Public hosting and a potential 1.0 release are separate decisions. The preparation series ends with repository documentation, downloadable examples and maintenance tools.
+| Version | Area | Reader outcome |
+| --- | --- | --- |
+| [0.13.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.13.0) | Catalog schema | Compare documented operating systems, runtimes and editions without mixing platforms. |
+| 0.14.0 | Editorial review | Review published descriptions, source boundaries and unknowns. |
+| 0.15.0 | Data releases | Download machine-readable records and search the guide. |
+| 0.16.0 | Interactive catalog | Browse, filter, save and share records. |
+| 0.17.0 | Comparisons | Compare selected resources and export the active selection. |
+| 0.18.0 | Ecosystem | Explore family relationships, ownership, the timeline and statistics. |
+| 0.19.0 | Accessibility | Verify keyboard operation, mobile layout, themes and historical links. |
+| 1.0.0 | Public release | Access the site on GitHub Pages with documented compatibility and deployment checks. |

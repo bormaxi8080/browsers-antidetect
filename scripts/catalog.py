@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sys
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -55,9 +56,57 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
+DETAIL_KEYS = {"publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary"}
+
+
+def source_url(value):
+    if not plain(value) or re.search(r"\s", value):
+        return False
+    parsed = urlsplit(value)
+    return (parsed.scheme == "https" and bool(parsed.hostname)
+            and parsed.username is None and parsed.password is None)
+
+
+def check_details(info, label):
+    require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
+    for key in ("publisher", "summary"):
+        if key in info:
+            require(plain(info[key]), f"{label} invalid {key}")
+    if "model" in info:
+        require(info["model"] in {"Open source", "Proprietary", "Mixed", "Source available"},
+                f"{label} unknown model")
+    if "releases" in info:
+        require(source_url(info["releases"]), f"{label} invalid release source")
+    for key in ("channels", "storage", "sources"):
+        if key in info:
+            values = info[key]
+            validate = source_url if key == "sources" else plain
+            require(isinstance(values, list) and values and all(validate(v) for v in values)
+                    and len(values) == len(set(values)), f"{label} invalid {key}")
+    if "variants" in info:
+        variants = info["variants"]
+        require(isinstance(variants, list) and variants, f"{label} needs platform variants")
+        seen = set()
+        for variant in variants:
+            require(isinstance(variant, dict) and variant.keys() == {"platforms", "engine", "javascript"},
+                    f"{label} invalid variant")
+            platforms = variant["platforms"]
+            require(isinstance(platforms, list) and platforms and set(platforms) <= PLATFORMS,
+                    f"{label} invalid platforms")
+            for name in ("engine", "javascript"):
+                require(variant[name] is None or plain(variant[name]), f"{label} invalid {name}")
+            for platform in platforms:
+                triple = (platform, variant["engine"], variant["javascript"])
+                require(triple not in seen, f"{label} repeated variant")
+                seen.add(triple)
+
+
 def check_record(row, label):
-    require(isinstance(row, dict) and FIELDS <= row.keys() <= FIELDS | {"aliases", "citation"},
+    require(isinstance(row, dict) and FIELDS <= row.keys() <= FIELDS | {"aliases", "citation", "details"},
             f"{label} has missing or unknown fields")
+    if "details" in row:
+        check_details(row["details"], label)
     for key in FIELDS - {"inventory"}:
         if row[key] is None and key in {"engine", "license", "github"}:
             continue
@@ -69,7 +118,8 @@ def check_record(row, label):
     aliases = row.get("aliases", [])
     require(isinstance(aliases, list) and all(plain(x) for x in aliases), f"{label} has invalid aliases")
     date = dt.date.fromisoformat(row["reviewed"])
-    require(date.isoformat() == row["reviewed"] and date <= dt.date.today(), f"{label} has invalid review date")
+    today = dt.datetime.now(ZoneInfo("Asia/Almaty")).date()
+    require(date.isoformat() == row["reviewed"] and date <= today, f"{label} has invalid review date")
 
     url = urlsplit(row["website"])
     require(url.scheme == "https" and url.hostname and not url.username and not url.password

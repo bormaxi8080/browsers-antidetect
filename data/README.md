@@ -40,3 +40,17 @@ The commands above run offline after installation. [Scheduled source checks](../
 ## Publication records
 
 The publications file adds a required `citation` block. Keep title, author list in publication order (editors for guidance), year, venue, topics, finding and limitation together. Use `website` for the paper or companion site and nullable `doi`, `code` and `dataset` fields for corroborated identifiers and artifacts. A null DOI indicates no verified value in this catalog. Confirm the bibliographic record with the publisher before export. The export keys are the stable catalog IDs.
+
+## Optional details
+
+The `details` mapping supplements the original fields. The stable `id`, original `engine` text, article and primary URL remain unchanged. Editorial dates follow Asia/Almaty.
+
+| Field | Interpretation |
+| --- | --- |
+| `summary`, `publisher` | Short editorial description and the project or organization that distributes it |
+| `model` | Distribution model for the named product. A public component repository alone cannot determine this value. |
+| `variants` | Each entry binds a list of platforms to one engine and JavaScript runtime. A null component means the version or implementation is unresolved. |
+| `channels`, `storage` | Documented release lines and profile storage modes. Check each platform and service plan before drawing a conclusion. |
+| `releases`, `sources` | Release reference and supplementary evidence URLs. Use HTTPS and retain the primary citation in the guide. |
+
+An omitted field means unrecorded or inapplicable. Filters must match operating system, renderer and script engine within the same variant. For example, the DuckDuckGo record ties Android to its WebView and macOS to WebKit. Matching a field from each of those rows would invent an unsupported combination.

@@ -9,6 +9,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B045"]
+  details:
+    publisher: "Google"
+    model: "Proprietary"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"],"engine": "Blink", "javascript": "V8"}]
+    channels: ["Stable", "Beta", "Dev", "Canary"]
+    releases: "https://chromereleases.googleblog.com/"
+    sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/"]
 
 - id: chromium
   name: Chromium
@@ -33,6 +40,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B040"]
+  details:
+    publisher: "Mozilla"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"],"engine": "Gecko", "javascript": "SpiderMonkey"}]
+    channels: ["Stable", "Beta", "Nightly", "ESR"]
+    releases: "https://www.firefox.com/en-US/releases/"
+    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/"]
 
 - id: apple-safari
   name: "Apple Safari"
@@ -45,6 +59,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B087"]
+  details:
+    publisher: "Apple"
+    model: "Proprietary"
+    variants: [{"platforms": ["macOS", "iOS", "iPadOS"],"engine": "WebKit", "javascript": "JavaScriptCore"}]
+    channels: ["Stable"]
+    releases: "https://developer.apple.com/documentation/safari-release-notes"
+    sources: ["https://webkit.org/project/"]
 
 - id: microsoft-edge
   name: "Microsoft Edge"
@@ -57,6 +78,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B037"]
+  details:
+    publisher: "Microsoft"
+    model: "Proprietary"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Blink", "javascript": "V8"}]
+    channels: ["Stable", "Beta", "Dev", "Canary"]
+    releases: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
+    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/"]
 
 - id: opera
   name: Opera
@@ -130,6 +158,11 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B036"]
+  details:
+    publisher: "DuckDuckGo"
+    variants: [{"platforms": ["macOS"],"engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"],"engine": "Android WebView", "javascript": null}]
+    releases: "https://github.com/duckduckgo/apple-browsers/releases"
+    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases"]
 
 - id: brave
   name: Brave
@@ -142,6 +175,13 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B013"]
+  details:
+    publisher: "Brave Software"
+    model: "Open source"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"],"engine": "Blink", "javascript": "V8"}]
+    channels: ["Stable", "Beta", "Nightly"]
+    releases: "https://brave.com/latest/"
+    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/"]
 
 - id: tor-browser
   name: "Tor Browser"

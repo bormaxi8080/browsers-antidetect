@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.13.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.13.0) · 2026-12-16
+
+### Added
+
+- Extended the [catalog schema](data/README.md) with optional publisher, source model, platform variants, release and storage fields.
+- Added tests that keep platform and engine evidence together and accept explicitly unknown components.
+
 ## [0.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.12.0) · 2026-12-15
 
 ### Added
