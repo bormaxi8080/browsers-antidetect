@@ -5,7 +5,7 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | Version | Area | Reader outcome |
 | --- | --- | --- |
 | [0.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.5.0) | [Resource catalog](docs/research/catalog.md) | Trace a resource back to its source and bookmark record. |
-| 0.6.0 | Browser ecosystem | Trace product families, engines, ownership changes, releases and software distribution. |
+| [0.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.6.0) | [Browser ecosystem](docs/browsers/family-tree.md) | Trace product families, engines, ownership changes, releases and software distribution. |
 | 0.7.0 | Managed profiles | Compare evidence from ten product profiles and identify who controls each copy of data. |
 | 0.8.0 | Fingerprinting | Interpret web and network observations, compare studies and quantify uncertainty. |
 | 0.9.0 | Automation and extraction | Choose a controller, parser or runtime and test a small extraction offline. |

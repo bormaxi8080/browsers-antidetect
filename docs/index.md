@@ -35,6 +35,8 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 **Browser ecosystems** · [Browser family tree](browsers/family-tree.md) · [Browser engine matrix](browsers/engine-matrix.md) · [Embedded browsers](browsers/embedded.md) · [Mobile browsers](browsers/mobile.md)
 
+**History and trust** · [Release timeline](browsers/timeline.md) · [Browser graveyard](browsers/graveyard.md) · [Ownership map](browsers/ownership.md) · [Security advisories](browsers/security-advisories.md) · [Browser supply chain](browsers/supply-chain.md)
+
 ## Tool and project index
 
 The index groups projects by the question they can help answer. Entries link to upstream sources. The starting collection came from the [OSINTech Dashboard](https://start.me/p/nRz81L/osintech-dashboard). This selection prioritizes projects used in the guide and records important naming or scope differences. Sources were reviewed on 15 December 2026.

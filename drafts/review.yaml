@@ -1,7 +1,4 @@
 partial:
-  B014:
-    record: cromite
-    reason: "The browser directory mentions Bromite only as the parent of a fork. Its own maintenance history needs a separate review."
   B030:
     record: cloakbrowser-manager
     reason: "The guide distinguishes CloakBrowser from Manager. The manager entry covers storage and deployment. Browser build provenance remains open."

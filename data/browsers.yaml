@@ -599,3 +599,15 @@
   reviewed: "2026-12-15"
   article: docs/browsers/directory.md
   inventory: ["B051"]
+
+- id: bromite
+  name: "Bromite"
+  category: "Historical distribution"
+  website: https://github.com/bromite/bromite/releases
+  github: https://github.com/bromite/bromite
+  engine: null
+  license: GPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/graveyard.md
+  inventory: ["B014"]

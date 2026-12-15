@@ -4,8 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.6.0) · 2026-12-15
+
 ### Added
 - Mapped browser families, platform-specific engines, mobile applications and embedded runtimes in the [engine matrix](docs/browsers/engine-matrix.md). Added six editions to the directory.
+- Added a [timeline](docs/browsers/timeline.md), [ownership map](docs/browsers/ownership.md), [historical register](docs/browsers/graveyard.md), [security advisories](docs/browsers/security-advisories.md) and [supply chain review](docs/browsers/supply-chain.md).
+- Introduced the [release roadmap](ROADMAP.md) and [open research queue](TODO.md).
 
 ## [0.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.5.0) · 2026-12-15
 

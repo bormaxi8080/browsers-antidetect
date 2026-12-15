@@ -8,6 +8,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Review partial matches by component. Record which question remains open when a source describes only a related product.
 - [ ] For historical entries, capture a second source when the original publisher page disappears. Label archived copies with the snapshot date.
 
+## Browser ecosystem
+
+- [ ] Recheck the [Arc announcement](docs/browsers/graveyard.md) after 22 December 2026. Preserve the original announced date alongside any confirmed outcome.
+- [ ] Extend the matrix with platform-specific evidence for remaining distributions. Collect a dated build record before assigning an engine to a mobile edition.
+- [ ] Look for an explicit upstream maintenance statement for Bromite. Leave the reason for the gap unknown until documented.
+
 ## Deferred public documentation
 
 - [ ] Decide on public hosting, URL and deployment permissions separately. Keep deployment disabled until that decision.

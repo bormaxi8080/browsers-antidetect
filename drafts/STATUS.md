@@ -8,8 +8,8 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 
 | Status | Bookmarks |
 | --- | ---: |
-| [Published](#published) | 99 |
-| [Partial](#partial) | 2 |
+| [Published](#published) | 100 |
+| [Partial](#partial) | 1 |
 | [Pending](#pending) | 39 |
 | [Excluded](#excluded) | 13 |
 
@@ -25,6 +25,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B010 | Basilisk | [Basilisk](../docs/browsers/directory.md) |
 | B011 | Blisk | [Blisk](../docs/browsers/directory.md) |
 | B013 | Brave | [Brave](../docs/browsers/directory.md) |
+| B014 | Bromite | [Bromite](../docs/browsers/graveyard.md) |
 | B018 | Browsersl.ist | [Browsersl.ist](../docs/index.md) |
 | B019 | Browserless | [Browserless](../docs/automation/remote-browsers.md) |
 | B020 | Browser.lol | [Browser.lol](../docs/automation/remote-browsers.md) |
@@ -121,7 +122,6 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 
 | ID | Bookmark | Guide or decision |
 | --- | --- | --- |
-| B014 | Bromite | [Cromite](../docs/browsers/directory.md) · The browser directory mentions Bromite only as the parent of a fork. Its own maintenance history needs a separate review. |
 | B030 | Cloak Browser | [CloakBrowser Manager](../docs/antidetect/directory.md) · The guide distinguishes CloakBrowser from Manager. The manager entry covers storage and deployment. Browser build provenance remains open. |
 
 ## Pending

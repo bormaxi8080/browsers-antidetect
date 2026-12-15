@@ -72,4 +72,10 @@ nav:
       - Independent engines: browsers/independent.md
       - Embedded browsers: browsers/embedded.md
       - Mobile browsers: browsers/mobile.md
+  - History and trust:
+      - Release timeline: browsers/timeline.md
+      - Browser graveyard: browsers/graveyard.md
+      - Ownership map: browsers/ownership.md
+      - Security advisories: browsers/security-advisories.md
+      - Browser supply chain: browsers/supply-chain.md
   - Research library: research/reading-list.md
