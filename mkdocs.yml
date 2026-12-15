@@ -52,4 +52,6 @@ nav:
       - Profile storage: browsers/profile-storage.md
       - Managed browser architecture: antidetect/architecture.md
       - Browser privacy comparison: fingerprinting/privacy-comparison.md
+      - Research tools: fingerprinting/research-tools.md
+      - Updates and maintenance: browsers/update-maintenance.md
   - Research library: research/reading-list.md

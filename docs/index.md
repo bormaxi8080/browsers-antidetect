@@ -27,7 +27,7 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 **Browser automation** · [Remote and cloud browsers](automation/remote-browsers.md) · [Automation frameworks](automation/frameworks.md) · [Protocol map](automation/protocols.md) · [AI browsers, agents and MCP](automation/agents-and-mcp.md)
 
-**Privacy reviews** · [Profile storage](browsers/profile-storage.md) · [Managed browser architecture](antidetect/architecture.md) · [Browser privacy comparison](fingerprinting/privacy-comparison.md)
+**Privacy reviews** · [Profile storage](browsers/profile-storage.md) · [Managed browser architecture](antidetect/architecture.md) · [Browser privacy comparison](fingerprinting/privacy-comparison.md) · [Research tools](fingerprinting/research-tools.md) · [Updates and maintenance](browsers/update-maintenance.md)
 
 ## Tool and project index
 

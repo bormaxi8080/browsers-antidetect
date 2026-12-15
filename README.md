@@ -4,7 +4,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
 
-[Version 0.2.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 0.3.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
 
 ## Three ways into the guide
 
@@ -29,7 +29,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **Browser automation** · [Remote and cloud browsers](docs/automation/remote-browsers.md) · [Automation frameworks](docs/automation/frameworks.md) · [Protocol map](docs/automation/protocols.md) · [AI browsers, agents and MCP](docs/automation/agents-and-mcp.md)
 
-**Privacy reviews** · [Profile storage](docs/browsers/profile-storage.md) · [Managed browser architecture](docs/antidetect/architecture.md) · [Browser privacy comparison](docs/fingerprinting/privacy-comparison.md)
+**Privacy reviews** · [Profile storage](docs/browsers/profile-storage.md) · [Managed browser architecture](docs/antidetect/architecture.md) · [Browser privacy comparison](docs/fingerprinting/privacy-comparison.md) · [Research tools](docs/fingerprinting/research-tools.md) · [Updates and maintenance](docs/browsers/update-maintenance.md)
 
 ## A parser can be correct and still miss 97 links
 

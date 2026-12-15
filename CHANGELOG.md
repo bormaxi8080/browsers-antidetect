@@ -4,9 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.3.0) · 2026-12-15
+
 ### Added
 
 - Explained profile storage, partitioning, managed-browser architecture and six browser privacy models.
+- Added a research tool selector and a method for assessing browser updates and downstream patch evidence.
 
 ## [0.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.2.0) · 2026-12-15
 
