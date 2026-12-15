@@ -1,0 +1,26 @@
+{
+  "kind": "expected results",
+  "input": "bookmarks.html",
+  "sha256": "80ff7aeaf444481d8085a2602ab2731907bbdaeaecb5dc0b9c9b93b4e0b26de3",
+  "unit": "link occurrence within a named list",
+  "states": [
+    {
+      "action": "Open a fresh copy",
+      "browser_references": 10,
+      "reading_list": 3,
+      "occurrences": 13,
+      "distinct_destinations": 12,
+      "last_browser_path": "/item/010"
+    },
+    {
+      "action": "Select Show 97 more",
+      "browser_references": 107,
+      "reading_list": 3,
+      "occurrences": 110,
+      "distinct_destinations": 109,
+      "last_browser_path": "/item/107"
+    }
+  ],
+  "shared_path": "/item/007",
+  "scope": "Local example only. No external destinations visited."
+}

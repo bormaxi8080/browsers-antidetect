@@ -57,4 +57,9 @@ nav:
   - Web intelligence:
       - Scraping ecosystem: extraction/ecosystem.md
       - Research extensions: research/extensions.md
+      - Web archiving: preservation/archiving.md
+      - Change monitoring: preservation/monitoring.md
+      - Content extraction: extraction/content.md
+      - Research data formats: preservation/formats.md
+      - Evidence and reproducibility: preservation/evidence.md
   - Research library: research/reading-list.md

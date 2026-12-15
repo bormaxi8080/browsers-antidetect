@@ -4,7 +4,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
 
-[Version 0.3.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 0.4.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
 
 ## Three ways into the guide
 
@@ -31,7 +31,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **Privacy reviews** · [Profile storage](docs/browsers/profile-storage.md) · [Managed browser architecture](docs/antidetect/architecture.md) · [Browser privacy comparison](docs/fingerprinting/privacy-comparison.md) · [Research tools](docs/fingerprinting/research-tools.md) · [Updates and maintenance](docs/browsers/update-maintenance.md)
 
-**Web intelligence** · [Scraping ecosystem](docs/extraction/ecosystem.md) · [Research extensions](docs/research/extensions.md)
+**Web intelligence** · [Scraping ecosystem](docs/extraction/ecosystem.md) · [Research extensions](docs/research/extensions.md) · [Web archiving](docs/preservation/archiving.md) · [Change monitoring](docs/preservation/monitoring.md) · [Content extraction](docs/extraction/content.md) · [Research data formats](docs/preservation/formats.md) · [Evidence and reproducibility](docs/preservation/evidence.md)
 
 ## A parser can be correct and still miss 97 links
 

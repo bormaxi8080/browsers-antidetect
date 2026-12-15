@@ -48,6 +48,8 @@ This synthetic example contains only enough data to explain the expected check. 
 
 If a screenshot shows “107 of 107” and the export contains only ten rows for that list, keep both findings. The first records a label displayed by the interface. The second describes the saved data. Reconcile them before reporting complete coverage.
 
+Compare both page states with the [downloadable reference record](../examples/expected.json). The [reproducibility exercise](evidence.md) shows how to report a mismatch.
+
 ## Reviewing a real archive
 
 - Compare capture and replay inside the same viewport. Record which actions were replayed. Verify text, destination paths and record counts separately.

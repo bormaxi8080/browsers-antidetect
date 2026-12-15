@@ -4,10 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.4.0) · 2026-12-15
+
 ### Added
 
 - Mapped the extraction workflow from permitted sources and browser rendering to structured records and field checks.
 - Added an extension review checklist covering identity, permissions, capture scope and export quality.
+- Added five guides to web archiving, change monitoring, content extraction, formats and reproducibility with a downloadable reference record for the bookmark exercise.
 
 ## [0.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.3.0) · 2026-12-15
 
