@@ -35,6 +35,10 @@ Articles distinguish standards, maintainer documentation, vendor statements, pub
 
 The guide focuses on privacy, authorized browser testing and responsible collection. Examples use invented records and avoid live accounts, tracking identifiers and access-control bypasses.
 
+## Research drafts
+
+The [draft archive](drafts/README.md) preserves the [original project concept](drafts/2026-12-15/browser-field-guide.md) and the [OSINTech source inventory](drafts/2026-12-15/osintech-source-inventory.md) with editorial notes on 153 bookmarks. Both are dated working documents from 15 December 2026.
+
 ## Read locally
 
 All chapters are ordinary Markdown. For a searchable local site, use Python 3.12 and run these commands at the repository root.
