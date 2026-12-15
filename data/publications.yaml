@@ -9,6 +9,17 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "Mitigating Browser Fingerprinting in Web Specifications"
+    authors: ["Nick Doty", "Tom Ritter"]
+    year: 2025
+    venue: "W3C Group Note"
+    doi: null
+    topics: ["standards", "privacy"]
+    finding: "Describes how web features can increase recognition risk and suggests questions for specification authors."
+    limitation: "Standards guidance supplies design criteria. Implementations need separate evaluation."
+    code: null
+    dataset: null
 
 - id: fp-stalker-2018
   name: "FP-STALKER · 2018"
@@ -21,6 +32,17 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "FP-STALKER: Tracking Browser Fingerprint Evolutions"
+    authors: ["Antoine Vastel", "Pierre Laperdrix", "Walter Rudametkin", "Romain Rouvoy"]
+    year: 2018
+    venue: "IEEE Symposium on Security and Privacy"
+    doi: "10.1109/SP.2018.00008"
+    topics: ["stability", "longitudinal studies"]
+    finding: "Repeated observations of the same instances show why a single snapshot cannot describe changes across visits."
+    limitation: "The follow-up period and the returning population constrain the result."
+    code: null
+    dataset: null
 
 - id: fp-scanner-usenix-security-2018
   name: "FP-Scanner · USENIX Security 2018"
@@ -33,6 +55,17 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "Fp-Scanner: The Privacy Implications of Browser Fingerprint Inconsistencies"
+    authors: ["Antoine Vastel", "Pierre Laperdrix", "Walter Rudametkin", "Romain Rouvoy"]
+    year: 2018
+    venue: "27th USENIX Security Symposium"
+    doi: null
+    topics: ["privacy", "measurement validity"]
+    finding: "Changes intended to improve privacy can produce discrepancies between related observations."
+    limitation: "The result concerns the evaluated configurations and historical versions."
+    code: null
+    dataset: null
 
 - id: taming-the-shape-shifter-2020
   name: "Taming the Shape Shifter · 2020"
@@ -45,6 +78,17 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "Short Paper - Taming the Shape Shifter: Detecting Anti-fingerprinting Browsers"
+    authors: ["Babak Amin Azad", "Oleksii Starov", "Pierre Laperdrix"]
+    year: 2020
+    venue: "DIMVA"
+    doi: "10.1007/978-3-030-52683-2_8"
+    topics: ["historical comparisons", "privacy"]
+    finding: "A comparison of four historical products illustrates why claims need version-specific evidence."
+    limitation: "The selection and date preclude a ranking of current software."
+    code: null
+    dataset: null
 
 - id: assessing-web-fingerprinting-risk-www-2024
   name: "Assessing Web Fingerprinting Risk · WWW 2024"
@@ -57,6 +101,17 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "Assessing Web Fingerprinting Risk"
+    authors: ["Enrico Bacis", "Igor Bilogrevic", "Robert Busa-Fekete", "Asanka Herath", "Antonio Sartori", "Umar Syed"]
+    year: 2024
+    venue: "ACM Web Conference"
+    doi: "10.1145/3589335.3648322"
+    topics: ["entropy", "telemetry"]
+    finding: "The study uses observed web feature use and accounts for dependence among measurements when estimating information."
+    limitation: "The estimates depend on the population and collection design. Individual API estimates cannot simply be added."
+    code: null
+    dataset: null
 
 - id: mozilla-fingerprinting-in-the-wild-2026
   name: "Mozilla · Fingerprinting in the Wild · 2026"
@@ -69,6 +124,17 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild"
+    authors: ["Tom Ritter", "Fatih Kilic", "Frederik Braun", "Elisa Luo", "Geoffrey M. Voelker", "Stefan Savage", "Christoph Kerschbaumer"]
+    year: 2026
+    venue: "ACM SIGSAC Conference on Computer and Communications Security"
+    doi: "10.1145/3830454.3846585"
+    topics: ["Firefox", "telemetry", "mitigations"]
+    finding: "The study reports a lower singleton share under the evaluated Firefox protections. Its companion site supplies aggregate data and analysis materials."
+    limitation: "The sample and attacker model constrain the estimate. It cannot stand in for an individual visitor’s risk."
+    code: "https://github.com/tomrittervg/fingerprinting_paper_artifacts"
+    dataset: "https://fingerprinting.study/download.html"
 
 - id: state-of-the-krawlers-usenix-security-2024
   name: "State of the Krawlers, USENIX Security 2024"
@@ -81,6 +147,17 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "SoK: State of the Krawlers – Evaluating the Effectiveness of Crawling Algorithms for Web Security Measurements"
+    authors: ["Aleksei Stafeev", "Giancarlo Pellegrino"]
+    year: 2024
+    venue: "33rd USENIX Security Symposium"
+    doi: null
+    topics: ["coverage", "crawling"]
+    finding: "Different coverage metrics capture different aspects of a crawl, including links and code."
+    limitation: "A high count under one metric cannot establish coverage under another."
+    code: null
+    dataset: null
 
 - id: beyond-the-crawl-www-2025
   name: "Beyond the Crawl, WWW 2025"
@@ -93,3 +170,14 @@
   reviewed: "2026-12-15"
   article: docs/research/reading-list.md
   inventory: []
+  citation:
+    title: "Beyond the Crawl: Unmasking Browser Fingerprinting in Real User Interactions"
+    authors: ["Meenatchi Sundaram Muthu Selva Annamalai", "Emiliano De Cristofaro", "Igor Bilogrevic"]
+    year: 2025
+    venue: "ACM Web Conference"
+    doi: "10.1145/3696410.3714871"
+    topics: ["sampling", "interaction"]
+    finding: "User sessions exposed activity absent from the compared crawls. Interaction and page selection changed the observed sample."
+    limitation: "The gap depends on the population, sites, dates and crawl design."
+    code: null
+    dataset: null

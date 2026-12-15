@@ -1,4 +1,4 @@
-"""Validate the guide and build its two Markdown indexes without network access."""
+"""Validate the guide and build its reference files without network access."""
 
 import argparse
 import datetime as dt
@@ -56,7 +56,7 @@ def plain(value):
 
 
 def check_record(row, label):
-    require(isinstance(row, dict) and FIELDS <= row.keys() <= FIELDS | {"aliases"},
+    require(isinstance(row, dict) and FIELDS <= row.keys() <= FIELDS | {"aliases", "citation"},
             f"{label} has missing or unknown fields")
     for key in FIELDS - {"inventory"}:
         if row[key] is None and key in {"engine", "license", "github"}:
@@ -96,6 +96,7 @@ def load_catalog():
         require(isinstance(rows, list) and rows, f"Expected entries for {title}")
         for i, row in enumerate(rows, 1):
             check_record(row, f"{key}.yaml entry {i}")
+            require(("citation" in row) == (key == "publications"), f"Check citation fields for {row['id']}")
             require(row["id"] not in records, f"Duplicate identifier {row['id']}")
             records[row["id"]] = row
             source = row["website"].rstrip("/")
@@ -165,7 +166,7 @@ def navigation():
 
     collect(read_yaml("mkdocs.yml")["nav"])
     pages = {path.relative_to(ROOT).as_posix() for path in (ROOT / "docs").rglob("*.md")}
-    pages.add(CATALOG.as_posix())
+    pages.update([CATALOG.as_posix(), "docs/research/bibliography.md"])
     require(labels.keys() == pages, f"Navigation mismatch {labels.keys() ^ pages}")
     return labels
 
@@ -216,6 +217,53 @@ def status_page(entries, assigned):
     return "\n".join(lines) + "\n"
 
 
+def bibliography(papers):
+    """Keep citation data with the catalog entry that owns its source URL."""
+    bib, keys = [], set()
+    guide = ["# Annotated bibliography", "", NOTICE, "",
+             "The linked [BibTeX file](references.bib) uses catalog IDs as citation keys. "
+             "An omitted DOI means no identifier was recorded. For the W3C note the people listed are editors.",
+             "", "[Reading guide](reading-list.md) · [Research method](methodology.md) · [Data sources](collections.md)"]
+    for paper in sorted(papers, key=lambda row: (row["citation"]["year"], row["id"])):
+        c, key = paper["citation"], paper["id"]
+        require(isinstance(c, dict) and c.keys() == set(
+            "title authors year venue doi topics finding limitation code dataset".split()), f"Invalid citation {key}")
+        for name in ("title", "venue", "finding", "limitation"):
+            require(plain(c[name]), f"Invalid {name} for {key}")
+        for name in ("authors", "topics"):
+            require(isinstance(c[name], list) and c[name] and all(plain(x) for x in c[name]),
+                    f"Invalid {name} for {key}")
+        require(type(c["year"]) is int and 1900 <= c["year"] <= dt.date.today().year, f"Invalid year for {key}")
+        for name in ("code", "dataset"):
+            url = c[name]
+            require(url is None or (plain(url) and url.startswith("https://") and urlsplit(url).hostname),
+                    f"Invalid {name} URL for {key}")
+        doi = c["doi"]
+        if doi is not None:
+            require(plain(doi) and re.fullmatch(r"10\.\d{4,9}/[-._A-Za-z0-9/]+", doi)
+                    and doi.lower() not in keys, f"Invalid or duplicate DOI for {key}")
+            keys.add(doi.lower())
+        note = paper["category"] == "Guidance"
+        kind = "misc" if note else "inproceedings"
+        fields = {"title": "{" + c["title"] + "}", "editor" if note else "author": " and ".join(c["authors"]),
+                  "year": c["year"], "howpublished" if note else "booktitle": c["venue"], "url": paper["website"]}
+        if doi:
+            fields["doi"] = doi
+        body = ",\n".join(f"  {name} = {{{value}}}" for name, value in fields.items())
+        bib.append("@" + kind + "{" + key + ",\n" + body + "\n}")
+        links = [f"[Source]({paper['website']})"]
+        if doi:
+            links.append(f"[DOI](https://doi.org/{doi})")
+        for name in ("code", "dataset"):
+            if c[name]:
+                links.append(f"[{name.capitalize()}]({c[name]})")
+        guide += ["", f"## {c['year']} · {c['title']}", "", ", ".join(c["authors"]) + ". " + c["venue"] + ".",
+                  "", " · ".join(links) + " · " + ", ".join(c["topics"]), "",
+                  c["finding"], "", "**Scope.** " + c["limitation"]]
+    return {Path("docs/research/references.bib"): "\n\n".join(bib) + "\n",
+            Path("docs/research/bibliography.md"): "\n".join(guide) + "\n"}
+
+
 def check_links():
     # Zensical checks the site. These files are read directly on GitHub.
     for folder in (ROOT, ROOT / "data", ROOT / "drafts"):
@@ -243,13 +291,14 @@ def check_project():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="regenerate the two Markdown indexes")
+    parser.add_argument("--write", action="store_true", help="regenerate reference files")
     args = parser.parse_args()
     check_project()
     groups, records = load_catalog()
     entries = load_inventory()
     assigned = align(entries, records, read_yaml("drafts/review.yaml"))
     outputs = {CATALOG: catalog_page(groups, len(records), navigation()), STATUS: status_page(entries, assigned)}
+    outputs.update(bibliography(groups["Publications"]))
     for path, content in outputs.items():
         if args.write:
             (ROOT / path).write_text(content, encoding="utf-8", newline="\n")
@@ -257,7 +306,7 @@ def main():
             require((ROOT / path).is_file() and (ROOT / path).read_text(encoding="utf-8") == content,
                     f"{path} is stale. Run scripts/catalog.py --write")
     check_links()
-    print(f"Checked {len(records)} resources, {len(entries)} bookmarks and {len(outputs)} indexes.")
+    print(f"Checked {len(records)} resources, {len(entries)} bookmarks and {len(outputs)} generated files.")
 
 
 if __name__ == "__main__":

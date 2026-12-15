@@ -2,9 +2,9 @@
 
 A field guide to browser fingerprinting, antidetect claims, automation and reliable web extraction. For privacy researchers, QA engineers and investigators who need to explain what they observed and what they might have missed.
 
-**[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
+**[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [BibTeX](docs/research/references.bib) · [Contribute](CONTRIBUTING.md)
 
-[Version 0.9.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 0.10.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Release policy](CONTRIBUTING.md#releases)
 
 ## Three ways into the guide
 
@@ -42,6 +42,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 **Fingerprinting reference** · [Web observations](docs/fingerprinting/web-observations.md) · [Headers and locale](docs/fingerprinting/headers-locale.md) · [Rendering and audio](docs/fingerprinting/rendering.md) · [Hardware and permissions](docs/fingerprinting/permissions.md) · [Network observation points](docs/fingerprinting/network.md) · [Measuring distinctiveness](docs/fingerprinting/measurement.md) · [Browser glossary](docs/research/glossary.md)
 
 **Automation and data quality** · [Selecting a runtime](docs/automation/runtime-comparison.md) · [Agent review](docs/automation/agent-review.md) · [HTML parsers](docs/extraction/parsers.md) · [Data quality](docs/extraction/data-quality.md) · [Source selection](docs/extraction/source-types.md)
+
+**Research methods** · [Research methodology](docs/research/methodology.md) · [Research sources](docs/research/collections.md)
 
 ## A parser can be correct and still miss 97 links
 

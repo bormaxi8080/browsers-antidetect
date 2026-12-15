@@ -2,6 +2,8 @@
 
 Use this annotated reading list to decide which claims a source can support. The links were reviewed on 15 December 2026. Study populations, measurements and release dates matter more than a single headline result.
 
+[Full citations](bibliography.md) · [BibTeX](references.bib) · [Review method](methodology.md) · [Primary source collections](collections.md)
+
 ## How identifiable is a browser?
 
 | Source | What it contributes | Limit to remember |

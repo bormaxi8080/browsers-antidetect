@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.10.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.10.0) · 2026-12-15
+
+### Added
+- Published an [annotated bibliography](docs/research/bibliography.md) and [BibTeX export](docs/research/references.bib) generated from eight publication records.
+- Added a [review protocol](docs/research/methodology.md), collections of primary sources and regression tests for citations. Excluded Python caches from local builds.
+
 ## [0.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.9.0) · 2026-12-15
 
 ### Added

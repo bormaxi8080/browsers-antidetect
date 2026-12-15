@@ -33,6 +33,10 @@ After installing [the documentation dependencies](../README.md#read-locally), ru
 .venv/bin/python -m zensical build --strict --clean
 ```
 
-The first command writes only the [reader catalog](../docs/research/catalog.md) and [draft tracker](../drafts/STATUS.md). Review and commit them with their source changes. The second command reads the files without modifying them. It checks field types, dates, unique IDs and source URLs, article citations, navigation, bookmark assignments, generated content, the example digest and version references.
+The first command regenerates the [reader catalog](../docs/research/catalog.md), [draft tracker](../drafts/STATUS.md), [bibliography](../docs/research/bibliography.md) and [BibTeX](../docs/research/references.bib). Review and commit them with their source changes. The second command reads the files without modifying them. It checks field types, dates, unique IDs and source URLs, article citations, navigation, bookmark assignments, generated content, the example digest and version references.
 
 All checks run offline after installation. Open the sources during review to check availability, ownership, renames and whether the content still supports a claim. For a renamed project, keep its identifier, add the old name to `aliases` and update the article, URLs and review date together.
+
+## Publication records
+
+The publications file adds a required `citation` block. Keep title, author list in publication order (editors for guidance), year, venue, topics, finding and limitation together. Use `website` for the paper or companion site and nullable `doi`, `code` and `dataset` fields for corroborated identifiers and artifacts. A null DOI indicates no verified value in this catalog. Confirm the bibliographic record with the publisher before export. The export keys are the stable catalog IDs.

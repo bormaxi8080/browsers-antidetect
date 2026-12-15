@@ -29,6 +29,11 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Compare the same malformed HTML fragment with named parser backends and document recovery differences. Keep the current single-article exercise deterministic.
 - [ ] Resolve the current owner and publication status of Web-Use (B104) before linking its repository. Confirm where hosted processors retain source documents before publishing retention comparisons.
 
+## Research library
+
+- [ ] Verify missing identifiers and companion datasets against proceedings. Track preprints and extended versions under a single citation key.
+- [ ] Expand historical coverage beyond the initial eight records. Record each study’s sampling frame and conflicts of interest where disclosed.
+
 ## Deferred public documentation
 
 - [ ] Decide on public hosting, URL and deployment permissions separately. Keep deployment disabled until that decision.

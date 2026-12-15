@@ -43,6 +43,8 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 **Automation and data quality** · [Selecting a runtime](automation/runtime-comparison.md) · [Agent review](automation/agent-review.md) · [HTML parsers](extraction/parsers.md) · [Data quality](extraction/data-quality.md) · [Source selection](extraction/source-types.md)
 
+**Research methods** · [Research methodology](research/methodology.md) · [Research sources](research/collections.md)
+
 ## Tool and project index
 
 The index groups projects by the question they can help answer. Entries link to upstream sources. The starting collection came from the [OSINTech Dashboard](https://start.me/p/nRz81L/osintech-dashboard). This selection prioritizes projects used in the guide and records important naming or scope differences. Sources were reviewed on 15 December 2026.

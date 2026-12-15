@@ -14,6 +14,9 @@ theme:
     - navigation.sections
     - navigation.footer
     - content.code.copy
+exclude_docs: |
+  **/__pycache__/
+  **/*.pyc
 plugins:
   - search
 markdown_extensions:
@@ -108,4 +111,8 @@ nav:
       - HTML parsers: extraction/parsers.md
       - Data quality: extraction/data-quality.md
       - Source selection: extraction/source-types.md
+  - Annotated bibliography: research/bibliography.md
+  - Research methods:
+      - Research methodology: research/methodology.md
+      - Research sources: research/collections.md
   - Research library: research/reading-list.md
