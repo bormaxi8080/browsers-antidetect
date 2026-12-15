@@ -19,6 +19,20 @@ class ReviewTests(TestCase):
             reports = review.generate("offline")
         self.assertEqual(set(reports), {"missing-metadata", "research-coverage", "archived-projects", "outdated-sources"})
 
+    def test_monthly_reuses_metadata_without_public_link_requests(self):
+        with patch.object(review, "repository_reports", return_value={"test": "ok"}), \
+                patch.object(review, "link_report", side_effect=AssertionError), \
+                patch.object(review, "release_report", side_effect=AssertionError):
+            reports = review.generate("monthly")
+        self.assertIn("test", reports)
+        self.assertNotIn("broken-links", reports)
+
+    def test_website_review_inputs(self):
+        sources = review.citations()
+        self.assertIn("https://www.w3.org/TR/prov-dm/", sources)
+        self.assertTrue(all("#" not in url for url in sources))
+        self.assertFalse(any(page.startswith("drafts/2026-12-15/") for paths in sources.values() for page in paths))
+
     def test_age_threshold(self):
         rows = {"item": record()}
         for day, expected in [(29, False), (30, True)]:
@@ -59,6 +73,15 @@ class ReviewTests(TestCase):
         self.assertEqual(result.count("Possible removal"), 2)
         self.assertEqual(result.count("Inconclusive"), 2)
         self.assertEqual(result.count("Review redirect"), 1)
+
+    def test_throttle_stops_requests_to_one_host(self):
+        urls = ["https://www.rfc-editor.org/a", "https://www.rfc-editor.org/b", "https://www.rfc-editor.org/c"]
+        with patch.object(review, "check_link", side_effect=[200, 429]) as request, \
+                patch.object(review.time, "sleep") as wait:
+            result = review.by_host(urls)
+        self.assertEqual(request.call_count, 2)
+        wait.assert_called_once_with(2.5)
+        self.assertEqual(result[urls[-1]], "Host rate limited")
 
     def test_url_scope(self):
         for url in ("http://example.com", "https://user@example.com/x", "https://example.com/?secret=value",

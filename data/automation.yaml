@@ -109,7 +109,7 @@
 - id: model-context-protocol
   name: "Model Context Protocol"
   category: Protocol
-  website: https://modelcontextprotocol.io/docs/learn/architecture
+  website: https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture
   github: null
   engine: null
   license: null

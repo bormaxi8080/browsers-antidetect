@@ -1,0 +1,64 @@
+# Source maintenance
+
+Use the [workflow history](https://github.com/bormaxi8080/browsers-antidetect/actions/workflows/maintenance.yml) for current results. Each run uploads a Markdown bundle named **source-review** followed by the run ID and attempt. The bundle has a 30-day retention setting. The job has read-only repository access. It cannot update editorial dates or deploy a site.
+
+## Release baseline
+
+The following files preserve the offline state of the catalog for version 0.12.0. The dated snapshot stays in Git when the live workflow artifact expires.
+
+| Report | What to look for |
+| --- | --- |
+| [Research coverage](0.12.0/research-coverage.md) | Counts of catalog resources and direct links to original bookmark occurrences |
+| [Missing metadata](0.12.0/missing-metadata.md) | Repository license questions and browser editions needing platform-specific evidence |
+| [Archived projects](0.12.0/archived-projects.md) | Projects already recorded as archived during editorial review |
+| [Outdated sources](0.12.0/outdated-sources.md) | Entries that have reached the 180-day review interval |
+
+### First network review
+
+The [initial run](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/49614104241) checked [commit b5f0491](https://github.com/bormaxi8080/browsers-antidetect/commit/b5f0491b0d8e95aea5357bea50ad7bd80c982b82) during preparation of 0.12.0. Its six online reports retain the previous published version printed by the runner. The results describe that commit, before follow-up edits.
+
+- [External links](0.12.0/broken-links.md) covered 430 distinct URLs. Of the 45 flagged entries, 29 redirected, nine returned 403 and one returned 429. The checker then skipped six more links on the rate-limited host. None returned 404 or 410. DOI redirects are expected for persistent identifiers.
+- [Repository checks](0.12.0/repository-status.md) obtained 78 metadata records. The [name](0.12.0/renamed-projects.md), [archive](0.12.0/archive-changes.md) and [license](0.12.0/license-changes.md) comparisons found no changes.
+- [Release feeds](0.12.0/browser-releases.md) record three channel values at that point in time. Use live sources for a new report.
+
+**Follow-up.** Twenty source addresses were updated after reviewing the destinations, including the Firefox source manuals, Chrome for Testing, Orion and the Web Platform Tests dashboard. Keep the five DOI links and two Firefox mobile release pointers stable. The latter intentionally resolve to current versions. The Chromium blog and Edge product page remain under review. Requests to the RFC Editor now have a longer pause between checks. The reports above preserve the original responses.
+
+## Schedule and scope
+
+| Trigger | Checks |
+| --- | --- |
+| Pull request or push to main | Catalog schema, duplicate identifiers and sources, README and navigation, generated files, tests, offline reports and a strict local build |
+| Monday at 04:17 UTC | Offline reports, GitHub metadata, release feeds and cited external URLs |
+| First day of the month at 05:37 UTC | Offline reports and GitHub metadata, including license and archive changes |
+| Manual dispatch or change to the maintenance workflow on main | Full weekly review |
+
+See the [guide checks](../.github/workflows/guide.yml) and [source maintenance](../.github/workflows/maintenance.yml) definitions. Scheduling uses [GitHub Actions](https://docs.github.com/en/actions/reference/workflows/events-that-trigger-workflows#schedule). Actual start times may vary.
+
+## Interpret a run
+
+| Report | Decision |
+| --- | --- |
+| `broken-links.md` | Review possible removals, redirects and inconclusive responses separately. Confirm a suspected removal in a browser. |
+| `repository-status.md` | Resolve inaccessible or skipped repositories before interpreting an empty change report. |
+| `renamed-projects.md` | Verify the new owner and upstream history. Preserve the old name, original inventory ID and stable catalog ID. |
+| `archive-changes.md` | Compare GitHub's archive flag with the editorial status. A quiet release feed alone cannot establish archival. |
+| `license-changes.md` | Confirm the relevant license files at a named revision. GitHub's reported identifier may be missing or apply to one component. |
+| `browser-releases.md` | Verify [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json) and [Firefox release and ESR](https://product-details.mozilla.org/1.0/firefox_versions.json) records. Check other products against the [release directory](../docs/browsers/releases.md). |
+
+The network check considers explicit HTTPS Markdown links in the guide and repository indexes. It skips the dated research drafts. It removes fragments, groups requests by hostname and sends an unauthenticated HEAD request to each distinct public destination. It leaves redirects for human review. The checker skips private addresses, credentials, query strings and custom ports. A 403, timeout or unsupported method leaves availability unresolved. A 200 still needs a human reading of the claim.
+
+Repository queries use [GitHub repository metadata](https://docs.github.com/en/rest/repos/repos#get-a-repository). Only the GitHub API receives the optional token. The checker stops further repository requests after a 403 or 429. See [rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api).
+
+## Run locally
+
+Install the [documentation dependencies](../README.md#read-locally) and run these commands from the repository root.
+
+```sh
+.venv/bin/python scripts/catalog.py
+.venv/bin/python -m unittest discover -s tests
+.venv/bin/python -m scripts.maintenance
+```
+
+The last command writes four offline reports under `reports/generated/`. To request network access explicitly, use `--mode weekly` or `--mode monthly`. Use a separate output directory such as `--out reports/generated/weekly` for each set. The catalog can exceed the unauthenticated GitHub API quota. Use the scheduled workflow for a full run.
+
+A green check confirms the job completed. Open the reports to see findings. Preserve contradictory observations, fix verified errors at the source and regenerate affected references using the [catalog instructions](../data/README.md). Add unresolved work to [TODO](../TODO.md).

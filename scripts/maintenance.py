@@ -72,7 +72,7 @@ def local_reports(groups, records, assignments, today):
 
 def citations():
     pages = [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"),
-             *(ROOT / "data").glob("*.md"), *(ROOT / "drafts").glob("*.md")]
+             *(ROOT / "data").glob("*.md"), *(ROOT / "drafts").glob("*.md"), *(ROOT / "reports").glob("*.md")]
     sources = defaultdict(set)
     for page in pages:
         for url in re.findall(r"\]\((https://[^)\s]+)\)", page.read_text(encoding="utf-8")):
@@ -95,7 +95,8 @@ def check_link(url):
         parts = public_url(url)
         host = parts.hostname
         addresses = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
-        if not addresses or not all(ipaddress.ip_address(entry[4][0]).is_global for entry in addresses):
+        ips = [ipaddress.ip_address(entry[4][0]) for entry in addresses]
+        if not ips or any(not ip.is_global or ip.is_multicast for ip in ips):
             return "Skipped address"
         # Connect to the address just checked. Keep the original name for TLS and HTTP.
         with socket.create_connection((addresses[0][4][0], 443), timeout=8) as raw:
@@ -116,12 +117,13 @@ def check_link(url):
 def by_host(urls):
     results = {}
     pause = False
+    delay = 2.5 if urlsplit(urls[0]).hostname == "www.rfc-editor.org" else 0.5
     for index, url in enumerate(urls):
         if pause:
             results[url] = "Host rate limited"
             continue
         if index:
-            time.sleep(0.5)
+            time.sleep(delay)
         results[url] = check_link(url)
         pause = results[url] == 429
     return results
@@ -250,9 +252,9 @@ def generate(mode):
     entries = catalog.load_inventory()
     assignments = catalog.align(entries, records, catalog.read_yaml("drafts/review.yaml"))
     reports = local_reports(groups, records, assignments, now.date())
-    if mode in {"weekly", "monthly", "all"}:
+    if mode in {"weekly", "monthly"}:
         reports.update(repository_reports(records))
-    if mode in {"weekly", "all"}:
+    if mode == "weekly":
         reports["browser-releases"] = release_report()
         reports["broken-links"] = link_report(citations())
     stamp = now.strftime("%Y-%m-%d %H:%M UTC")
@@ -263,7 +265,7 @@ def generate(mode):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=("offline", "weekly", "monthly", "all"), default="offline")
+    parser.add_argument("--mode", choices=("offline", "weekly", "monthly"), default="offline")
     parser.add_argument("--out", type=Path, default=ROOT / "reports/generated")
     args = parser.parse_args()
     output = generate(args.mode)

@@ -266,7 +266,7 @@ def bibliography(papers):
 
 def check_links():
     # Zensical checks the site. These files are read directly on GitHub.
-    for folder in (ROOT, ROOT / "data", ROOT / "drafts"):
+    for folder in (ROOT, ROOT / "data", ROOT / "drafts", ROOT / "reports"):
         for page in folder.glob("*.md"):
             for target in re.findall(r"\]\(([^)\n]+)\)", page.read_text(encoding="utf-8")):
                 url = urlsplit(target)
@@ -279,6 +279,9 @@ def check_project():
     require(re.fullmatch(r"(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}", version), "Invalid VERSION")
     require(f"[Version {version}](VERSION)" in (ROOT / "README.md").read_text(encoding="utf-8"),
             "README version mismatch")
+    links = set(re.findall(r"\]\((docs/[^)#]+\.md)(?:#[^)]+)?\)", (ROOT / "README.md").read_text(encoding="utf-8")))
+    missing = set(navigation()) - links
+    require(not missing, f"Missing README links {sorted(missing)}")
     log = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     headings = re.findall(r"^## \[([^\]]+)\]\(([^)]+)\)", log, re.M)
     require(headings and headings[0][0] == version and headings[0][1].endswith(f"/tree/v{version}")

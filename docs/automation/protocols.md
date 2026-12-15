@@ -7,7 +7,7 @@ A protocol names a boundary between components. A report that says “tested thr
 | [WebDriver Classic](https://www.w3.org/TR/webdriver2/) | A client issues commands to a remote end operating a browser session. | Which driver and browser implemented the command? |
 | [WebDriver BiDi](https://www.w3.org/TR/webdriver-bidi/) | A bidirectional connection supports commands and browser events. | Does the driver and client binding support the specific event? Check [Selenium’s implementation notes](https://www.selenium.dev/documentation/webdriver/bidi/). |
 | [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) | A client uses debugging domains exposed by a supporting browser. | Which protocol revision and browser build supplied the data? |
-| [Model Context Protocol](https://modelcontextprotocol.io/docs/learn/architecture) | A host connects to a server offering capabilities such as tools. Browser control is one possible tool. | What does the server expose, what permissions did it receive and which controller did it use? |
+| [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) | A host connects to a server offering capabilities such as tools. Browser control is one possible tool. | What does the server expose, what permissions did it receive and which controller did it use? |
 
 References reviewed 15 December 2026. Specifications and implementation support can evolve at different rates.
 

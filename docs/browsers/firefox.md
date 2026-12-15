@@ -1,6 +1,6 @@
 # Which Firefox branch is the baseline?
 
-[Mozilla's history](https://www.mozilla.org/en-US/about/history/) traces the project back to the release of Netscape source code. For today's comparison, begin with [Gecko](https://firefox-source-docs.mozilla.org/overview/gecko.html), [SpiderMonkey](https://spidermonkey.dev/docs/) and a named release branch.
+[Mozilla's history](https://www.mozilla.org/en-US/about/history/) traces the project back to the release of Netscape source code. For today's comparison, begin with [Gecko](https://source.firefox.dev/docs/overview/gecko.html), [SpiderMonkey](https://spidermonkey.dev/docs/) and a named release branch.
 
 | Target | Distinction to preserve |
 | --- | --- |

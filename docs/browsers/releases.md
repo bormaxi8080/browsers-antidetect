@@ -12,7 +12,7 @@ These links were reviewed on 15 December 2026. The live sources carry current ve
 | [Chromium Dash · Schedule](https://chromiumdash.appspot.com/schedule) | Find milestone dates and planned transitions between channels. |
 | [Chrome Releases](https://chromereleases.googleblog.com/) | Confirm published updates by platform, including maintenance releases and rollout announcements. |
 | [Chrome VersionHistory API](https://developer.chrome.com/docs/web-platform/versionhistory/reference) | Look up platform, channel, version and release history programmatically. A version can have multiple release records. |
-| [Chrome for Testing availability](https://googlechromelabs.github.io/chrome-for-testing/) | Find matching test binaries for a specific platform. [Google’s explanation](https://developer.chrome.com/blog/chrome-for-testing/) covers why these versioned binaries exist. |
+| [Chrome for Testing availability](https://googlechromelabs.github.io/chrome-for-testing/) | Find matching test binaries for a specific platform. [Google’s explanation](https://developer.chrome.com/docs/automation-and-testing/chrome-for-testing) covers why these versioned binaries exist. |
 | [Chrome for Testing data files](https://github.com/GoogleChromeLabs/chrome-for-testing) | Distinguish known-good builds, latest builds per milestone and versions with corresponding downloads. |
 
 **Common mix-up.** A Chromium revision, a Chrome milestone and a full Chrome version serve different purposes. If a bug report includes only the first component of a version number, two machines on that milestone could still be running different patch releases.

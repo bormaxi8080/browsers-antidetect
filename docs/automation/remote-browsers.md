@@ -9,12 +9,12 @@ The descriptions reflect project and vendor documentation reviewed on 15 Decembe
 | Source | What the product offers | What to check |
 | --- | --- | --- |
 | [Browserless](https://docs.browserless.io/) | Browser sessions for software clients. The [open-source project](https://github.com/browserless/browserless) also describes a self-hosted option. | Which party operates this deployment? Can a later task reconnect to a session? |
-| [Browser.lol](https://browser.lol/) | A cloud browser accessible from another browser. | Does closing the viewer end the remote process? |
+| [Browser.lol](https://browser.lol/en) | A cloud browser accessible from another browser. | Does closing the viewer end the remote process? |
 | [Browserling](https://www.browserling.com/) | Interactive testing in remote browser and OS combinations. | Which browser version is running inside the viewer? |
-| [Hyperbrowser](https://www.hyperbrowser.ai/docs) | Hosted browsers and other remote environments for software and agents. | Which parts of a run are recorded, how long are they kept and who can read them? |
+| [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) | Hosted browsers and other remote environments for software and agents. | Which parts of a run are recorded, how long are they kept and who can read them? |
 | [n.eko](https://neko.m1k1o.net/) | A self-hosted, shared browser presented through WebRTC. | Are two people viewing one browser or using independent sessions? |
 | [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Cloud-hosted browser workloads in containers. | Does any workspace storage outlive a container? |
-| [TestMu AI](https://www.testmu.ai/cross-browser-testing/) | Interactive and automated testing across browser and device configurations. | Was the result from a real device, an emulator or a desktop viewport? |
+| [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Interactive and automated testing across browser and device configurations. | Was the result from a real device, an emulator or a desktop viewport? |
 
 ## A test for session continuity
 

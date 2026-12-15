@@ -35,7 +35,7 @@ After installing [the documentation dependencies](../README.md#read-locally), ru
 
 The first command regenerates the [reader catalog](../docs/research/catalog.md), [draft tracker](../drafts/STATUS.md), [bibliography](../docs/research/bibliography.md) and [BibTeX](../docs/research/references.bib). Review and commit them with their source changes. The second command reads the files without modifying them. It checks field types, dates, unique IDs and source URLs, article citations, navigation, bookmark assignments, generated content, the example digest and version references.
 
-All checks run offline after installation. Open the sources during review to check availability, ownership, renames and whether the content still supports a claim. For a renamed project, keep its identifier, add the old name to `aliases` and update the article, URLs and review date together.
+The commands above run offline after installation. [Scheduled source checks](../reports/README.md) also inspect public links, release feeds and GitHub metadata. Open the sources during review to check availability, ownership, renames and whether the content still supports a claim. For a renamed project, keep its identifier, add the old name to `aliases` and update the article, URLs and review date together.
 
 ## Publication records
 

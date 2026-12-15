@@ -6,14 +6,14 @@
 
 | Field | Evidence |
 | --- | --- |
-| Publisher or project | [Dolphin Anty](https://dolphin-anty.com/en/) |
+| Publisher or project | [Dolphin Anty](https://dolphin-anty.com/) |
 | Documented environments | [Windows, Linux and macOS](https://docs.dolphin-anty.com/en/getting-started/quick-start-in-dolphin-anty) |
 | Component history | The quick start describes downloading components. It does not establish the upstream revision in a given installation. [Source](https://docs.dolphin-anty.com/en/getting-started/quick-start-in-dolphin-anty) |
 | Catalog ID | `dolphin-anty` · Reviewed 15 December 2026 |
 
 ## What the publisher says
 
-The product page lists sharing, transfer, launch controls and permissions separately. These labels describe distinct operations whose effects require evidence. [Publisher documentation](https://dolphin-anty.com/en/)
+The product page lists sharing, transfer, launch controls and permissions separately. These labels describe distinct operations whose effects require evidence. [Publisher documentation](https://dolphin-anty.com/)
 
 ## What to verify
 

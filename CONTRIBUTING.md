@@ -43,6 +43,10 @@ Install the documentation dependencies as described in the [README](README.md). 
 
 If the sample pages change, check both states of the [dashboard exercise](docs/research/dashboard-coverage.md) and the [static article](docs/extraction/html-or-browser.md). Update expected results alongside the examples. Keep generated site files out of commits.
 
+## Reviewing sources
+
+Run `.venv/bin/python -m scripts.maintenance` for local reports. Read [the maintenance guide](reports/README.md) for the network review schedule, outputs and interpretation rules. A scheduled result is a lead. Keep the last human review date until a reader has checked the source and the associated claim. Add new articles to the [README](README.md) and navigation in the same change.
+
 ## Releases
 
 [VERSION](VERSION) holds the most recent published version. We adapt [semantic versioning](https://semver.org/) to the guide. The public interface consists of article paths, stable catalog identifiers and the meaning of data fields.

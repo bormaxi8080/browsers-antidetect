@@ -8,7 +8,7 @@ A search result, a page observation, a generated summary and a workflow event ca
 | [Thunderbit](https://thunderbit.com/blog/scraping-content-from-other-websites) | Vendor-described browser and cloud extraction | Which environment processed the page and what did it retain? |
 | [Scrapy, Crawlee and Colly](ecosystem.md) | Application-selected crawl and extraction records | Which permitted documents, encodings and stopping conditions defined the sample? |
 | [Readability and Trafilatura](content.md) | Selected main content | Which bylines, tables or captions were lost? |
-| [Zapier](https://help.zapier.com/hc/en-us/articles/46177795420045-The-new-builder) | A trigger and its downstream actions | Did a retry duplicate an observation or deliver the same event twice? |
+| [Zapier](https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide) | A trigger and its downstream actions | Did a retry duplicate an observation or deliver the same event twice? |
 
 ## Join without overwriting
 

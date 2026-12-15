@@ -2,6 +2,16 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## First review after 0.12.0
+
+The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pending occurrences and one partial review. The [live tracker](drafts/STATUS.md) is authoritative for later decisions.
+
+- [ ] **Browser sources (12 pending).** Confirm editions and maintenance for B001, B008, B029 and B032. Verify the source type or ownership of B012, B015, B017, B025, B027, B078, B102 and B104. Keep B027 distinct from B028 unless upstream evidence connects them.
+- [ ] **Extraction and services (12 pending).** Identify the publisher, purpose and output of P001, P004, P007, P008, P012, P013 and P027. Separate service terms, data handling and discovery lists for P016, P020, P024, P028 and P033.
+- [ ] **Extensions (4 pending).** Recover the exact store records as described in the web intelligence queue below.
+- [ ] **Partial coverage.** Resolve the package provenance question for B030. The [CloakBrowser Manager review](docs/antidetect/products/cloakbrowser.md) covers the manager and storage boundary.
+- [ ] Review [missing metadata](reports/0.12.0/missing-metadata.md) against named platform builds and repository revisions. Keep a null value where no defensible answer exists.
+
 ## Research queue
 
 - [ ] Resolve pending bookmark identities in small batches. Preserve the original ID and attach a primary source, a dated review and a guide link before marking an entry published.
@@ -38,6 +48,13 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] Recover original listing IDs for E007, E009, E011 and E012. Check publisher, consent boundaries and output retention before merging any similarly named records.
 - [ ] Add an openly licensed archive with a known missing resource. Test offline replay and record the difference between available and recovered content.
+
+## Maintenance follow-up
+
+- [ ] Review the [first network report](reports/0.12.0/broken-links.md) after the next weekly run. Check the nine restricted responses and seven rate-limited or skipped references manually using publisher sources. Keep the original status separate from later checks.
+- [ ] Revisit the Chromium Blog redirect and Edge vertical tabs page. Prefer a stable publisher URL without marketing parameters. Keep persistent DOIs and moving release pointers intact.
+- [ ] Add structured release sources beyond Chrome for Testing and Firefox when the publisher offers a stable feed. Preserve the difference between an announced release, staged rollout and a user’s installed build.
+- [ ] Review the new report against the 0.12.0 baseline before committing any change in license, project ownership or archive status.
 
 ## Deferred public documentation
 

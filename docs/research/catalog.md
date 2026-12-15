@@ -26,7 +26,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Epic Privacy Browser](https://epicbrowser.com/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Falkon](https://www.falkon.org/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Firefox Focus](https://www.firefox.com/en-US/browsers/mobile/focus/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Floorp](https://floorp.app/) · [GitHub](https://github.com/Floorp-Projects/Floorp) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [FREE Browser](https://github.com/woheller69/browser) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -49,12 +49,12 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Onion Browser](https://onionbrowser.com/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Opera](https://www.opera.com/features) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Opera GX](https://www.opera.com/gx) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Orion](https://kagi.com/orion/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Orion](https://orionbrowser.com/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Pale Moon](https://www.palemoon.org/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Polypane](https://polypane.app/) | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [qutebrowser](https://qutebrowser.org/) · [GitHub](https://github.com/qutebrowser/qutebrowser) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Safari Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) · **preview** | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Samsung Browser](https://www.samsung.com/us/apps/samsung-internet/) (Samsung Internet) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) (Samsung Internet) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [SeaMonkey](https://www.seamonkey-project.org/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [SigmaOS](https://sigmaos.com/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -73,8 +73,8 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [AdsPower](https://help.adspower.com/docs/global_settings) | Managed profiles | [AdsPower](../antidetect/products/adspower.md) | 2026-12-15 |
 | [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) | Managed profiles | [AliasMode](../antidetect/products/aliasmode.md) | 2026-12-15 |
 | [Camoucat](https://camoubrowser.com/) (Camoufox) · [GitHub](https://github.com/daijro/camoucat) | Browser project | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [CloakBrowser Manager](https://cloakbrowser.dev/manager) | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-15 |
-| [Dolphin Anty](https://dolphin-anty.com/en/) | Managed profiles | [Dolphin Anty](../antidetect/products/dolphin-anty.md) | 2026-12-15 |
+| [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-15 |
+| [Dolphin Anty](https://dolphin-anty.com/) | Managed profiles | [Dolphin Anty](../antidetect/products/dolphin-anty.md) | 2026-12-15 |
 | [Donut Browser](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) | Managed profiles | [Donut Browser](../antidetect/products/donut-browser.md) | 2026-12-15 |
 | [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) · [GitHub](https://github.com/mozilla/multi-account-containers) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [Ghost Browser](https://ghostbrowser.com/) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
@@ -90,13 +90,13 @@ Review dates refer to the source material. Inclusion carries no performance or s
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [Browser.lol](https://browser.lol/) | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [Browser.lol](https://browser.lol/en) | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 | [Browserless](https://docs.browserless.io/) · [GitHub](https://github.com/browserless/browserless) | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 | [Browserling](https://www.browserling.com/) | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
-| [Hyperbrowser](https://www.hyperbrowser.ai/docs) | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 | [n.eko](https://neko.m1k1o.net/) · [GitHub](https://github.com/m1k1o/neko) | Shared workspace | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 | [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
-| [TestMu AI](https://www.testmu.ai/cross-browser-testing/) | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 
 ## Automation and agents
 
@@ -115,7 +115,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Lightpanda](https://github.com/lightpanda-io/browser) | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [Mini-browser](https://github.com/runablehq/mini-browser) | Agent interface | [Agent review](../automation/agent-review.md) | 2026-12-15 |
-| [Model Context Protocol](https://modelcontextprotocol.io/docs/learn/architecture) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
+| [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
 | [NanoBrowser](https://github.com/nanobrowser/nanobrowser) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [Noi](https://github.com/lencx/Noi) | AI workspace | [Agent review](../automation/agent-review.md) | 2026-12-15 |
 | [OpenTabs](https://github.com/opentabs-dev/opentabs) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
@@ -138,7 +138,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [Apify](https://docs.apify.com/platform) | Hosted platform | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
+| [Apify](https://docs.apify.com/) | Hosted platform | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) | HTML parser | [HTML parsers](../extraction/parsers.md) | 2026-12-15 |
 | [Cheerio](https://cheerio.js.org/docs/basics/loading/) · [GitHub](https://github.com/cheeriojs/cheerio) | HTML and XML processing | [HTML parsers](../extraction/parsers.md) | 2026-12-15 |
 | [Colly](https://github.com/gocolly/colly) | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
@@ -158,7 +158,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Trafilatura](https://github.com/adbar/trafilatura) | Article extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [WebMainBench](https://github.com/opendatalab/WebMainBench) | Benchmark | [Content extraction](../extraction/content.md) | 2026-12-15 |
 | [Xberg](https://github.com/xberg-io/xberg) (Kreuzberg) | Document extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [Zapier](https://help.zapier.com/hc/en-us/articles/46177795420045-The-new-builder) | Workflow orchestration | [Source selection](../extraction/source-types.md) | 2026-12-15 |
+| [Zapier](https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide) | Workflow orchestration | [Source selection](../extraction/source-types.md) | 2026-12-15 |
 
 ## Research extensions
 
@@ -192,7 +192,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [EFF Cover Your Tracks](https://coveryourtracks.eff.org/about) · [GitHub](https://github.com/EFForg/cover-your-tracks) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
 | [Firefox release archive](https://www.firefox.com/en-US/releases/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Firefox Release Calendar](https://whattrainisitnow.com/calendar/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
-| [Gecko](https://firefox-source-docs.mozilla.org/overview/gecko.html) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
+| [Gecko](https://source.firefox.dev/docs/overview/gecko.html) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
 | [Huginn](https://github.com/huginn/huginn) | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-15 |
 | [Internet Archive Wayback Machine](https://web.archive.org/) | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-15 |
 | [isbot](https://github.com/omrilotan/isbot) | Classification | [Case study](dashboard-coverage.md) | 2026-12-15 |

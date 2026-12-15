@@ -25,7 +25,7 @@ These references were reviewed on 15 December 2026. The [W3C fingerprinting guid
 | [EFF Cover Your Tracks · methodology](https://coveryourtracks.eff.org/about) | An explanation of browser privacy tests and the comparison sample. | Who supplied the sample, which features were tested and how the result is expressed |
 | [PrivacyTests.org](https://privacytests.org/) · [source](https://github.com/privacytests/privacytests) | Side-by-side results for particular browser versions and privacy tests. | Browser edition, date, default or private mode, and the assertion behind each cell |
 | [Mozilla’s Firefox study](https://fingerprinting.study/) | Aggregate estimates of uniqueness in a defined Firefox population. | The modeled observer and population used for each estimate |
-| [Web Platform Tests](https://wpt.fyi/) | Whether a browser build passed specific platform assertions. | The exact subtest, build, operating system and expected behavior |
+| [Web Platform Tests](https://wpt.fyi/results/) | Whether a browser build passed specific platform assertions. | The exact subtest, build, operating system and expected behavior |
 
 A public diagnostic may receive information about the browser visiting it. Review its data policy before using it in a work profile. Prefer published methods and aggregate results when they answer the question.
 

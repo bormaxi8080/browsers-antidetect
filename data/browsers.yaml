@@ -97,7 +97,7 @@
 - id: samsung-browser
   name: "Samsung Browser"
   category: "Everyday browser"
-  website: https://www.samsung.com/us/apps/samsung-internet/
+  website: https://www.samsung.com/us/apps/samsung-browser/
   github: null
   engine: null
   license: null
@@ -170,7 +170,7 @@
 - id: firefox-focus
   name: "Firefox Focus"
   category: "Privacy and storage"
-  website: https://www.firefox.com/en-US/browsers/mobile/focus/
+  website: https://www.firefox.com/en-US/mobile/focus/
   github: null
   engine: null
   license: null
@@ -290,7 +290,7 @@
 - id: orion
   name: Orion
   category: "Workspaces and reading"
-  website: https://kagi.com/orion/
+  website: https://orionbrowser.com/
   github: null
   engine: WebKit
   license: null

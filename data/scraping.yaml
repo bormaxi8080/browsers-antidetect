@@ -61,7 +61,7 @@
 - id: apify
   name: Apify
   category: "Hosted platform"
-  website: https://docs.apify.com/platform
+  website: https://docs.apify.com/
   github: null
   engine: null
   license: null
@@ -242,7 +242,7 @@
 - id: zapier
   name: "Zapier"
   category: "Workflow orchestration"
-  website: https://help.zapier.com/hc/en-us/articles/46177795420045-The-new-builder
+  website: https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide
   github: null
   engine: null
   license: null

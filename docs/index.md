@@ -27,25 +27,20 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 ## More field guides
 
-**Browser automation** · [Remote and cloud browsers](automation/remote-browsers.md) · [Automation frameworks](automation/frameworks.md) · [Protocol map](automation/protocols.md) · [AI browsers, agents and MCP](automation/agents-and-mcp.md)
-
-**Privacy reviews** · [Profile storage](browsers/profile-storage.md) · [Managed browser architecture](antidetect/architecture.md) · [Browser privacy comparison](fingerprinting/privacy-comparison.md) · [Research tools](fingerprinting/research-tools.md) · [Updates and maintenance](browsers/update-maintenance.md)
-
-**Web intelligence** · [Scraping ecosystem](extraction/ecosystem.md) · [Research extensions](research/extensions.md) · [Web archiving](preservation/archiving.md) · [Change monitoring](preservation/monitoring.md) · [Content extraction](extraction/content.md) · [Research data formats](preservation/formats.md) · [Evidence and reproducibility](preservation/evidence.md)
-
-**Browser ecosystems** · [Browser family tree](browsers/family-tree.md) · [Browser engine matrix](browsers/engine-matrix.md) · [Embedded browsers](browsers/embedded.md) · [Mobile browsers](browsers/mobile.md)
-
-**History and trust** · [Release timeline](browsers/timeline.md) · [Browser graveyard](browsers/graveyard.md) · [Ownership map](browsers/ownership.md) · [Security advisories](browsers/security-advisories.md) · [Browser supply chain](browsers/supply-chain.md)
-
-**Profile research** · [Product comparison](antidetect/comparison.md) · [Evidence labels](antidetect/terminology.md) · [Profile security](antidetect/profile-security.md) · [Profile update review](antidetect/update-security.md)
-
-**Fingerprinting reference** · [Web observations](fingerprinting/web-observations.md) · [Headers and locale](fingerprinting/headers-locale.md) · [Rendering and audio](fingerprinting/rendering.md) · [Hardware and permissions](fingerprinting/permissions.md) · [Network observation points](fingerprinting/network.md) · [Measuring distinctiveness](fingerprinting/measurement.md) · [Browser glossary](research/glossary.md)
-
-**Automation and data quality** · [Selecting a runtime](automation/runtime-comparison.md) · [Agent review](automation/agent-review.md) · [HTML parsers](extraction/parsers.md) · [Data quality](extraction/data-quality.md) · [Source selection](extraction/source-types.md)
-
-**Research methods** · [Research methodology](research/methodology.md) · [Research sources](research/collections.md)
-
-**Web research practice** · [Historical web research](research/web-intelligence.md) · [Public data extraction](research/public-data.md) · [Website technology evidence](research/technology-evidence.md) · [Extension provenance](research/extension-review.md) · [Evidence provenance](research/provenance.md) · [Report template](research/report-template.md)
+| Area | Chapters |
+| --- | --- |
+| **Browser ecosystems** | [Browser family tree](browsers/family-tree.md) · [Browser engine matrix](browsers/engine-matrix.md) · [Embedded browsers](browsers/embedded.md) · [Mobile browsers](browsers/mobile.md) |
+| **Engine families** | [Chromium](browsers/chromium.md) · [Firefox](browsers/firefox.md) · [WebKit](browsers/webkit.md) · [Independent engines](browsers/independent.md) |
+| **History and trust** | [Release timeline](browsers/timeline.md) · [Browser graveyard](browsers/graveyard.md) · [Ownership map](browsers/ownership.md) · [Security advisories](browsers/security-advisories.md) · [Browser supply chain](browsers/supply-chain.md) |
+| **Privacy reviews** | [Profile storage](browsers/profile-storage.md) · [Managed browser architecture](antidetect/architecture.md) · [Browser privacy comparison](fingerprinting/privacy-comparison.md) · [Research tools](fingerprinting/research-tools.md) · [Updates and maintenance](browsers/update-maintenance.md) |
+| **Profile research** | [Product comparison](antidetect/comparison.md) · [Evidence labels](antidetect/terminology.md) · [Profile security](antidetect/profile-security.md) · [Profile update review](antidetect/update-security.md) |
+| **Product reviews** | [Kameleo](antidetect/products/kameleo.md) · [CloakBrowser Manager](antidetect/products/cloakbrowser.md) · [AliasMode](antidetect/products/aliasmode.md) · [AdsPower](antidetect/products/adspower.md) · [GoLogin](antidetect/products/gologin.md) · [Multilogin](antidetect/products/multilogin.md) · [Octo Browser](antidetect/products/octo-browser.md) · [Incogniton](antidetect/products/incogniton.md) · [Dolphin Anty](antidetect/products/dolphin-anty.md) · [Donut Browser](antidetect/products/donut-browser.md) |
+| **Fingerprinting reference** | [Web observations](fingerprinting/web-observations.md) · [Headers and locale](fingerprinting/headers-locale.md) · [Rendering and audio](fingerprinting/rendering.md) · [Hardware and permissions](fingerprinting/permissions.md) · [Network observation points](fingerprinting/network.md) · [Measuring distinctiveness](fingerprinting/measurement.md) · [Browser glossary](research/glossary.md) |
+| **Browser automation** | [Remote and cloud browsers](automation/remote-browsers.md) · [Automation frameworks](automation/frameworks.md) · [Protocol map](automation/protocols.md) · [AI browsers, agents and MCP](automation/agents-and-mcp.md) |
+| **Automation and data quality** | [Selecting a runtime](automation/runtime-comparison.md) · [Agent review](automation/agent-review.md) · [HTML parsers](extraction/parsers.md) · [Data quality](extraction/data-quality.md) · [Source selection](extraction/source-types.md) |
+| **Web intelligence** | [Scraping ecosystem](extraction/ecosystem.md) · [Research extensions](research/extensions.md) · [Web archiving](preservation/archiving.md) · [Change monitoring](preservation/monitoring.md) · [Content extraction](extraction/content.md) · [Research data formats](preservation/formats.md) · [Evidence and reproducibility](preservation/evidence.md) |
+| **Web research practice** | [Historical web research](research/web-intelligence.md) · [Public data extraction](research/public-data.md) · [Website technology evidence](research/technology-evidence.md) · [Extension provenance](research/extension-review.md) · [Evidence provenance](research/provenance.md) · [Report template](research/report-template.md) |
+| **Research methods** | [Research methodology](research/methodology.md) · [Research sources](research/collections.md) · [Annotated bibliography](research/bibliography.md) · [BibTeX](research/references.bib) |
 
 ## Tool and project index
 
@@ -55,7 +50,7 @@ The index groups projects by the question they can help answer. Entries link to 
 
 | Project | Use in the guide |
 | --- | --- |
-| [Chromium](https://www.chromium.org/blink/), [Mozilla Gecko](https://firefox-source-docs.mozilla.org/overview/gecko.html), [WebKit](https://webkit.org/project/) | Identify the rendering engine behind a browser claim. |
+| [Chromium](https://www.chromium.org/blink/), [Mozilla Gecko](https://source.firefox.dev/docs/overview/gecko.html), [WebKit](https://webkit.org/project/) | Identify the rendering engine behind a browser claim. |
 | [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/), [Brave](https://brave.com/privacy-updates/4-fingerprinting-defenses-2.0/), [Firefox](https://developer.mozilla.org/en-US/docs/Web/Privacy/Guides/State_Partitioning) | Compare standardization, scoped variation and storage partitioning. |
 | [Kameleo, GoLogin, AdsPower and Octo Browser](antidetect/profile-boundaries.md) | Compare four vendors’ documentation on storage, synchronization and team access. |
 | [OpenWPM](https://github.com/openwpm/OpenWPM), [PrivacyTests](https://github.com/privacytests/privacytests) | Inspect measurement methods and the limits of browser comparisons. |

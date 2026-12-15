@@ -7,40 +7,47 @@ This log tracks changes to the English field guide and its data. Versions follow
 ### Added
 
 - Added offline coverage, metadata and age reports plus a scheduled, read-only [source review](.github/workflows/maintenance.yml) for links, releases and GitHub repository changes.
+- Preserved the [first report bundle](reports/README.md), refreshed 20 source URLs and added a check for direct README links to every guide page.
 
 ## [0.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.11.0) · 2026-12-15
 
 ### Added
+
 - Added [historical source checks](docs/research/web-intelligence.md), public dataset guidance, extension identity review and a [reusable report](docs/research/report-template.md).
 - Linked a [synthetic evidence bundle](docs/research/provenance.md) to verified file digests and the parser output. Reviewed FREE Browser, Nook and Public API Lists.
 
 ## [0.10.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.10.0) · 2026-12-15
 
 ### Added
+
 - Published an [annotated bibliography](docs/research/bibliography.md) and [BibTeX export](docs/research/references.bib) generated from eight publication records.
 - Added a [review protocol](docs/research/methodology.md), collections of primary sources and regression tests for citations. Excluded Python caches from local builds.
 
 ## [0.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.9.0) · 2026-12-15
 
 ### Added
+
 - Compared [runtime choices](docs/automation/runtime-comparison.md), agent boundaries and the provenance of search, crawl and workflow records.
 - Added a [local parser exercise](docs/extraction/parsers.md), regression tests and a [data quality worksheet](docs/extraction/data-quality.md).
 
 ## [0.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.8.0) · 2026-12-15
 
 ### Added
+
 - Added a [browser glossary](docs/research/glossary.md), [signal reference](docs/fingerprinting/web-observations.md) and [network observation map](docs/fingerprinting/network.md).
 - Published a tested [measurement exercise](docs/fingerprinting/measurement.md) separating entropy, uniqueness, stability and linkage errors.
 
 ## [0.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.7.0) · 2026-12-15
 
 ### Added
+
 - Published [ten product reviews](docs/antidetect/comparison.md) with component sources, platform scope, data handling questions and evidence limits.
 - Added terminology, profile security and update checks. Linked individual reviews from the catalog and the product directory.
 
 ## [0.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.6.0) · 2026-12-15
 
 ### Added
+
 - Mapped browser families, platform-specific engines, mobile applications and embedded runtimes in the [engine matrix](docs/browsers/engine-matrix.md). Added six editions to the directory.
 - Added a [timeline](docs/browsers/timeline.md), [ownership map](docs/browsers/ownership.md), [historical register](docs/browsers/graveyard.md), [security advisories](docs/browsers/security-advisories.md) and [supply chain review](docs/browsers/supply-chain.md).
 - Introduced the [release roadmap](ROADMAP.md) and [open research queue](TODO.md).

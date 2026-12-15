@@ -13,7 +13,7 @@
 - id: cloakbrowser-manager
   name: "CloakBrowser Manager"
   category: "Managed profiles"
-  website: https://cloakbrowser.dev/manager
+  website: https://cloakbrowser.dev/manager/
   github: null
   engine: "Blink (underlying Chromium build)"
   license: null
@@ -97,7 +97,7 @@
 - id: dolphin-anty
   name: "Dolphin Anty"
   category: "Managed profiles"
-  website: https://dolphin-anty.com/en/
+  website: https://dolphin-anty.com/
   github: null
   engine: null
   license: null

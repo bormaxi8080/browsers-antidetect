@@ -22,7 +22,7 @@ This is a conceptual model. Vendors can combine components or omit them. An appl
 
 ## Compare three architectures
 
-- [CloakBrowser Manager](https://cloakbrowser.dev/manager) describes a self-hosted manager and an underlying browser build. Track their versions independently. A manager update need not identify a new engine revision.
+- [CloakBrowser Manager](https://cloakbrowser.dev/manager/) describes a self-hosted manager and an underlying browser build. Track their versions independently. A manager update need not identify a new engine revision.
 - [AliasMode’s privacy notice](https://aliasmode.com/privacy/) distinguishes Local mode from Cloud and describes local caching. A cloud policy leaves questions about copies on previously authorized devices.
 - [Kameleo’s teamwork documentation](https://developer.kameleo.io/concepts/teamwork/) describes local and cloud profiles. Review the selected mode and user role before attributing a behavior to the product as a whole.
 

@@ -19,7 +19,7 @@ The storage guide describes cloud access across devices and local storage on eli
 
 Record the source mode, target mode, plan and devices that held copies. A new storage label confirms the selected mode. It leaves historical copies unaccounted for.
 
-**Updates.** Use the desktop requirements for the host and the browser documentation for the selected engine. Keep any separate agent version in the record. [Core history](https://multilogin.com/help/how-to-use-mimic-and-stealthfox/)
+**Updates.** Use the desktop requirements for the host and the browser documentation for the selected engine. Keep any separate agent version in the record. [Core history](https://multilogin.com/help/how-to-understand-browser-profiles/)
 
 **Unknown.** Retention after conversion and the scope of deletion for cached or backed-up copies.
 

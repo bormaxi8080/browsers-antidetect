@@ -22,7 +22,7 @@ The layers have different release schedules. A library version can identify a de
 | Family | Starting point | Limit of the inference |
 | --- | --- | --- |
 | Blink | [Chromium’s Blink documentation](https://www.chromium.org/blink/) describes the rendering engine used by Chromium. | A Chromium test does not establish a branded product’s policies, bundled features or version. |
-| Gecko | [Mozilla’s Gecko overview](https://firefox-source-docs.mozilla.org/overview/gecko.html) describes components of the Firefox platform. | A Firefox result needs a channel, build and settings before it can be compared with a derivative. |
+| Gecko | [Mozilla’s Gecko overview](https://source.firefox.dev/docs/overview/gecko.html) describes components of the Firefox platform. | A Firefox result needs a channel, build and settings before it can be compared with a derivative. |
 | WebKit | [The WebKit project](https://webkit.org/project/) describes an engine that multiple applications integrate. | A WebKit port and a particular Safari release are different test environments. |
 
 Record an independent runtime under its own name. For instance, [Lightpanda](https://github.com/lightpanda-io/browser) describes an independent headless implementation and [ROM](https://github.com/Rxflex/rom) describes a browser-like runtime. Compare the behavior a workload requires before accepting a speed or compatibility claim.

@@ -16,7 +16,7 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Opera](https://www.opera.com/features) | Tab Islands, workspaces and sidebar apps group related work. | Distinguish tab organization from storage separation. |
 | [Opera GX](https://www.opera.com/gx) | Offers CPU and memory limits alongside a customizable sidebar. | Record resource settings when comparing page performance. |
 | [Vivaldi](https://vivaldi.com/features/) | Workspaces, tab stacks and a feed reader support research across many sources. | Compare an article delivered by a feed with the web version. |
-| [Samsung Browser](https://www.samsung.com/us/apps/samsung-internet/) | Cross-device browsing, Secret Mode and content blocking on supported devices. | Distinguish the Samsung app from a WebView embedded in another app. |
+| [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) | Cross-device browsing, Secret Mode and content blocking on supported devices. | Distinguish the Samsung app from a WebView embedded in another app. |
 | [Yandex Browser](https://browser.yandex.com/) | The publisher describes built-in warnings about suspected phishing pages. | Record whether a message comes from the browser or the page itself. |
 
 ## Privacy and storage
@@ -27,7 +27,7 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Brave](https://brave.com/shields/) | Shields combines tracker blocking, cross-site cookie controls and fingerprinting protections. | Which controls were active for this site? |
 | [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Uses shared browser characteristics to reduce how easily users stand out. | Which group is the comparison population? |
 | [Mullvad Browser](https://mullvad.net/en/browser) | Developed with the Tor Project to reduce fingerprinting without requiring the Tor network. | Which findings concern the browser and which concern the network path? |
-| [Firefox Focus](https://www.firefox.com/en-US/browsers/mobile/focus/) | Mobile browser with a prominent control to erase browsing data. | Which data disappears on erasure and which survives elsewhere? |
+| [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) | Mobile browser with a prominent control to erase browsing data. | Which data disappears on erasure and which survives elsewhere? |
 | [Onion Browser](https://onionbrowser.com/) | Provides Tor browsing on iOS and describes short-lived tabs. | Which results are specific to the iOS app? |
 | [LibreWolf](https://librewolf.net/) | Firefox derivative with privacy-oriented settings and changes to telemetry. | Which defaults differ from the corresponding Firefox build? |
 | [Waterfox](https://www.waterfox.com/) | Combines interface customization, built-in ad blocking and DNS privacy options. | Which protections apply to this release by default? |
@@ -42,7 +42,7 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | --- | --- |
 | [Floorp](https://floorp.app/) | Firefox-based browser with workspaces, container integration and split views. |
 | [Zen](https://zen-browser.app/) | Workspaces, Compact Mode and Split View organize a research session. |
-| [Orion](https://kagi.com/orion/) | Combines WebKit with support for extensions from several browser ecosystems. Confirm compatibility extension by extension. |
+| [Orion](https://orionbrowser.com/) | Combines WebKit with support for extensions from several browser ecosystems. Confirm compatibility extension by extension. |
 | [SigmaOS](https://sigmaos.com/) | Offers split-screen workspaces and optional separate profiles. |
 | [Dia](https://www.diabrowser.com/) | Integrates an assistant that can work across tabs. Review which page content a task shares. |
 | [Min](https://minbrowser.org/) | Groups tabs into tasks and offers local full-text search over visited pages. |

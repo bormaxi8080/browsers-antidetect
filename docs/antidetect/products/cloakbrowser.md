@@ -6,14 +6,14 @@
 
 | Field | Evidence |
 | --- | --- |
-| Publisher or project | [CloakHQ](https://cloakbrowser.dev/manager) |
+| Publisher or project | [CloakHQ](https://cloakbrowser.dev/manager/) |
 | Documented environments | [Windows and macOS desktops, Linux server deployment](https://cloakbrowser.dev/manager/) |
-| Component history | CloakHQ describes a Chromium build and a separate management layer. [Source](https://cloakbrowser.dev/legal/) |
+| Component history | CloakHQ describes a Chromium build and a separate management layer. [Source](https://cloakbrowser.dev/manager/) |
 | Catalog ID | `cloakbrowser-manager` · Reviewed 15 December 2026 |
 
 ## What the publisher says
 
-CloakHQ distinguishes a self-hosted manager from the Chromium-based browser. In the server model a desktop window can display a browser running on another machine. [Publisher documentation](https://cloakbrowser.dev/manager)
+CloakHQ distinguishes a self-hosted manager from the Chromium-based browser. In the server model a desktop window can display a browser running on another machine. [Publisher documentation](https://cloakbrowser.dev/manager/)
 
 ## What to verify
 

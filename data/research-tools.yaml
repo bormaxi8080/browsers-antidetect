@@ -397,7 +397,7 @@
 - id: gecko
   name: Gecko
   category: "Engine documentation"
-  website: https://firefox-source-docs.mozilla.org/overview/gecko.html
+  website: https://source.firefox.dev/docs/overview/gecko.html
   github: null
   engine: null
   license: null

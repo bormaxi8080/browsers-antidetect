@@ -29,10 +29,10 @@ The [Chromium source mirror](https://github.com/chromium/chromium) is useful for
 
 | Official documentation | Scope |
 | --- | --- |
-| [Firefox source documentation](https://firefox-source-docs.mozilla.org/) · [Gecko overview](https://firefox-source-docs.mozilla.org/overview/gecko.html) | Parsing, rendering, networking and integration with the operating system. |
-| [Firefox process model](https://firefox-source-docs.mozilla.org/dom/ipc/process_model.html) | Parent, content and other specialized processes. |
-| [SpiderMonkey in Firefox](https://firefox-source-docs.mozilla.org/js/) · [SpiderMonkey manuals](https://spidermonkey.dev/docs/) | Mozilla’s JavaScript and WebAssembly implementation and links to design documentation. |
-| [Firefox DevTools](https://firefox-source-docs.mozilla.org/devtools-user/) | Inspector, debugger, network and performance tools. |
+| [Firefox source documentation](https://source.firefox.dev/docs/) · [Gecko overview](https://source.firefox.dev/docs/overview/gecko.html) | Parsing, rendering, networking and integration with the operating system. |
+| [Firefox process model](https://source.firefox.dev/docs/dom/ipc/process_model.html) | Parent, content and other specialized processes. |
+| [SpiderMonkey in Firefox](https://source.firefox.dev/docs/js/) · [SpiderMonkey manuals](https://spidermonkey.dev/docs/) | Mozilla’s JavaScript and WebAssembly implementation and links to design documentation. |
+| [Firefox DevTools](https://source.firefox.dev/docs/devtools-user/) | Inspector, debugger, network and performance tools. |
 
 Use [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) for the current GitHub source tree. The former [mozilla/gecko-dev mirror](https://github.com/mozilla/gecko-dev) is archived. Old references remain useful when tied to their original release.
 
@@ -58,12 +58,12 @@ A host app may supply navigation, permissions and storage itself. Record the app
 | WKWebView | [Apple WebKit framework](https://developer.apple.com/documentation/webkit/wkwebview) | Host app and Apple OS build |
 | Microsoft Edge WebView2 | [Introduction and runtime model](https://learn.microsoft.com/en-us/microsoft-edge/webview2/) | Runtime and SDK separately |
 | WebKitGTK | [GTK port API](https://webkitgtk.org/reference/webkit2gtk/stable/) | Installed WebKitGTK library and API series |
-| Qt WebEngine | [Qt documentation](https://doc.qt.io/qt-6/qtwebengine-index.html) | Qt WebEngine version used by the application |
+| Qt WebEngine | [Qt documentation](https://doc.qt.io/qtwebengine/qtwebengine-index.html) | Qt WebEngine version used by the application |
 
 ## Independent implementations and shared tests
 
 [The Servo Book](https://book.servo.org/) documents a Rust-based rendering engine with embedding use cases. [Ladybird’s project](https://ladybird.org/) and [source tree](https://github.com/LadybirdBrowser/ladybird) let readers follow a browser with its own engine under development.
 
-For cross-engine questions, find the assertion in [web-platform-tests](https://github.com/web-platform-tests/wpt), then compare results on [wpt.fyi](https://wpt.fyi/). A failing assertion narrows the question. It cannot reproduce a whole application or identify the cause by itself.
+For cross-engine questions, find the assertion in [web-platform-tests](https://github.com/web-platform-tests/wpt), then compare results on [wpt.fyi](https://wpt.fyi/results/). A failing assertion narrows the question. It cannot reproduce a whole application or identify the cause by itself.
 
 [Browser directory](directory.md) · [Release sources](releases.md) · [Browser-visible signals](../fingerprinting/browser-signals.md)

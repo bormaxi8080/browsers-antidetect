@@ -13,7 +13,7 @@
 - id: browser-lol
   name: Browser.lol
   category: "Remote session"
-  website: https://browser.lol/
+  website: https://browser.lol/en
   github: null
   engine: null
   license: null
@@ -37,7 +37,7 @@
 - id: hyperbrowser
   name: Hyperbrowser
   category: "Hosted automation"
-  website: https://www.hyperbrowser.ai/docs
+  website: https://www.hyperbrowser.ai/docs/home
   github: null
   engine: null
   license: null
@@ -73,7 +73,7 @@
 - id: testmu-ai
   name: "TestMu AI"
   category: "Remote testing"
-  website: https://www.testmu.ai/cross-browser-testing/
+  website: https://www.testmuai.com/cross-browser-testing/
   github: null
   engine: null
   license: null
