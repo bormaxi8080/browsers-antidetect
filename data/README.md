@@ -21,3 +21,18 @@ Use `null` for an unrecorded or inapplicable repository, license or rendering en
 ## Provenance
 
 The [dated inventory](../drafts/2026-12-15/osintech-source-inventory.md) counts bookmark occurrences. For example, the `isbot` record lists both B053 and P009. A reference to a related fork or management application can leave the original question open. [Review decisions](../drafts/review.yaml) keep those partial matches separate from direct matches and document exclusions. An unassigned occurrence stays pending with its original editorial note.
+
+## Rebuild and check
+
+After installing [the documentation dependencies](../README.md#read-locally), run the following commands from the repository root.
+
+```sh
+.venv/bin/python scripts/catalog.py --write
+.venv/bin/python scripts/catalog.py
+.venv/bin/python -m unittest discover -s tests
+.venv/bin/python -m zensical build --strict --clean
+```
+
+The first command writes only the [reader catalog](../docs/research/catalog.md) and [draft tracker](../drafts/STATUS.md). Review and commit them with their source changes. The second command reads the files without modifying them. It checks field types, dates, unique IDs and source URLs, article citations, navigation, bookmark assignments, generated content, the example digest and version references.
+
+All checks run offline after installation. Open the sources during review to check availability, ownership, renames and whether the content still supports a claim. For a renamed project, keep its identifier, add the old name to `aliases` and update the article, URLs and review date together.

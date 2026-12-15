@@ -26,6 +26,7 @@ validation:
     anchors: warn
 nav:
   - Guide and tool index: index.md
+  - Resource catalog: research/catalog.md
   - Case study: research/dashboard-coverage.md
   - Reference:
       - Browser directory: browsers/directory.md

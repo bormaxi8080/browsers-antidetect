@@ -2,6 +2,8 @@
 
 What can a site observe about a browser? What can a browser observe about a site? This guide explains how to check the evidence behind both answers.
 
+[Browse the resource catalog](research/catalog.md) for sources, repository links, related chapters and review dates.
+
 ## Start with a question
 
 | I want to… | First step | Follow-up |

@@ -27,6 +27,12 @@ Add a product to the [browser directory](docs/browsers/directory.md) or [profile
 
 Use the [release directory](docs/browsers/releases.md) for live version sources. Avoid a manually maintained list of “latest” build numbers. When changing a reference, verify its destination and date the review of that entry. For diagnostics, name the observer and the unit being counted.
 
+## Keeping the catalog current
+
+Update the relevant [YAML file](data/README.md) when you add or revise a resource. Keep the same identifier after a rename. Use the original bookmark ID for a direct match. For partial coverage or exclusions, record a reason in [review.yaml](drafts/review.yaml). Leave the dated inventory intact.
+
+Run `.venv/bin/python scripts/catalog.py --write` after changing the inputs. Check the [catalog](docs/research/catalog.md) and [tracker](drafts/STATUS.md) before committing. Run `.venv/bin/python scripts/catalog.py` and `.venv/bin/python -m unittest discover -s tests` to check the results. Review external links separately.
+
 ## Examples and review
 
 Use synthetic data, owned sites or explicitly authorized test environments. Keep examples small enough for someone else to inspect. Never commit real session exports, tokens, personal records or raw browsing histories. Avoid bypass recipes, target-specific evasion tests and unsupported product rankings.

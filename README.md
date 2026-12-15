@@ -2,7 +2,7 @@
 
 A field guide to browser fingerprinting, antidetect claims, automation and reliable web extraction. For privacy researchers, QA engineers and investigators who need to explain what they observed and what they might have missed.
 
-**[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
+**[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
 
 [Version 0.4.0](VERSION) · [Changelog](CHANGELOG.md) · [Release policy](CONTRIBUTING.md#releases)
 
@@ -47,6 +47,8 @@ The guide focuses on privacy, authorized browser testing and responsible collect
 
 ## Research drafts
 
+[Track the 153 bookmarks](drafts/STATUS.md) from discovery to publication. The [catalog data](data/README.md) links each published resource to the source used in its article. Review dates describe the editorial check.
+
 The [draft archive](drafts/README.md) preserves the [original project concept](drafts/2026-12-15/browser-field-guide.md) and the [OSINTech source inventory](drafts/2026-12-15/osintech-source-inventory.md) with editorial notes on 153 bookmarks. Both are dated working documents from 15 December 2026.
 
 ## Read locally
@@ -56,6 +58,7 @@ All chapters are ordinary Markdown. For a searchable local site, use Python 3.12
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-docs.txt
+.venv/bin/python scripts/catalog.py
 .venv/bin/python -m zensical serve
 ```
 

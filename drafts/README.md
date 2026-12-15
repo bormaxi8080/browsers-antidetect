@@ -2,6 +2,8 @@
 
 These dated snapshots preserve the research behind [Browsers & Antidetect](../README.md). They are part of the Git repository and sit outside the documentation site.
 
+[Check publication status](STATUS.md) for direct references, partial coverage, outstanding research and documented exclusions. The tracker changes as the guide grows. The two dated drafts remain fixed.
+
 ## 15 December 2026
 
 Both documents retain their original wording. The proposal describes the repository before the first release, so its migration steps and status statements refer to that earlier snapshot.
