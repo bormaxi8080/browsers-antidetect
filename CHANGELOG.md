@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.9.0) · 2026-12-15
+
+### Added
+- Compared [runtime choices](docs/automation/runtime-comparison.md), agent boundaries and the provenance of search, crawl and workflow records.
+- Added a [local parser exercise](docs/extraction/parsers.md), regression tests and a [data quality worksheet](docs/extraction/data-quality.md).
+
 ## [0.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.8.0) · 2026-12-15
 
 ### Added

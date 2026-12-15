@@ -8,9 +8,9 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 
 | Status | Bookmarks |
 | --- | ---: |
-| [Published](#published) | 100 |
+| [Published](#published) | 108 |
 | [Partial](#partial) | 1 |
-| [Pending](#pending) | 39 |
+| [Pending](#pending) | 31 |
 | [Excluded](#excluded) | 13 |
 
 ## Published
@@ -26,6 +26,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B011 | Blisk | [Blisk](../docs/browsers/directory.md) |
 | B013 | Brave | [Brave](../docs/browsers/directory.md) |
 | B014 | Bromite | [Bromite](../docs/browsers/graveyard.md) |
+| B016 | Browser Harness | [Browser Harness](../docs/automation/agent-review.md) |
 | B018 | Browsersl.ist | [Browsersl.ist](../docs/index.md) |
 | B019 | Browserless | [Browserless](../docs/automation/remote-browsers.md) |
 | B020 | Browser.lol | [Browser.lol](../docs/automation/remote-browsers.md) |
@@ -60,12 +61,14 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B058 | Lunascape | [Lunascape](../docs/browsers/directory.md) |
 | B059 | Lynx | [Lynx](../docs/browsers/directory.md) |
 | B060 | Maxthon | [Maxthon](../docs/browsers/directory.md) |
+| B061 | Mini-browser for agents | [Mini-browser](../docs/automation/agent-review.md) |
 | B062 | Min | [Min](../docs/browsers/directory.md) |
 | B063 | Playwright MCP by ExecuteAutomation | [ExecuteAutomation Playwright MCP](../docs/automation/agents-and-mcp.md) |
 | B064 | Browserbase MCP server | [Browserbase MCP example](../docs/automation/agents-and-mcp.md) |
 | B065 | n.eko | [n.eko](../docs/automation/remote-browsers.md) |
 | B066 | NetSurf | [NetSurf](../docs/browsers/directory.md) |
 | B067 | NetworkChuck Cloud Browser | [NetworkChuck Cloud Browser](../docs/automation/remote-browsers.md) |
+| B068 | Noi | [Noi](../docs/automation/agent-review.md) |
 | B070 | Nyxt | [Nyxt](../docs/browsers/directory.md) |
 | B071 | Octo Browser | [Octo Browser](../docs/antidetect/products/octo-browser.md) |
 | B072 | Onion Browser | [Onion Browser](../docs/browsers/directory.md) |
@@ -77,6 +80,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B079 | Playwright | [Playwright](../docs/automation/frameworks.md) |
 | B080 | playwright-computer-use | [Playwright Computer Use](../docs/automation/agents-and-mcp.md) |
 | B081 | Puppeteer | [Puppeteer](../docs/automation/frameworks.md) |
+| B082 | Puppeteer Official Examples | [Puppeteer examples](../docs/automation/runtime-comparison.md) |
 | B083 | PyDoll | [Pydoll](../docs/automation/frameworks.md) |
 | B084 | qutebrowser | [qutebrowser](../docs/browsers/directory.md) |
 | B085 | Requests | [Requests](../docs/extraction/ecosystem.md) |
@@ -87,6 +91,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B090 | Selenium Wire | [Selenium Wire](../docs/automation/frameworks.md) |
 | B091 | SeaMonkey | [SeaMonkey](../docs/browsers/directory.md) |
 | B092 | SRWare Iron | [SRWare Iron for Linux](../docs/browsers/directory.md) |
+| B094 | Tandem Browser | [Tandem Browser](../docs/automation/agent-review.md) |
 | B095 | TestMu AI | [TestMu AI](../docs/automation/remote-browsers.md) |
 | B096 | The Chromium Projects | [Chromium](../docs/browsers/directory.md) |
 | B097 | Tor Browser | [Tor Browser](../docs/browsers/directory.md) |
@@ -108,9 +113,12 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | P019 | RSSHub | [RSSHub](../docs/extraction/ecosystem.md) |
 | P021 | ScrapeGraph AI | [ScrapeGraphAI](../docs/extraction/ecosystem.md) |
 | P022 | ScrapeServ | [ScrapeServ](../docs/extraction/ecosystem.md) |
+| P023 | SearchApi | [SearchApi](../docs/extraction/source-types.md) |
 | P025 | Scrapy | [Scrapy](../docs/extraction/ecosystem.md) |
 | P026 | Skyvern | [Skyvern](../docs/automation/agents-and-mcp.md) |
+| P029 | Thunderbit | [Thunderbit](../docs/extraction/source-types.md) |
 | P031 | Vibetest MCP | [Vibetest MCP](../docs/automation/agents-and-mcp.md) |
+| P032 | Zapier | [Zapier](../docs/extraction/source-types.md) |
 | E002 | Awesome Browser Extensions for OSINT | [Awesome Browser Extensions for OSINT](../docs/index.md) |
 | E003 | Chrome extension source viewer | [Chrome extension source viewer](../docs/research/extensions.md) |
 | E005 | Hunchly | [Hunchly](../docs/research/extensions.md) |
@@ -132,19 +140,14 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B008 | AOL Desktop Gold | Decide whether integrated desktop suites belong in the browser matrix. |
 | B012 | BotBrowser | Record the publisher’s claims and the date. No effectiveness verdict. |
 | B015 | BrowserForge | Research context for synthetic data. Distinguish generated values from observations. |
-| B016 | Browser Harness | Check the current parent project before describing this separately. |
 | B017 | browsers.fyi | Check whether listed browser names correspond to distinct engines. |
 | B025 | Browsers.wiki | Secondary directory. Trace each capability back to primary documentation. |
 | B027 | Camofox Browser | Preserve the distinction between this project and B028. |
 | B029 | CCleaner Browser | Verify the publisher’s update policy. Remove unsupported safety labels. |
 | B032 | Comodo IceDragon | Check the date of the last shipping build before treating IceDragon as current. |
 | B042 | Free Browser | Keep the repository owner in the record because the product name is generic. |
-| B061 | Mini-browser for agents | Compare its page representation with a full browser’s rendered output. |
-| B068 | Noi | The board points to the owner’s fork. Preserve upstream attribution to lencx/Noi. |
 | B069 | Nook Browser | Check which builds are distributed and which platforms they cover. |
 | B078 | Patchright | Review as a derivative project. Keep protocol comparisons on upstream documentation. |
-| B082 | Puppeteer Official Examples | Useful source of examples. Check each example against a pinned release. |
-| B094 | Tandem Browser | Review where the user can intervene in a running task. |
 | B102 | Wannabrowser | Check what this diagnostic actually reports before citing it. |
 | B104 | Web-Use | Confirm the current repository and project scope before citing. |
 | P001 | AIL Project | Specialized analysis platform. Consider only if a later chapter covers downstream analysis. |
@@ -156,12 +159,9 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | P016 | Oxylabs.io | Also listed under Proxies & VPN. Keep one service record. |
 | P018 | Public API Lists | Useful for discovering documented data feeds. Verify each provider’s terms. |
 | P020 | Scraping APIs for Devs | A list of APIs. Cite the service provider for product claims. |
-| P023 | SearchApi | Distinguish search results from the full underlying document. |
 | P024 | Scrapfly | Compare data retention and response formats with self-hosted alternatives. |
 | P027 | SpiderSuite | Verify which outputs represent links, documents or extracted records. |
 | P028 | Thordata | Also under Proxies & VPN. Keep one service record. |
-| P029 | Thunderbit | Check whether data leaves the browser and who stores it. |
-| P032 | Zapier | General workflow glue. Keep outside the parser comparison. |
 | P033 | ZennoLab | Vendor example. Split orchestration claims from browser claims. |
 | E007 | Internet Archive | Check publisher and extension ID before merging with E010. |
 | E009 | Ubikron | Purpose needs independent verification before inclusion. |

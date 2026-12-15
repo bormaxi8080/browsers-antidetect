@@ -178,3 +178,75 @@
   reviewed: "2026-12-15"
   article: docs/extraction/content.md
   inventory: []
+
+- id: beautiful-soup
+  name: "Beautiful Soup"
+  category: "HTML parser"
+  website: https://www.crummy.com/software/BeautifulSoup/bs4/doc/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/parsers.md
+  inventory: []
+
+- id: lxml
+  name: "lxml"
+  category: "HTML and XML parser"
+  website: https://lxml.de/parsing.html
+  github: https://github.com/lxml/lxml
+  engine: null
+  license: BSD-3-Clause
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/parsers.md
+  inventory: []
+
+- id: cheerio
+  name: "Cheerio"
+  category: "HTML and XML processing"
+  website: https://cheerio.js.org/docs/basics/loading/
+  github: https://github.com/cheeriojs/cheerio
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/parsers.md
+  inventory: []
+
+- id: searchapi
+  name: "SearchApi"
+  category: "Search result API"
+  website: https://www.searchapi.io/docs/google
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/source-types.md
+  inventory: ["P023"]
+
+- id: thunderbit
+  name: "Thunderbit"
+  category: "Browser and cloud extraction"
+  website: https://thunderbit.com/blog/scraping-content-from-other-websites
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/source-types.md
+  inventory: ["P029"]
+
+- id: zapier
+  name: "Zapier"
+  category: "Workflow orchestration"
+  website: https://help.zapier.com/hc/en-us/articles/46177795420045-The-new-builder
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/source-types.md
+  inventory: ["P032"]

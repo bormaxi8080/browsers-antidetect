@@ -102,4 +102,10 @@ nav:
       - Network observation points: fingerprinting/network.md
       - Measuring distinctiveness: fingerprinting/measurement.md
       - Browser glossary: research/glossary.md
+  - Automation and data quality:
+      - Selecting a runtime: automation/runtime-comparison.md
+      - Agent review: automation/agent-review.md
+      - HTML parsers: extraction/parsers.md
+      - Data quality: extraction/data-quality.md
+      - Source selection: extraction/source-types.md
   - Research library: research/reading-list.md

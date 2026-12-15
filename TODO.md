@@ -24,6 +24,11 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] Add a second aggregate exercise on sample bias and confidence intervals. Include observations with unavailable and permission-restricted values as separate categories.
 
+## Automation and extraction
+
+- [ ] Compare the same malformed HTML fragment with named parser backends and document recovery differences. Keep the current single-article exercise deterministic.
+- [ ] Resolve the current owner and publication status of Web-Use (B104) before linking its repository. Confirm where hosted processors retain source documents before publishing retention comparisons.
+
 ## Deferred public documentation
 
 - [ ] Decide on public hosting, URL and deployment permissions separately. Keep deployment disabled until that decision.

@@ -310,3 +310,63 @@
   reviewed: "2026-12-15"
   article: docs/browsers/engines-and-products.md
   inventory: ["B086"]
+
+- id: puppeteer-examples
+  name: "Puppeteer examples"
+  category: "Example collection"
+  website: https://github.com/puppeteer/examples
+  github: https://github.com/puppeteer/examples
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/runtime-comparison.md
+  inventory: ["B082"]
+
+- id: browser-harness
+  name: "Browser Harness"
+  category: "Agent integration"
+  website: https://github.com/browser-use/browser-harness
+  github: https://github.com/browser-use/browser-harness
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agent-review.md
+  inventory: ["B016"]
+
+- id: mini-browser
+  name: "Mini-browser"
+  category: "Agent interface"
+  website: https://github.com/runablehq/mini-browser
+  github: https://github.com/runablehq/mini-browser
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agent-review.md
+  inventory: ["B061"]
+
+- id: noi
+  name: "Noi"
+  category: "AI workspace"
+  website: https://github.com/lencx/Noi
+  github: https://github.com/lencx/Noi
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agent-review.md
+  inventory: ["B068"]
+
+- id: tandem-browser
+  name: "Tandem Browser"
+  category: "Shared browser"
+  website: https://github.com/hydro13/tandem-browser
+  github: https://github.com/hydro13/tandem-browser
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agent-review.md
+  inventory: ["B094"]
