@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.12.0) · 2026-12-15
+
 ### Added
 
 - Added offline coverage, metadata and age reports plus a scheduled, read-only [source review](.github/workflows/maintenance.yml) for links, releases and GitHub repository changes.

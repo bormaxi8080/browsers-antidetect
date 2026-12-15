@@ -11,7 +11,7 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [0.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.9.0) | [Automation and extraction](docs/automation/runtime-comparison.md) | Choose a controller, parser or runtime and test a small extraction offline. |
 | [0.10.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.10.0) | [Research library](docs/research/bibliography.md) | Find studies and primary sources, reproduce a literature review and export references. |
 | [0.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.11.0) | [Web intelligence](docs/research/web-intelligence.md) | Document changes, provenance and reproducibility in a reviewable evidence bundle. |
-| 0.12.0 | Maintenance | Check references and metadata on a schedule and triage the reports. |
+| [0.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.12.0) | [Maintenance](reports/README.md) | Check references and metadata on a schedule and triage the reports. |
 
 ## Later
 
