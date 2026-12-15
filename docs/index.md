@@ -39,6 +39,8 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 **Profile research** · [Product comparison](antidetect/comparison.md) · [Evidence labels](antidetect/terminology.md) · [Profile security](antidetect/profile-security.md) · [Profile update review](antidetect/update-security.md)
 
+**Fingerprinting reference** · [Web observations](fingerprinting/web-observations.md) · [Headers and locale](fingerprinting/headers-locale.md) · [Rendering and audio](fingerprinting/rendering.md) · [Hardware and permissions](fingerprinting/permissions.md) · [Network observation points](fingerprinting/network.md) · [Measuring distinctiveness](fingerprinting/measurement.md) · [Browser glossary](research/glossary.md)
+
 ## Tool and project index
 
 The index groups projects by the question they can help answer. Entries link to upstream sources. The starting collection came from the [OSINTech Dashboard](https://start.me/p/nRz81L/osintech-dashboard). This selection prioritizes projects used in the guide and records important naming or scope differences. Sources were reviewed on 15 December 2026.

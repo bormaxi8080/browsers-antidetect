@@ -94,4 +94,12 @@ nav:
       - Incogniton: antidetect/products/incogniton.md
       - Dolphin Anty: antidetect/products/dolphin-anty.md
       - Donut Browser: antidetect/products/donut-browser.md
+  - Fingerprinting reference:
+      - Web observations: fingerprinting/web-observations.md
+      - Headers and locale: fingerprinting/headers-locale.md
+      - Rendering and audio: fingerprinting/rendering.md
+      - Hardware and permissions: fingerprinting/permissions.md
+      - Network observation points: fingerprinting/network.md
+      - Measuring distinctiveness: fingerprinting/measurement.md
+      - Browser glossary: research/glossary.md
   - Research library: research/reading-list.md

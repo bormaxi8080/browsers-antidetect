@@ -1,6 +1,7 @@
 """Regression checks for catalog inputs, provenance and offline exercises."""
 
 import json
+import math
 import re
 import unittest
 from unittest.mock import patch
@@ -66,6 +67,17 @@ class GuideTests(unittest.TestCase):
     def test_catalog_output_is_current(self):
         output = catalog.catalog_page(self.groups, len(self.records), catalog.navigation())
         self.assertEqual(output, (catalog.ROOT / catalog.CATALOG).read_text(encoding="utf-8"))
+
+    def test_measurement_example(self):
+        raw = (catalog.ROOT / "docs/examples/measurements.json").read_text(encoding="utf-8")
+        sample = json.loads(raw)
+        before, after = sample["before"], sample["after"]
+        frequencies = [before.count(x) for x in set(before)]
+        probabilities = [n / len(before) for n in frequencies]
+        self.assertAlmostEqual(-sum(p * math.log2(p) for p in probabilities), 1.75)
+        self.assertEqual(frequencies.count(1) / len(before), 0.25)
+        pairs = [(a, b) for a, b in zip(before, after, strict=True) if b is not None]
+        self.assertEqual((sum(a == b for a, b in pairs), len(pairs)), (6, 7))
 
     def test_article_example(self):
         docs = catalog.ROOT / "docs"

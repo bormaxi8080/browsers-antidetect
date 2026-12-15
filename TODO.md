@@ -20,6 +20,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] For each [product review](docs/antidetect/comparison.md), add dated legal entities, incident references, policy changes and independent findings when a source identifies the exact component and revision. Record unresolved conflicts.
 - [ ] Use authorized synthetic workspaces to study offline revocation, recovery and cache deletion. Publish sanitized observations separately from vendor statements.
 
+## Fingerprinting
+
+- [ ] Add a second aggregate exercise on sample bias and confidence intervals. Include observations with unavailable and permission-restricted values as separate categories.
+
 ## Deferred public documentation
 
 - [ ] Decide on public hosting, URL and deployment permissions separately. Keep deployment disabled until that decision.

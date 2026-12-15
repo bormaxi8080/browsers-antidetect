@@ -1,0 +1,23 @@
+{
+  "unit": "One synthetic instance per array position. Null indicates missing follow-up.",
+  "before": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C",
+    "D"
+  ],
+  "after": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C",
+    null
+  ]
+}

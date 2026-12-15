@@ -4,7 +4,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
 
-[Version 0.7.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 0.8.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Release policy](CONTRIBUTING.md#releases)
 
 ## Three ways into the guide
 
@@ -38,6 +38,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 **History and trust** · [Release timeline](docs/browsers/timeline.md) · [Browser graveyard](docs/browsers/graveyard.md) · [Ownership map](docs/browsers/ownership.md) · [Security advisories](docs/browsers/security-advisories.md) · [Browser supply chain](docs/browsers/supply-chain.md)
 
 **Profile research** · [Product comparison](docs/antidetect/comparison.md) · [Evidence labels](docs/antidetect/terminology.md) · [Profile security](docs/antidetect/profile-security.md) · [Profile update review](docs/antidetect/update-security.md)
+
+**Fingerprinting reference** · [Web observations](docs/fingerprinting/web-observations.md) · [Headers and locale](docs/fingerprinting/headers-locale.md) · [Rendering and audio](docs/fingerprinting/rendering.md) · [Hardware and permissions](docs/fingerprinting/permissions.md) · [Network observation points](docs/fingerprinting/network.md) · [Measuring distinctiveness](docs/fingerprinting/measurement.md) · [Browser glossary](docs/research/glossary.md)
 
 ## A parser can be correct and still miss 97 links
 

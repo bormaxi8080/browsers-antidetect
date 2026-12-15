@@ -65,3 +65,5 @@ Among the three comparable events there are two JA3 groups and one JA4 group. De
 For a reproducible report, record the observer, time window, client and server roles, transport, method and software version, counting unit, and missing values. Publish aggregate counts or synthetic examples when individual observations are unnecessary.
 
 [Browser-visible signals](browser-signals.md) · [How to interpret uniqueness](reading-a-study.md) · [Browser versions](../browsers/releases.md)
+
+[Map transport layers and observation points](network.md)

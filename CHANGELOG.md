@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.8.0) · 2026-12-15
+
+### Added
+- Added a [browser glossary](docs/research/glossary.md), [signal reference](docs/fingerprinting/web-observations.md) and [network observation map](docs/fingerprinting/network.md).
+- Published a tested [measurement exercise](docs/fingerprinting/measurement.md) separating entropy, uniqueness, stability and linkage errors.
+
 ## [0.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.7.0) · 2026-12-15
 
 ### Added

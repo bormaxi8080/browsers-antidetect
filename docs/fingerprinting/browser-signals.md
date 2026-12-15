@@ -36,3 +36,5 @@ Imagine a report containing two viewport widths, 1280 and 960 CSS pixels. The sa
 Likewise, a site can report different storage behavior in two contexts while a network observer reports the same TLS client family. Each observer describes a different layer. Keep those results in separate columns.
 
 [Read a fingerprinting study](reading-a-study.md) · [Compare JA3 and JA4](ja3-ja4.md) · [Check profile boundaries](../antidetect/profile-boundaries.md)
+
+[Explore the signal families](web-observations.md) · [Calculate distinctiveness](measurement.md)
