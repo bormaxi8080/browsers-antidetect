@@ -24,10 +24,12 @@ function notify(message) {
   timer = setTimeout(() => $("#toast").textContent = "", 2400)
 }
 let db, sections, connections, route, params, index, saved
+let dark = read("dark", matchMedia("(prefers-color-scheme: dark)").matches) === true
+document.documentElement.dataset.theme = dark ? "dark" : "light"
 const pageSize = 12
 const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
 const back = () => `<a class="back" href="${h(link("catalog", params))}">${icon("arrow-left")} Back to catalog</a>`
-const groupLabel = group => labels[group]?.[0] || "All resources"
+const groupLabel = group => Object.hasOwn(labels,group) ? labels[group][0] : "All resources"
 const count = text => `<span class="count">${text}</span>`
 
 function mark(r) {
@@ -39,11 +41,13 @@ function mark(r) {
 function header() {
   const nav = [["catalog","Catalog"],["compare","Compare"+(chosen().length ? " ("+chosen().length+")" : "")],["ecosystem","Ecosystem"],["library","Library"],["downloads","Downloads"]]
   $("#header").innerHTML = `<div class="wrap top">
-    <a class="wordmark" href="#catalog"><img src="brand.svg" alt="" width="38" height="38">Browsers &amp; Antidetect</a>
-    <nav aria-label="Main">${nav.map(([dest, label]) => `<a href="${h(dest === 'compare' ? toCompare() : dest === 'catalog' ? link('catalog',{ids:params.ids}) : link(dest))}" ${dest === route ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
+    <a class="wordmark" href="${h(link('catalog',{ids:params.ids}))}"><img src="brand.svg" alt="" width="38" height="38">Browsers &amp; Antidetect</a>
+    <nav id="nav" aria-label="Main">${nav.map(([dest, label]) => `<a href="${h(dest === 'compare' ? toCompare() : dest === 'catalog' ? link('catalog',{ids:params.ids}) : link(dest,{ids:params.ids}))}" ${dest === route ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
       ${ext("guide/", "Field guide")}</nav>
     <div class="utilities">
       <a class="square" aria-label="Saved resources" title="Saved resources" href="${h(link('catalog',{saved:1,ids:params.ids}))}" data-current="${!!params.saved}">${icon("bookmark")}${saved.size ? count(saved.size) : ""}</a>
+      ${action("theme", "Dark theme", dark ? "sun" : "moon", dark)}
+      <button class="square mobile-nav" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-act="menu">${icon("menu")}</button>
       <a href="${repo}" class="square gh" aria-label="GitHub repository" title="GitHub repository">
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.2c-3.24.7-3.93-1.37-3.93-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.78 1.2 1.78 1.2 1.04 1.79 2.73 1.28 3.4.98.1-.75.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.75 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.2a11 11 0 0 1 5.83 0c2.22-1.52 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.17v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></svg>
       </a>
@@ -55,19 +59,21 @@ function hero() {
     <div><div class="eyebrow"><i></i> OSINTech field guide <span>v${db.version}</span></div>
     <h1>Browser catalog</h1>
     <p>Explore ${db.records.length} browsers, tools and research resources.</p>
-    ${input(params.q, "Search browsers, tools, engines, and more…")}</div>
+    ${input(params.q, matchMedia("(max-width:570px)").matches ? "Search the catalog…" : "Search browsers, tools, engines, and more…")}</div>
     <div class="art" aria-hidden="true">${["google-chrome","mozilla-firefox","apple-safari"].map((id,i) =>
       `<span class="sat s${i}">${mark(index.get(id))}</span>`).join("")}</div>
   </div></section>`
 }
 
 function sidebar() {
-  const categories = ["", ...Object.keys(db.groups)].map(group => {
-    const n = select(db.records, {...params, group}, saved).length
+  const entries = ["", ...Object.keys(db.groups)].map(group => [group,select(db.records, {...params, group}, saved).length])
+  const categories = entries.map(([group,n]) => {
     return `<a href="${h(go({group}))}" ${(params.group || "") === group ? 'aria-current="true"' : ""}>
       ${icon(labels[group]?.[1] || "layout-grid")}${groupLabel(group)}<span>${n}</span></a>`
   }).join("")
-  return `<aside><h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
+  return `<aside><label class="box mobile-group">${icon("layout-grid")}Category
+    <select id="group" aria-label="Category">${entries.map(([key,n]) => `<option value="${key}" ${params.group === key ? "selected" : ""}>${groupLabel(key)} (${n})</option>`).join("")}</select>${icon("chevron-down")}</label>
+    <h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
     <a class="aside-link" href="${h(go({saved: params.saved ? "" : "1"}))}">${icon("bookmark")}Saved${count(saved.size)}</a>
     <a class="aside-link" href="#downloads">${icon("download")}Download data</a></aside>`
 }
@@ -184,7 +190,8 @@ function render() {
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
-  else $("#main").innerHTML = detail(index.get(route.slice("resource/".length)))
+  else if (route.startsWith("resource/")) $("#main").innerHTML = detail(index.get(route.slice("resource/".length)))
+  else $("#main").innerHTML = empty("Page not found")
   document.title = ($("#main h1")?.textContent || "Catalog") + " · Browsers & Antidetect"
 }
 
@@ -269,6 +276,7 @@ function setup() {
   })
   window.addEventListener("hashchange", () => {
     render()
+    $("#main").focus({preventScroll:true})
     if (params.page) $("#results")?.scrollIntoView()
     else window.scrollTo(0, 0)
   })
@@ -276,6 +284,7 @@ function setup() {
     if (e.target.id === "query") updateQuery({q:e.target.value})
   })
   document.addEventListener("change", e => {
+    if (e.target.id === "group") location.hash = go({group:e.target.value})
     if (e.target.id === "node") location.hash = go({node:e.target.value})
     if (e.target.id === "sort") {
       updateQuery({sort:e.target.value})
@@ -283,6 +292,12 @@ function setup() {
     }
   })
   document.addEventListener("keydown", e => {
+    if ($("dialog[open]")) return
+    if (e.key === "Escape" && $("#nav.open")) {
+      $("#nav").classList.remove("open")
+      $(".mobile-nav").setAttribute("aria-expanded","false")
+      $(".mobile-nav").focus()
+    }
     if (e.key === "/" && !e.ctrlKey && !e.altKey && !e.metaKey && !e.target.closest("input,select,textarea")) {
       e.preventDefault()
       if (!$("#query")) { history.pushState(null, "", "#catalog"); render() }
@@ -298,6 +313,18 @@ function setup() {
     const button = e.target.closest("[data-act]")
     if (!button) return
     const [act, id] = button.dataset.act.split(":")
+    if (act === "menu") {
+      const shown = $("#nav").classList.toggle("open")
+      button.setAttribute("aria-expanded", String(shown))
+      if (shown) $("#nav a").focus()
+    }
+    if (act === "theme") {
+      dark = !dark
+      document.documentElement.dataset.theme = dark ? "dark" : "light"
+      persist("dark",dark)
+      header()
+      $('[data-act="theme"]').focus({preventScroll:true})
+    }
     if (act === "filter") $("#filters").showModal()
     if (act === "close") $("#filters").close()
     if (act === "reset") for (const name of filterKeys) $("#facets").elements[name].value = ""
@@ -317,13 +344,17 @@ function setup() {
       else saved.add(id)
       persist("saved", [...saved])
       render()
+      ($(`[data-act="save:${id}"]`) || $("#main")).focus({preventScroll:true})
       notify(saved.has(id) ? "Saved on this device" : "Removed from saved")
     }
     if (act === "share") {
       try { await navigator.clipboard.writeText(location.href); notify("Link copied") }
       catch { notify("Copy the URL from your address bar") }
     }
-    if (["grid","list"].includes(act)) updateQuery({view:act})
+    if (["grid","list"].includes(act)) {
+      updateQuery({view:act})
+      $(`[data-act="${act}"]`).focus({preventScroll:true})
+    }
   })
 }
 

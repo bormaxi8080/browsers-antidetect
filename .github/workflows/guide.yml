@@ -37,3 +37,8 @@ jobs:
           package-manager-cache: false
       - name: Check catalog behavior against the build
         run: npm test
+      - name: Test browser journeys and accessibility
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+          npm run test:browser

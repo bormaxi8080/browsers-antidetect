@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.19.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.19.0) · 2026-12-16
+
+### Added
+
+- Add theme controls, keyboard focus management, mobile navigation and checks for historical tag links.
+- Run browser journeys and automated accessibility checks against the built site in GitHub Actions.
+
 ## [0.18.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.18.0) · 2026-12-16
 
 ### Added

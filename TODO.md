@@ -17,6 +17,10 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 - [ ] Review mobile editions separately where the publisher only documents desktop builds. Confirm the app, engine and profile storage for each affected build before adding missing facets.
 - [ ] Check publisher and ownership changes against dated announcements. Preserve conflicting reports with their review dates.
 
+## Manual accessibility review
+
+- [ ] Review the catalog and guide with VoiceOver and NVDA. Check the comparison table on physical phones and document any differences from the automated tests.
+
 ## Research queue
 
 - [ ] Resolve pending bookmark identities in small batches. Preserve the original ID and attach a primary source, a dated review and a guide link before marking an entry published.
@@ -63,7 +67,7 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Publication checklist
 
-- [ ] Provide accessible navigation, keyboard search, theme controls and links to historical snapshots.
-- [ ] Test platform and engine filters, comparisons, interactive diagrams and CSV export.
+- [x] Provide accessible navigation, keyboard search, theme controls and links to historical snapshots.
+- [x] Test platform and engine filters, comparisons, interactive diagrams and CSV export.
 - [ ] Verify the public URL and deployment permissions. Publish only the built guide and public data.
 - [ ] Document compatibility for paths, catalog IDs, export fields and links to older versions.

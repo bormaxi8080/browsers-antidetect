@@ -9,8 +9,18 @@ theme:
   language: en
   font: false
   palette:
-    primary: blue grey
-    accent: teal
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Use dark theme
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Use light theme
   features:
     - navigation.sections
     - navigation.footer

@@ -72,3 +72,61 @@ test("diagram links, dated evidence and statistics drill down to sources", async
   await page.locator(".bar").filter({hasText:"Antidetect"}).click()
   await expect(page.locator(".results > .toolbar h2")).toContainText("Antidetect")
 })
+
+import AxeBuilder from "@axe-core/playwright"
+
+test("keyboard access, themes, modal focus and WCAG checks", async ({page}) => {
+  await page.goto("./")
+  await page.keyboard.press("Tab")
+  await expect(page.locator(".skip")).toBeFocused()
+  await page.keyboard.press("Enter")
+  await expect(page.locator("main")).toBeFocused()
+  await page.getByRole("button",{name:"Filters"}).click()
+  await page.keyboard.press("/")
+  await expect(page.getByRole("dialog")).toBeVisible()
+  await page.keyboard.press("Escape")
+  await expect(page.getByRole("button",{name:"Filters"})).toBeFocused()
+  for (const mode of ["light","dark"]) {
+    if (mode === "dark") {
+      await page.getByRole("button",{name:"Dark theme"}).click()
+      await page.reload()
+    }
+    await expect(page.locator("html")).toHaveAttribute("data-theme",mode)
+    const {violations} = await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze()
+    expect(violations.map(v => [v.id, v.nodes[0].target, v.nodes[0].failureSummary])).toEqual([])
+  }
+})
+
+test("all major routes fit a narrow phone", async ({page}) => {
+  await page.setViewportSize({width:360,height:800})
+  for (const path of ["catalog","catalog?view=list","resource/kameleo","compare?ids=brave,chromium,apple-safari",
+    "library","downloads","ecosystem?view=family","ecosystem?view=ownership","ecosystem?view=timeline","ecosystem?view=statistics"]) {
+    await page.goto("./#"+path)
+    await page.waitForFunction(() => !!document.querySelector("main h1"))
+    await page.evaluate(() => document.fonts.ready)
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+    expect(await page.evaluate(() => document.documentElement.scrollWidth),path).toBeLessThanOrEqual(360)
+    if (process.env.CAPTURE && path === "catalog") await page.screenshot({path:"screenshots/phone.png"})
+  }
+})
+
+test("release history links to matching tags and query text stays inert", async ({page}) => {
+  await page.goto("./#downloads")
+  const first = page.locator(".files").last().getByRole("link").first()
+  const version = (await first.innerText()).split(" ")[0]
+  await expect(first).toHaveAttribute("href","https://github.com/bormaxi8080/browsers-antidetect/tree/"+version)
+  await page.goto("./#catalog?q="+encodeURIComponent('"><img src=x>'))
+  await expect(page.getByRole("searchbox")).toHaveValue('"><img src=x>')
+  await expect(page.locator('img[src=x]')).toHaveCount(0)
+})
+
+test("phone menu and category selector remain usable", async ({page}) => {
+  await page.setViewportSize({width:360,height:800})
+  await page.goto("./")
+  await page.getByRole("button",{name:"Menu"}).click()
+  await expect(page.getByRole("navigation",{name:"Main"})).toBeVisible()
+  await page.keyboard.press("Escape")
+  await expect(page.getByRole("button",{name:"Menu"})).toBeFocused()
+  await page.locator("#group").selectOption("antidetect")
+  await expect(page.locator(".results > .toolbar h2")).toContainText("Antidetect")
+})
