@@ -27,7 +27,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 ## More field guides
 
-**Browser automation** · [Remote and cloud browsers](docs/automation/remote-browsers.md)
+**Browser automation** · [Remote and cloud browsers](docs/automation/remote-browsers.md) · [Automation frameworks](docs/automation/frameworks.md) · [Protocol map](docs/automation/protocols.md)
 
 ## A parser can be correct and still miss 97 links
 

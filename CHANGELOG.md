@@ -7,6 +7,7 @@ This log tracks changes to the English field guide and its data. Versions follow
 ### Added
 
 - Compared seven remote browser options by execution location, session ownership and retention questions.
+- Added a framework comparison and a protocol map for WebDriver, BiDi, CDP and MCP.
 
 ## [0.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.1.0) · 2026-12-15
 
