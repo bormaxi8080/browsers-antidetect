@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.11.0) · 2026-12-15
+
+### Added
+- Added [historical source checks](docs/research/web-intelligence.md), public dataset guidance, extension identity review and a [reusable report](docs/research/report-template.md).
+- Linked a [synthetic evidence bundle](docs/research/provenance.md) to verified file digests and the parser output. Reviewed FREE Browser, Nook and Public API Lists.
+
 ## [0.10.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.10.0) · 2026-12-15
 
 ### Added

@@ -8,9 +8,9 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 
 | Status | Bookmarks |
 | --- | ---: |
-| [Published](#published) | 108 |
+| [Published](#published) | 111 |
 | [Partial](#partial) | 1 |
-| [Pending](#pending) | 31 |
+| [Pending](#pending) | 28 |
 | [Excluded](#excluded) | 13 |
 
 ## Published
@@ -43,6 +43,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B039 | Epic Privacy Browser | [Epic Privacy Browser](../docs/browsers/directory.md) |
 | B040 | Firefox | [Mozilla Firefox](../docs/browsers/directory.md) |
 | B041 | Floorp | [Floorp](../docs/browsers/directory.md) |
+| B042 | Free Browser | [FREE Browser](../docs/browsers/directory.md) |
 | B043 | GNOME Web (Epiphany) | [GNOME Web / Epiphany](../docs/browsers/directory.md) |
 | B044 | GoLogin | [GoLogin](../docs/antidetect/products/gologin.md) |
 | B045 | Google Chrome | [Google Chrome](../docs/browsers/directory.md) |
@@ -69,6 +70,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B066 | NetSurf | [NetSurf](../docs/browsers/directory.md) |
 | B067 | NetworkChuck Cloud Browser | [NetworkChuck Cloud Browser](../docs/automation/remote-browsers.md) |
 | B068 | Noi | [Noi](../docs/automation/agent-review.md) |
+| B069 | Nook Browser | [Nook](../docs/browsers/directory.md) |
 | B070 | Nyxt | [Nyxt](../docs/browsers/directory.md) |
 | B071 | Octo Browser | [Octo Browser](../docs/antidetect/products/octo-browser.md) |
 | B072 | Onion Browser | [Onion Browser](../docs/browsers/directory.md) |
@@ -110,6 +112,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | P011 | Xberg (formerly Kreuzberg) | [Xberg](../docs/extraction/ecosystem.md) |
 | P015 | NanoBrowser | [NanoBrowser](../docs/automation/agents-and-mcp.md) |
 | P017 | Pipet | [Pipet](../docs/extraction/ecosystem.md) |
+| P018 | Public API Lists | [Public API Lists](../docs/research/public-data.md) |
 | P019 | RSSHub | [RSSHub](../docs/extraction/ecosystem.md) |
 | P021 | ScrapeGraph AI | [ScrapeGraphAI](../docs/extraction/ecosystem.md) |
 | P022 | ScrapeServ | [ScrapeServ](../docs/extraction/ecosystem.md) |
@@ -145,8 +148,6 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B027 | Camofox Browser | Preserve the distinction between this project and B028. |
 | B029 | CCleaner Browser | Verify the publisher’s update policy. Remove unsupported safety labels. |
 | B032 | Comodo IceDragon | Check the date of the last shipping build before treating IceDragon as current. |
-| B042 | Free Browser | Keep the repository owner in the record because the product name is generic. |
-| B069 | Nook Browser | Check which builds are distributed and which platforms they cover. |
 | B078 | Patchright | Review as a derivative project. Keep protocol comparisons on upstream documentation. |
 | B102 | Wannabrowser | Check what this diagnostic actually reports before citing it. |
 | B104 | Web-Use | Confirm the current repository and project scope before citing. |
@@ -157,7 +158,6 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | P012 | Melissa | Check the project spelling, authorship and intended dataset. |
 | P013 | Monstro | Keep the product listing distinct from its channel at P014. |
 | P016 | Oxylabs.io | Also listed under Proxies & VPN. Keep one service record. |
-| P018 | Public API Lists | Useful for discovering documented data feeds. Verify each provider’s terms. |
 | P020 | Scraping APIs for Devs | A list of APIs. Cite the service provider for product claims. |
 | P024 | Scrapfly | Compare data retention and response formats with self-hosted alternatives. |
 | P027 | SpiderSuite | Verify which outputs represent links, documents or extracted records. |

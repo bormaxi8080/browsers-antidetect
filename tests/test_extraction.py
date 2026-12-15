@@ -1,5 +1,6 @@
 """The article extractor runs against local, synthetic markup only."""
 
+import hashlib
 import json
 import unittest
 from pathlib import Path
@@ -8,6 +9,15 @@ from docs.examples.extract_article import extract
 
 
 class ExtractionTests(unittest.TestCase):
+    def test_manifest(self):
+        root = Path(__file__).resolve().parents[1] / "docs/examples"
+        sample = json.loads((root / "article-observation.json").read_text(encoding="utf-8"))
+        self.assertEqual([row["path"] for row in sample["sources"]], ["article.html", "extract_article.py"])
+        for source in sample["sources"]:
+            self.assertEqual(hashlib.sha256((root / source["path"]).read_bytes()).hexdigest(), source["sha256"])
+        self.assertIsNone(sample["capture_time"])
+        self.assertEqual(sample["result"], extract((root / "article.html").read_text(encoding="utf-8")))
+
     def test_documented_output(self):
         docs = Path(__file__).resolve().parents[1] / "docs"
         example = (docs / "examples/article.html").read_text(encoding="utf-8")

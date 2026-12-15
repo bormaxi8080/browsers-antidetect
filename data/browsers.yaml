@@ -611,3 +611,27 @@
   reviewed: "2026-12-15"
   article: docs/browsers/graveyard.md
   inventory: ["B014"]
+
+- id: free-browser
+  name: "FREE Browser"
+  category: "Additional edition"
+  website: https://github.com/woheller69/browser
+  github: https://github.com/woheller69/browser
+  engine: null
+  license: GPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B042"]
+
+- id: nook-browser
+  name: "Nook"
+  category: "Additional edition"
+  website: https://github.com/nook-browser/Nook
+  github: https://github.com/nook-browser/Nook
+  engine: null
+  license: GPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B069"]

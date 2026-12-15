@@ -29,3 +29,5 @@ For a local capture tool that supports the example, use only the [synthetic arti
 For a lookup-only tool, document how it identifies an existing archive entry. Avoid submitting private URLs, internal addresses or session-bearing links. If an extension cannot handle a local fixture, record that limitation.
 
 *Listings reviewed 15 December 2026. No extensions were installed or audited.* [Verify a capture](../preservation/verify-a-capture.md) · [Collection tools](../extraction/ecosystem.md)
+
+[Match an extension to a historical listing](extension-review.md)

@@ -1,0 +1,25 @@
+{
+  "id": "garden-001",
+  "kind": "synthetic reference",
+  "sources": [
+    {
+      "path": "article.html",
+      "sha256": "83904e3e327a6bf49c1511a6f1e2516d82f650cee6d7311ac8dc885eb29fb1f8"
+    },
+    {
+      "path": "extract_article.py",
+      "sha256": "a474edcd728c75377fbea341684eff9ef5ba9641afe6ed92c97368d434c69aa3"
+    }
+  ],
+  "runtime": "Python 3.12",
+  "capture_time": null,
+  "generator": null,
+  "result": {
+    "title": "Garden log",
+    "date": "2026-04-09",
+    "paragraphs": [
+      "Three seedlings appeared on Tuesday.",
+      "The north tray remained empty."
+    ]
+  }
+}

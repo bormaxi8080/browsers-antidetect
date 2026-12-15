@@ -45,6 +45,8 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 **Research methods** · [Research methodology](research/methodology.md) · [Research sources](research/collections.md)
 
+**Web research practice** · [Historical web research](research/web-intelligence.md) · [Public data extraction](research/public-data.md) · [Website technology evidence](research/technology-evidence.md) · [Extension provenance](research/extension-review.md) · [Evidence provenance](research/provenance.md) · [Report template](research/report-template.md)
+
 ## Tool and project index
 
 The index groups projects by the question they can help answer. Entries link to upstream sources. The starting collection came from the [OSINTech Dashboard](https://start.me/p/nRz81L/osintech-dashboard). This selection prioritizes projects used in the guide and records important naming or scope differences. Sources were reviewed on 15 December 2026.

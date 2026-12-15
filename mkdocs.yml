@@ -115,4 +115,11 @@ nav:
   - Research methods:
       - Research methodology: research/methodology.md
       - Research sources: research/collections.md
+  - Web research practice:
+      - Historical web research: research/web-intelligence.md
+      - Public data extraction: research/public-data.md
+      - Website technology evidence: research/technology-evidence.md
+      - Extension provenance: research/extension-review.md
+      - Evidence provenance: research/provenance.md
+      - Report template: research/report-template.md
   - Research library: research/reading-list.md

@@ -34,6 +34,11 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify missing identifiers and companion datasets against proceedings. Track preprints and extended versions under a single citation key.
 - [ ] Expand historical coverage beyond the initial eight records. Record each study’s sampling frame and conflicts of interest where disclosed.
 
+## Web intelligence
+
+- [ ] Recover original listing IDs for E007, E009, E011 and E012. Check publisher, consent boundaries and output retention before merging any similarly named records.
+- [ ] Add an openly licensed archive with a known missing resource. Test offline replay and record the difference between available and recovered content.
+
 ## Deferred public documentation
 
 - [ ] Decide on public hosting, URL and deployment permissions separately. Keep deployment disabled until that decision.

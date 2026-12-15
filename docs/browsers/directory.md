@@ -83,6 +83,8 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Lunascape](https://www.lunascape.org/en/download) | The publisher separates desktop and mobile downloads. Identify the edition before citing historical features. |
 | [UC Browser](https://www.ucweb.com/) | The publisher offers desktop and mobile entry points. Record the store, region and edition with a feature claim. |
 | [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Fedora describes a Firefox ESR derivative with bundled extensions. Record the distribution revision separately. |
+| [FREE Browser](https://github.com/woheller69/browser) | The project documents script support and cookie banner controls. Match the repository owner when comparing products with similar names. |
+| [Nook](https://github.com/nook-browser/Nook) | The publisher distinguishes Mac beta builds from releases. Record hardware requirements and the exact channel. |
 
 ## A practical example
 
