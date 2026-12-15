@@ -31,6 +31,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **Privacy reviews** · [Profile storage](docs/browsers/profile-storage.md) · [Managed browser architecture](docs/antidetect/architecture.md) · [Browser privacy comparison](docs/fingerprinting/privacy-comparison.md) · [Research tools](docs/fingerprinting/research-tools.md) · [Updates and maintenance](docs/browsers/update-maintenance.md)
 
+**Web intelligence** · [Scraping ecosystem](docs/extraction/ecosystem.md)
+
 ## A parser can be correct and still miss 97 links
 
 One dashboard widget showed ten links in its preview and 107 after expansion. A parser could read every visible link correctly and still capture only **9.3%** of the list.

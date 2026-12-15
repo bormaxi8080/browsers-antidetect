@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+### Added
+
+- Mapped the extraction workflow from permitted sources and browser rendering to structured records and field checks.
+
 ## [0.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.3.0) · 2026-12-15
 
 ### Added

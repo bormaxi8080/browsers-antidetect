@@ -54,4 +54,6 @@ nav:
       - Browser privacy comparison: fingerprinting/privacy-comparison.md
       - Research tools: fingerprinting/research-tools.md
       - Updates and maintenance: browsers/update-maintenance.md
+  - Web intelligence:
+      - Scraping ecosystem: extraction/ecosystem.md
   - Research library: research/reading-list.md
