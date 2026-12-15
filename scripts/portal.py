@@ -83,6 +83,49 @@ def write_json(target, value):
     target.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
+
+def graph(markdown):
+    """Read the named edges in our documented Mermaid subset. Fail on new syntax."""
+    block = markdown.split("```mermaid\nflowchart LR\n", 1)[1].split("```", 1)[0]
+    names, edges = {}, []
+    node = r"(\w+)(?:\[([^\]]+)\])?"
+    for line in block.strip().splitlines():
+        match = re.fullmatch(node + r" -->\|([^|]+)\| " + node, line.strip())
+        catalog.require(match, f"Unsupported diagram edge {line}")
+        left, first, verb, right, second = match.groups()
+        if first:
+            names[left] = first
+        if second:
+            names[right] = second
+        edges.append((left, verb, right))
+    return [[names.get(a, a), verb, names.get(b, b)] for a, verb, b in edges]
+
+
+def events(markdown):
+    items = []
+    for line in markdown.splitlines():
+        if not line.startswith("| ") or line.startswith(("| Date ", "| ---")):
+            continue
+        day, event, meaning = (c.strip() for c in line.strip("|").split("|"))
+        link = re.search(r"\[([^\]]+)\]\(([^)]+)\)", event)
+        catalog.require(link, f"Missing timeline citation {day}")
+        title, url = link.groups()
+        if not url.startswith("https://"):
+            catalog.require(url in {"graveyard.md", "ownership.md"}, f"Invalid timeline source {url}")
+            url = route("docs/browsers/" + url)
+        items.append({"date": day, "event": event.replace(link.group(), title), "url": url, "note": meaning})
+    catalog.require(items, "Missing timeline")
+    return items
+
+
+def ecosystem():
+    def article(slug):
+        return (ROOT / "docs/browsers" / (slug + ".md")).read_text(encoding="utf-8")
+
+    return {"family": graph(article("family-tree")), "ownership": graph(article("ownership")),
+            "timeline": events(article("timeline"))}
+
+
 def assemble(out):
     data = dataset()
     pages = catalog.navigation()
@@ -108,7 +151,8 @@ def assemble(out):
     index = json.loads((SITE / "search.json").read_text(encoding="utf-8"))
     sections = search_sections(index["items"], pages)
     write_json(out / "sections.json", sections)
-    for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js"):
+    write_json(out / "ecosystem.json", ecosystem())
+    for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")
     (out / ".nojekyll").touch()

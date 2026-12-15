@@ -40,3 +40,9 @@ For browser tests, run `npm ci`, `npx playwright install chromium` and `npm run 
 Filters intersect. Platform, engine and JavaScript runtime must belong to one variant. A blank field does not match a selected value. A record can list several storage modes or channels across its product family. The release link is the publisher's source. Review dates are editorial dates.
 
 Choose **Compare** on up to four cards and open **Compare** in the header. Comparison IDs travel in the URL. Remove a column with its close button. Use **Back to catalog** to preserve selections and filters. The export menu on the catalog downloads all matching records, including later pages. On the comparison page it downloads just the selected columns as records. Both use the same JSON envelope and CSV columns as the full dataset.
+
+## Ecosystem
+
+Family and ownership graphs use the labeled edges from the [family tree](docs/browsers/family-tree.md) and [ownership map](docs/browsers/ownership.md). The builder reads the simple Mermaid form `A[Optional label] -->|relationship| B`. It rejects unfamiliar edges. Select a node to see incoming and outgoing relationships, then follow the evidence link for limitations.
+
+The [timeline](docs/browsers/timeline.md) is a three-column table. Keep one linked event per row and preserve date precision. The portal extracts these records into `ecosystem.json`. Category and status charts derive their counts from the published records. Each bar opens the matching catalog view.

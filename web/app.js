@@ -1,3 +1,4 @@
+import {ecosystem} from "./ecosystem.js"
 import {labels, featured, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
@@ -22,7 +23,7 @@ function notify(message) {
   clearTimeout(timer)
   timer = setTimeout(() => $("#toast").textContent = "", 2400)
 }
-let db, sections, route, params, index, saved
+let db, sections, connections, route, params, index, saved
 const pageSize = 12
 const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
 const back = () => `<a class="back" href="${h(link("catalog", params))}">${icon("arrow-left")} Back to catalog</a>`
@@ -36,7 +37,7 @@ function mark(r) {
 }
 
 function header() {
-  const nav = [["catalog","Catalog"],["compare","Compare"+(chosen().length ? " ("+chosen().length+")" : "")],["library","Library"],["downloads","Downloads"]]
+  const nav = [["catalog","Catalog"],["compare","Compare"+(chosen().length ? " ("+chosen().length+")" : "")],["ecosystem","Ecosystem"],["library","Library"],["downloads","Downloads"]]
   $("#header").innerHTML = `<div class="wrap top">
     <a class="wordmark" href="#catalog"><img src="brand.svg" alt="" width="38" height="38">Browsers &amp; Antidetect</a>
     <nav aria-label="Main">${nav.map(([dest, label]) => `<a href="${h(dest === 'compare' ? toCompare() : dest === 'catalog' ? link('catalog',{ids:params.ids}) : link(dest))}" ${dest === route ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
@@ -180,6 +181,7 @@ function render() {
   else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
     <p>${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
     ${input(params.q,"Search every guide section…")}<div id="results">${library()}</div></section>`
+  else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
   else $("#main").innerHTML = detail(index.get(route.slice("resource/".length)))
@@ -274,6 +276,7 @@ function setup() {
     if (e.target.id === "query") updateQuery({q:e.target.value})
   })
   document.addEventListener("change", e => {
+    if (e.target.id === "node") location.hash = go({node:e.target.value})
     if (e.target.id === "sort") {
       updateQuery({sort:e.target.value})
       $("#sort").focus()
@@ -331,7 +334,7 @@ async function load(url) {
 }
 
 async function start() {
-  ;[db, sections] = await Promise.all([load("downloads/catalog.json"),load("sections.json")])
+  ;[db, sections, connections] = await Promise.all([load("downloads/catalog.json"),load("sections.json"),load("ecosystem.json")])
   index = new Map(db.records.map(r => [r.id, r]))
   const previous = read("saved", [])
   saved = new Set(Array.isArray(previous) ? previous.filter(id => index.has(id)) : [])

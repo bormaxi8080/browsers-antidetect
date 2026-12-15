@@ -57,3 +57,18 @@ test("export includes every page of the filtered group", async ({page}) => {
   expect(data.records.length).toBeGreaterThan(12)
   expect(data.records.every(r => r.group === "browsers")).toBe(true)
 })
+
+test("diagram links, dated evidence and statistics drill down to sources", async ({page}) => {
+  await page.goto("./#ecosystem")
+  await page.locator("#node").selectOption("Chromium")
+  await expect(page.locator(".graph li")).toHaveCount(4)
+  await page.getByText("Ownership map",{exact:true}).click()
+  await page.locator(".vertex").filter({hasText:"Atlassian"}).click()
+  await expect(page.locator(".graph li")).toHaveCount(1)
+  await page.getByText("Timeline",{exact:true}).click()
+  await page.getByText("2000s",{exact:true}).click()
+  await expect(page.locator(".timeline")).toContainText("Firefox 1.0")
+  await page.getByText("Statistics",{exact:true}).click()
+  await page.locator(".bar").filter({hasText:"Antidetect"}).click()
+  await expect(page.locator(".results > .toolbar h2")).toContainText("Antidetect")
+})

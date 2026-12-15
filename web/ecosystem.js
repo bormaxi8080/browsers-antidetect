@@ -1,0 +1,67 @@
+import {escapeHtml as h, link, labels} from "./catalog.js"
+
+const tabs = {family:"Family tree",ownership:"Ownership map",timeline:"Timeline",statistics:"Statistics"}
+const product = {Firefox:"mozilla-firefox", Chrome:"google-chrome", Edge:"microsoft-edge",
+  IceCat:"gnu-icecat", Safari:"apple-safari", "Mullvad Browser":"mullvad-browser"}
+
+function graph(view, edges, params, records) {
+  const nodes = [...new Set(edges.flatMap(([a,,b]) => [a,b]))].sort()
+  const selected = nodes.includes(params.node) && params.node
+  const filtered = edges.filter(([a,,b]) => !selected || [a,b].includes(selected))
+  const target = node => h(link("ecosystem", {view, node: node === selected ? "" : node}))
+  const nodeLink = name => `<a class="vertex" href="${target(name)}" aria-current="${name === selected}">${h(name)}</a>`
+  const id = selected && (product[selected] || selected.toLowerCase())
+  const detail = records.some(r => r.id === id) ? `<a class="more" href="#resource/${id}">View ${h(selected)} record →</a>` : ""
+  return `<p>${view === "family" ? "Follow code lineage, rendering engines and embedding relationships." : "Distinguish corporate ownership, product development and collaboration."}
+    Select a name to see its connections.</p>
+    <div class="links"><label>Focus on <select class="box" id="node"><option value="">All nodes</option>
+    ${nodes.map(n => `<option ${n === selected ? "selected" : ""}>${h(n)}</option>`).join("")}</select></label>
+    ${selected ? `<a href="${target(selected)}">Show all</a>` : ""} ${detail}</div>
+    <ul class="graph">${filtered.map(([left,verb,right]) =>
+      `<li>${nodeLink(left)}<span class="edge">${h(verb)}<span aria-hidden="true"></span></span>${nodeLink(right)}</li>`).join("")}</ul>
+    <a class="more" href="guide/browsers/${view === "family" ? "family-tree" : "ownership"}/">Evidence and scope →</a>`
+}
+
+function timeline(events, params) {
+  const years = [...new Set(events.flatMap(e => e.date.match(/\d{4}/g)).map(year => year.slice(0,3)+"0s"))]
+  const filtered = events.filter(e => !params.decade || e.date.includes(params.decade.slice(0,3)))
+  return `<p>Project milestones, releases and transitions. Each date retains the precision of its source.</p>
+    <div class="chips">${["",...years].map(d => `<a aria-current="${d === (params.decade || "")}"
+    href="${h(link("ecosystem",{view:"timeline",decade:d}))}">${d || "All dates"}</a>`).join("")}</div>
+    <ol class="timeline">${filtered.map(e => `<li><strong>${h(e.date)}</strong><div><a class="more" href="${h(e.url)}">${h(e.event)} ↗</a>
+      <p>${h(e.note)}</p></div></li>`).join("")}</ol>
+    <div class="links"><a href="guide/browsers/graveyard/">Browser graveyard</a>
+      <a href="guide/browsers/releases/">Release sources</a></div>`
+}
+
+function statistics(db) {
+  const rows = db.records
+  const coverage = [
+    ["Reviewed resources", rows.length],
+    ["Linked repositories",rows.filter(r => r.github).length],
+    ["With documented editions",rows.filter(r => r.details.variants).length]
+  ]
+  function bars(keys, attribute) {
+    return keys.map(key => {
+      const n = rows.filter(r => r[attribute] === key).length
+      return `<a class="bar" href="${h(link("catalog",{[attribute]:key}))}"><span>${h(labels[key]?.[0] || key)}</span>
+        <span><i style="width:${100*n/rows.length}%"></i></span><b>${n}</b></a>`
+    }).join("")
+  }
+  return `<div class="metrics">${coverage.map(([label,n]) => `<div class="item"><b>${n}</b>${label}</div>`).join("")}</div>
+    <p>Counts refer to catalog entries in v${db.version}. Bars show the share of all ${rows.length} records. Select a row to explore the underlying data.</p>
+    <h2>By category</h2>${bars(Object.keys(db.groups),"group")}
+    <h2>By editorial status</h2>${bars([...new Set(rows.map(r => r.status))],"status")}
+    <p>Listed means included in the catalog. It provides no guarantee of active maintenance.</p>
+    <a class="more" href="downloads/statistics.json" download>Download statistics ↓</a>`
+}
+
+export function ecosystem(db, data, params) {
+  const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
+  const content = view === "statistics" ? statistics(db) :
+    view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
+  return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
+    <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>
+      `<a href="#ecosystem?view=${key}" ${key === view ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
+    <h2>${tabs[view]}</h2>${content}</div>`
+}

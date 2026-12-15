@@ -35,3 +35,15 @@ class PortalTests(unittest.TestCase):
         self.assertEqual(entry, {"page": "Home", "title": "A & B", "href": "guide/#abc", "text": "Two words."})
         with self.assertRaises(ValueError):
             portal.search_sections([], pages)
+
+    def test_graph_aliases_and_timeline_sources(self):
+        data = portal.ecosystem()
+        self.assertIn(["Mozilla Foundation", "owns", "Mozilla Corporation"], data["ownership"])
+        self.assertIn(["WebKit", "fork in 2013", "Blink"], data["family"])
+        self.assertTrue(any("2004" in e["date"] for e in data["timeline"]))
+        for event in data["timeline"]:
+            self.assertTrue(event["url"].startswith(("https://", "guide/")))
+
+    def test_reject_unparsed_new_relationships(self):
+        with self.assertRaises(ValueError):
+            portal.graph("```mermaid\nflowchart LR\n  A --- B\n```")

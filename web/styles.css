@@ -183,3 +183,29 @@ td a{color:var(--green);display:block}
   .filter-grid{grid-template-columns:1fr}dialog{padding:17px}.tools{gap:4px}
   th:first-child{min-width:96px}td,th{padding:10px;font-size:14px}
 }
+
+.ecosystem nav{border-bottom:1px solid var(--line);padding-bottom:16px;gap:8px}
+.ecosystem nav a{border-radius:8px;padding:9px 13px;color:var(--dim)}
+.ecosystem nav a[aria-current],.vertex[aria-current=true],.ecosystem .chips [aria-current=true]{background:var(--green);color:var(--paper)}
+.ecosystem select{appearance:auto;max-width:100%;width:100%;margin-top:4px}
+.graph,.timeline{padding:0;list-style:none}
+.graph li{display:grid;align-items:center;grid-template-columns:1fr 1fr 1fr;margin-bottom:11px}
+.vertex{padding:13px 6px;border:1px solid var(--line);border-radius:11px;text-align:center;background:var(--paper);font-weight:680}
+.vertex:hover{border-color:var(--green)}
+.edge{position:relative;text-align:center;line-height:1.25;font-size:14px;color:var(--dim);padding:0 5px 12px}
+.edge span{position:absolute;bottom:4px;left:0;width:100%;border-bottom:1px solid var(--green)}
+.edge span:after{content:"";position:absolute;right:1px;bottom:-4px;width:7px;height:7px;border:solid var(--green);border-width:1px 1px 0 0;transform:rotate(45deg)}
+.timeline li{display:grid;grid-template-columns:26% 1fr;position:relative;border-left:2px solid var(--line);padding:0 0 22px 22px;gap:20px}
+.timeline li:before{content:"";width:12px;height:12px;background:#eb7834;border-radius:50%;position:absolute;left:-7px;top:5px}
+.timeline p{margin:4px 0}
+.metrics,.bar{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.metrics b{display:block;font-size:32px;color:var(--green)}
+.bar{grid-template-columns:24% 1fr 40px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
+.bar>span:nth-child(2){background:var(--soft);height:14px;border-radius:5px}
+.bar i{display:block;border-radius:5px;background:var(--green);height:100%}
+.bar b{text-align:right}
+@media(max-width:620px){
+  .graph{font-size:13px}.edge{font-size:12px}.metrics,.timeline li{grid-template-columns:1fr;gap:4px}
+  .bar{grid-template-columns:40% 1fr 30px}.metrics .item{display:flex;align-items:center;gap:16px;padding:10px}
+  .ecosystem nav a{flex:1 0 44%;text-align:center;padding:8px 4px}
+}

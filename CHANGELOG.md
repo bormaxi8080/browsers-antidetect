@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.18.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.18.0) · 2026-12-16
+
+### Added
+
+- Derive interactive family and ownership diagrams from the existing labeled edges and link a decade-filtered timeline to its evidence.
+- Connect coverage statistics to live catalog filters and test the complete navigation path.
+
 ## [0.17.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.17.0) · 2026-12-16
 
 ### Added
