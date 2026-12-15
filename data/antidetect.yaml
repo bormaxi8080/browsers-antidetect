@@ -1,0 +1,180 @@
+- id: kameleo
+  name: Kameleo
+  category: "Managed profiles"
+  website: https://developer.kameleo.io/concepts/teamwork/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: ["B054"]
+
+- id: cloakbrowser-manager
+  name: "CloakBrowser Manager"
+  category: "Managed profiles"
+  website: https://cloakbrowser.dev/manager
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []
+
+- id: aliasmode
+  name: AliasMode
+  category: "Managed profiles"
+  website: https://aliasmode.com/privacy/
+  github: https://github.com/aliasmode/aliasmode
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: ["B003"]
+
+- id: adspower
+  name: AdsPower
+  category: "Managed profiles"
+  website: https://help.adspower.com/docs/global_settings
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: ["B002"]
+
+- id: gologin
+  name: GoLogin
+  category: "Managed profiles"
+  website: https://support.gologin.com/en/articles/14404855-profile-synchronization
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: ["B044"]
+
+- id: multilogin
+  name: Multilogin
+  category: "Managed profiles"
+  website: https://multilogin.com/help/cloud-and-local-storage/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []
+
+- id: octo-browser
+  name: "Octo Browser"
+  category: "Managed profiles"
+  website: https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: ["B071"]
+
+- id: incogniton
+  name: Incogniton
+  category: "Managed profiles"
+  website: https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []
+
+- id: dolphin-anty
+  name: "Dolphin Anty"
+  category: "Managed profiles"
+  website: https://dolphin-anty.com/en/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []
+
+- id: donut-browser
+  name: "Donut Browser"
+  category: "Managed profiles"
+  website: https://donutbrowser.com/
+  github: https://github.com/donutbrowser/donutbrowser
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: ["B035"]
+
+- id: morelogin
+  name: MoreLogin
+  category: "Managed profiles"
+  website: https://www.morelogin.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []
+
+- id: camoucat
+  name: Camoucat
+  category: "Browser project"
+  website: https://camoubrowser.com/
+  github: https://github.com/daijro/camoucat
+  engine: Gecko
+  license: MPL-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: ["B028"]
+  aliases: ["Camoufox"]
+
+- id: sessionbox
+  name: SessionBox
+  category: "Session isolation"
+  website: https://sessionbox.io/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []
+
+- id: ghost-browser
+  name: "Ghost Browser"
+  category: "Session isolation"
+  website: https://ghostbrowser.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []
+
+- id: firefox-multi-account-containers
+  name: "Firefox Multi-Account Containers"
+  category: "Session isolation"
+  website: https://support.mozilla.org/en-US/kb/containers
+  github: https://github.com/mozilla/multi-account-containers
+  engine: null
+  license: MPL-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/antidetect/directory.md
+  inventory: []

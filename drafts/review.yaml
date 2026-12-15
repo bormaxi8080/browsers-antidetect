@@ -1,0 +1,22 @@
+partial:
+  B014:
+    record: cromite
+    reason: "The browser directory mentions Bromite only as the parent of a fork. Its own maintenance history needs a separate review."
+  B030:
+    record: cloakbrowser-manager
+    reason: "The guide distinguishes CloakBrowser from Manager. The manager entry covers storage and deployment. Browser build provenance remains open."
+
+excluded:
+  B005: "A discovery topic spans multiple products and has no single publisher."
+  B006: "The mixed collection includes operational material outside the guide."
+  B023: "Collection of private browser data is outside the guide."
+  B026: "Instructions for bypassing access controls are out of scope."
+  B034: "Experimental networking software falls outside the browser comparison."
+  B093: "The agent chapter covers permissions using upstream integrations."
+  B099: "The comparison uses upstream driver specifications."
+  P010: "A channel alone cannot support technical claims."
+  P014: "Review the product separately under P013."
+  P030: "A channel is a discovery lead. Cite original publications."
+  E001: "The inventory excludes recursive reviews of other boards."
+  E004: "Browser forensics is outside the scope of web capture."
+  E006: "Collection of personal data is outside the guide."

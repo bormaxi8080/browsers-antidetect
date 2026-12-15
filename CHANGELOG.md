@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+### Added
+
+- Added a [structured catalog](data/README.md) of resources with stable identifiers, evidence links, review dates and bookmark provenance.
+
 ## [0.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.4.0) · 2026-12-15
 
 ### Added

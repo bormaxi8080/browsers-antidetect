@@ -1,0 +1,529 @@
+- id: google-chrome
+  name: "Google Chrome"
+  category: "Everyday browser"
+  website: https://www.google.com/chrome/
+  github: null
+  engine: "Blink (desktop)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B045"]
+
+- id: chromium
+  name: Chromium
+  category: "Everyday browser"
+  website: https://www.chromium.org/chromium-projects/
+  github: https://github.com/chromium/chromium
+  engine: Blink
+  license: BSD-3-Clause
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B096"]
+
+- id: mozilla-firefox
+  name: "Mozilla Firefox"
+  category: "Everyday browser"
+  website: https://www.firefox.com/en-US/
+  github: https://github.com/mozilla-firefox/firefox
+  engine: "Gecko (desktop)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B040"]
+
+- id: apple-safari
+  name: "Apple Safari"
+  category: "Everyday browser"
+  website: https://www.apple.com/safari/
+  github: null
+  engine: WebKit
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B087"]
+
+- id: microsoft-edge
+  name: "Microsoft Edge"
+  category: "Everyday browser"
+  website: https://www.microsoft.com/en-us/edge/features/vertical-tabs
+  github: null
+  engine: "Blink (desktop)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B037"]
+
+- id: opera
+  name: Opera
+  category: "Everyday browser"
+  website: https://www.opera.com/features
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B074"]
+
+- id: opera-gx
+  name: "Opera GX"
+  category: "Everyday browser"
+  website: https://www.opera.com/gx
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B075"]
+
+- id: vivaldi
+  name: Vivaldi
+  category: "Everyday browser"
+  website: https://vivaldi.com/features/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B101"]
+
+- id: samsung-browser
+  name: "Samsung Browser"
+  category: "Everyday browser"
+  website: https://www.samsung.com/us/apps/samsung-internet/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+  aliases: ["Samsung Internet"]
+
+- id: yandex-browser
+  name: "Yandex Browser"
+  category: "Everyday browser"
+  website: https://browser.yandex.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B106"]
+
+- id: duckduckgo
+  name: DuckDuckGo
+  category: "Privacy and storage"
+  website: https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B036"]
+
+- id: brave
+  name: Brave
+  category: "Privacy and storage"
+  website: https://brave.com/shields/
+  github: https://github.com/brave/brave-browser
+  engine: "Blink (desktop)"
+  license: MPL-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B013"]
+
+- id: tor-browser
+  name: "Tor Browser"
+  category: "Privacy and storage"
+  website: https://support.torproject.org/tor-browser/features/fingerprinting-protections/
+  github: null
+  engine: "Gecko (desktop)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B097"]
+
+- id: mullvad-browser
+  name: "Mullvad Browser"
+  category: "Privacy and storage"
+  website: https://mullvad.net/en/browser
+  github: null
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: firefox-focus
+  name: "Firefox Focus"
+  category: "Privacy and storage"
+  website: https://www.firefox.com/en-US/browsers/mobile/focus/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: onion-browser
+  name: "Onion Browser"
+  category: "Privacy and storage"
+  website: https://onionbrowser.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B072"]
+
+- id: librewolf
+  name: LibreWolf
+  category: "Privacy and storage"
+  website: https://librewolf.net/
+  github: null
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B056"]
+
+- id: waterfox
+  name: Waterfox
+  category: "Privacy and storage"
+  website: https://www.waterfox.com/
+  github: null
+  engine: "Gecko (desktop)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B103"]
+
+- id: epic-privacy-browser
+  name: "Epic Privacy Browser"
+  category: "Privacy and storage"
+  website: https://epicbrowser.com/
+  github: null
+  engine: "Blink (desktop)"
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B039"]
+
+- id: helium
+  name: Helium
+  category: "Privacy and storage"
+  website: https://helium.computer/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B047"]
+
+- id: cromite
+  name: Cromite
+  category: "Privacy and storage"
+  website: https://github.com/uazo/cromite
+  github: https://github.com/uazo/cromite
+  engine: Blink
+  license: GPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: ungoogled-chromium
+  name: ungoogled-chromium
+  category: "Privacy and storage"
+  website: https://github.com/ungoogled-software/ungoogled-chromium
+  github: https://github.com/ungoogled-software/ungoogled-chromium
+  engine: Blink
+  license: BSD-3-Clause
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B100"]
+
+- id: floorp
+  name: Floorp
+  category: "Workspaces and reading"
+  website: https://floorp.app/
+  github: https://github.com/Floorp-Projects/Floorp
+  engine: Gecko
+  license: MPL-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B041"]
+
+- id: zen
+  name: Zen
+  category: "Workspaces and reading"
+  website: https://zen-browser.app/
+  github: https://github.com/zen-browser/desktop
+  engine: Gecko
+  license: MPL-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B107"]
+
+- id: orion
+  name: Orion
+  category: "Workspaces and reading"
+  website: https://kagi.com/orion/
+  github: null
+  engine: WebKit
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B076"]
+
+- id: sigmaos
+  name: SigmaOS
+  category: "Workspaces and reading"
+  website: https://sigmaos.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: dia
+  name: Dia
+  category: "Workspaces and reading"
+  website: https://www.diabrowser.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B033"]
+
+- id: min
+  name: Min
+  category: "Workspaces and reading"
+  website: https://minbrowser.org/
+  github: https://github.com/minbrowser/min
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B062"]
+
+- id: gnome-web-epiphany
+  name: "GNOME Web / Epiphany"
+  category: "Workspaces and reading"
+  website: https://apps.gnome.org/Epiphany/
+  github: null
+  engine: WebKitGTK
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B043"]
+  aliases: ["Epiphany"]
+
+- id: falkon
+  name: Falkon
+  category: "Workspaces and reading"
+  website: https://www.falkon.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: seamonkey
+  name: SeaMonkey
+  category: "Workspaces and reading"
+  website: https://www.seamonkey-project.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B091"]
+
+- id: arc
+  name: Arc
+  category: "Workspaces and reading"
+  website: https://arc.net/
+  github: null
+  engine: null
+  license: null
+  status: retirement-announced
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B007"]
+
+- id: qutebrowser
+  name: qutebrowser
+  category: "Alternative interface or engine"
+  website: https://qutebrowser.org/
+  github: https://github.com/qutebrowser/qutebrowser
+  engine: null
+  license: GPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B084"]
+
+- id: nyxt
+  name: Nyxt
+  category: "Alternative interface or engine"
+  website: https://nyxt.atlas.engineer/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B070"]
+
+- id: lynx
+  name: Lynx
+  category: "Alternative interface or engine"
+  website: https://lynx.invisible-island.net/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B059"]
+
+- id: netsurf
+  name: NetSurf
+  category: "Alternative interface or engine"
+  website: https://www.netsurf-browser.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B066"]
+
+- id: pale-moon
+  name: "Pale Moon"
+  category: "Alternative interface or engine"
+  website: https://www.palemoon.org/
+  github: null
+  engine: Goanna
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B077"]
+
+- id: basilisk
+  name: Basilisk
+  category: "Alternative interface or engine"
+  website: https://www.basilisk-browser.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B010"]
+
+- id: ladybird
+  name: Ladybird
+  category: "Alternative interface or engine"
+  website: https://ladybird.org/
+  github: https://github.com/LadybirdBrowser/ladybird
+  engine: null
+  license: BSD-2-Clause
+  status: in-development
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B055"]
+
+- id: firefox-developer-edition
+  name: "Firefox Developer Edition"
+  category: "Development and testing"
+  website: https://www.firefox.com/en-US/channel/desktop/developer/
+  github: null
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: chrome-for-testing
+  name: "Chrome for Testing"
+  category: "Development and testing"
+  website: https://googlechromelabs.github.io/chrome-for-testing/
+  github: null
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: safari-technology-preview
+  name: "Safari Technology Preview"
+  category: "Development and testing"
+  website: https://developer.apple.com/documentation/safari-technology-preview-release-notes
+  github: null
+  engine: WebKit
+  license: null
+  status: preview
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: polypane
+  name: Polypane
+  category: "Development and testing"
+  website: https://polypane.app/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: []
+
+- id: blisk
+  name: Blisk
+  category: "Development and testing"
+  website: https://blisk.io/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/directory.md
+  inventory: ["B011"]

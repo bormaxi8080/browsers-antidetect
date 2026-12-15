@@ -1,0 +1,180 @@
+- id: requests
+  name: Requests
+  category: "HTTP client"
+  website: https://requests.readthedocs.io/en/latest/
+  github: https://github.com/psf/requests
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["B085"]
+
+- id: pipet
+  name: Pipet
+  category: Transformation
+  website: https://github.com/bjesus/pipet
+  github: https://github.com/bjesus/pipet
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P017"]
+
+- id: scrapy
+  name: Scrapy
+  category: Crawler
+  website: https://docs.scrapy.org/en/latest/topics/dynamic-content.html
+  github: https://github.com/scrapy/scrapy
+  engine: null
+  license: BSD-3-Clause
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P025"]
+
+- id: colly
+  name: Colly
+  category: Crawler
+  website: https://github.com/gocolly/colly
+  github: https://github.com/gocolly/colly
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P006"]
+
+- id: crawlee
+  name: Crawlee
+  category: Crawler
+  website: https://crawlee.dev/js/docs/quick-start
+  github: https://github.com/apify/crawlee
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P003"]
+
+- id: apify
+  name: Apify
+  category: "Hosted platform"
+  website: https://docs.apify.com/platform
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P002"]
+
+- id: rsshub
+  name: RSSHub
+  category: "Feed generation"
+  website: https://github.com/DIYgod/RSSHub
+  github: https://github.com/DIYgod/RSSHub
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P019"]
+
+- id: readability
+  name: Readability
+  category: "Article extraction"
+  website: https://github.com/mozilla/readability
+  github: https://github.com/mozilla/readability
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: []
+
+- id: trafilatura
+  name: Trafilatura
+  category: "Article extraction"
+  website: https://github.com/adbar/trafilatura
+  github: https://github.com/adbar/trafilatura
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: []
+
+- id: xberg
+  name: Xberg
+  category: "Document extraction"
+  website: https://github.com/xberg-io/xberg
+  github: https://github.com/xberg-io/xberg
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P011"]
+  aliases: ["Kreuzberg"]
+
+- id: firecrawl
+  name: Firecrawl
+  category: "Web content"
+  website: https://github.com/firecrawl/firecrawl
+  github: https://github.com/firecrawl/firecrawl
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: []
+
+- id: firecrawl-simple
+  name: "Firecrawl Simple"
+  category: "Web content"
+  website: https://github.com/devflowinc/firecrawl-simple
+  github: https://github.com/devflowinc/firecrawl-simple
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P005"]
+
+- id: scrapegraphai
+  name: ScrapeGraphAI
+  category: "Model-assisted extraction"
+  website: https://github.com/ScrapeGraphAI/Scrapegraph-ai
+  github: https://github.com/ScrapeGraphAI/Scrapegraph-ai
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P021"]
+
+- id: scrapeserv
+  name: ScrapeServ
+  category: "Screenshot service"
+  website: https://github.com/goodreasonai/ScrapeServ
+  github: https://github.com/goodreasonai/ScrapeServ
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/ecosystem.md
+  inventory: ["P022"]
+
+- id: webmainbench
+  name: WebMainBench
+  category: Benchmark
+  website: https://github.com/opendatalab/WebMainBench
+  github: https://github.com/opendatalab/WebMainBench
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/extraction/content.md
+  inventory: []

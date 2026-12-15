@@ -1,0 +1,95 @@
+- id: w3c-mitigating-browser-fingerprinting-in-web-specifications
+  name: "W3C · Mitigating Browser Fingerprinting in Web Specifications"
+  category: Guidance
+  website: https://www.w3.org/TR/fingerprinting-guidance/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []
+
+- id: fp-stalker-2018
+  name: "FP-STALKER · 2018"
+  category: Paper
+  website: https://ieeexplore.ieee.org/document/8418634/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []
+
+- id: fp-scanner-usenix-security-2018
+  name: "FP-Scanner · USENIX Security 2018"
+  category: Paper
+  website: https://www.usenix.org/conference/usenixsecurity18/presentation/vastel
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []
+
+- id: taming-the-shape-shifter-2020
+  name: "Taming the Shape Shifter · 2020"
+  category: Paper
+  website: https://researchconnect.stonybrook.edu/en/publications/short-paper-taming-the-shape-shifter-detecting-anti-fingerprintin/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []
+
+- id: assessing-web-fingerprinting-risk-www-2024
+  name: "Assessing Web Fingerprinting Risk · WWW 2024"
+  category: Paper
+  website: https://research.google/pubs/assessing-web-fingerprinting-risk/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []
+
+- id: mozilla-fingerprinting-in-the-wild-2026
+  name: "Mozilla · Fingerprinting in the Wild · 2026"
+  category: "Research report"
+  website: https://fingerprinting.study/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []
+
+- id: state-of-the-krawlers-usenix-security-2024
+  name: "State of the Krawlers, USENIX Security 2024"
+  category: Paper
+  website: https://www.usenix.org/conference/usenixsecurity24/presentation/stafeev
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []
+
+- id: beyond-the-crawl-www-2025
+  name: "Beyond the Crawl, WWW 2025"
+  category: Paper
+  website: https://research.google/pubs/beyond-the-crawl-unmasking-browser-fingerprinting-in-real-user-interactions/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/reading-list.md
+  inventory: []

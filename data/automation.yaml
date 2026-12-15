@@ -1,0 +1,312 @@
+- id: playwright
+  name: Playwright
+  category: "Testing framework"
+  website: https://playwright.dev/docs/browsers
+  github: https://github.com/microsoft/playwright
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/frameworks.md
+  inventory: ["B079"]
+
+- id: puppeteer
+  name: Puppeteer
+  category: "Testing framework"
+  website: https://pptr.dev/faq
+  github: https://github.com/puppeteer/puppeteer
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/frameworks.md
+  inventory: ["B081"]
+
+- id: selenium-webdriver
+  name: "Selenium WebDriver"
+  category: "Testing framework"
+  website: https://www.selenium.dev/documentation/webdriver/
+  github: https://github.com/SeleniumHQ/selenium
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/frameworks.md
+  inventory: ["B089"]
+
+- id: seleniumbase
+  name: SeleniumBase
+  category: "Testing framework"
+  website: https://seleniumbase.io/
+  github: https://github.com/seleniumbase/SeleniumBase
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/frameworks.md
+  inventory: ["B088"]
+
+- id: pydoll
+  name: Pydoll
+  category: "Testing framework"
+  website: https://github.com/autoscrape-labs/pydoll
+  github: https://github.com/autoscrape-labs/pydoll
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/frameworks.md
+  inventory: ["B083"]
+
+- id: selenium-wire
+  name: "Selenium Wire"
+  category: "Historical integration"
+  website: https://github.com/wkeeling/selenium-wire
+  github: https://github.com/wkeeling/selenium-wire
+  engine: null
+  license: MIT
+  status: archived
+  reviewed: "2026-12-15"
+  article: docs/automation/frameworks.md
+  inventory: ["B090"]
+
+- id: webdriver-classic
+  name: "WebDriver Classic"
+  category: Protocol
+  website: https://www.w3.org/TR/webdriver2/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/protocols.md
+  inventory: []
+
+- id: webdriver-bidi
+  name: "WebDriver BiDi"
+  category: Protocol
+  website: https://www.w3.org/TR/webdriver-bidi/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/protocols.md
+  inventory: []
+
+- id: chrome-devtools-protocol
+  name: "Chrome DevTools Protocol"
+  category: Protocol
+  website: https://chromedevtools.github.io/devtools-protocol/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/protocols.md
+  inventory: []
+
+- id: model-context-protocol
+  name: "Model Context Protocol"
+  category: Protocol
+  website: https://modelcontextprotocol.io/docs/learn/architecture
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/protocols.md
+  inventory: []
+
+- id: chatgpt-atlas
+  name: "ChatGPT Atlas"
+  category: "AI browser"
+  website: https://openai.com/index/introducing-chatgpt-atlas/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B009"]
+
+- id: comet
+  name: Comet
+  category: "AI browser"
+  website: https://www.perplexity.ai/comet
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B031"]
+
+- id: ego-lite
+  name: "ego(lite)"
+  category: "AI browser"
+  website: https://lite.ego.app/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B038"]
+
+- id: alibaba-page-agent
+  name: "Alibaba Page Agent"
+  category: "Agent or integration"
+  website: https://github.com/alibaba/page-agent
+  github: https://github.com/alibaba/page-agent
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B004"]
+
+- id: nanobrowser
+  name: NanoBrowser
+  category: "Agent or integration"
+  website: https://github.com/nanobrowser/nanobrowser
+  github: https://github.com/nanobrowser/nanobrowser
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["P015"]
+
+- id: hyperagent
+  name: HyperAgent
+  category: "Agent or integration"
+  website: https://github.com/hyperbrowserai/HyperAgent
+  github: https://github.com/hyperbrowserai/HyperAgent
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B048"]
+
+- id: skyvern
+  name: Skyvern
+  category: "Agent or integration"
+  website: https://github.com/Skyvern-AI/skyvern
+  github: https://github.com/Skyvern-AI/skyvern
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["P026"]
+
+- id: opentabs
+  name: OpenTabs
+  category: "Agent or integration"
+  website: https://github.com/opentabs-dev/opentabs
+  github: https://github.com/opentabs-dev/opentabs
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B073"]
+
+- id: playwright-computer-use
+  name: "Playwright Computer Use"
+  category: "Computer use"
+  website: https://github.com/invariantlabs-ai/playwright-computer-use
+  github: https://github.com/invariantlabs-ai/playwright-computer-use
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B080"]
+
+- id: cuawright
+  name: CUAWright
+  category: "Computer use"
+  website: https://github.com/microsoft/CUAWright
+  github: https://github.com/microsoft/CUAWright
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B105"]
+  aliases: ["Webwright"]
+
+- id: microsoft-playwright-mcp
+  name: "Microsoft Playwright MCP"
+  category: "MCP server"
+  website: https://github.com/microsoft/playwright-mcp
+  github: https://github.com/microsoft/playwright-mcp
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: []
+
+- id: executeautomation-playwright-mcp
+  name: "ExecuteAutomation Playwright MCP"
+  category: "MCP server"
+  website: https://github.com/executeautomation/mcp-playwright
+  github: https://github.com/executeautomation/mcp-playwright
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B063"]
+
+- id: browserbase-mcp-example
+  name: "Browserbase MCP example"
+  category: "MCP server"
+  website: https://github.com/browserbase/mcp-server-browserbase
+  github: https://github.com/browserbase/mcp-server-browserbase
+  engine: null
+  license: Apache-2.0
+  status: archived
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["B064"]
+
+- id: vibetest-mcp
+  name: "Vibetest MCP"
+  category: "MCP server"
+  website: https://github.com/browser-use/vibetest-use
+  github: https://github.com/browser-use/vibetest-use
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/agents-and-mcp.md
+  inventory: ["P031"]
+
+- id: lightpanda
+  name: Lightpanda
+  category: "Headless runtime"
+  website: https://github.com/lightpanda-io/browser
+  github: https://github.com/lightpanda-io/browser
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engines-and-products.md
+  inventory: ["B057"]
+
+- id: rom
+  name: ROM
+  category: "Headless runtime"
+  website: https://github.com/Rxflex/rom
+  github: https://github.com/Rxflex/rom
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engines-and-products.md
+  inventory: ["B086"]

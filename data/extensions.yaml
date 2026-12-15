@@ -1,0 +1,71 @@
+- id: chrome-extension-source-viewer
+  name: "Chrome extension source viewer"
+  category: "Source review"
+  website: https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin
+  github: https://github.com/Rob--W/crxviewer
+  engine: null
+  license: MPL-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/extensions.md
+  inventory: ["E003"]
+
+- id: hunchly
+  name: Hunchly
+  category: "Research capture"
+  website: https://hunch.ly/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/extensions.md
+  inventory: ["E005"]
+
+- id: zeeschuimer
+  name: Zeeschuimer
+  category: "Research capture"
+  website: https://github.com/digitalmethodsinitiative/zeeschuimer
+  github: https://github.com/digitalmethodsinitiative/zeeschuimer
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/extensions.md
+  inventory: ["E013"]
+
+- id: wayback-machine
+  name: "Wayback Machine"
+  category: "Archive lookup"
+  website: https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/extensions.md
+  inventory: ["E010"]
+
+- id: resurrect-pages
+  name: "Resurrect Pages"
+  category: "Archive lookup"
+  website: https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/extensions.md
+  inventory: ["E008"]
+
+- id: awesome-browser-extensions-for-osint
+  name: "Awesome Browser Extensions for OSINT"
+  category: "Discovery directory"
+  website: https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT
+  github: https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT
+  engine: null
+  license: GPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/index.md
+  inventory: ["E002"]

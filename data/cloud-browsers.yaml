@@ -1,0 +1,83 @@
+- id: browserless
+  name: Browserless
+  category: "Hosted automation"
+  website: https://docs.browserless.io/
+  github: https://github.com/browserless/browserless
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/remote-browsers.md
+  inventory: ["B019"]
+
+- id: browser-lol
+  name: Browser.lol
+  category: "Remote session"
+  website: https://browser.lol/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/remote-browsers.md
+  inventory: ["B020"]
+
+- id: browserling
+  name: Browserling
+  category: "Remote testing"
+  website: https://www.browserling.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/remote-browsers.md
+  inventory: ["B021"]
+
+- id: hyperbrowser
+  name: Hyperbrowser
+  category: "Hosted automation"
+  website: https://www.hyperbrowser.ai/docs
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/remote-browsers.md
+  inventory: ["B049"]
+
+- id: n-eko
+  name: n.eko
+  category: "Shared workspace"
+  website: https://neko.m1k1o.net/
+  github: https://github.com/m1k1o/neko
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/remote-browsers.md
+  inventory: ["B065"]
+
+- id: networkchuck-cloud-browser
+  name: "NetworkChuck Cloud Browser"
+  category: "Remote session"
+  website: https://browser.networkchuck.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/remote-browsers.md
+  inventory: ["B067"]
+
+- id: testmu-ai
+  name: "TestMu AI"
+  category: "Remote testing"
+  website: https://www.testmu.ai/cross-browser-testing/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/automation/remote-browsers.md
+  inventory: ["B095"]

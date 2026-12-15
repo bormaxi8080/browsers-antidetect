@@ -1,0 +1,443 @@
+- id: blacklight
+  name: Blacklight
+  category: "Privacy research"
+  website: https://themarkup.org/blacklight
+  github: https://github.com/the-markup/blacklight-collector
+  engine: null
+  license: GPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/research-tools.md
+  inventory: []
+
+- id: creepjs
+  name: CreepJS
+  category: "Privacy research"
+  website: https://github.com/abrahamjuliot/creepjs
+  github: https://github.com/abrahamjuliot/creepjs
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/research-tools.md
+  inventory: []
+
+- id: eff-cover-your-tracks
+  name: "EFF Cover Your Tracks"
+  category: "Privacy research"
+  website: https://coveryourtracks.eff.org/about
+  github: https://github.com/EFForg/cover-your-tracks
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/research-tools.md
+  inventory: []
+
+- id: amiunique
+  name: AmIUnique
+  category: "Privacy research"
+  website: https://amiunique.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/research-tools.md
+  inventory: []
+
+- id: privacytests
+  name: PrivacyTests
+  category: "Privacy research"
+  website: https://privacytests.org/
+  github: https://github.com/privacytests/privacytests
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/research-tools.md
+  inventory: []
+
+- id: openwpm
+  name: OpenWPM
+  category: "Privacy research"
+  website: https://github.com/openwpm/OpenWPM
+  github: https://github.com/openwpm/OpenWPM
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/research-tools.md
+  inventory: []
+
+- id: isbot
+  name: isbot
+  category: Classification
+  website: https://github.com/omrilotan/isbot
+  github: https://github.com/omrilotan/isbot
+  engine: null
+  license: Unlicense
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/research/dashboard-coverage.md
+  inventory: ["B053", "P009"]
+
+- id: ja3
+  name: JA3
+  category: "Network measurement"
+  website: https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/
+  github: https://github.com/salesforce/ja3
+  engine: null
+  license: BSD-3-Clause
+  status: archived
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/ja3-ja4.md
+  inventory: []
+
+- id: ja4-plus
+  name: JA4+
+  category: "Network measurement"
+  website: https://foxio.io/blog/ja4-network-fingerprinting
+  github: https://github.com/FoxIO-LLC/ja4
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/fingerprinting/ja3-ja4.md
+  inventory: []
+
+- id: internet-archive-wayback-machine
+  name: "Internet Archive Wayback Machine"
+  category: "Web archive"
+  website: https://web.archive.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/archiving.md
+  inventory: []
+
+- id: perma-cc
+  name: Perma.cc
+  category: "Web archive"
+  website: https://perma.cc/about
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/archiving.md
+  inventory: []
+
+- id: archivebox
+  name: ArchiveBox
+  category: "Web archive"
+  website: https://archivebox.io/
+  github: https://github.com/ArchiveBox/ArchiveBox
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/archiving.md
+  inventory: []
+
+- id: browsertrix-crawler
+  name: "Browsertrix Crawler"
+  category: "Web archive"
+  website: https://crawler.docs.browsertrix.com/user-guide/qa/
+  github: https://github.com/webrecorder/browsertrix-crawler
+  engine: null
+  license: AGPL-3.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/archiving.md
+  inventory: []
+
+- id: visualping
+  name: Visualping
+  category: "Change monitoring"
+  website: https://visualping.io/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/monitoring.md
+  inventory: []
+
+- id: page-deltas
+  name: "Page Deltas"
+  category: "Change monitoring"
+  website: https://pagedeltas.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/monitoring.md
+  inventory: []
+
+- id: stillio
+  name: Stillio
+  category: "Change monitoring"
+  website: https://www.stillio.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/monitoring.md
+  inventory: []
+
+- id: huginn
+  name: Huginn
+  category: "Change monitoring"
+  website: https://github.com/huginn/huginn
+  github: https://github.com/huginn/huginn
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/preservation/monitoring.md
+  inventory: []
+
+- id: chromium-dash
+  name: "Chromium Dash"
+  category: "Release reference"
+  website: https://chromiumdash.appspot.com/releases
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: ["B052"]
+
+- id: chrome-releases
+  name: "Chrome Releases"
+  category: "Release reference"
+  website: https://chromereleases.googleblog.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: []
+
+- id: chrome-versionhistory-api
+  name: "Chrome VersionHistory API"
+  category: "Release reference"
+  website: https://developer.chrome.com/docs/web-platform/versionhistory/reference
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: []
+
+- id: chrome-for-testing-data
+  name: "Chrome for Testing data files"
+  category: "Release reference"
+  website: https://github.com/GoogleChromeLabs/chrome-for-testing
+  github: https://github.com/GoogleChromeLabs/chrome-for-testing
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: []
+
+- id: firefox-release-archive
+  name: "Firefox release archive"
+  category: "Release reference"
+  website: https://www.firefox.com/en-US/releases/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: []
+
+- id: firefox-release-calendar
+  name: "Firefox Release Calendar"
+  category: "Release reference"
+  website: https://whattrainisitnow.com/calendar/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: []
+
+- id: safari-release-notes
+  name: "Safari release notes"
+  category: "Release reference"
+  website: https://developer.apple.com/documentation/safari-release-notes
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: []
+
+- id: microsoft-edge-stable-channel-notes
+  name: "Microsoft Edge stable channel notes"
+  category: "Release reference"
+  website: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: []
+
+- id: browser-release-calendar
+  name: "Browser Release Calendar"
+  category: "Release reference"
+  website: https://browsercalendar.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: ["B022"]
+
+- id: browser-versions
+  name: "Browser Versions"
+  category: "Release reference"
+  website: https://patrickbrosset.com/lab/browser-versions/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/releases.md
+  inventory: ["B024"]
+
+- id: browserslist
+  name: Browserslist
+  category: Compatibility
+  website: https://github.com/browserslist/browserslist
+  github: https://github.com/browserslist/browserslist
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engines-and-products.md
+  inventory: ["B046"]
+
+- id: mdn-browser-compatibility-data
+  name: "MDN browser compatibility data"
+  category: Compatibility
+  website: https://github.com/mdn/browser-compat-data
+  github: https://github.com/mdn/browser-compat-data
+  engine: null
+  license: CC0-1.0
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engines-and-products.md
+  inventory: []
+
+- id: web-platform-tests
+  name: web-platform-tests
+  category: Compatibility
+  website: https://github.com/web-platform-tests/wpt
+  github: https://github.com/web-platform-tests/wpt
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engines-and-products.md
+  inventory: []
+
+- id: browsersl-ist
+  name: Browsersl.ist
+  category: Compatibility
+  website: https://browsersl.ist/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/index.md
+  inventory: ["B018"]
+
+- id: blink
+  name: Blink
+  category: "Engine documentation"
+  website: https://www.chromium.org/blink/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engine-documentation.md
+  inventory: []
+
+- id: v8
+  name: V8
+  category: "Engine documentation"
+  website: https://v8.dev/docs
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engine-documentation.md
+  inventory: []
+
+- id: gecko
+  name: Gecko
+  category: "Engine documentation"
+  website: https://firefox-source-docs.mozilla.org/overview/gecko.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engine-documentation.md
+  inventory: []
+
+- id: spidermonkey
+  name: SpiderMonkey
+  category: "Engine documentation"
+  website: https://spidermonkey.dev/docs/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engine-documentation.md
+  inventory: []
+
+- id: webkit
+  name: WebKit
+  category: "Engine documentation"
+  website: https://docs.webkit.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engine-documentation.md
+  inventory: []
+
+- id: javascriptcore
+  name: JavaScriptCore
+  category: "Engine documentation"
+  website: https://docs.webkit.org/Deep%20Dive/JSC/JavaScriptCore.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-15"
+  article: docs/browsers/engine-documentation.md
+  inventory: []
