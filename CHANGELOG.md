@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.7.0) · 2026-12-15
+
+### Added
+- Published [ten product reviews](docs/antidetect/comparison.md) with component sources, platform scope, data handling questions and evidence limits.
+- Added terminology, profile security and update checks. Linked individual reviews from the catalog and the product directory.
+
 ## [0.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.6.0) · 2026-12-15
 
 ### Added

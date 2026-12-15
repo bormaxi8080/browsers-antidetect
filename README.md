@@ -4,7 +4,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
 
-[Version 0.6.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 0.7.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Release policy](CONTRIBUTING.md#releases)
 
 ## Three ways into the guide
 
@@ -36,6 +36,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 **Browser ecosystems** · [Browser family tree](docs/browsers/family-tree.md) · [Browser engine matrix](docs/browsers/engine-matrix.md) · [Embedded browsers](docs/browsers/embedded.md) · [Mobile browsers](docs/browsers/mobile.md)
 
 **History and trust** · [Release timeline](docs/browsers/timeline.md) · [Browser graveyard](docs/browsers/graveyard.md) · [Ownership map](docs/browsers/ownership.md) · [Security advisories](docs/browsers/security-advisories.md) · [Browser supply chain](docs/browsers/supply-chain.md)
+
+**Profile research** · [Product comparison](docs/antidetect/comparison.md) · [Evidence labels](docs/antidetect/terminology.md) · [Profile security](docs/antidetect/profile-security.md) · [Profile update review](docs/antidetect/update-security.md)
 
 ## A parser can be correct and still miss 97 links
 

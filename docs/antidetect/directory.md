@@ -4,13 +4,15 @@ A browser build determines which code runs. A profile manager decides how saved 
 
 The entries below summarize publisher documentation reviewed on 15 December 2026. They describe product scope and data handling. We did not install the products, audit their security or test claims about how sites classify visits.
 
+[Compare all ten reviews](comparison.md) · [Terminology](terminology.md) · [Profile security](profile-security.md) · [Update evidence](update-security.md)
+
 ## Kameleo, Cloak and AliasMode
 
 | Product | What the publisher documents | What to verify |
 | --- | --- | --- |
-| [Kameleo](https://developer.kameleo.io/concepts/teamwork/) | Profiles can live in a local workspace or the provider’s cloud. The latter supports cross-device use and team workflows. | Does the account use a local or cloud profile? Check the [storage description](https://help.kameleo.io/article/77-what-traces-does-kameleo-leave-is-the-data-online-or-offline) before describing what leaves the device. |
-| [CloakBrowser Manager](https://cloakbrowser.dev/manager) by CloakHQ | The publisher distinguishes **CloakBrowser**, its Chromium-based browser build, from **Manager**, the self-hosted application that keeps separate profiles and persists local state between launches. | Identify both versions in a report. Check the [CloakBrowser policies](https://cloakbrowser.dev/legal/) for the scope of the service and what information the publisher receives. |
-| [AliasMode](https://aliasmode.com/privacy/) | The privacy notice separates Local mode from AliasMode Cloud. It describes encrypted profile synchronization, a local cache and owner and member roles in Cloud. | Which mode was used? Does the review cover the device cache, team membership and any opted-in application analytics? |
+| [Kameleo](https://developer.kameleo.io/concepts/teamwork/) · [Review](products/kameleo.md) | Profiles can live in a local workspace or the provider’s cloud. The latter supports cross-device use and team workflows. | Does the account use a local or cloud profile? Check the [storage description](https://help.kameleo.io/article/77-what-traces-does-kameleo-leave-is-the-data-online-or-offline) before describing what leaves the device. |
+| [CloakBrowser Manager](https://cloakbrowser.dev/manager) · [Review](products/cloakbrowser.md) by CloakHQ | The publisher distinguishes **CloakBrowser**, its Chromium-based browser build, from **Manager**, the self-hosted application that keeps separate profiles and persists local state between launches. | Identify both versions in a report. Check the [CloakBrowser policies](https://cloakbrowser.dev/legal/) for the scope of the service and what information the publisher receives. |
+| [AliasMode](https://aliasmode.com/privacy/) · [Review](products/aliasmode.md) | The privacy notice separates Local mode from AliasMode Cloud. It describes encrypted profile synchronization, a local cache and owner and member roles in Cloud. | Which mode was used? Does the review cover the device cache, team membership and any opted-in application analytics? |
 
 **Naming note.** In this directory, *Cloak* means CloakHQ’s CloakBrowser. The manager and the underlying browser have different responsibilities. A statement about where Manager saves cookies does not answer a question about the browser’s compatibility with a web standard.
 
@@ -18,13 +20,13 @@ The entries below summarize publisher documentation reviewed on 15 December 2026
 
 | Product | Documented capability | Scope or open question |
 | --- | --- | --- |
-| [AdsPower](https://help.adspower.com/docs/global_settings) | Data Sync lets a team choose categories of synchronized state and control who can update shared data. | Record global settings, profile overrides and the member’s role. |
-| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Its documented cloud workflow saves profile data including cookies, local storage and extensions when the profile closes normally. | A local working copy and a synchronized copy can coexist. Check what happens if the application closes unexpectedly. |
-| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) | Describes local storage on eligible plans and cloud storage for supported device and team workflows. | Check plan eligibility and the storage choice for each profile. |
-| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) | Mobile profiles allow selected data to sync across devices when a profile stops. | The guide lists different data categories for iOS and Android. Verify desktop behavior separately. |
-| [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) | Its backup guide covers local data when cloud saving is disabled. | Who is responsible for local backups and recovery? |
-| [Dolphin Anty](https://dolphin-anty.com/en/) | Describes profile sharing, transfers and permission controls for teams. | Distinguish temporary access from transfer of control. Ask which audit records remain. |
-| [Donut Browser](https://donutbrowser.com/) | The publisher describes local profiles, optional encrypted sync and a self-hosted sync service. | Record who operates the service and where any backups are kept. |
+| [AdsPower](https://help.adspower.com/docs/global_settings) · [Review](products/adspower.md) | Data Sync lets a team choose categories of synchronized state and control who can update shared data. | Record global settings, profile overrides and the member’s role. |
+| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) · [Review](products/gologin.md) | Its documented cloud workflow saves profile data including cookies, local storage and extensions when the profile closes normally. | A local working copy and a synchronized copy can coexist. Check what happens if the application closes unexpectedly. |
+| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) · [Review](products/multilogin.md) | Describes local storage on eligible plans and cloud storage for supported device and team workflows. | Check plan eligibility and the storage choice for each profile. |
+| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) · [Review](products/octo-browser.md) | Mobile profiles allow selected data to sync across devices when a profile stops. | The guide lists different data categories for iOS and Android. Verify desktop behavior separately. |
+| [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) · [Review](products/incogniton.md) | Its backup guide covers local data when cloud saving is disabled. | Who is responsible for local backups and recovery? |
+| [Dolphin Anty](https://dolphin-anty.com/en/) · [Review](products/dolphin-anty.md) | Describes profile sharing, transfers and permission controls for teams. | Distinguish temporary access from transfer of control. Ask which audit records remain. |
+| [Donut Browser](https://donutbrowser.com/) · [Review](products/donut-browser.md) | The publisher describes local profiles, optional encrypted sync and a self-hosted sync service. | Record who operates the service and where any backups are kept. |
 | [MoreLogin](https://www.morelogin.com/) | Combines isolated browser profiles, cloud browsers, team permissions and hosted Android devices. | A cloud phone and a browser profile have different storage and execution boundaries. Name the product surface precisely. |
 
 ## Adjacent tools and important distinctions

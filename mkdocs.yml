@@ -78,4 +78,20 @@ nav:
       - Ownership map: browsers/ownership.md
       - Security advisories: browsers/security-advisories.md
       - Browser supply chain: browsers/supply-chain.md
+  - Profile research:
+      - Product comparison: antidetect/comparison.md
+      - Evidence labels: antidetect/terminology.md
+      - Profile security: antidetect/profile-security.md
+      - Profile update review: antidetect/update-security.md
+  - Product reviews:
+      - Kameleo: antidetect/products/kameleo.md
+      - CloakBrowser Manager: antidetect/products/cloakbrowser.md
+      - AliasMode: antidetect/products/aliasmode.md
+      - AdsPower: antidetect/products/adspower.md
+      - GoLogin: antidetect/products/gologin.md
+      - Multilogin: antidetect/products/multilogin.md
+      - Octo Browser: antidetect/products/octo-browser.md
+      - Incogniton: antidetect/products/incogniton.md
+      - Dolphin Anty: antidetect/products/dolphin-anty.md
+      - Donut Browser: antidetect/products/donut-browser.md
   - Research library: research/reading-list.md

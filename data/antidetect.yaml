@@ -7,7 +7,7 @@
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/kameleo.md
   inventory: ["B054"]
 
 - id: cloakbrowser-manager
@@ -15,11 +15,11 @@
   category: "Managed profiles"
   website: https://cloakbrowser.dev/manager
   github: null
-  engine: null
+  engine: "Blink (underlying Chromium build)"
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/cloakbrowser.md
   inventory: []
 
 - id: aliasmode
@@ -31,7 +31,7 @@
   license: Apache-2.0
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/aliasmode.md
   inventory: ["B003"]
 
 - id: adspower
@@ -39,11 +39,11 @@
   category: "Managed profiles"
   website: https://help.adspower.com/docs/global_settings
   github: null
-  engine: null
+  engine: "Blink or Gecko (per browser family)"
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/adspower.md
   inventory: ["B002"]
 
 - id: gologin
@@ -51,11 +51,11 @@
   category: "Managed profiles"
   website: https://support.gologin.com/en/articles/14404855-profile-synchronization
   github: null
-  engine: null
+  engine: "Blink (Orbita)"
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/gologin.md
   inventory: ["B044"]
 
 - id: multilogin
@@ -63,11 +63,11 @@
   category: "Managed profiles"
   website: https://multilogin.com/help/cloud-and-local-storage/
   github: null
-  engine: null
+  engine: "Blink (Mimic), Gecko (legacy Stealthfox)"
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/multilogin.md
   inventory: []
 
 - id: octo-browser
@@ -75,11 +75,11 @@
   category: "Managed profiles"
   website: https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/
   github: null
-  engine: null
+  engine: "Blink (Octium)"
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/octo-browser.md
   inventory: ["B071"]
 
 - id: incogniton
@@ -91,7 +91,7 @@
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/incogniton.md
   inventory: []
 
 - id: dolphin-anty
@@ -103,7 +103,7 @@
   license: null
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/dolphin-anty.md
   inventory: []
 
 - id: donut-browser
@@ -111,11 +111,11 @@
   category: "Managed profiles"
   website: https://donutbrowser.com/
   github: https://github.com/donutbrowser/donutbrowser
-  engine: null
+  engine: "Blink (Chromium edition)"
   license: AGPL-3.0
   status: listed
   reviewed: "2026-12-15"
-  article: docs/antidetect/directory.md
+  article: docs/antidetect/products/donut-browser.md
   inventory: ["B035"]
 
 - id: morelogin

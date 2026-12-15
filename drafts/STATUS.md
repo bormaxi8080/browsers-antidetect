@@ -17,8 +17,8 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 
 | ID | Bookmark | Guide or decision |
 | --- | --- | --- |
-| B002 | AdsPower | [AdsPower](../docs/antidetect/directory.md) |
-| B003 | AliasMode | [AliasMode](../docs/antidetect/directory.md) |
+| B002 | AdsPower | [AdsPower](../docs/antidetect/products/adspower.md) |
+| B003 | AliasMode | [AliasMode](../docs/antidetect/products/aliasmode.md) |
 | B004 | Alibaba Page Agent | [Alibaba Page Agent](../docs/automation/agents-and-mcp.md) |
 | B007 | Arc | [Arc](../docs/browsers/directory.md) |
 | B009 | Atlas | [ChatGPT Atlas](../docs/automation/agents-and-mcp.md) |
@@ -35,7 +35,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B028 | Camoufox | [Camoucat](../docs/antidetect/directory.md) |
 | B031 | Comet | [Comet](../docs/automation/agents-and-mcp.md) |
 | B033 | Dia | [Dia](../docs/browsers/directory.md) |
-| B035 | Donut Browser | [Donut Browser](../docs/antidetect/directory.md) |
+| B035 | Donut Browser | [Donut Browser](../docs/antidetect/products/donut-browser.md) |
 | B036 | DuckDuckGo | [DuckDuckGo](../docs/browsers/directory.md) |
 | B037 | Microsoft Edge | [Microsoft Edge](../docs/browsers/directory.md) |
 | B038 | ego (lite) | [ego(lite)](../docs/automation/agents-and-mcp.md) |
@@ -43,7 +43,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B040 | Firefox | [Mozilla Firefox](../docs/browsers/directory.md) |
 | B041 | Floorp | [Floorp](../docs/browsers/directory.md) |
 | B043 | GNOME Web (Epiphany) | [GNOME Web / Epiphany](../docs/browsers/directory.md) |
-| B044 | GoLogin | [GoLogin](../docs/antidetect/directory.md) |
+| B044 | GoLogin | [GoLogin](../docs/antidetect/products/gologin.md) |
 | B045 | Google Chrome | [Google Chrome](../docs/browsers/directory.md) |
 | B046 | Browserslist | [Browserslist](../docs/browsers/engines-and-products.md) |
 | B047 | Helium | [Helium](../docs/browsers/directory.md) |
@@ -53,7 +53,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B051 | IceCat | [GNU IceCat (Fedora package)](../docs/browsers/directory.md) |
 | B052 | Chromium Dash | [Chromium Dash](../docs/browsers/releases.md) |
 | B053 | isbot | [isbot](../docs/research/dashboard-coverage.md) |
-| B054 | Kameleo | [Kameleo](../docs/antidetect/directory.md) |
+| B054 | Kameleo | [Kameleo](../docs/antidetect/products/kameleo.md) |
 | B055 | Ladybird | [Ladybird](../docs/browsers/directory.md) |
 | B056 | LibreWolf | [LibreWolf](../docs/browsers/directory.md) |
 | B057 | Lightpanda | [Lightpanda](../docs/browsers/engines-and-products.md) |
@@ -67,7 +67,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | B066 | NetSurf | [NetSurf](../docs/browsers/directory.md) |
 | B067 | NetworkChuck Cloud Browser | [NetworkChuck Cloud Browser](../docs/automation/remote-browsers.md) |
 | B070 | Nyxt | [Nyxt](../docs/browsers/directory.md) |
-| B071 | Octo Browser | [Octo Browser](../docs/antidetect/directory.md) |
+| B071 | Octo Browser | [Octo Browser](../docs/antidetect/products/octo-browser.md) |
 | B072 | Onion Browser | [Onion Browser](../docs/browsers/directory.md) |
 | B073 | OpenTabs | [OpenTabs](../docs/automation/agents-and-mcp.md) |
 | B074 | Opera | [Opera](../docs/browsers/directory.md) |
@@ -122,7 +122,7 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 
 | ID | Bookmark | Guide or decision |
 | --- | --- | --- |
-| B030 | Cloak Browser | [CloakBrowser Manager](../docs/antidetect/directory.md) · The guide distinguishes CloakBrowser from Manager. The manager entry covers storage and deployment. Browser build provenance remains open. |
+| B030 | Cloak Browser | [CloakBrowser Manager](../docs/antidetect/products/cloakbrowser.md) · The guide distinguishes CloakBrowser from Manager. The manager entry covers storage and deployment. Browser build provenance remains open. |
 
 ## Pending
 

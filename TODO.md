@@ -14,6 +14,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Extend the matrix with platform-specific evidence for remaining distributions. Collect a dated build record before assigning an engine to a mobile edition.
 - [ ] Look for an explicit upstream maintenance statement for Bromite. Leave the reason for the gap unknown until documented.
 
+## Managed profiles
+
+- [ ] Document the distribution, revision and signing trail for a specific CloakBrowser package separately from Manager (B030).
+- [ ] For each [product review](docs/antidetect/comparison.md), add dated legal entities, incident references, policy changes and independent findings when a source identifies the exact component and revision. Record unresolved conflicts.
+- [ ] Use authorized synthetic workspaces to study offline revocation, recovery and cache deletion. Publish sanitized observations separately from vendor statements.
+
 ## Deferred public documentation
 
 - [ ] Decide on public hosting, URL and deployment permissions separately. Keep deployment disabled until that decision.

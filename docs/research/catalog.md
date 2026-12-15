@@ -68,20 +68,20 @@ Review dates refer to the source material. Inclusion carries no performance or s
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [AdsPower](https://help.adspower.com/docs/global_settings) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
+| [AdsPower](https://help.adspower.com/docs/global_settings) | Managed profiles | [AdsPower](../antidetect/products/adspower.md) | 2026-12-15 |
+| [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) | Managed profiles | [AliasMode](../antidetect/products/aliasmode.md) | 2026-12-15 |
 | [Camoucat](https://camoubrowser.com/) (Camoufox) · [GitHub](https://github.com/daijro/camoucat) | Browser project | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [CloakBrowser Manager](https://cloakbrowser.dev/manager) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [Dolphin Anty](https://dolphin-anty.com/en/) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [Donut Browser](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
+| [CloakBrowser Manager](https://cloakbrowser.dev/manager) | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-15 |
+| [Dolphin Anty](https://dolphin-anty.com/en/) | Managed profiles | [Dolphin Anty](../antidetect/products/dolphin-anty.md) | 2026-12-15 |
+| [Donut Browser](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) | Managed profiles | [Donut Browser](../antidetect/products/donut-browser.md) | 2026-12-15 |
 | [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) · [GitHub](https://github.com/mozilla/multi-account-containers) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [Ghost Browser](https://ghostbrowser.com/) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [Kameleo](https://developer.kameleo.io/concepts/teamwork/) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
+| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Managed profiles | [GoLogin](../antidetect/products/gologin.md) | 2026-12-15 |
+| [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) | Managed profiles | [Incogniton](../antidetect/products/incogniton.md) | 2026-12-15 |
+| [Kameleo](https://developer.kameleo.io/concepts/teamwork/) | Managed profiles | [Kameleo](../antidetect/products/kameleo.md) | 2026-12-15 |
 | [MoreLogin](https://www.morelogin.com/) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
+| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) | Managed profiles | [Multilogin](../antidetect/products/multilogin.md) | 2026-12-15 |
+| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) | Managed profiles | [Octo Browser](../antidetect/products/octo-browser.md) | 2026-12-15 |
 | [SessionBox](https://sessionbox.io/) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 
 ## Remote and cloud browsers
