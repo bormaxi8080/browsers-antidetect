@@ -1,4 +1,4 @@
-import {labels, featured, escapeHtml as h, link, select, sectionsFor} from "./catalog.js"
+import {labels, featured, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
 const $ = sel => document.querySelector(sel)
@@ -36,13 +36,13 @@ function mark(r) {
 }
 
 function header() {
-  const nav = [["catalog","Catalog"],["library","Library"],["downloads","Downloads"]]
+  const nav = [["catalog","Catalog"],["compare","Compare"+(chosen().length ? " ("+chosen().length+")" : "")],["library","Library"],["downloads","Downloads"]]
   $("#header").innerHTML = `<div class="wrap top">
     <a class="wordmark" href="#catalog"><img src="brand.svg" alt="" width="38" height="38">Browsers &amp; Antidetect</a>
-    <nav aria-label="Main">${nav.map(([dest, label]) => `<a href="#${dest}" ${dest === route ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
+    <nav aria-label="Main">${nav.map(([dest, label]) => `<a href="${h(dest === 'compare' ? toCompare() : dest === 'catalog' ? link('catalog',{ids:params.ids}) : link(dest))}" ${dest === route ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
       ${ext("guide/", "Field guide")}</nav>
     <div class="utilities">
-      <a class="square" aria-label="Saved resources" title="Saved resources" href="#catalog?saved=1" aria-pressed="${!!params.saved}">${icon("bookmark")}${saved.size ? count(saved.size) : ""}</a>
+      <a class="square" aria-label="Saved resources" title="Saved resources" href="${h(link('catalog',{saved:1,ids:params.ids}))}" data-current="${!!params.saved}">${icon("bookmark")}${saved.size ? count(saved.size) : ""}</a>
       <a href="${repo}" class="square gh" aria-label="GitHub repository" title="GitHub repository">
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.2c-3.24.7-3.93-1.37-3.93-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.78 1.2 1.78 1.2 1.04 1.79 2.73 1.28 3.4.98.1-.75.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.75 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.2a11 11 0 0 1 5.83 0c2.22-1.52 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.17v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></svg>
       </a>
@@ -85,7 +85,7 @@ function card(r) {
     <p>${h(r.details.summary)}</p>
     <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}</div>
-    <div class="bottom"><a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
+    <div class="bottom">${compareButton(r)}<a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
   </article>`
 }
 
@@ -106,17 +106,22 @@ const empty = message => `<div class="empty"><h2>${message}</h2><a href="#catalo
 function results() {
   const rows = select(db.records, params, saved)
   const page = pageOf(rows)
+  const active = filterKeys.filter(key => params[key])
   const list = params.view === "list"
   const hits = params.q && sectionsFor(sections, params.q)
   return `${sidebar()}<section class="results">
     <div class="toolbar"><h2 aria-live="polite">${params.saved ? "Saved" : groupLabel(params.group)} ${count(rows.length)}</h2>
       <div class="tools">
+      <button class="box" data-act="filter">${icon("sliders-horizontal")}Filters ${active.length || ""}</button>
       <label class="box sort"><span>Sort by</span><select id="sort" aria-label="Sort by">
         ${[["","Featured"],["name","Name A–Z"],["recent","Last reviewed"]].map(([k,v]) =>
           `<option value="${k}" ${params.sort === k ? "selected" : ""}>${v}</option>`).join("")}</select>${icon("chevron-down")}</label>
       <div class="box views">${action("grid", "Grid view", "layout-grid", !list)}${action("list", "List view", "list", list)}</div>
-      </div>
+      ${exportMenu()}</div>
     </div>
+    ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || "Since"} · ${h(params[k])} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
+    ${chosen().length ? `<a class="hits" href="${h(toCompare())}">Compare selected (${chosen().length}) ${icon("arrow-right")}</a>` : ""}
+    ${filterPanel()}
     ${hits ? `<a class="hits" href="${h(link("library",{q:params.q}))}">Search the field guide · ${hits.length} matching sections ${icon("arrow-right")}</a>` : ""}
     <div class="cards ${list ? "list" : ""}">${slice(rows,page).map(card).join("")}</div>
     ${rows.length ? pager(rows.length,page) : empty(params.saved ? "No saved resources match" : "No matching resources")}
@@ -134,7 +139,7 @@ function detail(r) {
     <p>${h(d.summary)}</p>
     <div class="links">${ext(r.website, "Primary source")}${r.github ? ext(r.github,"GitHub") : ""}
     ${d.releases ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
-    <button data-act="share">${icon("link")}Copy link</button></div>
+    ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
     <dl>${fields.map(([k,v]) => `<dt>${k}</dt><dd>${h(v || "Unknown")}</dd>`).join("")}</dl>
     ${d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unknown")} · ${h(v.javascript || "Runtime unknown")}</p>`).join("")}` : ""}
@@ -175,6 +180,7 @@ function render() {
   else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
     <p>${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
     ${input(params.q,"Search every guide section…")}<div id="results">${library()}</div></section>`
+  else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
   else $("#main").innerHTML = detail(index.get(route.slice("resource/".length)))
   document.title = ($("#main h1")?.textContent || "Catalog") + " · Browsers & Antidetect"
@@ -186,7 +192,79 @@ function updateQuery(patch) {
   $("#results").innerHTML = route === "library" ? library() : results()
 }
 
+
+const chosen = () => comparison(params.ids, index)
+const toCompare = () => link("compare", params)
+const selection = () => chosen().map(id => index.get(id))
+const filterKeys = [...Object.keys(facets), "since"]
+
+function compareButton(r) {
+  const on = chosen().includes(r.id)
+  return `<button class="compare" data-act="compare:${r.id}" aria-pressed="${on}" aria-label="Compare ${h(r.name)}">
+    ${icon(on ? "check" : "git-compare-arrows")} ${on ? "Selected" : "Compare"}</button>`
+}
+
+function filterPanel() {
+  return `<dialog aria-labelledby="filters-heading" id="filters"><form id="facets">
+    <div class="toolbar"><h2 id="filters-heading">Filters</h2><button type="button" aria-label="Close" data-act="close">${icon("x")}</button></div>
+    <p>Platform, engine and runtime must match a single documented edition. Unknown values are excluded when a filter is set.</p>
+    <div class="filter-grid">${Object.entries(facets).map(([key, label]) =>
+      `<label>${label}<select name="${key}"><option value="">Any</option>${options(db.records,key).map(v =>
+        `<option value="${h(v)}" ${params[key] === v ? "selected" : ""}>${h(v)}</option>`).join("")}</select></label>`).join("")}
+      <label>Reviewed since<input type="date" name="since" value="${h(params.since || "")}"></label>
+    </div>
+    <div class="toolbar"><button type="button" data-act="reset">Clear filters</button><button class="primary">Apply filters</button></div>
+  </form></dialog>`
+}
+
+function exportMenu() {
+  return `<details class="export"><summary class="box" title="Export results" aria-label="Export results">${icon("download")}</summary>
+    <div><button data-act="csv">Download CSV</button><button data-act="json">Download JSON</button></div></details>`
+}
+
+function exportRows(format) {
+  const rows = route === "compare" ? selection() : select(db.records,params,saved)
+  const csv = format === "csv"
+  const content = csv ? asCSV(rows,db.columns) : JSON.stringify({...db,records:rows},null,2)
+  const a = document.createElement("a")
+  a.href = URL.createObjectURL(new Blob([content], {type:csv ? "text/csv;charset=utf-8" : "application/json"}))
+  a.download = `browsers-${db.version}-${rows.length}.${format}`
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href),5000)
+  $("details.export").open = false
+}
+
+function comparePage() {
+  const rows = selection()
+  const fields = [
+    ["Publisher", r => r.details.publisher], ["Description", r => r.details.summary],
+    ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],
+    ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["License", r => r.license],
+    ["Release channels", r => r.details.channels?.join(", ")], ["Profile storage", r => r.details.storage?.join(", ")],
+    ["Status", r => r.status], ["Reviewed", r => r.reviewed]
+  ]
+  return `<div class="wrap compare-view">${back()}<div class="toolbar"><h1>Compare resources</h1>
+    <div class="tools">${rows.length ? `<button class="box" data-act="share">${icon("link")}Copy link</button>${exportMenu()}` : ""}</div></div>
+    <p>Choose up to four records. Unknown values include fields outside the scope of a record.</p>
+    ${!rows.length ? empty("Select Compare on a resource card") : `<div class="table-wrap" tabindex="0" role="region" aria-label="Comparison">
+    <table><thead><tr><th scope="col">Field</th>${rows.map(r =>
+      `<th scope="col">${mark(r)}<a href="${h(link("resource/"+r.id,params))}">${h(r.name)}</a>
+      <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button></th>`).join("")}</tr></thead>
+    <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r =>
+      `<td>${h(value(r) || "Unknown")}</td>`).join("")}</tr>`).join("")}
+      <tr><th scope="row">Sources</th>${rows.map(r => `<td>${ext(r.website,"Publisher")} ${ext(r.guide,"Guide")}
+        ${r.github ? ext(r.github,"Repository") : ""} ${r.details.releases ? ext(r.details.releases,"Releases") : ""}</td>`).join("")}</tr>
+    </tbody></table></div>`}</div>`
+}
+
 function setup() {
+  document.addEventListener("submit", e => {
+    if (e.target.id !== "facets") return
+    e.preventDefault()
+    $("#filters").close()
+    updateQuery(Object.fromEntries(new FormData(e.target)))
+    $('[data-act="filter"]').focus()
+  })
   window.addEventListener("hashchange", () => {
     render()
     if (params.page) $("#results")?.scrollIntoView()
@@ -217,6 +295,20 @@ function setup() {
     const button = e.target.closest("[data-act]")
     if (!button) return
     const [act, id] = button.dataset.act.split(":")
+    if (act === "filter") $("#filters").showModal()
+    if (act === "close") $("#filters").close()
+    if (act === "reset") for (const name of filterKeys) $("#facets").elements[name].value = ""
+    if (act === "clear") updateQuery(Object.fromEntries(filterKeys.map(k => [k,""])))
+    if (act === "csv" || act === "json") exportRows(act)
+    if (act === "compare") {
+      const ids = new Set(chosen())
+      if (ids.has(id)) ids.delete(id)
+      else if (ids.size < 4) ids.add(id)
+      else return notify("Select up to four resources")
+      history.replaceState(null, "", link(route,{...params, ids:[...ids].join(",")}))
+      render()
+      $(`[data-act="compare:${id}"]`)?.focus({preventScroll:true})
+    }
     if (act === "save") {
       if (saved.has(id)) saved.delete(id)
       else saved.add(id)

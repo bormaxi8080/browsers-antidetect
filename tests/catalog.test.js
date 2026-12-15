@@ -27,3 +27,27 @@ test("URL parameters and markup are escaped separately", () => {
   assert.equal(link("catalog", {q:"A & B", page:""}), "#catalog?q=A+%26+B")
   assert.equal(escapeHtml('<"x">'), "&lt;&quot;x&quot;&gt;")
 })
+
+import {comparison, asCSV} from "../web/catalog.js"
+
+test("engine and runtime must match the same platform", () => {
+  const duck = records.filter(r => r.id === "duckduckgo")
+  for (const extra of [{engine:"WebKit"}, {runtime:"JavaScriptCore"}]) {
+    assert.equal(select(duck,{platform:"Android", ...extra}).length, 0)
+    assert.equal(select(duck,{platform:"macOS", ...extra}).length, 1)
+  }
+  assert.equal(select(duck,{since:"2099-01-01"}).length, 0)
+  assert.equal(select(records,{storage:"Local",q:"Kameleo"}).length, 1)
+  assert.ok(select(records,{github:"Linked"}).every(r => r.github))
+})
+
+test("comparison ignores missing and duplicate IDs and caps at four", () => {
+  const ids = new Set(["a","b","c","d","e"])
+  assert.deepEqual(comparison("a,a,unknown,b,c,d,e",ids),["a","b","c","d"])
+})
+
+test("filtered CSV preserves commas and protects formula-like cells", () => {
+  const text = asCSV([{name:'A, "B"', details:{summary:" @formula"}}],["name","summary"])
+  assert.ok(text.includes('"A, ""B"""'))
+  assert.ok(text.includes("' @formula"))
+})

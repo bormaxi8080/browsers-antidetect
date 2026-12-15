@@ -34,3 +34,9 @@ Open [the local catalog](http://127.0.0.1:8000/). Use `/` to focus search. Try a
 Use Node.js 22 and run `npm test` after building the portal. These tests exercise the actual generated JSON. The interface uses native modules and [local assets](web/ASSETS.md).
 
 For browser tests, run `npm ci`, `npx playwright install chromium` and `npm run test:browser`. Set `CHROME_CHANNEL=chrome` to use an installed Chrome. Tests start a loopback server on port 4173 under the Pages project path. Set `CAPTURE=1` to keep screenshots in the ignored screenshots directory.
+
+## Filtering, comparison and export
+
+Filters intersect. Platform, engine and JavaScript runtime must belong to one variant. A blank field does not match a selected value. A record can list several storage modes or channels across its product family. The release link is the publisher's source. Review dates are editorial dates.
+
+Choose **Compare** on up to four cards and open **Compare** in the header. Comparison IDs travel in the URL. Remove a column with its close button. Use **Back to catalog** to preserve selections and filters. The export menu on the catalog downloads all matching records, including later pages. On the comparison page it downloads just the selected columns as records. Both use the same JSON envelope and CSV columns as the full dataset.

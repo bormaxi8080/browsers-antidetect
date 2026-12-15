@@ -21,7 +21,7 @@ export function matches(text, query = "") {
 
 export function select(records, params, saved) {
   const items = records.filter(r =>
-    (!params.group || r.group === params.group) && (!params.saved || saved.has(r.id)) &&
+    accepts(r, params) && (!params.group || r.group === params.group) && (!params.saved || saved.has(r.id)) &&
     matches([r.name, r.category, r.id, ...r.aliases || [], r.engine, r.license, r.status,
       labels[r.group][0], ...Object.values(r.details), JSON.stringify(r.details.variants || []),
       ...Object.values(r.citation || {})].join(" "), params.q))
@@ -36,4 +36,48 @@ export function select(records, params, saved) {
 export function sectionsFor(sections, query) {
   return sections.filter(s => (!query && !s.href.includes("#")) ||
     (query && matches([s.page, s.title, s.text].join(" "), query)))
+}
+
+export const facets = {
+  platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
+  publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
+  license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"
+}
+
+function values(r, key) {
+  const d = r.details
+  if (key === "github") return [r.github ? "Linked" : "No link"]
+  if (key === "channel") return d.channels || []
+  if (key === "storage") return d.storage || []
+  if (key === "platform") return (d.variants || []).flatMap(v => v.platforms)
+  if (key === "engine" || key === "runtime") {
+    return (d.variants || []).map(v => key === "engine" ? v.engine : v.javascript)
+  }
+  return [d[key] ?? r[key]]
+}
+
+export function options(records, key) {
+  return [...new Set(records.flatMap(r => values(r, key)).filter(Boolean))].sort()
+}
+
+function accepts(r, p) {
+  if (p.since && r.reviewed < p.since) return false
+  if (p.platform || p.engine || p.runtime) {
+    if (!r.details.variants?.some(v => (!p.platform || v.platforms.includes(p.platform)) &&
+      (!p.engine || v.engine === p.engine) && (!p.runtime || v.javascript === p.runtime))) return false
+  }
+  return Object.keys(facets).every(k => !p[k] || values(r,k).includes(p[k]))
+}
+
+export function comparison(input, index) {
+  return [...new Set((input || "").split(","))].filter(id => index.has(id)).slice(0, 4)
+}
+
+export function asCSV(rows, columns) {
+  function quote(value) {
+    const text = Array.isArray(value) ? JSON.stringify(value) : String(value ?? "")
+    return '"' + (/^\s*[=+@-]/.test(text) ? "'" : "") + text.replaceAll('"', '""') + '"'
+  }
+  const lines = rows.map(r => columns.map(field => r[field] ?? r.details[field]))
+  return "\ufeff" + [columns, ...lines].map(row => row.map(quote).join(",")).join("\r\n") + "\r\n"
 }

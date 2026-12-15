@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.17.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.17.0) · 2026-12-16
+
+### Added
+
+- Filter by platform, engine, runtime, publisher, release channel, storage, license, repository, source model, status, specialty and review date.
+- Compare up to four records by URL and export matching records across all pages. Validate [the behavior](SITE.md) in Node.js and Playwright.
+
 ## [0.16.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.16.0) · 2026-12-16
 
 ### Added
