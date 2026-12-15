@@ -56,3 +56,5 @@ Run `.venv/bin/python -m scripts.maintenance` for local reports. Read [the maint
 - Version 1.0.0 marks the first stable interface. After that, removing paths or changing required data incompatibly calls for a major version.
 
 Add reader-facing changes under **Unreleased** in the [changelog](CHANGELOG.md). For a release, move those notes to a dated section, update VERSION and the README version link, then run the checks above. Commit the tested tree and create an annotated Git tag using the version prefixed with `v`. Publish the commit and tag together. If a published version needs a correction, make a new release and leave the existing tag in place.
+
+For site changes, follow the [public build, browser tests and compatibility policy](SITE.md). Confirm that Guide checks and Pages has completed its public verification step after pushing a release.

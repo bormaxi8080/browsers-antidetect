@@ -1,5 +1,7 @@
 # Public catalog
 
+[Open the catalog](https://bormaxi8080.github.io/browsers-antidetect/) · [Read the guide](https://bormaxi8080.github.io/browsers-antidetect/guide/) · [Download versioned data](https://bormaxi8080.github.io/browsers-antidetect/#downloads) · [View the deployment workflow](.github/workflows/guide.yml)
+
 ## Local build
 
 Use Python 3.12 with [the pinned documentation dependencies](requirements-docs.txt). Run from the repository root.
@@ -56,3 +58,16 @@ Downloads lists source snapshots by release. A tag preserves the corresponding d
 CI runs Chromium journeys under the repository prefix, checks phone layouts, and runs axe on the catalog in light and dark modes. These automated checks cover selected WCAG criteria. Manual review with screen readers and real devices remains useful.
 
 The packaged guide keeps its repository links and omits the theme's live GitHub statistics widget. Browsing the tested catalog-to-guide journey requires only the static host. Outbound links still open their external destinations when selected.
+
+## Compatibility from 1.0.0
+
+- The project prefix is `/browsers-antidetect/`. Preserve `guide/` and published article paths. When moving an article, leave a working redirect or compatibility page and test the previous link.
+- Keep fragment routes `#catalog`, `#resource/<id>`, `#compare?ids=<id>,<id>`, `#library`, `#ecosystem` and `#downloads`. Resource IDs are permanent. Preserve old IDs when a product is renamed. A saved-only view depends on IDs stored on that device.
+- JSON schema 1 uses a versioned envelope with a records array. Preserve existing keys, the meaning of null, field types and CSV columns in order. Consumers should tolerate additional optional fields. A breaking change requires a major release, migration notes and an updated schema number.
+- The current downloads track the published build. For reproducible citations use the tagged source in Downloads, the record ID, the review date and the version. Tags remain immutable. See the [release policy](CONTRIBUTING.md#releases).
+
+## Deployment and recovery
+
+The repository uses GitHub Actions as its Pages source. [Guide checks and Pages](.github/workflows/guide.yml) runs validation, compilation, data tests and browser tests on pull requests and pushes to main. Only a successful main build uploads `dist/`. Only the deployment job can write to Pages and request an identity token. The public check uses a read-only job and fetches the published version, counts, guide, section index and graph.
+
+After a deployment, run `python -m scripts.verify_pages` from the checked-out release. It allows for propagation and fails on a stale version or missing content. For a failed build, inspect the failing job and fix its source. For a release regression, restore the last working source in a new patch release, retain the old tag and run the full checks. The [workflow history](https://github.com/bormaxi8080/browsers-antidetect/actions/workflows/guide.yml) records build, deploy and verification results.

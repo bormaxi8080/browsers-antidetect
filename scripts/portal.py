@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import shutil
 import tempfile
+from urllib.parse import unquote
 
 from scripts import catalog
 
@@ -130,11 +131,13 @@ def assemble(out):
     data = dataset()
     pages = catalog.navigation()
     shutil.copytree(SITE, out / "guide", ignore=shutil.ignore_patterns("*.pyc", "__pycache__", ".*"))
+    anchors = {}
     for path in pages:
         page = out / route(path) / "index.html"
         html = page.read_text(encoding="utf-8")
         # Preserve repository links without the theme's live stars/releases API calls.
         html = html.replace(' data-md-component="source"', "")
+        anchors[route(path)] = set(re.findall(r' id="([^"]+)"', html))
         marker = '<div class="md-header__title"'
         catalog.require(marker in html, f"Missing guide header in {path}")
         back = "../" * len(page.parent.relative_to(out).parts)
@@ -152,12 +155,24 @@ def assemble(out):
     shutil.copyfile(ROOT / "docs/research/references.bib", downloads / "references.bib")
     index = json.loads((SITE / "search.json").read_text(encoding="utf-8"))
     sections = search_sections(index["items"], pages)
+    for section in sections:
+        path, _, fragment = section["href"].partition("#")
+        catalog.require(not fragment or unquote(fragment) in anchors[path], f"Missing anchor {section['href']}")
     write_json(out / "sections.json", sections)
     write_json(out / "ecosystem.json", ecosystem())
     for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")
     (out / ".nojekyll").touch()
+    from scripts.verify_pages import verify
+
+    def local(path):
+        target = out / path
+        if target.is_dir():
+            target /= "index.html"
+        return target.read_text(encoding="utf-8")
+
+    verify(data["version"], local)
     print(f"Prepared {len(data['records'])} resources and {len(sections)} sections across {len(pages)} pages.")
 
 

@@ -1,0 +1,48 @@
+"""Verify the current GitHub Pages release over HTTPS using only public files."""
+import json
+from pathlib import Path
+import time
+from urllib.request import urlopen
+
+BASE = "https://bormaxi8080.github.io/browsers-antidetect/"
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def verify(version, fetch):
+    def check(condition, message):
+        if not condition:
+            raise ValueError(message)
+
+    check('src="app.js"' in fetch(""), "Missing portal entry point")
+    check("← Catalog" in fetch("guide/"), "Missing guide navigation")
+    data = json.loads(fetch("downloads/catalog.json"))
+    stats = json.loads(fetch("downloads/statistics.json"))
+    check(version == data["version"] == stats["version"], "Published version mismatch")
+    check(len(data["records"]) == stats["total"] > 0, "Catalog size mismatch")
+    check(data["history"][0]["version"] == version, "Stale release links")
+    check(len(json.loads(fetch("sections.json"))) > 0, "Missing article index")
+    check(json.loads(fetch("ecosystem.json"))["family"], "Missing family graph")
+    return stats["total"]
+
+
+def main():
+    version = (ROOT / "VERSION").read_text().strip()
+
+    def fetch(path):
+        with urlopen(BASE + path + "?release=" + version, timeout=12) as response:
+            return response.read().decode("utf-8")
+
+    for attempt in range(12):
+        try:
+            total = verify(version, fetch)
+            print(f"Verified {BASE} v{version} with {total} records.")
+            return
+        except (OSError, ValueError, KeyError, IndexError) as error:
+            if attempt == 11:
+                raise
+            print(f"Waiting for publication ({error})", flush=True)
+            time.sleep(10)
+
+
+if __name__ == "__main__":
+    main()

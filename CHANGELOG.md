@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.0.0) · 2026-12-16
+
+### Added
+
+- Publish the [catalog](https://bormaxi8080.github.io/browsers-antidetect/) and [field guide](https://bormaxi8080.github.io/browsers-antidetect/guide/) from the tested static artifact on main.
+- Document [stable routes, catalog identifiers, file formats and recovery](SITE.md). Check all indexed section anchors during the build and verify the public version after deployment.
+
 ## [0.19.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.19.1) · 2026-12-16
 
 ### Added

@@ -69,5 +69,5 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 - [x] Provide accessible navigation, keyboard search, theme controls and links to historical snapshots.
 - [x] Test platform and engine filters, comparisons, interactive diagrams and CSV export.
-- [ ] Verify the public URL and deployment permissions. Publish only the built guide and public data.
-- [ ] Document compatibility for paths, catalog IDs, export fields and links to older versions.
+- [x] Restrict Pages to the tested build and add [public release verification](scripts/verify_pages.py).
+- [x] Document compatibility for paths, catalog IDs, export fields and links to older versions.

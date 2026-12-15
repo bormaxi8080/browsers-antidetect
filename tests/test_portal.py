@@ -47,3 +47,20 @@ class PortalTests(unittest.TestCase):
     def test_reject_unparsed_new_relationships(self):
         with self.assertRaises(ValueError):
             portal.graph("```mermaid\nflowchart LR\n  A --- B\n```")
+
+    def test_public_release_rejects_partial_or_stale_data(self):
+        from scripts.verify_pages import verify
+
+        files = {
+            "": '<script type="module" src="app.js"></script>', "guide/": "← Catalog",
+            "downloads/catalog.json": json.dumps({"version": "1.0.0", "records": [{}],
+                                                  "history": [{"version": "1.0.0"}]}),
+            "downloads/statistics.json": '{"version":"1.0.0","total":1}',
+            "sections.json": "[{}]", "ecosystem.json": '{"family":[{}]}'
+        }
+        self.assertEqual(verify("1.0.0", files.get), 1)
+        with self.assertRaisesRegex(ValueError, "version mismatch"):
+            verify("1.0.1", files.get)
+        files["downloads/statistics.json"] = '{"version":"1.0.0","total":2}'
+        with self.assertRaisesRegex(ValueError, "size mismatch"):
+            verify("1.0.0", files.get)
