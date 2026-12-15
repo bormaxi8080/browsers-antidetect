@@ -2,6 +2,9 @@ import {test, expect} from "@playwright/test"
 
 test("search, open, save, reload and follow the guide link", async ({page}) => {
   const errors = []
+  page.on("request", request => {
+    if (new URL(request.url()).hostname !== "127.0.0.1") errors.push(request.url())
+  })
   page.on("pageerror", e => errors.push(e.message))
   page.on("response", r => { if (r.status() >= 400) errors.push(r.url()) })
   await page.goto("./")
@@ -19,6 +22,8 @@ test("search, open, save, reload and follow the guide link", async ({page}) => {
   await expect(page.getByRole("button", {name:"Unsave Kameleo"})).toBeVisible()
   await page.getByRole("link", {name:"Read the guide"}).click()
   await expect(page).toHaveURL(/browsers-antidetect\/guide\/antidetect\//)
+  await expect(page.locator('a.md-source').first()).toHaveAttribute("href","https://github.com/bormaxi8080/browsers-antidetect")
+  await expect(page.locator('[data-md-component="source"]')).toHaveCount(0)
   await page.getByRole("link", {name:"← Catalog"}).click()
   await page.getByRole("link", {name:"Saved resources"}).click()
   await expect(page.locator(".card")).toHaveCount(1)

@@ -133,6 +133,8 @@ def assemble(out):
     for path in pages:
         page = out / route(path) / "index.html"
         html = page.read_text(encoding="utf-8")
+        # Preserve repository links without the theme's live stars/releases API calls.
+        html = html.replace(' data-md-component="source"', "")
         marker = '<div class="md-header__title"'
         catalog.require(marker in html, f"Missing guide header in {path}")
         back = "../" * len(page.parent.relative_to(out).parts)

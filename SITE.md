@@ -54,3 +54,5 @@ Use Tab to reach the skip link, `/` to focus search, Escape to close the filter 
 Downloads lists source snapshots by release. A tag preserves the corresponding documentation and data in GitHub. Historical builds can be regenerated from the release's own instructions when available. Older tags predate the web interface.
 
 CI runs Chromium journeys under the repository prefix, checks phone layouts, and runs axe on the catalog in light and dark modes. These automated checks cover selected WCAG criteria. Manual review with screen readers and real devices remains useful.
+
+The packaged guide keeps its repository links and omits the theme's live GitHub statistics widget. Browsing the tested catalog-to-guide journey requires only the static host. Outbound links still open their external destinations when selected.

@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.19.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.19.1) · 2026-12-16
+
+### Added
+
+- Keep browsing independent of GitHub API rate limits. Require the catalog-to-guide browser test to use local files exclusively.
+
 ## [0.19.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.19.0) · 2026-12-16
 
 ### Added
