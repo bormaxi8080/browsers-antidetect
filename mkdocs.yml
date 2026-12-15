@@ -47,4 +47,5 @@ nav:
       - Remote and cloud browsers: automation/remote-browsers.md
       - Automation frameworks: automation/frameworks.md
       - Protocol map: automation/protocols.md
+      - AI browsers, agents and MCP: automation/agents-and-mcp.md
   - Research library: research/reading-list.md

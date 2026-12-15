@@ -25,7 +25,7 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 ## More field guides
 
-**Browser automation** · [Remote and cloud browsers](automation/remote-browsers.md) · [Automation frameworks](automation/frameworks.md) · [Protocol map](automation/protocols.md)
+**Browser automation** · [Remote and cloud browsers](automation/remote-browsers.md) · [Automation frameworks](automation/frameworks.md) · [Protocol map](automation/protocols.md) · [AI browsers, agents and MCP](automation/agents-and-mcp.md)
 
 ## Tool and project index
 
