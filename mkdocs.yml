@@ -1,0 +1,39 @@
+site_name: Browsers & Antidetect
+site_description: A field guide to browser privacy, automation and reliable web extraction.
+repo_url: https://github.com/bormaxi8080/browsers-antidetect
+repo_name: bormaxi8080/browsers-antidetect
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  language: en
+  font: false
+  palette:
+    primary: blue grey
+    accent: teal
+  features:
+    - navigation.sections
+    - navigation.footer
+    - content.code.copy
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true
+validation:
+  links:
+    anchors: warn
+nav:
+  - Guide and tool index: index.md
+  - Case study: research/dashboard-coverage.md
+  - Browser privacy:
+      - Profile boundaries: antidetect/profile-boundaries.md
+      - Reading a fingerprinting study: fingerprinting/reading-a-study.md
+  - Browser testing:
+      - Engines and products: browsers/engines-and-products.md
+      - WebKit and Safari: automation/webkit-and-safari.md
+  - Web extraction:
+      - HTML or a browser: extraction/html-or-browser.md
+      - Verifying a capture: preservation/verify-a-capture.md
+  - Research library: research/reading-list.md

@@ -1,5 +1,39 @@
-# browsers-antidetect
+# Browsers & Antidetect
 
-Description of the main methods for bypassing robot detection systems in modern browser engines.
+A field guide to browser fingerprinting, antidetect claims, automation and reliable web extraction. For privacy researchers, QA engineers and investigators who need to explain what they observed and what they might have missed.
 
-[RU](ru-Ru.md)
+**[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [Contribute](CONTRIBUTING.md)
+
+## Three ways into the guide
+
+| Your question | Read first | Then try |
+| --- | --- | --- |
+| What does an isolated profile protect? | [Compare four vendors’ storage claims](docs/antidetect/profile-boundaries.md) | [Interpret a fingerprinting study](docs/fingerprinting/reading-a-study.md) |
+| Which browser did my test cover? | [Understand engines, products and builds](docs/browsers/engines-and-products.md) | [Compare WebKit, Safari and automation protocols](docs/automation/webkit-and-safari.md) |
+| Did I collect the whole page? | [Choose between HTML parsing and rendering](docs/extraction/html-or-browser.md) | [Verify a capture and its replay](docs/preservation/verify-a-capture.md) |
+
+## A parser can be correct and still miss 97 links
+
+One dashboard widget showed ten links in its preview and 107 after expansion. A parser could read every visible link correctly and still capture only **9.3%** of the list.
+
+[Reproduce the example](docs/research/dashboard-coverage.md) with two small, synthetic pages. The examples work locally and require no accounts or network access. They cover missing records, duplicate destinations and the difference between a saved file and a captured page state.
+
+## How to read the evidence
+
+Articles distinguish standards, maintainer documentation, vendor statements, published studies and local observations. Each comparison identifies what the source can establish. A vendor’s description of cloud storage, for example, says little about whether a website can link two visits.
+
+The guide focuses on privacy, authorized browser testing and responsible collection. Examples use invented records and avoid live accounts, tracking identifiers and access-control bypasses.
+
+## Read locally
+
+All chapters are ordinary Markdown. For a searchable local site, use Python 3.12 and run these commands at the repository root.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-docs.txt
+.venv/bin/python -m zensical serve
+```
+
+Open [localhost:8000](http://127.0.0.1:8000/) while the server is running. On Windows, use `.venv\Scripts\python.exe` for the virtual environment’s interpreter. To check navigation and generate the static site, run `.venv/bin/python -m zensical build --strict`.
+
+[Zensical](https://zensical.org/docs/compatibility/mkdocs/migration/) reads the same `mkdocs.yml` as MkDocs Material. The guide also builds with MkDocs 1.6.1 and Material 9.8.2.

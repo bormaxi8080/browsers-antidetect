@@ -1,0 +1,30 @@
+# Contributing to Browsers & Antidetect
+
+Write in English. Begin with a question a reader can actually answer, then give the answer and its limits. A correction to a citation or an example of a failed test can be as useful as a new chapter.
+
+## Submitting a change
+
+1. Find the closest entry in the [index](docs/index.md). Search by the former name or repository owner as well as the product name.
+2. Edit the relevant article or add one under `docs/`. Link it from the index and include new pages in `mkdocs.yml`. Use relative Markdown links with the file extension so the same pages work on GitHub.
+3. Cite the primary source next to the claim. Give the platform, review date, build or paper version when they affect the answer. Old studies should retain their historical context.
+4. Describe what changed, what you checked and what is still unknown in the pull request. Disclose any affiliation with a featured product.
+
+## Match the evidence to the claim
+
+| Evidence | Include |
+| --- | --- |
+| Standard or draft | Document status and the relevant section |
+| Maintainer documentation | Supported feature, version and platform |
+| Vendor statement | Exact product or plan, what the vendor says and any unresolved questions |
+| Study | Population, sampling method, measurement, time span and limitations |
+| Local observation | Input, browser build, OS, interaction, expected result, actual result and date |
+
+Preserve contrary evidence. If two sources disagree, compare versions, defaults, account type and sample first. Mark a missing check as **unknown**. Reserve **archived** for a repository its owner has actually archived.
+
+## Examples and review
+
+Use synthetic data, owned sites or explicitly authorized test environments. Keep examples small enough for someone else to inspect. Never commit real session exports, tokens, personal records or raw browsing histories. Avoid bypass recipes, target-specific evasion tests and unsupported product rankings.
+
+Install the documentation dependencies as described in the [README](README.md). Run `.venv/bin/python -m zensical build --strict`, inspect the changed pages, and follow their source links. A successful build checks internal references. Review external sources separately to confirm that they still support the text.
+
+If the sample pages change, check both states of the [dashboard exercise](docs/research/dashboard-coverage.md) and the [static article](docs/extraction/html-or-browser.md). Update expected results alongside the examples. Keep generated site files out of commits.

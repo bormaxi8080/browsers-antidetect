@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookmark coverage exercise</title>
+  <style>
+    body { margin: 3rem auto; padding: 0 1.25rem; max-width: 48rem; font: 1rem/1.6 system-ui, sans-serif; color: #193545; }
+    h1, h2 { line-height: 1.2; }
+    h2 { margin-top: 2rem; border-top: 1px solid #c2d6dc; padding-top: 1rem; }
+    button { background: #006459; color: white; padding: .5rem 1rem; border: 0; border-radius: .25rem; font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 3px solid #dc791f; outline-offset: 3px; }
+    a { color: #145b88; }
+    ol { columns: 2 15rem; padding-left: 3rem; }
+    li { break-inside: avoid; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bookmark coverage exercise</h1>
+    <p>Two lists share one destination. The links point to invented addresses under example.invalid. You can count them without opening any of them.</p>
+    <noscript>This example needs JavaScript to populate the lists.</noscript>
+    <section aria-labelledby="browser-title">
+      <h2 id="browser-title">Browser references</h2>
+      <p id="count" aria-live="polite"></p>
+      <button hidden type="button" id="toggle" aria-expanded="false" aria-controls="browsers">Show 97 more</button>
+      <ol id="browsers"></ol>
+    </section>
+    <section aria-labelledby="reading-title">
+      <h2 id="reading-title">Reading list</h2>
+      <ol id="reading"></ol>
+    </section>
+  </main>
+  <script>
+    const toggle = document.getElementById("toggle");
+    const total = 107;
+    const preview = 10;
+
+    function renderList(list, ids) {
+      list.replaceChildren();
+      for (const id of ids) {
+        const number = String(id).padStart(3, "0");
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = "https://example.invalid/item/" + number;
+        link.textContent = "Reference " + number;
+        item.append(link);
+        list.append(item);
+      }
+    }
+
+    function renderBrowsers(expanded) {
+      const size = expanded ? total : preview;
+      renderList(document.getElementById("browsers"), Array.from({length: size}, (_, i) => i + 1));
+      document.getElementById("count").textContent = size + " of " + total + " references";
+      toggle.textContent = expanded ? "Show less" : "Show " + (total - preview) + " more";
+      toggle.setAttribute("aria-expanded", String(expanded));
+    }
+
+    renderList(document.getElementById("reading"), [7, 108, 109]);
+    renderBrowsers(false);
+    toggle.hidden = false;
+    toggle.addEventListener("click", () => renderBrowsers(toggle.getAttribute("aria-expanded") !== "true"));
+  </script>
+</body>
+</html>

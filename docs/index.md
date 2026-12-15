@@ -1,0 +1,56 @@
+# Browsers & Antidetect
+
+What can a site observe about a browser? What can a browser observe about a site? This guide explains how to check the evidence behind both answers.
+
+## Start with a question
+
+| I want to… | First step | Follow-up |
+| --- | --- | --- |
+| Evaluate a privacy claim | [Trace profile data between devices](antidetect/profile-boundaries.md) | [Interpret a uniqueness percentage](fingerprinting/reading-a-study.md) |
+| Choose a browser for a test | [Identify the engine and product](browsers/engines-and-products.md) | [Report what a WebKit test covered](automation/webkit-and-safari.md) |
+| Check a collection for omissions | [Investigate a missing 97 links](research/dashboard-coverage.md) | [Choose the right representation](extraction/html-or-browser.md) |
+| Verify someone else’s result | [Compare a capture and a replay](preservation/verify-a-capture.md) | [Read the underlying research](research/reading-list.md) |
+
+Try the [static article](examples/article.html) and [interactive bookmark list](examples/bookmarks.html) with invented data. When reading on GitHub, download the HTML files to open them in a browser.
+
+## Tool and project index
+
+The index groups projects by the question they can help answer. Entries link to upstream sources. The starting collection came from the [OSINTech Dashboard](https://start.me/p/nRz81L/osintech-dashboard). This selection prioritizes projects used in the guide and records important naming or scope differences. Sources were reviewed on 15 December 2026.
+
+### Browser behavior and privacy
+
+| Project | Use in the guide |
+| --- | --- |
+| [Chromium](https://www.chromium.org/blink/), [Mozilla Gecko](https://firefox-source-docs.mozilla.org/overview/gecko.html), [WebKit](https://webkit.org/project/) | Identify the rendering engine behind a browser claim. |
+| [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/), [Brave](https://brave.com/privacy-updates/4-fingerprinting-defenses-2.0/), [Firefox](https://developer.mozilla.org/en-US/docs/Web/Privacy/Guides/State_Partitioning) | Compare standardization, scoped variation and storage partitioning. |
+| [Kameleo, GoLogin, AdsPower and Octo Browser](antidetect/profile-boundaries.md) | Compare four vendors’ documentation on storage, synchronization and team access. |
+| [OpenWPM](https://github.com/openwpm/OpenWPM), [PrivacyTests](https://github.com/privacytests/privacytests) | Inspect measurement methods and the limits of browser comparisons. |
+| [isbot](https://github.com/omrilotan/isbot) | Understand the scope of a user-agent classifier. This project occurred in both browser and parser bookmarks. |
+
+### Compatibility and automation
+
+| Project | Use in the guide |
+| --- | --- |
+| [Browserslist](https://github.com/browserslist/browserslist) and its [query site](https://browsersl.ist/) | Describe target browser versions. A version query cannot certify compatibility. |
+| [MDN compatibility data](https://github.com/mdn/browser-compat-data), [web-platform-tests](https://github.com/web-platform-tests/wpt) | Compare recorded feature support with individual test assertions. |
+| [Playwright](https://playwright.dev/docs/browsers), [Puppeteer](https://pptr.dev/faq), [Selenium](https://www.selenium.dev/documentation/webdriver/bidi/) | Identify browser builds and control protocols. |
+| [Lightpanda](https://github.com/lightpanda-io/browser), [ROM](https://github.com/Rxflex/rom) | Evaluate independent runtimes against a defined workload. |
+| [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp), [ExecuteAutomation MCP](https://github.com/executeautomation/mcp-playwright) | Identify two projects with similar names and different maintainers. |
+| [CUAWright](https://github.com/microsoft/CUAWright) | The project formerly called Webwright now covers browser and desktop tasks. |
+
+### Extraction, monitoring and preservation
+
+| Project | Use in the guide |
+| --- | --- |
+| [Requests](https://requests.readthedocs.io/en/latest/), [Colly](https://github.com/gocolly/colly), [Scrapy](https://docs.scrapy.org/en/latest/topics/dynamic-content.html), [Crawlee](https://crawlee.dev/js/docs/quick-start) | Distinguish HTTP access, crawling, HTML parsing and browser rendering. |
+| [Readability](https://github.com/mozilla/readability), [Trafilatura](https://github.com/adbar/trafilatura), [WebMainBench](https://github.com/opendatalab/WebMainBench) | Compare article extraction with known expected content. |
+| [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple) and [Firecrawl](https://github.com/firecrawl/firecrawl) | The dashboard’s FireCrawl bookmark points to the reduced project. Check feature claims against the intended repository. |
+| [Xberg](https://github.com/xberg-io/xberg) | The former Kreuzberg repository covers document formats beyond HTML. |
+| [Zeeschuimer](https://github.com/digitalmethodsinitiative/zeeschuimer), [Huginn](https://github.com/huginn/huginn) | Distinguish observed content from a change-monitoring workflow. |
+| [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox), [Browsertrix Crawler](https://github.com/webrecorder/browsertrix-crawler), [WACZ](https://specs.webrecorder.net/wacz/1.2.0/) | Compare capture outputs, packaging and replay checks. |
+
+### Historical references
+
+GitHub marked [Selenium Wire](https://github.com/wkeeling/selenium-wire), the [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase), [Index](https://github.com/lmnr-ai/index) and [Scrapinghub’s article benchmark](https://github.com/scrapinghub/article-extraction-benchmark) as archived at review time. Use them to interpret older work. Recheck maintenance status before selecting a dependency.
+
+For broader discovery, consult [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers), [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) and [Awesome Browser Extensions for OSINT](https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT). Follow each lead to its primary source before relying on it.
