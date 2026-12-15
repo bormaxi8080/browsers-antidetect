@@ -108,6 +108,9 @@ def assemble(out):
     index = json.loads((SITE / "search.json").read_text(encoding="utf-8"))
     sections = search_sections(index["items"], pages)
     write_json(out / "sections.json", sections)
+    for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js"):
+        shutil.copyfile(WEB / name, out / name)
+    shutil.copytree(WEB / "assets", out / "assets")
     (out / ".nojekyll").touch()
     print(f"Prepared {len(data['records'])} resources and {len(sections)} sections across {len(pages)} pages.")
 

@@ -215,3 +215,6 @@ __marimo__/
 
 # Generated review artifacts
 /reports/generated/
+
+/test-results/
+/playwright-report/

@@ -26,3 +26,11 @@ Zensical renders the guide. The portal build reads its section index, checks eve
 | `sections.json` | Searchable guide sections with text, article titles and anchor links. Regenerated on each build. |
 
 The [draft archive](drafts/README.md) and unreviewed items stay in the repository. They are excluded from site packaging. Generated pages and downloads are build artifacts. Change their sources and run the build again.
+
+## Explore and test
+
+Open [the local catalog](http://127.0.0.1:8000/). Use `/` to focus search. Try a product alias, an engine name or a phrase from a chapter. Library searches the indexed text and links directly to sections. Choose a category to narrow the catalog. Copy a record link or bookmark a filtered view. Saved IDs stay in this browser's local storage and are excluded from shared links.
+
+Use Node.js 22 and run `npm test` after building the portal. These tests exercise the actual generated JSON. The interface uses native modules and [local assets](web/ASSETS.md).
+
+For browser tests, run `npm ci`, `npx playwright install chromium` and `npm run test:browser`. Set `CHROME_CHANNEL=chrome` to use an installed Chrome. Tests start a loopback server on port 4173 under the Pages project path. Set `CAPTURE=1` to keep screenshots in the ignored screenshots directory.

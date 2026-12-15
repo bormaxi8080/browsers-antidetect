@@ -1,0 +1,253 @@
+import {labels, featured, escapeHtml as h, link, select, sectionsFor} from "./catalog.js"
+
+const repo = "https://github.com/bormaxi8080/browsers-antidetect"
+const $ = sel => document.querySelector(sel)
+const icon = name => `<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#${name}"></use></svg>`
+const action = (key, label, glyph, on = false) =>
+  `<button class="square" data-act="${key}" title="${label}" aria-label="${label}" aria-pressed="${on}">${icon(glyph)}</button>`
+const ext = (url, label) => `<a href="${h(url)}">${h(label)} ${icon("arrow-up-right")}</a>`
+const input = (query, placeholder) => `<div class="search">${icon("search")}
+  <input type="search" id="query" aria-label="Search" placeholder="${placeholder}" value="${h(query || "")}" maxlength="180" autocomplete="off">
+  <kbd>/</kbd></div>`
+const key = "osintech.browsers."
+function read(name, fallback) {
+  try { return JSON.parse(localStorage.getItem(key + name)) ?? fallback } catch { return fallback }
+}
+function persist(name, value) {
+  try { localStorage.setItem(key + name, JSON.stringify(value)) } catch { notify("Storage unavailable. Changes are temporary.") }
+}
+let timer
+function notify(message) {
+  $("#toast").textContent = message
+  clearTimeout(timer)
+  timer = setTimeout(() => $("#toast").textContent = "", 2400)
+}
+let db, sections, route, params, index, saved
+const pageSize = 12
+const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
+const back = () => `<a class="back" href="${h(link("catalog", params))}">${icon("arrow-left")} Back to catalog</a>`
+const groupLabel = group => labels[group]?.[0] || "All resources"
+const count = text => `<span class="count">${text}</span>`
+
+function mark(r) {
+  if (featured.includes(r.id)) return `<img class="mark" alt="" src="assets/marks/${r.id}.png">`
+  const initials = r.name.replace(/[^a-z0-9 ]/ig, "").split(/\s+/).slice(0, 2).map(w => w[0]).join("")
+  return `<span aria-hidden="true" class="mark initials i${r.id.length % 5}">${initials.toUpperCase()}</span>`
+}
+
+function header() {
+  const nav = [["catalog","Catalog"],["library","Library"],["downloads","Downloads"]]
+  $("#header").innerHTML = `<div class="wrap top">
+    <a class="wordmark" href="#catalog"><img src="brand.svg" alt="" width="38" height="38">Browsers &amp; Antidetect</a>
+    <nav aria-label="Main">${nav.map(([dest, label]) => `<a href="#${dest}" ${dest === route ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
+      ${ext("guide/", "Field guide")}</nav>
+    <div class="utilities">
+      <a class="square" aria-label="Saved resources" title="Saved resources" href="#catalog?saved=1" aria-pressed="${!!params.saved}">${icon("bookmark")}${saved.size ? count(saved.size) : ""}</a>
+      <a href="${repo}" class="square gh" aria-label="GitHub repository" title="GitHub repository">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.2c-3.24.7-3.93-1.37-3.93-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.78 1.2 1.78 1.2 1.04 1.79 2.73 1.28 3.4.98.1-.75.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.75 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.2a11 11 0 0 1 5.83 0c2.22-1.52 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.17v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></svg>
+      </a>
+    </div></div>`
+}
+
+function hero() {
+  return `<section class="hero"><div class="wrap hero-inner">
+    <div><div class="eyebrow"><i></i> OSINTech field guide <span>v${db.version}</span></div>
+    <h1>Browser catalog</h1>
+    <p>Explore ${db.records.length} browsers, tools and research resources.</p>
+    ${input(params.q, "Search browsers, tools, engines, and more…")}</div>
+    <div class="art" aria-hidden="true">${["google-chrome","mozilla-firefox","apple-safari"].map((id,i) =>
+      `<span class="sat s${i}">${mark(index.get(id))}</span>`).join("")}</div>
+  </div></section>`
+}
+
+function sidebar() {
+  const categories = ["", ...Object.keys(db.groups)].map(group => {
+    const n = select(db.records, {...params, group}, saved).length
+    return `<a href="${h(go({group}))}" ${(params.group || "") === group ? 'aria-current="true"' : ""}>
+      ${icon(labels[group]?.[1] || "layout-grid")}${groupLabel(group)}<span>${n}</span></a>`
+  }).join("")
+  return `<aside><h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
+    <a class="aside-link" href="${h(go({saved: params.saved ? "" : "1"}))}">${icon("bookmark")}Saved${count(saved.size)}</a>
+    <a class="aside-link" href="#downloads">${icon("download")}Download data</a></aside>`
+}
+
+function save(r) {
+  const on = saved.has(r.id)
+  return action("save:" + r.id, (on ? "Unsave " : "Save ") + h(r.name), on ? "bookmark-check" : "bookmark", on)
+}
+
+function card(r) {
+  const url = h(link("resource/" + r.id, params))
+  const engine = r.details.variants?.find(v => v.engine)?.engine || r.engine?.split(" (")[0]
+  return `<article class="card">
+    <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
+      <small>${h(groupLabel(r.group))}</small></div>${save(r)}</div>
+    <p>${h(r.details.summary)}</p>
+    <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" ? r.status : ""].filter(Boolean).map(v =>
+      `<span>${h(v)}</span>`).join("")}</div>
+    <div class="bottom"><a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
+  </article>`
+}
+
+function pager(total, page) {
+  const pages = Math.ceil(total / pageSize)
+  if (pages < 2) return ""
+  return `<nav class="pages" aria-label="Pages">
+    ${page > 1 ? `<a href="${h(go({page:page - 1}))}">${icon("chevron-left")} Previous</a>` : ""}
+    Page ${page} of ${pages}
+    ${page < pages ? `<a href="${h(go({page:page + 1}))}">Next ${icon("chevron-right")}</a>` : ""}
+    </nav>`
+}
+
+const pageOf = arr => Math.max(1, Math.min(parseInt(params.page, 10) || 1, Math.ceil(arr.length / pageSize)))
+const slice = (arr, p) => arr.slice((p - 1) * pageSize, p * pageSize)
+const empty = message => `<div class="empty"><h2>${message}</h2><a href="#catalog">Browse all resources</a></div>`
+
+function results() {
+  const rows = select(db.records, params, saved)
+  const page = pageOf(rows)
+  const list = params.view === "list"
+  const hits = params.q && sectionsFor(sections, params.q)
+  return `${sidebar()}<section class="results">
+    <div class="toolbar"><h2 aria-live="polite">${params.saved ? "Saved" : groupLabel(params.group)} ${count(rows.length)}</h2>
+      <div class="tools">
+      <label class="box sort"><span>Sort by</span><select id="sort" aria-label="Sort by">
+        ${[["","Featured"],["name","Name A–Z"],["recent","Last reviewed"]].map(([k,v]) =>
+          `<option value="${k}" ${params.sort === k ? "selected" : ""}>${v}</option>`).join("")}</select>${icon("chevron-down")}</label>
+      <div class="box views">${action("grid", "Grid view", "layout-grid", !list)}${action("list", "List view", "list", list)}</div>
+      </div>
+    </div>
+    ${hits ? `<a class="hits" href="${h(link("library",{q:params.q}))}">Search the field guide · ${hits.length} matching sections ${icon("arrow-right")}</a>` : ""}
+    <div class="cards ${list ? "list" : ""}">${slice(rows,page).map(card).join("")}</div>
+    ${rows.length ? pager(rows.length,page) : empty(params.saved ? "No saved resources match" : "No matching resources")}
+    </section>`
+}
+
+function detail(r) {
+  if (!r) return empty("Unknown resource")
+  const d = r.details
+  const fields = [["Category", r.category], ["Publisher or project", d.publisher], ["Engine notes", r.engine],
+    ["Source model", d.model], ["Repository license", r.license], ["Channels", d.channels?.join(", ")],
+    ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
+  return `<div class="wrap inner">${back()}<article class="panel">
+    <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
+    <p>${h(d.summary)}</p>
+    <div class="links">${ext(r.website, "Primary source")}${r.github ? ext(r.github,"GitHub") : ""}
+    ${d.releases ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
+    <button data-act="share">${icon("link")}Copy link</button></div>
+    <dl>${fields.map(([k,v]) => `<dt>${k}</dt><dd>${h(v || "Unknown")}</dd>`).join("")}</dl>
+    ${d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
+      `<p>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unknown")} · ${h(v.javascript || "Runtime unknown")}</p>`).join("")}` : ""}
+    ${r.citation ? `<h2>${h(r.citation.venue)} · ${r.citation.year}</h2><p>${h(r.citation.authors.join(", "))}</p>
+      <p>${h(r.citation.finding)}</p><p>${h(r.citation.limitation)}</p>` : ""}
+    ${d.sources ? `<h2>Supporting sources</h2><ol>${d.sources.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
+    <p>Unknown fields lack reviewed evidence or do not apply. Listed status records inclusion only. See the linked guide for scope and limitations.</p>
+    </article></div>`
+}
+
+function library() {
+  const hits = sectionsFor(sections, params.q)
+  const page = pageOf(hits)
+  return `<h2>${hits.length} ${params.q ? "matching sections" : "articles"}</h2>
+    ${slice(hits,page).map(s => {
+      const pos = Math.max(0, s.text.toLowerCase().indexOf(params.q?.trim().split(/\s+/)[0]?.toLowerCase()) - 40)
+      return `<a class="item" href="${h(s.href)}"><small>${h(s.page)}</small><h3>${h(s.title)} ${icon("arrow-up-right")}</h3>
+        <p>${pos ? "…" : ""}${h(s.text.slice(pos,pos+180))}${s.text.length > pos+180 ? "…" : ""}</p></a>`
+    }).join("")}${pager(hits.length,page)}`
+}
+
+function downloads() {
+  const files = ["catalog.json","catalog.csv","statistics.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  return `<section class="wrap inner">${back()}<h1>Downloads</h1>
+    <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
+    <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
+    <h2>Release history</h2><p>Open the source snapshot for each tagged edition.</p>
+    <div class="files">${db.history.map(v => `<a class="item" href="${h(v.url)}">v${v.version} · ${v.date} ${icon("arrow-up-right")}</a>`).join("")}</div>
+    </section>`
+}
+
+function render() {
+  const [path, search] = location.hash.slice(1).split("?")
+  route = path || "catalog"
+  params = Object.fromEntries(new URLSearchParams(search))
+  header()
+  if (route === "catalog") $("#main").innerHTML = hero() + `<div id="results" class="wrap layout">${results()}</div>`
+  else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
+    <p>${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
+    ${input(params.q,"Search every guide section…")}<div id="results">${library()}</div></section>`
+  else if (route === "downloads") $("#main").innerHTML = downloads()
+  else $("#main").innerHTML = detail(index.get(route.slice("resource/".length)))
+  document.title = ($("#main h1")?.textContent || "Catalog") + " · Browsers & Antidetect"
+}
+
+function updateQuery(patch) {
+  history.replaceState(null, "", go(patch))
+  params = {...params, ...patch, page: ""}
+  $("#results").innerHTML = route === "library" ? library() : results()
+}
+
+function setup() {
+  window.addEventListener("hashchange", () => {
+    render()
+    if (params.page) $("#results")?.scrollIntoView()
+    else window.scrollTo(0, 0)
+  })
+  document.addEventListener("input", e => {
+    if (e.target.id === "query") updateQuery({q:e.target.value})
+  })
+  document.addEventListener("change", e => {
+    if (e.target.id === "sort") {
+      updateQuery({sort:e.target.value})
+      $("#sort").focus()
+    }
+  })
+  document.addEventListener("keydown", e => {
+    if (e.key === "/" && !e.ctrlKey && !e.altKey && !e.metaKey && !e.target.closest("input,select,textarea")) {
+      e.preventDefault()
+      if (!$("#query")) { history.pushState(null, "", "#catalog"); render() }
+      $("#query").focus()
+    }
+  })
+  document.addEventListener("click", async e => {
+    if (e.target.closest(".skip")) {
+      e.preventDefault()
+      $("#main").focus()
+      return
+    }
+    const button = e.target.closest("[data-act]")
+    if (!button) return
+    const [act, id] = button.dataset.act.split(":")
+    if (act === "save") {
+      if (saved.has(id)) saved.delete(id)
+      else saved.add(id)
+      persist("saved", [...saved])
+      render()
+      notify(saved.has(id) ? "Saved on this device" : "Removed from saved")
+    }
+    if (act === "share") {
+      try { await navigator.clipboard.writeText(location.href); notify("Link copied") }
+      catch { notify("Copy the URL from your address bar") }
+    }
+    if (["grid","list"].includes(act)) updateQuery({view:act})
+  })
+}
+
+async function load(url) {
+  const response = await fetch(url)
+  if (!response.ok) throw Error("Cannot load " + url)
+  return response.json()
+}
+
+async function start() {
+  ;[db, sections] = await Promise.all([load("downloads/catalog.json"),load("sections.json")])
+  index = new Map(db.records.map(r => [r.id, r]))
+  const previous = read("saved", [])
+  saved = new Set(Array.isArray(previous) ? previous.filter(id => index.has(id)) : [])
+  setup()
+  render()
+}
+
+start().catch(error => {
+  console.error(error)
+  $("#main").innerHTML = '<div class="empty">Catalog unavailable. <a href="guide/">Read the guide</a> or reload this page.</div>'
+})

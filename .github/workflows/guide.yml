@@ -31,3 +31,9 @@ jobs:
         run: python -m zensical build --strict --clean
       - name: Package the guide and public datasets
         run: python -m scripts.portal
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          package-manager-cache: false
+      - name: Check catalog behavior against the build
+        run: npm test

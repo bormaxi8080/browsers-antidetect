@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [0.16.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.16.0) · 2026-12-16
+
+### Added
+
+- Add a responsive [catalog](SITE.md) with deep links, local bookmarks, sorting, grid and list views, article search and versioned downloads.
+- Exercise real data in Node.js and test keyboard search, saved records and chapter navigation with Playwright.
+
 ## [0.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.15.0) · 2026-12-16
 
 ### Added
