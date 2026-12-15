@@ -29,7 +29,7 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 **Privacy reviews** · [Profile storage](browsers/profile-storage.md) · [Managed browser architecture](antidetect/architecture.md) · [Browser privacy comparison](fingerprinting/privacy-comparison.md) · [Research tools](fingerprinting/research-tools.md) · [Updates and maintenance](browsers/update-maintenance.md)
 
-**Web intelligence** · [Scraping ecosystem](extraction/ecosystem.md)
+**Web intelligence** · [Scraping ecosystem](extraction/ecosystem.md) · [Research extensions](research/extensions.md)
 
 ## Tool and project index
 

@@ -31,7 +31,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **Privacy reviews** · [Profile storage](docs/browsers/profile-storage.md) · [Managed browser architecture](docs/antidetect/architecture.md) · [Browser privacy comparison](docs/fingerprinting/privacy-comparison.md) · [Research tools](docs/fingerprinting/research-tools.md) · [Updates and maintenance](docs/browsers/update-maintenance.md)
 
-**Web intelligence** · [Scraping ecosystem](docs/extraction/ecosystem.md)
+**Web intelligence** · [Scraping ecosystem](docs/extraction/ecosystem.md) · [Research extensions](docs/research/extensions.md)
 
 ## A parser can be correct and still miss 97 links
 

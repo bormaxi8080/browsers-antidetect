@@ -56,4 +56,5 @@ nav:
       - Updates and maintenance: browsers/update-maintenance.md
   - Web intelligence:
       - Scraping ecosystem: extraction/ecosystem.md
+      - Research extensions: research/extensions.md
   - Research library: research/reading-list.md
