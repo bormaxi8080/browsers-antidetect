@@ -43,4 +43,6 @@ nav:
   - Web extraction:
       - HTML or a browser: extraction/html-or-browser.md
       - Verifying a capture: preservation/verify-a-capture.md
+  - Browser automation:
+      - Remote and cloud browsers: automation/remote-browsers.md
   - Research library: research/reading-list.md

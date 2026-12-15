@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+### Added
+
+- Compared seven remote browser options by execution location, session ownership and retention questions.
+
 ## [0.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.1.0) · 2026-12-15
 
 ### Added

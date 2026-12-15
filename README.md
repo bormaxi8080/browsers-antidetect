@@ -25,6 +25,10 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 | [Browser signals and privacy tests](docs/fingerprinting/browser-signals.md) | HTTP headers, browser APIs, storage and measurement limits |
 | [JA3, JA4 and related fingerprints](docs/fingerprinting/ja3-ja4.md) | TLS, QUIC, HTTP and the difference between connections, requests and users |
 
+## More field guides
+
+**Browser automation** · [Remote and cloud browsers](docs/automation/remote-browsers.md)
+
 ## A parser can be correct and still miss 97 links
 
 One dashboard widget showed ten links in its preview and 107 after expansion. A parser could read every visible link correctly and still capture only **9.3%** of the list.

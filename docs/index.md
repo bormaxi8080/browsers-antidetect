@@ -23,6 +23,10 @@ Try the [static article](examples/article.html) and [interactive bookmark list](
 
 **Example.** If a report names DuckDuckGo, first identify the platform and app version. Then check the relevant web component. A network fingerprint describes a connection seen by an observer and cannot substitute for the browser build number.
 
+## More field guides
+
+**Browser automation** · [Remote and cloud browsers](automation/remote-browsers.md)
+
 ## Tool and project index
 
 The index groups projects by the question they can help answer. Entries link to upstream sources. The starting collection came from the [OSINTech Dashboard](https://start.me/p/nRz81L/osintech-dashboard). This selection prioritizes projects used in the guide and records important naming or scope differences. Sources were reviewed on 15 December 2026.
