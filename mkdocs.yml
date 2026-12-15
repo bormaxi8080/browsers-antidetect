@@ -48,4 +48,8 @@ nav:
       - Automation frameworks: automation/frameworks.md
       - Protocol map: automation/protocols.md
       - AI browsers, agents and MCP: automation/agents-and-mcp.md
+  - Privacy reviews:
+      - Profile storage: browsers/profile-storage.md
+      - Managed browser architecture: antidetect/architecture.md
+      - Browser privacy comparison: fingerprinting/privacy-comparison.md
   - Research library: research/reading-list.md

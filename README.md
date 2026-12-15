@@ -29,6 +29,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **Browser automation** · [Remote and cloud browsers](docs/automation/remote-browsers.md) · [Automation frameworks](docs/automation/frameworks.md) · [Protocol map](docs/automation/protocols.md) · [AI browsers, agents and MCP](docs/automation/agents-and-mcp.md)
 
+**Privacy reviews** · [Profile storage](docs/browsers/profile-storage.md) · [Managed browser architecture](docs/antidetect/architecture.md) · [Browser privacy comparison](docs/fingerprinting/privacy-comparison.md)
+
 ## A parser can be correct and still miss 97 links
 
 One dashboard widget showed ten links in its preview and 107 after expansion. A parser could read every visible link correctly and still capture only **9.3%** of the list.
