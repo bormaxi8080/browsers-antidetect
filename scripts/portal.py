@@ -9,7 +9,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import catalog
+from scripts import catalog, icons
 
 ROOT = catalog.ROOT
 SITE = ROOT / "site"
@@ -29,6 +29,7 @@ def dataset():
     for slug, label in catalog.GROUPS.items():
         for row in groups[label]:
             records.append(dict(row, group=slug, guide=route(row["article"])))
+    icons.assign(records)
     log = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     history = [{"version": v, "url": url, "date": day} for v, url, day in
                re.findall(r"^## \[([\d.]+)\]\((https://[^)]+)\) · ([\d-]+)", log, re.M)]

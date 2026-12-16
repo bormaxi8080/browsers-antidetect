@@ -2,7 +2,16 @@
 
 - DM Sans variable Latin from [Fontsource](https://github.com/fontsource/fontsource), package `@fontsource-variable/dm-sans` 5.3.1. [SIL Open Font License](assets/dm-sans-LICENSE.txt).
 - The SVG sprite contains icons from [Lucide](https://github.com/lucide-icons/lucide), `lucide-static` 1.92.0. [Licenses](assets/lucide-LICENSE.txt).
-- The eight 128-pixel browser marks come from [browser-logos](https://github.com/alrra/browser-logos) packages for Chrome, Chromium, Firefox, Brave, Safari, Edge, Opera and Vivaldi. Marks belong to their respective owners and identify catalog entries. Inclusion does not imply endorsement.
-- The project mark and globe illustration are original SVGs. Other records use text initials.
+- Product icons identify their respective software. See [the icon registry](../data/icons.yaml) for the source, review date, format and SHA-256 of each mark. Each trademark belongs to its owner. Display here does not imply endorsement or grant a right to redistribute a brand.
+- The project mark and globe illustration are original SVGs. Topics use the local Lucide sprite.
 
 All assets are served locally. The catalog requires no external font provider or icon API.
+
+## How to add a logo
+
+1. Verify the exact product and edition on the publisher's site or in its source tree. Prefer the official symbol. Check the brand guidelines, preserve the original colors and record any special conditions in `note`. Do not substitute a corporate parent, unrelated app or hosting platform.
+2. Store the original file at `web/assets/marks/<group>/<id>.<format>`. Prefer a square SVG or a transparent PNG at 128 pixels or larger. Preserve a smaller original when that is the only reliable source.
+3. Add the catalog ID under `logos` in [data/icons.yaml](../data/icons.yaml). Use an HTTPS source, a quoted ISO review date and `usage: identification`. Compute the SHA-256 over the actual local file. Set `plate` to `light` or `dark` only when contrast requires a backing.
+4. Build and run the [site tests](../SITE.md). Check the light and dark renderings, particularly thin strokes, internal lettering and white shapes. File changes require a new review.
+
+A record without a verified logo uses a topic symbol from the same local sprite as the navigation. The sprite also supplies the fallback if a file cannot load. All four views use the same renderer. Featured order has no effect on icon selection.

@@ -1,5 +1,5 @@
 import {ecosystem} from "./ecosystem.js"
-import {labels, featured, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV} from "./catalog.js"
+import {labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
 const $ = sel => document.querySelector(sel)
@@ -32,11 +32,24 @@ const back = () => `<a class="back" href="${h(link("catalog", params))}">${icon(
 const groupLabel = group => Object.hasOwn(labels,group) ? labels[group][0] : "All resources"
 const count = text => `<span class="count">${text}</span>`
 
-function mark(r) {
-  if (featured.includes(r.id)) return `<img class="mark" alt="" src="assets/marks/${r.id}.png">`
-  const initials = r.name.replace(/[^a-z0-9 ]/ig, "").split(/\s+/).slice(0, 2).map(w => w[0]).join("")
-  return `<span aria-hidden="true" class="mark initials i${r.id.length % 5}">${initials.toUpperCase()}</span>`
+function topicMark(r) {
+  const symbol = r.icon?.symbol || labels[r.group][1]
+  return `<span aria-hidden="true" class="mark topic topic-${r.group}">${icon(symbol)}</span>`
 }
+
+function mark(r) {
+  if (!r.icon?.src) return topicMark(r)
+  return `<img class="mark plate-${r.icon.plate}" alt="" width="44" height="44"
+    data-mark="${r.id}" src="${h(r.icon.src)}">`
+}
+
+// The capture listener also covers cards added after a search or route change.
+document.addEventListener("error", event => {
+  const image = event.target
+  if (!image.matches?.("img[data-mark]")) return
+  const record = index.get(image.dataset.mark)
+  if (record) image.outerHTML = topicMark(record)
+}, true)
 
 function header() {
   const nav = [["catalog","Catalog"],["compare","Compare"+(chosen().length ? " ("+chosen().length+")" : "")],["ecosystem","Ecosystem"],["library","Library"],["downloads","Downloads"]]

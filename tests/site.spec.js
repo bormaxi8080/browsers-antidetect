@@ -135,3 +135,11 @@ test("phone menu and category selector remain usable", async ({page}) => {
   await page.locator("#group").selectOption("antidetect")
   await expect(page.locator(".results > .toolbar h2")).toContainText("Antidetect")
 })
+
+test("a missing image degrades to a local category symbol", async ({page}) => {
+  await page.route("**/marks/browsers/brave.png", route => route.abort())
+  await page.goto("./#resource/brave")
+  const glyph = page.locator(".panel .topic use")
+  await expect(glyph).toHaveAttribute("href", "assets/icons.svg#globe")
+  await expect(page.locator(".panel .initials, .panel img.mark")).toHaveCount(0)
+})

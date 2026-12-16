@@ -80,8 +80,18 @@ select{appearance:none;padding:0 23px 0 0;field-sizing:content;max-width:150px;h
 .card:hover{border-color:#93baaa;box-shadow:0 4px 16px #143a2b0d}
 .row{gap:13px}
 .mark{width:44px;height:44px;object-fit:contain;flex:none}
-.initials{border-radius:13px;color:#066951;background:#d9f5ed;font-size:18px;font-weight:760;display:grid;place-items:center}
-.i1{background:#edebff;color:#6044ad}.i2{background:#ffe9d6;color:#a24629}.i3{background:#dcedfe;color:#305a97}.i4{background:#ffebef;color:#aa444e}
+.topic{border-radius:12px;display:inline-grid;place-items:center;background:var(--mint);color:var(--green)}
+.topic .icon{width:58%;height:58%;stroke-width:1.7}
+.topic-publications,.topic-research-tools{background:var(--blue);color:var(--tag)}
+.topic-automation,.topic-extensions{background:#eeeafd;color:#59469b}
+.topic-scraping{background:#ffeadb;color:#974425}
+[data-theme=dark] .topic-automation,[data-theme=dark] .topic-extensions{background:#342d4c;color:#c6baf3}
+[data-theme=dark] .topic-scraping{background:#493023;color:#fbc49f}
+.plate-light,.plate-dark{padding:4px;border-radius:10px}
+.plate-light{background:#fff;border:1px solid #dce5e1}
+.plate-dark{background:#132c27}
+th .mark.topic{display:grid}
+.sat .mark.topic{aspect-ratio:1}
 .name{flex:1;min-width:0}
 .name a:after{content:"";position:absolute;inset:0;border-radius:15px}
 .row .square{margin:-7px -8px auto auto}

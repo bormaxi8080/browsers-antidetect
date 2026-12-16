@@ -138,7 +138,7 @@ def check_record(row, label):
 
 
 def load_catalog():
-    files = {path.stem for path in (ROOT / "data").glob("*.yaml")}
+    files = {path.stem for path in (ROOT / "data").glob("*.yaml") if path.name != "icons.yaml"}
     require(files == set(GROUPS), f"Unexpected or missing data files {files ^ set(GROUPS)}")
     groups, records, sources = {}, {}, set()
     for key, title in GROUPS.items():

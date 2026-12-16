@@ -26,3 +26,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [0.19.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.19.0) | Accessibility | Verify keyboard operation, mobile layout, themes and historical links. |
 | [0.19.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v0.19.1) | Offline guide | Open catalog and chapter pages without requesting repository statistics. |
 | [1.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.0.0) | [Public release](https://bormaxi8080.github.io/browsers-antidetect/) | Access the site on GitHub Pages with documented compatibility and deployment checks. |
+| [1.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.1.0) | Icon registry | Show local product marks or accessible topic symbols in every view. |

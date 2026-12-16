@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.1.0) · 2026-12-16
+
+### Added
+
+- Resolve icons by stable catalog ID independently of featured order. Add a [reviewed icon registry](data/icons.yaml) and [asset instructions](web/ASSETS.md).
+- Replace letter tiles with local category symbols, including an automatic fallback on image errors.
+
 ## [1.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.0.0) · 2026-12-16
 
 ### Added

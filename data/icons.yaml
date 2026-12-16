@@ -1,0 +1,60 @@
+# Local files live at web/assets/marks/<catalog group>/<record ID>.<format>.
+defaults:
+  browsers: globe
+  antidetect: shield-check
+  cloud-browsers: cloud
+  automation: bot
+  scraping: file-code
+  extensions: puzzle
+  research-tools: microscope
+  publications: book-open
+topics: {}
+logos:
+  apple-safari:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/safari/v/2.1.0
+    reviewed: "2026-12-16"
+    sha256: 789814c1e170886665f8c712a23ceb581fd57035e429b9eef02c28ab100f7325
+    usage: identification
+  brave:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/brave/v/3.0.13
+    reviewed: "2026-12-16"
+    sha256: ed1d23870fffad6a24010d2ad8d93d9eb1c7a42e20e185974fcd6aa76146d759
+    usage: identification
+  chromium:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1
+    reviewed: "2026-12-16"
+    sha256: a06cbb809932623cbc31af5533d37c2027de852dbe8b50596179eb9def21733b
+    usage: identification
+  google-chrome:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0
+    reviewed: "2026-12-16"
+    sha256: 9eaac4e67bbf412b348b6ee88c2fa8b5438a50e90492aedd927ce11f1b48075f
+    usage: identification
+  microsoft-edge:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7
+    reviewed: "2026-12-16"
+    sha256: c1297d9d3b478a1f1a4015146a2d25a3ff260379963ca833cd4415f08471257b
+    usage: identification
+  mozilla-firefox:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10
+    reviewed: "2026-12-16"
+    sha256: 5fe5bb1300688feba171bb269db6411ee92923d454f0e30f605e245aef81f8c4
+    usage: identification
+  opera:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/opera/v/1.1.11
+    reviewed: "2026-12-16"
+    sha256: 4100cbd7e150f7ae7ead7e69f1aa5af8028c131718f62cdeddb779c57b7db05e
+    usage: identification
+  vivaldi:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/vivaldi/v/2.1.10
+    reviewed: "2026-12-16"
+    sha256: d0bb7ef3165d4b0736da3314d25e41f78ce431ce3badd8654483b55628cdbf4f
+    usage: identification
