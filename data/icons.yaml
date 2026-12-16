@@ -58,3 +58,428 @@ logos:
     reviewed: "2026-12-16"
     sha256: d0bb7ef3165d4b0736da3314d25e41f78ce431ce3badd8654483b55628cdbf4f
     usage: identification
+  arc:
+    format: png
+    source: "https://arc.net/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: 2e6881ee4ea7b22e3bdd97f2432b7ce5bb3e3d5bbbdb5457a4a4f8b69a43e7bd
+    usage: identification
+    plate: light
+    note: "Original Arc publisher favicon from the farewell site. Do not substitute Dia."
+  basilisk:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/basilisk/basilisk_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 158d33d4167326baa8872e34c08b5bac5ed42615c7890e2cc46b2e11d7744716
+    usage: identification
+  blisk:
+    format: png
+    source: "https://blisk.io/img/favicons/android-icon-192x192.png"
+    reviewed: "2026-12-16"
+    sha256: 0e30d2880099f31d6f085939158de195b93a10a7eb1c9375f2138ff2d5271574
+    usage: identification
+  bromite:
+    format: png
+    source: "https://www.bromite.org/android-icon-192x192.png"
+    reviewed: "2026-12-16"
+    sha256: d1be6895b5d7fc8b76594a20af82fa4a7b724d533d7009ba31b9c340940183f5
+    usage: identification
+    note: "Publisher site icon retained for the historical browser."
+  chrome-for-testing:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/chrome-test/chrome-test_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 0ce23691343fd49cdf1a75ecdac0a15fc7504f737c224416d4c2930919aa6f5d
+    usage: identification
+  cromite:
+    format: png
+    source: "https://raw.githubusercontent.com/privacytests/privacytests/32a4bbe7820059061d48d74c46ea3097adc15862/assets/icons/cromite.png"
+    reviewed: "2026-12-16"
+    sha256: 95ea4e28bc95c30200d832c075a04d79191110573f8bbebf881b81c4cef6c211
+    usage: identification
+    note: "Cromite product mark from the PrivacyTests browser index."
+  dia:
+    format: png
+    source: "https://www.diabrowser.com/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: e617cc692ed0a4c33cad9cf244f4d0121494ca0455224b2b35108deeffb30389
+    usage: identification
+  duckduckgo:
+    format: png
+    source: "https://duckduckgo.com/static-assets/favicons/DDG-iOS-icon_120x120.png"
+    reviewed: "2026-12-16"
+    sha256: 34da29967175e50bb6f687957d3b1e65fd9f921203c653b95d293addc6da1530
+    usage: identification
+  epic-privacy-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/epic/epic_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 2b15d4d57504e29ab266e3d53bb160d6662228e710f06209a8053e82d9280efb
+    usage: identification
+  falkon:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/falkon/falkon_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 0dbbd39487e51b88f424fd40b6b7dbe3b875d5150a9ddcf3275228e6dc82ebe7
+    usage: identification
+  firefox-developer-edition:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/firefox-developer-edition/firefox-developer-edition_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 9e4b2b03d7529787a07fa058f8feddb867dcbe21dbadbf2e8f9a69f2e32c7be5
+    usage: identification
+  firefox-focus:
+    format: png
+    source: "https://raw.githubusercontent.com/mozilla-mobile/focus-android/7fb21e5800cf9fd0d52954b85f7b24d26b2e0c34/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    reviewed: "2026-12-16"
+    sha256: 69c112608c44effbd9ca9273eaff2cb10c00ee5af6f3ae2de65672b3a82b2a02
+    usage: identification
+  floorp:
+    format: svg
+    source: "https://floorp.app/icon.svg?51b46abeef3fc9d9"
+    reviewed: "2026-12-16"
+    sha256: 15cf85f15cd722524008cb621763eb8560561048df210cf3a6180732c254f49b
+    usage: identification
+    plate: light
+  free-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/woheller69/browser/8eba5a93ba76ce832290ae9e1f08d7c32d110b81/fastlane/metadata/android/en-US/images/icon.png"
+    reviewed: "2026-12-16"
+    sha256: 4555b46baf7d5c02dc2f2ce8b65e880e1edbe8e0e90a3909dc07825760a7ed7b
+    usage: identification
+  gnome-web-epiphany:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/web/web_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: b3afe3c49e9c3f7ee3b990749e59e551905debcd43c15a92351c02b5daba8666
+    usage: identification
+  gnu-icecat:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/icecat/icecat_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 79d364142203c979799000978e9a4c9c8e1294dd3105f759ed79a6326cfe7568
+    usage: identification
+  helium:
+    format: png
+    source: "https://helium.computer/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: dd39c5e2b691b248f6dec76690aadf8b86024ea37c7caa5e7e252e59ae2fe569
+    usage: identification
+  icab:
+    format: png
+    source: "https://www.icab.de/img/iCab4Logo.png"
+    reviewed: "2026-12-16"
+    sha256: 2ed86e90df2ed4fbd0788698a67971f65953bd5deb3ae200147d5d1d8e02ae80
+    usage: identification
+  ladybird:
+    format: png
+    source: "https://ladybird.org/assets/img/ladybird_favicon.png"
+    reviewed: "2026-12-16"
+    sha256: bcd86e26f385ed12786c35cd304a2c72cf47ee30f512de4ae43aabf72380bbe9
+    usage: identification
+    plate: light
+  librewolf:
+    format: png
+    source: "https://raw.githubusercontent.com/privacytests/privacytests/32a4bbe7820059061d48d74c46ea3097adc15862/assets/icons/librewolf.png"
+    reviewed: "2026-12-16"
+    sha256: e6e666a655d3c9083bc7e96a063e2a895c364073464c0f8bb5ee88ccd54fc576
+    usage: identification
+  lunascape:
+    format: ico
+    source: "https://www.lunascape.org/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 77a4b816cf18b4d8f7a08a2a09e0fbb81ab3d65ff161062dd3c734d0765f4a84
+    usage: identification
+    plate: light
+  lynx:
+    format: ico
+    source: "https://lynx.invisible-island.net/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 30efdf61bc4cf269089bdd50babfecc0158190577636818428a1d298f8c24d1a
+    usage: identification
+    plate: light
+  maxthon:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/maxthon/maxthon_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: c5c54fbd853861d8018d4b7d1839f4dd94d4397488e536afac9368e44cd8b243
+    usage: identification
+  min:
+    format: png
+    source: "https://raw.githubusercontent.com/minbrowser/min/6a5db58a4dac8b195c48791c697b674572270c21/icons/icon256.png"
+    reviewed: "2026-12-16"
+    sha256: 749fefc90a01483a805ff08798e98d97a3cb337f5af6fc78591bc7fdd239235b
+    usage: identification
+  mullvad-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/privacytests/privacytests/32a4bbe7820059061d48d74c46ea3097adc15862/assets/icons/mullvad.png"
+    reviewed: "2026-12-16"
+    sha256: 169c71ce001ee44c063b75b14e9399fc23eedd8fb690d98ce54231075911680c
+    usage: identification
+    note: "Mullvad Browser artwork from the PrivacyTests browser index."
+  netsurf:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/netsurf/netsurf_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 1dfbcb395600d53826f265a190e3af0e6ca54de30c36bc732f4ba7aa31d7940d
+    usage: identification
+  nook-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/nook-browser/Nook/ccee736207796e30b4c71ba54e500f3737126b4d/assets/icon.png"
+    reviewed: "2026-12-16"
+    sha256: 5047651a408b3a928474a9e9a2188685d9bffaf4394734c6f4132acc058a68b8
+    usage: identification
+  nyxt:
+    format: png
+    source: "https://nyxt.atlas.engineer/image/nyxt_square_corner_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 905ed750830695c759191dab177c8cd818d076167014c0a4b8c9a6c13b3891f3
+    usage: identification
+  onion-browser:
+    format: ico
+    source: "https://onionbrowser.com/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 1cfd7ce4202fd3e3370e3b6d8fb2bfea3a8e33564a320d327423761367357ca3
+    usage: identification
+    plate: light
+  opera-gx:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/opera-gx/opera-gx_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 12107433e2a74ae3f410642ec14bfead7c7efcf0b247bb821a668ebe730b7e9d
+    usage: identification
+  orion:
+    format: png
+    source: "https://orionbrowser.com/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 64fc1408bc56e54a0e2307098ea59808c4ea7955e0c903649e7225409515fc47
+    usage: identification
+  pale-moon:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/pale-moon/pale-moon_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 7c12eafbe5d655f6663f16c338b9bc4cf8afa15279a53347adb869918d3c9f0e
+    usage: identification
+  polypane:
+    format: png
+    source: "https://polypane.app/icons/icon-192x192.png?v=5df5528946772487a6ab462ff2125f26"
+    reviewed: "2026-12-16"
+    sha256: 0ee5831394c6d8faf6d275f839e75259e210971aa6d817d537c1f6c9f9c5a358
+    usage: identification
+  qutebrowser:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/qutebrowser/qutebrowser_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 907b428dd88f8479ab5c965517ef2f284df2730bc46366381af450353fb2e7f3
+    usage: identification
+  safari-technology-preview:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/safari-technology-preview/safari-technology-preview_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: c9ded7f158a4ec8809b71912b046af6e585ae0f099e63acb22574780479b0533
+    usage: identification
+  samsung-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/samsung-internet/samsung-internet_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 2ece05b8f76ef1489b5b7adc0d0a57535034da6dd9debd7fa0fb0ad96e6d2a67
+    usage: identification
+  seamonkey:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/seamonkey/seamonkey_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: d8bbb7092ef9faea17569f8768487803e0e0ac0a87d0bd6164f394d86755392e
+    usage: identification
+  sigmaos:
+    format: png
+    source: "https://framerusercontent.com/images/almQbXgcRPeHszIPCrTPJ07yKM.png"
+    reviewed: "2026-12-16"
+    sha256: 70a863c8f47382203333bf7cd73468dc8866b19d1132e15eb63b40a7ae55afbb
+    usage: identification
+    plate: light
+  srware-iron:
+    format: png
+    source: "https://cdn2.portableapps.com/IronPortable_128.png"
+    reviewed: "2026-12-16"
+    sha256: 83658990009912be1bf5966c337ec066837e1424c14da80ebbdf788973c907ae
+    usage: identification
+    note: "Iron Portable distribution icon from PortableApps."
+  tor-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/tor/tor_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 00c41acc53f492a06e94313aa107161fb5ca69064aa2a5d57c55ca07d348b47b
+    usage: identification
+  uc-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/uc/uc_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 6e17af4d7b9a12abe382b9a70950501f71397edde1c15b515cbd4dd67ab3e2de
+    usage: identification
+  ungoogled-chromium:
+    format: png
+    source: "https://raw.githubusercontent.com/ungoogled-software/ungoogled-software.github.io/25f6f613fdfd0bc521469078f475c1f9955b65c8/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 2ceae9280d2af883683e1969b31cec3c8af57c77a34959c4fad99cdb7ccfdfbb
+    usage: identification
+    plate: light
+  waterfox:
+    format: png
+    source: "https://www.waterfox.com/favicons/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: d2f442b5a2e984e795efecf6714ab828e42785ff10652336fd3cf31914658cdf
+    usage: identification
+  yandex-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/yandex/yandex_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 72a169236b68d9b42493f14c1f1f42fd4f71bd0efde6ca24c6cdeb2c57f7ed74
+    usage: identification
+  zen:
+    format: svg
+    source: "https://zen-browser.app/favicon.svg"
+    reviewed: "2026-12-16"
+    sha256: 090a9ce0283dc66359be584bd1db9227faf4f15fc666f261759852e2519c7c68
+    usage: identification
+  adspower:
+    format: png
+    source: "https://www.adspower.com/favicon.svg"
+    reviewed: "2026-12-16"
+    sha256: 71b7fd034917062db43884adc9f48b6117a58276e6ecaa8b4754e4b8b1183774
+    usage: identification
+    note: "Original embedded PNG extracted from the publisher SVG."
+  aliasmode:
+    format: svg
+    source: "https://aliasmode.com/favicon.svg"
+    reviewed: "2026-12-16"
+    sha256: 467532c67011f27c65cb3f10ded3315514078b8394fd444acf7e839eeddf4604
+    usage: identification
+    plate: light
+  camoucat:
+    format: png
+    source: "https://raw.githubusercontent.com/daijro/camoucat/18b9d659d46f68352668b3a08bbdf7f23d873500/browser/additions/browser/branding/camoucat/default128.png"
+    reviewed: "2026-12-16"
+    sha256: b74f982ffef601960d36db4f5ed7803fa43e6f7669835c6165b37a390c46d9ef
+    usage: identification
+    note: "Browser edition artwork from the Camoucat branding directory."
+  cloakbrowser-manager:
+    format: png
+    source: "https://cloakbrowser.dev/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 76de9785091406793e570c451ebfb871fe59d05ee579ee88341440a95917d51d
+    usage: identification
+  dolphin-anty:
+    format: png
+    source: "https://dolphin-anty.com/wp-content/uploads/2023/11/cropped-shortcut-192x192.png"
+    reviewed: "2026-12-16"
+    sha256: 1c121e84d2b7e6d55b5defcaafbdedb05d56c95a93ca6c08aeecf3654fde41d8
+    usage: identification
+  donut-browser:
+    format: png
+    source: "https://donutbrowser.com/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 0fea176591b0b8e9f43309c10d1224ac2dbe7fa917fae2088fe6f95837e4379c
+    usage: identification
+    plate: light
+  firefox-multi-account-containers:
+    format: svg
+    source: "https://raw.githubusercontent.com/mozilla/multi-account-containers/a77ca17f7825fac919f36d9753007817de782bf1/src/img/amo-icon.svg"
+    reviewed: "2026-12-16"
+    sha256: 9e2a9e753cca2cb5668c882f4756e3ed7b0a549bc0bd957f429af1acbab11d79
+    usage: identification
+    note: "Mozilla extension artwork. Retain the embedded MPL 2.0 notice."
+  ghost-browser:
+    format: svg
+    source: "https://ghostbrowser.com/site-assets/favicon.svg"
+    reviewed: "2026-12-16"
+    sha256: cb5ca6f414ef302edcce89cb4575c861171605035e458eefc55682d4d41c417d
+    usage: identification
+    plate: light
+  gologin:
+    format: webp
+    source: "https://gologin.com/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: a1cf04fa8807a107528c753816f241dc9719d942370039a5caf41f6ef82aee74
+    usage: identification
+  incogniton:
+    format: svg
+    source: "https://incogniton.com/wp-content/uploads/2026/03/svg_just_icon_with_Gradient-1.svg"
+    reviewed: "2026-12-16"
+    sha256: 97177042e722619ec27637c9ceeeb3737f86ab3c2820020aacba413ff015bae2
+    usage: identification
+  kameleo:
+    format: png
+    source: "https://cdn.prod.website-files.com/66f97d3f59926521fc448e11/670fde33f46fc7b62f449f65_android-chrome-512x512.png"
+    reviewed: "2026-12-16"
+    sha256: 9873639254872a5ceade46138a35faca90c981bb93b274931a902c11a4e020b8
+    usage: identification
+    plate: light
+  morelogin:
+    format: png
+    source: "https://www.morelogin.com/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: 801dce2e2004684e651bccce4d515d70b2ba37bc066b1b033e8dae9f018b62b4
+    usage: identification
+    plate: light
+    note: "Small publisher favicon. Retain until a higher resolution symbol is verified."
+  multilogin:
+    format: png
+    source: "https://multilogin.com/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 5417f6fa313cf6430bfa70d1f57c305d538c31cce2ffc79f4cd7559108a4afee
+    usage: identification
+  octo-browser:
+    format: svg
+    source: "https://27240896.fs1.hubspotusercontent-eu1.net/hubfs/27240896/svg/logo_short.svg"
+    reviewed: "2026-12-16"
+    sha256: 8322669b4b0ab7c11253e5ba08cba0e10667ef84e0352b741a565b33bccb140f
+    usage: identification
+  sessionbox:
+    format: png
+    source: "https://storage.googleapis.com/sessionbox-content/apple_touch_icon_8e84e0c969/apple_touch_icon_8e84e0c969.png?updated_at=2023-02-20T11:16:02.390Z"
+    reviewed: "2026-12-16"
+    sha256: bfd2a6cf8971cef250b8b8497ad8e345c02997c94dab9534b813bb5c97219d25
+    usage: identification
+  browser-lol:
+    format: png
+    source: "https://browser.lol/apple-icon.png?apple-icon.1jsil143ynlqg.png"
+    reviewed: "2026-12-16"
+    sha256: 04c27f11b1de534af27591106ac814324763104ac63c2cf77dbb4cb654919a89
+    usage: identification
+  browserless:
+    format: svg
+    source: "https://www.browserless.io/favicon.svg"
+    reviewed: "2026-12-16"
+    sha256: 444d95f2ffbd362c41f11a101ce56cd359b609f01c90dd50fc94994fe48484d3
+    usage: identification
+    plate: light
+  browserling:
+    format: png
+    source: "https://www.browserling.com/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 89b2cee97499232d072e7db1a332b77566b1d975a72b7dea03126d7282aff09c
+    usage: identification
+  hyperbrowser:
+    format: ico
+    source: "https://www.hyperbrowser.ai/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 07633e83c56b342f7b81524c93fb5145f1f9a78dc97e69dad7e9c0f1e4297db7
+    usage: identification
+  n-eko:
+    format: png
+    source: "https://raw.githubusercontent.com/m1k1o/neko/a6788900099ace2695fdf8371198ee2b590f29b1/client/public/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: f68872bde6df5adcbf9aba7cb3595d1a5a7f3acc5df0475707ca8ea5256d5261
+    usage: identification
+  networkchuck-cloud-browser:
+    format: ico
+    source: "https://browser.networkchuck.com/favicon.ico?66f29de0d7b89062"
+    reviewed: "2026-12-16"
+    sha256: 866111e2f1e3c3e0f33a8bb129bac60dc06e01c21fe8c44a6ea51a3bd90510f6
+    usage: identification
+  testmu-ai:
+    format: png
+    source: "https://www.testmuai.com/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: 0004cf458fc44e2e33c889dc135c83a9409cfa25ddbda42ea89777d99ac6e9fb
+    usage: identification

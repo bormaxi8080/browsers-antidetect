@@ -21,6 +21,11 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 - [ ] Review the catalog and guide with VoiceOver and NVDA. Check the comparison table on physical phones and document any differences from the automated tests.
 
+## Product artwork
+
+- [ ] Verify a larger standalone MoreLogin symbol and higher resolution Arc and SigmaOS artwork against publisher materials. Preserve the historical Arc identity separately from Dia.
+- [ ] Recheck the Cromite, Mullvad Browser and Iron distribution images against a named, signed upstream release. Record any edition-specific differences in [the registry](data/icons.yaml).
+
 ## Research queue
 
 - [ ] Resolve pending bookmark identities in small batches. Preserve the original ID and attach a primary source, a dated review and a guide link before marking an entry published.

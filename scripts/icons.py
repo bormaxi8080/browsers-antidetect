@@ -3,6 +3,7 @@ from datetime import date, datetime
 from hashlib import sha256
 from pathlib import Path
 import re
+import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
 from scripts.catalog import GROUPS, ROOT, read_yaml, require, source_url
@@ -11,6 +12,26 @@ ASSETS = ROOT / "web/assets"
 MARKS = ASSETS / "marks"
 FIELDS = {"format", "source", "reviewed", "sha256", "usage"}
 FORMATS = {"png", "svg", "ico", "webp"}
+
+
+def check_svg(raw, key):
+    """Keep local brand artwork static, with paints and masks internal to the file."""
+    require(re.search(rb"<!DOCTYPE|<!ENTITY|<\?xml-stylesheet", raw, re.I) is None, f"{key} external XML")
+    document = ET.fromstring(raw)
+    allowed = {"svg", "g", "defs", "title", "desc", "style", "path", "circle", "ellipse",
+               "rect", "polygon", "polyline", "line", "linearGradient", "radialGradient",
+               "stop", "mask", "clipPath"}
+    require(document.tag == "{http://www.w3.org/2000/svg}svg" and document.get("viewBox"),
+            f"{key} requires an SVG viewBox")
+    for node in document.iter():
+        require(node.tag.split("}")[-1] in allowed, f"{key} unsupported SVG element")
+        for attr in node.attrib:
+            name = attr.split("}")[-1].lower()
+            require(not name.startswith("on") and name not in {"href", "src", "base"},
+                    f"{key} active SVG attribute")
+        for value in [node.text or "", *node.attrib.values()]:
+            external = re.search(r"url\s*\(\s*(?!#)|@import|javascript:|data:|https?:|\\|/\*", value, re.I)
+            require(not external, f"{key} external SVG content")
 
 
 def check_logo(key, info, path):
@@ -23,6 +44,8 @@ def check_logo(key, info, path):
     require(reviewed <= datetime.now(ZoneInfo("Asia/Almaty")).date(), f"{key} future review")
     require(path.is_file() and not path.is_symlink(), f"{key} missing local file")
     raw = path.read_bytes()
+    if info["format"] == "svg":
+        check_svg(raw, key)
     require(sha256(raw).hexdigest() == info["sha256"], f"{key} checksum mismatch")
 
 

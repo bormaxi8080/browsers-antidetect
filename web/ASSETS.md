@@ -15,3 +15,9 @@ All assets are served locally. The catalog requires no external font provider or
 4. Build and run the [site tests](../SITE.md). Check the light and dark renderings, particularly thin strokes, internal lettering and white shapes. File changes require a new review.
 
 A record without a verified logo uses a topic symbol from the same local sprite as the navigation. The sprite also supplies the fallback if a file cannot load. All four views use the same renderer. Featured order has no effect on icon selection.
+
+## Browser sources
+
+The browser collection includes [Browser Logos](https://github.com/alrra/browser-logos), manufacturer sites, project repositories and named distribution or testing projects where the upstream icon was unavailable. The registry identifies the precise source of each file. Some historic products have only a small site icon. A logo has no bearing on the maintenance status of a product.
+
+SVG files retain their artwork and any included notices. Whitespace at line endings is normalized. Where a vendor embeds a PNG in an SVG wrapper, the registry notes the use of the original PNG bytes. A contrast backing is CSS applied outside the original artwork.

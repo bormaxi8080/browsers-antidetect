@@ -88,8 +88,8 @@ select{appearance:none;padding:0 23px 0 0;field-sizing:content;max-width:150px;h
 [data-theme=dark] .topic-automation,[data-theme=dark] .topic-extensions{background:#342d4c;color:#c6baf3}
 [data-theme=dark] .topic-scraping{background:#493023;color:#fbc49f}
 .plate-light,.plate-dark{padding:4px;border-radius:10px}
-.plate-light{background:#fff;border:1px solid #dce5e1}
-.plate-dark{background:#132c27}
+.plate-light{color-scheme:light;background:#fff;border:1px solid #dce5e1}
+.plate-dark{color-scheme:dark;background:#132c27}
 th .mark.topic{display:grid}
 .sat .mark.topic{aspect-ratio:1}
 .name{flex:1;min-width:0}

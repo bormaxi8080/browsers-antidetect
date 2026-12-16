@@ -143,3 +143,23 @@ test("a missing image degrades to a local category symbol", async ({page}) => {
   await expect(glyph).toHaveAttribute("href", "assets/icons.svg#globe")
   await expect(page.locator(".panel .initials, .panel img.mark")).toHaveCount(0)
 })
+
+test("all registered local images decode under the project prefix", async ({page}) => {
+  await page.goto("./")
+  const issues = await page.evaluate(async () => {
+    const {records} = await (await fetch("downloads/catalog.json")).json()
+    const problems = []
+    for (const {icon, id} of records.filter(row => row.icon.src)) {
+      const img = new Image()
+      img.src = icon.src
+      try {
+        await img.decode()
+        if (!img.naturalWidth || !img.naturalHeight) problems.push(id)
+      } catch {
+        problems.push(id)
+      }
+    }
+    return problems
+  })
+  expect(issues).toEqual([])
+})

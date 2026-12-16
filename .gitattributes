@@ -1,3 +1,4 @@
 # Preserve the bytes used by the example manifests across checkouts.
 docs/examples/*.html text eol=lf
 docs/examples/*.py text eol=lf
+web/assets/marks/**/*.svg text eol=lf

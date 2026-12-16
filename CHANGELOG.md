@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.2.0) · 2026-12-16
+
+### Added
+
+- Add 67 local marks with source URLs, dates and checksums. Verify full coverage for the three browser groups.
+- Validate SVG artwork and retain provenance for historical, small and distribution-specific icons.
+
 ## [1.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.1.0) · 2026-12-16
 
 ### Added

@@ -37,3 +37,15 @@ class IconTests(unittest.TestCase):
         registry["defaults"]["browsers"] = "missing-symbol"
         with self.assertRaisesRegex(ValueError, "Unknown pictogram"):
             icons.assign(self.rows, registry)
+
+    def test_browser_groups_have_product_artwork(self):
+        for row in self.rows:
+            if row["group"] in {"browsers", "antidetect", "cloud-browsers"}:
+                self.assertIn("src", row["icon"], row["id"])
+
+    def test_no_active_content_in_sourced_vectors(self):
+        for fragment in ['<script/>', '<path onclick="bad"/>', '<image href="x"/>',
+                         '<style>@import "bad"</style>', '<path fill="url(https://example.org/a)"/>']:
+            svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">{fragment}</svg>'
+            with self.subTest(fragment=fragment), self.assertRaises(ValueError):
+                icons.check_svg(svg.encode(), "test")
