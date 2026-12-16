@@ -30,6 +30,20 @@ test("search, open, save, reload and follow the guide link", async ({page}) => {
   expect(errors).toEqual([])
 })
 
+test("viewer and agent cards link to the reviewed source and the matching guide", async ({page}) => {
+  for (const [id, source, guide] of [
+    ["peekvoya", "https://peekvoya.com/", "research/public-data"],
+    ["browser-harness-js", "https://github.com/browser-use/browser-harness-js", "automation/agent-review"],
+    ["browser-harness", "https://github.com/browser-use/browser-harness", "automation/agent-review"]
+  ]) {
+    await page.goto("./#resource/" + id)
+    await expect(page.getByRole("link", {name:"Primary source"})).toHaveAttribute("href", source)
+    await page.getByRole("link", {name:"Read the guide"}).click()
+    await expect(page).toHaveURL(new RegExp("/guide/" + guide + "/$"))
+    await expect(page.locator('article a[href="' + source + '"]').first()).toBeVisible()
+  }
+})
+
 test("article search links to the matching section", async ({page}) => {
   await page.goto("./#library?q=Wilson")
   await page.locator(".item").filter({hasText:"observable"}).first().click()

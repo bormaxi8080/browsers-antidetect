@@ -14,6 +14,7 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Product evidence
 
+- [ ] Test the [Browser Harness JS recovery claim](docs/automation/agent-review.md) on a synthetic page. Record the revision, model, retries and any human intervention.
 - [ ] Review mobile editions separately where the publisher only documents desktop builds. Confirm the app, engine and profile storage for each affected build before adding missing facets.
 - [ ] Check publisher and ownership changes against dated announcements. Preserve conflicting reports with their review dates.
 
@@ -24,7 +25,7 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 ## Product artwork
 
 - [ ] Check archived releases for standalone artwork for Selenium Wire, the Browserbase example and JA3. Keep their topic symbols while the historical record is uncertain.
-- [ ] Check unresolved tools such as Browser Harness, HyperAgent, Firecrawl Simple, Beautiful Soup and OpenWPM for project-specific marks. Avoid assigning a dependency’s logo or a README banner to the tool.
+- [ ] Check Browser Harness, Browser Harness JS, HyperAgent, Firecrawl Simple, Beautiful Soup and OpenWPM for project-specific marks. Avoid assigning a dependency’s logo or a README banner to the tool.
 
 - [ ] Check for higher resolution replacement symbols for isbot, lxml, CreepJS and Resurrect Pages. Prefer standalone artwork over wide wordmarks for Blacklight, CUAWright and Trafilatura when a publisher supplies it.
 - [ ] Review the desktop Comet artwork and AmIUnique website symbol separately from the App Store and Mozilla Add-ons sources. Maintain their scope notes until the publisher confirms a shared identity.

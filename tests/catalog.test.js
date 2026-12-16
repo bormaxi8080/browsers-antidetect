@@ -13,6 +13,19 @@ test("search joins terms across fields and supports aliases", () => {
   if (item) assert.ok(select(records, {q:item.aliases[0]}).includes(item))
 })
 
+test("public viewer aliases and Browser Harness languages resolve to the correct sources", () => {
+  const matches = (group, q) => select(records, {group, q}).map(r => r.website)
+  for (const query of ["Anonymous Facebook Viewer", "Browse Facebook Without an Account"]) {
+    assert.deepEqual(matches("research-tools", query), ["https://peekvoya.com/"])
+  }
+  const python = "https://github.com/browser-use/browser-harness"
+  const js = "https://github.com/browser-use/browser-harness-js"
+  assert.deepEqual(matches("automation", "Browser Harness Python"), [python])
+  for (const language of ["JS", "JavaScript", "TypeScript"]) {
+    assert.deepEqual(matches("automation", "Browser Harness " + language), [js])
+  }
+})
+
 test("saved IDs and categories intersect", () => {
   const saved = new Set(["brave", "playwright", "stale-id"])
   assert.deepEqual(select(records, {saved:"1", group:"browsers"}, saved).map(r => r.id), ["brave"])

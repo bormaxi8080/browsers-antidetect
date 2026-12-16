@@ -384,17 +384,38 @@
 
 - id: browser-harness
   name: "Browser Harness"
+  aliases: ["Browser Harness Python"]
   category: "Agent integration"
   website: https://github.com/browser-use/browser-harness
   github: https://github.com/browser-use/browser-harness
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-16"
   article: docs/automation/agent-review.md
   inventory: ["B016"]
   details:
-    summary: "Agent integration for evaluating the scope of existing browser sessions."
+    summary: "Python helpers for agents working with an existing Chrome session. The project now powers Browser Use."
+    publisher: "Browser Use"
+    model: "Open source"
+
+- id: browser-harness-js
+  name: "Browser Harness JS"
+  aliases: ["Browser Harness JavaScript", "Browser Harness TypeScript", "browser-use/browser-harness-js"]
+  category: "Agent integration"
+  website: https://github.com/browser-use/browser-harness-js
+  github: https://github.com/browser-use/browser-harness-js
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-16"
+  article: docs/automation/agent-review.md
+  inventory: []
+  details:
+    summary: "JavaScript and TypeScript bridge to Chrome for LLM agents. The authors describe it as self-healing and recommend Browser Use for new projects."
+    publisher: "Browser Use"
+    model: "Open source"
+    sources: ["https://github.com/browser-use/browser-use"]
 
 - id: mini-browser
   name: "Mini-browser"

@@ -529,3 +529,21 @@
   inventory: ["P018"]
   details:
     summary: "Discovery directory for public APIs and publisher documentation."
+
+- id: peekvoya
+  name: PeekVoya
+  aliases: ["Anonymous Facebook Viewer", "Browse Facebook Without an Account", "peekvoya.com"]
+  category: "Public social media viewer"
+  website: https://peekvoya.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-16"
+  article: docs/research/public-data.md
+  inventory: []
+  details:
+    summary: "Free viewer for public Facebook profiles, posts, photos and Reels. PeekVoya offers video downloads without sign-in or registration."
+    publisher: PeekVoya
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
+    sources: ["https://peekvoya.com/methodology", "https://peekvoya.com/privacy", "https://peekvoya.com/terms"]

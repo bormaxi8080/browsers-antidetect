@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.6.0) · 2026-12-16
+
+### Added
+
+- Add [PeekVoya](docs/research/public-data.md) to Research tools and explain how public Facebook lookups and recent searches are handled.
+- List [Browser Harness JS](docs/automation/agent-review.md) alongside the Python project, with separate repository links and search aliases for each language.
+
 ## [1.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.5.0) · 2026-12-16
 
 ### Added

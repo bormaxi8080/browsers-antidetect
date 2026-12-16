@@ -10,6 +10,7 @@ defaults:
   publications: book-open
 topics:
   browser-harness: panels-top-left
+  browser-harness-js: chess-knight
   browserbase-mcp-example: archive
   hyperagent: bot
   microsoft-playwright-mcp: plug
@@ -939,3 +940,9 @@ logos:
     usage: identification
     plate: light
     note: "FoxIO JA4+ project logo. Identification only. See upstream terms for permitted use."
+  peekvoya:
+    format: png
+    source: "https://peekvoya.com/static/images/logo.png"
+    reviewed: "2026-12-16"
+    sha256: 3f5ca30ce20b4f26c728cec7656f0163e060248bdf3ff6756ba6452d5e1c575d
+    usage: identification
