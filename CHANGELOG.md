@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.3.0) · 2026-12-16
+
+### Added
+
+- Add 59 reviewed marks including Apify, ArchiveBox, ChatGPT Atlas, Comet, Playwright and the Mozilla-listed extensions.
+- Check product marks on page two, in list view, on detail pages and in comparisons.
+
 ## [1.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.2.0) · 2026-12-16
 
 ### Added

@@ -20,7 +20,7 @@ def check_svg(raw, key):
     document = ET.fromstring(raw)
     allowed = {"svg", "g", "defs", "title", "desc", "style", "path", "circle", "ellipse",
                "rect", "polygon", "polyline", "line", "linearGradient", "radialGradient",
-               "stop", "mask", "clipPath"}
+               "stop", "mask", "clipPath", "text", "filter", "feDropShadow"}
     require(document.tag == "{http://www.w3.org/2000/svg}svg" and document.get("viewBox"),
             f"{key} requires an SVG viewBox")
     for node in document.iter():

@@ -163,3 +163,18 @@ test("all registered local images decode under the project prefix", async ({page
   })
   expect(issues).toEqual([])
 })
+
+test("page two shows product artwork in both views, details and comparison", async ({page}) => {
+  await page.goto("./#catalog?page=2")
+  for (const id of ["apify", "arc", "archivebox", "basilisk"]) {
+    await expect(page.locator(`.card img[data-mark="${id}"]`)).toBeVisible()
+  }
+  await page.goto("./#catalog?page=2&view=list")
+  await expect(page.locator('.list img[data-mark="apify"]')).toBeVisible()
+  await page.goto("./#resource/apify")
+  const file = "assets/marks/scraping/apify.svg"
+  await expect(page.locator(".panel img.mark")).toHaveAttribute("src", file)
+  await page.goto("./#compare?ids=apify,arc,archivebox")
+  await expect(page.locator('th img[data-mark="apify"]')).toHaveAttribute("src", file)
+  await expect(page.locator("th img.mark")).toHaveCount(3)
+})

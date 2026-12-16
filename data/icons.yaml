@@ -483,3 +483,394 @@ logos:
     reviewed: "2026-12-16"
     sha256: 0004cf458fc44e2e33c889dc135c83a9409cfa25ddbda42ea89777d99ac6e9fb
     usage: identification
+  alibaba-page-agent:
+    format: png
+    source: "https://raw.githubusercontent.com/alibaba/page-agent/d8dd334487cb2de14206aa8ca939a1613cd612dc/packages/extension/public/assets/page-agent-64.png"
+    reviewed: "2026-12-16"
+    sha256: aa8453212de7876506f62698b492c4ef3c7b8a1183f14d22dd11b48ec1c0d66b
+    usage: identification
+  chrome-devtools-protocol:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/chrome-devtools/chrome-devtools_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 320a88f1991f86b3e645d565ba9a5d95148b6bc0988f8fc07a2e079cc5e2e9af
+    usage: identification
+    note: "Chrome DevTools family mark for its protocol documentation."
+  ego-lite:
+    format: png
+    source: "https://lite.ego.app/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: ee88542314073603de2991b08793cd899d9b9c478a426601ec985459a600174b
+    usage: identification
+    plate: light
+  lightpanda:
+    format: png
+    source: "https://cdn.lightpanda.io/website/assets/images/favicon/android-icon-192x192.png"
+    reviewed: "2026-12-16"
+    sha256: e3bc38bed7f595eecb8bc9890d1439fe3d5ed9c5c177101900918592e4d97a6a
+    usage: identification
+  model-context-protocol:
+    format: png
+    source: "https://modelcontextprotocol.io/mintlify-assets/_mintlify/favicons/mcp/ebiVJzri-bsiCfVZ/_generated/favicon/android-chrome-192x192.png"
+    reviewed: "2026-12-16"
+    sha256: 6157492751a00108601a9227297fa4c2db97f6070484dd08166a0774ce84a057
+    usage: identification
+    plate: light
+  nanobrowser:
+    format: png
+    source: "https://raw.githubusercontent.com/nanobrowser/nanobrowser/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/public/icon-128.png"
+    reviewed: "2026-12-16"
+    sha256: bb82abc442f7808d9511e411fc1ddec4c469a8c0e5109106e9c0833efa86278f
+    usage: identification
+  opentabs:
+    format: svg
+    source: "https://opentabs.dev/icon.svg?icon.326f1hrkr7rjs.svg"
+    reviewed: "2026-12-16"
+    sha256: d68dad9c332f1e97dde17dc4399eb18e0c0c2ba1db26be0f15f636b45bc0fd68
+    usage: identification
+  playwright:
+    format: svg
+    source: "https://playwright.dev/img/playwright-logo.svg"
+    reviewed: "2026-12-16"
+    sha256: 6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9
+    usage: identification
+  puppeteer:
+    format: ico
+    source: "https://pptr.dev/img/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 287a7b710657e51d5dd9edc2fa0a50c6303d9b77fed1f90077753c1288e1627e
+    usage: identification
+  pydoll:
+    format: png
+    source: "https://pydoll.tech/images/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: d93e493dfb3418102086a1640a9fe8db8e895059e58ff2646f1afce4bf46adbd
+    usage: identification
+    plate: dark
+  selenium-webdriver:
+    format: png
+    source: "https://www.selenium.dev/favicons/pwa-192x192.png"
+    reviewed: "2026-12-16"
+    sha256: b82098603f0fae2de8f2041f18653a40e7b9b52b754798ce2a28c12e2b0bf0ea
+    usage: identification
+    plate: light
+  seleniumbase:
+    format: png
+    source: "https://seleniumbase.io/img/green_logo3.png"
+    reviewed: "2026-12-16"
+    sha256: b83e7f64c3893ff4c8474c8457ba8433d07d618756bb920f20419c5389e43ddc
+    usage: identification
+  skyvern:
+    format: png
+    source: "https://www.skyvern.com/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: d0534cc9066ff205cbe31af1b07f8948c9e3a3138e2232f68d16857092dd8359
+    usage: identification
+  apify:
+    format: svg
+    source: "https://apify.com/img/apify-logo/apify-symbol-200x200.svg"
+    reviewed: "2026-12-16"
+    sha256: ed749f2ab5f397f645d32b0ba6cbf45133acba31a185e04cd00728d6296def54
+    usage: identification
+    note: "Official Apify symbol. Brand guidelines at https://apify.com/resources/brand"
+  cheerio:
+    format: ico
+    source: "https://cheerio.js.org/img/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: f5a7170de97faaf12d4d56a80b744b85fada30e7d51820982814c98409420e6a
+    usage: identification
+  crawlee:
+    format: png
+    source: "https://crawlee.dev/img/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 19b2bfc42aee2cdc8f854f1eeedec5607a9524cf659a9fc82d714d8935f5cd02
+    usage: identification
+  firecrawl:
+    format: png
+    source: "https://docs.firecrawl.dev/mintlify-assets/_mintlify/favicons/firecrawl/XqnL63rz4lpKQF4P/_generated/favicon/android-chrome-192x192.png"
+    reviewed: "2026-12-16"
+    sha256: b21c1bac08487ab5e5cf303ebddf3c4bf6a8fe5f6709e3539f5eeb478e6a2221
+    usage: identification
+  rsshub:
+    format: png
+    source: "https://raw.githubusercontent.com/DIYgod/RSSHub/86fc3d359be50e08267b7cfa23d31ca6e9dcd0fb/lib/assets/logo.png"
+    reviewed: "2026-12-16"
+    sha256: 87060658e110e875ef2a60fdb057791c71031428a6a64cb270c5250177482164
+    usage: identification
+  scrapegraphai:
+    format: ico
+    source: "https://scrapegraphai.com/favicon.ico?favicon.0sqya9o46_nfp.ico"
+    reviewed: "2026-12-16"
+    sha256: 01813c26f8b7e61fd437b9a1543b607a2af73030af669152e21c1c34b6d85fc7
+    usage: identification
+    plate: light
+  scrapy:
+    format: svg
+    source: "https://www.scrapy.org/favicon/scrapy-favicon.svg"
+    reviewed: "2026-12-16"
+    sha256: 99bcadafc7b8eb071fc46ba7243213c1cf3aab78f4444dfcfcfd135a424ddabc
+    usage: identification
+    plate: dark
+  searchapi:
+    format: png
+    source: "https://www.searchapi.io/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 930ab4afd7bd4b0a797635c5a7d037be0399090e0b903b99cd9095976d4827ba
+    usage: identification
+  thunderbit:
+    format: svg
+    source: "https://strapi.thunderbit.com/uploads/thunderbit_logo_d77bee029d.svg"
+    reviewed: "2026-12-16"
+    sha256: 5e98cea3771da6f11e6bfc8a522a4abe7d454cd484124dd0e71ba162351b77fa
+    usage: identification
+  zapier:
+    format: ico
+    source: "https://zapier.com/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 733fdd5c9e5b3020cbae07b0f9f6b0e21653b4975b400f8fe230c2a4e10f931a
+    usage: identification
+  hunchly:
+    format: png
+    source: "https://hunch.ly/apple-icon.png?6262ac2fea651894"
+    reviewed: "2026-12-16"
+    sha256: 7a57295a1b46b65b8ce7076f2aa03a14f0521b1e29ed439cbfc449ba63e35662
+    usage: identification
+    plate: light
+  amiunique:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/629/629868-128.png?modified=1574091019"
+    reviewed: "2026-12-16"
+    sha256: 7218363242c417fa504f7f62e87e6b4db2456461cbd55d030a361066c19b2e55
+    usage: identification
+    plate: light
+    note: "AmIUnique research project symbol from the team’s Firefox extension listing."
+  archivebox:
+    format: png
+    source: "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/012ce1bd09144155f3f062a97fef4e6485ffe608/publicsite/assets/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: ef09465ed158123209bbe9845b6a3a6e8fe5e6994902c2641a18096fdaecd926
+    usage: identification
+  browser-release-calendar:
+    format: png
+    source: "https://browsercalendar.com/logo.png"
+    reviewed: "2026-12-16"
+    sha256: 528e7fec0a7ab48ad1f1ca7e445b06b8404a13ca8c96c4e11bedbd241714a2ed
+    usage: identification
+    plate: light
+  browsersl-ist:
+    format: png
+    source: "https://browsersl.ist/apple-touch-icon-EeNiB_kP.png"
+    reviewed: "2026-12-16"
+    sha256: dd3532746a13f2866d8744958a03cfb4df0cc800a463b2b103e09658eac04994
+    usage: identification
+  creepjs:
+    format: ico
+    source: "https://abrahamjuliot.github.io/creepjs/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: ebcbc2b5c5f1ed55ed74cca8719247b95a683ef0acd6bf30e4d4aea8f35ba4c3
+    usage: identification
+    plate: light
+  eff-cover-your-tracks:
+    format: ico
+    source: "https://coveryourtracks.eff.org/static/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: e8662f44326cbf095710964033d21a754ce25dfbd10b27e3b5ac3a19179f6228
+    usage: identification
+    plate: light
+  page-deltas:
+    format: png
+    source: "https://pagedeltas.com/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: 8851089991ece0fcdb226df58c58e9ec363833555e2eeadfe67b20f7b581ca55
+    usage: identification
+  spidermonkey:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/spidermonkey/spidermonkey_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 84987f8c8a249c75cf1c460319545a319ec9fef9da27a0a5cf882041169ec363
+    usage: identification
+  stillio:
+    format: png
+    source: "https://www.stillio.com/favicon.png"
+    reviewed: "2026-12-16"
+    sha256: 801e6913533c34d24440f146f96a6fd1252da548d49eac24d42d351ee41bab03
+    usage: identification
+  v8:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/v8/v8_128x128.png"
+    reviewed: "2026-12-16"
+    sha256: 6848fc61b08ef1682745091509dd355c53265f833c174a68d547a79cbc5eb89b
+    usage: identification
+    plate: light
+  visualping:
+    format: png
+    source: "https://static.visualping.io/prod/_next/static/media/apple-touch-icon.417fk004bzk1h.png"
+    reviewed: "2026-12-16"
+    sha256: fe484d7f422cefd6738d69ddd0e9cb7754796dc1fb0efb567cdcfe0f5f4e3cf4
+    usage: identification
+  web-platform-tests:
+    format: svg
+    source: "https://raw.githubusercontent.com/web-platform-tests/wpt.fyi/96d51a482b57728f47c1c2a7cfb26ab65f369307/webapp/static/logo.svg"
+    reviewed: "2026-12-16"
+    sha256: 29f78ebf8ffa0abefde37c5fbfb396449b03e80e7e75e78c14e6958bcca83f06
+    usage: identification
+    note: "Results dashboard mark from the WPT project."
+  webkit:
+    format: png
+    source: "https://webkit.org/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 57efad9d254211633443796bb5e474af1e8ee9a0c0c6d1fc2270bb58567f2599
+    usage: identification
+  tandem-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/hydro13/tandem-browser/d134b793a7b64418dbb0ea8d5b3e6f6c6bff9aff/docs/apple-touch-icon.png"
+    reviewed: "2026-12-16"
+    sha256: 849d939c5c757f5710ab1064083310ee0216b41e5a54011d29dbbea751b599f2
+    usage: identification
+    plate: light
+  noi:
+    format: png
+    source: "https://raw.githubusercontent.com/lencx/Noi/8187ea35a56379b40541147efcfa3e60a5a0864e/website/static/readme/noi.png"
+    reviewed: "2026-12-16"
+    sha256: a8065ef64f767ff7fa9e8d96f5b1dddce1689d6561862e7750a7b08d61c4f02d
+    usage: identification
+    note: "Project symbol from the Noi repository documentation."
+  requests:
+    format: png
+    source: "https://raw.githubusercontent.com/psf/requests/76dfda3dbbe33933fa68700320ad889a3b97aa6a/ext/requests-logo-compressed.png"
+    reviewed: "2026-12-16"
+    sha256: c9ea2210c884700dc0f05266170c056c1dbae2181f68a74c5b8d63ac042c9263
+    usage: identification
+    plate: light
+  colly:
+    format: png
+    source: "https://go-colly.org/logo.png"
+    reviewed: "2026-12-16"
+    sha256: 3158ec11831859b215504e027228959cb1c6d9f81ba3fbef51da7eff89e33560
+    usage: identification
+    plate: light
+  xberg:
+    format: png
+    source: "https://raw.githubusercontent.com/xberg-io/xberg/97838305b61880d1b315faa2b4371332aeb5b005/plugin/assets/icon.svg"
+    reviewed: "2026-12-16"
+    sha256: d3fa54ee3e77b4befe93692ea75c5356de01cc29b71f1175feeebf92b1bdddc9
+    usage: identification
+    note: "Original embedded PNG extracted from the publisher SVG."
+  chrome-extension-source-viewer:
+    format: png
+    source: "https://raw.githubusercontent.com/Rob--W/crxviewer/c1a0a7f63983600a960e3d02d8a36c4142c7cca4/src/icons/128.png"
+    reviewed: "2026-12-16"
+    sha256: 8fe7f050d0d9d81c422dd9cb46d166d1d53d8b76b28fdaf0dfe6136dd050bc3a
+    usage: identification
+  wayback-machine:
+    format: png
+    source: "https://raw.githubusercontent.com/internetarchive/wayback-machine-webextension/0262bf980bb7b12db569096f02dcfb3a35528227/appstores/chrome/app-icon128.png"
+    reviewed: "2026-12-16"
+    sha256: ee02d0490047a7082575162abfba24a0ed5adb6d95cd9a5c341bc225d64086f2
+    usage: identification
+    note: "Chrome extension icon supplied by the Internet Archive."
+  zeeschuimer:
+    format: png
+    source: "https://raw.githubusercontent.com/digitalmethodsinitiative/zeeschuimer/13d566696b4aa56ae368df7cbaf5293850f9cb37/images/zeeschuimer-96.png"
+    reviewed: "2026-12-16"
+    sha256: c97a9570fe9fd98c761caf487198393389df4ad6a7a274997236ec2547b33129
+    usage: identification
+  browsertrix-crawler:
+    format: svg
+    source: "https://raw.githubusercontent.com/webrecorder/browsertrix-crawler/09aa8fefef9791c99a56bb22d39d0bacfda7d276/docs/docs/assets/brand/browsertrix-crawler-icon-color-dynamic.svg"
+    reviewed: "2026-12-16"
+    sha256: c9030de0b7c747ab0cfa1f1aa1b701d6afc9ad8605bd34fc306378b3de1affcd
+    usage: identification
+    plate: dark
+    note: "Webrecorder’s dedicated crawler icon."
+  internet-archive-wayback-machine:
+    format: ico
+    source: "https://web-static.archive.org/_static/images/archive.ico"
+    reviewed: "2026-12-16"
+    sha256: abac83a6e6813515818512cbe6b8714820e43471ac10dd997023dab93cd6aeca
+    usage: identification
+    plate: light
+  huginn:
+    format: svg
+    source: "https://raw.githubusercontent.com/huginn/huginn/28536debb2bb93d62fadce667b6fa5c4000a47c0/media/huginn-icon-square.svg"
+    reviewed: "2026-12-16"
+    sha256: 652f37e3af9cb4c9a24635736ca04023f72a8a484e05fa3d5bd8a5da8f6d4402
+    usage: identification
+  perma-cc:
+    format: ico
+    source: "https://raw.githubusercontent.com/harvard-lil/perma/e4e55d3b9dd499e702a155224d6d2e19bab0dfab/perma_web/static/img/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 7f4920e1831b63dd18d263566c2fe536028f1792c5c1a3c3cdc7ef3d27469757
+    usage: identification
+  privacytests:
+    format: png
+    source: "https://privacytests.org/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 88f62a7bb2d0ccbd5aca8f7a31e95991570d9bf8de0ba8033b128efcc7b01a2b
+    usage: identification
+  browserslist:
+    format: svg
+    source: "https://raw.githubusercontent.com/browserslist/browserslist/3fbbd1ab4fd0ab2d0076a91cf7d7778d3a720970/img/icon.svg"
+    reviewed: "2026-12-16"
+    sha256: 5f1dc783cd63cc4a2680777cb7c3e85070f3b884fd7ea4b22316e06eda40c240
+    usage: identification
+    plate: light
+  blacklight:
+    format: svg
+    source: "https://mrkp-static-production.themarkup.org/graphics/blacklight-client_blacklight-client/1781703161872/assets/logo.svg"
+    reviewed: "2026-12-16"
+    sha256: e53e30319a73eb26a7cbcce1c088833a751eda881cdec4fdf02b0ae91d6487c6
+    usage: identification
+    plate: dark
+  lxml:
+    format: ico
+    source: "https://lxml.de/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: e5aa148a57698c6cb60b0512951782c3e37bcb07126d414db18f6b33127d58f0
+    usage: identification
+    plate: light
+    note: "Small publisher favicon. Prefer a larger upstream version if available."
+  cuawright:
+    format: svg
+    source: "https://raw.githubusercontent.com/microsoft/CUAWright/35dbcf389ce2d9a77eb22f539c79a1274ea53559/assets/cuawright_logo.svg"
+    reviewed: "2026-12-16"
+    sha256: 05eecc9d1e3c124ad00dd920b80de7e28605f177feeccbae2f81005e698b92ed
+    usage: identification
+    plate: light
+  trafilatura:
+    format: png
+    source: "https://raw.githubusercontent.com/adbar/trafilatura/a127766501e450eafaccfffdd8561ba577428d0c/docs/trafilatura-logo.png"
+    reviewed: "2026-12-16"
+    sha256: 0fb40d18a517110d1e7c3c249a5d5574bb9c495f26cf4ffc605aa5fd286e95e2
+    usage: identification
+    plate: light
+  resurrect-pages:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/2/2570-64.png?modified=mcrushed"
+    reviewed: "2026-12-16"
+    sha256: 04c1d5cf2bbb74d8d7b5b3e75d2f333b3b8a7ffe2647f1127d3da79241c5b9bd
+    usage: identification
+    plate: light
+    note: "Anthony Lieuallen’s extension icon in the Mozilla Add-ons directory."
+  chatgpt-atlas:
+    format: png
+    source: "https://images.ctfassets.net/8su2tbn87fck/6sGycP6cV9sSE5irYK4bGy/f6eb9414c76057e6d759a7772bb8a559/Atlas_Tahoe_Icon.png"
+    reviewed: "2026-12-16"
+    sha256: 508374e5d187f4675bc405ceede69c439f6c2cc2a5d4ddc91ea9d1f19c281b2d
+    usage: identification
+    note: "OpenAI Atlas Tahoe icon. Original source identified from https://commons.wikimedia.org/wiki/File:ChatGPT_Atlas_icon.png"
+  comet:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/80/71/2f807114-4350-ea80-b62f-91b2fe10d525/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.png"
+    reviewed: "2026-12-16"
+    sha256: 2695064b6d40156938c07f86ab2545143d152fc5ad0ac1cb149f2ccddc59754c
+    usage: identification
+    note: "Perplexity AI, Inc. Comet artwork from Apple App Store product 6748622471. This image does not establish feature parity across platforms."
+  isbot:
+    format: ico
+    source: "https://raw.githubusercontent.com/omrilotan/isbot/6a4b3ceb139d54a547c7c17375c9f2ed7777dc50/page/favicon.ico"
+    reviewed: "2026-12-16"
+    sha256: 868e2dd3dae9b865275dd7c4067f30573dcab0de5fd01b731fcad737718c0131
+    usage: identification
+    plate: light
+    note: "Project demo favicon."

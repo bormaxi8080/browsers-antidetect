@@ -23,6 +23,9 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Product artwork
 
+- [ ] Check for higher resolution replacement symbols for isbot, lxml, CreepJS and Resurrect Pages. Prefer standalone artwork over wide wordmarks for Blacklight, CUAWright and Trafilatura when a publisher supplies it.
+- [ ] Review the desktop Comet artwork and AmIUnique website symbol separately from the App Store and Mozilla Add-ons sources. Maintain their scope notes until the publisher confirms a shared identity.
+
 - [ ] Verify a larger standalone MoreLogin symbol and higher resolution Arc and SigmaOS artwork against publisher materials. Preserve the historical Arc identity separately from Dia.
 - [ ] Recheck the Cromite, Mullvad Browser and Iron distribution images against a named, signed upstream release. Record any edition-specific differences in [the registry](data/icons.yaml).
 

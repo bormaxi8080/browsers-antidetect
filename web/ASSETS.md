@@ -21,3 +21,7 @@ A record without a verified logo uses a topic symbol from the same local sprite 
 The browser collection includes [Browser Logos](https://github.com/alrra/browser-logos), manufacturer sites, project repositories and named distribution or testing projects where the upstream icon was unavailable. The registry identifies the precise source of each file. Some historic products have only a small site icon. A logo has no bearing on the maintenance status of a product.
 
 SVG files retain their artwork and any included notices. Whitespace at line endings is normalized. Where a vendor embeds a PNG in an SVG wrapper, the registry notes the use of the original PNG bytes. A contrast backing is CSS applied outside the original artwork.
+
+## Tools and references
+
+The linked sources include official project repositories, publisher brand kits and product listings. A store icon can depict a specific platform. A related edition or service is labeled in the registry when used to identify the project. A generic code-hosting logo, a sponsor image or a documentation theme mascot is insufficient evidence of a project identity.
