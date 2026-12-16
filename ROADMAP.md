@@ -29,3 +29,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.1.0) | Icon registry | Show local product marks or accessible topic symbols in every view. |
 | [1.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.2.0) | Browser marks | Recognize all 53 browsers, 15 profile tools and 7 cloud services by their icons. |
 | [1.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.3.0) | Tools and references | Identify automation, extraction, extension and research projects in the catalog and comparison table. |
+| [1.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.4.0) | Topic symbols | Distinguish release calendars, protocols, studies and historical references. |

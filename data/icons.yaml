@@ -8,7 +8,49 @@ defaults:
   extensions: puzzle
   research-tools: microscope
   publications: book-open
-topics: {}
+topics:
+  browser-harness: panels-top-left
+  browserbase-mcp-example: archive
+  hyperagent: bot
+  microsoft-playwright-mcp: plug
+  mini-browser: panel-top
+  playwright-computer-use: mouse-pointer-click
+  puppeteer-examples: folder-code
+  rom: terminal
+  selenium-wire: history
+  vibetest-mcp: list-checks
+  webdriver-bidi: arrow-left-right
+  webdriver-classic: network
+  beautiful-soup: file-code
+  firecrawl-simple: scan-text
+  readability: text-align-start
+  scrapeserv: camera
+  webmainbench: chart-column
+  awesome-browser-extensions-for-osint: puzzle
+  blink: layers
+  browser-versions: history
+  chrome-for-testing-data: flask-conical
+  chrome-releases: newspaper
+  chrome-versionhistory-api: braces
+  chromium-dash: chart-column
+  firefox-release-archive: archive
+  firefox-release-calendar: calendar
+  gecko: layers
+  ja3: fingerprint
+  javascriptcore: code-xml
+  mdn-browser-compatibility-data: table-properties
+  microsoft-edge-stable-channel-notes: file-text
+  openwpm: microscope
+  public-api-lists: list
+  safari-release-notes: file-text
+  assessing-web-fingerprinting-risk-www-2024: graduation-cap
+  beyond-the-crawl-www-2025: book-open
+  fp-scanner-usenix-security-2018: file-search
+  fp-stalker-2018: book-text
+  mozilla-fingerprinting-in-the-wild-2026: chart-column
+  state-of-the-krawlers-usenix-security-2024: scroll-text
+  taming-the-shape-shifter-2020: graduation-cap
+  w3c-mitigating-browser-fingerprinting-in-web-specifications: file-check
 logos:
   apple-safari:
     format: png
@@ -874,3 +916,26 @@ logos:
     usage: identification
     plate: light
     note: "Project demo favicon."
+  executeautomation-playwright-mcp:
+    format: svg
+    source: "https://raw.githubusercontent.com/executeautomation/mcp-playwright/2349c2891e7c499c8c07b7d78c7f3fb4c797a1da/docs/static/img/EA-Icon.svg"
+    reviewed: "2026-12-16"
+    sha256: 72cd78b984ae9f40cf045ddaa1ef285aaf7a566061805de3e83650e6fbd08c55
+    usage: identification
+    plate: light
+    note: "ExecuteAutomation documentation logo configured for this integration. Distinct from Microsoft’s server."
+  pipet:
+    format: png
+    source: "https://github.com/user-attachments/assets/e23a40de-c391-46a5-a30c-b825cc02ee8a"
+    reviewed: "2026-12-16"
+    sha256: 285e9590722b0dbc9100bd86857cbdfe82689943057b0e69e2e0534a9bc3dada
+    usage: identification
+    note: "Project illustration from the author’s README."
+  ja4-plus:
+    format: png
+    source: "https://raw.githubusercontent.com/FoxIO-LLC/ja4/74d587231d97bc70cea8daa14488b0aa7a2429f7/ja4+_transparent_logo.png"
+    reviewed: "2026-12-16"
+    sha256: 8c33d49cec0b788f1dbf683023b315183230f23b75d0b45004c116a43f4e8996
+    usage: identification
+    plate: light
+    note: "FoxIO JA4+ project logo. Identification only. See upstream terms for permitted use."

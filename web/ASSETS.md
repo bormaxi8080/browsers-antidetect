@@ -25,3 +25,9 @@ SVG files retain their artwork and any included notices. Whitespace at line endi
 ## Tools and references
 
 The linked sources include official project repositories, publisher brand kits and product listings. A store icon can depict a specific platform. A related edition or service is labeled in the registry when used to identify the project. A generic code-hosting logo, a sponsor image or a documentation theme mascot is insufficient evidence of a project identity.
+
+## Papers, standards and historical references
+
+Use the `topics` mapping to identify the subject of a document, dataset, protocol or collection. A calendar marks a schedule, an archive marks historical materials and a paper or book marks research. These illustrations convey subject matter. The visual label is decorative because each link includes the resource name.
+
+For discontinued products, keep the original name and artwork. Arc and Bromite use their own publisher icons. For an archived integration without a standalone mark, retain the archive or history symbol. Do not borrow the identity of a successor or of a supported browser. Track uncertain matches in [TODO](../TODO.md).

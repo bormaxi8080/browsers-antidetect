@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.4.0) · 2026-12-16
+
+### Added
+
+- Assign local topic pictograms to 42 references and projects. Preserve product-specific artwork for Arc and Bromite and record historical gaps in [TODO](TODO.md).
+- Add the project artwork for JA4+, Pipet and the ExecuteAutomation integration after checking their repositories.
+
 ## [1.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.3.0) · 2026-12-16
 
 ### Added

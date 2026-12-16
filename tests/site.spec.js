@@ -178,3 +178,13 @@ test("page two shows product artwork in both views, details and comparison", asy
   await expect(page.locator('th img[data-mark="apify"]')).toHaveAttribute("src", file)
   await expect(page.locator("th img.mark")).toHaveCount(3)
 })
+
+test("a publication uses the same visible topic in the catalog and its detail", async ({page}) => {
+  await page.goto("./#catalog?group=publications")
+  const tile = page.locator(".card").first()
+  const symbol = await tile.locator(".topic use").getAttribute("href")
+  expect(symbol).toMatch(/^assets\/icons\.svg#.+/)
+  await tile.locator(".name a").click()
+  await expect(page.locator(".panel .topic use")).toHaveAttribute("href", symbol)
+  await expect.poll(() => page.locator(".panel .topic svg").evaluate(el => el.getBBox().width)).toBeGreaterThan(0)
+})

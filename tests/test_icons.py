@@ -49,3 +49,10 @@ class IconTests(unittest.TestCase):
             svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">{fragment}</svg>'
             with self.subTest(fragment=fragment), self.assertRaises(ValueError):
                 icons.check_svg(svg.encode(), "test")
+
+    def test_reference_topics_are_stable_across_builds(self):
+        icons_by_id = {row["id"]: row["icon"] for row in self.rows}
+        self.assertEqual(icons_by_id["firefox-release-calendar"], {"symbol": "calendar"})
+        self.assertEqual(icons_by_id["webdriver-bidi"], {"symbol": "arrow-left-right"})
+        self.assertTrue(all("src" not in r["icon"] for r in self.rows if r["group"] == "publications"))
+        self.assertNotEqual(icons_by_id["arc"]["src"], icons_by_id["dia"]["src"])
