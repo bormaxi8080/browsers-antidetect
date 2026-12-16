@@ -4,6 +4,13 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.5.0) · 2026-12-16
+
+### Added
+
+- Check all 179 cards in both themes and publish [icon coverage](reports/icon-coverage.md) in Markdown and JSON. Verify public counts after deployment.
+- Link the README preview directly to the public catalog and document how to regenerate it.
+
 ## [1.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.4.0) · 2026-12-16
 
 ### Added

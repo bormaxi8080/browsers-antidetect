@@ -182,7 +182,7 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","catalog.csv","statistics.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>

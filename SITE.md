@@ -8,6 +8,7 @@ Use Python 3.12 with [the pinned documentation dependencies](requirements-docs.t
 
 ```sh
 python scripts/catalog.py
+python -m scripts.icons
 python -m unittest discover -s tests
 python -m zensical build --strict --clean
 python -m scripts.portal
@@ -22,6 +23,7 @@ Zensical renders the guide. The portal build reads its section index, checks eve
 | --- | --- |
 | `downloads/catalog.json` | Version, schema, group labels, release history, CSV columns and complete records. Each has a stable ID, a group and a relative guide path. |
 | `downloads/catalog.csv` | One row per record. UTF-8 with BOM, quoted cells, blank unknowns, nested lists as compact JSON. Text starting with spreadsheet operators receives a protective apostrophe. |
+| `downloads/icon-coverage.json` | Counts by group and resource IDs with topic symbols. See the [icon report](reports/icon-coverage.md). |
 | `downloads/statistics.json` | Counts by group and status, plus numbers with a linked repository or documented platform variants. Counts describe coverage. |
 | `downloads/{group}.yaml` | Original [reviewed data](data/README.md) for each group. |
 | `downloads/references.bib` | Citations generated from the publications dataset. |
@@ -71,3 +73,9 @@ The packaged guide keeps its repository links and omits the theme's live GitHub 
 The repository uses GitHub Actions as its Pages source. [Guide checks and Pages](.github/workflows/guide.yml) runs validation, compilation, data tests and browser tests on pull requests and pushes to main. Only a successful main build uploads `dist/`. Only the deployment job can write to Pages and request an identity token. The public check uses a read-only job and fetches the published version, counts, guide, section index and graph.
 
 After a deployment, run `python -m scripts.verify_pages` from the checked-out release. It allows for propagation and fails on a stale version or missing content. For a failed build, inspect the failing job and fix its source. For a release regression, restore the last working source in a new patch release, retain the old tag and run the full checks. The [workflow history](https://github.com/bormaxi8080/browsers-antidetect/actions/workflows/guide.yml) records build, deploy and verification results.
+
+## Artwork and README preview
+
+The [icon registry](data/icons.yaml) is independent of sort order. The builder verifies file hashes and formats, local symbol IDs, group membership and missing or extra files. Every new resource needs one reviewed logo or an explicit topic assignment. See the [asset guide](web/ASSETS.md) for provenance rules. Update the version before regenerating the report with `python -m scripts.icons --write`.
+
+Playwright decodes the local files, simulates a missing image and examines every page in both color schemes. To refresh the linked README image after building the portal, run `npm run preview:readme` and inspect `img/catalogue.png`. The capture uses the real site on the test server with no external assets or injected content.

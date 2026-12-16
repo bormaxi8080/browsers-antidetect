@@ -56,3 +56,25 @@ class IconTests(unittest.TestCase):
         self.assertEqual(icons_by_id["webdriver-bidi"], {"symbol": "arrow-left-right"})
         self.assertTrue(all("src" not in r["icon"] for r in self.rows if r["group"] == "publications"))
         self.assertNotEqual(icons_by_id["arc"]["src"], icons_by_id["dia"]["src"])
+
+    def test_unassigned_and_overlapping_icons_are_rejected(self):
+        registry = copy.deepcopy(self.registry)
+        del registry["topics"]["webdriver-bidi"]
+        with self.assertRaisesRegex(ValueError, "Choose a reviewed"):
+            icons.assign(self.rows, registry)
+        registry["topics"]["brave"] = "globe"
+        with self.assertRaisesRegex(ValueError, "Conflicting"):
+            icons.assign(self.rows, registry)
+
+    def test_reject_truncated_or_mislabeled_images(self):
+        for kind in ["png", "webp", "ico"]:
+            with self.subTest(kind=kind), self.assertRaises(ValueError):
+                icons.validate_image(b"not a picture", kind, "bad")
+        with self.assertRaisesRegex(ValueError, "missing local file"):
+            icons.check_logo("missing", self.registry["logos"]["brave"], icons.MARKS / "absent.png")
+
+    def test_coverage_accounts_for_every_record(self):
+        stats = icons.coverage({"version": "test", "records": self.rows})
+        self.assertEqual(stats["logos"], len(self.registry["logos"]))
+        self.assertDictEqual(stats["topics"], self.registry["topics"])
+        self.assertEqual(sum(sum(counts.values()) for counts in stats["groups"].values()), len(self.rows))

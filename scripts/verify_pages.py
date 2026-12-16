@@ -22,6 +22,10 @@ def verify(version, fetch):
     check(data["history"][0]["version"] == version, "Stale release links")
     check(len(json.loads(fetch("sections.json"))) > 0, "Missing article index")
     check(json.loads(fetch("ecosystem.json"))["family"], "Missing family graph")
+    icons = json.loads(fetch("downloads/icon-coverage.json"))
+    check(icons["version"] == version and icons["total"] == stats["total"], "Stale icon coverage")
+    check(icons["logos"] == sum(bool(r["icon"].get("src")) for r in data["records"]), "Logo count mismatch")
+    check(icons["logos"] + len(icons["topics"]) == stats["total"], "Unaccounted icons")
     return stats["total"]
 
 

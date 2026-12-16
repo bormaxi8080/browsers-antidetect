@@ -51,3 +51,12 @@ test("filtered CSV preserves commas and protects formula-like cells", () => {
   assert.ok(text.includes('"A, ""B"""'))
   assert.ok(text.includes("' @formula"))
 })
+
+test("the README preview is a real PNG linked to the catalog", () => {
+  const readme = readFileSync("README.md","utf8")
+  assert.ok(readme.includes("](img/catalogue.png)](https://bormaxi8080.github.io/browsers-antidetect/)"))
+  const png = readFileSync("img/catalogue.png")
+  assert.equal(png.subarray(0,8).toString("hex"), "89504e470d0a1a0a")
+  assert.ok(png.readUInt32BE(16) >= 1200)
+  assert.ok(png.readUInt32BE(20) >= 720)
+})

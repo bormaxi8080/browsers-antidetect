@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.js",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "preview:readme": "playwright test --grep \"README preview\" && node -e \"const fs=require('node:fs');fs.mkdirSync('img',{recursive:true});fs.copyFileSync('screenshots/catalogue.png','img/catalogue.png')\""
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",

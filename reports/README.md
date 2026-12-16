@@ -2,6 +2,10 @@
 
 Use the [workflow history](https://github.com/bormaxi8080/browsers-antidetect/actions/workflows/maintenance.yml) for current results. Each run uploads a Markdown bundle named **source-review** followed by the run ID and attempt. The bundle has a 30-day retention setting. The job has read-only repository access. It cannot update editorial dates or deploy a site.
 
+## Catalog artwork
+
+The [icon coverage report](icon-coverage.md) lists every record using a topic symbol and category counts. Run `python -m scripts.icons --write` after changing the registry, catalog or version. CI verifies this report against the build.
+
 ## Release baseline
 
 The following files preserve the offline state of the catalog for version 0.12.0. The dated snapshot stays in Git when the live workflow artifact expires.

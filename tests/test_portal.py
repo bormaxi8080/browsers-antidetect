@@ -53,9 +53,10 @@ class PortalTests(unittest.TestCase):
 
         files = {
             "": '<script type="module" src="app.js"></script>', "guide/": "← Catalog",
-            "downloads/catalog.json": json.dumps({"version": "1.0.0", "records": [{}],
+            "downloads/catalog.json": json.dumps({"version": "1.0.0", "records": [{"icon": {"src": "logo.png"}}],
                                                   "history": [{"version": "1.0.0"}]}),
             "downloads/statistics.json": '{"version":"1.0.0","total":1}',
+            "downloads/icon-coverage.json": '{"version":"1.0.0","total":1,"logos":1,"topics":{}}',
             "sections.json": "[{}]", "ecosystem.json": '{"family":[{}]}'
         }
         self.assertEqual(verify("1.0.0", files.get), 1)

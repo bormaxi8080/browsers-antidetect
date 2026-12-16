@@ -149,6 +149,7 @@ def assemble(out):
     downloads.mkdir()
     write_json(downloads / "catalog.json", data)
     write_json(downloads / "statistics.json", statistics(data))
+    write_json(downloads / "icon-coverage.json", icons.coverage(data))
     with (downloads / "catalog.csv").open("w", newline="", encoding="utf-8-sig") as stream:
         write_csv(data["records"], stream)
     for slug in data["groups"]:

@@ -188,3 +188,61 @@ test("a publication uses the same visible topic in the catalog and its detail", 
   await expect(page.locator(".panel .topic use")).toHaveAttribute("href", symbol)
   await expect.poll(() => page.locator(".panel .topic svg").evaluate(el => el.getBBox().width)).toBeGreaterThan(0)
 })
+
+for (const colorScheme of ["light","dark"]) {
+  test("every card has visible local artwork in " + colorScheme + " mode", async ({page}) => {
+    test.setTimeout(60000)
+    await page.emulateMedia({colorScheme})
+    const data = await (await page.request.get("downloads/catalog.json")).json()
+    const seen = new Set()
+    const lookup = new Map(data.records.map(row => [row.id,row.icon]))
+    await page.goto("./#catalog?page=1")
+    await expect(page.locator("html")).toHaveAttribute("data-theme",colorScheme)
+    const pages = await page.locator(".pages").innerText()
+    const total = Number(pages.match(/of (\d+)/)[1])
+    for (let number = 1; number <= total; number++) {
+      if (number > 1) await page.getByRole("link",{name:"Next",exact:true}).click()
+      await expect(page.locator(".pages")).toContainText("Page " + number + " of")
+      await page.waitForFunction(() => [...document.querySelectorAll(".card .topic svg")].every(svg =>
+        svg.getBBox().width > 0 && svg.getBBox().height > 0))
+      const results = await page.locator(".card").evaluateAll(async cards => Promise.all(cards.map(async card => {
+        const mark = card.querySelector(".mark")
+        const id = card.querySelector(".name a").hash.slice(10).split("?")[0]
+        const image = mark?.matches("img")
+        if (image) await mark.decode()
+        const rect = mark.getBoundingClientRect()
+        return {
+          id, marks:card.querySelectorAll(".mark").length,
+          visible:mark.checkVisibility() && rect.width >= 32 && rect.height >= 32,
+          art:image ? mark.getAttribute("src") : mark.querySelector("use")?.getAttribute("href"),
+          initials:!!card.querySelector(".initials")
+        }
+      })))
+      for (const {id,marks,visible,art,initials} of results) {
+        const expected = lookup.get(id)
+        expect(seen.has(id),id).toBe(false)
+        seen.add(id)
+        expect([marks,visible,art,initials],id).toEqual([
+          1,true,expected.src || "assets/icons.svg#" + expected.symbol,false
+        ])
+      }
+      if (process.env.CAPTURE && number === 2) {
+        await page.screenshot({path:"screenshots/second-" + colorScheme + ".png"})
+      }
+    }
+    expect(seen).toEqual(new Set(lookup.keys()))
+  })
+}
+
+test("README preview shows the catalog after fonts and images load", async ({page}) => {
+  await page.emulateMedia({colorScheme:"light"})
+  await page.goto("./")
+  await expect(page.locator(".card")).toHaveCount(12)
+  await page.evaluate(async () => {
+    await document.fonts.ready
+    await Promise.all([...document.images].map(img => img.decode()))
+  })
+  const last = await page.locator(".card").nth(8).boundingBox()
+  await page.setViewportSize({width:1440,height:Math.ceil(last.y + last.height + 9)})
+  await page.screenshot({path:"screenshots/catalogue.png", animations:"disabled"})
+})
