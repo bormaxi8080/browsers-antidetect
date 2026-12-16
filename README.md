@@ -6,7 +6,9 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [BibTeX](docs/research/references.bib) · [Contribute](CONTRIBUTING.md)
 
-[Version 1.6.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 1.7.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
+
+<a href="https://buymeacoffee.com/osintech"><img src="web/assets/buy-me-a-coffee.png" width="170" alt="Buy me a coffee"></a>
 
 [![Search, categories and product cards in the Browsers & Antidetect catalog](img/catalogue.png)](https://bormaxi8080.github.io/browsers-antidetect/)
 
@@ -84,3 +86,7 @@ Open [localhost:8000](http://127.0.0.1:8000/) while the server is running. On Wi
 [Zensical](https://zensical.org/docs/compatibility/mkdocs/migration/) reads the same `mkdocs.yml` as MkDocs Material. The guide also builds with MkDocs 1.6.1 and Material 9.8.2.
 
 For the complete public build and data downloads, follow the [site guide](SITE.md).
+
+## Support the project
+
+If this guide saved you time, you can [buy me a coffee](https://buymeacoffee.com/osintech). Your support helps me check sources, keep the catalog current and publish new research.

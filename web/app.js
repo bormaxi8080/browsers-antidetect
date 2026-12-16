@@ -51,16 +51,23 @@ document.addEventListener("error", event => {
   if (record) image.outerHTML = topicMark(record)
 }, true)
 
+const coffeeLink = `<a class="coffee" href="https://buymeacoffee.com/osintech" target="_blank" rel="noopener noreferrer"
+    title="Support this project on Buy Me a Coffee" aria-label="Buy me a coffee (opens in a new tab)">
+  <img src="assets/coffee-cup.svg" alt="" width="16" height="23"><span>Buy me a coffee</span>
+</a>`
+
 function header() {
   const nav = [["catalog","Catalog"],["compare","Compare"+(chosen().length ? " ("+chosen().length+")" : "")],["ecosystem","Ecosystem"],["library","Library"],["downloads","Downloads"]]
   $("#header").innerHTML = `<div class="wrap top">
     <a class="wordmark" href="${h(link('catalog',{ids:params.ids}))}"><img src="brand.svg" alt="" width="38" height="38">Browsers &amp; Antidetect</a>
     <nav id="nav" aria-label="Main">${nav.map(([dest, label]) => `<a href="${h(dest === 'compare' ? toCompare() : dest === 'catalog' ? link('catalog',{ids:params.ids}) : link(dest,{ids:params.ids}))}" ${dest === route ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
-      ${ext("guide/", "Field guide")}</nav>
+      ${ext("guide/", "Field guide")}
+      ${coffeeLink}</nav>
     <div class="utilities">
       <a class="square" aria-label="Saved resources" title="Saved resources" href="${h(link('catalog',{saved:1,ids:params.ids}))}" data-current="${!!params.saved}">${icon("bookmark")}${saved.size ? count(saved.size) : ""}</a>
       ${action("theme", "Dark theme", dark ? "sun" : "moon", dark)}
       <button class="square mobile-nav" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-act="menu">${icon("menu")}</button>
+      ${coffeeLink}
       <a href="${repo}" class="square gh" aria-label="GitHub repository" title="GitHub repository">
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.2c-3.24.7-3.93-1.37-3.93-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.78 1.2 1.78 1.2 1.04 1.79 2.73 1.28 3.4.98.1-.75.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.75 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.2a11 11 0 0 1 5.83 0c2.22-1.52 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.17v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></svg>
       </a>
@@ -357,7 +364,8 @@ function setup() {
       else saved.add(id)
       persist("saved", [...saved])
       render()
-      ($(`[data-act="save:${id}"]`) || $("#main")).focus({preventScroll:true})
+      const focusTarget = $(`[data-act="save:${id}"]`) || $("#main")
+      focusTarget.focus({preventScroll:true})
       notify(saved.has(id) ? "Saved on this device" : "Removed from saved")
     }
     if (act === "share") {

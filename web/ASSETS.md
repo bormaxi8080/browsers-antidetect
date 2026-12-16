@@ -4,6 +4,7 @@
 - The SVG sprite contains icons from [Lucide](https://github.com/lucide-icons/lucide), `lucide-static` 1.92.0. [Licenses](assets/lucide-LICENSE.txt).
 - Product icons identify their respective software. See [the icon registry](../data/icons.yaml) for the source, review date, format and SHA-256 of each mark. Each trademark belongs to its owner. Display here does not imply endorsement or grant a right to redistribute a brand.
 - The project mark and globe illustration are original SVGs. Topics use the local Lucide sprite.
+- Buy Me a Coffee supplies the [yellow button](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png) and [cup icon](https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg). The README and footer share [the PNG](assets/buy-me-a-coffee.png). The header and mobile menu use [the SVG](assets/coffee-cup.svg) on yellow.
 
 All assets are served locally. The catalog requires no external font provider or icon API.
 

@@ -35,8 +35,11 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 .square:hover,.square[aria-pressed=true]{background:var(--mint);color:var(--green)}
 .utilities .square{color:var(--ink)}
 .utilities .icon{width:21px;height:21px}
-.gh{margin-left:9px}
-.gh:before{content:"";position:absolute;left:-7px;height:22px;border-left:1px solid var(--line)}
+.coffee{background:#ffdd00;border-radius:9px}
+.coffee:hover,footer .support:hover{filter:brightness(.95)}
+.utilities .coffee{display:grid;place-items:center;width:34px;height:34px;position:relative;margin-left:12px}
+.utilities .coffee:before{content:"";position:absolute;left:-9px;height:22px;border-left:1px solid var(--line)}
+.utilities .coffee span,.top nav .coffee{display:none}
 .hero{background:linear-gradient(110deg,var(--edge),var(--sky));border-bottom:1px solid var(--line);overflow:hidden}
 .hero-inner{display:grid;grid-template-columns:54% 46%;align-items:center;min-height:286px;padding-block:31px;position:relative}
 .eyebrow,.small{font-size:12px;text-transform:uppercase;font-weight:740;letter-spacing:.13em}
@@ -129,6 +132,7 @@ dt{color:var(--dim)}
 #toast:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:10px 18px;background:var(--ink);color:var(--paper);border-radius:9px;z-index:3}
 footer{margin-top:64px;border-top:1px solid var(--line);padding-block:30px;gap:25px;flex-wrap:wrap;color:var(--dim)}
 footer .wordmark{font-size:16px;margin-right:auto}
+footer .support,footer .support img{display:block;border-radius:8px}
 @media(max-width:1190px){
   .wrap{width:93%}.layout{grid-template-columns:195px minmax(0,1fr);gap:23px}
   .cards{gap:12px}.card{padding:16px}.name h3{font-size:16px}.mark{width:36px;height:36px}.row{gap:9px}
@@ -153,7 +157,7 @@ footer .wordmark{font-size:16px;margin-right:auto}
 @media(max-width:570px){
   .cards:not(.list),.files{grid-template-columns:1fr}.card{padding:18px}.mark{width:42px;height:42px}
   .name h3{font-size:18px}.inner h1{font-size:29px}.wordmark{font-size:16px}
-  .wordmark img{width:30px}.utilities{gap:0}.utilities .square{width:32px}.gh{display:none}
+  .wordmark img{width:30px;height:auto}.utilities{gap:0}.utilities .square{width:32px}.gh{display:none}
   .search{padding-inline:12px;gap:7px}.search kbd{display:none}.top nav{gap:18px}
   .search input{width:100%}.hero p{font-size:15px}.toolbar{margin-bottom:14px}
   .toolbar .tools{width:100%}.views{margin-left:auto}.links{gap:12px}.row h1{min-width:0}
@@ -244,7 +248,8 @@ td a{color:var(--green);display:block}
   .top nav,aside nav{display:none}
   .top nav.open{display:grid;grid-template-columns:1fr 1fr;gap:0;height:auto;padding:10px 0}
   .top nav a{padding:8px}
-  .mobile-nav{display:grid}.utilities .gh{display:none}
+  .mobile-nav{display:grid}.utilities .gh,.utilities .coffee{display:none}
+  .top nav .coffee{display:flex;grid-column:1/-1;justify-content:center;gap:8px;height:44px;margin-top:8px;color:#0d0c22;font-weight:700}
   .mobile-group{display:flex;margin-bottom:16px;gap:10px}
   .mobile-group select{flex:1;max-width:none;padding:0 4px;text-align:right;color:var(--green);min-width:0}
   .mobile-group .icon{pointer-events:none}

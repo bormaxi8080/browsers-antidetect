@@ -18,6 +18,8 @@ test("search, open, save, reload and follow the guide link", async ({page}) => {
   await page.keyboard.type("Kameleo")
   await page.getByRole("link", {name:"Kameleo", exact:true}).click()
   await page.getByRole("button", {name:"Save Kameleo"}).click()
+  await expect(page.getByRole("button", {name:"Unsave Kameleo"})).toBeFocused()
+  await expect(page.locator("#toast")).toHaveText("Saved on this device")
   await page.reload()
   await expect(page.getByRole("button", {name:"Unsave Kameleo"})).toBeVisible()
   await page.getByRole("link", {name:"Read the guide"}).click()
@@ -27,6 +29,9 @@ test("search, open, save, reload and follow the guide link", async ({page}) => {
   await page.getByRole("link", {name:"← Catalog"}).click()
   await page.getByRole("link", {name:"Saved resources"}).click()
   await expect(page.locator(".card")).toHaveCount(1)
+  await page.getByRole("button", {name:"Unsave Kameleo"}).click()
+  await expect(page.locator("main")).toBeFocused()
+  await expect(page.locator(".card")).toHaveCount(0)
   expect(errors).toEqual([])
 })
 
@@ -148,6 +153,39 @@ test("phone menu and category selector remain usable", async ({page}) => {
   await expect(page.getByRole("button",{name:"Menu"})).toBeFocused()
   await page.locator("#group").selectOption("antidetect")
   await expect(page.locator(".results > .toolbar h2")).toContainText("Antidetect")
+})
+
+test("support links use local images and only contact the service on request", async ({page, context, baseURL}) => {
+  const destination = "https://buymeacoffee.com/osintech"
+  const external = []
+  await context.route("**/*", route => {
+    const url = route.request().url()
+    if (url.startsWith(baseURL)) return route.continue()
+    external.push(url)
+    return route.fulfill({contentType:"text/html", body:"Support page"})
+  })
+  await page.goto("./")
+  await expect(page.locator(".card")).toHaveCount(12)
+  const support = region => page.locator(region).getByRole("link", {name:/Buy me a coffee/i})
+  const check = async link => {
+    await expect(link).toBeVisible()
+    await expect(link).toHaveAttribute("href", destination)
+    await expect(link).toHaveAttribute("target", "_blank")
+    await expect(link).toHaveAttribute("rel", "noopener noreferrer")
+    await link.locator("img").evaluate(img => img.decode())
+  }
+  await check(support("header"))
+  await check(support("footer"))
+  await page.setViewportSize({width:360,height:800})
+  await expect(support("header")).toHaveCount(0)
+  await page.getByRole("button", {name:"Menu"}).click()
+  await check(support("#nav"))
+  await check(support("footer"))
+  expect(external).toEqual([])
+  const [tab] = await Promise.all([context.waitForEvent("page"), support("#nav").click()])
+  await expect(tab).toHaveURL(destination)
+  expect(await tab.evaluate(() => [document.referrer, window.opener])).toEqual(["", null])
+  expect(external).toEqual([destination])
 })
 
 test("a missing image degrades to a local category symbol", async ({page}) => {

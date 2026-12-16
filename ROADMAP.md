@@ -32,3 +32,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.4.0) | Topic symbols | Distinguish release calendars, protocols, studies and historical references. |
 | [1.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.5.0) | Icon checks and site preview | Audit all catalog pages and open the live site from the README screenshot. |
 | [1.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.6.0) | Public data and browser agents | Review PeekVoya's data handling and distinguish the JavaScript and Python Browser Harness projects. |
+| [1.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.7.0) | Project support | Support OSINTech from GitHub or the catalog using locally hosted artwork. |

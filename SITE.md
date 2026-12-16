@@ -61,6 +61,10 @@ CI runs Chromium journeys under the repository prefix, checks phone layouts, and
 
 The packaged guide keeps its repository links and omits the theme's live GitHub statistics widget. Browsing the tested catalog-to-guide journey requires only the static host. Outbound links still open their external destinations when selected.
 
+## Project support
+
+GitHub Sponsor uses the account in [.github/FUNDING.yml](.github/FUNDING.yml). Keep the README, catalog header, phone menu and static footer linked to [OSINTech on Buy Me a Coffee](https://buymeacoffee.com/osintech). The catalog opens the profile in a new tab without sending the referring URL. Both [graphics](web/ASSETS.md) load from the site. Browser tests check the destination and intercept the navigation so the tests never contact the payment service.
+
 ## Compatibility from 1.0.0
 
 - The project prefix is `/browsers-antidetect/`. Preserve `guide/` and published article paths. When moving an article, leave a working redirect or compatibility page and test the previous link.

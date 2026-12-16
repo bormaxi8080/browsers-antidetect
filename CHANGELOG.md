@@ -4,6 +4,17 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.7.0) · 2026-12-16
+
+### Added
+
+- Link to OSINTech on Buy Me a Coffee from GitHub Sponsor, the [README](README.md#support-the-project), the catalog header and the footer. On phones, the header link appears in the menu.
+- Serve the button and cup icon locally so visiting the catalog sends no requests to the donation service.
+
+### Fixed
+
+- Restore keyboard focus and the confirmation message after saving a resource. Keep the site logo square on small screens.
+
 ## [1.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.6.0) · 2026-12-16
 
 ### Added

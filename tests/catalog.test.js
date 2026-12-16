@@ -65,6 +65,16 @@ test("filtered CSV preserves commas and protects formula-like cells", () => {
   assert.ok(text.includes("' @formula"))
 })
 
+test("GitHub Sponsor and the README use the same OSINTech account", () => {
+  const funding = readFileSync(".github/FUNDING.yml", "utf8")
+  assert.match(funding, /^buy_me_a_coffee:\s+osintech$/m)
+  const readme = readFileSync("README.md", "utf8")
+  const url = "https://buymeacoffee.com/osintech"
+  const button = readme.indexOf(`<a href="${url}"><img src="web/assets/buy-me-a-coffee.png"`)
+  assert.ok(button >= 0 && button < readme.indexOf("img/catalogue.png"))
+  assert.ok(readme.includes(`[buy me a coffee](${url})`))
+})
+
 test("the README preview is a real PNG linked to the catalog", () => {
   const readme = readFileSync("README.md","utf8")
   assert.ok(readme.includes("](img/catalogue.png)](https://bormaxi8080.github.io/browsers-antidetect/)"))
