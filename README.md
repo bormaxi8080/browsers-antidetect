@@ -90,3 +90,7 @@ For the complete public build and data downloads, follow the [site guide](SITE.m
 ## Support the project
 
 If this guide saved you time, you can [buy me a coffee](https://buymeacoffee.com/osintech). Your support helps me check sources, keep the catalog current and publish new research.
+
+## Licensing and attribution
+
+Original software is available under [MIT](LICENSE). Original editorial work is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [rights and attribution](RIGHTS.md) for scope, exceptions and a credit example.
