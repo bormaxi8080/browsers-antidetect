@@ -298,3 +298,20 @@ test("README preview shows the catalog after fonts and images load", async ({pag
   await page.setViewportSize({width:1440,height:Math.ceil(last.y + last.height + 9)})
   await page.screenshot({path:"screenshots/catalogue.png", animations:"disabled"})
 })
+
+test("a direct link retries a stale catalog once before reporting an unknown resource", async ({page}) => {
+  let requests = 0
+  await page.route("**/downloads/catalog.json*", async route => {
+    const response = await route.fetch()
+    const data = await response.json()
+    if (++requests === 1) data.records = data.records.filter(r => r.id !== "linked-helper")
+    await route.fulfill({response, json:data})
+  })
+  await page.goto("./#resource/linked-helper")
+  await expect(page.locator(".panel h1")).toHaveText("Linked Helper")
+  await expect(page.getByRole("link", {name:"Primary source"})).toHaveAttribute("href","https://www.linkedhelper.com/")
+  expect(requests).toBe(2)
+  await page.goto("./#resource/not-in-the-catalog")
+  await expect(page.getByText("Unknown resource")).toBeVisible()
+  expect(requests).toBe(3)
+})

@@ -34,3 +34,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.6.0) | Public data and browser agents | Review PeekVoya's data handling and distinguish the JavaScript and Python Browser Harness projects. |
 | [1.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.7.0) | Project support | Support OSINTech from GitHub or the catalog using locally hosted artwork. |
 | [1.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.0) | LinkedIn automation | Find Linked Helper by product name or desktop platform and review its export features. |
+| [1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1) | Shared links | Open newly added resources even when a tab has an older catalog. |

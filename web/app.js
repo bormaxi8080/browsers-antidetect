@@ -198,6 +198,23 @@ function downloads() {
     </section>`
 }
 
+// An open tab or a cached catalog can predate a newly shared resource.
+async function refreshResource(id) {
+  const main = $("#main")
+  main.innerHTML = '<p class="wrap status" role="status">Checking the latest catalog…</p>'
+  const pending = main.firstElementChild
+  try {
+    const fresh = await load("downloads/catalog.json?refresh=" + Date.now())
+    if (!pending.isConnected) return
+    index = new Map(fresh.records.map(r => [r.id, r]))
+    db = fresh
+    main.innerHTML = detail(index.get(id))
+    document.title = (index.get(id)?.name || "Unknown resource") + " · Browsers & Antidetect"
+  } catch {
+    if (pending.isConnected) main.innerHTML = empty("Could not refresh the catalog. Reload to try again.")
+  }
+}
+
 function render() {
   const [path, search] = location.hash.slice(1).split("?")
   route = path || "catalog"
@@ -210,7 +227,11 @@ function render() {
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
-  else if (route.startsWith("resource/")) $("#main").innerHTML = detail(index.get(route.slice("resource/".length)))
+  else if (route.startsWith("resource/")) {
+    const id = route.slice("resource/".length)
+    if (index.has(id)) $("#main").innerHTML = detail(index.get(id))
+    else refreshResource(id)
+  }
   else $("#main").innerHTML = empty("Page not found")
   document.title = ($("#main h1")?.textContent || "Catalog") + " · Browsers & Antidetect"
 }
@@ -380,7 +401,7 @@ function setup() {
 }
 
 async function load(url) {
-  const response = await fetch(url)
+  const response = await fetch(url, {cache:"no-cache"})
   if (!response.ok) throw Error("Cannot load " + url)
   return response.json()
 }

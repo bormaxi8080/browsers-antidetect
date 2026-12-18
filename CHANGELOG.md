@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1) · 2026-12-18
+
+### Fixed
+
+- Revalidate catalog data on load. If a shared link points to a resource missing from the current catalog, fetch a fresh copy once before showing “Unknown resource”.
+
 ## [1.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.0) · 2026-12-18
 
 ### Added
