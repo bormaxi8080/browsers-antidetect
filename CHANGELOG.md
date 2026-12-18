@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.0) · 2026-12-18
+
+### Added
+
+- Add [Linked Helper](docs/automation/frameworks.md#task-specific-automation-for-linkedin) to Automation & AI with desktop platform filters and links to the vendor's CRM and export documentation.
+
 - Check license notices, media and dependency files in CI. See the [rights review procedure](.github/RIGHTS_REVIEW.md).
 
 ## [1.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.7.0) · 2026-12-16

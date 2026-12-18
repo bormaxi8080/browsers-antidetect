@@ -83,3 +83,13 @@ test("the README preview is a real PNG linked to the catalog", () => {
   assert.ok(png.readUInt32BE(16) >= 1200)
   assert.ok(png.readUInt32BE(20) >= 720)
 })
+
+test("Linked Helper aliases resolve to the desktop LinkedIn automation app", () => {
+  for (const q of ["Linked Helper", "LinkedHelper 2"]) {
+    const [app] = select(records, {group:"automation", q, platform:"Linux"})
+    assert.equal(app.id, "linked-helper")
+    assert.equal(app.website, "https://www.linkedhelper.com/")
+    assert.equal(app.category, "LinkedIn automation")
+    assert.equal(select([app], {platform:"Android"}).length, 0)
+  }
+})

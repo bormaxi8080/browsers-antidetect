@@ -458,3 +458,22 @@
   inventory: ["B094"]
   details:
     summary: "Browser project exploring shared interaction between a person and an agent."
+
+- id: linked-helper
+  name: "Linked Helper"
+  aliases: ["LinkedHelper", "Linked Helper 2", "LinkedHelper 2"]
+  category: "LinkedIn automation"
+  website: https://www.linkedhelper.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: "2026-12-18"
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    summary: "Desktop app for LinkedIn outreach with scheduled follow-ups, a built-in contact manager and CSV export."
+    publisher: "Linked Helper"
+    model: "Proprietary"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null, "javascript": null}]
+    sources: ["https://www.linkedhelper.com/downloads", "https://www.linkedhelper.com/features/contact-management-crm", "https://www.linkedhelper.com/features/data-export"]

@@ -6,7 +6,7 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [BibTeX](docs/research/references.bib) · [Contribute](CONTRIBUTING.md)
 
-[Version 1.7.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 1.8.0](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
 
 <a href="https://buymeacoffee.com/osintech"><img src="web/assets/buy-me-a-coffee.png" width="170" alt="Buy me a coffee"></a>
 

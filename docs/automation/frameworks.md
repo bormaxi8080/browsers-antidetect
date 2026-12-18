@@ -28,3 +28,9 @@ The [bookmark fixture](../examples/bookmarks.html) supplies a known input. Downl
 For the exercise, a test passes when it reaches the displayed state and checks the actual links. Record the last successful checkpoint on failure. If a target was unavailable, mark it *not run*. Report the [actual product under test](webkit-and-safari.md) and save only the synthetic output needed to reproduce the failure.
 
 [Protocol map](protocols.md) · [Remote execution](remote-browsers.md) · [Full example](../research/dashboard-coverage.md)
+
+## Task-specific automation for LinkedIn
+
+[Linked Helper](https://www.linkedhelper.com/) is a desktop application for LinkedIn outreach. It combines invitations and follow-ups with [contact management](https://www.linkedhelper.com/features/contact-management-crm) and [CSV export](https://www.linkedhelper.com/features/data-export). The [Linked Helper 2 downloads](https://www.linkedhelper.com/downloads) cover Windows, macOS and Linux, including Ubuntu.
+
+When reviewing an authorized export, distinguish fields supplied by LinkedIn from notes and tags added in the CRM. Record the export date and field selection. Use synthetic contacts in shared examples.

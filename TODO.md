@@ -24,6 +24,8 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Product artwork
 
+- [ ] Confirm permission to redistribute the Linked Helper logo before replacing the network symbol.
+
 - [ ] Check archived releases for standalone artwork for Selenium Wire, the Browserbase example and JA3. Keep their topic symbols while the historical record is uncertain.
 - [ ] Check Browser Harness, Browser Harness JS, HyperAgent, Firecrawl Simple, Beautiful Soup and OpenWPM for project-specific marks. Avoid assigning a dependency’s logo or a README banner to the tool.
 
