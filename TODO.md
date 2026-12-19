@@ -2,6 +2,151 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## Browser Intelligence Database development plan
+
+The milestones below are proposed work, starting from [v1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1). Start with 1.9.0–1.12.0. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).
+
+[Coverage targets](#coverage-targets) · [Bookmark decisions](#first-review-after-0120) · [Product evidence](#product-evidence) · [Artwork](#product-artwork) · [Maintenance](#maintenance-follow-up)
+
+### 1.9.0 — Data Quality
+
+**High priority.** Make missing evidence visible in search, comparisons and exports.
+
+- [ ] Define which fields apply to each resource type. Distinguish `Unknown`, `Not applicable` and `Not reviewed` while preserving the meaning of existing null values. Document the mapping in `DATA_DICTIONARY.md`.
+- [ ] Generate completeness reports by category and field, with applicable records as the denominator. Show coverage on each card. Add CI checks for invalid values, missing evidence and coverage regressions.
+- [ ] Verify platform, edition, publisher, rendering engine and JavaScript runtime against dated primary sources. Prioritize Firefox Focus on Android, Opera GX and MoreLogin on Windows, and Arc on macOS. Test search with and without platform filters. Keep engine and runtime matches within the same edition.
+- [ ] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
+- [ ] Publish **Data Quality & Freshness** with the last catalog update, per-record review dates, stale entries, unavailable sources, completeness, correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
+- [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.
+
+Baseline from the [catalog](https://bormaxi8080.github.io/browsers-antidetect/downloads/catalog.json) at v1.8.1. These are counts of populated fields before applicability review.
+
+| Group | Records | Platform variants | Publisher |
+| --- | ---: | ---: | ---: |
+| Browsers | 53 | 20 | 20 |
+| Managed profiles | 15 | 10 | 10 |
+| Cloud browsers | 7 | 0 | 0 |
+| Automation & AI | 33 | 2 | 4 |
+| Web extraction | 21 | 0 | 0 |
+| Extensions | 6 | 0 | 0 |
+| Research tools | 39 | 1 | 1 |
+
+### 1.10.0 — Research Backlog
+
+**High priority.** Reconcile all 153 start.me bookmark occurrences. The [tracker](drafts/STATUS.md) starts with 111 published, 28 pending, one partial and 13 excluded.
+
+- [ ] Work through the [original ID batches](#first-review-after-0120). Cover 360 Extreme Browser, AOL Desktop Gold, CCleaner Browser, Comodo IceDragon, browsers.fyi, Browsers.wiki and Wannabrowser. Keep historical and current editions separate.
+- [ ] Review AIL Project, SpiderSuite, hrequests, Oxylabs, Scrapfly, Thordata, Web-Use, ZennoLab, HeroBaza, Melissa, Monstro and the remaining leads in the tracker. Resolve the [four extension identities](#web-intelligence) and the [B030 package question](#managed-profiles).
+- [ ] Record a decision per occurrence. Published needs a cited guide link, merged needs a canonical ID, historical needs a dated record, excluded needs a reason and pending needs an open question. Keep partial coverage visible until the outstanding component is resolved. Preserve original IDs and validate totals without double counting.
+- [ ] Recheck [Arc](docs/browsers/graveyard.md) after 22 December 2026 and investigate Bromite and Comodo IceDragon. Preserve announced dates and distinguish confirmed shutdowns from gaps in release history.
+
+### 1.11.0 — Product Profiles
+
+**High priority.** Use the evidence model from 1.9.0.
+
+- [ ] Add individual reviews for Camoucat, Firefox Multi-Account Containers, Ghost Browser, MoreLogin and SessionBox. Document architecture, profile isolation, storage, data handling, access rights, recovery and limitations. Identify the exact product type in each review.
+- [ ] Show applicable tabs only. Use Overview, Technical, Privacy, Releases, Research and Sources. Include the developer, ownership, platforms, license, release information, official links, documentation, repository, last review and evidence coverage.
+- [ ] Generate **Related Products** links by developer, parent company, engine, category, fork and successor. Explain each link and connect relevant research and documentation. Extend relationships as 1.13.0 adds verified entities.
+- [ ] Refine Automation & AI into Browser Testing Frameworks, Browser Control Protocols, Headless Browsers, AI Browser Agents, Computer Use, MCP Integrations, Desktop Automation, Workflow Automation, CRM & Productivity Automation, and Research & Benchmarking. Preserve stable IDs, existing filters and specialties such as Linked Helper's LinkedIn automation.
+
+### 1.12.0 — Permanent Links
+
+**High priority.** Generate static pages from the same records as the catalog.
+
+- [ ] Publish `/resource/<id>/` under the Pages project prefix. Give each product a unique title, description, canonical URL, Open Graph metadata and share preview for Telegram, LinkedIn and other clients. Generate a sitemap.
+- [ ] Render core details and sources without JavaScript. Preserve old `#resource/<id>` links, shared filters, comparison selections and back navigation. Test direct entry, reload, stale data and invalid IDs under the deployed prefix.
+- [ ] Add **What's New** from versioned data differences. Separate additions, edits, corrections, new publications and research, discontinuations and ownership changes. Link to the affected records and historical snapshots. Retain the project changelog.
+
+### 1.13.0 — Browser Intelligence
+
+**High priority.** Extend the [ecosystem](https://bormaxi8080.github.io/browsers-antidetect/#ecosystem) with dated relationships.
+
+- [ ] Build **Browser DNA** with parent projects, upstream repositories, rendering and JavaScript engines, first releases, forks, developers, owners, engine transitions, end of support and successors. Distinguish forks, engine use, editions and corporate relationships.
+- [ ] Add graph zoom, year filtering, historical views, accessible text equivalents and links to product pages.
+- [ ] Build **Browser Ownership Intelligence** with company pages, developer, legal entity, parent, jurisdiction, founding year, acquisitions, related products, privacy policy, terms and dated sources. Preserve conflicting evidence and historical ownership.
+
+### 1.14.0 — Release Tracker
+
+**High priority.** Extend the [release directory](docs/browsers/releases.md) and source maintenance workflow.
+
+- [ ] Cover Chrome, Chromium, Microsoft Edge, Firefox, Firefox ESR, Brave, Vivaldi, Opera, Tor Browser, Safari and WebKit. Track product, platform, channel, version, publication date, release URL and last source check.
+- [ ] Automate only stable official feeds. Use manual review otherwise. Keep scheduled dates, shipped versions, staged rollouts and installed builds distinct. Retain last known data with a visible stale flag when a feed fails.
+- [ ] Publish release history, a calendar, RSS, Atom, JSON and a comparison of source freshness.
+
+### 1.15.0 — Research Library
+
+**Medium priority.** Expand from eight papers toward 50–100 verified works.
+
+- [ ] Cover browser fingerprinting, privacy, web tracking, measurement, TLS fingerprinting, architecture, web extraction, archiving, research ethics and reproducibility.
+- [ ] Include DOI and other identifiers, authors, affiliations, year, venue, full text when available, datasets, code, methods, sampling frame, findings, limitations and disclosed conflicts. Link related versions under a shared citation key.
+- [ ] Offer RIS alongside BibTeX. Validate identifiers, links, duplicates and both citation exports.
+
+### 1.16.0 — Extensions Intelligence
+
+**Medium priority.** Build on the store identity checks in 1.10.0.
+
+- [ ] Classify extensions by Web Archiving, Metadata Inspection, Screenshot & Evidence Capture, Accessibility, Privacy Inspection, Developer Tools, Technology Identification and Document Analysis.
+- [ ] Record Chrome Web Store and Firefox Add-ons identifiers, publisher, requested permissions, consent, manifest version, source availability, update history, third-party transfers, retention and dated store availability. Keep similarly named products separate until verified.
+
+### 1.17.0 — Compare & Collections
+
+**Medium priority.** Reuse stable links and field applicability rules.
+
+- [ ] Keep the four-product limit. Add differences-only mode, hide empty rows, compare editions, cite individual cells and save multiple comparison sets. Provide Markdown, CSV and a print layout for PDF alongside existing exports.
+- [ ] Give each editorial collection a permanent URL, description, selection criteria, update date and links to canonical cards.
+- [ ] Launch Open Source Browsers, Privacy-Oriented Browsers, Browsers for Developers, Independent Browser Engines, Web Archiving Toolkit, Browser Research Toolkit, AI Browser Agents, Historical Browsers, Browser Diagnostics and Academic Research Resources.
+- [ ] Add private collections, notes, saved filters and JSON import/export for favorites, collections and settings across devices. Validate imports, handle duplicate or retired IDs and keep private state out of shared URLs.
+- [ ] Offer optional offline access without accounts or server-side storage. Show the cached version and test upgrades, cache clearing and recovery from stale records.
+
+### 1.18.0 — Public Data API
+
+**Medium priority.** Publish static JSON from the same reviewed sources as the site.
+
+- [ ] Generate `/api/v1/` under the project prefix with `index.json`, `catalog.json`, `statistics.json`, `categories.json` and indexed directories for browsers, products, companies, engines, publications, releases and changes. Use canonical IDs for individual files such as `products/linked-helper.json`.
+- [ ] Publish JSON Schema in `schemas/`, version the data contract, document compatibility and migrations, and test stable IDs, cross-references and consistency with the existing downloads.
+- [ ] Provide developer documentation, request examples, checksums, historical snapshots and [reuse terms](RIGHTS.md). Keep draft records, private state and assets without redistribution permission out of exports.
+
+### 1.19.0 — Privacy & Supply Chain
+
+**Medium priority.** Link findings to specific editions and verified publishers.
+
+- [ ] Track telemetry, crash reporting, account requirements, synchronization, search providers, retention, third-party processors, account deletion, portability and independent audits. Publish dated privacy policy changes and separate vendor statements from observations.
+- [ ] Expand official security advisories, security update history, code signing, distribution channels, upstream dependencies, reproducible builds, response policies, public incidents and end-of-life notices. Cite affected revisions, evidence and official update guidance.
+
+### 1.20.0 — Community
+
+**Medium priority.** Make research and contributions reproducible.
+
+- [ ] Add `docs/architecture.md`, `CITATION.cff`, `CONTRIBUTORS.md`, `SECURITY.md` and `EDITORIAL_POLICY.md`. Link the data dictionary and schemas from the contributor guide. Document selection criteria, corrections, conflicts of interest and private security reporting.
+- [ ] Add GitHub Issue Forms for new products, product updates, broken links, discontinued browsers, research papers, incorrect information and product artwork. Request primary sources and rights information where appropriate.
+- [ ] Enable GitHub Discussions for research and publish GitHub Releases with tested datasets, release notes, license notices and checksums.
+
+### 2.0.0 — Browser Intelligence Database
+
+**Strategic milestone.** Integrate the research database and updated interface. Reserve a major release for a documented breaking change to public paths, stable identifiers or data semantics. Continue compatible work in 1.x otherwise.
+
+- [ ] Publish a migration guide, field and ID mappings, compatibility tests and historical snapshots before any breaking change.
+
+### Coverage targets
+
+These are editorial goals, not release gates. Keep a question open when evidence is insufficient. Count unique records separately from bookmark occurrences.
+
+| Measure | v1.8.1 | Goal |
+| --- | ---: | ---: |
+| Catalog resources | 182 | 400+ |
+| Browsers | 53 | 100+ |
+| Managed profile tools | 15 | 25+ |
+| Cloud browsers | 7 | 15+ |
+| Automation & AI | 33 | 60+ |
+| Web extraction | 21 | 50+ |
+| Extensions | 6 | 40+ |
+| Publications | 8 | 50+ |
+| Detailed managed profile reviews | 10 | 25+ |
+| Browser platform coverage | 20 of 53 | 95% of applicable records |
+| Pending start.me bookmarks | 28 | 0 |
+
+Track progress with each release. Keep [manual accessibility checks](#manual-accessibility-review), [source maintenance](#maintenance-follow-up) and [artwork review](#product-artwork) active across milestones. Update tests, English documentation, the changelog and the roadmap as work ships. Verify the public site and downloads after deployment.
+
 ## First review after 0.12.0
 
 The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pending occurrences and one partial review. The [live tracker](drafts/STATUS.md) is authoritative for later decisions.
