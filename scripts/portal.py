@@ -143,6 +143,10 @@ def assemble(out):
         catalog.require(marker in html, f"Missing guide header in {path}")
         back = "../" * len(page.parent.relative_to(out).parts)
         link = f'<a class="md-header__button" style="font-size:.72rem" href="{back}">← Catalog</a>'
+        badge = (f'<a class="os-coffee" href="https://buymeacoffee.com/osintech" target="_blank" '
+                 f'rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;min-height:44px">'
+                 f'<img src="{back}assets/buy-me-a-coffee.svg" width="150" height="36" alt="Buy Me a Coffee"></a>')
+        html = html.replace("</header>", badge + "</header>", 1)
         page.write_text(html.replace(marker, link + marker, 1), encoding="utf-8")
 
     downloads = out / "downloads"

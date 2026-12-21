@@ -1,14 +1,14 @@
 # Browsers & Antidetect
 
+[![Buy Me a Coffee](web/assets/buy-me-a-coffee.svg)](https://buymeacoffee.com/osintech)
+
 A field guide to browser fingerprinting, antidetect claims, automation and reliable web extraction. For privacy researchers, QA engineers and investigators who need to explain what they observed and what they might have missed.
 
 **[Open the live catalog](https://bormaxi8080.github.io/browsers-antidetect/)** · [Compare resources](https://bormaxi8080.github.io/browsers-antidetect/#compare) · [Explore the ecosystem](https://bormaxi8080.github.io/browsers-antidetect/#ecosystem) · [Search the library](https://bormaxi8080.github.io/browsers-antidetect/#library) · [Download data](https://bormaxi8080.github.io/browsers-antidetect/#downloads) · [Read the guide](https://bormaxi8080.github.io/browsers-antidetect/guide/)
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [BibTeX](docs/research/references.bib) · [Contribute](CONTRIBUTING.md)
 
-[Version 1.8.1](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
-
-<a href="https://buymeacoffee.com/osintech"><img src="web/assets/buy-me-a-coffee.png" width="170" alt="Buy me a coffee"></a>
+[Version 1.8.2](VERSION) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
 
 [![Search, categories and product cards in the Browsers & Antidetect catalog](img/catalogue.png)](https://bormaxi8080.github.io/browsers-antidetect/)
 

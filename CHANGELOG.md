@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.8.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.2) · 2026-12-21
+
+- Keep the OSINTech Yellow support badge visible on mobile and desktop across the catalog, guide and README. Check the artwork before deployment.
+
 ## [1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1) · 2026-12-18
 
 ### Fixed

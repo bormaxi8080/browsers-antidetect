@@ -33,6 +33,7 @@ jobs:
         run: python -m zensical build --strict --clean
       - name: Package the guide and public datasets
         run: python -m scripts.portal
+      - run: python3 -I .github/check_coffee.py --site dist/index.html --site dist/guide/index.html
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"

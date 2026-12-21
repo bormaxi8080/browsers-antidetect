@@ -70,7 +70,7 @@ test("GitHub Sponsor and the README use the same OSINTech account", () => {
   assert.match(funding, /^buy_me_a_coffee:\s+osintech$/m)
   const readme = readFileSync("README.md", "utf8")
   const url = "https://buymeacoffee.com/osintech"
-  const button = readme.indexOf(`<a href="${url}"><img src="web/assets/buy-me-a-coffee.png"`)
+  const button = readme.indexOf(`[![Buy Me a Coffee](web/assets/buy-me-a-coffee.svg)](${url})`)
   assert.ok(button >= 0 && button < readme.indexOf("img/catalogue.png"))
   assert.ok(readme.includes(`[buy me a coffee](${url})`))
 })
