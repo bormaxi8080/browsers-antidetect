@@ -315,3 +315,17 @@ test("a direct link retries a stale catalog once before reporting an unknown res
   await expect(page.getByText("Unknown resource")).toBeVisible()
   expect(requests).toBe(3)
 })
+
+test("project links stay clear of the floating guide controls", async ({page}) => {
+  await page.goto("./guide/")
+  const menu = page.locator(".os-network")
+  await expect(menu.locator("a")).toHaveCount(7)
+  for (const width of [320, 390, 768, 1280]) {
+    await page.setViewportSize({width, height:850})
+    await menu.scrollIntoViewIfNeeded()
+    await expect.poll(() => menu.locator("a").evaluateAll(links => links.every(link => {
+      const rect = link.getBoundingClientRect()
+      return link.contains(document.elementFromPoint(rect.x + rect.width/2, rect.y + rect.height/2))
+    }))).toBe(true)
+  }
+})

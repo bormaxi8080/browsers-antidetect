@@ -277,3 +277,7 @@ a.os-coffee:focus-visible { outline:3px solid currentColor; outline-offset:3px }
   .os-network[role] a {min-height:36px;padding:0 4px}
 }
 @media print { .os-network[role] {display:none} }
+/* Leave room for the floating table of contents in the guide. */
+@media(max-width:1000px) {
+  .md-main + .os-network[role] {padding-inline-end:76px}
+}
