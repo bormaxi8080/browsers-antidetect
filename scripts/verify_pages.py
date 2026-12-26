@@ -4,7 +4,7 @@ from pathlib import Path
 import time
 from urllib.request import urlopen
 
-BASE = "https://bormaxi8080.github.io/browsers-antidetect/"
+BASE = "https://browsers.osintech.dev/"
 ROOT = Path(__file__).resolve().parents[1]
 
 

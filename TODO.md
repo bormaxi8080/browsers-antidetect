@@ -19,7 +19,7 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 - [ ] Publish **Data Quality & Freshness** with the last catalog update, per-record review dates, stale entries, unavailable sources, completeness, correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
 - [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.
 
-Baseline from the [catalog](https://bormaxi8080.github.io/browsers-antidetect/downloads/catalog.json) at v1.8.1. These are counts of populated fields before applicability review.
+Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json) at v1.8.1. These are counts of populated fields before applicability review.
 
 | Group | Records | Platform variants | Publisher |
 | --- | ---: | ---: | ---: |
@@ -59,7 +59,7 @@ Baseline from the [catalog](https://bormaxi8080.github.io/browsers-antidetect/do
 
 ### 1.13.0 — Browser Intelligence
 
-**High priority.** Extend the [ecosystem](https://bormaxi8080.github.io/browsers-antidetect/#ecosystem) with dated relationships.
+**High priority.** Extend the [ecosystem](https://browsers.osintech.dev/#ecosystem) with dated relationships.
 
 - [ ] Build **Browser DNA** with parent projects, upstream repositories, rendering and JavaScript engines, first releases, forks, developers, owners, engine transitions, end of support and successors. Distinguish forks, engine use, editions and corporate relationships.
 - [ ] Add graph zoom, year filtering, historical views, accessible text equivalents and links to product pages.

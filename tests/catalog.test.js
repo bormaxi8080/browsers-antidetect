@@ -77,7 +77,7 @@ test("GitHub Sponsor and the README use the same OSINTech account", () => {
 
 test("the README preview is a real PNG linked to the catalog", () => {
   const readme = readFileSync("README.md","utf8")
-  assert.ok(readme.includes("](img/catalogue.png)](https://bormaxi8080.github.io/browsers-antidetect/)"))
+  assert.ok(readme.includes("](img/catalogue.png)](https://browsers.osintech.dev/)"))
   const png = readFileSync("img/catalogue.png")
   assert.equal(png.subarray(0,8).toString("hex"), "89504e470d0a1a0a")
   assert.ok(png.readUInt32BE(16) >= 1200)

@@ -133,7 +133,7 @@ def report(data):
               "| Record | Catalog type | Symbol |", "| --- | --- | --- |"]
     for row in data["records"]:
         if row["id"] in stats["topics"]:
-            link = f"https://bormaxi8080.github.io/browsers-antidetect/#resource/{row['id']}"
+            link = f"https://browsers.osintech.dev/#resource/{row['id']}"
             lines.append(f"| [{row['name']}]({link}) | {row['category']} | `{row['icon']['symbol']}` |")
     return "\n".join(lines) + "\n"
 

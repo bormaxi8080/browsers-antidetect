@@ -1,6 +1,6 @@
 # Public catalog
 
-[Open the catalog](https://bormaxi8080.github.io/browsers-antidetect/) · [Read the guide](https://bormaxi8080.github.io/browsers-antidetect/guide/) · [Download versioned data](https://bormaxi8080.github.io/browsers-antidetect/#downloads) · [View the deployment workflow](.github/workflows/guide.yml)
+[Open the catalog](https://browsers.osintech.dev/) · [Read the guide](https://browsers.osintech.dev/guide/) · [Download versioned data](https://browsers.osintech.dev/#downloads) · [View the deployment workflow](.github/workflows/guide.yml)
 
 ## Local build
 
