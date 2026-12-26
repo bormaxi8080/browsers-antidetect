@@ -89,7 +89,7 @@ test("diagram links, dated evidence and statistics drill down to sources", async
   await page.getByText("Ownership map",{exact:true}).click()
   await page.locator(".vertex").filter({hasText:"Atlassian"}).click()
   await expect(page.locator(".graph li")).toHaveCount(1)
-  await page.getByText("Timeline",{exact:true}).click()
+  await page.locator('nav[aria-label="Ecosystem"]').getByText("Timeline",{exact:true}).click()
   await page.getByText("2000s",{exact:true}).click()
   await expect(page.locator(".timeline")).toContainText("Firefox 1.0")
   await page.getByText("Statistics",{exact:true}).click()

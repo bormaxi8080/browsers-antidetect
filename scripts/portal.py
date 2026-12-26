@@ -132,6 +132,11 @@ def assemble(out):
     data = dataset()
     pages = catalog.navigation()
     shutil.copytree(SITE, out / "guide", ignore=shutil.ignore_patterns("*.pyc", "__pycache__", ".*"))
+    # Reuse the catalog switcher on every generated guide page.
+    home = (WEB / "index.html").read_text(encoding="utf-8")
+    switcher = re.search(r'<div class="os-network".*?</div>', home, re.S).group()
+    styles = (WEB / "styles.css").read_text(encoding="utf-8")
+    (out / "network.css").write_text(styles[styles.index("/* OSINTech project navigation"):], encoding="utf-8")
     anchors = {}
     for path in pages:
         page = out / route(path) / "index.html"
@@ -142,6 +147,8 @@ def assemble(out):
         marker = '<div class="md-header__title"'
         catalog.require(marker in html, f"Missing guide header in {path}")
         back = "../" * len(page.parent.relative_to(out).parts)
+        html = html.replace("</head>", f'<link rel="stylesheet" href="{back}network.css"></head>', 1)
+        html = html.replace("</main>", "</main>" + switcher, 1)
         link = f'<a class="md-header__button" style="font-size:.72rem" href="{back}">← Catalog</a>'
         badge = (f'<a class="os-coffee" href="https://buymeacoffee.com/osintech" target="_blank" '
                  f'rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;min-height:44px">'
