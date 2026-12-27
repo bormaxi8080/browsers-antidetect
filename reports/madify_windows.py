@@ -312,8 +312,8 @@ def observe(root):
         threading.Thread(target=sink.serve_forever, daemon=True).start()
         endpoint = "127.0.0.1:" + str(sink.server_port)
         # WinHTTP uses the disposable user's proxy preferences. Do not alter the machine proxy.
-        key = r"Software\Microsoft\Windows\CurrentVersion\Internet Settings"
-        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, key, 0, winreg.KEY_ALL_ACCESS) as settings:
+        proxy_key = r"Software\Microsoft\Windows\CurrentVersion\Internet Settings"
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, proxy_key, 0, winreg.KEY_ALL_ACCESS) as settings:
             saved = {}
             try:
                 for name, value, typ in [("ProxyServer", endpoint, winreg.REG_SZ),
