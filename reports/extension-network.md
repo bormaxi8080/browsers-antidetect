@@ -138,3 +138,13 @@ We ran the [offline regression tests](check-tampermonkey.cjs) with Node 22.22.3 
 | Consent without default sampling | No ping and no new visitor record from this path over 48 hours. |
 
 The XPI declares a nonpersistent background page. [Mozilla documents that ordinary timers stop when an event page idles](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Background_scripts#change_timers_into_alarms). This replay keeps one context alive. It does not measure elapsed days in Firefox, suspension, wakeups, real traffic or delivery. The result applies only to the tested Firefox code path.
+
+## Chrome consent withdrawal
+
+We verified the [reviewed 5.5.1 CRX](tampermonkey-sampling.json) and its publisher and store signatures. In Chrome for Testing 160.0.8195.19 on macOS arm64 we loaded the unpacked files with the publisher public key added to the manifest. [Chrome's manifest key](https://developer.chrome.com/docs/extensions/reference/manifest/key) preserved the ID dhdgffkkebhmkfjojejmpbldmpobfkfo. We checked the actual worker origin. This is a lab installation, not a direct Web Store installation.
+
+We used disposable profiles without userscripts and a local proxy that rejected CONNECT before TLS. With ordinary timing the initial sample was off, and selecting the sample and reloading did not immediately produce a visitor record. After clearing Anonymous statistics we saw it stay off on reload and browser restart.
+
+For a test with an existing ID we set only the default sampling decision wsr_3_1 to true and advanced the options page clock. The extension generated mtm_visitor. We cleared Anonymous statistics, reloaded the page, restarted Chrome in the same profile and then granted consent again. The checkbox stayed off until the new grant. The first field of the visitor record matched at every checkpoint. The comparison was made in memory without retaining values.
+
+This concerns the options page's local storage. The MV3 service worker reported no localStorage API. The result cannot establish worker ID reuse, retention on a server, a deletion deadline or the proportion of users affected.

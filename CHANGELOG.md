@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Compare Tampermonkey opt-out and visitor ID persistence in Chrome for Testing with the earlier Firefox observations.
+
 - Test the Firefox Matomo timer with a virtual clock and document the limits of extrapolating to idle browsers.
 
 - Document local visitor ID persistence after withdrawing Tampermonkey consent in one sampled Firefox profile.
