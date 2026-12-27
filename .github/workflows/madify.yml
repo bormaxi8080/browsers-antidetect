@@ -18,7 +18,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scenario: [normal, private, ember, observe]
+        # Pushes run focused checks. Use manual dispatch for both ten-minute sessions.
+        scenario: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["normal","private","ember","observe","overlap","mutations"]' || '["overlap","mutations"]') }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:

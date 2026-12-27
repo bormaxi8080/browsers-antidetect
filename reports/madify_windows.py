@@ -78,13 +78,13 @@ class Sink(http.server.BaseHTTPRequestHandler):
         self.send_error(403)
 
     def do_GET(self):
-        if self.path in {"/MadiLab763", "/check"}:
+        if self.path in {"/MadiLab763", "/check", "/watch", "/dynamic"}:
             self.send_response(200)
             self.send_header("Content-Type", "text/html")
             self.send_header("Cache-Control", "no-store")
             self.end_headers()
             self.wfile.write(FIXTURE)
-        elif self.path in {"/selected", "/pulse"} or self.path.startswith("/state/"):
+        elif self.path in {"/selected", "/pulse", "/added", "/watch-pulse"} or self.path.startswith("/state/"):
             self.server.counts[self.path] += 1
             self.send_response(204)
             self.end_headers()
@@ -110,9 +110,6 @@ FIXTURE = b"""<!doctype html><meta charset=utf-8><title>Local example</title>
 <p id=message>Bonjour, ceci est un texte de demonstration.</p>
 <script>
 const first = location.pathname.endsWith("MadiLab763");
-const found = [document.cookie.includes("lab=Cookie763"),
-               localStorage.getItem("lab")==="Local763",
-               sessionStorage.getItem("lab")==="Session763"];
 if(first){
  document.cookie="lab=Cookie763; Max-Age=3600; Path=/; SameSite=Strict";
  localStorage.setItem("lab","Local763");sessionStorage.setItem("lab","Session763");
@@ -121,7 +118,16 @@ const flags=()=>[document.cookie.includes("lab=Cookie763"),
                  localStorage.getItem("lab")==="Local763",
                  sessionStorage.getItem("lab")==="Session763"].map(Number).join("");
 fetch("/state/"+(first?"seed":"check")+"/"+flags());
-setInterval(()=>fetch("/pulse"),5000);
+const watching = location.pathname==="/watch";
+setInterval(()=>fetch(watching?"/watch-pulse":"/pulse"),5000);
+if (watching) setTimeout(()=>fetch("/state/later/"+flags()),40000);
+if (location.pathname==="/dynamic") {
+ for(const delay of [28000,56000]) setTimeout(()=>{
+  const p=document.createElement("p");
+  p.textContent="Autre paragraphe de demonstration "+delay;
+  document.body.appendChild(p);fetch("/added");
+ },delay);
+}
 setTimeout(()=>{const s=getSelection();s.selectAllChildren(document.getElementById("message"));
  document.dispatchEvent(new MouseEvent("mouseup",{bubbles:true}));fetch("/selected")},4000);
 </script>"""
@@ -167,7 +173,7 @@ def inspect_profile(folder):
 def duration_trial(root, exe, sink, endpoint, mode):
     import ctypes as c
     base = "http://" + endpoint
-    ember = mode == "ember"
+    ember = mode in ("ember", "overlap")
     with tempfile.TemporaryDirectory(dir=root, ignore_cleanup_errors=True) as tmp:
         folder = Path(tmp)
         (folder / "bookmark.json").write_text("[]")
@@ -182,6 +188,8 @@ def duration_trial(root, exe, sink, endpoint, mode):
         for stage in ("seed", "check"):
             sink.counts.clear()
             url = base + ("/MadiLab763" if stage == "seed" else "/check")
+            if mode == "mutations" and stage == "seed":
+                url = base + "/dynamic"
             args = [str(exe)] + (["--private"] if mode == "private" else [])
             process = subprocess.Popen(args if ember else args + [url], env=env, cwd=tmp)
             sink.browser = process.pid
@@ -203,6 +211,36 @@ def duration_trial(root, exe, sink, endpoint, mode):
                 if stage == "check":
                     time.sleep(12)
                     snapshot("reopened")
+                elif mode == "overlap":
+                    time.sleep(32)
+                    snapshot("seed-only")
+                    key(hwnd, 120)
+                    navigate(hwnd, base + "/watch")
+                    time.sleep(12)
+                    snapshot("both")
+                    time.sleep(24)
+                    snapshot("first-timer-elapsed")
+                    time.sleep(13)
+                    snapshot("second-only")
+                    time.sleep(28)
+                    snapshot("both-timers-elapsed")
+                    key(hwnd, 120)
+                    navigate(hwnd, base + "/check")
+                    time.sleep(9)
+                    snapshot("third-ember")
+                elif mode == "mutations":
+                    time.sleep(14)
+                    snapshot("selection-only")
+                    key(hwnd, 119)
+                    time.sleep(10)
+                    snapshot("translate")
+                    time.sleep(17)
+                    snapshot("first-addition")
+                    key(hwnd, 119)
+                    time.sleep(10)
+                    snapshot("toggle")
+                    time.sleep(18)
+                    snapshot("second-addition")
                 elif ember:
                     time.sleep(16)
                     snapshot("loaded")
@@ -252,7 +290,7 @@ def observe(root):
                     except FileNotFoundError:
                         saved[name] = None
                     winreg.SetValueEx(settings, name, 0, typ, value)
-                if sys.argv[1] in ("normal", "private", "ember"):
+                if sys.argv[1] in ("normal", "private", "ember", "overlap", "mutations"):
                     return duration_trial(root, exe, sink, endpoint, sys.argv[1])
                 for mode in ("baseline", "fresh", "updates-off", "private", "page", "private-page",
                              "empty", "bookmark", "private-bookmark"):
@@ -302,4 +340,10 @@ def observe(root):
 if __name__ == "__main__":
     if sys.platform != "win32" or os.getenv("RUNNER_ENVIRONMENT") != "github-hosted":
         sys.exit("Requires a disposable GitHub-hosted Windows runner")
-    {"download": download, "observe": observe, "normal": observe, "private": observe, "ember": observe}[sys.argv[1]](Path(os.environ["RUNNER_TEMP"]))
+    # No credentials or user profiles are needed for these tests.
+    if sys.argv[1] == "download":
+        download(Path(os.environ["RUNNER_TEMP"]))
+    elif sys.argv[1] in {"observe", "normal", "private", "ember", "overlap", "mutations"}:
+        observe(Path(os.environ["RUNNER_TEMP"]))
+    else:
+        sys.exit("Unknown test scenario")
