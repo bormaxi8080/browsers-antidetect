@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Compare profile recovery rules for GoLogin, Multilogin, AdsPower and Octo without assuming backup erasure.
+
 - Clarify Vivaldi’s retained identifier, DuckDuckGo’s ad conversion exception and the limits of Brave desktop Tor windows.
 
 - Document the Linux Iron homepage template and distinguish it from actual startup requests. Complete the three outstanding catalog reviews.

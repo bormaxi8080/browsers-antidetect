@@ -130,3 +130,13 @@ class AdvisoryTests(unittest.TestCase):
         self.assertEqual(settings["first_run_tabs"], [])
         row = load_catalog()[1]["srware-iron"]["details"]
         self.assertIn("Automatic loading was not established", row["advisory"])
+
+    def test_profile_recovery_limits(self):
+        _, records = load_catalog()
+        for key, limit in {
+            "gologin": "at least five days",
+            "multilogin": "until restored or permanently removed",
+            "adspower": "30 days",
+            "octo-browser": "72 hours",
+        }.items():
+            self.assertIn(limit, records[key]["details"]["advisory"], key)

@@ -96,7 +96,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
-| [AdsPower](https://help.adspower.com/docs/global_settings) | Historical finding | [Supply chain incident (January 2025). Compromised wallet extensions reached some users.](privacy-advisories.md#adspower) |
+| [AdsPower](https://help.adspower.com/docs/global_settings) | Historical finding | [Supply chain incident in January 2025 affected wallet extensions. Separately, deleted profiles can remain in Trash for 30 days.](privacy-advisories.md#adspower) |
 | [AliasMode](https://aliasmode.com/privacy/) | Data transfer | [Cloud mode synchronizes encrypted profiles and keeps deleted profiles in trash for 30 days.](privacy-advisories.md#aliasmode) |
 | [Camoucat](https://camoubrowser.com/) | Data transfer | [Camoucat Pro named profiles restore cookies and storage at launch and sync them back on close.](privacy-advisories.md#camoucat) |
 | [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Access or retention | [Profile cookies, local storage, cache and history persist across restarts.](privacy-advisories.md#cloakbrowser-manager) |
@@ -104,12 +104,12 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Donut Browser](https://donutbrowser.com/) | Access or retention | [Donut stores profile cookies, logins and history on disk.](privacy-advisories.md#donut-browser) |
 | [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) | Data transfer | [Container names and site assignments can sync to other signed-in devices.](privacy-advisories.md#firefox-multi-account-containers) |
 | [Ghost Browser](https://ghostbrowser.com/) | Scope limitation | [The same permanent Identity can carry its cookies across different Workspaces.](privacy-advisories.md#ghost-browser) |
-| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Data transfer | [Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud.](privacy-advisories.md#gologin) |
+| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Data transfer | [Sync can upload cookies and local storage. GoLogin retains deleted profiles for at least five days.](privacy-advisories.md#gologin) |
 | [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) | Data transfer | [Profile data and settings can synchronize through encrypted cloud storage.](privacy-advisories.md#incogniton) |
 | [Kameleo](https://developer.kameleo.io/concepts/teamwork/) | Data transfer | [Cloud profiles reside on Kameleo servers. Local workspaces and exported profiles leave separate copies.](privacy-advisories.md#kameleo) |
 | [MoreLogin](https://www.morelogin.com/) | Access or retention | [Cookie synchronization can save generated cookies when a profile closes.](privacy-advisories.md#morelogin) |
-| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) | Data transfer | [Cloud profiles can make cookies and session data available across authorized devices.](privacy-advisories.md#multilogin) |
-| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) | Data transfer | [Mobile cloud profiles synchronize across devices when stopped.](privacy-advisories.md#octo-browser) |
+| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) | Data transfer | [Cloud profiles can share session data across devices. Profiles in Trash remain until restored or permanently removed.](privacy-advisories.md#multilogin) |
+| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) | Data transfer | [Stopping a mobile cloud profile can sync its data. Octo documents a separate Trash limit of 72 hours.](privacy-advisories.md#octo-browser) |
 | [SessionBox](https://sessionbox.io/) | Telemetry or logs | [SessionBox reports using Google Analytics for usage data and generating crash logs.](privacy-advisories.md#sessionbox) |
 
 ## Remote and cloud browsers

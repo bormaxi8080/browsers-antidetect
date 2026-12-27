@@ -23,7 +23,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Automation and hosted profile follow-up
 
-- [ ] Verify regional storage, key custody, deleted-profile backups and team revocation for GoLogin, Multilogin, Incogniton, Kameleo, AdsPower, Octo, Dolphin, SessionBox, Ghost Browser and MoreLogin. Do not equate encryption with provider blindness.
+- [ ] For [GoLogin](https://support.gologin.com/en/articles/14405342-restore-deleted-profiles), [Multilogin](https://multilogin.com/help/how-to-use-trash-bin/), [AdsPower](https://help.adspower.com/docs/trash) and [Octo](https://docs.octobrowser.net/en/profiles/trash-bin/), distinguish the documented recovery windows from backup destruction. Verify regional storage, key custody, deleted-profile backups and team revocation for GoLogin, Multilogin, Incogniton, Kameleo, AdsPower, Octo, Dolphin, SessionBox, Ghost Browser and MoreLogin. Do not equate encryption with provider blindness.
 - [ ] Check publisher identity, bundled binaries and optional sync in AliasMode, Donut, Camoucat and CloakBrowser Manager separately from underlying engines. Keep allegations about other distributions out of these records.
 - [ ] Confirm retention, replay masking and deletion by plan for Browserling, Browser.lol, Browserless, Hyperbrowser and TestMu. Compare hosted and self-hosted behavior separately.
 - [ ] Document Atlas retirement in the lifecycle schema. Recheck Comet mitigations and compare agent data boundaries by model, extension and build. Identify analytics versus actual task payloads for remaining agent projects.

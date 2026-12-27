@@ -31,7 +31,9 @@ For confidential sources, choose an independently reviewed environment until the
 
 ## AdsPower
 
-[MetaMask’s January 2025 security report](https://metamask.com/en-GB/news/metamask-security-report-january-2025) describes malicious substitutions of wallet extensions in the AdsPower distribution channel. This was a third-party supply chain compromise. It provides no basis for labeling the profile manager itself spyware.
+**Supply chain incident in January 2025 affected wallet extensions. Separately, deleted profiles can remain in Trash for 30 days.** [MetaMask’s January 2025 security report](https://metamask.com/en-GB/news/metamask-security-report-january-2025) describes malicious substitutions of wallet extensions in the AdsPower distribution channel. This was a third-party supply chain compromise. It provides no basis for labeling the profile manager itself spyware.
+
+The [Trash guide](https://help.adspower.com/docs/trash) says that restoring a profile preserves login and proxy settings. Access requires a paid plan and permission. Emptying Trash removes the recovery option. The guide gives no backup erasure deadline.
 
 ## Apple Safari
 
@@ -163,11 +165,11 @@ For confidential sources, choose an independently reviewed environment until the
 
 ## GoLogin
 
-**Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud.** Review devices, account access and sharing before opening sensitive sites. A synced profile can include active account state. [Source and scope](https://support.gologin.com/en/articles/14404855-profile-synchronization).
+**Sync can upload cookies and local storage. GoLogin retains deleted profiles for at least five days.** Review devices, account access and sharing before opening sensitive sites. A synced profile can include active account state. [Source and scope](https://support.gologin.com/en/articles/14404855-profile-synchronization). The [recovery guide](https://support.gologin.com/en/articles/14405342-restore-deleted-profiles) offers restoration on paid plans. Its 120 hours are a minimum retention period. No upper bound for backups follows from this guarantee.
 
 ## Multilogin
 
-**Cloud profiles can make cookies and session data available across authorized devices.** The vendor distinguishes local and cloud storage. Check the selected profile mode and who can open shared profiles. [Source and scope](https://multilogin.com/academy/multilogin-cloud-and-local-storage/).
+**Cloud profiles can share session data across devices. Profiles in Trash remain until restored or permanently removed.** The vendor distinguishes local and cloud storage. Check the selected profile mode and who can open shared profiles. [Source and scope](https://multilogin.com/academy/multilogin-cloud-and-local-storage/). The [trash documentation](https://multilogin.com/help/how-to-use-trash-bin/) also covers templates and extensions. Review Trash separately from account access. It gives no deadline for erasure of backup copies.
 
 ## Kameleo
 
@@ -183,7 +185,7 @@ For confidential sources, choose an independently reviewed environment until the
 
 ## Octo Browser
 
-**Mobile cloud profiles synchronize across devices when stopped.** The mobile settings guide distinguishes storage modes. Closing a session can trigger synchronization. Check storage selection before use. [Source and scope](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/).
+**Stopping a mobile cloud profile can sync its data. Octo documents a separate Trash limit of 72 hours.** The mobile settings guide distinguishes storage modes. Closing a session can trigger synchronization. Check storage selection before use. [Source and scope](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/). The [profile Trash guide](https://docs.octobrowser.net/en/profiles/trash-bin/) describes a maximum recovery window. Do not assume that mobile storage, exports or service backups follow the same schedule.
 
 ## MoreLogin
 
