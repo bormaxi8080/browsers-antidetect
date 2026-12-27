@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Review 25 more browser records, with feature conditions and primary sources for diagnostics, synchronization, saved state and privacy limitations.
+
 - Separate Yandex Search history from browser research. Record telemetry options in three automation tools and sensitive test artifacts in two more.
 
 - Describe agent session scope, storage and third-party processing for seven more records. Distinguish disclosed features from confirmed incidents in the review index.

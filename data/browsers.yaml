@@ -269,7 +269,7 @@
   engine: Gecko
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
@@ -277,7 +277,9 @@
     publisher: "Mullvad and Tor Project"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
-    sources: ["https://mullvad.net/en/download/browser/"]
+    advisoryType: Scope limitation
+    advisory: "Mullvad Browser alone does not mask the client IP address."
+    sources: ["https://mullvad.net/en/download/browser/", "https://mullvad.net/en/browser/hard-facts"]
 
 - id: firefox-focus
   name: "Firefox Focus"
@@ -321,7 +323,7 @@
   engine: Gecko
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B056"]
   details:
@@ -329,7 +331,9 @@
     publisher: "LibreWolf"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
-    sources: ["https://librewolf.net/installation/"]
+    advisoryType: Scope limitation
+    advisory: "LibreWolf disables Google Safe Browsing by default."
+    sources: ["https://librewolf.net/installation/", "https://librewolf.net/docs/faq/"]
 
 - id: waterfox
   name: Waterfox
@@ -339,14 +343,16 @@
   engine: "Gecko (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B103"]
   details:
     summary: "Customizable browser with ad blocking and DNS privacy options."
     publisher: "Waterfox"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
-    sources: ["https://www.waterfox.net/download/"]
+    advisoryType: Data transfer
+    advisory: "New profiles use a split DNS service involving Fastly and Cloudflare by default."
+    sources: ["https://www.waterfox.net/download/", "https://www.waterfox.com/docs/policies/privacy/"]
 
 - id: epic-privacy-browser
   name: "Epic Privacy Browser"
@@ -370,11 +376,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B047"]
   details:
     summary: "Browser with tracker protection and support for Chromium extensions."
+    advisoryType: Telemetry or logs
+    advisory: "With explicit consent, Helium may send crash reports to a company-hosted service."
+    sources: ["https://helium.computer/privacy"]
 
 - id: cromite
   name: Cromite
@@ -384,7 +393,7 @@
   engine: Blink
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
@@ -393,7 +402,9 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "Linux", "Android"], "engine": "Blink", "javascript": "V8"}]
     releases: "https://github.com/uazo/cromite/releases"
-    sources: ["https://github.com/uazo/cromite"]
+    advisoryType: Scope limitation
+    advisory: "The project warns against relying on its fingerprint protections for high-risk journalism."
+    sources: ["https://github.com/uazo/cromite", "https://github.com/uazo/cromite/blob/master/README.md"]
 
 - id: ungoogled-chromium
   name: ungoogled-chromium
@@ -403,7 +414,7 @@
   engine: Blink
   license: BSD-3-Clause
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B100"]
   details:
@@ -411,7 +422,9 @@
     publisher: "ungoogled-chromium"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
-    sources: ["https://github.com/ungoogled-software/ungoogled-chromium"]
+    advisoryType: Scope limitation
+    advisory: "The project cannot guarantee authenticity for all community-submitted binaries."
+    sources: ["https://github.com/ungoogled-software/ungoogled-chromium", "https://github.com/ungoogled-software/ungoogled-chromium/blob/master/README.md"]
 
 - id: floorp
   name: Floorp
@@ -421,7 +434,7 @@
   engine: Gecko
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B041"]
   details:
@@ -429,7 +442,9 @@
     publisher: "Floorp"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
-    sources: ["https://floorp.app/en/download/"]
+    advisoryType: Data transfer
+    advisory: "Optional Mozilla Sync stores encrypted records remotely. On iOS, supported categories start enabled after sign-in."
+    sources: ["https://floorp.app/en/download/", "https://floorp.app/en/privacy"]
 
 - id: zen
   name: Zen
@@ -439,7 +454,7 @@
   engine: Gecko
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B107"]
   details:
@@ -448,7 +463,9 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     releases: "https://github.com/zen-browser/desktop/releases"
-    sources: ["https://zen-browser.app/download/"]
+    advisoryType: Data transfer
+    advisory: "Zen may contact external services at startup for updates, connectivity and browser services."
+    sources: ["https://zen-browser.app/download/", "https://zen-browser.app/privacy-policy/"]
 
 - id: orion
   name: Orion
@@ -458,11 +475,14 @@
   engine: WebKit
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B076"]
   details:
     summary: "WebKit browser for Apple devices with support for multiple extension formats."
+    advisoryType: Telemetry or logs
+    advisory: "Voluntary crash reports can send diagnostic data to Kagi."
+    sources: ["https://browser.kagi.com/privacy.html"]
 
 - id: sigmaos
   name: SigmaOS
@@ -472,11 +492,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
     summary: "Workspace browser with split-screen views and optional profile separation."
+    advisoryType: Data transfer
+    advisory: "Airis may include visible personal information in the page context sent to OpenAI."
+    sources: ["https://docs.sigmaos.com/terms-conditions"]
 
 - id: dia
   name: Dia
@@ -503,11 +526,14 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B062"]
   details:
     summary: "Groups tabs into tasks and supports local full-text search over visited pages."
+    advisoryType: Telemetry or logs
+    advisory: "Default usage reports include an installation ID and feature-use frequency."
+    sources: ["https://github.com/minbrowser/min/blob/master/docs/statistics.md"]
 
 - id: gnome-web-epiphany
   name: "GNOME Web / Epiphany"
@@ -546,11 +572,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B091"]
   details:
     summary: "A single desktop suite for browsing, mail, feeds and HTML editing."
+    advisoryType: Telemetry or logs
+    advisory: "SeaMonkey accepts diagnostic data when users choose to submit crash reports."
+    sources: ["https://www.seamonkey-project.org/en/legal/privacy"]
 
 - id: arc
   name: Arc
@@ -577,11 +606,14 @@
   engine: null
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B084"]
   details:
     summary: "Keyboard-driven browser with a minimal interface and configurable commands."
+    advisoryType: Access or retention
+    advisory: "Excluding URLs from completion leaves them in browsing history."
+    sources: ["https://qutebrowser.org/doc/help/settings.html"]
 
 - id: nyxt
   name: Nyxt
@@ -605,11 +637,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B059"]
   details:
     summary: "Text browser for checking whether content remains useful without visual layout."
+    advisoryType: Access or retention
+    advisory: "Persistent cookies can be written to a file on exit and loaded on a later launch."
+    sources: ["https://lynx.invisible-island.net/lynx_help/body.html"]
 
 - id: netsurf
   name: NetSurf
@@ -633,11 +668,14 @@
   engine: Goanna
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B077"]
   details:
     summary: "Desktop browser built on Goanna with a separate extension ecosystem."
+    advisoryType: Data transfer
+    advisory: "An allowed location lookup can disclose the client IP and generic browser data to IP-API."
+    sources: ["https://www.palemoon.org/policies/privacy.shtml"]
 
 - id: basilisk
   name: Basilisk
@@ -647,11 +685,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B010"]
   details:
     summary: "Desktop browser built on the Unified XUL Platform with classic extension support."
+    advisoryType: Data transfer
+    advisory: "Location requests use the public IP address with IP-API."
+    sources: ["https://www.basilisk-browser.org/privacy.html"]
 
 - id: ladybird
   name: Ladybird
@@ -661,11 +702,14 @@
   engine: null
   license: BSD-2-Clause
   status: in-development
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B055"]
   details:
     summary: "Independent browser and engine under development. Compare named revisions."
+    advisoryType: Scope limitation
+    advisory: "The Ladybird alpha announcement explicitly gives no security assurance for that build."
+    sources: ["https://ladybird.org/posts/alpha/"]
 
 - id: firefox-developer-edition
   name: "Firefox Developer Edition"
@@ -675,7 +719,7 @@
   engine: Gecko
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
@@ -684,6 +728,8 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     channels: ["Developer Edition"]
+    advisoryType: Telemetry or logs
+    advisory: "Developer Edition sends data to Mozilla and sometimes partners by default."
     sources: ["https://www.firefox.com/en-US/channel/desktop/"]
 
 - id: chrome-for-testing
@@ -694,7 +740,7 @@
   engine: Blink
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
@@ -703,7 +749,9 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://googlechromelabs.github.io/chrome-for-testing/"
-    sources: ["https://developer.chrome.com/blog/chrome-for-testing"]
+    advisoryType: Scope limitation
+    advisory: "Chrome for Testing has no automatic updates. Pinned builds can lack later security fixes."
+    sources: ["https://developer.chrome.com/blog/chrome-for-testing", "https://developer.chrome.com/docs/automation-and-testing/chrome-for-testing"]
 
 - id: safari-technology-preview
   name: "Safari Technology Preview"
@@ -713,7 +761,7 @@
   engine: WebKit
   license: null
   status: preview
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
@@ -721,6 +769,8 @@
     publisher: "Apple"
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     channels: ["Preview"]
+    advisoryType: Data transfer
+    advisory: "Safari Technology Preview can access Safari favorites, bookmarks and Reading List through iCloud."
     sources: ["https://developer.apple.com/safari/technology-preview/"]
 
 - id: polypane
@@ -731,11 +781,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
     summary: "Development browser for comparing layouts and accessibility across viewports."
+    advisoryType: Access or retention
+    advisory: "Public Portal mode makes a local development preview reachable through a shareable URL."
+    sources: ["https://polypane.app/docs/portal/"]
 
 - id: blisk
   name: Blisk
@@ -745,11 +798,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B011"]
   details:
     summary: "Preview desktop and mobile layouts side by side in an emulated environment."
+    advisoryType: Data transfer
+    advisory: "Blisk documents automatic cloud upload after a video recording finishes."
+    sources: ["https://www.blisk.io/questions/getting-started-with-blisk-browser"]
 
 - id: icab
   name: "iCab for Mac"
@@ -759,11 +815,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B050"]
   details:
     summary: "Mac browser with kiosk mode for controlled public workstations."
+    advisoryType: Data transfer
+    advisory: "iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud."
+    sources: ["https://icab.de/news.html"]
 
 - id: maxthon
   name: "Maxthon"
@@ -849,11 +908,14 @@
   engine: null
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/graveyard.md
   inventory: ["B014"]
   details:
     summary: "Historical distribution with public release records and a documented link to Cromite."
+    advisoryType: Scope limitation
+    advisory: "Bromite removed Safe Browsing, so do not assume Google’s URL reputation checks are present."
+    sources: ["https://github.com/bromite/bromite/blob/master/README.md"]
 
 - id: free-browser
   name: "FREE Browser"
@@ -863,11 +925,14 @@
   engine: null
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B042"]
   details:
     summary: "Community browser with script support and controls for cookie banners."
+    advisoryType: Access or retention
+    advisory: "Manual backups can leave browser databases, bookmarks and preferences in Documents/browser_backup."
+    sources: ["https://github.com/woheller69/browser/blob/newmaster/README.md"]
 
 - id: nook-browser
   name: "Nook"

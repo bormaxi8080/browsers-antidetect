@@ -377,6 +377,106 @@ For confidential sources, choose an independently reviewed environment until the
 
 **Search personalization can use previous searches and clicks on results.** The service provides history-based suggestions and personalized results. Check search settings separately from browser settings. The historical Android app findings do not transfer to this search service. [Source and scope](https://yandex.com/support/search/en/search-results/settings).
 
+## Basilisk
+
+**Location requests use the public IP address with IP-API.** Basilisk says it requests approximate coordinates without supplying local Wi-Fi details. Review site permissions and the geo.enabled preference before allowing location lookups. [Source and scope](https://www.basilisk-browser.org/privacy.html).
+
+## Blisk
+
+**Blisk documents automatic cloud upload after a video recording finishes.** Check the visible content and the cloud workspace before recording. The guide distinguishes videos from screenshots that users choose to save to cloud storage. [Source and scope](https://www.blisk.io/questions/getting-started-with-blisk-browser).
+
+## Bromite
+
+**Bromite removed Safe Browsing, so do not assume Google’s URL reputation checks are present.** The project describes this as a privacy choice. Review available phishing protections independently. This finding applies to Bromite, not every Chromium fork. [Source and scope](https://github.com/bromite/bromite/blob/master/README.md).
+
+## Chrome for Testing
+
+**Chrome for Testing has no automatic updates. Pinned builds can lack later security fixes.** Google publishes reproducible browser versions for testing. Keep real account data out of old test profiles and update pinned versions deliberately. [Source and scope](https://developer.chrome.com/docs/automation-and-testing/chrome-for-testing).
+
+## Cromite
+
+**The project warns against relying on its fingerprint protections for high-risk journalism.** The maintainers describe incomplete coverage and call out risks where freedom of expression is restricted. This is a limit on anonymity guarantees, not evidence of covert collection. [Source and scope](https://github.com/uazo/cromite/blob/master/README.md).
+
+## Firefox Developer Edition
+
+**Developer Edition sends data to Mozilla and sometimes partners by default.** Mozilla describes this as pre-release testing and troubleshooting. Review the data collection settings in the Developer Edition profile. The channel notice does not say that every visited URL is transmitted. [Source and scope](https://www.firefox.com/en-US/channel/desktop/).
+
+## Floorp
+
+**Optional Mozilla Sync stores encrypted records remotely. On iOS, supported categories start enabled after sign-in.** Review the selected categories before signing in. Floorp describes end-to-end encryption and distinguishes Sync from desktop telemetry, which it says is disabled by default. [Source and scope](https://floorp.app/en/privacy).
+
+## FREE Browser
+
+**Manual backups can leave browser databases, bookmarks and preferences in Documents/browser_backup.** The Android project documents a separate backup and restore workflow. Include exported copies in device cleanup and check whether a document backup service also retains them. [Source and scope](https://github.com/woheller69/browser/blob/newmaster/README.md).
+
+## Helium
+
+**With explicit consent, Helium may send crash reports to a company-hosted service.** The policy describes transient use of the client IP for rate limiting and says the crash service does not retain the address. This is voluntary reporting. [Source and scope](https://helium.computer/privacy).
+
+## iCab
+
+**iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud.** The iCab 6.0 release notes describe compatibility with iCab Mobile, including shared filters and search engine settings. Check the selected iCloud account before enabling cross-device sync. [Source and scope](https://icab.de/news.html).
+
+## Ladybird
+
+**The Ladybird alpha announcement explicitly gives no security assurance for that build.** Keep confidential sessions separate from preview testing. This is a dated limitation of the alpha milestone. Recheck any later release against its own security statement. [Source and scope](https://ladybird.org/posts/alpha/).
+
+## LibreWolf
+
+**LibreWolf disables Google Safe Browsing by default.** The project documents this tradeoff and how to restore the protection. Evaluate phishing protection separately from tracking prevention. [Source and scope](https://librewolf.net/docs/faq/).
+
+## Lynx
+
+**Persistent cookies can be written to a file on exit and loaded on a later launch.** This requires a build with persistent cookie support and the runtime option enabled. Check COOKIE_SAVE_FILE and COOKIE_FILE, particularly on shared systems. [Source and scope](https://lynx.invisible-island.net/lynx_help/body.html).
+
+## Min
+
+**Default usage reports include an installation ID and feature-use frequency.** The project also lists installation time, OS, language and browser version. It excludes browsing history and passwords. Clear Send usage statistics in preferences to opt out. [Source and scope](https://github.com/minbrowser/min/blob/master/docs/statistics.md).
+
+## Mullvad Browser
+
+**Mullvad Browser alone does not mask the client IP address.** Browser fingerprint protections and network routing address different risks. A separate network service is required to change the source address seen by sites. [Source and scope](https://mullvad.net/en/browser/hard-facts).
+
+## Orion
+
+**Voluntary crash reports can send diagnostic data to Kagi.** Kagi says users control what is submitted and that ordinary usage telemetry is off by default. Check the report contents before sending. [Source and scope](https://browser.kagi.com/privacy.html).
+
+## Pale Moon
+
+**An allowed location lookup can disclose the client IP and generic browser data to IP-API.** The policy distinguishes this lookup from sending local network data. Review which websites have permission to request location. [Source and scope](https://www.palemoon.org/policies/privacy.shtml).
+
+## Polypane
+
+**Public Portal mode makes a local development preview reachable through a shareable URL.** Polypane distinguishes local-network and public portals. Verify the chosen mode and the page contents before distributing the link or QR code. [Source and scope](https://polypane.app/docs/portal/).
+
+## qutebrowser
+
+**Excluding URLs from completion leaves them in browsing history.** The completion.web_history.exclude setting hides suggestions. It does not erase recorded visits. Check the history itself when clearing sensitive entries. [Source and scope](https://qutebrowser.org/doc/help/settings.html).
+
+## Safari Technology Preview
+
+**Safari Technology Preview can access Safari favorites, bookmarks and Reading List through iCloud.** Apple describes cross-browser access to these items. A separate preview app does not guarantee separate cloud data. Check account synchronization before testing. [Source and scope](https://developer.apple.com/safari/technology-preview/).
+
+## SeaMonkey
+
+**SeaMonkey accepts diagnostic data when users choose to submit crash reports.** The project describes these voluntary submissions in its privacy policy. Check the reporting dialog for the installed build before sending diagnostics. [Source and scope](https://www.seamonkey-project.org/en/legal/privacy).
+
+## SigmaOS
+
+**Airis may include visible personal information in the page context sent to OpenAI.** SigmaOS distinguishes visible page text from browser-managed passwords and cookies. Removing an account identifier does not redact names inside the page itself. [Source and scope](https://docs.sigmaos.com/terms-conditions).
+
+## ungoogled-chromium
+
+**The project cannot guarantee authenticity for all community-submitted binaries.** The README distinguishes builds submitted by volunteers from specific platform packages. Check the chosen distributor and build provenance. This caution does not establish tampering. [Source and scope](https://github.com/ungoogled-software/ungoogled-chromium/blob/master/README.md).
+
+## Waterfox
+
+**New profiles use a split DNS service involving Fastly and Cloudflare by default.** Waterfox describes a Fastly relay seeing the client IP and encrypted query, while Cloudflare resolves the name and sees the relay address. Review DNS over HTTPS settings if policy restricts external resolvers. [Source and scope](https://www.waterfox.com/docs/policies/privacy/).
+
+## Zen
+
+**Zen may contact external services at startup for updates, connectivity and browser services.** The policy lists location and push services among possible connections while separately disclaiming telemetry and crash reports. A service connection alone does not show location sharing. [Source and scope](https://zen-browser.app/privacy-policy/).
+
 ## Screening criteria
 
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.

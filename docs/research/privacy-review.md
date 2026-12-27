@@ -12,14 +12,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Result | Records |
 | --- | ---: |
-| Open question | 66 |
-| Access or retention | 31 |
+| Open question | 41 |
+| Access or retention | 35 |
+| Data transfer | 32 |
 | Reference | 27 |
-| Data transfer | 23 |
-| Telemetry or logs | 18 |
+| Telemetry or logs | 23 |
 | Historical finding | 13 |
 | Component | 13 |
-| Scope limitation | 5 |
+| Scope limitation | 12 |
 | Source gap | 3 |
 | Sensitive use warning | 1 |
 
@@ -33,58 +33,58 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | --- | --- | --- |
 | [Apple Safari](https://www.apple.com/safari/) | Data transfer | [Search suggestions on Mac can disclose text to the search provider before you submit it.](privacy-advisories.md#apple-safari) |
 | [Arc](https://arc.net/) | Historical finding | [Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users.](privacy-advisories.md#arc) |
-| [Basilisk](https://www.basilisk-browser.org/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
-| [Blisk](https://blisk.io/) | Open question | Separate licensing traffic from testing captures and verify shared preview access. |
+| [Basilisk](https://www.basilisk-browser.org/) | Data transfer | [Location requests use the public IP address with IP-API.](privacy-advisories.md#basilisk) |
+| [Blisk](https://blisk.io/) | Data transfer | [Blisk documents automatic cloud upload after a video recording finishes.](privacy-advisories.md#blisk) |
 | [Brave](https://brave.com/shields/) | Historical finding | [Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110.](privacy-advisories.md#brave) |
-| [Bromite](https://github.com/bromite/bromite/releases) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
-| [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Bromite](https://github.com/bromite/bromite/releases) | Scope limitation | [Bromite removed Safe Browsing, so do not assume Google’s URL reputation checks are present.](privacy-advisories.md#bromite) |
+| [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/) | Scope limitation | [Chrome for Testing has no automatic updates. Pinned builds can lack later security fixes.](privacy-advisories.md#chrome-for-testing) |
 | [Chromium](https://www.chromium.org/chromium-projects/) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
-| [Cromite](https://github.com/uazo/cromite) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Cromite](https://github.com/uazo/cromite) | Scope limitation | [The project warns against relying on its fingerprint protections for high-risk journalism.](privacy-advisories.md#cromite) |
 | [Dia](https://www.diabrowser.com/) | Data transfer | [AI requests can send prompts and relevant page content to external model providers.](privacy-advisories.md#dia) |
 | [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) | Historical finding | [Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022.](privacy-advisories.md#duckduckgo) |
 | [Epic Privacy Browser](https://epicbrowser.com/) | Open question | Identify any network intermediaries and verify proxy retention by edition. |
 | [Falkon](https://www.falkon.org/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
-| [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Telemetry or logs | [Developer Edition sends data to Mozilla and sometimes partners by default.](privacy-advisories.md#firefox-developer-edition) |
 | [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) | Telemetry or logs | [Firefox Focus reports a daily usage ping with limited technical and interaction data.](privacy-advisories.md#firefox-focus) |
-| [Floorp](https://floorp.app/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
-| [FREE Browser](https://github.com/woheller69/browser) | Open question | Identify any network intermediaries and verify proxy retention by edition. |
+| [Floorp](https://floorp.app/) | Data transfer | [Optional Mozilla Sync stores encrypted records remotely. On iOS, supported categories start enabled after sign-in.](privacy-advisories.md#floorp) |
+| [FREE Browser](https://github.com/woheller69/browser) | Access or retention | [Manual backups can leave browser databases, bookmarks and preferences in Documents/browser_backup.](privacy-advisories.md#free-browser) |
 | [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
 | [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
 | [Google Chrome](https://www.google.com/chrome/) | Data transfer | [Enhanced Safe Browsing sends visited URLs and samples of page content to Google.](privacy-advisories.md#google-chrome) |
-| [Helium](https://helium.computer/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
-| [iCab for Mac](https://www.icab.de/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
-| [Ladybird](https://ladybird.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
-| [LibreWolf](https://librewolf.net/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Helium](https://helium.computer/) | Telemetry or logs | [With explicit consent, Helium may send crash reports to a company-hosted service.](privacy-advisories.md#helium) |
+| [iCab for Mac](https://www.icab.de/) | Data transfer | [iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud.](privacy-advisories.md#icab) |
+| [Ladybird](https://ladybird.org/) | Scope limitation | [The Ladybird alpha announcement explicitly gives no security assurance for that build.](privacy-advisories.md#ladybird) |
+| [LibreWolf](https://librewolf.net/) | Scope limitation | [LibreWolf disables Google Safe Browsing by default.](privacy-advisories.md#librewolf) |
 | [Lunascape](https://www.lunascape.org/en/download) | Open question | Disambiguate editions and check the current publisher, data processor and account handling. |
-| [Lynx](https://lynx.invisible-island.net/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [Lynx](https://lynx.invisible-island.net/) | Access or retention | [Persistent cookies can be written to a file on exit and loaded on a later launch.](privacy-advisories.md#lynx) |
 | [Maxthon](https://www.maxthon.com/) | Historical finding | [Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope.](privacy-advisories.md#maxthon) |
 | [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Historical finding | [Historical privacy concern (2020). Researchers observed transmission of a device identifier.](privacy-advisories.md#microsoft-edge) |
-| [Min](https://minbrowser.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [Min](https://minbrowser.org/) | Telemetry or logs | [Default usage reports include an installation ID and feature-use frequency.](privacy-advisories.md#min) |
 | [Mozilla Firefox](https://www.firefox.com/en-US/) | Telemetry or logs | [Firefox telemetry can send device details and feature interactions to Mozilla.](privacy-advisories.md#mozilla-firefox) |
-| [Mullvad Browser](https://mullvad.net/en/browser) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Scope limitation | [Mullvad Browser alone does not mask the client IP address.](privacy-advisories.md#mullvad-browser) |
 | [NetSurf](https://www.netsurf-browser.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
 | [Nook](https://github.com/nook-browser/Nook) | Open question | A telemetry-related file is not evidence of transmission. Trace release configuration and opt-out documentation. |
 | [Nyxt](https://nyxt.atlas.engineer/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
 | [Onion Browser](https://onionbrowser.com/) | Scope limitation | [On iOS some embedded audio or video traffic may bypass Tor.](privacy-advisories.md#onion-browser) |
 | [Opera](https://www.opera.com/features) | Data transfer | [Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement.](privacy-advisories.md#opera) |
 | [Opera GX](https://www.opera.com/gx) | Telemetry or logs | [Ad personalization can use an installation ID and broad browsing interests with consent.](privacy-advisories.md#opera-gx) |
-| [Orion](https://orionbrowser.com/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
-| [Pale Moon](https://www.palemoon.org/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
-| [Polypane](https://polypane.app/) | Open question | Separate licensing traffic from testing captures and verify shared preview access. |
-| [qutebrowser](https://qutebrowser.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
-| [Safari Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Orion](https://orionbrowser.com/) | Telemetry or logs | [Voluntary crash reports can send diagnostic data to Kagi.](privacy-advisories.md#orion) |
+| [Pale Moon](https://www.palemoon.org/) | Data transfer | [An allowed location lookup can disclose the client IP and generic browser data to IP-API.](privacy-advisories.md#pale-moon) |
+| [Polypane](https://polypane.app/) | Access or retention | [Public Portal mode makes a local development preview reachable through a shareable URL.](privacy-advisories.md#polypane) |
+| [qutebrowser](https://qutebrowser.org/) | Access or retention | [Excluding URLs from completion leaves them in browsing history.](privacy-advisories.md#qutebrowser) |
+| [Safari Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) | Data transfer | [Safari Technology Preview can access Safari favorites, bookmarks and Reading List through iCloud.](privacy-advisories.md#safari-technology-preview) |
 | [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) | Data transfer | [Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks.](privacy-advisories.md#samsung-browser) |
-| [SeaMonkey](https://www.seamonkey-project.org/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
-| [SigmaOS](https://sigmaos.com/) | Open question | Disambiguate editions and check the current publisher, data processor and account handling. |
+| [SeaMonkey](https://www.seamonkey-project.org/) | Telemetry or logs | [SeaMonkey accepts diagnostic data when users choose to submit crash reports.](privacy-advisories.md#seamonkey) |
+| [SigmaOS](https://sigmaos.com/) | Data transfer | [Airis may include visible personal information in the page context sent to OpenAI.](privacy-advisories.md#sigmaos) |
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Source gap | Could not verify a product-specific data policy from the catalog link. Confirm operator and retention. |
 | [The Hound](https://truth-hounds.org/the-hound/) | Scope limitation | [The publisher describes an integrated proxy routing traffic through servers in Hungary.](privacy-advisories.md#the-hound) |
 | [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Historical finding | [Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.](privacy-advisories.md#tor-browser) |
 | [UC Browser](https://www.ucweb.com/) | Historical finding | [Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed.](privacy-advisories.md#uc-browser) |
-| [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Scope limitation | [The project cannot guarantee authenticity for all community-submitted binaries.](privacy-advisories.md#ungoogled-chromium) |
 | [Vivaldi](https://vivaldi.com/features/) | Telemetry or logs | [Vivaldi’s privacy policy describes a daily check-in with an installation profile ID.](privacy-advisories.md#vivaldi) |
-| [Waterfox](https://www.waterfox.com/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Waterfox](https://www.waterfox.com/) | Data transfer | [New profiles use a split DNS service involving Fastly and Cloudflare by default.](privacy-advisories.md#waterfox) |
 | [Yandex Browser](https://browser.yandex.com/) | Sensitive use warning | [Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified.](privacy-advisories.md#yandex-browser) |
-| [Zen](https://zen-browser.app/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Zen](https://zen-browser.app/) | Data transfer | [Zen may contact external services at startup for updates, connectivity and browser services.](privacy-advisories.md#zen) |
 
 ## Antidetect browsers and profile tools
 
