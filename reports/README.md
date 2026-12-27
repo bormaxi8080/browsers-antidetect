@@ -104,3 +104,7 @@ To reproduce, place the matching archives in a separate folder. Obtain [addons-p
     python reports/verify_extensions.py ARCHIVE_DIRECTORY addons-public.pem addons-public-intermediate.pem
 
 The script requires all 15 matching files. Certificate validity depends on the current clock. Unexpected failures stop verification.
+
+## Network checks
+
+[First-run observations and user actions](extension-network.md) compare fresh profiles against blank controls. The tests recorded attempted hosts at a rejecting proxy without collecting encrypted payloads.

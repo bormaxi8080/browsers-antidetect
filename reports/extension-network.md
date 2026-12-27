@@ -1,0 +1,36 @@
+# Extension network observations
+
+27 December 2026 · macOS arm64 · [Package hashes and signature results](extension-signatures.json)
+
+## Test boundary
+
+We ran one extension per fresh profile without accounts, imported settings or prior browsing history. A loopback HTTP proxy rejected external requests with HTTP 403. It recorded destination hosts from HTTP and CONNECT requests. No TLS interception took place. A listed host is an attempted connection. The test does not show that the service received a request, what an encrypted payload would contain, or how the service would retain it.
+
+We observed six seconds after Firefox installation or Chrome test context creation. Counts below are independent clean profiles. Hosts also seen in a same-browser blank control are excluded. A dash means no additional host observed in that short window. This method can miss earlier requests, direct connections outside the proxy, delayed retries and behavior that depends on successful responses.
+
+* Firefox 162.0.2 ran headless with Selenium 4.55 and geckodriver 0.37.1. Install the original XPI through WebDriver with temporary installation disabled. Set HTTP and HTTPS to the loopback proxy and disable DNS over HTTPS and add-on updates. Two control runs showed archive.mozilla.org, content-signature-2.cdn.mozilla.net, firefox-settings-attachments.cdn.mozilla.net and firefox.settings.services.mozilla.com.
+* Chrome for Testing 160.0.8195.19 ran headless via Playwright with a fresh persistent context. Load only the extracted contents of the verified CRX. The unpacked extension ID differs from the store ID. Two control runs showed no hosts during the observation window. This is not a Chrome Web Store installation test.
+* Hunchly was excluded from runtime testing because it can initiate native messaging. Its signature check covers the CRX only. No native client was tested.
+
+## First-run observations
+
+| Extension | Chrome runs | Chrome additional hosts | Firefox runs | Firefox additional hosts |
+| --- | ---: | --- | ---: | --- |
+| Extension source viewer | 1 | — | 1 | — |
+| Wayback Machine | 1 | — | 2 | — |
+| DNSlytics | 2 | — | 1 | — |
+| NoScript | 3 | — | 2 | — |
+| Tampermonkey | 2 | www.tampermonkey.net | 2 | www.tampermonkey.net |
+| ClearURLs | 0 | Unavailable | 2 | rules2.clearurls.xyz |
+| Chameleon | 0 | Untested | 2 | sereneblue.github.io |
+| LocalCDN | 0 | Unavailable | 1 | — |
+| Resurrect Pages | 0 | Untested | 1 | — |
+
+Repeat runs showed tab navigation for Tampermonkey on both browsers and Chameleon on Firefox. A first-run page alone cannot establish analytics collection. The ClearURLs host matches the packaged rule update configuration. Blocking the first connection prevents a test of subsequent download behavior.
+
+## User actions in Chrome for Testing
+
+* NoScript 13.6.38. Open the packaged Site Info page for sample.invalid. In two separate profiles, accept the prompt and repeat the same lookup in the same profile. Both attempts in each profile reached the proxy for noscript.net. Only the first lookup prompted. In a third profile dismiss the prompt. No such host appeared during the three-second observation. This does not test cross-device consent sync.
+* DNSlytics 4.0.6.7. Open the packaged popup as a tab with no public target. In two profiles no destination appeared during the initial 1.5 seconds. Select My IP and observe for 2.5 seconds. Both runs attempted addon.dnslytics.uk. This does not exercise the separate active-tab hostname lookup.
+
+Firefox WebDriver refused navigation to NoScript’s internal page. The corresponding Firefox action remains unverified. No real hostname, account or bookmark was submitted.

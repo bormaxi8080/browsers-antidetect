@@ -142,6 +142,22 @@ class AdvisoryTests(unittest.TestCase):
         }.items():
             self.assertIn(rule, records[key]["details"]["advisory"], key)
 
+    def test_network_observations_link_to_method(self):
+        from pathlib import Path
+        _, rows = load_catalog()
+        report = Path("reports/extension-network.md").read_text()
+        for key, host in {
+            "chameleon": "sereneblue.github.io",
+            "tampermonkey": "www.tampermonkey.net",
+            "clearurls": "rules2.clearurls.xyz",
+            "noscript": "noscript.net",
+            "dnslytics": "addon.dnslytics.uk",
+        }.items():
+            details = rows[key]["details"]
+            self.assertIn(host, details["advisory"])
+            self.assertIn(host, report)
+            self.assertTrue(any(s.endswith("/reports/extension-network.md") for s in details["sources"]))
+
     def test_signature_snapshot(self):
         import json
         from pathlib import Path
