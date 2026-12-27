@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/madify.yml
       - reports/madify_windows.py
+      - reports/madify_residue.py
 
 permissions:
   contents: read
@@ -19,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         # Pushes run focused checks. Use manual dispatch for both ten-minute sessions.
-        scenario: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["normal","private","ember","observe","overlap","mutations","storage-normal","storage-private","storage-ember"]' || '["storage-normal","storage-private","storage-ember"]') }}
+        scenario: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["normal","private","ember","observe","overlap","mutations","storage-normal","storage-private","storage-ember","disk-normal","disk-private","disk-ember","disk-overlap"]' || '["disk-normal","disk-private","disk-ember","disk-overlap"]') }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:

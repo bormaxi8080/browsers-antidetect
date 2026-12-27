@@ -78,6 +78,9 @@ class Sink(http.server.BaseHTTPRequestHandler):
         self.send_error(403)
 
     def do_GET(self):
+        if hasattr(self.server, "tags"):
+            from madify_residue import serve
+            return serve(self)
         if self.path in {"/MadiLab763", "/check", "/watch", "/dynamic"}:
             self.send_response(200)
             self.send_header("Content-Type", "text/html")
@@ -320,6 +323,9 @@ def observe(root):
                     except FileNotFoundError:
                         saved[name] = None
                     winreg.SetValueEx(settings, name, 0, typ, value)
+                if sys.argv[1].startswith("disk-"):
+                    from madify_residue import trial
+                    return trial(root, exe, sink, endpoint, sys.argv[1][5:], app_window, key, navigate)
                 if sys.argv[1] != "observe":
                     return duration_trial(root, exe, sink, endpoint, sys.argv[1])
                 for mode in ("baseline", "fresh", "updates-off", "private", "page", "private-page",
@@ -374,7 +380,8 @@ if __name__ == "__main__":
     if sys.argv[1] == "download":
         download(Path(os.environ["RUNNER_TEMP"]))
     elif sys.argv[1] in {"observe", "normal", "private", "ember", "overlap", "mutations",
-                         "storage-normal", "storage-private", "storage-ember"}:
+                         "storage-normal", "storage-private", "storage-ember",
+                         "disk-normal", "disk-private", "disk-ember", "disk-overlap"}:
         observe(Path(os.environ["RUNNER_TEMP"]))
     else:
         sys.exit("Unknown test scenario")
