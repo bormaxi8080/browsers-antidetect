@@ -47,3 +47,13 @@ On 27 December 2026 we used the same browser versions and rejecting proxy descri
 | Chameleon 0.22.89.1, Firefox | sereneblue.github.io during startup | No additional host |
 
 For NoScript we accepted the initial prompt for sample.invalid. For DNSlytics we selected My IP in the packaged popup opened as a tab. Each action had a further three-second observation window. A retry after an error cannot establish normal successful refresh frequency. The experiment does not establish what crossed a successful connection.
+
+## Extended coverage and repeatability
+
+[Host observations](extension-restarts.json) cover five Chrome builds and nine Firefox builds in 14 pairs of sessions. An empty list means no additional host reached this proxy during the window. We excluded the fixture and the union of hosts from both control sessions for each browser. The JSON covers startup and fixture navigation only. Explicit actions are described separately above. Three Firefox profiles also contacted firefox.settings.services.mozilla.com on restart. That host appeared in the clean browser control and was excluded from attribution.
+
+* Tampermonkey 5.5.1 contacted the proxy for www.tampermonkey.net in both sessions in three independent Chrome profiles. The main run and one repeat used 30 seconds of idle time. Another repeat used 45 seconds. In the Firefox profile that host appeared only after installation. One Chrome restart also showed a.tampermonkey.net, absent in both repeats. Both packaged background scripts reference a Matomo URL on this host. We could not establish the request path or payload in that run.
+* No additional host appeared at idle or during the fixture for the two viewer builds, two Wayback builds, two DNSlytics builds, two NoScript builds, Firefox LocalCDN or Firefox Resurrect Pages. This short observation does not cover their full feature sets.
+* Firefox reported each tested XPI active at the expected version after both sessions. The ClearURLs test left the fixture query intact while the rules host was blocked. An isolated page with a failed rules download cannot establish behavior on a normal installation.
+
+Hunchly remains outside the runtime sample. Browser automation, restored tabs, denied requests and unpacked Chrome IDs can change first-run behavior. We did not collect cookies, payloads or user browsing histories.

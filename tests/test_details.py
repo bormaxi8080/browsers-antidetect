@@ -158,6 +158,22 @@ class AdvisoryTests(unittest.TestCase):
             self.assertIn(host, report)
             self.assertTrue(any(s.endswith("/reports/extension-network.md") for s in details["sources"]))
 
+    def test_restart_profiles_match_packages(self):
+        import json
+        from pathlib import Path
+        reports = Path("reports")
+        profiles = json.loads((reports / "extension-restarts.json").read_text())["profiles"]
+        packages = json.loads((reports / "extension-signatures.json").read_text())["packages"]
+        self.assertEqual(set(profiles), set(packages) - {"hunchly"})
+        for key, builds in profiles.items():
+            self.assertEqual(set(builds), set(packages[key]))
+            for platform, observation in builds.items():
+                self.assertEqual(observation["version"], packages[key][platform]["version"])
+                for phase in ("first", "restart"):
+                    self.assertNotIn("sample.invalid", observation[phase])
+        self.assertIn("rules2.clearurls.xyz", profiles["clearurls"]["firefox"]["restart"])
+        self.assertEqual(profiles["chameleon"]["firefox"]["restart"], [])
+
     def test_blocklist_snapshot_matches_signed_versions(self):
         import json
         from pathlib import Path

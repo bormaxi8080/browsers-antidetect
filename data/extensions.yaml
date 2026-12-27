@@ -112,8 +112,8 @@
     summary: Manages user scripts. Record script provenance and update sources separately.
     publisher: Jan Biniok
     advisoryType: "Telemetry or logs"
-    advisory: "Tampermonkey 5.5.1 attempted to open www.tampermonkey.net on first run in both browsers. Downloads are optional in Chrome and required in Firefox."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md"]
+    advisory: "Tampermonkey 5.5.1 tried www.tampermonkey.net again after restart in three Chrome test profiles. Firefox showed it only at first launch."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
 
 - id: dnslytics
   name: IP Address and Domain Information

@@ -30,6 +30,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Extensions, search and capture follow-up
 
+- [ ] Investigate the one-off a.tampermonkey.net connection attempt in one of three Chrome restart tests. Compare restored tabs and settings, test opt-out with a synthetic profile and identify the trigger before attributing analytics. Check the same configuration on Firefox and a store-installed Chrome build.
+
 - [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
 - [ ] Verify a publisher-linked Chrome package for ClearURLs (historical ID lckanjgmijmafbedllaakclkaicjfmnk). The [LocalCDN listing](https://chromewebstore.google.com/detail/localcdn/njdfdhgcmkocbgbhcioffdbicglldapd) labels itself unofficial. Chrome 145 and 159 compatibility requests returned neither package. Recheck availability and attribution before comparing behavior. Do not substitute similarly named extensions for Chameleon, Zeeschuimer or Resurrect Pages.
 - [ ] Verify retention and operator details for the Chameleon Firefox package’s geoip-lookup.vercel.app endpoint. Resolve the earlier ipapi.co reference by release. Check Hunchly native application data handling separately from Chrome permissions and confirm deletion of 4CAT datasets independently of the recent list.

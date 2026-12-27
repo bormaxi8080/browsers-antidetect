@@ -1,0 +1,130 @@
+{
+  "reviewed": "2026-12-27",
+  "seconds_idle": 30,
+  "seconds_fixture": 6,
+  "firefox": "162.0.2",
+  "chrome": "160.0.8195.19",
+  "profiles": {
+    "chrome-extension-source-viewer": {
+      "firefox": {
+        "version": "1.7.1",
+        "first": [],
+        "restart": []
+      },
+      "chrome": {
+        "version": "1.7.1",
+        "first": [],
+        "restart": []
+      }
+    },
+    "wayback-machine": {
+      "firefox": {
+        "version": "3.2",
+        "first": [],
+        "restart": []
+      },
+      "chrome": {
+        "version": "3.4.9",
+        "first": [],
+        "restart": []
+      }
+    },
+    "dnslytics": {
+      "firefox": {
+        "version": "4.0.6.6",
+        "first": [],
+        "restart": []
+      },
+      "chrome": {
+        "version": "4.0.6.7",
+        "first": [],
+        "restart": []
+      }
+    },
+    "noscript": {
+      "firefox": {
+        "version": "13.6.40",
+        "first": [],
+        "restart": []
+      },
+      "chrome": {
+        "version": "13.6.38",
+        "first": [],
+        "restart": []
+      }
+    },
+    "tampermonkey": {
+      "firefox": {
+        "version": "5.5.1",
+        "first": [
+          "www.tampermonkey.net"
+        ],
+        "restart": []
+      },
+      "chrome": {
+        "version": "5.5.1",
+        "first": [
+          "www.tampermonkey.net"
+        ],
+        "restart": [
+          "a.tampermonkey.net",
+          "www.tampermonkey.net"
+        ]
+      }
+    },
+    "chameleon": {
+      "firefox": {
+        "version": "0.22.89.1",
+        "first": [
+          "sereneblue.github.io"
+        ],
+        "restart": []
+      }
+    },
+    "clearurls": {
+      "firefox": {
+        "version": "1.28.0",
+        "first": [
+          "rules2.clearurls.xyz"
+        ],
+        "restart": [
+          "rules2.clearurls.xyz"
+        ]
+      }
+    },
+    "localcdn": {
+      "firefox": {
+        "version": "2.6.87",
+        "first": [],
+        "restart": []
+      }
+    },
+    "resurrect-pages": {
+      "firefox": {
+        "version": "10",
+        "first": [],
+        "restart": []
+      }
+    }
+  },
+  "chrome_tampermonkey_repeats": [
+    {
+      "seconds_idle": 30,
+      "first": [
+        "www.tampermonkey.net"
+      ],
+      "restart": [
+        "www.tampermonkey.net"
+      ]
+    },
+    {
+      "seconds_idle": 45,
+      "first": [
+        "www.tampermonkey.net"
+      ],
+      "restart": [
+        "www.tampermonkey.net"
+      ]
+    }
+  ]
+}

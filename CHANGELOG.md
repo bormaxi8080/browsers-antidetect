@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Publish restart observations for 14 builds and report the different Tampermonkey first-run and restart behavior in the tested profiles.
+
 - Recheck NoScript consent, DNSlytics My IP and Firefox startup requests after a full restart of each isolated profile.
 
 - Compare XPI certificate chains with OneCRL and check nine exact versions against Mozilla’s blocklists. Recheck six Chrome package digests.
