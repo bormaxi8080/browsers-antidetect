@@ -15,6 +15,7 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
     releases: "https://github.com/microsoft/playwright/releases"
+    advisoryType: Access or retention
     advisory: "Saved traces may expose request and response bodies, headers and page state."
     sources: ["https://playwright.dev/docs/intro", "https://playwright.dev/docs/trace-viewer"]
 
@@ -26,11 +27,14 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B081"]
   details:
     summary: "JavaScript library for controlling Chrome and Firefox in automated tests."
+    advisoryType: Access or retention
+    advisory: "Optional protocol debugging logs can include sensitive browser information."
+    sources: ["https://pptr.dev/guides/debugging"]
 
 - id: selenium-webdriver
   name: "Selenium WebDriver"
@@ -45,6 +49,7 @@
   inventory: ["B089"]
   details:
     summary: "Browser automation through language bindings and browser-specific drivers."
+    advisoryType: Telemetry or logs
     advisory: "Selenium Manager reports usage statistics to Plausible unless opted out."
     sources: ["https://www.selenium.dev/documentation/selenium_manager/"]
 
@@ -56,11 +61,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B088"]
   details:
     summary: "Python testing framework with high-level assertions and browser fixtures."
+    advisoryType: Access or retention
+    advisory: "Test failures can save screenshots and logs in the local latest_logs directory."
+    sources: ["https://seleniumbase.io/examples/example_logs/ReadMe/"]
 
 - id: pydoll
   name: Pydoll
@@ -89,6 +97,7 @@
   inventory: ["B090"]
   details:
     summary: "Archived Selenium integration for working with HTTP traffic in test sessions."
+    advisoryType: Access or retention
     advisory: "Captured requests and responses are written to the system temporary directory by default."
     sources: ["https://github.com/wkeeling/selenium-wire"]
 
@@ -128,11 +137,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/protocols.md
   inventory: []
   details:
     summary: "Protocol reference for debugging and inspecting Chromium targets."
+    advisoryType: Scope limitation
+    advisory: "Exposed remote debugging can compromise browser cookies. Chrome tightened defaults in version 136."
+    sources: ["https://developer.chrome.com/blog/remote-debugging-port"]
 
 - id: model-context-protocol
   name: "Model Context Protocol"
@@ -161,6 +173,7 @@
   inventory: ["B009"]
   details:
     summary: "Retired AI browser previously offering an integrated assistant with page context."
+    advisoryType: Scope limitation
     advisory: "Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies."
     sources: ["https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement"]
 
@@ -177,6 +190,7 @@
   inventory: ["B031"]
   details:
     summary: "Browser assistant for tasks that span the current browsing context."
+    advisoryType: Historical finding
     advisory: "Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025."
     sources: ["https://brave.com/blog/comet-prompt-injection/"]
 
@@ -188,11 +202,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B038"]
   details:
     summary: "Assistant-oriented browser for exploring how session context is shared."
+    advisoryType: Access or retention
+    advisory: "Connected agents can use accounts already signed in to ego(lite)."
+    sources: ["https://lite.ego.app/"]
 
 - id: alibaba-page-agent
   name: "Alibaba Page Agent"
@@ -207,6 +224,7 @@
   inventory: ["B004"]
   details:
     summary: "In-page controller for connecting page actions to an assistant."
+    advisoryType: Data transfer
     advisory: "The test API processes data via Alibaba Cloud. A configured remote model receives task data."
     sources: ["https://github.com/alibaba/page-agent/blob/main/docs/terms-and-privacy.md"]
 
@@ -223,6 +241,7 @@
   inventory: ["P015"]
   details:
     summary: "Browser extension for model-assisted workflows and page interaction."
+    advisoryType: Data transfer
     advisory: "AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled."
     sources: ["https://github.com/nanobrowser/nanobrowser/blob/master/PRIVACY.md"]
 
@@ -253,6 +272,7 @@
   inventory: ["P026"]
   details:
     summary: "Model-assisted workflow tool for browser-based processes."
+    advisoryType: Telemetry or logs
     advisory: "Skyvern documents usage telemetry with an opt-out for self-hosted instances."
     sources: ["https://github.com/skyvern-ai/skyvern"]
 
@@ -269,6 +289,7 @@
   inventory: ["B073"]
   details:
     summary: "Application integration that can use an existing browser session."
+    advisoryType: Telemetry or logs
     advisory: "OpenTabs discloses opt-out anonymous telemetry and a local audit log."
     sources: ["https://github.com/opentabs-dev/opentabs"]
 
@@ -314,6 +335,7 @@
   inventory: []
   details:
     summary: "Microsoft’s browser integration based on Playwright and accessibility snapshots."
+    advisoryType: Access or retention
     advisory: "The default persistent profile can retain signed-in sessions between tasks."
     sources: ["https://github.com/microsoft/playwright-mcp"]
 
@@ -386,11 +408,14 @@
   engine: null
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/engines-and-products.md
   inventory: ["B057"]
   details:
     summary: "Independent headless browser for workloads that need a programmatic web runtime."
+    advisoryType: Telemetry or logs
+    advisory: "Lightpanda discloses open-source browser usage telemetry and crash reports."
+    sources: ["https://lightpanda.io/privacy-policy"]
 
 - id: rom
   name: ROM
@@ -429,13 +454,16 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-16"
+  reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: ["B016"]
   details:
     summary: "Python helpers for agents working with an existing Chrome session. The project now powers Browser Use."
     publisher: "Browser Use"
     model: "Open source"
+    advisoryType: Telemetry or logs
+    advisory: "The Browser Harness CLI documents opt-out anonymous telemetry."
+    sources: ["https://github.com/browser-use/browser-harness/blob/main/skills/browser-harness/references/install.md"]
 
 - id: browser-harness-js
   name: "Browser Harness JS"
@@ -491,11 +519,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: ["B094"]
   details:
     summary: "Browser project exploring shared interaction between a person and an agent."
+    advisoryType: Access or retention
+    advisory: "The agent can share the browser’s active tabs, cookies and signed-in sessions."
+    sources: ["https://github.com/hydro13/tandem-browser"]
 
 - id: linked-helper
   name: "Linked Helper"
@@ -514,5 +545,6 @@
     publisher: "Linked Helper"
     model: "Proprietary"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null, "javascript": null}]
+    advisoryType: Access or retention
     advisory: "Standalone Linked Helper stores collected account data in a local database."
     sources: ["https://www.linkedhelper.com/downloads", "https://www.linkedhelper.com/features/contact-management-crm", "https://www.linkedhelper.com/features/data-export", "https://support.linkedhelper.com/hc/en-us/articles/360015376519-Is-Linked-Helper-a-cloud-solution-Can-it-process-my-leads-while-PC-is-off"]

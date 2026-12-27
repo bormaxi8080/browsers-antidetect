@@ -11,6 +11,7 @@
   inventory: []
   details:
     summary: "Inspect third-party tracking behavior reported for a public page."
+    advisoryType: Access or retention
     advisory: "The Markup documented a 24–48 hour scan result cache in 2024."
     sources: ["https://themarkup.org/blacklight/2024/03/13/blacklight-updated-with-new-tracking-info-and-caching-options"]
 
@@ -41,6 +42,7 @@
   inventory: []
   details:
     summary: "Compare observations with a volunteer sample using EFF’s published methodology."
+    advisoryType: Telemetry or logs
     advisory: "The fingerprint test collects browser attributes and a hashed IP value for research."
     sources: ["https://coveryourtracks.eff.org/privacy"]
 
@@ -57,6 +59,7 @@
   inventory: []
   details:
     summary: "Research project studying the diversity of browser characteristics."
+    advisoryType: Telemetry or logs
     advisory: "The fingerprint study uses a four-month cookie to link repeat measurements."
     sources: ["https://amiunique.org/privacy-policy"]
 
@@ -87,6 +90,7 @@
   inventory: []
   details:
     summary: "Browser measurement framework for reproducible web privacy research."
+    advisoryType: Access or retention
     advisory: "Configured measurements can write profile cookies to the crawl database."
     sources: ["https://openwpm.readthedocs.io/en/latest/Configuration.html"]
 
@@ -126,11 +130,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/fingerprinting/ja3-ja4.md
   inventory: []
   details:
     summary: "Family of summaries for different TLS, HTTP and transport observations."
+    advisoryType: Scope limitation
+    advisory: "The JA4H component can support linking activity across requests on a site."
+    sources: ["https://foxio.io/blog/ja4-network-fingerprinting"]
 
 - id: internet-archive-wayback-machine
   name: "Internet Archive Wayback Machine"
@@ -145,6 +152,7 @@
   inventory: []
   details:
     summary: "Search preserved pages by address and snapshot date."
+    advisoryType: Historical finding
     advisory: "In 2024 an Internet Archive breach exposed email addresses, screen names and password hashes."
     sources: ["https://haveibeenpwned.com/breach/internetarchive"]
 
@@ -161,6 +169,7 @@
   inventory: []
   details:
     summary: "Preserve and cite a specific copy of an online source."
+    advisoryType: Access or retention
     advisory: "Perma records are generally public by default to anyone with the link."
     sources: ["https://perma.cc/docs/perma-link-creation"]
 
@@ -177,6 +186,7 @@
   inventory: []
   details:
     summary: "Self-hosted collection manager supporting multiple capture formats."
+    advisoryType: Access or retention
     advisory: "Authenticated captures and browser profile material can expose private account data."
     sources: ["https://docs.archivebox.io/dev/Security-Overview.html"]
 
@@ -188,11 +198,14 @@
   engine: null
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/preservation/archiving.md
   inventory: []
   details:
     summary: "Browser-based crawler with tools for comparing capture and replay."
+    advisoryType: Access or retention
+    advisory: "Authenticated Browsertrix profiles can contain temporary session cookies."
+    sources: ["https://crawler.docs.browsertrix.com/user-guide/browser-profiles/"]
 
 - id: visualping
   name: Visualping
@@ -207,6 +220,7 @@
   inventory: []
   details:
     summary: "Compare a selected region of a rendered page over time."
+    advisoryType: Access or retention
     advisory: "Change history can persist for months. Visualping documents one year for Business accounts."
     sources: ["https://help.visualping.io/en/articles/14476033"]
 
@@ -218,11 +232,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/preservation/monitoring.md
   inventory: []
   details:
     summary: "Track differences between successive page observations."
+    advisoryType: Data transfer
+    advisory: "Page Deltas lists Cloudflare R2 for snapshots and xAI for classifying and summarizing changes."
+    sources: ["https://pagedeltas.com/privacy"]
 
 - id: stillio
   name: Stillio
@@ -237,6 +254,7 @@
   inventory: []
   details:
     summary: "Schedule screenshots to retain a visual history of a page."
+    advisoryType: Access or retention
     advisory: "Sharing a webpage link grants access to all its screenshots, even when a specific one is selected."
     sources: ["https://support.stillio.com/article/30-share-urls-screenshots"]
 
@@ -248,11 +266,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/preservation/monitoring.md
   inventory: []
   details:
     summary: "Build event-driven workflows for monitoring and comparing source changes."
+    advisoryType: Access or retention
+    advisory: "Self-hosted agents can persist event data according to their retention schedule."
+    sources: ["https://github.com/huginn/huginn/blob/master/app/models/agent.rb"]
 
 - id: chromium-dash
   name: "Chromium Dash"
@@ -630,6 +651,7 @@
   inventory: []
   details:
     summary: Brave Search is a web search service. Compare coverage outside the largest indexes.
+    advisoryType: Data transfer
     advisory: "Optional local results use your IP address to estimate location."
     sources: ["https://search.brave.com/help/anonymous-local-results"]
 
@@ -641,11 +663,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
     summary: Mojeek is a web search service. Check whether smaller sites appear.
+    advisoryType: Telemetry or logs
+    advisory: "Mojeek logs request times, requested pages and potentially referrers."
+    sources: ["https://www.mojeek.com/about/privacy/"]
 
 - id: marginalia
   name: Marginalia Search
@@ -655,11 +680,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
     summary: Marginalia Search is a web search service. Look for personal and text-heavy pages.
+    advisoryType: Telemetry or logs
+    advisory: "Marginalia documents retaining access logs containing IP addresses for up to 24 hours."
+    sources: ["https://about.marginalia-search.com/article/privacy/"]
 
 - id: startpage
   name: Startpage
@@ -674,6 +702,7 @@
   inventory: []
   details:
     summary: Startpage is a web search service. Check provider overlap before counting corroboration.
+    advisoryType: Data transfer
     advisory: "Startpage forwards queries anonymously to partners such as Google and Bing."
     sources: ["https://support.startpage.com/hc/en-us/articles/4522435533844-What-is-the-relationship-between-Startpage-and-your-search-partners-like-Google-and-Microsoft-Bing"]
 
@@ -690,6 +719,7 @@
   inventory: []
   details:
     summary: Google Search is a web search service. Compare localized web and image results.
+    advisoryType: Access or retention
     advisory: "Account activity controls can retain searches and related location information."
     sources: ["https://support.google.com/accounts/answer/6139018?hl=en"]
 
@@ -706,6 +736,7 @@
   inventory: []
   details:
     summary: Bing is a web search service. Compare web and image rankings with Google.
+    advisoryType: Access or retention
     advisory: "Bing search history can include queries, dates and sites visited from results."
     sources: ["https://support.microsoft.com/en-us/bing/turn-search-history-off-or-on"]
 
@@ -717,8 +748,11 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
     summary: Yandex Search is a web search service. Compare regional results using public, non-sensitive material.
+    advisoryType: Access or retention
+    advisory: "Search personalization can use previous searches and clicks on results."
+    sources: ["https://yandex.com/support/search/en/search-results/settings"]

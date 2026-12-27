@@ -101,7 +101,8 @@ function save(r) {
 
 function advisory(r) {
   if (!r.details.advisory) return ""
-  return `<div class="advisory"><strong>${h(r.details.advisory)}</strong>
+  return `<div class="advisory" data-kind="${h(r.details.advisoryType || "")}">
+    <strong>${h(r.details.advisoryType || "Privacy notice")}</strong> ${h(r.details.advisory)}
     <a href="guide/research/privacy-advisories/#${h(r.id)}">Evidence and scope</a></div>`
 }
 
@@ -184,7 +185,7 @@ function detail(r) {
 function library() {
   const hits = sectionsFor(sections, params.q)
   const page = pageOf(hits)
-  return `<p><a href="collections/osint-research-toolkit/">OSINT Research Toolkit</a></p>
+  return `<p><a href="collections/osint-research-toolkit/">OSINT Research Toolkit</a> · <a href="guide/research/privacy-review/">Catalog privacy review</a></p>
     <h2>${hits.length} ${params.q ? "matching sections" : "articles"}</h2>
     ${slice(hits,page).map(s => {
       const pos = Math.max(0, s.text.toLowerCase().indexOf(params.q?.trim().split(/\s+/)[0]?.toLowerCase()) - 40)

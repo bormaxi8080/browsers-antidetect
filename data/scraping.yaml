@@ -11,6 +11,7 @@
   inventory: ["B085"]
   details:
     summary: "Python HTTP client for retrieving permitted resources and inspecting responses."
+    advisoryType: Historical finding
     advisory: "Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081)."
     sources: ["https://github.com/advisories/GHSA-9hjg-9r4m-mvj7"]
 
@@ -41,6 +42,7 @@
   inventory: ["P025"]
   details:
     summary: "Python crawling framework for structured data collection and processing."
+    advisoryType: Historical finding
     advisory: "Scrapy before 2.11.2 could expose local file data through unsafe redirect handling."
     sources: ["https://github.com/scrapy/scrapy/security/advisories/GHSA-23j4-mw76-5v7h"]
 
@@ -71,6 +73,7 @@
   inventory: ["P003"]
   details:
     summary: "Crawler framework with HTTP and browser-backed processing options."
+    advisoryType: Access or retention
     advisory: "Local Crawlee runs can persist extracted data in the working directory."
     sources: ["https://crawlee.dev/js/docs/introduction/saving-data"]
 
@@ -87,6 +90,7 @@
   inventory: ["P002"]
   details:
     summary: "Hosted platform for scheduling, storing and reviewing collection runs."
+    advisoryType: Access or retention
     advisory: "Anyone with a resource ID may read data when the corresponding sharing mode is enabled."
     sources: ["https://docs.apify.com/account/collaboration/general-resource-access"]
 
@@ -160,6 +164,7 @@
   inventory: []
   details:
     summary: "Web content conversion for structured and model-ready output."
+    advisoryType: Data transfer
     advisory: "Hosted scraping can involve third-party data providers. Check routing and zero retention settings."
     sources: ["https://docs.firecrawl.dev/features/scrape"]
 
@@ -185,11 +190,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P021"]
   details:
     summary: "Model-assisted pipeline for extracting structured fields from documents."
+    advisoryType: Telemetry or logs
+    advisory: "The Python project discloses usage telemetry with an opt-out."
+    sources: ["https://github.com/scrapegraphai/scrapegraph-ai"]
 
 - id: scrapeserv
   name: ScrapeServ
@@ -241,11 +249,14 @@
   engine: null
   license: BSD-3-Clause
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/parsers.md
   inventory: []
   details:
     summary: "Python toolkit for processing XML and HTML with XPath support."
+    advisoryType: Historical finding
+    advisory: "Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066)."
+    sources: ["https://github.com/advisories/GHSA-vfmq-68hx-4jfw"]
 
 - id: cheerio
   name: "Cheerio"
@@ -274,6 +285,7 @@
   inventory: ["P023"]
   details:
     summary: "Service returning search result fields, snippets and associated metadata."
+    advisoryType: Telemetry or logs
     advisory: "SearchApi logs full IP addresses for account access checks."
     sources: ["https://www.searchapi.io/legal/privacy"]
 
@@ -290,6 +302,7 @@
   inventory: ["P029"]
   details:
     summary: "Browser and cloud workflows for selecting and exporting page fields."
+    advisoryType: Data transfer
     advisory: "Thunderbit says extraction sends target page HTML to Google Gemini for processing."
     sources: ["https://thunderbit.com/privacy-policy"]
 
@@ -306,5 +319,6 @@
   inventory: ["P032"]
   details:
     summary: "Connect triggers, processing steps and downstream actions in a workflow."
+    advisoryType: Access or retention
     advisory: "Zap history retains automation run data. The retention period depends on plan and settings."
     sources: ["https://help.zapier.com/hc/en-us/articles/8496327478413-Customize-data-retention-in-Zapier"]

@@ -1,0 +1,268 @@
+# Catalog privacy review
+
+Snapshot of 200 records on 27 December 2026. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+
+## Evidence standard
+
+We screened catalog descriptions and reviewed public documentation, privacy notices, maintainer advisories and independent reports where available. The five earlier notices are included. We did not run product binaries, inspect private user data or measure network traffic. Some product pages were unavailable. A primary link identifies the resource and does not certify its availability.
+
+1. Match the publisher, package, platform and feature. Do not inherit a finding from a similarly named project.
+2. Separate a published policy from a measured finding. Preserve fixes and disputed scope. A documented transfer can be legitimate.
+3. Follow each linked notice to the underlying evidence. Check current release settings before making a deployment decision.
+
+| Result | Records |
+| --- | ---: |
+| Open question | 66 |
+| Access or retention | 31 |
+| Reference | 27 |
+| Data transfer | 23 |
+| Telemetry or logs | 18 |
+| Historical finding | 13 |
+| Component | 13 |
+| Scope limitation | 5 |
+| Source gap | 3 |
+| Sensitive use warning | 1 |
+
+**Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
+
+[Advisories and sources](privacy-advisories.md) · [Review queue](https://github.com/bormaxi8080/browsers-antidetect/blob/main/TODO.md#catalog-privacy-review-queue)
+
+## Browsers
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [Apple Safari](https://www.apple.com/safari/) | Data transfer | [Search suggestions on Mac can disclose text to the search provider before you submit it.](privacy-advisories.md#apple-safari) |
+| [Arc](https://arc.net/) | Historical finding | [Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users.](privacy-advisories.md#arc) |
+| [Basilisk](https://www.basilisk-browser.org/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
+| [Blisk](https://blisk.io/) | Open question | Separate licensing traffic from testing captures and verify shared preview access. |
+| [Brave](https://brave.com/shields/) | Historical finding | [Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110.](privacy-advisories.md#brave) |
+| [Bromite](https://github.com/bromite/bromite/releases) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Chromium](https://www.chromium.org/chromium-projects/) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Cromite](https://github.com/uazo/cromite) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Dia](https://www.diabrowser.com/) | Data transfer | [AI requests can send prompts and relevant page content to external model providers.](privacy-advisories.md#dia) |
+| [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) | Historical finding | [Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022.](privacy-advisories.md#duckduckgo) |
+| [Epic Privacy Browser](https://epicbrowser.com/) | Open question | Identify any network intermediaries and verify proxy retention by edition. |
+| [Falkon](https://www.falkon.org/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
+| [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) | Telemetry or logs | [Firefox Focus reports a daily usage ping with limited technical and interaction data.](privacy-advisories.md#firefox-focus) |
+| [Floorp](https://floorp.app/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [FREE Browser](https://github.com/woheller69/browser) | Open question | Identify any network intermediaries and verify proxy retention by edition. |
+| [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
+| [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Google Chrome](https://www.google.com/chrome/) | Data transfer | [Enhanced Safe Browsing sends visited URLs and samples of page content to Google.](privacy-advisories.md#google-chrome) |
+| [Helium](https://helium.computer/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [iCab for Mac](https://www.icab.de/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
+| [Ladybird](https://ladybird.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [LibreWolf](https://librewolf.net/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Lunascape](https://www.lunascape.org/en/download) | Open question | Disambiguate editions and check the current publisher, data processor and account handling. |
+| [Lynx](https://lynx.invisible-island.net/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [Maxthon](https://www.maxthon.com/) | Historical finding | [Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope.](privacy-advisories.md#maxthon) |
+| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Historical finding | [Historical privacy concern (2020). Researchers observed transmission of a device identifier.](privacy-advisories.md#microsoft-edge) |
+| [Min](https://minbrowser.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [Mozilla Firefox](https://www.firefox.com/en-US/) | Telemetry or logs | [Firefox telemetry can send device details and feature interactions to Mozilla.](privacy-advisories.md#mozilla-firefox) |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [NetSurf](https://www.netsurf-browser.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [Nook](https://github.com/nook-browser/Nook) | Open question | A telemetry-related file is not evidence of transmission. Trace release configuration and opt-out documentation. |
+| [Nyxt](https://nyxt.atlas.engineer/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [Onion Browser](https://onionbrowser.com/) | Scope limitation | [On iOS some embedded audio or video traffic may bypass Tor.](privacy-advisories.md#onion-browser) |
+| [Opera](https://www.opera.com/features) | Data transfer | [Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement.](privacy-advisories.md#opera) |
+| [Opera GX](https://www.opera.com/gx) | Telemetry or logs | [Ad personalization can use an installation ID and broad browsing interests with consent.](privacy-advisories.md#opera-gx) |
+| [Orion](https://orionbrowser.com/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Pale Moon](https://www.palemoon.org/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Polypane](https://polypane.app/) | Open question | Separate licensing traffic from testing captures and verify shared preview access. |
+| [qutebrowser](https://qutebrowser.org/) | Open question | Verify session recovery, local history, default external requests and diagnostic storage. |
+| [Safari Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) | Data transfer | [Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks.](privacy-advisories.md#samsung-browser) |
+| [SeaMonkey](https://www.seamonkey-project.org/) | Open question | Review search suggestions, location provider and crash report defaults on supported platforms. |
+| [SigmaOS](https://sigmaos.com/) | Open question | Disambiguate editions and check the current publisher, data processor and account handling. |
+| [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Source gap | Could not verify a product-specific data policy from the catalog link. Confirm operator and retention. |
+| [The Hound](https://truth-hounds.org/the-hound/) | Scope limitation | [The publisher describes an integrated proxy routing traffic through servers in Hungary.](privacy-advisories.md#the-hound) |
+| [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Historical finding | [Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.](privacy-advisories.md#tor-browser) |
+| [UC Browser](https://www.ucweb.com/) | Historical finding | [Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed.](privacy-advisories.md#uc-browser) |
+| [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Open question | Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. |
+| [Vivaldi](https://vivaldi.com/features/) | Telemetry or logs | [Vivaldi’s privacy policy describes a daily check-in with an installation profile ID.](privacy-advisories.md#vivaldi) |
+| [Waterfox](https://www.waterfox.com/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+| [Yandex Browser](https://browser.yandex.com/) | Sensitive use warning | [Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified.](privacy-advisories.md#yandex-browser) |
+| [Zen](https://zen-browser.app/) | Open question | Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. |
+
+## Antidetect browsers and profile tools
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [AdsPower](https://help.adspower.com/docs/global_settings) | Historical finding | [Supply chain incident (January 2025). Compromised wallet extensions reached some users.](privacy-advisories.md#adspower) |
+| [AliasMode](https://aliasmode.com/privacy/) | Data transfer | [Cloud mode synchronizes encrypted profiles and keeps deleted profiles in trash for 30 days.](privacy-advisories.md#aliasmode) |
+| [Camoucat](https://camoubrowser.com/) | Open question | Review account sync, container boundaries and what remains shared on the host device. |
+| [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Access or retention | [Profile cookies, local storage, cache and history persist across restarts.](privacy-advisories.md#cloakbrowser-manager) |
+| [Dolphin Anty](https://dolphin-anty.com/) | Data transfer | [Cloud synchronization stores browser profile data on Dolphin servers.](privacy-advisories.md#dolphin-anty) |
+| [Donut Browser](https://donutbrowser.com/) | Access or retention | [Donut stores profile cookies, logins and history on disk.](privacy-advisories.md#donut-browser) |
+| [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) | Open question | Review account sync, container boundaries and what remains shared on the host device. |
+| [Ghost Browser](https://ghostbrowser.com/) | Open question | Review account sync, container boundaries and what remains shared on the host device. |
+| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Data transfer | [Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud.](privacy-advisories.md#gologin) |
+| [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) | Data transfer | [Profile data and settings can synchronize through encrypted cloud storage.](privacy-advisories.md#incogniton) |
+| [Kameleo](https://developer.kameleo.io/concepts/teamwork/) | Data transfer | [Cloud profiles reside on Kameleo servers. Local workspaces and exported profiles leave separate copies.](privacy-advisories.md#kameleo) |
+| [MoreLogin](https://www.morelogin.com/) | Access or retention | [Cookie synchronization can save generated cookies when a profile closes.](privacy-advisories.md#morelogin) |
+| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) | Data transfer | [Cloud profiles can make cookies and session data available across authorized devices.](privacy-advisories.md#multilogin) |
+| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) | Data transfer | [Mobile cloud profiles synchronize across devices when stopped.](privacy-advisories.md#octo-browser) |
+| [SessionBox](https://sessionbox.io/) | Telemetry or logs | [SessionBox reports using Google Analytics for usage data and generating crash logs.](privacy-advisories.md#sessionbox) |
+
+## Remote and cloud browsers
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [Browser.lol](https://browser.lol/en) | Telemetry or logs | [The remote browser service processes client IP addresses, device attributes and session identifiers.](privacy-advisories.md#browser-lol) |
+| [Browserless](https://docs.browserless.io/) | Access or retention | [BrowserQL Session Replay can capture keyboard activity, console logs and page changes.](privacy-advisories.md#browserless) |
+| [Browserling](https://www.browserling.com/) | Open question | Separate guest reset from host logs, optional recordings and operator access. |
+| [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) | Access or retention | [Recorded sessions can include DOM changes, interactions or video.](privacy-advisories.md#hyperbrowser) |
+| [n.eko](https://neko.m1k1o.net/) | Access or retention | [Room participants can share control, and deployments can record session activity.](privacy-advisories.md#n-eko) |
+| [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Open question | Separate guest reset from host logs, optional recordings and operator access. |
+| [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Access or retention | [TestMu AI documents video recording as enabled by default for Selenium tests.](privacy-advisories.md#testmu-ai) |
+
+## Automation and agents
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [Alibaba Page Agent](https://github.com/alibaba/page-agent) | Data transfer | [The test API processes data via Alibaba Cloud. A configured remote model receives task data.](privacy-advisories.md#alibaba-page-agent) |
+| [Blood Browser](https://bloodbrowser.context.dev/) | Source gap | Project site unavailable during review. Verify worker logs, profile persistence and deletion in the released build. |
+| [Browser Harness](https://github.com/browser-use/browser-harness) | Telemetry or logs | [The Browser Harness CLI documents opt-out anonymous telemetry.](privacy-advisories.md#browser-harness) |
+| [Browser Harness JS](https://github.com/browser-use/browser-harness-js) | Open question | Identify the JS package’s own telemetry and network clients. The separate CLI disclosure is insufficient. |
+| [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
+| [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) | Scope limitation | [Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies.](privacy-advisories.md#chatgpt-atlas) |
+| [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) | Scope limitation | [Exposed remote debugging can compromise browser cookies. Chrome tightened defaults in version 136.](privacy-advisories.md#chrome-devtools-protocol) |
+| [Comet](https://www.perplexity.ai/comet) | Historical finding | [Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025.](privacy-advisories.md#comet) |
+| [CUAWright](https://github.com/microsoft/CUAWright) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
+| [ego(lite)](https://lite.ego.app/) | Access or retention | [Connected agents can use accounts already signed in to ego(lite).](privacy-advisories.md#ego-lite) |
+| [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
+| [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
+| [Lightpanda](https://github.com/lightpanda-io/browser) | Telemetry or logs | [Lightpanda discloses open-source browser usage telemetry and crash reports.](privacy-advisories.md#lightpanda) |
+| [Linked Helper](https://www.linkedhelper.com/) | Access or retention | [Standalone Linked Helper stores collected account data in a local database.](privacy-advisories.md#linked-helper) |
+| [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Access or retention | [The default persistent profile can retain signed-in sessions between tasks.](privacy-advisories.md#microsoft-playwright-mcp) |
+| [Mini-browser](https://github.com/runablehq/mini-browser) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
+| [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [NanoBrowser](https://github.com/nanobrowser/nanobrowser) | Data transfer | [AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled.](privacy-advisories.md#nanobrowser) |
+| [Noi](https://github.com/lencx/Noi) | Open question | Verify account context boundaries, backend selection and session persistence by release. |
+| [OpenTabs](https://github.com/opentabs-dev/opentabs) | Telemetry or logs | [OpenTabs discloses opt-out anonymous telemetry and a local audit log.](privacy-advisories.md#opentabs) |
+| [Playwright](https://playwright.dev/docs/browsers) | Access or retention | [Saved traces may expose request and response bodies, headers and page state.](privacy-advisories.md#playwright) |
+| [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
+| [Puppeteer](https://pptr.dev/faq) | Access or retention | [Optional protocol debugging logs can include sensitive browser information.](privacy-advisories.md#puppeteer) |
+| [Puppeteer examples](https://github.com/puppeteer/examples) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
+| [Pydoll](https://github.com/autoscrape-labs/pydoll) | Open question | Inspect library defaults independently of operator-configured destinations and logs. |
+| [ROM](https://github.com/Rxflex/rom) | Open question | Verify account context boundaries, backend selection and session persistence by release. |
+| [Selenium WebDriver](https://www.selenium.dev/documentation/webdriver/) | Telemetry or logs | [Selenium Manager reports usage statistics to Plausible unless opted out.](privacy-advisories.md#selenium-webdriver) |
+| [Selenium Wire](https://github.com/wkeeling/selenium-wire) | Access or retention | [Captured requests and responses are written to the system temporary directory by default.](privacy-advisories.md#selenium-wire) |
+| [SeleniumBase](https://seleniumbase.io/) | Access or retention | [Test failures can save screenshots and logs in the local latest_logs directory.](privacy-advisories.md#seleniumbase) |
+| [Skyvern](https://github.com/Skyvern-AI/skyvern) | Telemetry or logs | [Skyvern documents usage telemetry with an opt-out for self-hosted instances.](privacy-advisories.md#skyvern) |
+| [Tandem Browser](https://github.com/hydro13/tandem-browser) | Access or retention | [The agent can share the browser’s active tabs, cookies and signed-in sessions.](privacy-advisories.md#tandem-browser) |
+| [Vibetest MCP](https://github.com/browser-use/vibetest-use) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
+| [WebDriver BiDi](https://www.w3.org/TR/webdriver-bidi/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [WebDriver Classic](https://www.w3.org/TR/webdriver2/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+
+## Web extraction
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [Apify](https://docs.apify.com/) | Access or retention | [Anyone with a resource ID may read data when the corresponding sharing mode is enabled.](privacy-advisories.md#apify) |
+| [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [Cheerio](https://cheerio.js.org/docs/basics/loading/) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [Colly](https://github.com/gocolly/colly) | Open question | Inspect library defaults independently of operator-configured destinations and logs. |
+| [Crawlee](https://crawlee.dev/js/docs/quick-start) | Access or retention | [Local Crawlee runs can persist extracted data in the working directory.](privacy-advisories.md#crawlee) |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | Data transfer | [Hosted scraping can involve third-party data providers. Check routing and zero retention settings.](privacy-advisories.md#firecrawl) |
+| [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple) | Open question | Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. |
+| [lxml](https://lxml.de/parsing.html) | Historical finding | [Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066).](privacy-advisories.md#lxml) |
+| [Pipet](https://github.com/bjesus/pipet) | Open question | Inspect library defaults independently of operator-configured destinations and logs. |
+| [Readability](https://github.com/mozilla/readability) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [Requests](https://requests.readthedocs.io/en/latest/) | Historical finding | [Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081).](privacy-advisories.md#requests) |
+| [RSSHub](https://github.com/DIYgod/RSSHub) | Open question | Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. |
+| [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Telemetry or logs | [The Python project discloses usage telemetry with an opt-out.](privacy-advisories.md#scrapegraphai) |
+| [ScrapeServ](https://github.com/goodreasonai/ScrapeServ) | Open question | Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. |
+| [Scrapy](https://docs.scrapy.org/en/latest/topics/dynamic-content.html) | Historical finding | [Scrapy before 2.11.2 could expose local file data through unsafe redirect handling.](privacy-advisories.md#scrapy) |
+| [SearchApi](https://www.searchapi.io/docs/google) | Telemetry or logs | [SearchApi logs full IP addresses for account access checks.](privacy-advisories.md#searchapi) |
+| [Thunderbit](https://thunderbit.com/blog/scraping-content-from-other-websites) | Data transfer | [Thunderbit says extraction sends target page HTML to Google Gemini for processing.](privacy-advisories.md#thunderbit) |
+| [Trafilatura](https://github.com/adbar/trafilatura) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [WebMainBench](https://github.com/opendatalab/WebMainBench) | Open question | Review saved test artifacts and report uploads by runner. |
+| [Xberg](https://github.com/xberg-io/xberg) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [Zapier](https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide) | Access or retention | [Zap history retains automation run data. The retention period depends on plan and settings.](privacy-advisories.md#zapier) |
+
+## Research extensions
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [Awesome Browser Extensions for OSINT](https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Chameleon](https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/) | Data transfer | [The optional time zone IP check contacts ipapi.co.](privacy-advisories.md#chameleon) |
+| [Chrome extension source viewer](https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin) | Open question | Check store lookup destinations and local handling of downloaded packages. |
+| [ClearURLs](https://addons.mozilla.org/en-US/firefox/addon/clearurls/) | Open question | Publisher disclosure alone cannot verify rule update requests or package integrity. |
+| [Hunchly](https://hunch.ly/) | Access or retention | [Active capture records visited pages, URLs, timestamps and full-page images.](privacy-advisories.md#hunchly) |
+| [IP Address and Domain Information](https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/) | Data transfer | [A lookup may send the current hostname to DNSlytics and add new names to its database.](privacy-advisories.md#dnslytics) |
+| [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/) | Open question | Publisher disclosure alone cannot verify rule update requests or package integrity. |
+| [NoScript](https://addons.mozilla.org/en-US/firefox/addon/noscript/) | Data transfer | [Using Site Info sends the selected domain to NoScript after a one-time prompt.](privacy-advisories.md#noscript) |
+| [Resurrect Pages](https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/) | Open question | Confirm active cache providers and which parts of a URL are submitted on demand. |
+| [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) | Telemetry or logs | [The Firefox extension policy describes usage statistics and automatic error reports.](privacy-advisories.md#tampermonkey) |
+| [Wayback Machine](https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak) | Data transfer | [Optional automatic saving can submit visited pages or bookmarks to the Internet Archive.](privacy-advisories.md#wayback-machine) |
+| [Zeeschuimer](https://github.com/digitalmethodsinitiative/zeeschuimer) | Access or retention | [Active collection can retain social platform items and export them to a 4CAT instance.](privacy-advisories.md#zeeschuimer) |
+
+## Research tools and references
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [AmIUnique](https://amiunique.org/) | Telemetry or logs | [The fingerprint study uses a four-month cookie to link repeat measurements.](privacy-advisories.md#amiunique) |
+| [ArchiveBox](https://archivebox.io/) | Access or retention | [Authenticated captures and browser profile material can expose private account data.](privacy-advisories.md#archivebox) |
+| [Bing](https://www.bing.com/) | Access or retention | [Bing search history can include queries, dates and sites visited from results.](privacy-advisories.md#bing) |
+| [Blacklight](https://themarkup.org/blacklight) | Access or retention | [The Markup documented a 24–48 hour scan result cache in 2024.](privacy-advisories.md#blacklight) |
+| [Blink](https://www.chromium.org/blink/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
+| [Brave Search](https://search.brave.com/) | Data transfer | [Optional local results use your IP address to estimate location.](privacy-advisories.md#brave-search) |
+| [Browser Release Calendar](https://browsercalendar.com/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Browser Versions](https://patrickbrosset.com/lab/browser-versions/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Browsersl.ist](https://browsersl.ist/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Browserslist](https://github.com/browserslist/browserslist) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [Browsertrix Crawler](https://crawler.docs.browsertrix.com/user-guide/qa/) | Access or retention | [Authenticated Browsertrix profiles can contain temporary session cookies.](privacy-advisories.md#browsertrix-crawler) |
+| [Choosing the Right Browser for Your Investigations](https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Chrome for Testing data files](https://github.com/GoogleChromeLabs/chrome-for-testing) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Chrome Releases](https://chromereleases.googleblog.com/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Chrome VersionHistory API](https://developer.chrome.com/docs/web-platform/versionhistory/reference) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Chromium Dash](https://chromiumdash.appspot.com/releases) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [CreepJS](https://github.com/abrahamjuliot/creepjs) | Open question | Separate local observations from remote reporting and retained test identifiers. |
+| [EFF Cover Your Tracks](https://coveryourtracks.eff.org/about) | Telemetry or logs | [The fingerprint test collects browser attributes and a hashed IP value for research.](privacy-advisories.md#eff-cover-your-tracks) |
+| [Firefox release archive](https://www.firefox.com/en-US/releases/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Firefox Release Calendar](https://whattrainisitnow.com/calendar/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Gecko](https://source.firefox.dev/docs/overview/gecko.html) | Component | Attribute collection to the embedding application and version before warning about an engine. |
+| [Google Search](https://www.google.com/) | Access or retention | [Account activity controls can retain searches and related location information.](privacy-advisories.md#google-search) |
+| [Huginn](https://github.com/huginn/huginn) | Access or retention | [Self-hosted agents can persist event data according to their retention schedule.](privacy-advisories.md#huginn) |
+| [Internet Archive Wayback Machine](https://web.archive.org/) | Historical finding | [In 2024 an Internet Archive breach exposed email addresses, screen names and password hashes.](privacy-advisories.md#internet-archive-wayback-machine) |
+| [isbot](https://github.com/omrilotan/isbot) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [JA3](https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/) | Open question | A TLS client pattern can correlate similar software. Require deployment evidence before attributing individual tracking. |
+| [JA4+](https://foxio.io/blog/ja4-network-fingerprinting) | Scope limitation | [The JA4H component can support linking activity across requests on a site.](privacy-advisories.md#ja4-plus) |
+| [JavaScriptCore](https://docs.webkit.org/Deep%20Dive/JSC/JavaScriptCore.html) | Component | Attribute collection to the embedding application and version before warning about an engine. |
+| [Marginalia Search](https://marginalia-search.com/) | Telemetry or logs | [Marginalia documents retaining access logs containing IP addresses for up to 24 hours.](privacy-advisories.md#marginalia) |
+| [MDN browser compatibility data](https://github.com/mdn/browser-compat-data) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Microsoft Edge stable channel notes](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Mojeek](https://www.mojeek.com/) | Telemetry or logs | [Mojeek logs request times, requested pages and potentially referrers.](privacy-advisories.md#mojeek) |
+| [OpenWPM](https://github.com/openwpm/OpenWPM) | Access or retention | [Configured measurements can write profile cookies to the crawl database.](privacy-advisories.md#openwpm) |
+| [Page Deltas](https://pagedeltas.com/) | Data transfer | [Page Deltas lists Cloudflare R2 for snapshots and xAI for classifying and summarizing changes.](privacy-advisories.md#page-deltas) |
+| [PeekVoya](https://peekvoya.com/) | Source gap | Could not verify a product-specific data policy from the catalog link. Confirm operator and retention. |
+| [Perma.cc](https://perma.cc/about) | Access or retention | [Perma records are generally public by default to anyone with the link.](privacy-advisories.md#perma-cc) |
+| [PrivacyTests](https://privacytests.org/) | Open question | Separate local observations from remote reporting and retained test identifiers. |
+| [Public API Lists](https://github.com/public-api-lists/public-api-lists) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Safari release notes](https://developer.apple.com/documentation/safari-release-notes) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [SpiderMonkey](https://spidermonkey.dev/docs/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
+| [Startpage](https://www.startpage.com/) | Data transfer | [Startpage forwards queries anonymously to partners such as Google and Bing.](privacy-advisories.md#startpage) |
+| [Stillio](https://www.stillio.com/) | Access or retention | [Sharing a webpage link grants access to all its screenshots, even when a specific one is selected.](privacy-advisories.md#stillio) |
+| [Truth Hounds OSINT Tools Guide](https://truth-hounds.org/osint-tools/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php) | Open question | Inventory bundled packages by image and version before attributing browser behavior to the distribution. |
+| [V8](https://v8.dev/docs) | Component | Attribute collection to the embedding application and version before warning about an engine. |
+| [Visualping](https://visualping.io/) | Access or retention | [Change history can persist for months. Visualping documents one year for Business accounts.](privacy-advisories.md#visualping) |
+| [web-platform-tests](https://github.com/web-platform-tests/wpt) | Open question | Review saved test artifacts and report uploads by runner. |
+| [WebKit](https://docs.webkit.org/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
+| [Yandex Search](https://yandex.com/) | Access or retention | [Search personalization can use previous searches and clicks on results.](privacy-advisories.md#yandex-search) |
+
+## Publications
+
+| Entry and primary link | Review result | Evidence or remaining question |
+| --- | --- | --- |
+| [Assessing Web Fingerprinting Risk · WWW 2024](https://research.google/pubs/assessing-web-fingerprinting-risk/) | Reference | Research citation. The publication is not an installed product. |
+| [Beyond the Crawl, WWW 2025](https://research.google/pubs/beyond-the-crawl-unmasking-browser-fingerprinting-in-real-user-interactions/) | Reference | Research citation. The publication is not an installed product. |
+| [FP-Scanner · USENIX Security 2018](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) | Reference | Research citation. The publication is not an installed product. |
+| [FP-STALKER · 2018](https://ieeexplore.ieee.org/document/8418634/) | Reference | Research citation. The publication is not an installed product. |
+| [Mozilla · Fingerprinting in the Wild · 2026](https://fingerprinting.study/) | Reference | Research citation. The publication is not an installed product. |
+| [State of the Krawlers, USENIX Security 2024](https://www.usenix.org/conference/usenixsecurity24/presentation/stafeev) | Reference | Research citation. The publication is not an installed product. |
+| [Taming the Shape Shifter · 2020](https://researchconnect.stonybrook.edu/en/publications/short-paper-taming-the-shape-shifter-detecting-anti-fingerprintin/) | Reference | Research citation. The publication is not an installed product. |
+| [W3C · Mitigating Browser Fingerprinting in Web Specifications](https://www.w3.org/TR/fingerprinting-guidance/) | Reference | Research citation. The publication is not an installed product. |

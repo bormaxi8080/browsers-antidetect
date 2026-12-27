@@ -16,6 +16,7 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://chromereleases.googleblog.com/"
+    advisoryType: Data transfer
     advisory: "Enhanced Safe Browsing sends visited URLs and samples of page content to Google."
     sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/", "https://support.google.com/chrome/answer/13844634?hl=en"]
 
@@ -56,6 +57,7 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     channels: ["Stable", "Beta", "Nightly", "ESR"]
     releases: "https://www.firefox.com/en-US/releases/"
+    advisoryType: Telemetry or logs
     advisory: "Firefox telemetry can send device details and feature interactions to Mozilla."
     sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/", "https://support.mozilla.org/en-US/kb/technical-and-interaction-data"]
 
@@ -77,6 +79,7 @@
     variants: [{"platforms": ["macOS", "iOS", "iPadOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     channels: ["Stable"]
     releases: "https://developer.apple.com/documentation/safari-release-notes"
+    advisoryType: Data transfer
     advisory: "Search suggestions on Mac can disclose text to the search provider before you submit it."
     sources: ["https://webkit.org/project/", "https://support.apple.com/guide/safari/customize-searching-ibrwe75c2a3c/mac"]
 
@@ -98,6 +101,7 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
+    advisoryType: Historical finding
     advisory: "Historical privacy concern (2020). Researchers observed transmission of a device identifier."
     sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf"]
 
@@ -109,7 +113,7 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B074"]
   details:
@@ -117,7 +121,9 @@
     publisher: "Opera"
     model: "Proprietary"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
-    sources: ["https://www.opera.com/download"]
+    advisoryType: Data transfer
+    advisory: "Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement."
+    sources: ["https://www.opera.com/download", "https://www.opera.com/legal/privacy"]
 
 - id: opera-gx
   name: "Opera GX"
@@ -132,6 +138,7 @@
   inventory: ["B075"]
   details:
     summary: "Opera edition with controls for memory, processor use and visual customization."
+    advisoryType: Telemetry or logs
     advisory: "Ad personalization can use an installation ID and broad browsing interests with consent."
     sources: ["https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/"]
 
@@ -152,6 +159,7 @@
     model: "Mixed"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable"]
+    advisoryType: Telemetry or logs
     advisory: "Vivaldi’s privacy policy describes a daily check-in with an installation profile ID."
     sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/"]
 
@@ -169,6 +177,7 @@
   aliases: ["Samsung Internet"]
   details:
     summary: "Samsung’s browser with Secret Mode and content blocking on supported devices."
+    advisoryType: Data transfer
     advisory: "Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks."
     sources: ["https://www.samsung.com/us/account/customization-service/"]
 
@@ -185,6 +194,7 @@
   inventory: ["B106"]
   details:
     summary: "Browser with built-in checks for suspected phishing pages."
+    advisoryType: Sensitive use warning
     advisory: "Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified."
     sources: ["https://localmess.github.io/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf"]
 
@@ -204,6 +214,7 @@
     publisher: "DuckDuckGo"
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"], "engine": "Android WebView", "javascript": null}]
     releases: "https://github.com/duckduckgo/apple-browsers/releases"
+    advisoryType: Historical finding
     advisory: "Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022."
     sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/"]
 
@@ -225,6 +236,7 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Nightly"]
     releases: "https://brave.com/latest/"
+    advisoryType: Historical finding
     advisory: "Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110."
     sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974"]
 
@@ -245,6 +257,7 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux", "Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     channels: ["Stable"]
+    advisoryType: Historical finding
     advisory: "Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update."
     sources: ["https://www.torproject.org/download/", "https://blog.torproject.org/tor-browser-607-released/"]
 
@@ -274,11 +287,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
     summary: "Minimal mobile browser with a prominent control for clearing browsing data."
+    advisoryType: Telemetry or logs
+    advisory: "Firefox Focus reports a daily usage ping with limited technical and interaction data."
+    sources: ["https://www.mozilla.org/en-US/privacy/firefox-focus/"]
 
 - id: onion-browser
   name: "Onion Browser"
@@ -293,6 +309,7 @@
   inventory: ["B072"]
   details:
     summary: "Tor browsing on Apple mobile devices with controls for short-lived tabs."
+    advisoryType: Scope limitation
     advisory: "On iOS some embedded audio or video traffic may bypass Tor."
     sources: ["https://onionbrowser.com/about"]
 
@@ -474,6 +491,7 @@
   inventory: ["B033"]
   details:
     summary: "Browser with a built-in assistant that can work across tabs."
+    advisoryType: Data transfer
     advisory: "AI requests can send prompts and relevant page content to external model providers."
     sources: ["https://trust.diabrowser.com/faq"]
 
@@ -547,6 +565,7 @@
   inventory: ["B007"]
   details:
     summary: "Workspace browser with an announced desktop transition. Check the dated support notice."
+    advisoryType: Historical finding
     advisory: "Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users."
     sources: ["https://arc.net/blog/investing-in-security"]
 
@@ -759,6 +778,7 @@
   inventory: ["B060"]
   details:
     summary: "Cross-device browser with optional synchronization across operating systems."
+    advisoryType: Historical finding
     advisory: "Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope."
     sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml"]
 
@@ -803,6 +823,7 @@
   inventory: ["B098"]
   details:
     summary: "Browser with separate desktop and mobile distribution channels."
+    advisoryType: Historical finding
     advisory: "Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed."
     sources: ["https://citizenlab.ca/research/a-tough-nut-to-crack-look-privacy-and-security-issues-with-uc-browser/"]
 
@@ -882,5 +903,6 @@
       - macOS
       engine: null
       javascript: null
+    advisoryType: Scope limitation
     advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
     sources: ["https://truth-hounds.org/the-hound/"]

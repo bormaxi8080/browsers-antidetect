@@ -19,7 +19,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] Reconcile Vivaldi’s [ID migration proposal](https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/) with the current policy and separate desktop and mobile measurements. Confirm Samsung settings by region and Onion Browser behavior with current iOS and Orbot.
 - [ ] Verify current DuckDuckGo ad measurement exceptions. Distinguish Brave’s regular window from Tor windows and reproduce only against controlled test pages.
-- [ ] Verify family and channel differences before extending notices to Opera desktop, Firefox Developer Edition, Firefox Focus, Chromium, Chrome for Testing or Safari Technology Preview. Do not infer behavior from a shared engine.
+- [ ] Verify channel differences before extending notices to Firefox Developer Edition, Chromium, Chrome for Testing or Safari Technology Preview. Compare Opera and Focus policy statements to current builds. Do not infer behavior from a shared engine.
 
 ## Automation and hosted profile follow-up
 
@@ -32,8 +32,38 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] Verify Nook telemetry implementation and release flags. The presence of a telemetry-related filename alone proves nothing about transmission. Verify manager and engine separately for CloakBrowser.
 - [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Verify Resurrect Pages providers, ClearURLs rules delivery and LocalCDN update behavior.
-- [ ] Separate Yandex Search web history from the app. Establish retention for PeekVoya, Marginalia, Mojeek and search APIs by plan. Check deployment-specific privacy for Browsertrix Crawler separately from hosted Browsertrix.
+- [ ] Separate Yandex Search web history from the app. Establish retention for PeekVoya and search APIs by plan. Verify published Marginalia and Mojeek retention rules independently. Recheck hosted Browsertrix separately from the crawler.
 - [ ] Recheck service-specific masking for Stillio, Visualping, Hunchly and Zeeschuimer exports and identify where deleted copies persist. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
+
+## Catalog privacy review queue
+
+See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
+
+- [ ] Check vendor telemetry exclusions against release builds, update checks and optional crash reporting. — [Helium](https://helium.computer/), [LibreWolf](https://librewolf.net/), [Mullvad Browser](https://mullvad.net/en/browser), [Pale Moon](https://www.palemoon.org/), [Waterfox](https://www.waterfox.com/), [Zen](https://zen-browser.app/), [Orion](https://orionbrowser.com/).
+- [ ] Review search suggestions, location provider and crash report defaults on supported platforms. — [iCab for Mac](https://www.icab.de/), [Basilisk](https://www.basilisk-browser.org/), [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/), [Falkon](https://www.falkon.org/), [SeaMonkey](https://www.seamonkey-project.org/).
+- [ ] Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. — [Bromite](https://github.com/bromite/bromite/releases), [Cromite](https://github.com/uazo/cromite), [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium), [Chromium](https://www.chromium.org/chromium-projects/), [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/), [Safari Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes), [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/), [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html).
+- [ ] Verify session recovery, local history, default external requests and diagnostic storage. — [Min](https://minbrowser.org/), [Floorp](https://floorp.app/), [qutebrowser](https://qutebrowser.org/), [Lynx](https://lynx.invisible-island.net/), [NetSurf](https://www.netsurf-browser.org/), [Nyxt](https://nyxt.atlas.engineer/), [Ladybird](https://ladybird.org/).
+- [ ] Separate licensing traffic from testing captures and verify shared preview access. — [Blisk](https://blisk.io/), [Polypane](https://polypane.app/).
+- [ ] Identify any network intermediaries and verify proxy retention by edition. — [Epic Privacy Browser](https://epicbrowser.com/), [FREE Browser](https://github.com/woheller69/browser).
+- [ ] A telemetry-related file is not evidence of transmission. Trace release configuration and opt-out documentation. — [Nook](https://github.com/nook-browser/Nook).
+- [ ] Disambiguate editions and check the current publisher, data processor and account handling. — [Lunascape](https://www.lunascape.org/en/download), [SigmaOS](https://sigmaos.com/).
+- [ ] Could not verify a product-specific data policy from the catalog link. Confirm operator and retention. — [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816), [PeekVoya](https://peekvoya.com/).
+- [ ] Review account sync, container boundaries and what remains shared on the host device. — [Camoucat](https://camoubrowser.com/), [Ghost Browser](https://ghostbrowser.com/), [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers).
+- [ ] Separate guest reset from host logs, optional recordings and operator access. — [Browserling](https://www.browserling.com/), [NetworkChuck Cloud Browser](https://browser.networkchuck.com/).
+- [ ] Project site unavailable during review. Verify worker logs, profile persistence and deletion in the released build. — [Blood Browser](https://bloodbrowser.context.dev/).
+- [ ] Identify the JS package’s own telemetry and network clients. The separate CLI disclosure is insufficient. — [Browser Harness JS](https://github.com/browser-use/browser-harness-js).
+- [ ] Example code. Check enabled capture and model settings in an actual deployment. — [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase), [Puppeteer examples](https://github.com/puppeteer/examples), [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use), [Mini-browser](https://github.com/runablehq/mini-browser).
+- [ ] Check whether screenshots and tool results reach model providers, tracing services or local artifacts. — [CUAWright](https://github.com/microsoft/CUAWright), [HyperAgent](https://github.com/hyperbrowserai/HyperAgent), [Vibetest MCP](https://github.com/browser-use/vibetest-use), [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright).
+- [ ] Verify account context boundaries, backend selection and session persistence by release. — [Noi](https://github.com/lencx/Noi), [ROM](https://github.com/Rxflex/rom).
+- [ ] Inspect library defaults independently of operator-configured destinations and logs. — [Pydoll](https://github.com/autoscrape-labs/pydoll), [Colly](https://github.com/gocolly/colly), [Pipet](https://github.com/bjesus/pipet).
+- [ ] Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. — [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple), [RSSHub](https://github.com/DIYgod/RSSHub), [ScrapeServ](https://github.com/goodreasonai/ScrapeServ).
+- [ ] Review saved test artifacts and report uploads by runner. — [WebMainBench](https://github.com/opendatalab/WebMainBench), [web-platform-tests](https://github.com/web-platform-tests/wpt).
+- [ ] Check store lookup destinations and local handling of downloaded packages. — [Chrome extension source viewer](https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin).
+- [ ] Publisher disclosure alone cannot verify rule update requests or package integrity. — [ClearURLs](https://addons.mozilla.org/en-US/firefox/addon/clearurls/), [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/).
+- [ ] Confirm active cache providers and which parts of a URL are submitted on demand. — [Resurrect Pages](https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/).
+- [ ] Separate local observations from remote reporting and retained test identifiers. — [CreepJS](https://github.com/abrahamjuliot/creepjs), [PrivacyTests](https://privacytests.org/).
+- [ ] A TLS client pattern can correlate similar software. Require deployment evidence before attributing individual tracking. — [JA3](https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/).
+- [ ] Inventory bundled packages by image and version before attributing browser behavior to the distribution. — [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php).
 
 ## Browser Intelligence Database development plan
 

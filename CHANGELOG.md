@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Separate Yandex Search history from browser research. Record telemetry options in three automation tools and sensitive test artifacts in two more.
+
+- Describe agent session scope, storage and third-party processing for seven more records. Distinguish disclosed features from confirmed incidents in the review index.
+
+- Extend privacy coverage to Opera, Focus, SessionBox, Browser.lol, Browsertrix, Huginn, two search engines, Chrome remote debugging and lxml.
+
 - Add 24 disclosures covering extension lookups, fingerprint studies, capture visibility, cloud profiles, search history and the Internet Archive account breach.
 
 - Add 27 scoped notices for automation, extraction, session storage and cloud services, including historical Requests and Scrapy advisories and Atlas retirement.

@@ -25,6 +25,7 @@
   inventory: ["E005"]
   details:
     summary: "Organize captured web research alongside a browsing session."
+    advisoryType: Access or retention
     advisory: "Active capture records visited pages, URLs, timestamps and full-page images."
     sources: ["https://hunch.ly/"]
 
@@ -41,6 +42,7 @@
   inventory: ["E013"]
   details:
     summary: "Preserve observations from supported pages during a research session."
+    advisoryType: Access or retention
     advisory: "Active collection can retain social platform items and export them to a 4CAT instance."
     sources: ["https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/README.md"]
 
@@ -57,6 +59,7 @@
   inventory: ["E010"]
   details:
     summary: "Look up historical snapshots of a page in the Internet Archive."
+    advisoryType: Data transfer
     advisory: "Optional automatic saving can submit visited pages or bookmarks to the Internet Archive."
     sources: ["https://github.com/internetarchive/wayback-machine-webextension"]
 
@@ -102,6 +105,7 @@
   details:
     summary: Manages user scripts. Record script provenance and update sources separately.
     publisher: Jan Biniok
+    advisoryType: Telemetry or logs
     advisory: "The Firefox extension policy describes usage statistics and automatic error reports."
     sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/"]
 
@@ -119,6 +123,7 @@
   details:
     summary: Displays DNSlytics domain and IP metadata. Check which hosts are shared with the provider.
     publisher: webdev7
+    advisoryType: Data transfer
     advisory: "A lookup may send the current hostname to DNSlytics and add new names to its database."
     sources: ["https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/"]
 
@@ -136,6 +141,7 @@
   details:
     summary: Controls active content. Blocking scripts can remove evidence from the rendered page.
     publisher: Giorgio Maone
+    advisoryType: Data transfer
     advisory: "Using Site Info sends the selected domain to NoScript after a one-time prompt."
     sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/"]
 
@@ -153,6 +159,7 @@
   details:
     summary: Changes browser attributes. A modified session can affect reproducibility.
     publisher: sereneblue
+    advisoryType: Data transfer
     advisory: "The optional time zone IP check contacts ipapi.co."
     sources: ["https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/"]
 

@@ -14,6 +14,7 @@
     publisher: "Kameleo"
     variants: [{"platforms": ["Windows", "macOS", "Docker"], "engine": null,"javascript": null}]
     storage: ["Local", "Cloud"]
+    advisoryType: Data transfer
     advisory: "Cloud profiles reside on Kameleo servers. Local workspaces and exported profiles leave separate copies."
     sources: ["https://kameleo.io/downloads", "https://developer.kameleo.io/getting-started/installation/", "https://help.kameleo.io/article/54-multikernel", "https://developer.kameleo.io/concepts/teamwork/", "https://kameleo.io/release-notes", "https://help.kameleo.io/article/77-what-traces-does-kameleo-leave-is-the-data-online-or-offline"]
 
@@ -25,7 +26,7 @@
   engine: "Blink (underlying Chromium build)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/products/cloakbrowser.md
   inventory: []
   details:
@@ -33,6 +34,8 @@
     publisher: "CloakHQ"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
     storage: ["Self-hosted"]
+    advisoryType: Access or retention
+    advisory: "Profile cookies, local storage, cache and history persist across restarts."
     sources: ["https://cloakbrowser.dev/manager/", "https://cloakbrowser.dev/legal/"]
 
 - id: aliasmode
@@ -52,6 +55,7 @@
     variants: [{"platforms": ["Windows", "macOS"], "engine": null,"javascript": null}]
     storage: ["Local", "Cloud"]
     releases: "https://aliasmode.com/changelog/"
+    advisoryType: Data transfer
     advisory: "Cloud mode synchronizes encrypted profiles and keeps deleted profiles in trash for 30 days."
     sources: ["https://aliasmode.com/", "https://aliasmode.com/docs/macos/", "https://aliasmode.com/changelog/", "https://aliasmode.com/privacy/", "https://github.com/aliasmode/aliasmode"]
 
@@ -71,6 +75,7 @@
     publisher: "AdsPower"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     storage: ["Cloud"]
+    advisoryType: Historical finding
     advisory: "Supply chain incident (January 2025). Compromised wallet extensions reached some users."
     sources: ["https://www.adspower.com/download", "https://help.adspower.com/docs/creating_browser_profiles", "https://help.adspower.com/docs/global_settings", "https://www.adspower.com/release", "https://metamask.com/en-GB/news/metamask-security-report-january-2025"]
 
@@ -90,6 +95,7 @@
     publisher: "GoLogin"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     storage: ["Cloud"]
+    advisoryType: Data transfer
     advisory: "Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud."
     sources: ["https://support.gologin.com/en/articles/3452486-supported-platforms-installation", "https://support.gologin.com/en/articles/14853789-orbita-browser", "https://support.gologin.com/en/articles/14404855-profile-synchronization", "https://support.gologin.com/en/articles/15451176-gologin-app-and-orbita-browser-updates"]
 
@@ -109,6 +115,7 @@
     publisher: "Multilogin"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     storage: ["Local", "Cloud"]
+    advisoryType: Data transfer
     advisory: "Cloud profiles can make cookies and session data available across authorized devices."
     sources: ["https://multilogin.com/help/install-and-set-up-multilogin-desktop-app/", "https://multilogin.com/help/minimum-system-requirements/", "https://multilogin.com/help/core-updates-and-how-they-work/", "https://multilogin.com/help/cloud-and-local-storage/", "https://multilogin.com/help/how-to-understand-browser-profiles/", "https://multilogin.com/academy/multilogin-cloud-and-local-storage/"]
 
@@ -128,6 +135,7 @@
     publisher: "Octo Browser"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     releases: "https://docs.octobrowser.net/en/changelog/octium-changelog/"
+    advisoryType: Data transfer
     advisory: "Mobile cloud profiles synchronize across devices when stopped."
     sources: ["https://docs.octobrowser.net/en/start/system-requirements/", "https://docs.octobrowser.net/en/changelog/octium-changelog/", "https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/", "https://docs.octobrowser.net/en/mobile/install/"]
 
@@ -147,6 +155,7 @@
     publisher: "Incogniton"
     variants: [{"platforms": ["Windows", "macOS"], "engine": null,"javascript": null}]
     storage: ["Local", "Cloud"]
+    advisoryType: Data transfer
     advisory: "Profile data and settings can synchronize through encrypted cloud storage."
     sources: ["https://docs.incogniton.com/getting-started/download-and-install-incogniton", "https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data", "https://docs.incogniton.com/welcome/introduction-to-incogniton"]
 
@@ -165,6 +174,7 @@
     summary: "Team profile manager with separate sharing, transfer and launch permissions."
     publisher: "Dolphin Anty"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
+    advisoryType: Data transfer
     advisory: "Cloud synchronization stores browser profile data on Dolphin servers."
     sources: ["https://dolphin-anty.com/", "https://docs.dolphin-anty.com/en/getting-started/quick-start-in-dolphin-anty", "https://dolphin-anty.com/download/", "https://docs.dolphin-anty.com/en/working-with-profiles/profile-cloud-sync"]
 
@@ -176,7 +186,7 @@
   engine: "Blink (Chromium edition)"
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/products/donut-browser.md
   inventory: ["B035"]
   details:
@@ -184,6 +194,8 @@
     publisher: "Donut Browser"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     storage: ["Local", "Self-hosted"]
+    advisoryType: Access or retention
+    advisory: "Donut stores profile cookies, logins and history on disk."
     sources: ["https://donutbrowser.com/", "https://donutbrowser.com/docs/install/", "https://github.com/donutbrowser/donutbrowser"]
 
 - id: morelogin
@@ -199,6 +211,7 @@
   inventory: []
   details:
     summary: "Combines managed browser profiles, team permissions and hosted mobile devices."
+    advisoryType: Access or retention
     advisory: "Cookie synchronization can save generated cookies when a profile closes."
     sources: ["https://support.morelogin.com/en/articles/10198603-setting-center"]
 
@@ -225,11 +238,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/directory.md
   inventory: []
   details:
     summary: "Separate browsing sessions in a single browser window."
+    advisoryType: Telemetry or logs
+    advisory: "SessionBox reports using Google Analytics for usage data and generating crash logs."
+    sources: ["https://sessionbox.io/security"]
 
 - id: ghost-browser
   name: "Ghost Browser"

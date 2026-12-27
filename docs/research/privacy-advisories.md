@@ -2,6 +2,8 @@
 
 Reviewed 27 December 2026. These are editorial recommendations based on published evidence. No current binaries were tested. A missing notice means no finding is recorded here. It conveys no assurance of safety.
 
+[Review all 200 entries and remaining questions](privacy-review.md)
+
 ## How to read a notice
 
 A vendor disclosure documents a feature or data flow. A measured finding concerns a particular build. A historical incident may already be fixed. Only the explicitly labeled editorial recommendation expresses a suitability judgment. No notice alone is a malware verdict. Follow the source for scope before changing protections.
@@ -282,6 +284,98 @@ For confidential sources, choose an independently reviewed environment until the
 ## Startpage
 
 **Startpage forwards queries anonymously to partners such as Google and Bing.** The provider describes removing identifying context. A query can still contain names or private identifiers supplied by the user. Minimize sensitive terms. [Source and scope](https://support.startpage.com/hc/en-us/articles/4522435533844-What-is-the-relationship-between-Startpage-and-your-search-partners-like-Google-and-Microsoft-Bing).
+
+## Opera
+
+**Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement.** Examples include bookmarks and Speed Dial entries. The policy separates these records from the installation ID. Review account deletion and the seven-day reversal window separately from clearing local history. [Source and scope](https://www.opera.com/legal/privacy).
+
+## Firefox Focus
+
+**Firefox Focus reports a daily usage ping with limited technical and interaction data.** Mozilla describes this as a daily user count. Review data collection settings on Android or iOS. The related Klar edition has different defaults. [Source and scope](https://www.mozilla.org/en-US/privacy/firefox-focus/).
+
+## SessionBox
+
+**SessionBox reports using Google Analytics for usage data and generating crash logs.** The publisher describes usage information as anonymous and says crash logs are filtered on-device. This is separate from encrypted profile synchronization. Check the client version before relying on the policy. [Source and scope](https://sessionbox.io/security).
+
+## Browser lol
+
+**The remote browser service processes client IP addresses, device attributes and session identifiers.** Browser.lol describes security and abuse prevention checks. A remote session changes what a destination sees. It does not hide the client connection from the hosting service. [Source and scope](https://browser.lol/en/legal/privacy?lang=en).
+
+## Browsertrix Crawler
+
+**Authenticated Browsertrix profiles can contain temporary session cookies.** The crawler guide distinguishes session state from login credentials. Restrict access to the stored profile and check personalized captures before publishing. [Source and scope](https://crawler.docs.browsertrix.com/user-guide/browser-profiles/).
+
+## lxml
+
+**Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066).** The advisory covers iterparse and ETCompatXMLParser processing untrusted input. Update to a supported patched version and check any explicit parser settings. The scope does not extend to every HTML parse. [Source and scope](https://github.com/advisories/GHSA-vfmq-68hx-4jfw).
+
+## Chrome DevTools Protocol
+
+**Exposed remote debugging can compromise browser cookies. Chrome tightened defaults in version 136.** Google reports observed abuse. Limit debugging access to trusted operators and keep personal profiles separate from automation. The finding concerns Chrome’s debugging interface and does not imply that the protocol itself collects data. [Source and scope](https://developer.chrome.com/blog/remote-debugging-port).
+
+## Mojeek
+
+**Mojeek logs request times, requested pages and potentially referrers.** The policy describes deletion of standard logs after 90 days, separate browser information logs and distinct rules for aggregated search terms. Review its stated exceptions before assuming complete non-retention. [Source and scope](https://www.mojeek.com/about/privacy/).
+
+## Marginalia
+
+**Marginalia documents retaining access logs containing IP addresses for up to 24 hours.** The project describes rate limiting and diagnostics. It may retain anonymized logs longer for debugging. This is a policy statement, not an independent test of deletion. [Source and scope](https://about.marginalia-search.com/article/privacy/).
+
+## Huginn
+
+**Self-hosted agents can persist event data according to their retention schedule.** Check the event retention setting for each agent and the instance backup policy. The linked model implements event expiry. This is a storage concern on the operator’s own installation. [Source and scope](https://github.com/huginn/huginn/blob/master/app/models/agent.rb).
+
+## Ego Lite
+
+**Connected agents can use accounts already signed in to ego(lite).** The vendor describes access to mail and internal dashboards through existing sessions. Review all active accounts before delegating. This capability does not demonstrate automatic bulk transfer. [Source and scope](https://lite.ego.app/).
+
+## Tandem Browser
+
+**The agent can share the browser’s active tabs, cookies and signed-in sessions.** The developer describes local execution and access to page contents. Use a dedicated work context and review model provider settings separately. [Source and scope](https://github.com/hydro13/tandem-browser).
+
+## Page Deltas
+
+**Page Deltas lists Cloudflare R2 for snapshots and xAI for classifying and summarizing changes.** The privacy notice covers monitored URLs, fetched content and changes. History retention depends on plan. Check the recipients of alerts and the content of changes before monitoring a page. [Source and scope](https://pagedeltas.com/privacy).
+
+## N Eko
+
+**Room participants can share control, and deployments can record session activity.** The project describes both shared and persistent use cases. Check the room membership and operator’s recording settings before opening personal accounts. [Source and scope](https://neko.m1k1o.net/).
+
+## CloakBrowser Manager
+
+**Profile cookies, local storage, cache and history persist across restarts.** The manager advertises optional authentication when hosted on a network. Restrict access to stored profiles and the management interface. No conclusion about engine telemetry follows. [Source and scope](https://cloakbrowser.dev/manager/).
+
+## Donut Browser
+
+**Donut stores profile cookies, logins and history on disk.** The vendor says app telemetry is absent. Local retention still matters on shared devices and in backups. Confirm the selected storage mode before handing over a machine. [Source and scope](https://donutbrowser.com/).
+
+## JA4 Plus
+
+**The JA4H component can support linking activity across requests on a site.** FoxIO describes this use specifically for HTTP fingerprints. Treat linkable measurements as sensitive. A fingerprint alone does not identify a particular person or establish that all JA4 implementations track users. [Source and scope](https://foxio.io/blog/ja4-network-fingerprinting).
+
+## Lightpanda
+
+**Lightpanda discloses open-source browser usage telemetry and crash reports.** The publisher excludes URLs, page contents, cookies and headers. It documents LIGHTPANDA_DISABLE_TELEMETRY=true to disable usage and crash reporting. [Source and scope](https://lightpanda.io/privacy-policy).
+
+## ScrapeGraphAI
+
+**The Python project discloses usage telemetry with an opt-out.** The maintainers document SCRAPEGRAPHAI_TELEMETRY_ENABLED=false. Assess model API inputs separately from usage metrics. This notice concerns the Python library. [Source and scope](https://github.com/scrapegraphai/scrapegraph-ai).
+
+## Browser Harness
+
+**The Browser Harness CLI documents opt-out anonymous telemetry.** The installation guide describes a telemetry disable command and a separate version check. The similarly named JavaScript repository needs its own evidence. [Source and scope](https://github.com/browser-use/browser-harness/blob/main/skills/browser-harness/references/install.md).
+
+## SeleniumBase
+
+**Test failures can save screenshots and logs in the local latest_logs directory.** Archiving can also keep earlier runs. Check CI report access and artifact expiry before using private accounts in tests. [Source and scope](https://seleniumbase.io/examples/example_logs/ReadMe/).
+
+## Puppeteer
+
+**Optional protocol debugging logs can include sensitive browser information.** The maintainers warn about verbose debugging output. Avoid publishing raw logs and review the CI console retention policy. [Source and scope](https://pptr.dev/guides/debugging).
+
+## Yandex Search
+
+**Search personalization can use previous searches and clicks on results.** The service provides history-based suggestions and personalized results. Check search settings separately from browser settings. The historical Android app findings do not transfer to this search service. [Source and scope](https://yandex.com/support/search/en/search-results/settings).
 
 ## Screening criteria
 

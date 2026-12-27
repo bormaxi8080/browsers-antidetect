@@ -57,7 +57,7 @@ def plain(value):
 
 
 PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
-DETAIL_KEYS = {"publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory"}
+DETAIL_KEYS = {"publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -70,7 +70,11 @@ def source_url(value):
 
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
+    require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
     if "advisory" in info:
+        require(info["advisoryType"] in ("Sensitive use warning", "Historical finding", "Scope limitation",
+                                         "Data transfer", "Telemetry or logs", "Access or retention"),
+                f"{label} invalid advisory type")
         require(info.get("sources"), f"{label} advisory needs evidence")
     for key in ("publisher", "summary", "advisory"):
         if key in info:

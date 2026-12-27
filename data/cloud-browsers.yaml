@@ -11,6 +11,7 @@
   inventory: ["B019"]
   details:
     summary: "Hosted or self-managed browser sessions for software clients."
+    advisoryType: Access or retention
     advisory: "BrowserQL Session Replay can capture keyboard activity, console logs and page changes."
     sources: ["https://docs.browserless.io/browserql/session-management/session-replay"]
 
@@ -22,11 +23,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B020"]
   details:
     summary: "Access a remotely hosted browsing session from an existing browser."
+    advisoryType: Telemetry or logs
+    advisory: "The remote browser service processes client IP addresses, device attributes and session identifiers."
+    sources: ["https://browser.lol/en/legal/privacy?lang=en"]
 
 - id: browserling
   name: Browserling
@@ -55,6 +59,7 @@
   inventory: ["B049"]
   details:
     summary: "Hosted browser environments for programmatic testing."
+    advisoryType: Access or retention
     advisory: "Recorded sessions can include DOM changes, interactions or video."
     sources: ["https://www.hyperbrowser.ai/docs/sessions/recordings"]
 
@@ -66,11 +71,14 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B065"]
   details:
     summary: "Share a self-hosted browser view over WebRTC."
+    advisoryType: Access or retention
+    advisory: "Room participants can share control, and deployments can record session activity."
+    sources: ["https://neko.m1k1o.net/"]
 
 - id: networkchuck-cloud-browser
   name: "NetworkChuck Cloud Browser"
@@ -99,5 +107,6 @@
   inventory: ["B095"]
   details:
     summary: "Cross-browser testing across hosted devices and operating systems."
+    advisoryType: Access or retention
     advisory: "TestMu AI documents video recording as enabled by default for Selenium tests."
     sources: ["https://www.testmuai.com/support/docs/selenium-automation-capabilities/"]

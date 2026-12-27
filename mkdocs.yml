@@ -125,6 +125,7 @@ nav:
   - Annotated bibliography: research/bibliography.md
   - Research methods:
       - Research methodology: research/methodology.md
+      - Catalog privacy review: research/privacy-review.md
       - Privacy and supply chain advisories: research/privacy-advisories.md
       - Choosing a browser for OSINT: research/osint-browsers.md
       - Search engines and indexes: research/search-engines-and-indexes.md

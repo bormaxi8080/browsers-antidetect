@@ -125,7 +125,8 @@ def advisory(row):
     if not note:
         return ""
     ref = link("../../guide/research/privacy-advisories/#" + row["id"], "Evidence and scope")
-    return f'<div class="advisory"><strong>{esc(note)}</strong> {ref}</div>'
+    kind = esc(row["details"]["advisoryType"])
+    return f'<div class="advisory" data-kind="{kind}"><strong>{kind}</strong> {esc(note)} {ref}</div>'
 
 
 def profile(data, row):

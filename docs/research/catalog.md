@@ -26,7 +26,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Epic Privacy Browser](https://epicbrowser.com/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Falkon](https://www.falkon.org/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) · **[Firefox Focus reports a daily usage ping with limited technical and interaction data.](privacy-advisories.md#firefox-focus)** | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Floorp](https://floorp.app/) · [GitHub](https://github.com/Floorp-Projects/Floorp) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [FREE Browser](https://github.com/woheller69/browser) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -47,7 +47,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Nook](https://github.com/nook-browser/Nook) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Nyxt](https://nyxt.atlas.engineer/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Onion Browser](https://onionbrowser.com/) · **[On iOS some embedded audio or video traffic may bypass Tor.](privacy-advisories.md#onion-browser)** | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-27 |
-| [Opera](https://www.opera.com/features) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Opera](https://www.opera.com/features) · **[Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement.](privacy-advisories.md#opera)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Opera GX](https://www.opera.com/gx) · **[Ad personalization can use an installation ID and broad browsing interests with consent.](privacy-advisories.md#opera-gx)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Orion](https://orionbrowser.com/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Pale Moon](https://www.palemoon.org/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -74,9 +74,9 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [AdsPower](https://help.adspower.com/docs/global_settings) · **[Supply chain incident (January 2025). Compromised wallet extensions reached some users.](privacy-advisories.md#adspower)** | Managed profiles | [AdsPower](../antidetect/products/adspower.md) | 2026-12-27 |
 | [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) · **[Cloud mode synchronizes encrypted profiles and keeps deleted profiles in trash for 30 days.](privacy-advisories.md#aliasmode)** | Managed profiles | [AliasMode](../antidetect/products/aliasmode.md) | 2026-12-27 |
 | [Camoucat](https://camoubrowser.com/) (Camoufox) · [GitHub](https://github.com/daijro/camoucat) | Browser project | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-15 |
+| [CloakBrowser Manager](https://cloakbrowser.dev/manager/) · **[Profile cookies, local storage, cache and history persist across restarts.](privacy-advisories.md#cloakbrowser-manager)** | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-27 |
 | [Dolphin Anty](https://dolphin-anty.com/) · **[Cloud synchronization stores browser profile data on Dolphin servers.](privacy-advisories.md#dolphin-anty)** | Managed profiles | [Dolphin Anty](../antidetect/products/dolphin-anty.md) | 2026-12-27 |
-| [Donut Browser](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) | Managed profiles | [Donut Browser](../antidetect/products/donut-browser.md) | 2026-12-15 |
+| [Donut Browser](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) · **[Donut stores profile cookies, logins and history on disk.](privacy-advisories.md#donut-browser)** | Managed profiles | [Donut Browser](../antidetect/products/donut-browser.md) | 2026-12-27 |
 | [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) · [GitHub](https://github.com/mozilla/multi-account-containers) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [Ghost Browser](https://ghostbrowser.com/) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) · **[Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud.](privacy-advisories.md#gologin)** | Managed profiles | [GoLogin](../antidetect/products/gologin.md) | 2026-12-27 |
@@ -85,17 +85,17 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [MoreLogin](https://www.morelogin.com/) · **[Cookie synchronization can save generated cookies when a profile closes.](privacy-advisories.md#morelogin)** | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-27 |
 | [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) · **[Cloud profiles can make cookies and session data available across authorized devices.](privacy-advisories.md#multilogin)** | Managed profiles | [Multilogin](../antidetect/products/multilogin.md) | 2026-12-27 |
 | [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) · **[Mobile cloud profiles synchronize across devices when stopped.](privacy-advisories.md#octo-browser)** | Managed profiles | [Octo Browser](../antidetect/products/octo-browser.md) | 2026-12-27 |
-| [SessionBox](https://sessionbox.io/) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
+| [SessionBox](https://sessionbox.io/) · **[SessionBox reports using Google Analytics for usage data and generating crash logs.](privacy-advisories.md#sessionbox)** | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-27 |
 
 ## Remote and cloud browsers
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [Browser.lol](https://browser.lol/en) | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [Browser.lol](https://browser.lol/en) · **[The remote browser service processes client IP addresses, device attributes and session identifiers.](privacy-advisories.md#browser-lol)** | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
 | [Browserless](https://docs.browserless.io/) · [GitHub](https://github.com/browserless/browserless) · **[BrowserQL Session Replay can capture keyboard activity, console logs and page changes.](privacy-advisories.md#browserless)** | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
 | [Browserling](https://www.browserling.com/) | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 | [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) · **[Recorded sessions can include DOM changes, interactions or video.](privacy-advisories.md#hyperbrowser)** | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
-| [n.eko](https://neko.m1k1o.net/) · [GitHub](https://github.com/m1k1o/neko) | Shared workspace | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [n.eko](https://neko.m1k1o.net/) · [GitHub](https://github.com/m1k1o/neko) · **[Room participants can share control, and deployments can record session activity.](privacy-advisories.md#n-eko)** | Shared workspace | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
 | [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 | [TestMu AI](https://www.testmuai.com/cross-browser-testing/) · **[TestMu AI documents video recording as enabled by default for Selenium tests.](privacy-advisories.md#testmu-ai)** | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
 
@@ -105,17 +105,17 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | --- | --- | --- | --- |
 | [Alibaba Page Agent](https://github.com/alibaba/page-agent) · **[The test API processes data via Alibaba Cloud. A configured remote model receives task data.](privacy-advisories.md#alibaba-page-agent)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Blood Browser](https://bloodbrowser.context.dev/) (BloodBrowser, context-dot-dev/blood-browser) · [GitHub](https://github.com/context-dot-dev/blood-browser) | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-27 |
-| [Browser Harness](https://github.com/browser-use/browser-harness) (Browser Harness Python) | Agent integration | [Agent review](../automation/agent-review.md) | 2026-12-16 |
+| [Browser Harness](https://github.com/browser-use/browser-harness) (Browser Harness Python) · **[The Browser Harness CLI documents opt-out anonymous telemetry.](privacy-advisories.md#browser-harness)** | Agent integration | [Agent review](../automation/agent-review.md) | 2026-12-27 |
 | [Browser Harness JS](https://github.com/browser-use/browser-harness-js) (Browser Harness JavaScript, Browser Harness TypeScript, browser-use/browser-harness-js) | Agent integration | [Agent review](../automation/agent-review.md) | 2026-12-16 |
 | [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase) · **repository archived** | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) · **[Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies.](privacy-advisories.md#chatgpt-atlas)** | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
-| [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
+| [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) · **[Exposed remote debugging can compromise browser cookies. Chrome tightened defaults in version 136.](privacy-advisories.md#chrome-devtools-protocol)** | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-27 |
 | [Comet](https://www.perplexity.ai/comet) · **[Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025.](privacy-advisories.md#comet)** | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [CUAWright](https://github.com/microsoft/CUAWright) (Webwright) | Computer use | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
-| [ego(lite)](https://lite.ego.app/) | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [ego(lite)](https://lite.ego.app/) · **[Connected agents can use accounts already signed in to ego(lite).](privacy-advisories.md#ego-lite)** | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright) | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
-| [Lightpanda](https://github.com/lightpanda-io/browser) | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
+| [Lightpanda](https://github.com/lightpanda-io/browser) · **[Lightpanda discloses open-source browser usage telemetry and crash reports.](privacy-advisories.md#lightpanda)** | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-27 |
 | [Linked Helper](https://www.linkedhelper.com/) (LinkedHelper, Linked Helper 2, LinkedHelper 2) · **[Standalone Linked Helper stores collected account data in a local database.](privacy-advisories.md#linked-helper)** | LinkedIn automation | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) · **[The default persistent profile can retain signed-in sessions between tasks.](privacy-advisories.md#microsoft-playwright-mcp)** | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Mini-browser](https://github.com/runablehq/mini-browser) | Agent interface | [Agent review](../automation/agent-review.md) | 2026-12-15 |
@@ -125,15 +125,15 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [OpenTabs](https://github.com/opentabs-dev/opentabs) · **[OpenTabs discloses opt-out anonymous telemetry and a local audit log.](privacy-advisories.md#opentabs)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Playwright](https://playwright.dev/docs/browsers) · [GitHub](https://github.com/microsoft/playwright) · **[Saved traces may expose request and response bodies, headers and page state.](privacy-advisories.md#playwright)** | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use) | Computer use | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
-| [Puppeteer](https://pptr.dev/faq) · [GitHub](https://github.com/puppeteer/puppeteer) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
+| [Puppeteer](https://pptr.dev/faq) · [GitHub](https://github.com/puppeteer/puppeteer) · **[Optional protocol debugging logs can include sensitive browser information.](privacy-advisories.md#puppeteer)** | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [Puppeteer examples](https://github.com/puppeteer/examples) | Example collection | [Selecting a runtime](../automation/runtime-comparison.md) | 2026-12-15 |
 | [Pydoll](https://github.com/autoscrape-labs/pydoll) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
 | [ROM](https://github.com/Rxflex/rom) | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
 | [Selenium WebDriver](https://www.selenium.dev/documentation/webdriver/) · [GitHub](https://github.com/SeleniumHQ/selenium) · **[Selenium Manager reports usage statistics to Plausible unless opted out.](privacy-advisories.md#selenium-webdriver)** | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [Selenium Wire](https://github.com/wkeeling/selenium-wire) · **repository archived** · **[Captured requests and responses are written to the system temporary directory by default.](privacy-advisories.md#selenium-wire)** | Historical integration | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
-| [SeleniumBase](https://seleniumbase.io/) · [GitHub](https://github.com/seleniumbase/SeleniumBase) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
+| [SeleniumBase](https://seleniumbase.io/) · [GitHub](https://github.com/seleniumbase/SeleniumBase) · **[Test failures can save screenshots and logs in the local latest_logs directory.](privacy-advisories.md#seleniumbase)** | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) · **[Skyvern documents usage telemetry with an opt-out for self-hosted instances.](privacy-advisories.md#skyvern)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
-| [Tandem Browser](https://github.com/hydro13/tandem-browser) | Shared browser | [Agent review](../automation/agent-review.md) | 2026-12-15 |
+| [Tandem Browser](https://github.com/hydro13/tandem-browser) · **[The agent can share the browser’s active tabs, cookies and signed-in sessions.](privacy-advisories.md#tandem-browser)** | Shared browser | [Agent review](../automation/agent-review.md) | 2026-12-27 |
 | [Vibetest MCP](https://github.com/browser-use/vibetest-use) | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [WebDriver BiDi](https://www.w3.org/TR/webdriver-bidi/) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
 | [WebDriver Classic](https://www.w3.org/TR/webdriver2/) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
@@ -149,12 +149,12 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Crawlee](https://crawlee.dev/js/docs/quick-start) · [GitHub](https://github.com/apify/crawlee) · **[Local Crawlee runs can persist extracted data in the working directory.](privacy-advisories.md#crawlee)** | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [Firecrawl](https://github.com/firecrawl/firecrawl) · **[Hosted scraping can involve third-party data providers. Check routing and zero retention settings.](privacy-advisories.md#firecrawl)** | Web content | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple) | Web content | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [lxml](https://lxml.de/parsing.html) · [GitHub](https://github.com/lxml/lxml) | HTML and XML parser | [HTML parsers](../extraction/parsers.md) | 2026-12-15 |
+| [lxml](https://lxml.de/parsing.html) · [GitHub](https://github.com/lxml/lxml) · **[Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066).](privacy-advisories.md#lxml)** | HTML and XML parser | [HTML parsers](../extraction/parsers.md) | 2026-12-27 |
 | [Pipet](https://github.com/bjesus/pipet) | Transformation | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [Readability](https://github.com/mozilla/readability) | Article extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [Requests](https://requests.readthedocs.io/en/latest/) · [GitHub](https://github.com/psf/requests) · **[Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081).](privacy-advisories.md#requests)** | HTTP client | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [RSSHub](https://github.com/DIYgod/RSSHub) | Feed generation | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Model-assisted extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
+| [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) · **[The Python project discloses usage telemetry with an opt-out.](privacy-advisories.md#scrapegraphai)** | Model-assisted extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [ScrapeServ](https://github.com/goodreasonai/ScrapeServ) | Screenshot service | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [Scrapy](https://docs.scrapy.org/en/latest/topics/dynamic-content.html) · [GitHub](https://github.com/scrapy/scrapy) · **[Scrapy before 2.11.2 could expose local file data through unsafe redirect handling.](privacy-advisories.md#scrapy)** | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [SearchApi](https://www.searchapi.io/docs/google) · **[SearchApi logs full IP addresses for account access checks.](privacy-advisories.md#searchapi)** | Search result API | [Source selection](../extraction/source-types.md) | 2026-12-27 |
@@ -195,7 +195,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Browser Versions](https://patrickbrosset.com/lab/browser-versions/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Browsersl.ist](https://browsersl.ist/) | Compatibility | [Guide and tool index](../index.md) | 2026-12-15 |
 | [Browserslist](https://github.com/browserslist/browserslist) | Compatibility | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
-| [Browsertrix Crawler](https://crawler.docs.browsertrix.com/user-guide/qa/) · [GitHub](https://github.com/webrecorder/browsertrix-crawler) | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-15 |
+| [Browsertrix Crawler](https://crawler.docs.browsertrix.com/user-guide/qa/) · [GitHub](https://github.com/webrecorder/browsertrix-crawler) · **[Authenticated Browsertrix profiles can contain temporary session cookies.](privacy-advisories.md#browsertrix-crawler)** | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-27 |
 | [Choosing the Right Browser for Your Investigations](https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/) | Articles & practitioner guides | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
 | [Chrome for Testing data files](https://github.com/GoogleChromeLabs/chrome-for-testing) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Chrome Releases](https://chromereleases.googleblog.com/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
@@ -207,18 +207,18 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Firefox Release Calendar](https://whattrainisitnow.com/calendar/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Gecko](https://source.firefox.dev/docs/overview/gecko.html) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
 | [Google Search](https://www.google.com/) · **[Account activity controls can retain searches and related location information.](privacy-advisories.md#google-search)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
-| [Huginn](https://github.com/huginn/huginn) | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-15 |
+| [Huginn](https://github.com/huginn/huginn) · **[Self-hosted agents can persist event data according to their retention schedule.](privacy-advisories.md#huginn)** | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-27 |
 | [Internet Archive Wayback Machine](https://web.archive.org/) · **[In 2024 an Internet Archive breach exposed email addresses, screen names and password hashes.](privacy-advisories.md#internet-archive-wayback-machine)** | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-27 |
 | [isbot](https://github.com/omrilotan/isbot) | Classification | [Case study](dashboard-coverage.md) | 2026-12-15 |
 | [JA3](https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/) · [GitHub](https://github.com/salesforce/ja3) · **repository archived** | Network measurement | [JA3, JA4 and network fingerprints](../fingerprinting/ja3-ja4.md) | 2026-12-15 |
-| [JA4+](https://foxio.io/blog/ja4-network-fingerprinting) · [GitHub](https://github.com/FoxIO-LLC/ja4) | Network measurement | [JA3, JA4 and network fingerprints](../fingerprinting/ja3-ja4.md) | 2026-12-15 |
+| [JA4+](https://foxio.io/blog/ja4-network-fingerprinting) · [GitHub](https://github.com/FoxIO-LLC/ja4) · **[The JA4H component can support linking activity across requests on a site.](privacy-advisories.md#ja4-plus)** | Network measurement | [JA3, JA4 and network fingerprints](../fingerprinting/ja3-ja4.md) | 2026-12-27 |
 | [JavaScriptCore](https://docs.webkit.org/Deep%20Dive/JSC/JavaScriptCore.html) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
-| [Marginalia Search](https://marginalia-search.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
+| [Marginalia Search](https://marginalia-search.com/) · **[Marginalia documents retaining access logs containing IP addresses for up to 24 hours.](privacy-advisories.md#marginalia)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
 | [MDN browser compatibility data](https://github.com/mdn/browser-compat-data) | Compatibility | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
 | [Microsoft Edge stable channel notes](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
-| [Mojeek](https://www.mojeek.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
+| [Mojeek](https://www.mojeek.com/) · **[Mojeek logs request times, requested pages and potentially referrers.](privacy-advisories.md#mojeek)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
 | [OpenWPM](https://github.com/openwpm/OpenWPM) · **[Configured measurements can write profile cookies to the crawl database.](privacy-advisories.md#openwpm)** | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-27 |
-| [Page Deltas](https://pagedeltas.com/) | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-15 |
+| [Page Deltas](https://pagedeltas.com/) · **[Page Deltas lists Cloudflare R2 for snapshots and xAI for classifying and summarizing changes.](privacy-advisories.md#page-deltas)** | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-27 |
 | [PeekVoya](https://peekvoya.com/) (Anonymous Facebook Viewer, Browse Facebook Without an Account, peekvoya.com) | Public social media viewer | [Public data extraction](public-data.md) | 2026-12-16 |
 | [Perma.cc](https://perma.cc/about) · **[Perma records are generally public by default to anyone with the link.](privacy-advisories.md#perma-cc)** | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-27 |
 | [PrivacyTests](https://privacytests.org/) · [GitHub](https://github.com/privacytests/privacytests) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
@@ -233,7 +233,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Visualping](https://visualping.io/) · **[Change history can persist for months. Visualping documents one year for Business accounts.](privacy-advisories.md#visualping)** | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-27 |
 | [web-platform-tests](https://github.com/web-platform-tests/wpt) | Compatibility | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
 | [WebKit](https://docs.webkit.org/) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
-| [Yandex Search](https://yandex.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
+| [Yandex Search](https://yandex.com/) · **[Search personalization can use previous searches and clicks on results.](privacy-advisories.md#yandex-search)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
 
 ## Publications
 

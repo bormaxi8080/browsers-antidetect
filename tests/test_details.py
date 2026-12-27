@@ -40,7 +40,10 @@ class DetailTests(unittest.TestCase):
 
 class AdvisoryTests(unittest.TestCase):
     def test_advisories_need_evidence_and_plain_text(self):
-        for obj in ({"advisory": "Unverified"}, {"advisory": "<script>", "sources": ["https://example.com/"]}):
+        for obj in ({"advisory": "Unverified", "advisoryType": "Historical finding"},
+                    {"advisory": "<script>", "advisoryType": "Data transfer", "sources": ["https://example.com/"]},
+                    {"advisoryType": "Unreviewed"},
+                    {"advisory": "Test", "advisoryType": "Unreviewed", "sources": ["https://example.com/"]}):
             with self.assertRaises(ValueError):
                 check_details(obj, "sample")
 
@@ -50,5 +53,18 @@ class AdvisoryTests(unittest.TestCase):
         self.assertTrue({"yandex-browser", "microsoft-edge", "uc-browser", "maxthon", "adspower",
                          "brave", "apple-safari", "dia", "onion-browser"} <= notes.keys())
         self.assertIn("stopped", notes["yandex-browser"])
-        self.assertNotIn("yandex-search", notes)
+        self.assertNotIn("Unsafe", notes["yandex-search"])
         self.assertIn("Supply chain", notes["adspower"])
+
+    def test_privacy_links_and_classification(self):
+        from pathlib import Path
+        _, records = load_catalog()
+        guide = Path("docs/research/privacy-advisories.md").read_text()
+        index = Path("docs/research/privacy-review.md").read_text()
+        for key, row in records.items():
+            details = row["details"]
+            if "advisory" not in details:
+                continue
+            self.assertIn(f"privacy-advisories.md#{key})", index)
+            self.assertTrue(any(f"({url})" in guide for url in details["sources"]), key)
+            self.assertIn(f'| {details["advisoryType"]} | [{details["advisory"]}]', index)

@@ -345,8 +345,9 @@ test("toolkit groups 25 unique local profiles and links the guide", async ({page
 
 test("advisories link to scoped evidence in both catalog views", async ({page}) => {
   await page.goto("./#catalog?q=yandex")
-  await expect(page.locator(".card .advisory")).toHaveCount(1)
-  await expect(page.locator(".advisory")).toContainText("Unsafe for sensitive research")
+  await expect(page.locator(".card .advisory")).toHaveCount(2)
+  await expect(page.locator('.card .advisory[data-kind="Sensitive use warning"]')).toHaveCount(1)
+  await expect(page.locator('.card .advisory[data-kind="Sensitive use warning"]')).toContainText("Unsafe for sensitive research")
   await page.goto("./#resource/yandex-browser")
   await expect(page.locator(".panel .advisory")).toContainText("stopped")
   const {records} = await (await page.request.get("./downloads/catalog.json")).json()
@@ -355,6 +356,7 @@ test("advisories link to scoped evidence in both catalog views", async ({page}) 
     expect(guide).toContain(`id="${id}"`)
     const html = await (await page.request.get("./resources/" + id + "/")).text()
     expect(html).toContain("privacy-advisories/#" + id)
+    expect(html).toContain('data-kind="' + details.advisoryType + '"')
   }
   for (const key of ["yandex-browser", "brave", "adspower"]) {
     await page.goto("./resources/" + key + "/")

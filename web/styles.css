@@ -301,3 +301,8 @@ main.directory dd {margin:0;font-weight:600}
 [data-theme=dark] .advisory{background:#41251b;color:#ffe1c4;border-color:#ffa566}
 .advisory a,main.directory .advisory a{color:inherit;text-decoration:underline}
 .list .card .advisory{grid-column:1/-1}
+
+.advisory strong{display:block;margin-bottom:3px;font-size:13px}
+.advisory:is([data-kind="Data transfer"],[data-kind="Telemetry or logs"],[data-kind="Access or retention"]){background:var(--soft);color:var(--ink);border-color:var(--dim)}
+.advisory[data-kind="Sensitive use warning"]{background:#ffebe9;color:#801d18;border-color:#b7231e}
+[data-theme=dark] .advisory[data-kind="Sensitive use warning"]{background:#461f20;color:#ffdad7;border-color:#ff8f89}
