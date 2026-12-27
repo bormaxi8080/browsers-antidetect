@@ -48,6 +48,13 @@ topics:
   taming-the-shape-shifter-2020: graduation-cap
   w3c-mitigating-browser-fingerprinting-in-web-specifications: file-check
 logos:
+  madify:
+    format: png
+    source: "https://raw.githubusercontent.com/madriztra/Madify/85593b0dae538e585ca86e658360099177ca9d8d/images/icon.png"
+    reviewed: "2026-12-27"
+    sha256: a0f4f586a7cb12b61b7bffb90f34be11d69a8d80259a9c37e193d4622a54ab2e
+    usage: identification
+    note: "Original 512 px application icon from the Madify release repository."
   apple-safari:
     format: png
     source: https://www.npmjs.com/package/@browser-logos/safari/v/2.1.0

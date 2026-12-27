@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 200 records on 27 December 2026. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 201 records on 27 December 2026. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -21,7 +21,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Result | Records |
 | --- | ---: |
 | Access or retention | 54 |
-| Data transfer | 43 |
+| Data transfer | 44 |
 | Reference | 27 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
@@ -63,6 +63,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [LibreWolf](https://librewolf.net/) | Scope limitation | [LibreWolf disables Google Safe Browsing by default.](privacy-advisories.md#librewolf) |
 | [Lunascape](https://www.lunascape.org/en/download) | Data transfer | [The iOS and iPadOS App Store disclosure lists location as potentially used for tracking across other companies’ apps and sites.](privacy-advisories.md#lunascape) |
 | [Lynx](https://lynx.invisible-island.net/) | Access or retention | [Persistent cookies can be written to a file on exit and loaded on a later launch.](privacy-advisories.md#lynx) |
+| [Madify](https://getmadify.github.io/) | Data transfer | [Madify 1.2.3 sends translated text to Google. Optional sync copies history, bookmarks and settings to Google Drive.](privacy-advisories.md#madify) |
 | [Maxthon](https://www.maxthon.com/) | Historical finding | [Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope.](privacy-advisories.md#maxthon) |
 | [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Historical finding | [Historical privacy concern (2020). Researchers observed transmission of a device identifier.](privacy-advisories.md#microsoft-edge) |
 | [Min](https://minbrowser.org/) | Telemetry or logs | [Default usage reports include an installation ID and feature-use frequency.](privacy-advisories.md#min) |

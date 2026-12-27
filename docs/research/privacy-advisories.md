@@ -2,7 +2,7 @@
 
 Reviewed 27 December 2026. These are editorial recommendations based on published evidence. We inspected package files without running the applications. A missing notice means no finding is recorded here. It conveys no assurance of safety.
 
-[Review all 200 entries and remaining questions](privacy-review.md) · [Extension revocation checks](#extension-revocation-checks)
+[Review all 201 entries and remaining questions](privacy-review.md) · [Extension revocation checks](#extension-revocation-checks)
 
 ## How to read a notice
 
@@ -24,6 +24,14 @@ For confidential sources, choose an independently reviewed environment until the
 ## UC Browser
 
 [Citizen Lab in 2016](https://citizenlab.ca/research/a-tough-nut-to-crack-look-privacy-and-security-issues-with-uc-browser/) documented weak protection of identifying data in Windows and Android versions. Alibaba reported fixes. Follow-up testing showed substantial improvements and some remaining concerns in the Android builds examined. This was a data protection issue. Intent cannot be inferred from weak transport protection.
+
+## Madify
+
+**Madify 1.2.3 sends translated text to Google. Optional sync copies history, bookmarks and settings to Google Drive.** The [privacy policy](https://getmadify.github.io/privacy.html) and [translation code](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/translate.rs) describe sending the selected text or page content to Google Translate. Avoid translating confidential material. Leave sync off if browsing history must stay local. The [sync file list](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/sync.rs) excludes downloads, session state and extensions.
+
+**Google sign-in.** In the default configuration, the [desktop client](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/google.rs) uses a [Madify helper on Cloudflare](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/server/src/index.js) for authorization code exchange and token refresh. The publisher says the helper does not log or store tokens. We could not verify the deployed service. The client uses [Windows data protection](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/store.rs) for its saved refresh token.
+
+**Security review.** The [GitHub updater](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/update.rs) checks the installer against the SHA-256 digest in GitHub release metadata. This checks consistency with that metadata. Record the Microsoft WebView2 runtime separately because it renders pages. This review covers the [1.2.3 release notes](https://github.com/madriztra/Madify/releases/tag/v1.2.3) and [published source](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/Cargo.toml). We did not run the Windows binaries or measure traffic. The documented transfers alone do not establish covert tracking.
 
 ## Maxthon
 

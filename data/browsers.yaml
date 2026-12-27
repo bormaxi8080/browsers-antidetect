@@ -694,6 +694,28 @@
     advisory: "An allowed location lookup can disclose the client IP and generic browser data to IP-API."
     sources: ["https://www.palemoon.org/policies/privacy.shtml"]
 
+- id: madify
+  name: Madify
+  category: "Alternative interface or engine"
+  website: https://getmadify.github.io/
+  github: https://github.com/madriztra/Madify
+  engine: "Microsoft WebView2 (Chromium)"
+  license: MIT
+  status: listed
+  reviewed: "2026-12-27"
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    summary: "Rust browser for Windows 10 and 11 with a native interface, WebView2 rendering, encrypted DNS, tracker blocking and self-closing private tabs."
+    publisher: "madriztra"
+    model: "Open source"
+    variants: [{"platforms": ["Windows"], "engine": "Blink", "javascript": "V8"}]
+    channels: ["Stable"]
+    releases: "https://github.com/madriztra/Madify/releases"
+    advisoryType: "Data transfer"
+    advisory: "Madify 1.2.3 sends translated text to Google. Optional sync copies history, bookmarks and settings to Google Drive."
+    sources: ["https://getmadify.github.io/privacy.html", "https://github.com/madriztra/Madify/releases/tag/v1.2.3", "https://github.com/madriztra/Madify-Source", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/sync.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/translate.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/server/src/index.js", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/update.rs"]
+
 - id: basilisk
   name: Basilisk
   category: "Alternative interface or engine"

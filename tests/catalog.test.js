@@ -102,3 +102,15 @@ test("Blood Browser resolves to one runtime with separate website and repository
   assert.equal(hits[0].website, "https://bloodbrowser.context.dev/")
   assert.equal(hits[0].github, "https://github.com/context-dot-dev/blood-browser")
 })
+
+test("Madify has a Windows browser card, original icon and scoped transfer notice", () => {
+  const hits = select(records, {q:"Madify", group:"browsers", platform:"Windows"})
+  assert.equal(hits.length, 1)
+  const [app] = hits
+  assert.equal(app.id, "madify")
+  assert.equal(app.github, "https://github.com/madriztra/Madify")
+  assert.equal(app.icon.src, "assets/marks/browsers/madify.png")
+  assert.equal(app.details.advisoryType, "Data transfer")
+  assert.ok(app.details.sources.includes("https://getmadify.github.io/privacy.html"))
+  assert.equal(select(hits, {platform:"macOS"}).length, 0)
+})

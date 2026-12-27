@@ -11,6 +11,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Privacy evidence follow-up
 
+- [ ] Verify Madify 1.2.3 installer provenance and Windows signing separately from the updater digest. Compare GitHub and Store builds with the same WebView2 runtime. Test clean startup, private-tab cleanup, translation and sync with synthetic data. Separate runtime traffic from Madify requests and seek independent evidence for the sign-in helper's retention policy.
+
 - [ ] Track independent retests of current Android and desktop Yandex Browser, Edge device identifiers, Maxthon consent and UC Browser data protection. Record edition, policy and remediation before changing notices.
 - [ ] Confirm AdsPower incident scope and remediation against a first-party postmortem. Separate historic incidents from current behavior.
 - [ ] Finish a version-by-version review of other browsers, AI agents, hosted automation, profile managers and capture extensions. Prioritize permissions, publisher transfers, retention and update channel integrity. Record package IDs and dates for negative as well as positive findings. Absence of an advisory is not a safety rating.

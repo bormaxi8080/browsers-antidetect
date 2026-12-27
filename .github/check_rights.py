@@ -9,7 +9,8 @@ REQUIRED = [
     "LICENSE",
     "RIGHTS.md",
     "web/assets/dm-sans-LICENSE.txt",
-    "web/assets/lucide-LICENSE.txt"
+    "web/assets/lucide-LICENSE.txt",
+    "web/assets/madify-LICENSE.txt"
 ]
 INDEX = Path(".github/rights.json")
 MEDIA = set("""

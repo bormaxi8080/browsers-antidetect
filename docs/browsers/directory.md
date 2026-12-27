@@ -60,6 +60,7 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Lynx](https://lynx.invisible-island.net/) | Text-oriented browsing. Check whether essential content remains understandable without a visual layout. |
 | [NetSurf](https://www.netsurf-browser.org/) | Compact, cross-platform browser with its own layout engine. |
 | [Pale Moon](https://www.palemoon.org/) | Desktop browser built on Goanna, with its own extension ecosystem. |
+| [Madify](https://getmadify.github.io/) | Windows browser with a Rust interface and Microsoft WebView2. Record the runtime version alongside the [Madify release](https://github.com/madriztra/Madify) and check [translation and sync](../research/privacy-advisories.md#madify) before using sensitive pages. |
 | [Basilisk](https://www.basilisk-browser.org/) | Uses the Unified XUL Platform and supports classic extensions. Verify assumptions inherited from older Firefox documentation. |
 | [Ladybird](https://ladybird.org/) | Independent browser and engine under development. Tie compatibility findings to a specific revision. |
 

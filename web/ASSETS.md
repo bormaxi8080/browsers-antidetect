@@ -63,3 +63,7 @@ The [remaining 35 entries](../reports/icon-coverage.md#records-using-symbols) re
 ## Research toolkit
 
 Seven search site icons, the Tsurugi Linux favicon and six Mozilla Add-ons listing icons are stored unchanged for identification. See data/icons.yaml for publishers’ asset URLs and checksums. Rights remain with their respective owners. The Hound uses a globe pending verification. The two reading resources use book symbols.
+
+## Madify
+
+The local PNG is the unchanged [Madify application icon](https://raw.githubusercontent.com/madriztra/Madify/85593b0dae538e585ca86e658360099177ca9d8d/images/icon.png) shown in the [official README](https://github.com/madriztra/Madify). It matches [assets/icon.png](https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/assets/icon.png) byte for byte. Copyright © 2026 madriztra. [MIT license](assets/madify-LICENSE.txt). Used for identification.
