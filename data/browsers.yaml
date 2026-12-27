@@ -914,11 +914,14 @@
   engine: "Gecko (Fedora)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B051"]
   details:
     summary: "Fedora’s package of GNU IceCat combines a Firefox ESR base with extra extensions."
+    advisoryType: Scope limitation
+    advisory: "Fedora 44’s IceCat recipe allows unsigned add-ons in application and system scopes. Its packaged preferences disable extension update checks."
+    sources: ["https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat.spec", "https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat-mozconfig-common", "https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-44-updates.html"]
 
 - id: bromite
   name: "Bromite"

@@ -39,7 +39,6 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
 
-- [ ] [Fedora’s package summary](https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-43-updates.html) alone cannot establish outgoing requests. Verify the shipped preferences and bundled extensions by Fedora release. — [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html).
 - [ ] The [vendor overview](https://www.srware.net/iron/index.php) does not establish Linux update or telemetry behavior. Verify the exact package and a platform-specific policy. — [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816).
 
 ## Runtime observations to verify separately
@@ -61,6 +60,11 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] Verify browser-specific ClearURLs logging defaults against signed releases, the actual archive providers in Resurrect Pages, and whether the CRX Viewer proxy is present in each distributed build.
 - [ ] Review the provider and retention terms of Camoucat Pro separately from the open-source engine. Verify Epic proxy logs and Browserling saved-link expiration. Compare the current Tsurugi image to its LAB documentation.
 - [ ] Check CreepJS network retention separately from the displayed fingerprint. JA3 alone cannot attribute a connection to an individual. Confirm Blood Browser server logging outside model-assisted runs.
+
+## IceCat package follow-up
+
+- [ ] Confirm effective settings with a clean Fedora 44 profile and compare distribution overrides. Check loaded add-on versions against bundled files. Verify update behavior and outbound requests separately.
+- [ ] Match the pinned f44 packaging revision to the Koji build task and check package signatures against the distribution key before making an independent provenance claim.
 
 ## Browser Intelligence Database development plan
 

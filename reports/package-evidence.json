@@ -1,0 +1,24 @@
+{
+  "gnu-icecat": {
+    "reviewed": "2026-12-27",
+    "build": "153.9.0-2.rh1.fc44",
+    "architecture": "x86_64",
+    "url": "https://kojipkgs.fedoraproject.org/packages/icecat/153.9.0/2.rh1.fc44/x86_64/icecat-153.9.0-2.rh1.fc44.x86_64.rpm",
+    "sha256": "96924ca9758f696cb2cdef395850b78e72d7edb139f6a05c2c2383dfdd03a74d",
+    "packaging_revision": "29c94f8a12e6d9375c062142bb16f437f569e14b",
+    "path": "usr/lib64/icecat/browser/omni.ja!/defaults/preferences/icecat.js",
+    "file_sha256": "98ff4b09fa6e5197dad3206aa3be176a35d8ed93f92f5659fc6f8c2ad2db0a1d",
+    "settings": {
+      "extensions.update.autoUpdateDefault": false,
+      "extensions.update.enabled": false,
+      "browser.urlbar.suggest.searches": false,
+      "extensions.blocklist.enabled": false,
+      "datareporting.healthreport.uploadEnabled": false,
+      "toolkit.telemetry.enabled": false,
+      "toolkit.telemetry.server": "",
+      "browser.search.suggest.enabled": false,
+      "geo.enabled": false,
+      "privacy.resistFingerprinting": true
+    }
+  }
+}

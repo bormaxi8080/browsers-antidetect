@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Inspect the Fedora 44 IceCat RPM, record packaged preference values and distinguish system add-on policy from user installations.
+
 - Verify PeekVoya’s December privacy policy, visitor identifiers, third-party requests and browser history limits without querying personal profiles.
 
 - Identify conditional SponsorBlock reports in Nook development code and distinguish PrivacyTests runner permissions from reading the website.

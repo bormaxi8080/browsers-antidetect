@@ -66,3 +66,11 @@ Install the [documentation dependencies](../README.md#read-locally) and run thes
 The last command writes four offline reports under `reports/generated/`. To request network access explicitly, use `--mode weekly` or `--mode monthly`. Use a separate output directory such as `--out reports/generated/weekly` for each set. The catalog can exceed the unauthenticated GitHub API quota. Use the scheduled workflow for a full run.
 
 A green check confirms the job completed. Open the reports to see findings. Preserve contradictory observations, fix verified errors at the source and regenerate affected references using the [catalog instructions](../data/README.md). Add unresolved work to [TODO](../TODO.md).
+
+## Linux package evidence
+
+[Package evidence](package-evidence.json) records static observations from public downloads. The hashes identify the reviewed bytes. They do not authenticate the publisher. No binaries or profiles are stored in this repository.
+
+To reproduce an observation, compare the download SHA-256 first. Read the indicated file from the archive without installing or executing the package. A different digest requires a new review.
+
+For Fedora IceCat, open the RPM and then the **browser** omni.ja archive with a Mozilla-compatible ZIP reader. The exclamation mark separates the two paths. Compare the file hash before reading defaults. Record the last literal assignment per selected preference in defaults/preferences/icecat.js. This matters because the file sets extensions.update.enabled twice. These values do not include preferences from other layers or the user profile.

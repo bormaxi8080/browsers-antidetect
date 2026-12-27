@@ -98,3 +98,15 @@ class AdvisoryTests(unittest.TestCase):
         for slug in ("privacy", "methodology", "terms"):
             self.assertIn(f"https://peekvoya.com/{slug}", details["sources"])
             self.assertIn(f"(https://peekvoya.com/{slug})", section)
+
+    def test_icecat_package_scope(self):
+        import json
+        from pathlib import Path
+        evidence = json.loads(Path("reports/package-evidence.json").read_text())["gnu-icecat"]
+        row = load_catalog()[1]["gnu-icecat"]["details"]
+        self.assertIn("application and system", row["advisory"])
+        self.assertTrue(any(evidence["packaging_revision"] in url for url in row["sources"]))
+        self.assertIn(evidence["build"], evidence["url"])
+        self.assertIs(evidence["settings"]["extensions.update.enabled"], False)
+        self.assertIs(evidence["settings"]["toolkit.telemetry.enabled"], False)
+        self.assertEqual(evidence["settings"]["toolkit.telemetry.server"], "")

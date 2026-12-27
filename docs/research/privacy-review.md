@@ -12,7 +12,7 @@ Snapshot of 200 records on 27 December 2026. Each row describes a catalog entry.
 
 ## Evidence standard
 
-We screened catalog descriptions and reviewed public documentation, privacy notices, maintainer advisories and independent reports where available. In the second pass we revisited 69 pending resources. That pass added 66 notices. A third pass verified [PeekVoya’s lookup policy](privacy-advisories.md#peekvoya) against its methodology and terms. Two Linux packages remain under review. These notices cover documented behavior, including optional features. We found no basis in this pass to classify a new product as spyware. We did not run product binaries, inspect private user data or measure network traffic. Some product pages were unavailable. A primary link identifies the resource and does not certify its availability.
+We screened catalog descriptions and reviewed public documentation, privacy notices, maintainer advisories and independent reports where available. In the second pass we revisited 69 pending resources. That pass added 66 notices. A third pass covered [PeekVoya’s lookup policy](privacy-advisories.md#peekvoya) and the [Fedora 44 IceCat package](privacy-advisories.md#gnu-icecat). SRWare Iron for Linux remains under review. These notices cover documented behavior, including optional features. We found no basis in this pass to classify a new product as spyware. We did not run product binaries, inspect private user data or measure network traffic. Some product pages were unavailable. A primary link identifies the resource and does not certify its availability.
 
 1. Match the publisher, package, platform and feature. Do not inherit a finding from a similarly named project.
 2. Separate a published policy from a measured finding. Preserve fixes and disputed scope. A documented transfer can be legitimate.
@@ -24,10 +24,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Data transfer | 43 |
 | Reference | 27 |
 | Telemetry or logs | 26 |
-| Scope limitation | 21 |
+| Scope limitation | 22 |
 | Historical finding | 13 |
 | Component | 13 |
-| Open question | 1 |
 | Source gap | 1 |
 | Sensitive use warning | 1 |
 
@@ -57,7 +56,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Floorp](https://floorp.app/) | Data transfer | [Optional Mozilla Sync stores encrypted records remotely. On iOS, supported categories start enabled after sign-in.](privacy-advisories.md#floorp) |
 | [FREE Browser](https://github.com/woheller69/browser) | Access or retention | [Manual backups can leave browser databases, bookmarks and preferences in Documents/browser_backup.](privacy-advisories.md#free-browser) |
 | [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Data transfer | [Search suggestions can send address-bar text to a search provider while you type.](privacy-advisories.md#gnome-web-epiphany) |
-| [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Open question | [Fedora’s package summary](https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-43-updates.html) alone cannot establish outgoing requests. Verify the shipped preferences and bundled extensions by Fedora release. |
+| [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Scope limitation | [Fedora 44’s IceCat recipe allows unsigned add-ons in application and system scopes. Its packaged preferences disable extension update checks.](privacy-advisories.md#gnu-icecat) |
 | [Google Chrome](https://www.google.com/chrome/) | Data transfer | [Enhanced Safe Browsing sends visited URLs and samples of page content to Google.](privacy-advisories.md#google-chrome) |
 | [Helium](https://helium.computer/) | Telemetry or logs | [With explicit consent, Helium may send crash reports to a company-hosted service.](privacy-advisories.md#helium) |
 | [iCab for Mac](https://www.icab.de/) | Data transfer | [iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud.](privacy-advisories.md#icab) |

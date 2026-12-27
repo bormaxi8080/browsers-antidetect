@@ -1,6 +1,6 @@
 # Privacy and supply chain advisories
 
-Reviewed 27 December 2026. These are editorial recommendations based on published evidence. No current binaries were tested. A missing notice means no finding is recorded here. It conveys no assurance of safety.
+Reviewed 27 December 2026. These are editorial recommendations based on published evidence. We inspected package files without running the applications. A missing notice means no finding is recorded here. It conveys no assurance of safety.
 
 [Review all 200 entries and remaining questions](privacy-review.md)
 
@@ -646,6 +646,14 @@ For confidential sources, choose an independently reviewed environment until the
 **Lookups send a Facebook username or ID to a third party. When logging is enabled, the lookup can be linked to a visitor ID and IP address.** The policy dated 11 December 2026 describes a random visitor ID saved when browser storage is available and sent at session start. The [methodology](https://peekvoya.com/methodology) confirms that requesting comments sends the public post URL. The [terms](https://peekvoya.com/terms) describe reliance on external sources. A Facebook login is not required.
 
 The browser profile can show up to 30 recent searches. Selecting a saved item repeats the lookup. Clearing site data resets the local list and visitor ID. It does not demonstrate deletion of provider logs or cached responses. No personal profile was queried for this review. The policy does not establish whether logging is active or how long lookup records persist. [Source and scope](https://peekvoya.com/privacy).
+
+## GNU IceCat
+
+**Fedora 44’s IceCat recipe allows unsigned add-ons in application and system scopes. Its packaged preferences disable extension update checks.** **Scope.** We inspected the x86_64 RPM for [Fedora 44](https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-44-updates.html) build `153.9.0-2.rh1.fc44`. The recipe’s exception concerns bundled and system add-ons. It does not establish that arbitrary user-installed extensions bypass checks. Review the provenance of installed extensions and follow Fedora package updates.
+
+**What the package contains.** The [build configuration](https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat-mozconfig-common) disables the built-in browser updater. The packaged browser preferences set `extensions.update.enabled` and `extensions.blocklist.enabled` to false. The same file sets telemetry and health-report uploads to false, clears the telemetry server and disables search suggestions. Those entries describe configuration. They neither prove that every setting takes effect at runtime nor rule out independent extension requests.
+
+**Evidence.** The [package record](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/package-evidence.json) identifies the RPM and the exact preference file by SHA-256. The build links use the Fedora f44 commit reviewed on 27 December 2026. No application code was run. [Source and scope](https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat.spec).
 
 ## Screening criteria
 

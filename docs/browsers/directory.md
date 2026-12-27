@@ -82,7 +82,7 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | The Linux release notice identifies a Chromium baseline. Check every other platform against its own notice. |
 | [Lunascape](https://www.lunascape.org/en/download) | The publisher separates desktop and mobile downloads. Identify the edition before citing historical features. [Privacy notice](../research/privacy-advisories.md#lunascape) |
 | [UC Browser](https://www.ucweb.com/) | The publisher offers desktop and mobile entry points. Record the store, region and edition with a feature claim. **[Historical privacy notice](../research/privacy-advisories.md#uc-browser)** |
-| [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Fedora describes a Firefox ESR derivative with bundled extensions. Record the distribution revision separately. |
+| [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Fedora describes a Firefox ESR derivative with bundled extensions. See the [Fedora 44 build and add-on review](../research/privacy-advisories.md#gnu-icecat). |
 | [FREE Browser](https://github.com/woheller69/browser) | The project documents script support and cookie banner controls. Match the repository owner when comparing products with similar names. |
 | [Nook](https://github.com/nook-browser/Nook) | The publisher distinguishes Mac beta builds from releases. Record hardware requirements and the exact channel. |
 
