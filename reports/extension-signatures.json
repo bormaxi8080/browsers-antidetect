@@ -36,6 +36,7 @@
       "firefox": {
         "version": "3.2",
         "sha256": "75da413fee7c28e22ed61380f959888ec80c14e2a38f7b6f9d622f8a4ea853e4",
+        "current_cms_and_cose_intermediate": "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
         "cms": "expired chain, verified at 2024-06-01 UTC",
         "cose": "expired chain, verified at 2024-06-01 UTC",
         "payload_files": 165,

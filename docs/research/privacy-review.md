@@ -203,7 +203,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [NoScript](https://addons.mozilla.org/en-US/firefox/addon/noscript/) | Data transfer | [Site Info can send a domain to noscript.net in Chrome 13.6.38 and Firefox 13.6.40. The consent choice can persist.](privacy-advisories.md#noscript) |
 | [Resurrect Pages](https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/) | Data transfer | [Resurrect Pages 10 for Firefox can include the target URL in a request to one of five archive services.](privacy-advisories.md#resurrect-pages) |
 | [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) | Telemetry or logs | [Tampermonkey 5.5.1 lists downloads as optional in Chrome and required in Firefox. Both request broad site access.](privacy-advisories.md#tampermonkey) |
-| [Wayback Machine](https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak) | Data transfer | [Granting bookmark access enables auto-save in Chrome 3.4.9 and Firefox 3.2. The Firefox archive has an expired intermediate certificate.](privacy-advisories.md#wayback-machine) |
+| [Wayback Machine](https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak) | Data transfer | [Bookmark access enables auto-save in Chrome 3.4.9 and Firefox 3.2. Both Firefox signer chains validate with Mozilla’s replacement intermediate.](privacy-advisories.md#wayback-machine) |
 | [Zeeschuimer](https://github.com/digitalmethodsinitiative/zeeschuimer) | Access or retention | [Zeeschuimer for Firefox supports local files and upload to a 4CAT server. Its interface lists ten recent uploads.](privacy-advisories.md#zeeschuimer) |
 
 ## Research tools and references

@@ -88,7 +88,7 @@ def contents(z, manifest, excluded):
     return len(names)
 
 
-def firefox(path, expected, root):
+def firefox(path, expected, root, replacement):
     # Mozilla uses CBOR null for external AAD (third_party/rust/cose/src/util.rs).
     def openssl(*args):
         return subprocess.run(["openssl", *args], capture_output=True, check=True).stdout
@@ -140,12 +140,23 @@ def firefox(path, expected, root):
         sig = utils.encode_dss_signature(int.from_bytes(raw[:32], "big"), int.from_bytes(raw[32:], "big"))
         leaf.public_key().verify(sig, cbor2.dumps(["Signature", protected, headers, None, cose]),
                                  ec.ECDSA(hashes.SHA256()))
-        return {"cms": cms_status, "cose": cose_status, "payload_files": count,
+        renewal = {}
+        if cms_status != "current" or cose_status != "current":
+            ca = x509.load_pem_x509_certificate(replacement.read_bytes())
+            fingerprint = ca.fingerprint(hashes.SHA256()).hex()
+            check(fingerprint == "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+                  "Unexpected intermediate")
+            (d / "renewed").write_bytes(ca.public_bytes(pem))
+            for name in ("signer", "leaf"):
+                openssl("verify", "-CAfile", root, "-no-CApath", "-no-CAstore",
+                        "-untrusted", d / "renewed", d / name)
+            renewal["current_cms_and_cose_intermediate"] = fingerprint
+        return {**renewal, "cms": cms_status, "cose": cose_status, "payload_files": count,
                  "cms_leaf": digest(signer.public_bytes(serialization.Encoding.DER)),
                 "cose_leaf": digest(params[4])}
 
 
-def audit(folder, root):
+def audit(folder, root, replacement):
     cert = x509.load_pem_x509_certificate(root.read_bytes())
     check(cert.fingerprint(hashes.SHA256()).hex() == ROOT and root.read_bytes().count(b"BEGIN CERTIFICATE") == 1,
           "Unexpected AMO root")
@@ -162,10 +173,10 @@ def audit(folder, root):
         for platform, row in builds.items():
             path = paths[row["sha256"]]
             identity = row.get("id") or row["guid"]
-            proof = chrome(path.read_bytes(), identity) if platform == "chrome" else firefox(path, identity, root)
+            proof = chrome(path.read_bytes(), identity) if platform == "chrome" else firefox(path, identity, root, replacement)
             result[key][platform] = {"version": row["version"], "sha256": row["sha256"], **proof}
     return {"amo_root": ROOT, "chrome_store_spki": STORE, "packages": result}
 
 
 if __name__ == "__main__":
-    print(json.dumps(audit(Path(sys.argv[1]), Path(sys.argv[2])), indent=2))
+    print(json.dumps(audit(Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])), indent=2))

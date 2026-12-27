@@ -60,7 +60,7 @@ All previously pending resources now have scoped notices. The follow-up sections
 
 - [ ] Verify the password backend selected by each packaged Falkon release, including existing user settings. Check the GNOME Web suggestion setting in distribution defaults. Do not publish any user secrets.
 - [ ] Reconcile the Lunascape iOS marketing text with its App Store location tracking disclosure. Establish which features, permissions, regions and app versions apply. Do not generalize to other platforms.
-- [ ] Compare the [Firefox package findings](reports/firefox-evidence.json) with installed settings and Chrome builds. Recheck Wayback Machine 3.2 against Mozilla’s current installation policy and replacement intermediates. Track revocation separately from the [offline signature checks](reports/extension-signatures.json). Verify the Opera viewer separately and check network paths outside the reviewed Chrome and Firefox URL helper.
+- [ ] Compare the [Firefox package findings](reports/firefox-evidence.json) with installed settings and Chrome builds. Track revocation separately from the [offline signature checks](reports/extension-signatures.json). Verify the Opera viewer separately and check network paths outside the reviewed Chrome and Firefox URL helper.
 - [ ] Review the provider and retention terms of Camoucat Pro separately from the open-source engine. Verify Epic proxy logs. Compare the current Tsurugi image to its LAB documentation.
 - [ ] Check CreepJS network retention separately from the displayed fingerprint. JA3 alone cannot attribute a connection to an individual. Confirm Blood Browser server logging outside model-assisted runs.
 

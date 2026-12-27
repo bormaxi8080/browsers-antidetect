@@ -164,6 +164,8 @@ class AdvisoryTests(unittest.TestCase):
                     self.assertGreaterEqual(len(set(proof["verified_spki_sha256"])), 2)
                 else:
                     self.assertGreater(proof["payload_files"], 0)
+                    if key == "wayback-machine":
+                        self.assertRegex(proof["current_cms_and_cose_intermediate"], r"^[0-9a-f]{64}$")
                     for kind in ("cms", "cose"):
                         self.assertEqual(proof[kind] == "current", key != "wayback-machine")
 

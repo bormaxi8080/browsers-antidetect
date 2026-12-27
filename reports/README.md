@@ -97,10 +97,10 @@ The [27 December 2026 results](extension-signatures.json) cover six CRX3 and nin
 
 The [offline verifier](verify_extensions.py) checks the extension ID and the two signing roles against [Chromium’s production publisher key](https://github.com/chromium/chromium/blob/main/components/crx_file/crx_verifier.cc). For Firefox it checks CMS and COSE, both certificate paths, the add-on IDs and SHA-256 coverage of the archive entries. It follows [Mozilla’s COSE serialization](https://github.com/mozilla-firefox/firefox/blob/main/third_party/rust/cose/src/util.rs). These are OpenSSL path checks with a pinned root, not a full simulation of Firefox installation policy.
 
-Wayback Machine 3.2 has an expired intermediate in its embedded chain. Both verification paths passed using 1 June 2024 as a historical validation date. This does not prove when signing occurred. All other paths passed on the review date.
+Wayback Machine 3.2 has an expired intermediate in its embedded chain. Both verification paths passed using 1 June 2024 as a historical validation date. This does not prove when signing occurred. All other embedded paths passed on the review date. The verifier then validates both Wayback leaf certificates on the current clock using [Mozilla’s replacement](https://github.com/mozilla-firefox/firefox/blob/main/security/manager/ssl/addons-public-intermediate.pem). Both passed. The reported cms and cose statuses refer to the embedded paths only.
 
 To reproduce, place the matching archives in a separate folder. Obtain [addons-public.pem](https://github.com/mozilla-firefox/firefox/blob/main/security/manager/ssl/addons-public.pem) and verify its fingerprint against the results. With OpenSSL 4.1.1, Python 3.12, cryptography 51.0.1 and cbor2 6.3.0, run:
 
-    python reports/verify_extensions.py ARCHIVE_DIRECTORY addons-public.pem
+    python reports/verify_extensions.py ARCHIVE_DIRECTORY addons-public.pem addons-public-intermediate.pem
 
 The script requires all 15 matching files. Certificate validity depends on the current clock. Unexpected failures stop verification.
