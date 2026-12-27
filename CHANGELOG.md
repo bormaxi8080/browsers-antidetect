@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Verify PeekVoya’s December privacy policy, visitor identifiers, third-party requests and browser history limits without querying personal profiles.
+
 - Identify conditional SponsorBlock reports in Nook development code and distinguish PrivacyTests runner permissions from reading the website.
 
 - Link 19 further scoped findings to browser code, developer disclosures and diagnostic tools, including Falkon password storage and the Lunascape iOS disclosure.

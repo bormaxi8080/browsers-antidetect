@@ -12,7 +12,7 @@ Snapshot of 200 records on 27 December 2026. Each row describes a catalog entry.
 
 ## Evidence standard
 
-We screened catalog descriptions and reviewed public documentation, privacy notices, maintainer advisories and independent reports where available. In the second pass we revisited 69 pending resources. We added 66 scoped notices and kept three unresolved. These notices cover documented behavior, including optional features. We found no basis in this pass to classify a new product as spyware. We did not run product binaries, inspect private user data or measure network traffic. Some product pages were unavailable. A primary link identifies the resource and does not certify its availability.
+We screened catalog descriptions and reviewed public documentation, privacy notices, maintainer advisories and independent reports where available. In the second pass we revisited 69 pending resources. That pass added 66 notices. A third pass verified [PeekVoya’s lookup policy](privacy-advisories.md#peekvoya) against its methodology and terms. Two Linux packages remain under review. These notices cover documented behavior, including optional features. We found no basis in this pass to classify a new product as spyware. We did not run product binaries, inspect private user data or measure network traffic. Some product pages were unavailable. A primary link identifies the resource and does not certify its availability.
 
 1. Match the publisher, package, platform and feature. Do not inherit a finding from a similarly named project.
 2. Separate a published policy from a measured finding. Preserve fixes and disputed scope. A documented transfer can be legitimate.
@@ -21,14 +21,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Result | Records |
 | --- | ---: |
 | Access or retention | 54 |
-| Data transfer | 42 |
+| Data transfer | 43 |
 | Reference | 27 |
 | Telemetry or logs | 26 |
 | Scope limitation | 21 |
 | Historical finding | 13 |
 | Component | 13 |
-| Source gap | 2 |
 | Open question | 1 |
+| Source gap | 1 |
 | Sensitive use warning | 1 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
@@ -246,7 +246,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Mojeek](https://www.mojeek.com/) | Telemetry or logs | [Mojeek logs request times, requested pages and potentially referrers.](privacy-advisories.md#mojeek) |
 | [OpenWPM](https://github.com/openwpm/OpenWPM) | Access or retention | [Configured measurements can write profile cookies to the crawl database.](privacy-advisories.md#openwpm) |
 | [Page Deltas](https://pagedeltas.com/) | Data transfer | [Page Deltas lists Cloudflare R2 for snapshots and xAI for classifying and summarizing changes.](privacy-advisories.md#page-deltas) |
-| [PeekVoya](https://peekvoya.com/) | Source gap | The public site could not be retrieved during this review. Identify a first-party privacy notice and confirm retention of queries and account identifiers. Avoid relying on directory claims. |
+| [PeekVoya](https://peekvoya.com/) | Data transfer | [Lookups send a Facebook username or ID to a third party. When logging is enabled, the lookup can be linked to a visitor ID and IP address.](privacy-advisories.md#peekvoya) |
 | [Perma.cc](https://perma.cc/about) | Access or retention | [Perma records are generally public by default to anyone with the link.](privacy-advisories.md#perma-cc) |
 | [PrivacyTests](https://privacytests.org/) | Scope limitation | [The local Mac test runner may require Full Disk Access for Terminal. Reading published results requires no such permission.](privacy-advisories.md#privacytests) |
 | [Public API Lists](https://github.com/public-api-lists/public-api-lists) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |

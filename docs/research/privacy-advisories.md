@@ -641,6 +641,12 @@ For confidential sources, choose an independently reviewed environment until the
 
 **The local Mac test runner may require Full Disk Access for Terminal. Reading published results requires no such permission.** The setup guide describes this as a possible requirement for local tests. Use an isolated test environment and review granted permissions afterward. The scripts write JSON results and document publishing as a separate operation. This does not show that the website can access visitors’ files. [Source and scope](https://github.com/privacytests/privacytests/blob/master/scripts/README.md).
 
+## PeekVoya
+
+**Lookups send a Facebook username or ID to a third party. When logging is enabled, the lookup can be linked to a visitor ID and IP address.** The policy dated 11 December 2026 describes a random visitor ID saved when browser storage is available and sent at session start. The [methodology](https://peekvoya.com/methodology) confirms that requesting comments sends the public post URL. The [terms](https://peekvoya.com/terms) describe reliance on external sources. A Facebook login is not required.
+
+The browser profile can show up to 30 recent searches. Selecting a saved item repeats the lookup. Clearing site data resets the local list and visitor ID. It does not demonstrate deletion of provider logs or cached responses. No personal profile was queried for this review. The policy does not establish whether logging is active or how long lookup records persist. [Source and scope](https://peekvoya.com/privacy).
+
 ## Screening criteria
 
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.

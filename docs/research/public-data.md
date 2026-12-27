@@ -15,7 +15,7 @@ The [W3C Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat-3/) separates
 
 [PeekVoya](https://peekvoya.com/) describes a free service for viewing public Facebook profiles, pages, posts, photos and Reels and downloading available videos without signing in or registering. Its [methodology](https://peekvoya.com/methodology) explains why the number of comments shown can be lower than the reported total. Record both counts and the observation time. Check the original source before drawing conclusions about missing material.
 
-The label “Anonymous Facebook Viewer” needs context. According to the [privacy policy](https://peekvoya.com/privacy), the browser sends the requested username or ID to a third-party lookup service and stores up to 30 recent searches locally. The service may cache responses. Account-free access does not guarantee anonymity. Review the [terms](https://peekvoya.com/terms) and permissions before reusing any media.
+The label “Anonymous Facebook Viewer” refers to account-free browsing. The [lookup privacy notice](privacy-advisories.md#peekvoya) explains how a saved visitor ID can link requests. According to the [privacy policy](https://peekvoya.com/privacy), the browser sends the requested username or ID to a third-party lookup service and stores up to 30 recent searches locally. The service may cache responses. Account-free access does not guarantee anonymity. Review the [terms](https://peekvoya.com/terms) and permissions before reusing any media.
 
 ## Reconcile a discrepancy
 

@@ -32,16 +32,15 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
 - [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Verify Resurrect Pages providers, ClearURLs rules delivery and LocalCDN update behavior.
-- [ ] Separate Yandex Search web history from the app. Establish retention for PeekVoya and search APIs by plan. Verify published Marginalia and Mojeek retention rules independently. Recheck hosted Browsertrix separately from the crawler.
+- [ ] Separate Yandex Search web history from the app. Identify the PeekVoya lookup processor and check whether lookup logging is active, what retention applies to logs and cached results, and how server deletion requests work. Check search API retention by plan. Verify published Marginalia and Mojeek retention rules independently. Recheck hosted Browsertrix separately from the crawler.
 - [ ] Recheck service-specific masking for Stillio, Visualping, Hunchly and Zeeschuimer exports and identify where deleted copies persist. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
 
 ## Catalog privacy review queue
 
 See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
 
-- [ ] [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) — [Fedora’s package summary](https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-43-updates.html) alone cannot establish outgoing requests. Verify the shipped preferences and bundled extensions by Fedora release.
-- [ ] [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) — The [vendor overview](https://www.srware.net/iron/index.php) does not establish Linux update or telemetry behavior. Verify the exact package and a platform-specific policy.
-- [ ] [PeekVoya](https://peekvoya.com/) — The public site could not be retrieved during this review. Identify a first-party privacy notice and confirm retention of queries and account identifiers. Avoid relying on directory claims.
+- [ ] [Fedora’s package summary](https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-43-updates.html) alone cannot establish outgoing requests. Verify the shipped preferences and bundled extensions by Fedora release. — [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html).
+- [ ] The [vendor overview](https://www.srware.net/iron/index.php) does not establish Linux update or telemetry behavior. Verify the exact package and a platform-specific policy. — [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816).
 
 ## Runtime observations to verify separately
 

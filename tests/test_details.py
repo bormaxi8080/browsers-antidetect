@@ -86,3 +86,15 @@ class AdvisoryTests(unittest.TestCase):
             self.assertIn(f"| {kind} | {count} |", table)
         for label, kind, _ in rows:
             self.assertEqual(label[2:] in queue, kind in {"Open question", "Source gap"}, label)
+
+    def test_peekvoya_distinguishes_logging_from_local_history(self):
+        from pathlib import Path
+        _, records = load_catalog()
+        details = records["peekvoya"]["details"]
+        self.assertEqual(details["advisoryType"], "Data transfer")
+        self.assertIn("When logging is enabled", details["advisory"])
+        section = Path("docs/research/privacy-advisories.md").read_text().split("## PeekVoya\n", 1)[1].split("\n## ", 1)[0]
+        self.assertIn("30 recent searches", section)
+        for slug in ("privacy", "methodology", "terms"):
+            self.assertIn(f"https://peekvoya.com/{slug}", details["sources"])
+            self.assertIn(f"(https://peekvoya.com/{slug})", section)
