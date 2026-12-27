@@ -137,10 +137,21 @@ def assemble(out):
     switcher = re.search(r'<div class="os-network".*?</div>', home, re.S).group()
     styles = (WEB / "styles.css").read_text(encoding="utf-8")
     (out / "network.css").write_text(styles[styles.index("/* OSINTech project navigation"):], encoding="utf-8")
+    # Keep the published catalog and guide in a single root sitemap.
+    from xml.etree import ElementTree as ET
+    ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
+    ET.register_namespace("", ns)
+    tree = ET.parse(out / "guide/sitemap.xml")
+    entry = ET.SubElement(tree.getroot(), f"{{{ns}}}url")
+    ET.SubElement(entry, f"{{{ns}}}loc").text = "https://browsers.osintech.dev/"
+    tree.write(out / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+    shutil.copyfile(WEB / "robots.txt", out / "robots.txt")
+    beacon = re.search(r"<script>\s*if \(location.origin.*?</script>", home, re.S).group()
     anchors = {}
     for path in pages:
         page = out / route(path) / "index.html"
         html = page.read_text(encoding="utf-8")
+        html = html.replace("</head>", beacon + "</head>", 1)
         # Preserve repository links without the theme's live stars/releases API calls.
         html = html.replace(' data-md-component="source"', "")
         anchors[route(path)] = set(re.findall(r' id="([^"]+)"', html))
