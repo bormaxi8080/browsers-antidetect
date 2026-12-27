@@ -142,6 +142,30 @@ class AdvisoryTests(unittest.TestCase):
         }.items():
             self.assertIn(rule, records[key]["details"]["advisory"], key)
 
+    def test_paired_store_evidence(self):
+        import json
+        from pathlib import Path
+        _, records = load_catalog()
+        pairs = json.loads(Path("reports/extension-comparison.json").read_text())["packages"]
+        self.assertEqual(set(pairs), {"chrome-extension-source-viewer", "wayback-machine",
+                                      "dnslytics", "noscript", "tampermonkey"})
+        for key, pair in pairs.items():
+            chrome, firefox = pair["chrome"], pair["firefox"]
+            self.assertRegex(chrome["id"], r"^[a-p]{32}$")
+            self.assertTrue(chrome["store"].endswith("/" + chrome["id"]))
+            self.assertIn("addons.mozilla.org/api/", firefox["metadata"])
+            for build in pair.values():
+                self.assertIn("manifest.json", build["files"])
+                for digest in [build["sha256"], *build["files"].values()]:
+                    self.assertRegex(digest, r"^[0-9a-f]{64}$")
+                if key in {"chrome-extension-source-viewer", "wayback-machine", "dnslytics"}:
+                    details = records[key]["details"]
+                    self.assertIn(build["store"], details["sources"])
+                    self.assertIn(build["version"], details["advisory"])
+        for build in pairs["wayback-machine"].values():
+            self.assertIn("bookmarks", build["optional_permissions"])
+            self.assertNotIn("bookmarks", build["permissions"])
+
     def test_firefox_package_links(self):
         import json
         from pathlib import Path

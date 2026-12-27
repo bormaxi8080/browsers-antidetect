@@ -31,7 +31,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 ## Extensions, search and capture follow-up
 
 - [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
-- [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Check live availability and retention at the five Resurrect Pages destinations. Verify ClearURLs update frequency and LocalCDN resource refresh behavior outside packaged files.
+- [ ] Match installed builds against the [five package pairs](reports/extension-comparison.json). Check notice dates and reproduce optional requests separately from defaults using synthetic data. Check live availability and retention at the five Resurrect Pages destinations. Verify ClearURLs update frequency and LocalCDN resource refresh behavior outside packaged files.
 - [ ] Check the Yandex app’s own history controls and server retention separately from documented web settings. Identify the PeekVoya lookup processor and check whether lookup logging is active, what retention applies to logs and cached results, and how server deletion requests work. Check which Mojeek API contracts enable zero retention. Verify actual deletion independently at Marginalia and Mojeek. Check hosted Browsertrix backup expiry and revocation of links after sharing.
 - [ ] Check masking in Stillio, Visualping, Hunchly and Zeeschuimer exports. Verify backup lifetimes and deletion propagation to external storage and notifications. Confirm Blacklight’s current cache interval beyond the 2024 notice. Check AmIUnique’s research data lifetime separately from its documented cookies.
 
@@ -58,7 +58,7 @@ All previously pending resources now have scoped notices. The follow-up sections
 
 - [ ] Verify the password backend selected by each packaged Falkon release, including existing user settings. Check the GNOME Web suggestion setting in distribution defaults. Do not publish any user secrets.
 - [ ] Reconcile the Lunascape iOS marketing text with its App Store location tracking disclosure. Establish which features, permissions, regions and app versions apply. Do not generalize to other platforms.
-- [ ] Compare the [Firefox package findings](reports/firefox-evidence.json) with installed settings and Chrome builds. Check signature chains independently and verify whether the CRX Viewer proxy is present in each distributed build.
+- [ ] Compare the [Firefox package findings](reports/firefox-evidence.json) with installed settings and Chrome builds. Check signature chains independently. Verify the Opera viewer separately and check network paths outside the reviewed Chrome and Firefox URL helper.
 - [ ] Review the provider and retention terms of Camoucat Pro separately from the open-source engine. Verify Epic proxy logs. Compare the current Tsurugi image to its LAB documentation.
 - [ ] Check CreepJS network retention separately from the displayed fingerprint. JA3 alone cannot attribute a connection to an individual. Confirm Blood Browser server logging outside model-assisted runs.
 

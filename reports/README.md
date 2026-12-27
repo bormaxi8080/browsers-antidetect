@@ -80,3 +80,11 @@ For Iron, check the version and architecture in the Debian control archive. Read
 ## Firefox extension packages
 
 [Firefox evidence](firefox-evidence.json) identifies the Firefox packages reviewed without installation. Compare the SHA-256 of the XPI with the file hash in Mozilla Add-ons metadata. Inspect the named ZIP entries without executing code. Check the manifest version and Gecko identifier against the record. File dates come from the Mozilla API. We matched hashes and observed signature files but did not independently validate the signing chain. Existing settings, network traffic and other browsers require separate checks.
+
+## Chrome and Firefox comparison
+
+[Paired package evidence](extension-comparison.json) contains the requested IDs, store URLs, manifest fields, package SHA-256 values and hashes of the specific files read. Five pairs were retrieved on 27 December 2026. Chrome's update service received a Chrome 145 compatibility request for CRX3. Results are snapshots of those responses and may differ by client version, region or rollout.
+
+To repeat the review, fetch the matching item through each official distribution channel. Compare the archive digest before inspecting the named ZIP members. Check the extension ID inside the CRX3 signed header against the Chrome listing. For Firefox compare the XPI digest with the version-specific Mozilla metadata. A new digest requires a fresh comparison. We did not validate signature chains independently, install extensions or capture traffic.
+
+Manifest V2 includes host patterns in permissions. Manifest V3 can list them separately. Optional permissions require a separate grant. A declaration by itself cannot show whether a request happened, what a user allowed or how a recipient retained data.

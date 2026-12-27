@@ -1,0 +1,301 @@
+{
+  "reviewed": "2026-12-27",
+  "chrome_request_version": "145.0.0.0",
+  "packages": {
+    "chrome-extension-source-viewer": {
+      "chrome": {
+        "version": "1.7.1",
+        "manifest_version": 3,
+        "sha256": "14f5863e621ad862c49c95aa84e0891999f3526c146a65e51c3e1df104fc258c",
+        "files": {
+          "manifest.json": "0ed7c152a47cb7ca6d2d478ebd61bc60f856d700c5ae619778ce9b659b166837",
+          "cws_pattern.js": "f4f72799c523fcd3242b4fb26f724b91e7e9b77fb6a3cc2630c682c2900fb15b"
+        },
+        "id": "jifpbeccnghkjeaalbbjmodiffmgedin",
+        "store": "https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin",
+        "permissions": [
+          "tabs",
+          "storage",
+          "contextMenus",
+          "downloads",
+          "declarativeContent"
+        ],
+        "host_permissions": [
+          "*://clients2.google.com/service/update2/crx*",
+          "*://clients2.googleusercontent.com/crx/download/*"
+        ],
+        "optional_permissions": [],
+        "optional_host_permissions": [
+          "*://*/*"
+        ]
+      },
+      "firefox": {
+        "version": "1.7.1",
+        "manifest_version": 2,
+        "sha256": "9e09ae5a01e7165288678553cb4b1252ebd1f9ecd25a0784ad2e7b14aa7a7a78",
+        "files": {
+          "manifest.json": "aea2447254fc48ed016857f90e4557a8008b5549c07ccada3035902ec40e3001",
+          "cws_pattern.js": "f4f72799c523fcd3242b4fb26f724b91e7e9b77fb6a3cc2630c682c2900fb15b"
+        },
+        "id": "crxviewer-firefox@robwu.nl",
+        "store": "https://addons.mozilla.org/en-US/firefox/addon/crxviewer/",
+        "metadata": "https://addons.mozilla.org/api/v5/addons/addon/crxviewer/versions/6454796/",
+        "created": "2026-09-01T21:10:30Z",
+        "permissions": [
+          "tabs",
+          "storage",
+          "contextMenus",
+          "downloads",
+          "alarms",
+          "cookies",
+          "webRequest",
+          "webRequestBlocking",
+          "*://*/*"
+        ],
+        "host_permissions": [],
+        "optional_permissions": [],
+        "optional_host_permissions": []
+      }
+    },
+    "wayback-machine": {
+      "chrome": {
+        "version": "3.4.9",
+        "manifest_version": 3,
+        "sha256": "1ac222c5b7c4274a8795a696f3e06d3f053c77abdb57fa064f87db31df1305a1",
+        "files": {
+          "manifest.json": "82cb364f2f90e242982e195db3886c1f43fc6c14f75c29e36230c39bcfc4e03b",
+          "scripts/background.js": "d450be242ee020d9931d6a11af9629c87ce79d3ab7ddcd6079e59a838cbfeb7f",
+          "scripts/utils.js": "ddf33ea7517c0e771fafe4c27a9d512d5285a253044d6eff4e21575fd60dcd58"
+        },
+        "id": "fpnmgdkabkmnadcjpehmlllkndpkmiak",
+        "store": "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak",
+        "permissions": [
+          "activeTab",
+          "cookies",
+          "contextMenus",
+          "notifications",
+          "storage",
+          "scripting",
+          "webRequest"
+        ],
+        "host_permissions": [
+          "https://archive.org/*",
+          "https://*.archive.org/*",
+          "https://hypothes.is/*",
+          "<all_urls>"
+        ],
+        "optional_permissions": [
+          "bookmarks"
+        ],
+        "optional_host_permissions": []
+      },
+      "firefox": {
+        "version": "3.2",
+        "manifest_version": 2,
+        "sha256": "75da413fee7c28e22ed61380f959888ec80c14e2a38f7b6f9d622f8a4ea853e4",
+        "files": {
+          "manifest.json": "837ad5952d1f51661911e2734f8ab17dd4aa35af9fc8ee53cd0c3f090f175282",
+          "scripts/background.js": "c52cd845859ce096b2a8247ab6f9286946582df542a647f7a88bc79c1901008c",
+          "scripts/utils.js": "c3754a8bd75a3e70bff652f20e60954879c08b8da9938ee36d82b3451d89a265"
+        },
+        "id": "wayback_machine@mozilla.org",
+        "store": "https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/",
+        "metadata": "https://addons.mozilla.org/api/v5/addons/addon/wayback-machine_new/versions/5502791/",
+        "created": "2022-12-22T05:12:20Z",
+        "permissions": [
+          "activeTab",
+          "cookies",
+          "contextMenus",
+          "notifications",
+          "storage",
+          "webRequest",
+          "webRequestBlocking",
+          "https://archive.org/*",
+          "https://*.archive.org/*",
+          "https://hypothes.is/*",
+          "<all_urls>"
+        ],
+        "host_permissions": [],
+        "optional_permissions": [
+          "bookmarks"
+        ],
+        "optional_host_permissions": []
+      }
+    },
+    "dnslytics": {
+      "chrome": {
+        "version": "4.0.6.7",
+        "manifest_version": 3,
+        "sha256": "959acac5ef343dbe15a9457d947e80bb50d3a9e49afa9244149cc8e457e0244c",
+        "files": {
+          "manifest.json": "bd91b8da22f6c6b7a3d3ecc3fd5560d5025efdc1cce425ed357f746f790ea8fd",
+          "popup.js": "0dae722b05225c0415e3c8ba42c1c09bd8f80aa104751c38de471e0ca73d2708"
+        },
+        "id": "lhgkegeccnckoiliokondpaaalbhafoa",
+        "store": "https://chromewebstore.google.com/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa",
+        "permissions": [
+          "activeTab"
+        ],
+        "host_permissions": [
+          "https://*.dnslytics.uk/*"
+        ],
+        "optional_permissions": [],
+        "optional_host_permissions": []
+      },
+      "firefox": {
+        "version": "4.0.6.6",
+        "manifest_version": 3,
+        "sha256": "d863ea3e4eb8a76d872d65142f99535b76c9f3f92c5b7aec180675220b7cdd66",
+        "files": {
+          "manifest.json": "9b6d7fbc04ae43cd94772b81f724ba98c56b23e159e32dd1da9c59255d7485c3",
+          "popup.js": "37bd498df02af504dfe122dd77e0609c18fbaaba1bbbaf7bc547b8b7e7986947"
+        },
+        "id": "jid0-jJRRRBMgoShUhb07IvnxTBAl29w@jetpack",
+        "store": "https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/",
+        "metadata": "https://addons.mozilla.org/api/v5/addons/addon/ip-address-and-domain-info/versions/5896211/",
+        "created": "2025-02-19T16:48:02Z",
+        "permissions": [
+          "activeTab"
+        ],
+        "host_permissions": [
+          "https://*.dnslytics.uk/*"
+        ],
+        "optional_permissions": [],
+        "optional_host_permissions": []
+      }
+    },
+    "noscript": {
+      "chrome": {
+        "version": "13.6.38",
+        "manifest_version": 3,
+        "sha256": "5508cae10e867731b650f0e8034bac91734e34e298f9bb7e38115a8cb56a476d",
+        "files": {
+          "manifest.json": "76e6d530b13e68e1b4661c03c8fa2fe3ccc3c05afc5abb775a0ee2fa794ea5e1",
+          "ui/siteInfo.js": "419dad44752a14c009b82fa1197666c35222f225657497f9490241b9eec8cd25"
+        },
+        "id": "doojmbjmlfjjnbmnoijecmcbfeoakpjm",
+        "store": "https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm",
+        "permissions": [
+          "contextMenus",
+          "debugger",
+          "storage",
+          "tabs",
+          "unlimitedStorage",
+          "scripting",
+          "declarativeNetRequest",
+          "webNavigation",
+          "webRequest",
+          "dns"
+        ],
+        "host_permissions": [
+          "<all_urls>"
+        ],
+        "optional_permissions": [],
+        "optional_host_permissions": []
+      },
+      "firefox": {
+        "version": "13.6.40",
+        "manifest_version": 2,
+        "sha256": "3ec7ccb031f06dff971b34814dfe3a658faecc0ad3a8964cdb6dd10195f65b35",
+        "files": {
+          "manifest.json": "67bcb886430a729fd045dbec50dbe48cc1a01680297e791ca059ec7c29106209",
+          "ui/siteInfo.js": "419dad44752a14c009b82fa1197666c35222f225657497f9490241b9eec8cd25"
+        },
+        "id": "{73a6fe31-595d-460b-a920-fcc0f8843232}",
+        "store": "https://addons.mozilla.org/en-US/firefox/addon/noscript/",
+        "metadata": "https://addons.mozilla.org/api/v5/addons/addon/noscript/versions/6823001/",
+        "created": "2026-12-07T21:55:27Z",
+        "permissions": [
+          "contextMenus",
+          "storage",
+          "tabs",
+          "unlimitedStorage",
+          "scripting",
+          "webNavigation",
+          "webRequest",
+          "webRequestBlocking",
+          "webRequestFilterResponse",
+          "webRequestFilterResponse.serviceWorkerScript",
+          "dns",
+          "<all_urls>"
+        ],
+        "host_permissions": [],
+        "optional_permissions": [
+          "privacy"
+        ],
+        "optional_host_permissions": []
+      }
+    },
+    "tampermonkey": {
+      "chrome": {
+        "version": "5.5.1",
+        "manifest_version": 3,
+        "sha256": "b5167937817e636adeba462ed9bf9b32ff01c2888f78a9afc6aa4f8e655fe872",
+        "files": {
+          "manifest.json": "45d35759075762214a2af3cfc88fa84a4ea964aabfcc64baa8811dcc2906c6e5"
+        },
+        "id": "dhdgffkkebhmkfjojejmpbldmpobfkfo",
+        "store": "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo",
+        "permissions": [
+          "notifications",
+          "unlimitedStorage",
+          "tabs",
+          "idle",
+          "webNavigation",
+          "webRequest",
+          "webRequestBlocking",
+          "storage",
+          "contextMenus",
+          "chrome://favicon/",
+          "clipboardWrite",
+          "cookies",
+          "alarms",
+          "declarativeNetRequestWithHostAccess",
+          "scripting",
+          "userScripts",
+          "offscreen"
+        ],
+        "host_permissions": [
+          "<all_urls>"
+        ],
+        "optional_permissions": [
+          "downloads"
+        ],
+        "optional_host_permissions": []
+      },
+      "firefox": {
+        "version": "5.5.1",
+        "manifest_version": 2,
+        "sha256": "c0be9dbd0c5f46efdd39581bd0773a6c2f875a65ae806167fc2ed0107c89583f",
+        "files": {
+          "manifest.json": "e356f11a4df4036d94981a9bc7ed4254a0026ba05a1fd18573bce0de70229038"
+        },
+        "id": "firefox@tampermonkey.net",
+        "store": "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/",
+        "metadata": "https://addons.mozilla.org/api/v5/addons/addon/tampermonkey/versions/6818602/",
+        "created": "2026-12-06T22:52:29Z",
+        "permissions": [
+          "alarms",
+          "notifications",
+          "tabs",
+          "idle",
+          "webNavigation",
+          "webRequest",
+          "webRequestBlocking",
+          "unlimitedStorage",
+          "storage",
+          "contextMenus",
+          "clipboardWrite",
+          "cookies",
+          "downloads",
+          "<all_urls>"
+        ],
+        "host_permissions": [],
+        "optional_permissions": [
+          "proxy"
+        ],
+        "optional_host_permissions": []
+      }
+    }
+  }
+}

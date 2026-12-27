@@ -207,7 +207,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## DNSlytics
 
-**A lookup may send the current hostname to DNSlytics and add new names to its database.** The Firefox policy describes retaining hostnames without personal attribution. Internal project names can still be sensitive. It describes hostnames rather than full URL paths. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/).
+**Chrome 4.0.6.7 and Firefox 4.0.6.6 can send the active tab’s hostname to addon.dnslytics.uk on lookup.** Both declare `activeTab` and HTTPS access to DNSlytics subdomains. The popup extracts a host from the tab URL and filters some private addresses. That filter cannot identify every confidential domain. The [Firefox notice](https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/) says new hosts may enter the database. The code comparison does not verify server retention. [Chrome listing](https://chromewebstore.google.com/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa) · [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/) · [Package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-comparison.json).
 
 ## Tampermonkey
 
@@ -231,7 +231,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Wayback Machine
 
-**Optional automatic saving can submit visited pages or bookmarks to the Internet Archive.** Check both Auto Save Page and Auto Save Bookmarks before browsing private material. A URL can disclose sensitive identifiers even if the page cannot be archived. [Source and scope](https://github.com/internetarchive/wayback-machine-webextension).
+**Granting bookmark access turns on auto-save for eligible new bookmarks in Chrome 3.4.9 and Firefox 3.2.** Both packages declare bookmarks as optional. In `scripts/background.js`, the permission-added handler enables `auto_bookmark_setting`. Check that switch after granting access. Automatic page saving has a separate default of false in `scripts/utils.js`. Existing settings can differ. A submitted URL may identify a private resource even when archiving fails. [Project source](https://github.com/internetarchive/wayback-machine-webextension). [Chrome listing](https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak) · [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/) · [Package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-comparison.json).
 
 ## Internet Archive Wayback Machine
 
@@ -599,7 +599,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Chrome Extension Source Viewer
 
-**The web viewer can forward download URLs to a third-party proxy. The Opera build has a separate proxy rule.** The source uses conditional compilation for the web and Opera variants. Avoid private download URLs in those flows. This code does not establish a proxy transfer by the Chrome extension or for local files. [Source and scope](https://github.com/Rob--W/crxviewer/blob/master/src/cws_pattern.js#L262-L287).
+**The web viewer can proxy download URLs. Chrome and Firefox 1.7.1 leave them unchanged in the reviewed helper.** In both packages, `get_equivalent_download_url` in `cws_pattern.js` returns its input. The [upstream source](https://github.com/Rob--W/crxviewer/blob/master/src/cws_pattern.js#L262-L287) has separate web and Opera branches. Avoid confidential URLs in the hosted viewer. Chrome declares optional broad web access. Firefox requests broad access and cookies at installation. This check covers one helper and does not rule out other network requests. [Chrome listing](https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin) · [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/crxviewer/) · [Package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-comparison.json).
 
 ## ClearURLs
 

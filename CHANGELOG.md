@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Compare five Chrome and Firefox package pairs. Resolve the viewer proxy branch and document bookmark auto-save and DNSlytics lookup behavior.
+
 - Separate crash report content, assistant controls, search retention, collection visibility, caching and study cookies in eight catalog entries.
 
 - Match three Mozilla Add-ons packages to published hashes. Record logging, rule downloads, archive destinations and missing-resource behavior.
