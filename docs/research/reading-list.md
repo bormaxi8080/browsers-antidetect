@@ -45,3 +45,7 @@ Use this annotated reading list to decide which claims a source can support. The
 For any new study, record its publication date, source type, population, method, outcome, limitation and the exact sentence in your article that relies on it. Distinguish a paper’s findings from the application you propose for them. Keep a versioned link when the source is likely to change.
 
 [Return to the tool index](../index.md)
+
+## Practitioner perspective
+
+[Choosing the Right Browser for Your Investigations](https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/) — Hackers Arise. Compare the author’s choices against the [browser selection guide](osint-browsers.md). This is practitioner commentary, outside the peer-reviewed bibliography.

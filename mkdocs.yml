@@ -125,6 +125,9 @@ nav:
   - Annotated bibliography: research/bibliography.md
   - Research methods:
       - Research methodology: research/methodology.md
+      - Choosing a browser for OSINT: research/osint-browsers.md
+      - Search engines and indexes: research/search-engines-and-indexes.md
+      - The Hound: browsers/products/the-hound.md
       - Research sources: research/collections.md
   - Web research practice:
       - Historical web research: research/web-intelligence.md

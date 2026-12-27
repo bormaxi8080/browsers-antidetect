@@ -9,6 +9,9 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
+  hackers-arise-osint: book-open
+  truth-hounds-guide: book-open
+  the-hound: globe
   browser-harness: panels-top-left
   browser-harness-js: chess-knight
   browserbase-mcp-example: archive
@@ -1009,3 +1012,129 @@ logos:
     sha256: 789814c1e170886665f8c712a23ceb581fd57035e429b9eef02c28ab100f7325
     usage: identification
     note: "Safari product mark for the Safari release notes."
+
+  tsurugi-linux:
+    format: ico
+    source: "https://tsurugi-linux.org/favicon.ico"
+    reviewed: "2026-12-27"
+    sha256: ae512ef6331c4571716290ba360499f041a58eb10690f93724f9eabcc588e7be
+    usage: identification
+    plate: light
+    note: "Official site icon for Tsurugi Linux."
+
+  brave-search:
+    format: png
+    source: "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/apple-touch-icon.qCHP7i0S.png"
+    reviewed: "2026-12-27"
+    sha256: 3304a45a012dd6874a51d029ddbe60847a14b60982b15c8a2671a69ade745665
+    usage: identification
+    plate: light
+    note: "Official site icon for Brave Search."
+
+  mojeek:
+    format: ico
+    source: "https://www.mojeek.com/favicon.ico"
+    reviewed: "2026-12-27"
+    sha256: 29aaa5b4d0b0f61f90902c7d0b731326de99ee931bb55998cacfa81ba60bbf93
+    usage: identification
+    plate: light
+    note: "Official site icon for Mojeek."
+
+  marginalia:
+    format: png
+    source: "https://marginalia-search.com/favicon.ico"
+    reviewed: "2026-12-27"
+    sha256: 6e6b649b48da11a64b9b1f4b25bb26853b4e0e35941e13899dca366810c3f722
+    usage: identification
+    plate: light
+    note: "Official site icon for Marginalia Search."
+
+  startpage:
+    format: png
+    source: "https://cdn.startpage.com/sp/cdn/favicons/2026/apple-icon-180x180.png"
+    reviewed: "2026-12-27"
+    sha256: 814ec8d88f3477288d8ab86c3803aa70296150219484be31de07d45b9bb5fd8c
+    usage: identification
+    plate: light
+    note: "Official site icon for Startpage."
+
+  google-search:
+    format: ico
+    source: "https://www.google.com/favicon.ico"
+    reviewed: "2026-12-27"
+    sha256: 6da5620880159634213e197fafca1dde0272153be3e4590818533fab8d040770
+    usage: identification
+    plate: light
+    note: "Official site icon for Google Search."
+
+  bing:
+    format: png
+    source: "https://www.bing.com/sa/simg/favicon-trans-bg-blue-mg-png.png"
+    reviewed: "2026-12-27"
+    sha256: 5cbda906c7db6d50c7e200d73841a7bb7404bcff1b3c9121aa5bc79dbc608b9a
+    usage: identification
+    plate: light
+    note: "Official site icon for Bing."
+
+  yandex-search:
+    format: png
+    source: "https://yastatic.net/s3/home-static/_/nova3/QchdTREz.png"
+    reviewed: "2026-12-27"
+    sha256: 103ac9b922648cda3dc95aad00f2c89f8fc618ec4cc46b1fccc9b863634dd67e
+    usage: identification
+    plate: light
+    note: "Official site icon for Yandex Search."
+
+  tampermonkey:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/683/683490-128.png?modified=1625638973"
+    reviewed: "2026-12-27"
+    sha256: 4654a3e615ad69ae787445349ec0968b752fa894a3ebe873561ef6abe5d0ba68
+    usage: identification
+    plate: light
+    note: "Mozilla Add-ons listing icon for Tampermonkey."
+
+  dnslytics:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/394/394670-128.png?modified=1527489747"
+    reviewed: "2026-12-27"
+    sha256: 916fabd9eaa4a8f1b6a922736abbdb77394e50342a02fab86945e4c2e135b17b
+    usage: identification
+    plate: light
+    note: "Mozilla Add-ons listing icon for IP Address and Domain Information."
+
+  noscript:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/0/722-128.png?modified=238235f7"
+    reviewed: "2026-12-27"
+    sha256: a25b2f86669b77709533cbb792111ff237100b821c02754c054eb2c9f81a5eea
+    usage: identification
+    plate: light
+    note: "Mozilla Add-ons listing icon for NoScript."
+
+  chameleon:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/982/982314-128.png?modified=0afe0f8b"
+    reviewed: "2026-12-27"
+    sha256: d8c1c72dcb2130e2e65561bd8a48dd8e5cbc91a33e6c6166ad5bf20e58ec0035
+    usage: identification
+    plate: light
+    note: "Mozilla Add-ons listing icon for Chameleon."
+
+  localcdn:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/2627/2627159-128.png?modified=b2f5fc36"
+    reviewed: "2026-12-27"
+    sha256: 82e0022e58464cacd57939922a07243dc7eb66b89a353b97adad5e2a690ed4fa
+    usage: identification
+    plate: light
+    note: "Mozilla Add-ons listing icon for LocalCDN."
+
+  clearurls:
+    format: png
+    source: "https://addons.mozilla.org/user-media/addon_icons/839/839767-128.png?modified=b06fa7ed"
+    reviewed: "2026-12-27"
+    sha256: 9a52ae1151985de9d3ac8b2adf3571e82cd89d7bfb42946e57dc6fa238fb7ee5
+    usage: identification
+    plate: light
+    note: "Mozilla Add-ons listing icon for ClearURLs."

@@ -81,3 +81,93 @@
   inventory: ["E002"]
   details:
     summary: "Discovery list for browser extensions used in public-source research."
+
+- id: tampermonkey
+  name: Tampermonkey
+  category: Research extensions
+  website: https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Manages user scripts. Record script provenance and update sources separately.
+    publisher: Jan Biniok
+
+- id: dnslytics
+  name: IP Address and Domain Information
+  category: Research extensions
+  website: https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Displays DNSlytics domain and IP metadata. Check which hosts are shared with the provider.
+    publisher: webdev7
+
+- id: noscript
+  name: NoScript
+  category: Research extensions
+  website: https://addons.mozilla.org/en-US/firefox/addon/noscript/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Controls active content. Blocking scripts can remove evidence from the rendered page.
+    publisher: Giorgio Maone
+
+- id: chameleon
+  name: Chameleon
+  category: Research extensions
+  website: https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Changes browser attributes. A modified session can affect reproducibility.
+    publisher: sereneblue
+
+- id: localcdn
+  name: LocalCDN
+  category: Research extensions
+  website: https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Serves local copies of common web libraries. Check for differences from the published page.
+    publisher: nobody
+
+- id: clearurls
+  name: ClearURLs
+  category: Research extensions
+  website: https://addons.mozilla.org/en-US/firefox/addon/clearurls/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Removes tracking parameters. Retain the original citation before rewriting a URL.
+    publisher: Kevin

@@ -547,3 +547,152 @@
     publisher: PeekVoya
     variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     sources: ["https://peekvoya.com/methodology", "https://peekvoya.com/privacy", "https://peekvoya.com/terms"]
+
+- id: tsurugi-linux
+  name: Tsurugi Linux
+  category: Research environment
+  website: https://tsurugi-linux.org/tsurugi_linux.php
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Linux distribution with digital forensics tools and a dedicated OSINT workspace.
+    sources:
+    - https://tsurugi-linux.org/documentation_tsurugi_linux_special_features.php
+    variants:
+    - platforms:
+      - Linux
+      engine: null
+      javascript: null
+
+- id: truth-hounds-guide
+  name: Truth Hounds OSINT Tools Guide
+  category: Research directory
+  website: https://truth-hounds.org/osint-tools/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: Ukrainian-language directory of research tools. Check access and data provenance for each service.
+    publisher: Truth Hounds
+
+- id: hackers-arise-osint
+  name: Choosing the Right Browser for Your Investigations
+  category: Articles & practitioner guides
+  website: https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/osint-browsers.md
+  inventory: []
+  details:
+    summary: AirCorridor compares browser choices, search coverage and extensions for open-source research.
+    publisher: Hackers Arise
+
+- id: brave-search
+  name: Brave Search
+  category: Search engines & discovery
+  website: https://search.brave.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/search-engines-and-indexes.md
+  inventory: []
+  details:
+    summary: Brave Search is a web search service. Compare coverage outside the largest indexes.
+
+- id: mojeek
+  name: Mojeek
+  category: Search engines & discovery
+  website: https://www.mojeek.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/search-engines-and-indexes.md
+  inventory: []
+  details:
+    summary: Mojeek is a web search service. Check whether smaller sites appear.
+
+- id: marginalia
+  name: Marginalia Search
+  category: Search engines & discovery
+  website: https://marginalia-search.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/search-engines-and-indexes.md
+  inventory: []
+  details:
+    summary: Marginalia Search is a web search service. Look for personal and text-heavy pages.
+
+- id: startpage
+  name: Startpage
+  category: Search engines & discovery
+  website: https://www.startpage.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/search-engines-and-indexes.md
+  inventory: []
+  details:
+    summary: Startpage is a web search service. Check provider overlap before counting corroboration.
+
+- id: google-search
+  name: Google Search
+  category: Search engines & discovery
+  website: https://www.google.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/search-engines-and-indexes.md
+  inventory: []
+  details:
+    summary: Google Search is a web search service. Compare localized web and image results.
+
+- id: bing
+  name: Bing
+  category: Search engines & discovery
+  website: https://www.bing.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/search-engines-and-indexes.md
+  inventory: []
+  details:
+    summary: Bing is a web search service. Compare web and image rankings with Google.
+
+- id: yandex-search
+  name: Yandex Search
+  category: Search engines & discovery
+  website: https://yandex.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-27'
+  article: docs/research/search-engines-and-indexes.md
+  inventory: []
+  details:
+    summary: Yandex Search is a web search service. Compare regional results using public, non-sensitive material.

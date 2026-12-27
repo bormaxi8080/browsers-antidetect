@@ -2,6 +2,13 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## OSINT source review
+
+- [ ] Obtain a verifiable product mark for The Hound and remove its explicit globe exception. Confirm engine, license, signed distribution, updates and installed extension versions with Truth Hounds.
+- [ ] Verify the exact DNSlytics and Chameleon packages mentioned in the article and Tsurugi edition contents. Keep independent listings separate from any bundle claims.
+- [ ] Verify operator support, image providers, API terms, retention and regional differences per search service before adding feature flags. Review search marks for product-specific alternatives to site favicons.
+- [ ] Check for dedicated artwork for the two editorial references. Retain book icons until then.
+
 ## Browser Intelligence Database development plan
 
 The milestones below are proposed work, starting from [v1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1). Start with 1.9.0–1.12.0. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).

@@ -59,3 +59,7 @@ The [remaining 35 entries](../reports/icon-coverage.md#records-using-symbols) re
 - **Extension directory (1).** The OSINT collection links to multiple extensions. No single extension represents it.
 - **Research references (8).** Blink, Gecko, JavaScriptCore, JA3 and MDN Browser Compatibility Data should stay distinct from their host sites. Browser Versions and Public API Lists lack confirmed independent artwork. OpenWPM.svg is a diagram.
 - **Publications (8).** Keep study and standards symbols. A publisher or conference mark would identify a different entity.
+
+## Research toolkit
+
+Seven search site icons, the Tsurugi Linux favicon and six Mozilla Add-ons listing icons are stored unchanged for identification. See data/icons.yaml for publishers’ asset URLs and checksums. Rights remain with their respective owners. The Hound uses a globe pending verification. The two reading resources use book symbols.
