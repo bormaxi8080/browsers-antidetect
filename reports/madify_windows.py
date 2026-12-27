@@ -78,7 +78,17 @@ class Sink(http.server.BaseHTTPRequestHandler):
         self.send_error(403)
 
     def do_GET(self):
-        if self.path in {"/favicon.ico", "/"}:
+        if self.path in {"/MadiLab763", "/check"}:
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(FIXTURE)
+        elif self.path in {"/selected", "/pulse"} or self.path.startswith("/state/"):
+            self.server.counts[self.path] += 1
+            self.send_response(204)
+            self.end_headers()
+        elif self.path in {"/favicon.ico", "/"}:
             self.server.counts[self.owner() + self.path] += 1
             self.send_error(404)
         elif "/never-opened" in self.path or "synthetic-marker" in self.path:
@@ -93,6 +103,133 @@ class Sink(http.server.BaseHTTPRequestHandler):
         else:
             self.send_error(403)
 
+
+
+# Fixed local fixture. Return only booleans about test-owned markers.
+FIXTURE = b"""<!doctype html><meta charset=utf-8><title>Local example</title>
+<p id=message>Bonjour, ceci est un texte de demonstration.</p>
+<script>
+const first = location.pathname.endsWith("MadiLab763");
+const found = [document.cookie.includes("lab=Cookie763"),
+               localStorage.getItem("lab")==="Local763",
+               sessionStorage.getItem("lab")==="Session763"];
+if(first){
+ document.cookie="lab=Cookie763; Max-Age=3600; Path=/; SameSite=Strict";
+ localStorage.setItem("lab","Local763");sessionStorage.setItem("lab","Session763");
+}
+const flags=()=>[document.cookie.includes("lab=Cookie763"),
+                 localStorage.getItem("lab")==="Local763",
+                 sessionStorage.getItem("lab")==="Session763"].map(Number).join("");
+fetch("/state/"+(first?"seed":"check")+"/"+flags());
+setInterval(()=>fetch("/pulse"),5000);
+setTimeout(()=>{const s=getSelection();s.selectAllChildren(document.getElementById("message"));
+ document.dispatchEvent(new MouseEvent("mouseup",{bubbles:true}));fetch("/selected")},4000);
+</script>"""
+
+
+def app_window(process):
+    import ctypes as c
+    user = c.windll.user32
+    for _ in range(100):
+        hwnd = user.FindWindowW("MadifyJendela", None)
+        pid = c.c_ulong()
+        user.GetWindowThreadProcessId(hwnd, c.byref(pid))
+        if hwnd and pid.value == process.pid:
+            return hwnd
+        time.sleep(.1)
+    raise RuntimeError("No Madify window")
+
+
+def key(hwnd, code):
+    import ctypes as c
+    if not c.windll.user32.PostMessageW(hwnd, 0x100, code, 1):
+        raise RuntimeError("Shortcut failed")
+    time.sleep(.5)
+
+
+def navigate(hwnd, url):
+    import ctypes as c
+    user = c.windll.user32
+    key(hwnd, 0x75)  # F6, focus location
+    edit = user.GetDlgItem(hwnd, 1)
+    if not edit or not user.SendMessageW(edit, 12, 0, c.c_wchar_p(url)):
+        raise RuntimeError("Could not set the fixture URL")
+    time.sleep(.5)
+    key(edit, 13)
+
+
+def inspect_profile(folder):
+    # Only inspect the disposable app's own JSON and synthetic markers.
+    files = [p for p in folder.iterdir() if p.name in {"riwayat.json", "sesi.json"}]
+    print("App records", {p.name: b"MadiLab763" in p.read_bytes() for p in files}, flush=True)
+
+
+def duration_trial(root, exe, sink, endpoint, mode):
+    import ctypes as c
+    base = "http://" + endpoint
+    ember = mode == "ember"
+    with tempfile.TemporaryDirectory(dir=root, ignore_cleanup_errors=True) as tmp:
+        folder = Path(tmp)
+        (folder / "bookmark.json").write_text("[]")
+        (folder / "pengaturan.json").write_text(json.dumps({
+            "welcomed": True, "restore": False, "tr_quick": True, "tr_lang": "en", "burn_min": 1,
+            "keys": [["translate", 119], ["ember", 120]]}))
+        env = {k: v for k, v in os.environ.items() if k.upper() in {
+            "SYSTEMROOT", "WINDIR", "USERPROFILE", "LOCALAPPDATA", "APPDATA",
+            "PROGRAMFILES", "PROGRAMFILES(X86)", "TEMP", "TMP", "PATH"}}
+        env["MADIFY_DATA"] = tmp
+        env["WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS"] = "--proxy-server=http://" + endpoint
+        for stage in ("seed", "check"):
+            sink.counts.clear()
+            url = base + ("/MadiLab763" if stage == "seed" else "/check")
+            args = [str(exe)] + (["--private"] if mode == "private" else [])
+            process = subprocess.Popen(args if ember else args + [url], env=env, cwd=tmp)
+            sink.browser = process.pid
+            try:
+                hwnd = app_window(process)
+                start = time.monotonic()
+
+                def snapshot(phase):
+                    print("Sample", mode, stage, phase, round(time.monotonic() - start, 1),
+                          dict(sink.counts), flush=True)
+                    sink.counts.clear()
+                    if process.poll() is not None:
+                        raise RuntimeError("Early exit")
+
+                if ember:
+                    time.sleep(3)
+                    key(hwnd, 120)
+                    navigate(hwnd, url)
+                if stage == "check":
+                    time.sleep(12)
+                    snapshot("reopened")
+                elif ember:
+                    time.sleep(16)
+                    snapshot("loaded")
+                    time.sleep(65)
+                    snapshot("expiry")
+                    time.sleep(15)
+                    snapshot("after-expiry")
+                    key(hwnd, 120)
+                    navigate(hwnd, base + "/check")
+                    time.sleep(10)
+                    snapshot("second-ember")
+                else:
+                    for delay in (30, 90, 180, 180):
+                        time.sleep(delay)
+                        snapshot("before-translation")
+                    key(hwnd, 119)
+                    time.sleep(30)
+                    snapshot("translation")
+                    time.sleep(90)
+                    snapshot("late")
+                c.windll.user32.PostMessageW(hwnd, 0x10, 0, 0)  # WM_CLOSE
+                print("Close", mode, stage, process.wait(timeout=20), flush=True)
+                time.sleep(5)
+                inspect_profile(folder)
+            finally:
+                if process.poll() is None:
+                    subprocess.run(["taskkill", "/PID", str(process.pid), "/T", "/F"], check=False)
 
 def observe(root):
     import winreg
@@ -115,6 +252,8 @@ def observe(root):
                     except FileNotFoundError:
                         saved[name] = None
                     winreg.SetValueEx(settings, name, 0, typ, value)
+                if sys.argv[1] in ("normal", "private", "ember"):
+                    return duration_trial(root, exe, sink, endpoint, sys.argv[1])
                 for mode in ("baseline", "fresh", "updates-off", "private", "page", "private-page",
                              "empty", "bookmark", "private-bookmark"):
                     sink.browser = None
@@ -163,4 +302,4 @@ def observe(root):
 if __name__ == "__main__":
     if sys.platform != "win32" or os.getenv("RUNNER_ENVIRONMENT") != "github-hosted":
         sys.exit("Requires a disposable GitHub-hosted Windows runner")
-    {"download": download, "observe": observe}[sys.argv[1]](Path(os.environ["RUNNER_TEMP"]))
+    {"download": download, "observe": observe, "normal": observe, "private": observe, "ember": observe}[sys.argv[1]](Path(os.environ["RUNNER_TEMP"]))
