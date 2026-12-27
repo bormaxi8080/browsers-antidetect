@@ -162,7 +162,7 @@ function detail(r) {
     <p>${h(d.summary)}</p>
     <div class="links">${ext(r.website, "Primary source")}${r.github ? ext(r.github,"GitHub") : ""}
     ${d.releases ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
-    ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
+    <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
     <dl>${fields.map(([k,v]) => `<dt>${k}</dt><dd>${h(v || "Unknown")}</dd>`).join("")}</dl>
     ${d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unknown")} · ${h(v.javascript || "Runtime unknown")}</p>`).join("")}` : ""}

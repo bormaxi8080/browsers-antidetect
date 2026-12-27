@@ -10,6 +10,7 @@ import tempfile
 from urllib.parse import unquote
 
 from scripts import catalog, icons
+from scripts.directory import publish_directory
 
 ROOT = catalog.ROOT
 SITE = ROOT / "site"
@@ -187,6 +188,7 @@ def assemble(out):
     for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")
+    publish_directory(out, data)
     (out / ".nojekyll").touch()
     from scripts.verify_pages import verify
 
