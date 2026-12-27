@@ -176,11 +176,12 @@ class AdvisoryTests(unittest.TestCase):
     def test_tampermonkey_consent_scope(self):
         from pathlib import Path
         details = load_catalog()[1]["tampermonkey"]["details"]
-        self.assertIn("Only the Firefox profile with consent", details["advisory"])
+        self.assertIn("kept the local Matomo visitor ID", details["advisory"])
         guide = Path("docs/research/privacy-advisories.md").read_text().split("## Tampermonkey\n")[1].split("\n## ")[0]
         self.assertIn("checked on first inspection", guide)
         self.assertIn("popup offered a choice", guide)
-        for anchor in ("firefox-consent-and-restart", "how-tampermonkey-selects-matomo-events"):
+        for anchor in ("firefox-consent-and-restart", "how-tampermonkey-selects-matomo-events",
+                       "firefox-consent-withdrawal"):
             self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))
             self.assertIn("#" + anchor, guide)
         self.assertTrue(any(s.endswith("#tampermonkey-statistics") for s in details["sources"]))

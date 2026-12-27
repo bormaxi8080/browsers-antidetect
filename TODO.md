@@ -31,7 +31,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 ## Extensions, search and capture follow-up
 
 - [x] Check [Matomo selection](reports/extension-network.md#how-tampermonkey-selects-matomo-events) and [Firefox consent persistence](reports/extension-network.md#firefox-consent-and-restart) for Tampermonkey 5.5.1.
-- [ ] Attribute the earlier Chrome attempt and Firefox analytics connections to specific events. Compare opt-out after consent within a sampled profile, restored tabs and the daily timer. Repeat with equal observation windows. Check visitor ID lifetime and deletion on opt-out without publishing values. Keep blocklist checks separate.
+- [x] Check [Firefox withdrawal and local ID persistence](reports/extension-network.md#firefox-consent-withdrawal) in one sampled Tampermonkey 5.5.1 profile through restart and re-enabling.
+- [ ] Attribute Chrome and Firefox attempts to events. Repeat immediate and delayed consent with equal windows, restored tabs and multiple profiles. Check the daily timer, longer-term local ID expiry, Chrome retention and any documented server deletion process. Keep blocklist checks separate.
 
 - [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
 - [ ] Verify a publisher-linked Chrome package for ClearURLs (historical ID lckanjgmijmafbedllaakclkaicjfmnk). The [LocalCDN listing](https://chromewebstore.google.com/detail/localcdn/njdfdhgcmkocbgbhcioffdbicglldapd) labels itself unofficial. Chrome 145 and 159 compatibility requests returned neither package. Recheck availability and attribution before comparing behavior. Do not substitute similarly named extensions for Chameleon, Zeeschuimer or Resurrect Pages.

@@ -108,3 +108,19 @@ On macOS arm64 we installed the signed Tampermonkey 5.5.1 XPI with WebDriver in 
 The [session log](tampermonkey-consent.json) measures elapsed time from driver launch through shutdown, including setup. Times are relative to launch, not the click. Both installs tried www.tampermonkey.net. The proxy also saw blacklist.tampermonkey.net during the Enable install and the No restart. Session lengths differed. A blocklist connection alone says nothing about analytics consent.
 
 The loopback proxy rejected CONNECT with HTTP 403 before TLS. We recorded publisher hosts only. WebDriver BiDi supplied no matching request path for a.tampermonkey.net. The host matches the packaged Matomo destination, but the test cannot identify the event or payload. No analytics request reached that server through the proxy. With one profile per choice, [sampling](#how-tampermonkey-selects-matomo-events) could differ between profiles. These observations cannot establish universal behavior or explain the earlier Chrome attempt.
+
+## Firefox consent withdrawal
+
+We used the same signed XPI and blocking proxy as in [the first comparison](#firefox-consent-and-restart). We selected one clean Firefox 162.0.2 profile where the default sample was active before consent. No userscripts were installed. We changed only the statistics choice through the extension UI. We did not edit the sampling decision or visitor record.
+
+| Phase | Anonymous statistics | Local visitor record | New CONNECT attempts to a.tampermonkey.net |
+| --- | --- | --- | ---: |
+| First session, delayed Enable | On | Absent at last check | 0 |
+| Next startup | On | Present, comparison baseline | 1 |
+| Clear the checkbox | Off | Byte-for-byte unchanged | 0 |
+| Restart in the same profile | Off | Byte-for-byte unchanged | 0 |
+| Check the box again | On | Same ID, record bytes changed | 1 |
+
+The two attempts occurred 2.05 s and 25.04 s from their respective driver launches. The latter followed re-enabling. These are short, unequal windows. We did not identify either event or observe a successful transmission. The initial delay before Enable and the lack of a first-session attempt need separate testing.
+
+We checked the extension origin's Firefox local storage in read-only mode. We compared the stored mtm_visitor bytes and its first field in memory, accounting for the compressed record's literal prefix. The first field is the 16-character visitor ID in the [reviewed package](tampermonkey-sampling.json). We retained only comparison results. This demonstrates local persistence through this withdrawal and restart. It gives no expiry date and says nothing about server deletion or other browsers.
