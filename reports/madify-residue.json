@@ -1,0 +1,915 @@
+{
+  "version": "1.2.3",
+  "platform": "Windows Server 2025",
+  "sessions": {
+    "normal": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52141111075/job/161230061258",
+      "data": [
+        {
+          "mode": "normal",
+          "case": "close",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 2
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "close",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.2,
+          "exit": 0,
+          "files": 196,
+          "unreadable": 0,
+          "bytes": 16013795,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "sesi.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Session Storage/000003.log": [
+              "session"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "close",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {
+            "/bits/11011": 1,
+            "/reader": 2
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "close",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.2,
+          "exit": 0,
+          "files": 216,
+          "unreadable": 0,
+          "bytes": 16023866,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "host",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "host",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.2,
+          "exit": 1,
+          "files": 196,
+          "unreadable": 0,
+          "bytes": 16013794,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "sesi.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Session Storage/000003.log": [
+              "session"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "host",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {
+            "/bits/11011": 1,
+            "/reader": 2
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "host",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.2,
+          "exit": 0,
+          "files": 216,
+          "unreadable": 0,
+          "bytes": 16023864,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "tree",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "tree",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.3,
+          "exit": 1,
+          "files": 196,
+          "unreadable": 0,
+          "bytes": 16039550,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "sesi.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Session Storage/000003.log": [
+              "session"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "tree",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {
+            "/bits/01011": 1,
+            "/reader": 2
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "tree",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.2,
+          "exit": 0,
+          "files": 216,
+          "unreadable": 0,
+          "bytes": 16022703,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        }
+      ]
+    },
+    "private": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52141111075/job/161230061255",
+      "data": [
+        {
+          "mode": "private",
+          "case": "close",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 3
+          }
+        },
+        {
+          "mode": "private",
+          "case": "close",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.3,
+          "exit": 0,
+          "files": 148,
+          "unreadable": 0,
+          "bytes": 13549219,
+          "matches": {}
+        },
+        {
+          "mode": "private",
+          "case": "close",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 2
+          }
+        },
+        {
+          "mode": "private",
+          "case": "close",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.2,
+          "exit": 0,
+          "files": 167,
+          "unreadable": 0,
+          "bytes": 13556879,
+          "matches": {}
+        },
+        {
+          "mode": "private",
+          "case": "host",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "private",
+          "case": "host",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.2,
+          "exit": 1,
+          "files": 148,
+          "unreadable": 0,
+          "bytes": 13543505,
+          "matches": {}
+        },
+        {
+          "mode": "private",
+          "case": "host",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 2
+          }
+        },
+        {
+          "mode": "private",
+          "case": "host",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.2,
+          "exit": 0,
+          "files": 167,
+          "unreadable": 0,
+          "bytes": 13551174,
+          "matches": {}
+        },
+        {
+          "mode": "private",
+          "case": "tree",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "private",
+          "case": "tree",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.3,
+          "exit": 1,
+          "files": 143,
+          "unreadable": 0,
+          "bytes": 13537536,
+          "matches": {}
+        },
+        {
+          "mode": "private",
+          "case": "tree",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 2
+          }
+        },
+        {
+          "mode": "private",
+          "case": "tree",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.2,
+          "exit": 0,
+          "files": 165,
+          "unreadable": 0,
+          "bytes": 13550394,
+          "matches": {}
+        }
+      ]
+    },
+    "ember": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52141111075/job/161230061401",
+      "data": [
+        {
+          "mode": "ember",
+          "case": "close",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 23,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 3
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "close",
+          "stage": "seed",
+          "step": "expired",
+          "seconds": 79,
+          "events": {
+            "/writer": 10
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "close",
+          "stage": "seed",
+          "step": "after-expiry",
+          "seconds": 89,
+          "events": {}
+        },
+        {
+          "mode": "ember",
+          "case": "close",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 96.2,
+          "exit": 0,
+          "files": 151,
+          "unreadable": 0,
+          "bytes": 13550654,
+          "matches": {}
+        },
+        {
+          "mode": "ember",
+          "case": "close",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 17,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 3
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "close",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 24.3,
+          "exit": 0,
+          "files": 170,
+          "unreadable": 0,
+          "bytes": 13558323,
+          "matches": {}
+        },
+        {
+          "mode": "ember",
+          "case": "host",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 23.1,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "host",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 30.2,
+          "exit": 1,
+          "files": 150,
+          "unreadable": 0,
+          "bytes": 13543619,
+          "matches": {}
+        },
+        {
+          "mode": "ember",
+          "case": "host",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 17,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 3
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "host",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 24.2,
+          "exit": 0,
+          "files": 169,
+          "unreadable": 0,
+          "bytes": 13551287,
+          "matches": {}
+        },
+        {
+          "mode": "ember",
+          "case": "tree",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 23,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "tree",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 30.2,
+          "exit": 1,
+          "files": 145,
+          "unreadable": 0,
+          "bytes": 13537650,
+          "matches": {}
+        },
+        {
+          "mode": "ember",
+          "case": "tree",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 17,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 3
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "tree",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 24.2,
+          "exit": 0,
+          "files": 167,
+          "unreadable": 0,
+          "bytes": 13550499,
+          "matches": {}
+        }
+      ]
+    },
+    "restore": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52141111075/job/161230061041",
+      "data": [
+        {
+          "mode": "normal",
+          "case": "restore",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 2
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "restore",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.3,
+          "exit": 1,
+          "files": 196,
+          "unreadable": 0,
+          "bytes": 16039542,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "sesi.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Session Storage/000003.log": [
+              "session"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "restore",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 2
+          }
+        },
+        {
+          "mode": "normal",
+          "case": "restore",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.2,
+          "exit": 0,
+          "files": 216,
+          "unreadable": 0,
+          "bytes": 16023300,
+          "matches": {
+            "riwayat.json": [
+              "title",
+              "url"
+            ],
+            "sesi.json": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/History": [
+              "title",
+              "url"
+            ],
+            "mesin/EBWebView/Default/Session Storage/000003.log": [
+              "session"
+            ],
+            "mesin/EBWebView/Default/Cache/Cache_Data/data_1": [
+              "resource"
+            ],
+            "mesin/EBWebView/Default/IndexedDB/*": [
+              "indexed"
+            ],
+            "mesin/EBWebView/Default/Local Storage/leveldb/000003.log": [
+              "local"
+            ],
+            "mesin/EBWebView/Default/Service Worker/CacheStorage/*": [
+              "cache"
+            ]
+          }
+        },
+        {
+          "mode": "private",
+          "case": "restore",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 18,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "private",
+          "case": "restore",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 25.2,
+          "exit": 1,
+          "files": 143,
+          "unreadable": 0,
+          "bytes": 13537531,
+          "matches": {}
+        },
+        {
+          "mode": "private",
+          "case": "restore",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {}
+        },
+        {
+          "mode": "private",
+          "case": "restore",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.1,
+          "exit": 0,
+          "files": 145,
+          "unreadable": 0,
+          "bytes": 13537644,
+          "matches": {}
+        },
+        {
+          "mode": "ember",
+          "case": "restore",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 23,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 4
+          }
+        },
+        {
+          "mode": "ember",
+          "case": "restore",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 30.2,
+          "exit": 1,
+          "files": 145,
+          "unreadable": 0,
+          "bytes": 13537650,
+          "matches": {}
+        },
+        {
+          "mode": "ember",
+          "case": "restore",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 12,
+          "events": {}
+        },
+        {
+          "mode": "ember",
+          "case": "restore",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 19.1,
+          "exit": 0,
+          "files": 145,
+          "unreadable": 0,
+          "bytes": 13537650,
+          "matches": {}
+        }
+      ]
+    },
+    "overlap": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52141111075/job/161230061230",
+      "data": [
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "seed",
+          "step": "loaded",
+          "seconds": 23,
+          "events": {
+            "/seed-request": 1,
+            "/bits/11111": 1,
+            "/writer": 3
+          }
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "seed",
+          "step": "normal-tab",
+          "seconds": 33,
+          "events": {
+            "/bits/00000": 1,
+            "/writer": 2,
+            "/reader": 2
+          }
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "seed",
+          "step": "both-ember",
+          "seconds": 45,
+          "events": {
+            "/writer": 3,
+            "/bits/11011": 1,
+            "/reader": 4
+          }
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "seed",
+          "step": "second-only",
+          "seconds": 81,
+          "events": {
+            "/reader": 14,
+            "/writer": 3,
+            "/later/11011": 1
+          }
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "seed",
+          "step": "timers-elapsed",
+          "seconds": 111,
+          "events": {
+            "/reader": 9
+          }
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "seed",
+          "step": "new-ember",
+          "seconds": 123,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 5
+          }
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "seed",
+          "step": "disk",
+          "seconds": 130.3,
+          "exit": 0,
+          "files": 197,
+          "unreadable": 0,
+          "bytes": 17327772,
+          "matches": {}
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "check",
+          "step": "loaded",
+          "seconds": 17,
+          "events": {
+            "/bits/00000": 1,
+            "/reader": 3
+          }
+        },
+        {
+          "mode": "overlap",
+          "case": "overlap",
+          "stage": "check",
+          "step": "disk",
+          "seconds": 24.3,
+          "exit": 0,
+          "files": 215,
+          "unreadable": 0,
+          "bytes": 16024818,
+          "matches": {}
+        }
+      ]
+    }
+  }
+}

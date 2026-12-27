@@ -101,7 +101,8 @@ class AdvisoryTests(unittest.TestCase):
         self.assertIn("icons for saved sites", guide)
         self.assertIn("no Authenticode signature", guide)
         self.assertIn("overlapping Ember tabs", details["advisory"])
-        for anchor in ("ember-tabs-and-private-windows", "translation-on-windows", "ten-minute-network-tests"):
+        for anchor in ("ember-tabs-and-private-windows", "translation-on-windows", "ten-minute-network-tests",
+                       "storage-isolation-across-tabs", "crash-recovery-and-profile-residue"):
             self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))
             self.assertIn("#" + anchor, guide)
         self.assertIn("hidden text", details["advisory"])

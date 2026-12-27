@@ -155,3 +155,52 @@ See the [session data](madify-sessions.json) for time windows and links to each 
 - Each `windows` item records counts since the preceding snapshot. Seconds are cumulative within each launch. The control clock starts at process launch. Madify's clock starts when the window is detected. App and WebView2 labels come from matching loopback sockets to processes. The proxy denies CONNECT before TLS, retains selected destination names and groups other hosts. Requests from unrelated processes are excluded from the interpretation. Direct traffic outside the proxy is unmeasured.
 - The local fixture reports marker presence as bits. The three bits after seed, check or later represent the cookie, localStorage and sessionStorage. The durable pair represents IndexedDB and Cache Storage. A 1 means readable, 0 means absent and X means the API check failed. Pulse counts are five-second page heartbeats, not external telemetry. Shutdown records list whether the synthetic seed URL marker appeared in each available Madify history or session file.
 - A missing marker indicates that the test page could not read it in that session. This is not a forensic disk wipe test. The loopback origin, blocked external requests, platform and short number of repetitions limit generalization.
+
+## Crash recovery and profile residue
+
+We used the [Windows probe](madify_residue.py) on disposable Windows Server 2025 runners with the pinned portable release. Each case used a new data directory, synthetic content on loopback, an empty bookmarks file, no sync and no accounts. We left updates off. We used the same origin and directory when restarting a case. The [measurements](madify-residue.json) contain event counts and file scan summaries with marker labels. Variable IndexedDB and Cache Storage paths are grouped by directory.
+
+### What we tested
+
+- **Close** sends WM_CLOSE. For Ember we first let its one-minute timer expire and kept a regular start tab open.
+- **Host** terminates the Madify process while the test page is active. WebView2 is not explicitly stopped in this case.
+- **Tree** force-stops the test process and its descendants with Windows taskkill while the page is active. Neither forced stop reproduces power loss or a specific application fault.
+- **Restore** repeats the tree stop with session restore enabled, the [1.2.3 default](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/store.rs#L108-L125). The second launch is an ordinary window with no URL argument. We count requests for the original URL independently of storage. An automatic reload can write new markers, so we do not use that page to test persistence.
+
+The first three cases disable automatic restoration. A second page on the same origin reads five storage entries without writing their marker values. The code after `/bits/` records the cookie, localStorage, sessionStorage, IndexedDB and Cache Storage in that order. A 1 means the expected value was written on the seed page or an entry was readable on the check page. The check page does not contain the original values.
+
+### Disk check
+
+We searched regular files under the disposable Madify data directory, including its [WebView2 user data folder](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/user-data-folder), seven seconds after each exit. Each run used different random markers for the URL path, title, five storage values and a cacheable resource body. The main HTML response used no-store. The scanner searched for contiguous UTF-8 and UTF-16LE bytes and reported relative paths, file counts, unreadable files and byte totals.
+
+A match establishes readable bytes in a file. It does not establish that a page can recover them. The test page itself included the five storage values, so a byte match alone cannot identify the writer. A missing match does not prove secure erasure. We did not decode compressed or encrypted data, inspect deleted space, process memory, the pagefile, Windows logs, crash dumps or other directories.
+
+### Results on Windows Server 2025
+
+[Five Windows jobs](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52141111075) ran one trial per condition. Every writer verified all five values before shutdown. The table shows what a new page could read on restart with restore off.
+
+| Window or tab | Close | Host | Tree | Readable markers on disk after first exit |
+| --- | --- | --- | --- | --- |
+| Regular | 11011 | 11011 | 01011 | 7 of 8 in each case |
+| Private | 00000 | 00000 | 00000 | 0 of 8 in each case |
+| Ember | 00000 | 00000 | 00000 | 0 of 8 in each case |
+
+In all three regular profiles, the original URL and title appeared in `riwayat.json`, `sesi.json` and WebView2's `Default/History`. Turning off restore still left a session file. See the [session writer](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L1625-L1656) and [startup logic](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L888-L911).
+
+The sessionStorage marker appeared in a Session Storage log after each regular exit, even though the new page could not read it. The localStorage, IndexedDB, Cache Storage and HTTP resource markers also appeared in their corresponding WebView2 directories. The cookie illustrates the opposite limitation. Its value never matched the byte scan, yet the page could read a cookie after Close and Host. The single Tree result is insufficient to predict cookie persistence. Private and Ember directories still contained files. No file read errors were reported.
+
+With restore enabled after a tree stop, Madify requested the original regular URL once within 12 seconds of startup. We saw no such request after the private or Ember trials in that period. Reopening Madify may contact a previously visited site without a new navigation by the user.
+
+## Storage isolation across tabs
+
+One Ember tab wrote the five entries. The following checks ran on the same loopback origin in the same window.
+
+| Reader | Result |
+| --- | --- |
+| Regular tab while the first Ember tab was active | 00000 |
+| Second Ember tab during overlap | 11011 |
+| Same second tab, 41 seconds later, past the first timer | 11011 |
+| New Ember tab after both timers elapsed | 00000 |
+| New Ember tab after restart | 00000 |
+
+The second Ember tab could read a cookie, localStorage, IndexedDB and Cache Storage. The sessionStorage entry stayed separate. The later check tested presence, including whether any cookie was visible. Timer boundaries follow the configured lifetime and request timing. Counts aggregate each interval and do not pinpoint the instant a tab closed. For separate accounts on one site, avoid overlapping Ember tabs. This test does not establish cross-origin sharing or isolation between separate profiles.
