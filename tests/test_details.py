@@ -47,7 +47,8 @@ class AdvisoryTests(unittest.TestCase):
     def test_advisories_are_scoped(self):
         _, rows = load_catalog()
         notes = {k: v["details"]["advisory"] for k, v in rows.items() if "advisory" in v["details"]}
-        self.assertEqual(set(notes), {"yandex-browser", "microsoft-edge", "uc-browser", "maxthon", "adspower"})
+        self.assertTrue({"yandex-browser", "microsoft-edge", "uc-browser", "maxthon", "adspower",
+                         "brave", "apple-safari", "dia", "onion-browser"} <= notes.keys())
         self.assertIn("stopped", notes["yandex-browser"])
         self.assertNotIn("yandex-search", notes)
         self.assertIn("Supply chain", notes["adspower"])

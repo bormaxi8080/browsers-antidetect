@@ -6,7 +6,7 @@
   engine: "Blink (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B045"]
   details:
@@ -16,7 +16,8 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://chromereleases.googleblog.com/"
-    sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/"]
+    advisory: "Enhanced Safe Browsing sends visited URLs and samples of page content to Google."
+    sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/", "https://support.google.com/chrome/answer/13844634?hl=en"]
 
 - id: chromium
   name: Chromium
@@ -45,7 +46,7 @@
   engine: "Gecko (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B040"]
   details:
@@ -55,7 +56,8 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     channels: ["Stable", "Beta", "Nightly", "ESR"]
     releases: "https://www.firefox.com/en-US/releases/"
-    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/"]
+    advisory: "Firefox telemetry can send device details and feature interactions to Mozilla."
+    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/", "https://support.mozilla.org/en-US/kb/technical-and-interaction-data"]
 
 - id: apple-safari
   name: "Apple Safari"
@@ -65,7 +67,7 @@
   engine: WebKit
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B087"]
   details:
@@ -75,7 +77,8 @@
     variants: [{"platforms": ["macOS", "iOS", "iPadOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     channels: ["Stable"]
     releases: "https://developer.apple.com/documentation/safari-release-notes"
-    sources: ["https://webkit.org/project/"]
+    advisory: "Search suggestions on Mac can disclose text to the search provider before you submit it."
+    sources: ["https://webkit.org/project/", "https://support.apple.com/guide/safari/customize-searching-ibrwe75c2a3c/mac"]
 
 - id: microsoft-edge
   name: "Microsoft Edge"
@@ -124,11 +127,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B075"]
   details:
     summary: "Opera edition with controls for memory, processor use and visual customization."
+    advisory: "Ad personalization can use an installation ID and broad browsing interests with consent."
+    sources: ["https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/"]
 
 - id: vivaldi
   name: Vivaldi
@@ -138,7 +143,7 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B101"]
   details:
@@ -147,7 +152,8 @@
     model: "Mixed"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable"]
-    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/"]
+    advisory: "Vivaldi’s privacy policy describes a daily check-in with an installation profile ID."
+    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/"]
 
 - id: samsung-browser
   name: "Samsung Browser"
@@ -157,12 +163,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   aliases: ["Samsung Internet"]
   details:
     summary: "Samsung’s browser with Secret Mode and content blocking on supported devices."
+    advisory: "Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks."
+    sources: ["https://www.samsung.com/us/account/customization-service/"]
 
 - id: yandex-browser
   name: "Yandex Browser"
@@ -188,7 +196,7 @@
   engine: "WebKit (macOS), Android WebView (Android)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B036"]
   details:
@@ -196,7 +204,8 @@
     publisher: "DuckDuckGo"
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"], "engine": "Android WebView", "javascript": null}]
     releases: "https://github.com/duckduckgo/apple-browsers/releases"
-    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases"]
+    advisory: "Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022."
+    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/"]
 
 - id: brave
   name: Brave
@@ -206,7 +215,7 @@
   engine: "Blink (desktop)"
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B013"]
   details:
@@ -216,7 +225,8 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Nightly"]
     releases: "https://brave.com/latest/"
-    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/"]
+    advisory: "Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110."
+    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974"]
 
 - id: tor-browser
   name: "Tor Browser"
@@ -226,7 +236,7 @@
   engine: "Gecko (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B097"]
   details:
@@ -235,7 +245,8 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux", "Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     channels: ["Stable"]
-    sources: ["https://www.torproject.org/download/"]
+    advisory: "Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update."
+    sources: ["https://www.torproject.org/download/", "https://blog.torproject.org/tor-browser-607-released/"]
 
 - id: mullvad-browser
   name: "Mullvad Browser"
@@ -277,11 +288,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B072"]
   details:
     summary: "Tor browsing on Apple mobile devices with controls for short-lived tabs."
+    advisory: "On iOS some embedded audio or video traffic may bypass Tor."
+    sources: ["https://onionbrowser.com/about"]
 
 - id: librewolf
   name: LibreWolf
@@ -456,11 +469,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B033"]
   details:
     summary: "Browser with a built-in assistant that can work across tabs."
+    advisory: "AI requests can send prompts and relevant page content to external model providers."
+    sources: ["https://trust.diabrowser.com/faq"]
 
 - id: min
   name: Min
@@ -527,11 +542,13 @@
   engine: null
   license: null
   status: retirement-announced
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B007"]
   details:
     summary: "Workspace browser with an announced desktop transition. Check the dated support notice."
+    advisory: "Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users."
+    sources: ["https://arc.net/blog/investing-in-security"]
 
 - id: qutebrowser
   name: qutebrowser

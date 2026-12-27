@@ -2,6 +2,10 @@
 
 Reviewed 27 December 2026. These are editorial recommendations based on published evidence. No current binaries were tested. A missing notice means no finding is recorded here. It conveys no assurance of safety.
 
+## How to read a notice
+
+A vendor disclosure documents a feature or data flow. A measured finding concerns a particular build. A historical incident may already be fixed. Only the explicitly labeled editorial recommendation expresses a suitability judgment. No notice alone is a malware verdict. Follow the source for scope before changing protections.
+
 ## Yandex Browser
 
 **Unsafe for sensitive research.** Our precaution reflects concerns about spyware-like tracking. We have no evidence here establishing that current releases are spyware.
@@ -26,6 +30,54 @@ For confidential sources, choose an independently reviewed environment until the
 ## AdsPower
 
 [MetaMask’s January 2025 security report](https://metamask.com/en-GB/news/metamask-security-report-january-2025) describes malicious substitutions of wallet extensions in the AdsPower distribution channel. This was a third-party supply chain compromise. It provides no basis for labeling the profile manager itself spyware.
+
+## Apple Safari
+
+**Search suggestions on Mac can disclose text to the search provider before you submit it.** Check the search engine suggestions setting before typing case names. This path is separate from Apple’s own Safari Suggestions. [Source and scope](https://support.apple.com/guide/safari/customize-searching-ibrwe75c2a3c/mac).
+
+## Google Chrome
+
+**Enhanced Safe Browsing sends visited URLs and samples of page content to Google.** This additional inspection is a protection feature. Check the protection level and organizational requirements before opening sensitive URLs. Standard protection has different reporting rules. [Source and scope](https://support.google.com/chrome/answer/13844634?hl=en).
+
+## Mozilla Firefox
+
+**Firefox telemetry can send device details and feature interactions to Mozilla.** Review technical and interaction data controls under Privacy & Security. Examples include load times and tab feature use. This evidence does not establish transmission of a full browsing history. [Source and scope](https://support.mozilla.org/en-US/kb/technical-and-interaction-data).
+
+## Brave
+
+**Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110.** The 2021 release notes tie the fix to a specific window type. DNS requests can disclose the requested hostname. This finding does not concern the standalone Tor Browser. [Source and scope](https://community.brave.app/t/release-channel-1-20-110/209974).
+
+## DuckDuckGo
+
+**Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022.** The change concerns third-party script loading. It does not establish sale of search histories or a current general exemption for Microsoft. [Source and scope](https://usc.spreadprivacy.com/more-privacy-and-transparency/).
+
+## Vivaldi
+
+**Vivaldi’s privacy policy describes a daily check-in with an installation profile ID.** The publisher lists browser version, CPU architecture and screen resolution for user counting. A persistent installation ID can link check-ins. The policy alone does not show the content of current network traffic. [Source and scope](https://vivaldi.com/privacy/browser/).
+
+## Opera GX
+
+**Ad personalization can use an installation ID and broad browsing interests with consent.** Opera describes a randomized identifier separate from account identity. Review advertising consent in GX. The cited disclosure is specific to this product. [Source and scope](https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/).
+
+## Samsung Browser
+
+**Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks.** Check whether the Samsung account service is enabled for this device and region. The US notice describes possible processing for personalization. It does not establish collection by every installation. [Source and scope](https://www.samsung.com/us/account/customization-service/).
+
+## Onion Browser
+
+**On iOS some embedded audio or video traffic may bypass Tor.** The project attributes this limitation to OS-controlled networking. A direct connection could reveal a network address. Do not assume that every embedded resource shares the page’s network route. [Source and scope](https://onionbrowser.com/about).
+
+## Dia
+
+**AI requests can send prompts and relevant page content to external model providers.** The publisher names Anthropic, Google and OpenAI as examples. Review the selected context before asking about confidential pages. Ordinary page views are outside this claim. [Source and scope](https://trust.diabrowser.com/faq).
+
+## Arc
+
+**Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users.** The Browser Company also disabled automatic activation of JavaScript Boosts on synced devices in 1.61.2. Check synced customizations. No actual surveillance was demonstrated in this disclosure. [Source and scope](https://arc.net/blog/investing-in-security).
+
+## Tor Browser
+
+**Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.** The project reported active exploitation on Windows and an underlying Firefox issue affecting other platforms. A browser compromise can undermine privacy. This is separate from telemetry and from the Tor network itself. [Source and scope](https://blog.torproject.org/tor-browser-607-released/).
 
 ## Screening criteria
 

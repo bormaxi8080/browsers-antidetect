@@ -15,6 +15,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Confirm AdsPower incident scope and remediation against a first-party postmortem. Separate historic incidents from current behavior.
 - [ ] Finish a version-by-version review of other browsers, AI agents, hosted automation, profile managers and capture extensions. Prioritize permissions, publisher transfers, retention and update channel integrity. Record package IDs and dates for negative as well as positive findings. Absence of an advisory is not a safety rating.
 
+## Browser privacy review, December 2026
+
+- [ ] Reconcile Vivaldi’s [ID migration proposal](https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/) with the current policy and separate desktop and mobile measurements. Confirm Samsung settings by region and Onion Browser behavior with current iOS and Orbot.
+- [ ] Verify current DuckDuckGo ad measurement exceptions. Distinguish Brave’s regular window from Tor windows and reproduce only against controlled test pages.
+- [ ] Verify family and channel differences before extending notices to Opera desktop, Firefox Developer Edition, Firefox Focus, Chromium, Chrome for Testing or Safari Technology Preview. Do not infer behavior from a shared engine.
+
 ## Browser Intelligence Database development plan
 
 The milestones below are proposed work, starting from [v1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1). Start with 1.9.0–1.12.0. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).

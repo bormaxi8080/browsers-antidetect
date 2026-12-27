@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Document twelve browser privacy disclosures and historical fixes with scoped [source notes](docs/research/privacy-advisories.md). Validate every published advisory target.
+
 - Add [dated advisories](docs/research/privacy-advisories.md) to five product records, catalog views, comparisons and exports.
 
 - Publish the [OSINT Research Toolkit](https://browsers.osintech.dev/collections/osint-research-toolkit/) with 25 profiles and links from the library.

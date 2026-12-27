@@ -12,17 +12,17 @@ Review dates refer to the source material. Inclusion carries no performance or s
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [Apple Safari](https://www.apple.com/safari/) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Arc](https://arc.net/) · **retirement announced** | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Apple Safari](https://www.apple.com/safari/) · **[Search suggestions on Mac can disclose text to the search provider before you submit it.](privacy-advisories.md#apple-safari)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
+| [Arc](https://arc.net/) · **retirement announced** · **[Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users.](privacy-advisories.md#arc)** | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Basilisk](https://www.basilisk-browser.org/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Blisk](https://blisk.io/) | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Brave](https://brave.com/shields/) · [GitHub](https://github.com/brave/brave-browser) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Brave](https://brave.com/shields/) · [GitHub](https://github.com/brave/brave-browser) · **[Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110.](privacy-advisories.md#brave)** | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Bromite](https://github.com/bromite/bromite/releases) · [GitHub](https://github.com/bromite/bromite) | Historical distribution | [Browser graveyard](../browsers/graveyard.md) | 2026-12-15 |
 | [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/) | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Chromium](https://www.chromium.org/chromium-projects/) · [GitHub](https://github.com/chromium/chromium) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Cromite](https://github.com/uazo/cromite) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Dia](https://www.diabrowser.com/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Dia](https://www.diabrowser.com/) · **[AI requests can send prompts and relevant page content to external model providers.](privacy-advisories.md#dia)** | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-27 |
+| [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) · **[Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022.](privacy-advisories.md#duckduckgo)** | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Epic Privacy Browser](https://epicbrowser.com/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Falkon](https://www.falkon.org/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -31,7 +31,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [FREE Browser](https://github.com/woheller69/browser) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Google Chrome](https://www.google.com/chrome/) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Google Chrome](https://www.google.com/chrome/) · **[Enhanced Safe Browsing sends visited URLs and samples of page content to Google.](privacy-advisories.md#google-chrome)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Helium](https://helium.computer/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [iCab for Mac](https://www.icab.de/) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Ladybird](https://ladybird.org/) · [GitHub](https://github.com/LadybirdBrowser/ladybird) · **in development** | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -41,28 +41,28 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Maxthon](https://www.maxthon.com/) · **[Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope.](privacy-advisories.md#maxthon)** | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) · **[Historical privacy concern (2020). Researchers observed transmission of a device identifier.](privacy-advisories.md#microsoft-edge)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Min](https://minbrowser.org/) · [GitHub](https://github.com/minbrowser/min) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Mozilla Firefox](https://www.firefox.com/en-US/) · [GitHub](https://github.com/mozilla-firefox/firefox) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Mozilla Firefox](https://www.firefox.com/en-US/) · [GitHub](https://github.com/mozilla-firefox/firefox) · **[Firefox telemetry can send device details and feature interactions to Mozilla.](privacy-advisories.md#mozilla-firefox)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Mullvad Browser](https://mullvad.net/en/browser) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [NetSurf](https://www.netsurf-browser.org/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Nook](https://github.com/nook-browser/Nook) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Nyxt](https://nyxt.atlas.engineer/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Onion Browser](https://onionbrowser.com/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Onion Browser](https://onionbrowser.com/) · **[On iOS some embedded audio or video traffic may bypass Tor.](privacy-advisories.md#onion-browser)** | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Opera](https://www.opera.com/features) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Opera GX](https://www.opera.com/gx) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Opera GX](https://www.opera.com/gx) · **[Ad personalization can use an installation ID and broad browsing interests with consent.](privacy-advisories.md#opera-gx)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Orion](https://orionbrowser.com/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Pale Moon](https://www.palemoon.org/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Polypane](https://polypane.app/) | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [qutebrowser](https://qutebrowser.org/) · [GitHub](https://github.com/qutebrowser/qutebrowser) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Safari Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) · **preview** | Development and testing | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) (Samsung Internet) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) (Samsung Internet) · **[Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks.](privacy-advisories.md#samsung-browser)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [SeaMonkey](https://www.seamonkey-project.org/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [SigmaOS](https://sigmaos.com/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [The Hound](https://truth-hounds.org/the-hound/) | OSINT browser | [The Hound](../browsers/products/the-hound.md) | 2026-12-27 |
-| [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) · **[Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.](privacy-advisories.md#tor-browser)** | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [UC Browser](https://www.ucweb.com/) · **[Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed.](privacy-advisories.md#uc-browser)** | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Vivaldi](https://vivaldi.com/features/) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Vivaldi](https://vivaldi.com/features/) · **[Vivaldi’s privacy policy describes a daily check-in with an installation profile ID.](privacy-advisories.md#vivaldi)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Waterfox](https://www.waterfox.com/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Yandex Browser](https://browser.yandex.com/) · **[Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified.](privacy-advisories.md#yandex-browser)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Zen](https://zen-browser.app/) · [GitHub](https://github.com/zen-browser/desktop) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |

@@ -349,7 +349,14 @@ test("advisories link to scoped evidence in both catalog views", async ({page}) 
   await expect(page.locator(".advisory")).toContainText("Unsafe for sensitive research")
   await page.goto("./#resource/yandex-browser")
   await expect(page.locator(".panel .advisory")).toContainText("stopped")
-  for (const key of ["yandex-browser", "microsoft-edge", "adspower", "maxthon", "uc-browser"]) {
+  const {records} = await (await page.request.get("./downloads/catalog.json")).json()
+  const guide = await (await page.request.get("./guide/research/privacy-advisories/")).text()
+  for (const {id, details} of records.filter(r => r.details.advisory)) {
+    expect(guide).toContain(`id="${id}"`)
+    const html = await (await page.request.get("./resources/" + id + "/")).text()
+    expect(html).toContain("privacy-advisories/#" + id)
+  }
+  for (const key of ["yandex-browser", "brave", "adspower"]) {
     await page.goto("./resources/" + key + "/")
     await page.locator(".advisory a").click()
     await expect(page.locator("h2#" + key)).toBeVisible()
