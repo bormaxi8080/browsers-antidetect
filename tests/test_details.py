@@ -158,6 +158,21 @@ class AdvisoryTests(unittest.TestCase):
             self.assertIn(host, report)
             self.assertTrue(any(s.endswith("/reports/extension-network.md") for s in details["sources"]))
 
+    def test_safety_check_records_original_ids(self):
+        import json
+        from pathlib import Path
+        reports = Path("reports")
+        evidence = json.loads((reports / "extension-comparison.json").read_text())
+        items = json.loads((reports / "chrome-safety-check.json").read_text())["items"]
+        expected = {k: v["chrome"] for k, v in evidence["packages"].items()}
+        expected["hunchly"] = evidence["single_platform"]["hunchly"]
+        self.assertEqual(set(items), set(expected))
+        for key, record in items.items():
+            for field in ("id", "version"):
+                self.assertEqual(record[field], expected[key][field])
+            self.assertEqual(record["enabled"], key != "hunchly")
+            self.assertEqual(record["source"] == "Chrome Web Store", key != "hunchly")
+
     def test_restart_profiles_match_packages(self):
         import json
         from pathlib import Path

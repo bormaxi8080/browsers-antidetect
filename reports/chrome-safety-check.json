@@ -1,0 +1,53 @@
+{
+  "observed": "2026-12-27",
+  "browser": "Google Chrome",
+  "version": "159.0.8154.113",
+  "platform": "macOS arm64",
+  "safe_browsing": "standard",
+  "profile": "separate, signed out",
+  "recommendations_visible": false,
+  "items": {
+    "chrome-extension-source-viewer": {
+      "id": "jifpbeccnghkjeaalbbjmodiffmgedin",
+      "version": "1.7.1",
+      "enabled": true,
+      "source": "Chrome Web Store",
+      "review_warning_visible": false
+    },
+    "noscript": {
+      "id": "doojmbjmlfjjnbmnoijecmcbfeoakpjm",
+      "version": "13.6.38",
+      "enabled": true,
+      "source": "Chrome Web Store",
+      "review_warning_visible": false
+    },
+    "dnslytics": {
+      "id": "lhgkegeccnckoiliokondpaaalbhafoa",
+      "version": "4.0.6.7",
+      "enabled": true,
+      "source": "Chrome Web Store",
+      "review_warning_visible": false
+    },
+    "wayback-machine": {
+      "id": "fpnmgdkabkmnadcjpehmlllkndpkmiak",
+      "version": "3.4.9",
+      "enabled": true,
+      "source": "Chrome Web Store",
+      "review_warning_visible": false
+    },
+    "tampermonkey": {
+      "id": "dhdgffkkebhmkfjojejmpbldmpobfkfo",
+      "version": "5.5.1",
+      "enabled": true,
+      "source": "Chrome Web Store",
+      "review_warning_visible": false
+    },
+    "hunchly": {
+      "id": "amfnegileeghgikpggcebehdepknalbf",
+      "version": "2.7.1",
+      "enabled": false,
+      "source": "external software",
+      "review_warning_visible": false
+    }
+  }
+}
