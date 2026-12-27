@@ -11,7 +11,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Privacy evidence follow-up
 
-- [ ] Verify Madify 1.2.3 installer provenance and Windows signing separately from the updater digest. Compare GitHub and Store builds with the same WebView2 runtime. Test clean startup, private-tab cleanup, translation and sync with synthetic data. Separate runtime traffic from Madify requests and seek independent evidence for the sign-in helper's retention policy.
+- [x] Verify [Madify 1.2.3 GitHub build provenance and Authenticode status](reports/madify.md#release-files), compare Windows startup traffic with default, empty and synthetic bookmark lists and [replay sync serialization and local cleanup](reports/madify.md#what-sync-copies-and-what-survives-opt-out) with synthetic records.
+- [ ] Compare a verified Microsoft Store package and the installed GitHub edition on Windows 10 and 11 using the same WebView2 build. Check package publisher, installed executable signatures, runtime version and the six-hour update interval.
+- [ ] Repeat Madify network measurements with longer sessions and a clean WebView2 control. Check page translation, selected text and quick translation using synthetic fixtures. Test private-window and self-closing tab cleanup after normal shutdown. Check cache expiry, redirected icons, third-party icon URLs and whether an in-progress sync can cause icon requests after opt-out.
+- [ ] Test Madify sync with a dedicated authorized test account and two isolated devices. Check deletion, in-flight uploads at opt-out, re-sync after clearing history, Drive file removal and OAuth revocation separately. Verify deployed sign-in helper retention independently. Ask whether device-local paths and permissions can be excluded from uploads.
 
 - [ ] Track independent retests of current Android and desktop Yandex Browser, Edge device identifiers, Maxthon consent and UC Browser data protection. Record edition, policy and remediation before changing notices.
 - [ ] Confirm AdsPower incident scope and remediation against a first-party postmortem. Separate historic incidents from current behavior.

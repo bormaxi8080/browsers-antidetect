@@ -91,6 +91,26 @@ class AdvisoryTests(unittest.TestCase):
         for label, kind, _ in rows:
             self.assertEqual(label[2:] in queue, kind in {"Open question", "Source gap"}, label)
 
+    def test_madify_release_and_sync_evidence(self):
+        from pathlib import Path
+        from reports.madify_windows import HASHES, check
+        details = load_catalog()[1]["madify"]["details"]
+        report = Path("reports/madify.md").read_text()
+        self.assertIn("Google Drive", details["advisory"])
+        self.assertIn("bookmarked sites", details["advisory"])
+        self.assertIn("Windows signatures", details["advisory"])
+        self.assertIn("GitHub build provenance", report)
+        for anchor in ("release-files", "windows-network-observations", "what-sync-copies-and-what-survives-opt-out"):
+            self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))
+        for name, digest in HASHES.items():
+            self.assertIn(digest, report)
+            with self.assertRaises(ValueError):
+                check(name, b"unexpected file")
+        self.assertIn("d87baa44dd11a4bcaab95943d0bc99648ca4093e", report)
+        self.assertIn("mail.google.com", report)
+        self.assertIn("NotSigned", report)
+        self.assertIn("appDataFolder", report)
+
     def test_peekvoya_distinguishes_logging_from_local_history(self):
         from pathlib import Path
         _, records = load_catalog()

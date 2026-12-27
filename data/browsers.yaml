@@ -713,8 +713,8 @@
     channels: ["Stable"]
     releases: "https://github.com/madriztra/Madify/releases"
     advisoryType: "Data transfer"
-    advisory: "Madify 1.2.3 sends translated text to Google. Optional sync copies history, bookmarks and settings to Google Drive."
-    sources: ["https://getmadify.github.io/privacy.html", "https://github.com/madriztra/Madify/releases/tag/v1.2.3", "https://github.com/madriztra/Madify-Source", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/sync.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/translate.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/server/src/index.js", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/update.rs"]
+    advisory: "Madify 1.2.3 can contact bookmarked sites at startup. Turning off sync leaves history on Google Drive. GitHub EXEs lack Windows signatures."
+    sources: ["https://getmadify.github.io/privacy.html", "https://github.com/madriztra/Madify/releases/tag/v1.2.3", "https://github.com/madriztra/Madify-Source", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/sync.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/translate.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/server/src/index.js", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/update.rs", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#release-files", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#windows-network-observations", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#what-sync-copies-and-what-survives-opt-out"]
 
 - id: basilisk
   name: Basilisk

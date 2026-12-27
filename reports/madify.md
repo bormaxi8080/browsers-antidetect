@@ -18,7 +18,36 @@ For all three files, `gh attestation verify --repo madriztra/Madify-Source` veri
 
 ## Windows network observations
 
-We launched the portable binary on disposable GitHub-hosted Windows runners, without accounts or extensions. Each observation lasted 16 seconds with a separate data directory. A local proxy rejected CONNECT requests before TLS. The two page tests served a fixed HTML fixture on loopback. We used the command-line private window switch, not a self-closing tab. The [first run](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52137148396/job/161217318209) counted one api.github.com attempt on fresh launch and one in the normal page test. It recorded none at baseline, with updates off, or in either private window.
+We launched the portable binary on disposable GitHub-hosted Windows runners, without accounts or extensions. In the first two runs, each session used a fresh data directory and lasted 16 seconds. A local proxy rejected CONNECT requests before TLS. The normal and private page tests served a fixed HTML fixture on loopback. We used the command-line private window switch, not a self-closing tab. The [first run](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52137148396/job/161217318209) counted one api.github.com attempt on fresh launch and one in the normal page test. It recorded none at baseline, with updates off, or in either private window.
+
+The [second run](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52137532642/job/161218550251) matched the client side of each loopback connection to its Windows process ID. It distinguished the portable executable from its WebView2 descendants. The table gives counts from that run. Other destinations were grouped during capture. Each page test also produced one successful GET for the local fixture from WebView2.
+
+| Session | Madify to api.github.com | Madify to mail.google.com | Madify to www.google.com | Other Madify CONNECTs | Other WebView2 CONNECTs |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| No browser | 0 | 0 | 0 | 0 | 0 |
+| Fresh profile | 1 | 1 | 0 | 3 | 0 |
+| Updates off | 0 | 2 | 2 | 2 | 0 |
+| Private window | 0 | 0 | 0 | 0 | 0 |
+| Normal window with local page | 1 | 2 | 2 | 2 | 2 |
+| Private window with local page | 0 | 0 | 0 | 0 | 2 |
+
+The private window also coincided with three CONNECTs from unrelated processes, excluded above. A zero means no matching attempt reached this proxy in that window. Repeated attempts can reflect retries or fallback requests.
+
+The [initial bookmark list](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L748-L752) includes Google, YouTube and Gmail. In normal windows [Madify checks bookmark icons](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L1659-L1689) even without navigation. [Icon retrieval](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/icon.rs#L17-L60) starts at the origin's favicon and can request the home page if needed. Cached images and failed lookups have different retry intervals. This is a possible disclosure of a connection to a bookmarked site without a deliberate visit. It is not evidence that Madify transmitted a bookmark list to Google.
+
+### Bookmark control
+
+In a [third run](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52137853678/job/161219602508), we used 12-second windows. With updates disabled and the three default bookmarks present, Madify attempted two connections each to www.google.com, mail.google.com and www.youtube.com. We then held updates off and varied the bookmark file. The synthetic HTTP site was a local server. The browser was never instructed to navigate to the bookmark.
+
+| Bookmark set | Window | Requests recorded from Madify |
+| --- | --- | --- |
+| Empty | Normal | None |
+| One local URL containing a test path and query | Normal | One GET for /favicon.ico and one GET for / after the icon returned 404 |
+| Same local URL | Private | None |
+
+Neither request included the synthetic bookmark path or query marker. This controlled test shows that a saved site can receive requests during launch before a visit. It does not show that every bookmark is contacted on every launch or that private windows make no network requests. The local page control confirmed WebView2 activity in both window modes.
+
+### Limits
 
 The [update code](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L1324-L1334) checks GitHub on startup when updates are enabled outside private mode, then checks again after six hours. The pattern is consistent with this code. We could not see the HTTPS path or content. The proxy is not a full packet capture. Short runs cannot rule out delayed or direct connections. No live translation or Google account flow was exercised.
 
@@ -39,6 +68,6 @@ We ran the [offline replay](madify_sync.py) on the Rust functions from the pinne
 
 The [upload code](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/sync.rs#L216-L254) includes the three complete JSON files. The [receiving device](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/sync.rs#L154-L183) keeps its own download directory and sync choice. This does not prevent those values from entering the upload. A directory can reveal a local username. The download list is separate from this setting.
 
-[Disabling sync](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/ui.rs#L2125-L2136) and [signing out](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/intro.rs#L94-L102) invoke [local cleanup](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/sync.rs#L85-L95). The replay removed the dummy token and sync marker and left local history intact. The function issues no Drive deletion or OAuth revocation request. Treat removal of the remote copy and revocation of account access as separate tasks. We did not verify live retention, in-flight uploads or cross-device deletion.
+[Disabling sync](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/ui.rs#L2125-L2136) and [signing out](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/intro.rs#L94-L102) invoke [local cleanup](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/sync.rs#L85-L95). The replay removed the dummy token and sync marker and left local history intact. The function issues no Drive deletion or OAuth revocation request. Disconnecting the local client does not by itself erase previously uploaded history. Treat removal of the remote copy and revocation of account access as separate tasks. We did not verify live retention, in-flight uploads or cross-device deletion.
 
 To repeat the offline test, use Python 3 and Rust with serde_json 1.0.157 and its dependencies cached in Cargo. Run `python reports/madify_sync.py /path/to/Madify-Portable.zip` from the project root. The script checks the ZIP digest before compiling only the selected functions in a temporary directory.
