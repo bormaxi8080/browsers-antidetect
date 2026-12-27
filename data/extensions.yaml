@@ -63,8 +63,8 @@
   details:
     summary: "Look up historical snapshots of a page in the Internet Archive."
     advisoryType: "Data transfer"
-    advisory: "Granting bookmark access turns on auto-save for eligible new bookmarks in Chrome 3.4.9 and Firefox 3.2."
-    sources: ["https://github.com/internetarchive/wayback-machine-webextension", "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak", "https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/"]
+    advisory: "Granting bookmark access enables auto-save in Chrome 3.4.9 and Firefox 3.2. The Firefox archive has an expired intermediate certificate."
+    sources: ["https://github.com/internetarchive/wayback-machine-webextension", "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak", "https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-signatures.json"]
 
 - id: resurrect-pages
   name: "Resurrect Pages"

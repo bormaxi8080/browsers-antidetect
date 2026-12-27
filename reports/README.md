@@ -79,14 +79,28 @@ For Iron, check the version and architecture in the Debian control archive. Read
 
 ## Firefox extension packages
 
-[Firefox evidence](firefox-evidence.json) identifies the Firefox packages reviewed without installation. Compare the SHA-256 of the XPI with the file hash in Mozilla Add-ons metadata. Inspect the named ZIP entries without executing code. Check the manifest version and Gecko identifier against the record. File dates come from the Mozilla API. We matched hashes and observed signature files but did not independently validate the signing chain. Existing settings, network traffic and other browsers require separate checks.
+[Firefox evidence](firefox-evidence.json) identifies the Firefox packages reviewed without installation. Compare the SHA-256 of the XPI with the file hash in Mozilla Add-ons metadata. Inspect the named ZIP entries without executing code. Check the manifest version and Gecko identifier against the record. File dates come from the Mozilla API. The subsequent [signature audit](#signature-audit) checks both signature formats. Existing settings, network traffic and other browsers require separate checks.
 
 ## Chrome and Firefox comparison
 
 [Paired package evidence](extension-comparison.json) contains the requested IDs, store URLs, manifest fields, package SHA-256 values and hashes of the specific files read. Five pairs were retrieved on 27 December 2026. Chrome's update service received a Chrome 145 compatibility request for CRX3. Results are snapshots of those responses and may differ by client version, region or rollout.
 
-To repeat the review, fetch the matching item through each official distribution channel. Compare the archive digest before inspecting the named ZIP members. Check the extension ID inside the CRX3 signed header against the Chrome listing. For Firefox compare the XPI digest with the version-specific Mozilla metadata. A new digest requires a fresh comparison. We did not validate signature chains independently, install extensions or capture traffic.
+To repeat the review, fetch the matching item through each official distribution channel. Compare the archive digest before inspecting the named ZIP members. Check the extension ID inside the CRX3 signed header against the Chrome listing. For Firefox compare the XPI digest with the version-specific Mozilla metadata. A new digest requires a fresh comparison. See the [signature audit](#signature-audit) for the follow-up checks.
 
 Manifest V2 includes host patterns in permissions. Manifest V3 can list them separately. Optional permissions require a separate grant. A declaration by itself cannot show whether a request happened, what a user allowed or how a recipient retained data.
 
 The single_platform section records Hunchly for Chrome and Chameleon for Firefox separately. Neither is evidence of a corresponding build on the other browser. The LocalCDN Chrome listing labels itself unofficial. No Chrome package was returned for that listing or for the historical ClearURLs ID in the requests we made.
+
+## Signature audit
+
+The [27 December 2026 results](extension-signatures.json) cover six CRX3 and nine XPI archives. Verification is limited to the exact digests recorded above. It does not establish publisher reputation, runtime behavior or revocation status.
+
+The [offline verifier](verify_extensions.py) checks the extension ID and the two signing roles against [Chromium’s production publisher key](https://github.com/chromium/chromium/blob/main/components/crx_file/crx_verifier.cc). For Firefox it checks CMS and COSE, both certificate paths, the add-on IDs and SHA-256 coverage of the archive entries. It follows [Mozilla’s COSE serialization](https://github.com/mozilla-firefox/firefox/blob/main/third_party/rust/cose/src/util.rs). These are OpenSSL path checks with a pinned root, not a full simulation of Firefox installation policy.
+
+Wayback Machine 3.2 has an expired intermediate in its embedded chain. Both verification paths passed using 1 June 2024 as a historical validation date. This does not prove when signing occurred. All other paths passed on the review date.
+
+To reproduce, place the matching archives in a separate folder. Obtain [addons-public.pem](https://github.com/mozilla-firefox/firefox/blob/main/security/manager/ssl/addons-public.pem) and verify its fingerprint against the results. With OpenSSL 4.1.1, Python 3.12, cryptography 51.0.1 and cbor2 6.3.0, run:
+
+    python reports/verify_extensions.py ARCHIVE_DIRECTORY addons-public.pem
+
+The script requires all 15 matching files. Certificate validity depends on the current clock. Unexpected failures stop verification.

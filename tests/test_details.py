@@ -142,6 +142,31 @@ class AdvisoryTests(unittest.TestCase):
         }.items():
             self.assertIn(rule, records[key]["details"]["advisory"], key)
 
+    def test_signature_snapshot(self):
+        import json
+        from pathlib import Path
+        reports = Path("reports")
+        result = json.loads((reports / "extension-signatures.json").read_text())
+        paired = json.loads((reports / "extension-comparison.json").read_text())
+        packages = paired["packages"]
+        for key, row in paired["single_platform"].items():
+            packages[key] = {row["platform"]: row}
+        for key, row in json.loads((reports / "firefox-evidence.json").read_text()).items():
+            packages[key] = {"firefox": row}
+        self.assertEqual(set(result["packages"]), set(packages))
+        for key, builds in packages.items():
+            for platform, build in builds.items():
+                proof = result["packages"][key][platform]
+                self.assertEqual(proof["sha256"], build["sha256"])
+                self.assertEqual(proof["version"], build["version"])
+                if platform == "chrome":
+                    self.assertIn(result["chrome_store_spki"], proof["verified_spki_sha256"])
+                    self.assertGreaterEqual(len(set(proof["verified_spki_sha256"])), 2)
+                else:
+                    self.assertGreater(proof["payload_files"], 0)
+                    for kind in ("cms", "cose"):
+                        self.assertEqual(proof[kind] == "current", key != "wayback-machine")
+
     def test_single_platform_evidence(self):
         import json
         from pathlib import Path

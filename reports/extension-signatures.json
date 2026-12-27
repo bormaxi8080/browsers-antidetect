@@ -1,0 +1,162 @@
+{
+  "reviewed": "2026-12-27",
+  "amo_root": "c8a80e9afaef4e219b6fb5d7a71d0f101223bac5001ac28f9b0d43dc59a106db",
+  "chrome_store_spki": "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf",
+  "packages": {
+    "chrome-extension-source-viewer": {
+      "chrome": {
+        "version": "1.7.1",
+        "sha256": "14f5863e621ad862c49c95aa84e0891999f3526c146a65e51c3e1df104fc258c",
+        "verified_spki_sha256": [
+          "b5e4096227b83f82101fc2aa49f2a251accde3d98471464dd17d1819b43786b0",
+          "985f1422d67a9400b119ce3855c6438dd52e95c50a09b01a97858c478c7d5c81",
+          "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf"
+        ]
+      },
+      "firefox": {
+        "version": "1.7.1",
+        "sha256": "9e09ae5a01e7165288678553cb4b1252ebd1f9ecd25a0784ad2e7b14aa7a7a78",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 41,
+        "cms_leaf": "4c61afdc5eba62715f4057a7025bc050baefe20072d91a521ebddb0a414deab8",
+        "cose_leaf": "aa3644f6e1551ff64a7305d77aea84caa47323c1c4550a7a6bfb969133582e99"
+      }
+    },
+    "wayback-machine": {
+      "chrome": {
+        "version": "3.4.9",
+        "sha256": "1ac222c5b7c4274a8795a696f3e06d3f053c77abdb57fa064f87db31df1305a1",
+        "verified_spki_sha256": [
+          "b5e4096227b83f82101fc2aa49f2a251accde3d98471464dd17d1819b43786b0",
+          "5fdc63a01acd0329f47cbbbad3fac80a96635f00ed0f8965135c8125fb898d10",
+          "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf"
+        ]
+      },
+      "firefox": {
+        "version": "3.2",
+        "sha256": "75da413fee7c28e22ed61380f959888ec80c14e2a38f7b6f9d622f8a4ea853e4",
+        "cms": "expired chain, verified at 2024-06-01 UTC",
+        "cose": "expired chain, verified at 2024-06-01 UTC",
+        "payload_files": 165,
+        "cms_leaf": "589c5a034b36e74a9e87de2c8895f60b292e957280edf31be61d8cb7552be278",
+        "cose_leaf": "a48de1797b6873111493c6ec47ea6b1c2ab5732ddd84e163ed6051e4fa3a1664"
+      }
+    },
+    "dnslytics": {
+      "chrome": {
+        "version": "4.0.6.7",
+        "sha256": "959acac5ef343dbe15a9457d947e80bb50d3a9e49afa9244149cc8e457e0244c",
+        "verified_spki_sha256": [
+          "b5e4096227b83f82101fc2aa49f2a251accde3d98471464dd17d1819b43786b0",
+          "b76a46422d2ae8b8eaed3f000b1705e0337d3e12828b61d56b9a8e288b372322",
+          "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf"
+        ]
+      },
+      "firefox": {
+        "version": "4.0.6.6",
+        "sha256": "d863ea3e4eb8a76d872d65142f99535b76c9f3f92c5b7aec180675220b7cdd66",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 260,
+        "cms_leaf": "2ecfa4ec11e287b729bbc837dde2ee1da53ed25a55e803fb629268f16f3d1502",
+        "cose_leaf": "93d8940301c04f76086b76694f9a8bae9d686866b1fe2ec8e57e8493eca3bb4a"
+      }
+    },
+    "noscript": {
+      "chrome": {
+        "version": "13.6.38",
+        "sha256": "5508cae10e867731b650f0e8034bac91734e34e298f9bb7e38115a8cb56a476d",
+        "verified_spki_sha256": [
+          "b5e4096227b83f82101fc2aa49f2a251accde3d98471464dd17d1819b43786b0",
+          "3ee9c19cb599d1cde8942c2154e0af9cbec98acfa87b438a761ed3543738a62c",
+          "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf"
+        ]
+      },
+      "firefox": {
+        "version": "13.6.40",
+        "sha256": "3ec7ccb031f06dff971b34814dfe3a658faecc0ad3a8964cdb6dd10195f65b35",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 218,
+        "cms_leaf": "caa8f1bd5d179dd8d4f4fcbcd5ee4e8e011a4ed6922a00f908ed6976b22418ff",
+        "cose_leaf": "e789fbb74f3e9f13a27a30fe0569d77ace8d1e86170174702349c42f9ce24b06"
+      }
+    },
+    "tampermonkey": {
+      "chrome": {
+        "version": "5.5.1",
+        "sha256": "b5167937817e636adeba462ed9bf9b32ff01c2888f78a9afc6aa4f8e655fe872",
+        "verified_spki_sha256": [
+          "b5e4096227b83f82101fc2aa49f2a251accde3d98471464dd17d1819b43786b0",
+          "373655aa417ca59e949cf1b3cfe15a5e0b3b21f464932156359f705531029c93",
+          "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf"
+        ]
+      },
+      "firefox": {
+        "version": "5.5.1",
+        "sha256": "c0be9dbd0c5f46efdd39581bd0773a6c2f875a65ae806167fc2ed0107c89583f",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 82,
+        "cms_leaf": "79e1dbe7aefce9f308566d6b7653c1deb377afd2b86d69113e9605fd303f7007",
+        "cose_leaf": "5f1a2af63c3e532a5547a6b60c5fe151ad852a4283d6158b3d17ac61e4134d02"
+      }
+    },
+    "hunchly": {
+      "chrome": {
+        "version": "2.7.1",
+        "sha256": "49752c40d5976f47a8c92447ae5bfbc9a9239419f7ab0cd8fd6b6311e7133bb1",
+        "verified_spki_sha256": [
+          "b5e4096227b83f82101fc2aa49f2a251accde3d98471464dd17d1819b43786b0",
+          "0c5d468b446768af662414734fad0b1514b91fc597d426520caebc1e074a985c",
+          "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf"
+        ]
+      }
+    },
+    "chameleon": {
+      "firefox": {
+        "version": "0.22.89.1",
+        "sha256": "baf353ab6a07c2624740520a4fa538087a2ba5788b82f19018e3a2589671eaaa",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 26,
+        "cms_leaf": "b96beb2b7135cb2f1665c255c0bdec5971c1f35e2812811b1c74a6ac70f37b40",
+        "cose_leaf": "844d4c1120d125affe9923239051cc0d658b66cb5d77f88e49f7f9440c1c56ca"
+      }
+    },
+    "clearurls": {
+      "firefox": {
+        "version": "1.28.0",
+        "sha256": "693601ba1f21c6940374f76acc2dd4bd3201869b0fe10ab1b927b593ee2508d1",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 171,
+        "cms_leaf": "974aaba620a0e18afaad0b5d013eb08a3dffe30348556c5c2ebedba9f6f97078",
+        "cose_leaf": "a6f5b2bc275e64b3331e94e9386c157b8f2ed7c287c5db478e579c1279ac0c82"
+      }
+    },
+    "localcdn": {
+      "firefox": {
+        "version": "2.6.87",
+        "sha256": "e5a1dd02166c487f0409cd09df8dddb04ab0e4aeb432eeae5330501c615e2dc8",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 2205,
+        "cms_leaf": "58892f2b65042573bbc5873a79b2579896605ecb2f12a0b3d9edd2c186cf4706",
+        "cose_leaf": "1b692e18e3aacb33c313deed250201be6a3542a6720a2269096dfcd7bbfead2f"
+      }
+    },
+    "resurrect-pages": {
+      "firefox": {
+        "version": "10",
+        "sha256": "9c3f037e30233bfdc10fec2f47c6107729b6b00d3fb22d67dc165a9e265bccf1",
+        "cms": "current",
+        "cose": "current",
+        "payload_files": 15,
+        "cms_leaf": "d3509207657c1f0c7eb8436a85bb24f67d26d9ad172c81a5eeaf3693d42563ba",
+        "cose_leaf": "16066d3c507a46e7d0839c1eeea27f7d12e411398a0869eb70693564f7d7afd3"
+      }
+    }
+  }
+}

@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Verify six Chrome and nine Firefox packages. Separate a historical Wayback certificate check from current chain validity.
+
 - Correct the Chameleon lookup destination, flag an unofficial LocalCDN listing and scope Hunchly and Zeeschuimer capture paths by platform.
 
 - Compare NoScript Site Info consent and Tampermonkey download permissions across the two stores.
