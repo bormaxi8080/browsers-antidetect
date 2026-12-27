@@ -1,0 +1,20 @@
+name: Standalone WebView2 control
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/webview-control.yml
+      - reports/webview_control.py
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: windows-2025
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: 'python -m pip install --only-binary=:all: psutil==7.2.2'
+      - run: python reports/webview_control.py
