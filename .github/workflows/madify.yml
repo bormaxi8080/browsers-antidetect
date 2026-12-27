@@ -30,11 +30,15 @@ jobs:
             gh attestation verify "$env:RUNNER_TEMP/$file" --repo madriztra/Madify-Source --format json > "$env:RUNNER_TEMP/$file.json"
             if ($LASTEXITCODE -eq 0) {
               $evidence = (Get-Content "$env:RUNNER_TEMP/$file.json" -Raw | ConvertFrom-Json)[0].verificationResult
-              Write-Host "Verified $file" $evidence.signature.certificate.sourceRepositoryDigest
+              $source = $evidence.signature.certificate.sourceRepositoryDigest
+              if ($source -ne "d87baa44dd11a4bcaab95943d0bc99648ca4093e") { throw "Unexpected source revision" }
+              Write-Host "Verified $file" $source
             } else {
-              Write-Warning "No verified provenance result for $file"
+              throw "No verified provenance result for $file"
             }
           }
           exit 0
+      - name: Install process attribution dependency
+        run: python -m pip install --only-binary=:all: psutil==7.2.2
       - name: Observe synthetic browser sessions
         run: python reports/madify_windows.py observe

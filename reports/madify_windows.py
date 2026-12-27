@@ -46,17 +46,40 @@ class Sink(http.server.BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
+    def owner(self):
+        import psutil
+        # Map only the client side of this loopback connection. No command lines or packet data.
+        for row in psutil.net_connections(kind="tcp4"):
+            if row.laddr == self.client_address and row.raddr == self.server.server_address and row.pid:
+                try:
+                    proc = psutil.Process(row.pid)
+                    name = proc.name().lower()
+                    if proc.pid == self.server.browser:
+                        return "Madify"
+                    if name == "msedgewebview2.exe" and self.server.browser in [p.pid for p in proc.parents()]:
+                        return "WebView2"
+                    return "unrelated"
+                except psutil.Error:
+                    break
+        return "unknown"
+
     def do_CONNECT(self):
         host = self.path.split(":")[0].lower()
         group = host if host in {"api.github.com", "madify-login.madriztra.workers.dev",
                                  "translate.googleapis.com", "www.googleapis.com",
                                  "accounts.google.com", "oauth2.googleapis.com"} else "other"
-        self.server.counts[group] += 1
+        owner = self.owner()
+        if owner in {"Madify", "WebView2"} and host.endswith((
+            ".microsoft.com", ".msedge.net", ".windows.com", ".bing.com", ".googleapis.com",
+            ".microsoftonline.com", ".windows.net", ".google.com", ".github.com", ".live.com"
+        )):
+            group = host
+        self.server.counts[owner + "/" + group] += 1
         self.send_error(403)
 
     def do_GET(self):
         if self.path == "/fixture":
-            self.server.counts["fixture"] += 1
+            self.server.counts[self.owner() + "/fixture"] += 1
             self.send_response(200)
             self.send_header("Content-Type", "text/html")
             self.end_headers()
@@ -70,6 +93,7 @@ def observe(root):
     exe = root / "Madify.exe"
     check(exe.name, exe.read_bytes())
     with http.server.ThreadingHTTPServer(("127.0.0.1", 0), Sink) as sink:
+        sink.browser = None
         sink.counts = collections.Counter()
         threading.Thread(target=sink.serve_forever, daemon=True).start()
         endpoint = "127.0.0.1:" + str(sink.server_port)
@@ -86,6 +110,7 @@ def observe(root):
                         saved[name] = None
                     winreg.SetValueEx(settings, name, 0, typ, value)
                 for mode in ("baseline", "fresh", "updates-off", "private", "page", "private-page"):
+                    sink.browser = None
                     sink.counts.clear()
                     with tempfile.TemporaryDirectory(dir=root, ignore_cleanup_errors=True) as folder:
                         process = None
@@ -104,6 +129,7 @@ def observe(root):
                             if mode.endswith("page"):
                                 args.append("http://" + endpoint + "/fixture")
                             process = subprocess.Popen(args, env=env, cwd=folder)
+                            sink.browser = process.pid
                         try:
                             time.sleep(16)
                             print("Observation", mode, "alive", process is not None and process.poll() is None,
