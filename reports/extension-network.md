@@ -148,3 +148,28 @@ We used disposable profiles without userscripts and a local proxy that rejected 
 For a test with an existing ID we set only the default sampling decision wsr_3_1 to true and advanced the options page clock. The extension generated mtm_visitor. We cleared Anonymous statistics, reloaded the page, restarted Chrome in the same profile and then granted consent again. The checkbox stayed off until the new grant. The first field of the visitor record matched at every checkpoint. The comparison was made in memory without retaining values.
 
 This concerns the options page's local storage. The MV3 service worker reported no localStorage API. The result cannot establish worker ID reuse, retention on a server, a deletion deadline or the proportion of users affected.
+
+## Chrome options timer
+
+We observed a Matomo ping attempt after withdrawing consent in two separate sampled profiles under virtual time. The affected document was the options page that remained open when we cleared Anonymous statistics. In the repeat run a second settings tab already showed the saved choice as off before we advanced the original tab's clock. We closed the second tab before advancing time.
+
+| Options page checkpoint | Default sample selected | Default sample excluded |
+| --- | --- | --- |
+| Just short of the first simulated day | No ping | No ping |
+| First and second daily ticks with statistics on | One ping each | No ping |
+| Next tick after opt-out, same document | One ping with the same ID | No ping |
+| One day after reload with statistics off | No ping | No ping |
+| One day after browser restart with statistics off | No ping | No ping |
+| One day after re-enabling and reloading | One ping with the same ID | No ping |
+
+The [Chrome setup](#chrome-consent-withdrawal) used a signed source archive loaded unpacked. We explicitly selected or excluded the default sample before reloading. The control produced no visitor record. Playwright advanced the page clock in 86,400,000 ms steps, splitting the first step to check for an early ping. We counted options-page requests to a.tampermonkey.net at /matomo.php with ping=1 and site ID 3. All four sampled request IDs matched the extension-generated local ID. The proxy rejected connections before TLS. No request values were saved.
+
+In the reviewed extension.js the options initialization path starts the interval if statistics are enabled. The tick uses the previously selected tracker. Reloading with the preference off creates a fresh document without that timer. The background.js worker has its own change listener and cancellation path. [Chrome can terminate idle workers](https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle). This experiment does not establish a real daily cadence, behavior in the worker or offscreen document, or delivery to Matomo.
+
+To reproduce, install the repository's Playwright dependencies and matching Chromium, plus Python 3 with cbor2 and cryptography. Run the [two-profile test](check-chrome.cjs) from the repository root with the exact reviewed CRX.
+
+~~~sh
+node reports/check-chrome.cjs /path/to/tampermonkey.crx
+~~~
+
+Set PYTHON to the Python interpreter if needed. The test checks the archive digest and both signatures, uses temporary profiles and logs only phases, site ID and equality results for pings. The assertions capture this version's behavior for audit comparison. They do not prescribe how consent should work.

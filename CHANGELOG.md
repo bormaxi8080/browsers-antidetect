@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Report a sampled Chrome settings tab attempting a Matomo ping after opt-out under virtual time. Add a reproducible two-profile test and reload guidance.
+
 - Compare Tampermonkey opt-out and visitor ID persistence in Chrome for Testing with the earlier Firefox observations.
 
 - Test the Firefox Matomo timer with a virtual clock and document the limits of extrapolating to idle browsers.

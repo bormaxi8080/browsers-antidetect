@@ -126,3 +126,7 @@ Five entries were enabled from the Chrome Web Store. Hunchly was already present
 ## Tampermonkey daily timer
 
 The [Firefox timer replay](extension-network.md#firefox-daily-timer) was tested with the exact reviewed XPI, Node 22.22.3 and Python 3. It runs separately from CI because the repository does not distribute the package. The [test](check-tampermonkey.cjs) rejects other builds.
+
+## Tampermonkey in Chrome
+
+The [options page test](check-chrome.cjs) runs outside CI with a locally supplied, pinned CRX. See the [setup and interpretation](extension-network.md#chrome-options-timer) before comparing results.

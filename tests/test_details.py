@@ -148,7 +148,6 @@ class AdvisoryTests(unittest.TestCase):
         report = Path("reports/extension-network.md").read_text()
         for key, host in {
             "chameleon": "sereneblue.github.io",
-            "tampermonkey": "www.tampermonkey.net",
             "clearurls": "rules2.clearurls.xyz",
             "noscript": "noscript.net",
             "dnslytics": "addon.dnslytics.uk",
@@ -178,10 +177,16 @@ class AdvisoryTests(unittest.TestCase):
         details = load_catalog()[1]["tampermonkey"]["details"]
         self.assertIn("kept the local Matomo visitor ID", details["advisory"])
         guide = Path("docs/research/privacy-advisories.md").read_text().split("## Tampermonkey\n")[1].split("\n## ")[0]
+        self.assertIn("www.tampermonkey.net", guide)
+        self.assertIn("www.tampermonkey.net", Path("reports/extension-network.md").read_text())
+        self.assertTrue(any(s.endswith("/reports/extension-network.md") for s in details["sources"]))
+        self.assertIn("simulated day", details["advisory"])
+        self.assertIn("blocked delivery", guide)
         self.assertIn("checked on first inspection", guide)
         self.assertIn("popup offered a choice", guide)
         for anchor in ("firefox-consent-and-restart", "how-tampermonkey-selects-matomo-events",
-                       "firefox-consent-withdrawal", "firefox-daily-timer", "chrome-consent-withdrawal"):
+                       "firefox-consent-withdrawal", "firefox-daily-timer", "chrome-consent-withdrawal",
+                       "chrome-options-timer"):
             self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))
             self.assertIn("#" + anchor, guide)
         self.assertTrue(any(s.endswith("#tampermonkey-statistics") for s in details["sources"]))
