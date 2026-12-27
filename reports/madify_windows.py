@@ -381,7 +381,7 @@ if __name__ == "__main__":
         download(Path(os.environ["RUNNER_TEMP"]))
     elif sys.argv[1] in {"observe", "normal", "private", "ember", "overlap", "mutations",
                          "storage-normal", "storage-private", "storage-ember",
-                         "disk-normal", "disk-private", "disk-ember", "disk-overlap"}:
+                         "disk-normal", "disk-private", "disk-ember", "disk-overlap", "disk-restore"}:
         observe(Path(os.environ["RUNNER_TEMP"]))
     else:
         sys.exit("Unknown test scenario")

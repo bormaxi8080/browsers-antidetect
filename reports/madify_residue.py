@@ -58,6 +58,7 @@ def serve(handler):
     tags = handler.server.tags
     kind = "text/html"
     if path == "/seed/" + tags["url"]:
+        handler.server.counts["/seed-request"] += 1
         values = {k: tags[k] for k in FIELDS[2:7]}
         body = PAGE.replace(b"PageTitle", tags["title"].encode()).replace(b"MARKERS", json.dumps(values).encode())
     elif path in ("/check-data", "/watch"):
@@ -110,7 +111,18 @@ def scan(folder, tags):
 
 
 def trial(root, exe, sink, endpoint, mode, app_window, key, navigate):
-    cases = ("overlap",) if mode == "overlap" else ("close", "host", "tree")
+    if mode == "restore":
+        for source in ("normal", "private", "ember"):
+            trial(root, exe, sink, endpoint, "restore-" + source, app_window, key, navigate)
+        return
+    restore = mode.startswith("restore-")
+    mode = mode.removeprefix("restore-")
+    if restore:
+        cases = ("restore",)
+    elif mode == "overlap":
+        cases = ("overlap",)
+    else:
+        cases = ("close", "host", "tree")
     for case in cases:
         with tempfile.TemporaryDirectory(dir=root, ignore_cleanup_errors=True) as tmp:
             folder = Path(tmp)
@@ -118,7 +130,7 @@ def trial(root, exe, sink, endpoint, mode, app_window, key, navigate):
             base = "http://" + endpoint
             (folder / "bookmark.json").write_text("[]")
             (folder / "pengaturan.json").write_text(json.dumps({
-                "welcomed": True, "restore": False, "updates": False,
+                "welcomed": True, "restore": restore, "updates": False,
                 "burn_min": 1, "keys": [["ember", 120], ["new-tab", 119]]}))
             env = {k: v for k, v in os.environ.items() if k.upper() in {
                 "SYSTEMROOT", "WINDIR", "USERPROFILE", "LOCALAPPDATA", "APPDATA",
@@ -129,8 +141,9 @@ def trial(root, exe, sink, endpoint, mode, app_window, key, navigate):
             for stage in ("seed", "check"):
                 sink.counts.clear()
                 url = base + ("/seed/" + sink.tags["url"] if stage == "seed" else "/check-data")
-                args = [str(exe)] + (["--private"] if mode == "private" else [])
-                process = subprocess.Popen(args if ember else args + [url], env=env, cwd=tmp)
+                automatic = restore and stage == "check"
+                args = [str(exe)] + (["--private"] if mode == "private" and not automatic else [])
+                process = subprocess.Popen(args if ember or automatic else args + [url], env=env, cwd=tmp)
                 sink.browser = process.pid
                 try:
                     hwnd = app_window(process)
@@ -148,7 +161,7 @@ def trial(root, exe, sink, endpoint, mode, app_window, key, navigate):
                         sink.counts.clear()
                         return events
 
-                    if ember:
+                    if ember and not automatic:
                         time.sleep(3)
                         key(hwnd, 120)
                         navigate(hwnd, url)
@@ -156,7 +169,7 @@ def trial(root, exe, sink, endpoint, mode, app_window, key, navigate):
                     seen = read("loaded")
                     if stage == "seed" and "/bits/11111" not in seen:
                         raise RuntimeError("Missing seed")
-                    if not any(k.startswith("/bits/") for k in seen):
+                    if not automatic and not any(k.startswith("/bits/") for k in seen):
                         raise RuntimeError("Missing readback")
                     if stage == "seed" and case == "overlap":
                         # Compare an ordinary tab, then a second Ember tab using the same origin.
@@ -181,7 +194,7 @@ def trial(root, exe, sink, endpoint, mode, app_window, key, navigate):
                         read("expired")
                         time.sleep(10)
                         read("after-expiry")
-                    if stage == "seed" and case == "tree":
+                    if stage == "seed" and case in ("tree", "restore"):
                         subprocess.run(["taskkill", "/PID", str(process.pid), "/T", "/F"],
                                        stdout=subprocess.DEVNULL, check=True)
                     elif stage == "seed" and case == "host":
