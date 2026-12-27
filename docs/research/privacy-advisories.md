@@ -47,15 +47,15 @@ For confidential sources, choose an independently reviewed environment until the
 
 ## Brave
 
-**Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110.** The 2021 release notes tie the fix to a specific window type. DNS requests can disclose the requested hostname. This finding does not concern the standalone Tor Browser. [Source and scope](https://community.brave.app/t/release-channel-1-20-110/209974).
+**Brave fixed a regular-window onion DNS leak in 1.20.110. Its desktop Tor windows have separate limits.** The 2021 release notes tie the fix to a specific window type. DNS requests can disclose the requested hostname. This finding does not concern the standalone Tor Browser. [Source and scope](https://community.brave.app/t/release-channel-1-20-110/209974). The [desktop guide](https://support.brave.app/hc/en-us/articles/360018121491-What-is-a-Private-Window-with-Tor-Connectivity) describes a private window that routes traffic through Tor. It lacks many Tor Browser protections. Brave recommends Tor Browser when safety depends on anonymity.
 
 ## DuckDuckGo
 
-**Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022.** The change concerns third-party script loading. It does not establish sale of search histories or a current general exemption for Microsoft. [Source and scope](https://usc.spreadprivacy.com/more-privacy-and-transparency/).
+**After a DuckDuckGo ad click, the advertiser’s site can send conversion requests to bat.bing.com.** The [tracking protection guide](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) says the browser blocks these requests elsewhere. Its first-party cookie protection expires cookies set by those requests after seven days. That limit applies to browser cookies and says nothing about retention on Microsoft servers. [Broader blocking in 2022](https://usc.spreadprivacy.com/more-privacy-and-transparency/) did not eliminate this specific exception.
 
 ## Vivaldi
 
-**Vivaldi’s privacy policy describes a daily check-in with an installation profile ID.** The publisher lists browser version, CPU architecture and screen resolution for user counting. A persistent installation ID can link check-ins. The policy alone does not show the content of current network traffic. [Source and scope](https://vivaldi.com/privacy/browser/).
+**Vivaldi retained the installation profile ID used in daily check-ins.** The [updated counting explanation](https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/) says that alternative methods gave inconsistent counts. The proposed phase-out stalled. The publisher lists browser version, CPU architecture and screen resolution for user counting. A persistent installation ID can link check-ins. The policy alone does not show the content of current network traffic. [Source and scope](https://vivaldi.com/privacy/browser/).
 
 ## Opera GX
 

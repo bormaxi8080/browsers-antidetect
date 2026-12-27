@@ -55,6 +55,10 @@ class AdvisoryTests(unittest.TestCase):
         self.assertIn("stopped", notes["yandex-browser"])
         self.assertNotIn("Unsafe", notes["yandex-search"])
         self.assertIn("Supply chain", notes["adspower"])
+        self.assertEqual(rows["duckduckgo"]["details"]["advisoryType"], "Scope limitation")
+        self.assertIn("ad click", notes["duckduckgo"])
+        self.assertIn("1.20.110", notes["brave"])
+        self.assertIn("installation profile ID", notes["vivaldi"])
 
     def test_privacy_links_and_classification(self):
         from pathlib import Path

@@ -24,9 +24,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Data transfer | 43 |
 | Reference | 27 |
 | Telemetry or logs | 26 |
-| Scope limitation | 23 |
-| Historical finding | 13 |
+| Scope limitation | 24 |
 | Component | 13 |
+| Historical finding | 12 |
 | Sensitive use warning | 1 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
@@ -41,13 +41,13 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Arc](https://arc.net/) | Historical finding | [Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users.](privacy-advisories.md#arc) |
 | [Basilisk](https://www.basilisk-browser.org/) | Data transfer | [Location requests use the public IP address with IP-API.](privacy-advisories.md#basilisk) |
 | [Blisk](https://blisk.io/) | Data transfer | [Blisk documents automatic cloud upload after a video recording finishes.](privacy-advisories.md#blisk) |
-| [Brave](https://brave.com/shields/) | Historical finding | [Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110.](privacy-advisories.md#brave) |
+| [Brave](https://brave.com/shields/) | Historical finding | [Brave fixed a regular-window onion DNS leak in 1.20.110. Its desktop Tor windows have separate limits.](privacy-advisories.md#brave) |
 | [Bromite](https://github.com/bromite/bromite/releases) | Scope limitation | [Bromite removed Safe Browsing, so do not assume Google’s URL reputation checks are present.](privacy-advisories.md#bromite) |
 | [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/) | Scope limitation | [Chrome for Testing has no automatic updates. Pinned builds can lack later security fixes.](privacy-advisories.md#chrome-for-testing) |
 | [Chromium](https://www.chromium.org/chromium-projects/) | Scope limitation | [Chromium builds from the project download page do not auto-update.](privacy-advisories.md#chromium) |
 | [Cromite](https://github.com/uazo/cromite) | Scope limitation | [The project warns against relying on its fingerprint protections for high-risk journalism.](privacy-advisories.md#cromite) |
 | [Dia](https://www.diabrowser.com/) | Data transfer | [AI requests can send prompts and relevant page content to external model providers.](privacy-advisories.md#dia) |
-| [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) | Historical finding | [Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022.](privacy-advisories.md#duckduckgo) |
+| [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) | Scope limitation | [After a DuckDuckGo ad click, the advertiser’s site can send conversion requests to bat.bing.com.](privacy-advisories.md#duckduckgo) |
 | [Epic Privacy Browser](https://epicbrowser.com/) | Scope limitation | [Activating Epic’s encrypted proxy routes browser traffic through Epic servers.](privacy-advisories.md#epic-privacy-browser) |
 | [Falkon](https://www.falkon.org/) | Access or retention | [Saved passwords can be stored in plaintext. The reviewed upstream code selects that database when no backend is set.](privacy-advisories.md#falkon) |
 | [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Telemetry or logs | [Developer Edition sends data to Mozilla and sometimes partners by default.](privacy-advisories.md#firefox-developer-edition) |
@@ -87,7 +87,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Historical finding | [Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.](privacy-advisories.md#tor-browser) |
 | [UC Browser](https://www.ucweb.com/) | Historical finding | [Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed.](privacy-advisories.md#uc-browser) |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Scope limitation | [The project cannot guarantee authenticity for all community-submitted binaries.](privacy-advisories.md#ungoogled-chromium) |
-| [Vivaldi](https://vivaldi.com/features/) | Telemetry or logs | [Vivaldi’s privacy policy describes a daily check-in with an installation profile ID.](privacy-advisories.md#vivaldi) |
+| [Vivaldi](https://vivaldi.com/features/) | Telemetry or logs | [Vivaldi retained the installation profile ID used in daily check-ins.](privacy-advisories.md#vivaldi) |
 | [Waterfox](https://www.waterfox.com/) | Data transfer | [New profiles use a split DNS service involving Fastly and Cloudflare by default.](privacy-advisories.md#waterfox) |
 | [Yandex Browser](https://browser.yandex.com/) | Sensitive use warning | [Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified.](privacy-advisories.md#yandex-browser) |
 | [Zen](https://zen-browser.app/) | Data transfer | [Zen may contact external services at startup for updates, connectivity and browser services.](privacy-advisories.md#zen) |

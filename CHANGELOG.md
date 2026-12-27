@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Clarify Vivaldi’s retained identifier, DuckDuckGo’s ad conversion exception and the limits of Brave desktop Tor windows.
+
 - Document the Linux Iron homepage template and distinguish it from actual startup requests. Complete the three outstanding catalog reviews.
 
 - Inspect the Fedora 44 IceCat RPM, record packaged preference values and distinguish system add-on policy from user installations.

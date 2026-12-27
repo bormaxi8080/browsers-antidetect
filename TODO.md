@@ -17,8 +17,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Browser privacy review, December 2026
 
-- [ ] Reconcile Vivaldi’s [ID migration proposal](https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/) with the current policy and separate desktop and mobile measurements. Confirm Samsung settings by region and Onion Browser behavior with current iOS and Orbot.
-- [ ] Verify current DuckDuckGo ad measurement exceptions. Distinguish Brave’s regular window from Tor windows and reproduce only against controlled test pages.
+- [ ] Compare Vivaldi’s documented ID check-in with clean desktop, Android and iOS builds. Confirm Samsung settings by region and Onion Browser behavior with current iOS and Orbot.
+- [ ] Check the documented DuckDuckGo conversion exception across platforms. Compare Brave regular and Tor window behavior on controlled pages without personal data.
 - [ ] Verify distribution overrides for Firefox Developer Edition, Chromium, Chrome for Testing and Safari Technology Preview. Compare Opera and Focus policy statements to current builds. Do not infer behavior from a shared engine.
 
 ## Automation and hosted profile follow-up

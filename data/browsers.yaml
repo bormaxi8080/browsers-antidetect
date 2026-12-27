@@ -161,9 +161,9 @@
     model: "Mixed"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable"]
-    advisoryType: Telemetry or logs
-    advisory: "Vivaldi’s privacy policy describes a daily check-in with an installation profile ID."
-    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/"]
+    advisoryType: "Telemetry or logs"
+    advisory: "Vivaldi retained the installation profile ID used in daily check-ins."
+    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/", "https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/"]
 
 - id: samsung-browser
   name: "Samsung Browser"
@@ -216,9 +216,9 @@
     publisher: "DuckDuckGo"
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"], "engine": "Android WebView", "javascript": null}]
     releases: "https://github.com/duckduckgo/apple-browsers/releases"
-    advisoryType: Historical finding
-    advisory: "Historical tracker-blocking gap. DuckDuckGo expanded coverage to Microsoft tracking scripts in 2022."
-    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/"]
+    advisoryType: "Scope limitation"
+    advisory: "After a DuckDuckGo ad click, the advertiser’s site can send conversion requests to bat.bing.com."
+    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/", "https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections"]
 
 - id: brave
   name: Brave
@@ -238,9 +238,9 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Nightly"]
     releases: "https://brave.com/latest/"
-    advisoryType: Historical finding
-    advisory: "Historical DNS leak when opening onion links in a regular window. Fixed in 1.20.110."
-    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974"]
+    advisoryType: "Historical finding"
+    advisory: "Brave fixed a regular-window onion DNS leak in 1.20.110. Its desktop Tor windows have separate limits."
+    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974", "https://support.brave.app/hc/en-us/articles/360018121491-What-is-a-Private-Window-with-Tor-Connectivity"]
 
 - id: tor-browser
   name: "Tor Browser"
