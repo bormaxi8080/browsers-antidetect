@@ -28,6 +28,13 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Confirm retention, replay masking and deletion by plan for Browserling, Browser.lol, Browserless, Hyperbrowser and TestMu. Compare hosted and self-hosted behavior separately.
 - [ ] Document Atlas retirement in the lifecycle schema. Recheck Comet mitigations and compare agent data boundaries by model, extension and build. Identify analytics versus actual task payloads for remaining agent projects.
 
+## Extensions, search and capture follow-up
+
+- [ ] Verify Nook telemetry implementation and release flags. The presence of a telemetry-related filename alone proves nothing about transmission. Verify manager and engine separately for CloakBrowser.
+- [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Verify Resurrect Pages providers, ClearURLs rules delivery and LocalCDN update behavior.
+- [ ] Separate Yandex Search web history from the app. Establish retention for PeekVoya, Marginalia, Mojeek and search APIs by plan. Check deployment-specific privacy for Browsertrix Crawler separately from hosted Browsertrix.
+- [ ] Recheck service-specific masking for Stillio, Visualping, Hunchly and Zeeschuimer exports and identify where deleted copies persist. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
+
 ## Browser Intelligence Database development plan
 
 The milestones below are proposed work, starting from [v1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1). Start with 1.9.0–1.12.0. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).

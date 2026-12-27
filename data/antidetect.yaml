@@ -43,7 +43,7 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/products/aliasmode.md
   inventory: ["B003"]
   details:
@@ -52,6 +52,7 @@
     variants: [{"platforms": ["Windows", "macOS"], "engine": null,"javascript": null}]
     storage: ["Local", "Cloud"]
     releases: "https://aliasmode.com/changelog/"
+    advisory: "Cloud mode synchronizes encrypted profiles and keeps deleted profiles in trash for 30 days."
     sources: ["https://aliasmode.com/", "https://aliasmode.com/docs/macos/", "https://aliasmode.com/changelog/", "https://aliasmode.com/privacy/", "https://github.com/aliasmode/aliasmode"]
 
 - id: adspower

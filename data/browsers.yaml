@@ -870,16 +870,17 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/browsers/products/the-hound.md
   inventory: []
   details:
     summary: Restricted desktop browser for authorized researchers with curated bookmarks and bundled extensions.
     publisher: Truth Hounds
-    sources: ["https://truth-hounds.org/the-hound/"]
     variants:
     - platforms:
       - Windows
       - macOS
       engine: null
       javascript: null
+    advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
+    sources: ["https://truth-hounds.org/the-hound/"]

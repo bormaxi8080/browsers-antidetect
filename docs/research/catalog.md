@@ -58,7 +58,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [SeaMonkey](https://www.seamonkey-project.org/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [SigmaOS](https://sigmaos.com/) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [The Hound](https://truth-hounds.org/the-hound/) | OSINT browser | [The Hound](../browsers/products/the-hound.md) | 2026-12-27 |
+| [The Hound](https://truth-hounds.org/the-hound/) · **[The publisher describes an integrated proxy routing traffic through servers in Hungary.](privacy-advisories.md#the-hound)** | OSINT browser | [The Hound](../browsers/products/the-hound.md) | 2026-12-27 |
 | [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) · **[Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.](privacy-advisories.md#tor-browser)** | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [UC Browser](https://www.ucweb.com/) · **[Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed.](privacy-advisories.md#uc-browser)** | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -72,7 +72,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
 | [AdsPower](https://help.adspower.com/docs/global_settings) · **[Supply chain incident (January 2025). Compromised wallet extensions reached some users.](privacy-advisories.md#adspower)** | Managed profiles | [AdsPower](../antidetect/products/adspower.md) | 2026-12-27 |
-| [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) | Managed profiles | [AliasMode](../antidetect/products/aliasmode.md) | 2026-12-15 |
+| [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) · **[Cloud mode synchronizes encrypted profiles and keeps deleted profiles in trash for 30 days.](privacy-advisories.md#aliasmode)** | Managed profiles | [AliasMode](../antidetect/products/aliasmode.md) | 2026-12-27 |
 | [Camoucat](https://camoubrowser.com/) (Camoufox) · [GitHub](https://github.com/daijro/camoucat) | Browser project | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-15 |
 | [Dolphin Anty](https://dolphin-anty.com/) · **[Cloud synchronization stores browser profile data on Dolphin servers.](privacy-advisories.md#dolphin-anty)** | Managed profiles | [Dolphin Anty](../antidetect/products/dolphin-anty.md) | 2026-12-27 |
@@ -122,7 +122,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
 | [NanoBrowser](https://github.com/nanobrowser/nanobrowser) · **[AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled.](privacy-advisories.md#nanobrowser)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Noi](https://github.com/lencx/Noi) | AI workspace | [Agent review](../automation/agent-review.md) | 2026-12-15 |
-| [OpenTabs](https://github.com/opentabs-dev/opentabs) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [OpenTabs](https://github.com/opentabs-dev/opentabs) · **[OpenTabs discloses opt-out anonymous telemetry and a local audit log.](privacy-advisories.md#opentabs)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Playwright](https://playwright.dev/docs/browsers) · [GitHub](https://github.com/microsoft/playwright) · **[Saved traces may expose request and response bodies, headers and page state.](privacy-advisories.md#playwright)** | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use) | Computer use | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [Puppeteer](https://pptr.dev/faq) · [GitHub](https://github.com/puppeteer/puppeteer) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
@@ -157,7 +157,7 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Model-assisted extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [ScrapeServ](https://github.com/goodreasonai/ScrapeServ) | Screenshot service | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [Scrapy](https://docs.scrapy.org/en/latest/topics/dynamic-content.html) · [GitHub](https://github.com/scrapy/scrapy) · **[Scrapy before 2.11.2 could expose local file data through unsafe redirect handling.](privacy-advisories.md#scrapy)** | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
-| [SearchApi](https://www.searchapi.io/docs/google) | Search result API | [Source selection](../extraction/source-types.md) | 2026-12-15 |
+| [SearchApi](https://www.searchapi.io/docs/google) · **[SearchApi logs full IP addresses for account access checks.](privacy-advisories.md#searchapi)** | Search result API | [Source selection](../extraction/source-types.md) | 2026-12-27 |
 | [Thunderbit](https://thunderbit.com/blog/scraping-content-from-other-websites) · **[Thunderbit says extraction sends target page HTML to Google Gemini for processing.](privacy-advisories.md#thunderbit)** | Browser and cloud extraction | [Source selection](../extraction/source-types.md) | 2026-12-27 |
 | [Trafilatura](https://github.com/adbar/trafilatura) | Article extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [WebMainBench](https://github.com/opendatalab/WebMainBench) | Benchmark | [Content extraction](../extraction/content.md) | 2026-12-15 |
@@ -169,28 +169,28 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
 | [Awesome Browser Extensions for OSINT](https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT) | Discovery directory | [Guide and tool index](../index.md) | 2026-12-15 |
-| [Chameleon](https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/) | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
+| [Chameleon](https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/) · **[The optional time zone IP check contacts ipapi.co.](privacy-advisories.md#chameleon)** | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
 | [Chrome extension source viewer](https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin) · [GitHub](https://github.com/Rob--W/crxviewer) | Source review | [Research extensions](extensions.md) | 2026-12-15 |
 | [ClearURLs](https://addons.mozilla.org/en-US/firefox/addon/clearurls/) | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
-| [Hunchly](https://hunch.ly/) | Research capture | [Research extensions](extensions.md) | 2026-12-15 |
-| [IP Address and Domain Information](https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/) | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
+| [Hunchly](https://hunch.ly/) · **[Active capture records visited pages, URLs, timestamps and full-page images.](privacy-advisories.md#hunchly)** | Research capture | [Research extensions](extensions.md) | 2026-12-27 |
+| [IP Address and Domain Information](https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/) · **[A lookup may send the current hostname to DNSlytics and add new names to its database.](privacy-advisories.md#dnslytics)** | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
 | [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/) | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
-| [NoScript](https://addons.mozilla.org/en-US/firefox/addon/noscript/) | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
+| [NoScript](https://addons.mozilla.org/en-US/firefox/addon/noscript/) · **[Using Site Info sends the selected domain to NoScript after a one-time prompt.](privacy-advisories.md#noscript)** | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
 | [Resurrect Pages](https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/) | Archive lookup | [Research extensions](extensions.md) | 2026-12-15 |
-| [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
-| [Wayback Machine](https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak) | Archive lookup | [Research extensions](extensions.md) | 2026-12-15 |
-| [Zeeschuimer](https://github.com/digitalmethodsinitiative/zeeschuimer) | Research capture | [Research extensions](extensions.md) | 2026-12-15 |
+| [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) · **[The Firefox extension policy describes usage statistics and automatic error reports.](privacy-advisories.md#tampermonkey)** | Research extensions | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
+| [Wayback Machine](https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak) · **[Optional automatic saving can submit visited pages or bookmarks to the Internet Archive.](privacy-advisories.md#wayback-machine)** | Archive lookup | [Research extensions](extensions.md) | 2026-12-27 |
+| [Zeeschuimer](https://github.com/digitalmethodsinitiative/zeeschuimer) · **[Active collection can retain social platform items and export them to a 4CAT instance.](privacy-advisories.md#zeeschuimer)** | Research capture | [Research extensions](extensions.md) | 2026-12-27 |
 
 ## Research tools and references
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [AmIUnique](https://amiunique.org/) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
-| [ArchiveBox](https://archivebox.io/) · [GitHub](https://github.com/ArchiveBox/ArchiveBox) | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-15 |
-| [Bing](https://www.bing.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
-| [Blacklight](https://themarkup.org/blacklight) · [GitHub](https://github.com/the-markup/blacklight-collector) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
+| [AmIUnique](https://amiunique.org/) · **[The fingerprint study uses a four-month cookie to link repeat measurements.](privacy-advisories.md#amiunique)** | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-27 |
+| [ArchiveBox](https://archivebox.io/) · [GitHub](https://github.com/ArchiveBox/ArchiveBox) · **[Authenticated captures and browser profile material can expose private account data.](privacy-advisories.md#archivebox)** | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-27 |
+| [Bing](https://www.bing.com/) · **[Bing search history can include queries, dates and sites visited from results.](privacy-advisories.md#bing)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
+| [Blacklight](https://themarkup.org/blacklight) · [GitHub](https://github.com/the-markup/blacklight-collector) · **[The Markup documented a 24–48 hour scan result cache in 2024.](privacy-advisories.md#blacklight)** | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-27 |
 | [Blink](https://www.chromium.org/blink/) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
-| [Brave Search](https://search.brave.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
+| [Brave Search](https://search.brave.com/) · **[Optional local results use your IP address to estimate location.](privacy-advisories.md#brave-search)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
 | [Browser Release Calendar](https://browsercalendar.com/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Browser Versions](https://patrickbrosset.com/lab/browser-versions/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Browsersl.ist](https://browsersl.ist/) | Compatibility | [Guide and tool index](../index.md) | 2026-12-15 |
@@ -202,13 +202,13 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [Chrome VersionHistory API](https://developer.chrome.com/docs/web-platform/versionhistory/reference) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Chromium Dash](https://chromiumdash.appspot.com/releases) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [CreepJS](https://github.com/abrahamjuliot/creepjs) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
-| [EFF Cover Your Tracks](https://coveryourtracks.eff.org/about) · [GitHub](https://github.com/EFForg/cover-your-tracks) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
+| [EFF Cover Your Tracks](https://coveryourtracks.eff.org/about) · [GitHub](https://github.com/EFForg/cover-your-tracks) · **[The fingerprint test collects browser attributes and a hashed IP value for research.](privacy-advisories.md#eff-cover-your-tracks)** | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-27 |
 | [Firefox release archive](https://www.firefox.com/en-US/releases/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Firefox Release Calendar](https://whattrainisitnow.com/calendar/) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Gecko](https://source.firefox.dev/docs/overview/gecko.html) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
-| [Google Search](https://www.google.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
+| [Google Search](https://www.google.com/) · **[Account activity controls can retain searches and related location information.](privacy-advisories.md#google-search)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
 | [Huginn](https://github.com/huginn/huginn) | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-15 |
-| [Internet Archive Wayback Machine](https://web.archive.org/) | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-15 |
+| [Internet Archive Wayback Machine](https://web.archive.org/) · **[In 2024 an Internet Archive breach exposed email addresses, screen names and password hashes.](privacy-advisories.md#internet-archive-wayback-machine)** | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-27 |
 | [isbot](https://github.com/omrilotan/isbot) | Classification | [Case study](dashboard-coverage.md) | 2026-12-15 |
 | [JA3](https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/) · [GitHub](https://github.com/salesforce/ja3) · **repository archived** | Network measurement | [JA3, JA4 and network fingerprints](../fingerprinting/ja3-ja4.md) | 2026-12-15 |
 | [JA4+](https://foxio.io/blog/ja4-network-fingerprinting) · [GitHub](https://github.com/FoxIO-LLC/ja4) | Network measurement | [JA3, JA4 and network fingerprints](../fingerprinting/ja3-ja4.md) | 2026-12-15 |
@@ -217,20 +217,20 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [MDN browser compatibility data](https://github.com/mdn/browser-compat-data) | Compatibility | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
 | [Microsoft Edge stable channel notes](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [Mojeek](https://www.mojeek.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
-| [OpenWPM](https://github.com/openwpm/OpenWPM) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
+| [OpenWPM](https://github.com/openwpm/OpenWPM) · **[Configured measurements can write profile cookies to the crawl database.](privacy-advisories.md#openwpm)** | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-27 |
 | [Page Deltas](https://pagedeltas.com/) | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-15 |
 | [PeekVoya](https://peekvoya.com/) (Anonymous Facebook Viewer, Browse Facebook Without an Account, peekvoya.com) | Public social media viewer | [Public data extraction](public-data.md) | 2026-12-16 |
-| [Perma.cc](https://perma.cc/about) | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-15 |
+| [Perma.cc](https://perma.cc/about) · **[Perma records are generally public by default to anyone with the link.](privacy-advisories.md#perma-cc)** | Web archive | [Web archiving](../preservation/archiving.md) | 2026-12-27 |
 | [PrivacyTests](https://privacytests.org/) · [GitHub](https://github.com/privacytests/privacytests) | Privacy research | [Research tools](../fingerprinting/research-tools.md) | 2026-12-15 |
 | [Public API Lists](https://github.com/public-api-lists/public-api-lists) | Discovery directory | [Public data extraction](public-data.md) | 2026-12-15 |
 | [Safari release notes](https://developer.apple.com/documentation/safari-release-notes) | Release reference | [Versions and releases](../browsers/releases.md) | 2026-12-15 |
 | [SpiderMonkey](https://spidermonkey.dev/docs/) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
-| [Startpage](https://www.startpage.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
-| [Stillio](https://www.stillio.com/) | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-15 |
+| [Startpage](https://www.startpage.com/) · **[Startpage forwards queries anonymously to partners such as Google and Bing.](privacy-advisories.md#startpage)** | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |
+| [Stillio](https://www.stillio.com/) · **[Sharing a webpage link grants access to all its screenshots, even when a specific one is selected.](privacy-advisories.md#stillio)** | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-27 |
 | [Truth Hounds OSINT Tools Guide](https://truth-hounds.org/osint-tools/) | Research directory | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
 | [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php) | Research environment | [Choosing a browser for OSINT](osint-browsers.md) | 2026-12-27 |
 | [V8](https://v8.dev/docs) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
-| [Visualping](https://visualping.io/) | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-15 |
+| [Visualping](https://visualping.io/) · **[Change history can persist for months. Visualping documents one year for Business accounts.](privacy-advisories.md#visualping)** | Change monitoring | [Change monitoring](../preservation/monitoring.md) | 2026-12-27 |
 | [web-platform-tests](https://github.com/web-platform-tests/wpt) | Compatibility | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
 | [WebKit](https://docs.webkit.org/) | Engine documentation | [Engine documentation](../browsers/engine-documentation.md) | 2026-12-15 |
 | [Yandex Search](https://yandex.com/) | Search engines & discovery | [Search engines and indexes](search-engines-and-indexes.md) | 2026-12-27 |

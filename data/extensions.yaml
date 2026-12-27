@@ -20,11 +20,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/research/extensions.md
   inventory: ["E005"]
   details:
     summary: "Organize captured web research alongside a browsing session."
+    advisory: "Active capture records visited pages, URLs, timestamps and full-page images."
+    sources: ["https://hunch.ly/"]
 
 - id: zeeschuimer
   name: Zeeschuimer
@@ -34,11 +36,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/research/extensions.md
   inventory: ["E013"]
   details:
     summary: "Preserve observations from supported pages during a research session."
+    advisory: "Active collection can retain social platform items and export them to a 4CAT instance."
+    sources: ["https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/README.md"]
 
 - id: wayback-machine
   name: "Wayback Machine"
@@ -48,11 +52,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/research/extensions.md
   inventory: ["E010"]
   details:
     summary: "Look up historical snapshots of a page in the Internet Archive."
+    advisory: "Optional automatic saving can submit visited pages or bookmarks to the Internet Archive."
+    sources: ["https://github.com/internetarchive/wayback-machine-webextension"]
 
 - id: resurrect-pages
   name: "Resurrect Pages"
@@ -90,12 +96,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
     summary: Manages user scripts. Record script provenance and update sources separately.
     publisher: Jan Biniok
+    advisory: "The Firefox extension policy describes usage statistics and automatic error reports."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/"]
 
 - id: dnslytics
   name: IP Address and Domain Information
@@ -105,12 +113,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
     summary: Displays DNSlytics domain and IP metadata. Check which hosts are shared with the provider.
     publisher: webdev7
+    advisory: "A lookup may send the current hostname to DNSlytics and add new names to its database."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/"]
 
 - id: noscript
   name: NoScript
@@ -120,12 +130,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
     summary: Controls active content. Blocking scripts can remove evidence from the rendered page.
     publisher: Giorgio Maone
+    advisory: "Using Site Info sends the selected domain to NoScript after a one-time prompt."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/"]
 
 - id: chameleon
   name: Chameleon
@@ -135,12 +147,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
     summary: Changes browser attributes. A modified session can affect reproducibility.
     publisher: sereneblue
+    advisory: "The optional time zone IP check contacts ipapi.co."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/"]
 
 - id: localcdn
   name: LocalCDN

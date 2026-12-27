@@ -187,6 +187,102 @@ For confidential sources, choose an independently reviewed environment until the
 
 **Cookie synchronization can save generated cookies when a profile closes.** Check the synchronization settings before using shared profiles. Retained cookies may outlive the task that created them. [Source and scope](https://support.morelogin.com/en/articles/10198603-setting-center).
 
+## AliasMode
+
+**Cloud mode synchronizes encrypted profiles and keeps deleted profiles in trash for 30 days.** The policy describes a local working cache and workspace membership. Local mode is distinct. Check device access and the trash retention window when removing a profile. [Source and scope](https://aliasmode.com/privacy/).
+
+## OpenTabs
+
+**OpenTabs discloses opt-out anonymous telemetry and a local audit log.** Local execution and usage reporting are separate. Check telemetry preferences and restrict access to logs. The project describes telemetry as anonymous. [Source and scope](https://github.com/opentabs-dev/opentabs).
+
+## The Hound
+
+**The publisher describes an integrated proxy routing traffic through servers in Hungary.** The proxy is an additional trust boundary. Confirm the operator, visible metadata, logging period and configuration before sensitive work. Location alone provides no evidence of misconduct. [Source and scope](https://truth-hounds.org/the-hound/).
+
+## DNSlytics
+
+**A lookup may send the current hostname to DNSlytics and add new names to its database.** The Firefox policy describes retaining hostnames without personal attribution. Internal project names can still be sensitive. It describes hostnames rather than full URL paths. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/).
+
+## Tampermonkey
+
+**The Firefox extension policy describes usage statistics and automatic error reports.** The policy lists browser and OS details and script installation information for blocklist updates. Review Anonymous statistics and Script Blacklist Source. Individual userscripts require their own review. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/).
+
+## Chameleon
+
+**The optional time zone IP check contacts ipapi.co.** That request exposes the network address to a separate service. The Firefox developer states that the extension itself does not collect data. The warning concerns only the optional lookup. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/).
+
+## NoScript
+
+**Using Site Info sends the selected domain to NoScript after a one-time prompt.** The Firefox privacy policy says the query is used only to return the information page and is not retained. Avoid disclosing confidential hostnames. Normal script blocking is outside this finding. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/).
+
+## Hunchly
+
+**Active capture records visited pages, URLs, timestamps and full-page images.** Private material elsewhere on the page can appear in evidence. Review capture state and exports before switching to unrelated browsing. [Source and scope](https://hunch.ly/).
+
+## Zeeschuimer
+
+**Active collection can retain social platform items and export them to a 4CAT instance.** The README distinguishes local collection from export. Review unrelated personal data before transferring a dataset and scope recipient access. [Source and scope](https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/README.md).
+
+## Wayback Machine
+
+**Optional automatic saving can submit visited pages or bookmarks to the Internet Archive.** Check both Auto Save Page and Auto Save Bookmarks before browsing private material. A URL can disclose sensitive identifiers even if the page cannot be archived. [Source and scope](https://github.com/internetarchive/wayback-machine-webextension).
+
+## Internet Archive Wayback Machine
+
+**In 2024 an Internet Archive breach exposed email addresses, screen names and password hashes.** This affected Internet Archive account records. It does not demonstrate disclosure of every archived page or every lookup. Review reused credentials separately. [Source and scope](https://haveibeenpwned.com/breach/internetarchive).
+
+## ArchiveBox
+
+**Authenticated captures and browser profile material can expose private account data.** ArchiveBox warns against sharing an archive directory containing private links or authenticated content. Keep the whole archive private until reviewed, including supporting files. [Source and scope](https://docs.archivebox.io/dev/Security-Overview.html).
+
+## Perma cc
+
+**Perma records are generally public by default to anyone with the link.** Check the record’s visibility and applicable organizational defaults. A link that is hard to guess does not enforce confidentiality. [Source and scope](https://perma.cc/docs/perma-link-creation).
+
+## OpenWPM
+
+**Configured measurements can write profile cookies to the crawl database.** The documented example explicitly collects cookie state. Review the enabled instruments and remove identifiers before distributing research datasets. [Source and scope](https://openwpm.readthedocs.io/en/latest/Configuration.html).
+
+## AmIUnique
+
+**The fingerprint study uses a four-month cookie to link repeat measurements.** The project describes anonymization and a research purpose. If cookies are accepted, visits can be associated over time to study changes in browser attributes. [Source and scope](https://amiunique.org/privacy-policy).
+
+## EFF Cover Your Tracks
+
+**The fingerprint test collects browser attributes and a hashed IP value for research.** EFF describes anonymization and a commitment against re-identification. Running the test contributes measurements to a research service. [Source and scope](https://coveryourtracks.eff.org/privacy).
+
+## Blacklight
+
+**The Markup documented a 24–48 hour scan result cache in 2024.** A later query for the same site can receive prior results. Submit only public targets. A fresh scan option is separate from deletion. [Source and scope](https://themarkup.org/blacklight/2024/03/13/blacklight-updated-with-new-tracking-info-and-caching-options).
+
+## Visualping
+
+**Change history can persist for months. Visualping documents one year for Business accounts.** The plan guide describes three months by default and longer retention on request. Review account history and notification recipients for confidential pages. [Source and scope](https://help.visualping.io/en/articles/14476033).
+
+## Stillio
+
+**Sharing a webpage link grants access to all its screenshots, even when a specific one is selected.** The vendor says the link cannot limit access to one screenshot. Review historical captures as well as the selected image before sharing. [Source and scope](https://support.stillio.com/article/30-share-urls-screenshots).
+
+## SearchApi
+
+**SearchApi logs full IP addresses for account access checks.** The privacy policy describes security logging. An account access log is distinct from a stored query. Verify request retention separately. [Source and scope](https://www.searchapi.io/legal/privacy).
+
+## Google Search
+
+**Account activity controls can retain searches and related location information.** Google describes Search Services History and Web & App Activity during a settings transition. Check the active account and its history controls separately from local browser history. [Source and scope](https://support.google.com/accounts/answer/6139018?hl=en).
+
+## Bing
+
+**Bing search history can include queries, dates and sites visited from results.** Check the service’s search history setting and previously saved entries. Clearing the browser alone does not establish that service-side history was removed. [Source and scope](https://support.microsoft.com/en-us/bing/turn-search-history-off-or-on).
+
+## Brave Search
+
+**Optional local results use your IP address to estimate location.** Brave states that it does not store or share the address or derived location for this feature. This is distinct from persistent location tracking. [Source and scope](https://search.brave.com/help/anonymous-local-results).
+
+## Startpage
+
+**Startpage forwards queries anonymously to partners such as Google and Bing.** The provider describes removing identifying context. A query can still contain names or private identifiers supplied by the user. Minimize sensitive terms. [Source and scope](https://support.startpage.com/hc/en-us/articles/4522435533844-What-is-the-relationship-between-Startpage-and-your-search-partners-like-Google-and-Microsoft-Bing).
+
 ## Screening criteria
 
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.

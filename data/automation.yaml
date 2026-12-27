@@ -264,11 +264,13 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B073"]
   details:
     summary: "Application integration that can use an existing browser session."
+    advisory: "OpenTabs discloses opt-out anonymous telemetry and a local audit log."
+    sources: ["https://github.com/opentabs-dev/opentabs"]
 
 - id: playwright-computer-use
   name: "Playwright Computer Use"

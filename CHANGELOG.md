@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Add 24 disclosures covering extension lookups, fingerprint studies, capture visibility, cloud profiles, search history and the Internet Archive account breach.
+
 - Add 27 scoped notices for automation, extraction, session storage and cloud services, including historical Requests and Scrapy advisories and Atlas retirement.
 
 - Document twelve browser privacy disclosures and historical fixes with scoped [source notes](docs/research/privacy-advisories.md). Validate every published advisory target.

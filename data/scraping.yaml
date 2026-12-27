@@ -269,11 +269,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/source-types.md
   inventory: ["P023"]
   details:
     summary: "Service returning search result fields, snippets and associated metadata."
+    advisory: "SearchApi logs full IP addresses for account access checks."
+    sources: ["https://www.searchapi.io/legal/privacy"]
 
 - id: thunderbit
   name: "Thunderbit"
