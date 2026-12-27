@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Test the Firefox Matomo timer with a virtual clock and document the limits of extrapolating to idle browsers.
+
 - Document local visitor ID persistence after withdrawing Tampermonkey consent in one sampled Firefox profile.
 
 - Record Firefox consent and restart tests for Tampermonkey 5.5.1 and distinguish blocked analytics connections from blocklist checks.

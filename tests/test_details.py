@@ -181,7 +181,7 @@ class AdvisoryTests(unittest.TestCase):
         self.assertIn("checked on first inspection", guide)
         self.assertIn("popup offered a choice", guide)
         for anchor in ("firefox-consent-and-restart", "how-tampermonkey-selects-matomo-events",
-                       "firefox-consent-withdrawal"):
+                       "firefox-consent-withdrawal", "firefox-daily-timer"):
             self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))
             self.assertIn("#" + anchor, guide)
         self.assertTrue(any(s.endswith("#tampermonkey-statistics") for s in details["sources"]))

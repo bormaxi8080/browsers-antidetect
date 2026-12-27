@@ -124,3 +124,17 @@ We used the same signed XPI and blocking proxy as in [the first comparison](#fir
 The two attempts occurred 2.05 s and 25.04 s from their respective driver launches. The latter followed re-enabling. These are short, unequal windows. We did not identify either event or observe a successful transmission. The initial delay before Enable and the lack of a first-session attempt need separate testing.
 
 We checked the extension origin's Firefox local storage in read-only mode. We compared the stored mtm_visitor bytes and its first field in memory, accounting for the compressed record's literal prefix. The first field is the 16-character visitor ID in the [reviewed package](tampermonkey-sampling.json). We retained only comparison results. This demonstrates local persistence through this withdrawal and restart. It gives no expiry date and says nothing about server deletion or other browsers.
+
+## Firefox daily timer
+
+The Firefox 5.5.1 background script listens for changes to statistics_enabled. It schedules a 24-hour interval (86,400,000 ms) on consent and clears it on withdrawal. The callback uses the pageview selector and builds a Matomo request with ping=1 if selected. A pending initialization pageview can run separately. A connection near startup is insufficient evidence of a daily ping.
+
+We ran the [offline regression tests](check-tampermonkey.cjs) with Node 22.22.3 and Python 3. From the repository root, run `node reports/check-tampermonkey.cjs /path/to/tampermonkey.xpi`. The test checks both [pinned digests](tampermonkey-sampling.json) before evaluating the tracker excerpt. It uses synthetic storage and a virtual clock, disables pending initialization and replaces the image destination with an in-memory counter. It makes no network requests and does not change the installed extension or system clock.
+
+| Simulated condition | Observed request construction |
+| --- | --- |
+| Unresolved choice, then consent with default sample active | None while unresolved or at 24 hours minus 1 ms after consent. One ping at 24 hours and another at 48 hours. |
+| Withdraw 1 ms before the second tick | No additional ping over the next 24 hours plus 1 ms. Local visitor record unchanged. A new grant started another full interval. |
+| Consent without default sampling | No ping and no new visitor record from this path over 48 hours. |
+
+The XPI declares a nonpersistent background page. [Mozilla documents that ordinary timers stop when an event page idles](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Background_scripts#change_timers_into_alarms). This replay keeps one context alive. It does not measure elapsed days in Firefox, suspension, wakeups, real traffic or delivery. The result applies only to the tested Firefox code path.

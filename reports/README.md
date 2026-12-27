@@ -122,3 +122,7 @@ The [27 December 2026 snapshot](extension-status.json) records three independent
 [Observed extension states](chrome-safety-check.json) record what Chrome 159.0.8154.113 displayed on 27 December 2026 in a separate signed-out macOS profile with standard Safe Browsing. Compare the ID in each extension details URL, version, source and enabled state with the package records. Review both chrome://extensions and chrome://settings/safetyCheck after installation and again after reloading.
 
 Five entries were enabled from the Chrome Web Store. Hunchly was already present, disabled and attributed to external software. It was left disabled. No extension-specific Safety Check warning was visible for the six IDs. The dashboard displayed no current recommendations. [Google describes](https://developer.chrome.com/blog/extension-safety-hub) warnings for unpublished items, policy removals and malware. A new profile may not have completed background checks. No scan timestamp or individual pass verdict was shown. This observation cannot establish ongoing safety or the behavior of an enabled Hunchly installation.
+
+## Tampermonkey daily timer
+
+The [Firefox timer replay](extension-network.md#firefox-daily-timer) was tested with the exact reviewed XPI, Node 22.22.3 and Python 3. It runs separately from CI because the repository does not distribute the package. The [test](check-tampermonkey.cjs) rejects other builds.
