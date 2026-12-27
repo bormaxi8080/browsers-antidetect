@@ -96,9 +96,14 @@ class AdvisoryTests(unittest.TestCase):
         from reports.madify_windows import HASHES, check
         details = load_catalog()[1]["madify"]["details"]
         report = Path("reports/madify.md").read_text()
-        self.assertIn("Google Drive", details["advisory"])
-        self.assertIn("bookmarked sites", details["advisory"])
-        self.assertIn("Windows signatures", details["advisory"])
+        guide = Path("docs/research/privacy-advisories.md").read_text().split("## Madify\n")[1].split("\n## ")[0]
+        self.assertIn("Google Drive", guide)
+        self.assertIn("icons for saved sites", guide)
+        self.assertIn("no Authenticode signature", guide)
+        self.assertIn("overlapping Ember tabs", details["advisory"])
+        for anchor in ("ember-tabs-and-private-windows", "translation-on-windows", "ten-minute-network-tests"):
+            self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))
+            self.assertIn("#" + anchor, guide)
         self.assertIn("hidden text", details["advisory"])
         self.assertTrue(any(s.endswith("#translation-request-contents") for s in details["sources"]))
         self.assertIn("GitHub build provenance", report)

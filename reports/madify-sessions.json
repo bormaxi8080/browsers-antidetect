@@ -1,0 +1,689 @@
+{
+  "version": "1.2.3",
+  "platform": "Windows Server 2025",
+  "reviewed": "2026-12-27",
+  "sessions": {
+    "private": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138853035/job/161222773134",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 30,
+          "events": {
+            "WebView2/other": 2,
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/selected": 1,
+            "/pulse": 5
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 120,
+          "events": {
+            "unrelated/other": 2,
+            "/pulse": 18,
+            "WebView2/edge.microsoft.com": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 300,
+          "events": {
+            "/pulse": 36,
+            "unrelated/other": 3
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 480,
+          "events": {
+            "/pulse": 36,
+            "unrelated/other": 15
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "translation",
+          "seconds": 510.5,
+          "events": {
+            "Madify/translate.googleapis.com": 1,
+            "/pulse": 6
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "late",
+          "seconds": 600.5,
+          "events": {
+            "/pulse": 18
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 12,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {}
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {}
+        }
+      ]
+    },
+    "normal": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138853035/job/161222773456",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 30,
+          "events": {
+            "Madify/api.github.com": 1,
+            "WebView2/other": 2,
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/selected": 1,
+            "/pulse": 4
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 120,
+          "events": {
+            "unrelated/other": 2,
+            "/pulse": 18,
+            "WebView2/edge.microsoft.com": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 300,
+          "events": {
+            "/pulse": 36,
+            "unrelated/other": 3
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "before-translation",
+          "seconds": 480,
+          "events": {
+            "/pulse": 36,
+            "unrelated/other": 9
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "translation",
+          "seconds": 510.5,
+          "events": {
+            "Madify/translate.googleapis.com": 1,
+            "unrelated/other": 6,
+            "/pulse": 6
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "late",
+          "seconds": 600.5,
+          "events": {
+            "/pulse": 18
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 12,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/110": 1,
+            "WebView2/favicon.ico": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "Madify/api.github.com": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {
+            "riwayat.json": true,
+            "sesi.json": true
+          }
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {
+            "riwayat.json": true,
+            "sesi.json": false
+          }
+        }
+      ]
+    },
+    "ember": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138853035/job/161222773536",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "loaded",
+          "seconds": 21,
+          "events": {
+            "Madify/api.github.com": 1,
+            "WebView2/other": 2,
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "expiry",
+          "seconds": 86,
+          "events": {
+            "/pulse": 9,
+            "unrelated/other": 5
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "after-expiry",
+          "seconds": 101,
+          "events": {}
+        },
+        {
+          "stage": "seed",
+          "phase": "second-ember",
+          "seconds": 113,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 17,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "Madify/api.github.com": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {
+            "sesi.json": false
+          }
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {
+            "sesi.json": false
+          }
+        }
+      ]
+    },
+    "control": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138966576/job/161223143328",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "idle",
+          "seconds": 30,
+          "events": {
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "idle",
+          "seconds": 120,
+          "events": {
+            "/pulse": 18
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "idle",
+          "seconds": 300,
+          "events": {
+            "/pulse": 36
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "idle",
+          "seconds": 480,
+          "events": {
+            "/pulse": 36
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "idle",
+          "seconds": 510,
+          "events": {
+            "/pulse": 6
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "idle",
+          "seconds": 600,
+          "events": {
+            "/pulse": 18
+          }
+        }
+      ],
+      "shutdowns": [],
+      "runtime": "158.0.4370.61"
+    },
+    "mutations": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139363278/job/161224422306",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "selection-only",
+          "seconds": 14,
+          "events": {
+            "Madify/api.github.com": 1,
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "/selected": 1,
+            "/pulse": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "translate",
+          "seconds": 24.5,
+          "events": {
+            "Madify/translate.googleapis.com": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "first-addition",
+          "seconds": 41.5,
+          "events": {
+            "/pulse": 4,
+            "unrelated/other": 1,
+            "/added": 1,
+            "Madify/translate.googleapis.com": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "toggle",
+          "seconds": 52,
+          "events": {
+            "/pulse": 2,
+            "unrelated/other": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "second-addition",
+          "seconds": 70,
+          "events": {
+            "/pulse": 3,
+            "/added": 1,
+            "WebView2/edge.microsoft.com": 1
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 12,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "Madify/api.github.com": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {
+            "riwayat.json": false,
+            "sesi.json": false
+          }
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {
+            "riwayat.json": false,
+            "sesi.json": false
+          }
+        }
+      ]
+    },
+    "overlap": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139363278/job/161224422627",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "seed-only",
+          "seconds": 37,
+          "events": {
+            "Madify/api.github.com": 1,
+            "WebView2/other": 2,
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/selected": 1,
+            "/pulse": 5,
+            "unrelated/other": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "both",
+          "seconds": 51,
+          "events": {
+            "/state/check/110": 1,
+            "/pulse": 2,
+            "/selected": 1,
+            "/watch-pulse": 2,
+            "unrelated/other": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "first-timer-elapsed",
+          "seconds": 75,
+          "events": {
+            "/pulse": 3,
+            "/watch-pulse": 5,
+            "WebView2/edge.microsoft.com": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "second-only",
+          "seconds": 88,
+          "events": {
+            "/watch-pulse": 2,
+            "/state/later/110": 1
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "both-timers-elapsed",
+          "seconds": 116,
+          "events": {
+            "/watch-pulse": 3
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "third-ember",
+          "seconds": 127,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "/pulse": 1
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 17,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "Madify/api.github.com": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {
+            "sesi.json": false
+          }
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {
+            "sesi.json": false
+          }
+        }
+      ]
+    },
+    "storage-normal": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139451662/job/161224706185",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "storage",
+          "seconds": 20,
+          "events": {
+            "WebView2/other": 2,
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/state/durable/11": 1,
+            "Madify/api.github.com": 1,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 12,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/110": 1,
+            "WebView2/favicon.ico": 1,
+            "/state/durable/11": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "Madify/api.github.com": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {
+            "riwayat.json": true,
+            "sesi.json": true
+          }
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {
+            "riwayat.json": true,
+            "sesi.json": false
+          }
+        }
+      ]
+    },
+    "storage-ember": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139451662/job/161224706468",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "loaded",
+          "seconds": 21,
+          "events": {
+            "Madify/api.github.com": 1,
+            "WebView2/other": 2,
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/state/durable/11": 1,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "expiry",
+          "seconds": 86,
+          "events": {
+            "/pulse": 9,
+            "unrelated/other": 2
+          }
+        },
+        {
+          "stage": "seed",
+          "phase": "after-expiry",
+          "seconds": 101,
+          "events": {}
+        },
+        {
+          "stage": "seed",
+          "phase": "second-ember",
+          "seconds": 113,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "/state/durable/00": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 17,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "/state/durable/00": 1,
+            "Madify/api.github.com": 1,
+            "unrelated/other": 4,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {
+            "sesi.json": false
+          }
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {
+            "sesi.json": false
+          }
+        }
+      ]
+    },
+    "storage-private": {
+      "job": "https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139451662/job/161224706539",
+      "windows": [
+        {
+          "stage": "seed",
+          "phase": "storage",
+          "seconds": 20,
+          "events": {
+            "WebView2/other": 2,
+            "/state/seed/111": 1,
+            "WebView2/favicon.ico": 1,
+            "/state/durable/11": 1,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        },
+        {
+          "stage": "check",
+          "phase": "reopened",
+          "seconds": 12,
+          "events": {
+            "WebView2/other": 2,
+            "/state/check/000": 1,
+            "WebView2/favicon.ico": 1,
+            "/state/durable/00": 1,
+            "unrelated/other": 11,
+            "/selected": 1,
+            "/pulse": 2
+          }
+        }
+      ],
+      "shutdowns": [
+        {
+          "stage": "seed",
+          "exit": 0,
+          "url_marker": {}
+        },
+        {
+          "stage": "check",
+          "exit": 0,
+          "url_marker": {}
+        }
+      ]
+    }
+  }
+}

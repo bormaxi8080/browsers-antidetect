@@ -49,9 +49,9 @@ Neither request included the synthetic bookmark path or query marker. This contr
 
 ### Limits
 
-The [update code](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L1324-L1334) checks GitHub on startup when updates are enabled outside private mode, then checks again after six hours. The pattern is consistent with this code. We could not see the HTTPS path or content. The proxy is not a full packet capture. Short runs cannot rule out delayed or direct connections. No live translation or Google account flow was exercised.
+The [update code](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L1324-L1334) checks GitHub on startup when updates are enabled outside private mode, then checks again after six hours. The pattern is consistent with this code. We could not see the HTTPS path or content. The proxy is not a full packet capture. Short runs cannot rule out delayed or direct connections. These initial runs did not exercise translation or Google sign-in.
 
-The [workflow](../.github/workflows/madify.yml) runs on changes to the Windows probe or by manual dispatch. It checks the pinned digests and provenance before launching the portable binary. The [probe](madify_windows.py) uses an ephemeral Windows user proxy and restores its settings. It terminates the test processes, so these runs do not establish ordinary close-time cleanup.
+The [workflow](../.github/workflows/madify.yml) runs on changes to the Windows probe or by manual dispatch. It checks the pinned digests and provenance before launching the portable binary. The [probe](madify_windows.py) uses an ephemeral Windows user proxy and restores its settings. The short startup tests terminate the process. The later storage and duration tests close the window normally.
 
 ## What sync copies and what survives opt-out
 
@@ -87,3 +87,71 @@ The [publisher](https://getmadify.github.io/privacy.html) says translation sends
 Both a hidden element and a block styled with `display:none` contributed text. The sample input value, textarea, editable region, code, `translate="no"` and `.notranslate` examples did not. These exclusions are specific to the tested markup. A site can repeat information in ordinary text elsewhere. The test does not establish that every hidden string is included or that Google received or retained any content.
 
 To reproduce [the offline replay](madify_translate.cjs), install the project's Playwright dependencies and Chromium. Cache serde 1.0.230 with derive and serde_json 1.0.157 for offline Cargo use. Run `node reports/madify_translate.cjs /path/to/Madify-Portable.zip` with Python 3 and Rust available. The script checks the original ZIP digest before extracting the translation code. The WebView substitute acknowledges page batches using the input text to exercise later page changes. It does not model Google's responses.
+
+## Ten-minute network tests
+
+The [normal window](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138853035/job/161222773456) and [private window](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138853035/job/161222773134) ran for 600.5 real seconds each. The local page selected text at four seconds and continued sending heartbeats in every interval. We invoked Translate at eight minutes. Both windows attempted to contact Google Translate in the next 30-second interval. Neither attempted it in the preceding eight minutes or final 90 seconds.
+
+| Host and client | Normal | Private | Standalone WebView2 |
+| --- | ---: | ---: | ---: |
+| api.github.com from Madify | 1 | 0 | N/A |
+| translate.googleapis.com from Madify | 1 | 1 | N/A |
+| edge.microsoft.com from WebView2 | 1 | 1 | 0 |
+| Other CONNECTs from WebView2 | 2 | 2 | 0 |
+
+The [standalone control](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138966576/job/161223143328) used WebView2 CONTROL_VERSION and had no translation command. Its proxy saw no external CONNECTs. The control ran on a different machine without Madify's runtime settings. This difference cannot isolate the cause of the WebView2 traffic. Table counts exclude loopback requests, restarts and unrelated processes. The browser update check and translation attempts came from Madify itself. The Microsoft host was observed in WebView2 processes. Hostnames alone do not show a request's purpose or payload.
+
+Private mode did not prevent an explicit translation attempt. The proxy stopped it before TLS. This is evidence of attempted contact, not confirmation that a translation was delivered. Ten minutes does not cover the six-hour update interval. See the [session measurements](madify-sessions.json) and [test setup](#reproducing-the-windows-tests).
+
+## Translation on Windows
+
+In the [dynamic page test](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139363278/job/161224422306), we enabled quick translation and selected synthetic French text. The original executable used an English target. No translation connection appeared before we invoked the page command.
+
+| Window since startup | Action | Madify CONNECT attempts to translate.googleapis.com |
+| --- | --- | ---: |
+| 0–14 s | Load and select text | 0 |
+| 14–24.5 s | Start page translation | 1 |
+| 24.5–41.5 s | Append the first paragraph | 1 |
+| 41.5–52 s | Toggle translation off | 0 |
+| 52–70 s | Append the second paragraph | 0 |
+
+The app tried again when new content arrived even though the proxy had denied the first connection. This matters for pages where sensitive material appears later. Restore the original before loading confidential content. The Windows observations cover connection attempts. The [offline replay](#translation-request-contents) separately identifies the form fields, including the quick-button case. No real translation response was obtained.
+
+## Ember tabs and private windows
+
+**Overlapping Ember tabs shared same-origin cookies and localStorage.** We set each timer to one minute and left a normal start tab open. The [two-tab run](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139363278/job/161224422627) used one synthetic HTTP origin throughout. Only the first Ember page wrote the three markers.
+
+| Checkpoint | Persistent cookie | localStorage | sessionStorage |
+| --- | --- | --- | --- |
+| First tab after writing | Present | Present | Present |
+| Second tab while both were open | Present | Present | Absent |
+| Second tab after first timer elapsed | Present | Present | Absent |
+| Third Ember tab after both timers elapsed | Absent | Absent | Absent |
+| New Ember tab after normal application restart | Absent | Absent | Absent |
+
+The first page stopped sending its heartbeat while the second continued. The second page reported the cookie and localStorage marker again at about 80 seconds from launch. A separate [single-tab run](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52138853035/job/161222773536) also found all three markers absent after expiry. The [creation code](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/engine.rs#L173-L185) sets WebView2 InPrivate mode. The [timer](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L3034-L3043) can defer closing a tab during a download. We did not start any downloads.
+
+Treat simultaneous Ember tabs as a shared session for the same site. Do not rely on the first timer to separate two accounts. These tests did not establish cross-origin access, sharing across profiles, or recovery of data from disk.
+
+### Persistence after closing
+
+In [three more sessions](https://github.com/bormaxi8080/browsers-antidetect/actions/runs/52139451662), the same page successfully wrote five markers in each mode. We then reopened the same origin using the same data directory. These are checks of what the page could read.
+
+| Mode and checkpoint | Cookie | localStorage | sessionStorage | IndexedDB | Cache Storage |
+| --- | --- | --- | --- | --- | --- |
+| Normal window after restart | Present | Present | Absent | Present | Present |
+| Private window after restart | Absent | Absent | Absent | Absent | Absent |
+| Ember after the only Ember tab expired | Absent | Absent | Absent | Absent | Absent |
+| Ember after application restart | Absent | Absent | Absent | Absent | Absent |
+
+All six application closes in these three sessions returned exit code 0. After the initial normal window closed, the test URL marker appeared in both Madify history and session JSON. Neither file was present in the private profile. The Ember session file omitted the test URL and no history file was present. This matches the [session writer](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L1625-L1656) and [history filter](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/app.rs#L1708-L1714). Cache Storage is the web API, not the entire browser HTTP cache.
+
+## Reproducing the Windows tests
+
+See the [session data](madify-sessions.json) for time windows and links to each Windows job. Each job starts from a clean hosted Windows Server 2025 image. The [Madify workflow](../.github/workflows/madify.yml) verifies the release digest and GitHub provenance before launch. Dispatch it manually to include the ten-minute tests. The [control workflow](../.github/workflows/webview-control.yml) runs a separate WinForms WebView2 application. No Google account, personal profile, real bookmarks or sensitive page was used.
+
+- [Madify probe](madify_windows.py) runs the original 1.2.3 portable EXE. It sets a fresh data folder with no bookmarks or session restore, an English translation target and quick translation enabled. It uses Madify's supported shortcut preferences for Translate and Ember. It closes the app with WM_CLOSE, checks the exit code, then restarts in the same data folder on the same local origin.
+- [Control host](webview_control.py) loads the same local page in a standalone WebView2 instance with a fresh profile. It has no Madify update or translation logic. The control and Madify run on separate hosts. The comparison does not establish identical runtime versions or explain every background connection.
+- Each `windows` item records counts since the preceding snapshot. Seconds are cumulative within each launch. The control clock starts at process launch. Madify's clock starts when the window is detected. App and WebView2 labels come from matching loopback sockets to processes. The proxy denies CONNECT before TLS, retains selected destination names and groups other hosts. Requests from unrelated processes are excluded from the interpretation. Direct traffic outside the proxy is unmeasured.
+- The local fixture reports marker presence as bits. The three bits after seed, check or later represent the cookie, localStorage and sessionStorage. The durable pair represents IndexedDB and Cache Storage. A 1 means readable, 0 means absent and X means the API check failed. Pulse counts are five-second page heartbeats, not external telemetry. Shutdown records list whether the synthetic seed URL marker appeared in each available Madify history or session file.
+- A missing marker indicates that the test page could not read it in that session. This is not a forensic disk wipe test. The loopback origin, blocked external requests, platform and short number of repetitions limit generalization.
