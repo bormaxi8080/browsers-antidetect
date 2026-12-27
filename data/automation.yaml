@@ -419,7 +419,9 @@
     publisher: "Context.dev"
     model: "Open source"
     variants: [{"platforms": ["Linux", "macOS"], "engine": null, "javascript": null}]
-    sources: ["https://github.com/context-dot-dev/blood-browser/blob/main/docs/SUPPORT.md", "https://github.com/context-dot-dev/blood-browser/blob/main/docs/CONFORMANCE.md"]
+    advisoryType: Data transfer
+    advisory: "In agent mode the selected model endpoint receives the prompt and tool results, potentially including private page content."
+    sources: ["https://github.com/context-dot-dev/blood-browser/blob/main/docs/SUPPORT.md", "https://github.com/context-dot-dev/blood-browser/blob/main/docs/CONFORMANCE.md", "https://github.com/context-dot-dev/blood-browser/blob/main/apps/web/content/docs/agent.mdx#what-the-model-sees"]
 
 - id: lightpanda
   name: Lightpanda
@@ -463,11 +465,14 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/runtime-comparison.md
   inventory: ["B082"]
   details:
     summary: "Example collection for matching Puppeteer use cases to browser versions."
+    advisoryType: Access or retention
+    advisory: "The crawlsite example logs page URLs and writes crawl.json. Screenshots are optional."
+    sources: ["https://github.com/puppeteer/examples/blob/master/crawlsite.js"]
 
 - id: browser-harness
   name: "Browser Harness"

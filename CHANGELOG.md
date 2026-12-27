@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Identify conditional SponsorBlock reports in Nook development code and distinguish PrivacyTests runner permissions from reading the website.
+
+- Link 19 further scoped findings to browser code, developer disclosures and diagnostic tools, including Falkon password storage and the Lunascape iOS disclosure.
+
 - Review 20 tools and document profile reuse, telemetry boundaries, agent tracing, queue retention and exported datasets.
 
 - Review 25 more browser records, with feature conditions and primary sources for diagnostics, synchronization, saved state and privacy limitations.

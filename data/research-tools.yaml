@@ -23,11 +23,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
     summary: "Study browser-exposed characteristics and the limits of a diagnostic reading."
+    advisoryType: Scope limitation
+    advisory: "The fingerprint report displays a fingerprint ID and a similarity value that can link shared results."
+    sources: ["https://github.com/abrahamjuliot/creepjs/blob/master/docs/creep.js"]
 
 - id: eff-cover-your-tracks
   name: "EFF Cover Your Tracks"
@@ -71,11 +74,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
     summary: "Open test suite for comparing specific browser privacy mechanisms."
+    advisoryType: Scope limitation
+    advisory: "The local Mac test runner may require Full Disk Access for Terminal. Reading published results requires no such permission."
+    sources: ["https://github.com/privacytests/privacytests/blob/master/scripts/README.md"]
 
 - id: openwpm
   name: OpenWPM
@@ -116,11 +122,14 @@
   engine: null
   license: BSD-3-Clause
   status: archived
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/fingerprinting/ja3-ja4.md
   inventory: []
   details:
     summary: "Historical method for summarizing a TLS handshake from a network observer’s perspective."
+    advisoryType: Scope limitation
+    advisory: "TLS handshakes can expose a recognizable client pattern even when the application payload is encrypted."
+    sources: ["https://github.com/salesforce/ja3/blob/master/README.md"]
 
 - id: ja4-plus
   name: JA4+
@@ -451,11 +460,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/engines-and-products.md
   inventory: []
   details:
     summary: "Cross-browser conformance tests and implementation results."
+    advisoryType: Access or retention
+    advisory: "Generated WPT reports can retain run metadata, test names and failure messages."
+    sources: ["https://github.com/web-platform-tests/wpt/blob/master/tools/wptrunner/wptrunner/formatters/wptreport.py"]
 
 - id: browsersl-ist
   name: Browsersl.ist
@@ -595,18 +607,19 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
     summary: Linux distribution with digital forensics tools and a dedicated OSINT workspace.
-    sources:
-    - https://tsurugi-linux.org/documentation_tsurugi_linux_special_features.php
     variants:
     - platforms:
       - Linux
       engine: null
       javascript: null
+    advisoryType: Scope limitation
+    advisory: "The documented LAB live session lacks password protection for its default user."
+    sources: ["https://tsurugi-linux.org/documentation_tsurugi_linux_special_features.php", "https://tsurugi-linux.org/documentation_tsurugi_linux_1.php"]
 
 - id: truth-hounds-guide
   name: Truth Hounds OSINT Tools Guide

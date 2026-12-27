@@ -19,7 +19,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] Reconcile Vivaldi’s [ID migration proposal](https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/) with the current policy and separate desktop and mobile measurements. Confirm Samsung settings by region and Onion Browser behavior with current iOS and Orbot.
 - [ ] Verify current DuckDuckGo ad measurement exceptions. Distinguish Brave’s regular window from Tor windows and reproduce only against controlled test pages.
-- [ ] Verify channel differences before extending notices to Firefox Developer Edition, Chromium, Chrome for Testing or Safari Technology Preview. Compare Opera and Focus policy statements to current builds. Do not infer behavior from a shared engine.
+- [ ] Verify distribution overrides for Firefox Developer Edition, Chromium, Chrome for Testing and Safari Technology Preview. Compare Opera and Focus policy statements to current builds. Do not infer behavior from a shared engine.
 
 ## Automation and hosted profile follow-up
 
@@ -30,7 +30,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Extensions, search and capture follow-up
 
-- [ ] Verify Nook telemetry implementation and release flags. The presence of a telemetry-related filename alone proves nothing about transmission. Verify manager and engine separately for CloakBrowser.
+- [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
 - [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Verify Resurrect Pages providers, ClearURLs rules delivery and LocalCDN update behavior.
 - [ ] Separate Yandex Search web history from the app. Establish retention for PeekVoya and search APIs by plan. Verify published Marginalia and Mojeek retention rules independently. Recheck hosted Browsertrix separately from the crawler.
 - [ ] Recheck service-specific masking for Stillio, Visualping, Hunchly and Zeeschuimer exports and identify where deleted copies persist. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
@@ -39,30 +39,29 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
 
-- [ ] Check the exact release channel, downstream patches and update status. Upstream defaults are insufficient. — [Chromium](https://www.chromium.org/chromium-projects/), [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html).
-- [ ] Identify any network intermediaries and verify proxy retention by edition. — [Epic Privacy Browser](https://epicbrowser.com/).
-- [ ] Review search suggestions, location provider and crash report defaults on supported platforms. — [Falkon](https://www.falkon.org/), [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/).
-- [ ] Disambiguate editions and check the current publisher, data processor and account handling. — [Lunascape](https://www.lunascape.org/en/download).
-- [ ] Verify session recovery, local history, default external requests and diagnostic storage. — [NetSurf](https://www.netsurf-browser.org/), [Nyxt](https://nyxt.atlas.engineer/).
-- [ ] A telemetry-related file is not evidence of transmission. Trace release configuration and opt-out documentation. — [Nook](https://github.com/nook-browser/Nook).
-- [ ] Could not verify a product-specific data policy from the catalog link. Confirm operator and retention. — [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816), [PeekVoya](https://peekvoya.com/).
-- [ ] Review account sync, container boundaries and what remains shared on the host device. — [Camoucat](https://camoubrowser.com/).
-- [ ] Separate guest reset from host logs, optional recordings and operator access. — [Browserling](https://www.browserling.com/).
-- [ ] Project site unavailable during review. Verify worker logs, profile persistence and deletion in the released build. — [Blood Browser](https://bloodbrowser.context.dev/).
-- [ ] Example code. Check enabled capture and model settings in an actual deployment. — [Puppeteer examples](https://github.com/puppeteer/examples).
-- [ ] Check store lookup destinations and local handling of downloaded packages. — [Chrome extension source viewer](https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin).
-- [ ] Publisher disclosure alone cannot verify rule update requests or package integrity. — [ClearURLs](https://addons.mozilla.org/en-US/firefox/addon/clearurls/), [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/).
-- [ ] Confirm active cache providers and which parts of a URL are submitted on demand. — [Resurrect Pages](https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/).
-- [ ] Separate local observations from remote reporting and retained test identifiers. — [CreepJS](https://github.com/abrahamjuliot/creepjs), [PrivacyTests](https://privacytests.org/).
-- [ ] A TLS client pattern can correlate similar software. Require deployment evidence before attributing individual tracking. — [JA3](https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/).
-- [ ] Inventory bundled packages by image and version before attributing browser behavior to the distribution. — [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php).
-- [ ] Review saved test artifacts and report uploads by runner. — [web-platform-tests](https://github.com/web-platform-tests/wpt).
+- [ ] [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) — [Fedora’s package summary](https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-43-updates.html) alone cannot establish outgoing requests. Verify the shipped preferences and bundled extensions by Fedora release.
+- [ ] [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) — The [vendor overview](https://www.srware.net/iron/index.php) does not establish Linux update or telemetry behavior. Verify the exact package and a platform-specific policy.
+- [ ] [PeekVoya](https://peekvoya.com/) — The public site could not be retrieved during this review. Identify a first-party privacy notice and confirm retention of queries and account identifiers. Avoid relying on directory claims.
 
 ## Runtime observations to verify separately
 
 - [ ] Compare the deployed Redis job removal schedule with Firecrawl Simple defaults. Check RSSHub overrides and actual backup lifetimes without collecting real user data.
 - [ ] Verify whether upstream tags match the reviewed default branches for Browserbase MCP, CUAWright, HyperAgent and Vibetest. Confirm log redaction in ExecuteAutomation MCP and distinguish demo tracing from the Playwright Computer Use library.
 - [ ] Confirm context deletion and device revocation separately for Ghost Browser, Firefox containers and NetworkChuck. Check the scope and expiration of host-side dashboard records.
+
+## Browser evidence to revisit
+
+- [ ] Confirm current release behavior for the older iCab 6.0 sync note, Blisk cloud uploads and Ladybird’s alpha warning. Test only with synthetic content.
+- [ ] Check actual diagnostic payloads and deletion periods in SeaMonkey, Min, Helium, Orion and Developer Edition. Distinguish optional crash reports from usage statistics.
+- [ ] Compare DNS and geolocation settings by OS in Waterfox, Pale Moon and Basilisk. Verify optional Zen startup connections by release. Verify the age and scope of SigmaOS Airis terms before generalizing to other AI tools.
+
+## Scope checks after the second privacy review
+
+- [ ] Verify the password backend selected by each packaged Falkon release, including existing user settings. Check the GNOME Web suggestion setting in distribution defaults. Do not publish any user secrets.
+- [ ] Reconcile the Lunascape iOS marketing text with its App Store location tracking disclosure. Establish which features, permissions, regions and app versions apply. Do not generalize to other platforms.
+- [ ] Verify browser-specific ClearURLs logging defaults against signed releases, the actual archive providers in Resurrect Pages, and whether the CRX Viewer proxy is present in each distributed build.
+- [ ] Review the provider and retention terms of Camoucat Pro separately from the open-source engine. Verify Epic proxy logs and Browserling saved-link expiration. Compare the current Tsurugi image to its LAB documentation.
+- [ ] Check CreepJS network retention separately from the displayed fingerprint. JA3 alone cannot attribute a connection to an individual. Confirm Blood Browser server logging outside model-assisted runs.
 
 ## Browser Intelligence Database development plan
 

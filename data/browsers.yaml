@@ -28,7 +28,7 @@
   engine: Blink
   license: BSD-3-Clause
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B096"]
   details:
@@ -37,6 +37,8 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     releases: "https://chromiumdash.appspot.com/releases"
+    advisoryType: Scope limitation
+    advisory: "Chromium builds from the project download page do not auto-update."
     sources: ["https://www.chromium.org/getting-involved/download-chromium/"]
 
 - id: mozilla-firefox
@@ -362,11 +364,14 @@
   engine: "Blink (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B039"]
   details:
     summary: "Chromium-based distribution with ad and tracker blocking."
+    advisoryType: Scope limitation
+    advisory: "Activating Epic’s encrypted proxy routes browser traffic through Epic servers."
+    sources: ["https://epicbrowser.com/encrypted_proxy/"]
 
 - id: helium
   name: Helium
@@ -543,12 +548,15 @@
   engine: WebKitGTK
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B043"]
   aliases: ["Epiphany"]
   details:
     summary: "GNOME’s WebKitGTK browser for the Linux desktop."
+    advisoryType: Data transfer
+    advisory: "Search suggestions can send address-bar text to a search provider while you type."
+    sources: ["https://github.com/GNOME/epiphany/blob/main/src/ephy-suggestion-model.c#L690-L716"]
 
 - id: falkon
   name: Falkon
@@ -558,11 +566,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
     summary: "KDE browser with themes, extension support and a built-in ad blocker."
+    advisoryType: Access or retention
+    advisory: "Saved passwords can be stored in plaintext. The reviewed upstream code selects that database when no backend is set."
+    sources: ["https://github.com/KDE/falkon/blob/master/src/lib/autofill/passwordmanager.cpp#L65-L84"]
 
 - id: seamonkey
   name: SeaMonkey
@@ -623,11 +634,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B070"]
   details:
     summary: "Programmable browser with searchable commands and operations across tabs."
+    advisoryType: Access or retention
+    advisory: "Nyxt’s history file can retain visited URLs and page titles."
+    sources: ["https://github.com/atlas-engineer/nyxt/blob/master/source/history.lisp"]
 
 - id: lynx
   name: Lynx
@@ -654,11 +668,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B066"]
   details:
     summary: "Compact cross-platform browser with its own layout engine."
+    advisoryType: Access or retention
+    advisory: "The GTK front end saves cookies to a file and reloads them on startup."
+    sources: ["https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c"]
 
 - id: pale-moon
   name: "Pale Moon"
@@ -863,11 +880,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B058"]
   details:
     summary: "Desktop and mobile browser editions with distinct distribution histories."
+    advisoryType: Data transfer
+    advisory: "The iOS and iPadOS App Store disclosure lists location as potentially used for tracking across other companies’ apps and sites."
+    sources: ["https://apps.apple.com/us/app/lunascape-browser/id380065805"]
 
 - id: uc-browser
   name: "UC Browser"
@@ -942,11 +962,14 @@
   engine: null
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B069"]
   details:
     summary: "Mac browser with separate beta and release channels for Apple Silicon."
+    advisoryType: Data transfer
+    advisory: "Nook’s development branch reports viewed segment IDs to SponsorBlock when enabled outside private pages."
+    sources: ["https://github.com/nook-browser/Nook/blob/develop/Packages/NookTweaks/Sources/NookTweaks/SponsorBlockManager.swift#L200-L213"]
 
 - id: the-hound
   name: The Hound

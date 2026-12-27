@@ -557,6 +557,90 @@ For confidential sources, choose an independently reviewed environment until the
 
 **The benchmark can save original samples alongside extraction outputs in a results dataset.** The documented dataset_with_results.jsonl file can duplicate the source corpus. Inspect it separately from summary metrics before publishing benchmark results. [Source and scope](https://github.com/opendatalab/WebMainBench/blob/main/README.md).
 
+## Chromium
+
+**Chromium builds from the project download page do not auto-update.** Check how security updates arrive before using a downloaded snapshot with private accounts. Distribution packages can have their own update mechanism. [Source and scope](https://www.chromium.org/getting-involved/download-chromium/).
+
+## Epic Privacy Browser
+
+**Activating Epic’s encrypted proxy routes browser traffic through Epic servers.** The vendor describes encryption between the browser and its servers. That adds an intermediary. The feature description does not establish what the proxy logs or how long it retains metadata. [Source and scope](https://epicbrowser.com/encrypted_proxy/).
+
+## Falkon
+
+**Saved passwords can be stored in plaintext. The reviewed upstream code selects that database when no backend is set.** The [database implementation](https://github.com/KDE/falkon/blob/master/src/lib/autofill/passwordbackends/databasepasswordbackend.cpp#L30-L33) explicitly labels it plaintext. An encrypted backend exists separately. Check the active password manager before saving credentials and protect profile backups. This source review does not establish the defaults of every packaged build or any remote transmission. [Source and scope](https://github.com/KDE/falkon/blob/master/src/lib/autofill/passwordmanager.cpp#L65-L84).
+
+## GNOME Web Epiphany
+
+**Search suggestions can send address-bar text to a search provider while you type.** The [upstream settings schema](https://github.com/GNOME/epiphany/blob/main/data/org.gnome.epiphany.gschema.xml#L30-L52) enables suggestions by default and defines provider URLs. The model builds a suggestion request from a query when supported. Verify the installed settings and chosen engine. [Source and scope](https://github.com/GNOME/epiphany/blob/main/src/ephy-suggestion-model.c#L690-L716).
+
+## NetSurf
+
+**The GTK front end saves cookies to a file and reloads them on startup.** The reviewed front end defines a Cookies file in the profile configuration area. Include it in cleanup on shared machines. Other NetSurf front ends require separate checks. [Source and scope](https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c).
+
+## Nyxt
+
+**Nyxt’s history file can retain visited URLs and page titles.** The reviewed implementation serializes global history entries for a profile. Review profile storage and backups when URLs contain identifying information. This does not establish behavior in a private profile. [Source and scope](https://github.com/atlas-engineer/nyxt/blob/master/source/history.lisp).
+
+## Camoucat
+
+**Camoucat Pro named profiles restore cookies and storage at launch and sync them back on close.** The Python driver distinguishes this Pro workflow from a local persistent directory and manual state exports. Review authorized devices and profile access. The paid service’s draft privacy policy does not establish final retention terms. [Source and scope](https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md).
+
+## Blood Browser
+
+**In agent mode the selected model endpoint receives the prompt and tool results, potentially including private page content.** The project documents a no-model command mode and a local model example. Check the actual endpoint and attachments before running an agent. The scope is limited to model-assisted tasks. [Source and scope](https://github.com/context-dot-dev/blood-browser/blob/main/apps/web/content/docs/agent.mdx#what-the-model-sees).
+
+## Puppeteer examples
+
+**The crawlsite example logs page URLs and writes crawl.json. Screenshots are optional.** Check the output directory and console history before sharing test results. This is specific to crawlsite.js and does not imply that every Puppeteer script records a crawl. [Source and scope](https://github.com/puppeteer/examples/blob/master/crawlsite.js).
+
+## Chrome Extension Source Viewer
+
+**The web viewer can forward download URLs to a third-party proxy. The Opera build has a separate proxy rule.** The source uses conditional compilation for the web and Opera variants. Avoid private download URLs in those flows. This code does not establish a proxy transfer by the Chrome extension or for local files. [Source and scope](https://github.com/Rob--W/crxviewer/blob/master/src/cws_pattern.js#L262-L287).
+
+## ClearURLs
+
+**When logging is enabled, ClearURLs saves URLs before and after cleanup, the rule and a timestamp.** The [default configuration](https://github.com/ClearURLs/Addon/blob/master/core_js/storage.js#L208-L226) has logging off. An original URL in the log can still contain identifiers removed from the clean copy. This is a local log in the [1.28.0 source tree](https://github.com/ClearURLs/Addon/blob/master/manifest.json). [Source and scope](https://github.com/ClearURLs/Addon/blob/master/core_js/tools.js#L237-L260).
+
+## LocalCDN
+
+**Local replacement does not cover every resource. Unmatched requests can still reach external CDNs.** Review the missing-resource blocking setting. The [tutorial](https://www.localcdn.org/tutorial) describes compatibility problems when an unknown dependency is blocked. A fallback request is distinct from extension analytics. [Source and scope](https://www.localcdn.org/).
+
+## Resurrect Pages
+
+**Looking up a page through an external archive can disclose its URL to the selected service.** Check the address for private path segments and query values before requesting a copy. The repository lists multiple providers. Their current availability and retention rules vary. [Source and scope](https://github.com/arantius/resurrect-pages/blob/master/README.md).
+
+## CreepJS
+
+**The fingerprint report displays a fingerprint ID and a similarity value that can link shared results.** The reviewed script renders these values on the results page. Redact them before publishing screenshots. Display alone does not establish server-side storage. [Source and scope](https://github.com/abrahamjuliot/creepjs/blob/master/docs/creep.js).
+
+## Web Platform Tests
+
+**Generated WPT reports can retain run metadata, test names and failure messages.** The formatter also records reference-test image hashes when supplied. Check diagnostic messages before publishing a report. Generating one does not imply automatic upload. [Source and scope](https://github.com/web-platform-tests/wpt/blob/master/tools/wptrunner/wptrunner/formatters/wptreport.py).
+
+## Lunascape
+
+**The iOS and iPadOS App Store disclosure lists location as potentially used for tracking across other companies’ apps and sites.** Lunascape Corporation also lists usage and diagnostic data under analytics. Apple identifies this as an unverified developer declaration. The same listing’s promotional text disclaims tracking. The label warrants caution until the publisher reconciles these statements. Review system tracking and location permissions. The notice does not establish collection in any specific session or on desktop. [Source and scope](https://apps.apple.com/us/app/lunascape-browser/id380065805).
+
+## Tsurugi Linux
+
+**The documented LAB live session lacks password protection for its default user.** Do not leave sensitive research open on a shared or unattended machine. Verify the live image and local access controls. Installed systems and other distributions require separate review. [Source and scope](https://tsurugi-linux.org/documentation_tsurugi_linux_1.php).
+
+## JA3
+
+**TLS handshakes can expose a recognizable client pattern even when the application payload is encrypted.** Salesforce shows how the same client software can yield a repeatable fingerprint across connections. A match does not identify an individual or establish surveillance by the JA3 project. [Source and scope](https://github.com/salesforce/ja3/blob/master/README.md).
+
+## Browserling
+
+**Users can save and share browser screenshots separately from the disposable session.** Browserling’s [feature announcement](https://www.browserling.com/blog/785-basic-screenshots) describes saving captures to an account. Review saved images and recipients separately from session cleanup. The 2015 post does not establish current retention periods. [Source and scope](https://www.browserling.com/).
+
+## Nook Browser
+
+**Nook’s development branch reports viewed segment IDs to SponsorBlock when enabled outside private pages.** The [page handler](https://github.com/nook-browser/Nook/blob/develop/Packages/NookWeb/Sources/NookWeb/PageSession%2BScripts.swift#L392-L395) passes a segment identifier, not a user ID. Separately, the [suggestion code](https://github.com/nook-browser/Nook/blob/develop/Packages/NookWeb/Sources/NookWeb/SearchManager.swift#L322-L334) can send query text to Google only when web suggestions are requested, Google is selected and the window is not private. Verify the shipped release before applying these findings to an installation. [Source and scope](https://github.com/nook-browser/Nook/blob/develop/Packages/NookTweaks/Sources/NookTweaks/SponsorBlockManager.swift#L200-L213).
+
+## PrivacyTests
+
+**The local Mac test runner may require Full Disk Access for Terminal. Reading published results requires no such permission.** The setup guide describes this as a possible requirement for local tests. Use an isolated test environment and review granted permissions afterward. The scripts write JSON results and document publishing as a separate operation. This does not show that the website can access visitors’ files. [Source and scope](https://github.com/privacytests/privacytests/blob/master/scripts/README.md).
+
 ## Screening criteria
 
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.

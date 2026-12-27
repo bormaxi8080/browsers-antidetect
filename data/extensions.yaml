@@ -6,11 +6,14 @@
   engine: null
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/research/extensions.md
   inventory: ["E003"]
   details:
     summary: "Inspect extension source files, package identity and declared permissions."
+    advisoryType: Data transfer
+    advisory: "The web viewer can forward download URLs to a third-party proxy. The Opera build has a separate proxy rule."
+    sources: ["https://github.com/Rob--W/crxviewer/blob/master/src/cws_pattern.js#L262-L287"]
 
 - id: hunchly
   name: Hunchly
@@ -71,11 +74,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/research/extensions.md
   inventory: ["E008"]
   details:
     summary: "Find alternate archived copies when a page is unavailable."
+    advisoryType: Data transfer
+    advisory: "Looking up a page through an external archive can disclose its URL to the selected service."
+    sources: ["https://github.com/arantius/resurrect-pages/blob/master/README.md"]
 
 - id: awesome-browser-extensions-for-osint
   name: "Awesome Browser Extensions for OSINT"
@@ -171,12 +177,15 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
     summary: Serves local copies of common web libraries. Check for differences from the published page.
     publisher: nobody
+    advisoryType: Scope limitation
+    advisory: "Local replacement does not cover every resource. Unmatched requests can still reach external CDNs."
+    sources: ["https://www.localcdn.org/"]
 
 - id: clearurls
   name: ClearURLs
@@ -186,9 +195,12 @@
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-27"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
     summary: Removes tracking parameters. Retain the original citation before rewriting a URL.
     publisher: Kevin
+    advisoryType: Telemetry or logs
+    advisory: "When logging is enabled, ClearURLs saves URLs before and after cleanup, the rule and a timestamp."
+    sources: ["https://github.com/ClearURLs/Addon/blob/master/core_js/tools.js#L237-L260"]

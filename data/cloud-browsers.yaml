@@ -40,11 +40,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B021"]
   details:
     summary: "Interactive browser testing across remote browser and OS combinations."
+    advisoryType: Access or retention
+    advisory: "Users can save and share browser screenshots separately from the disposable session."
+    sources: ["https://www.browserling.com/"]
 
 - id: hyperbrowser
   name: Hyperbrowser

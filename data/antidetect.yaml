@@ -223,12 +223,15 @@
   engine: Gecko
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/directory.md
   inventory: ["B028"]
   aliases: ["Camoufox"]
   details:
     summary: "Firefox-based browser project previously known as Camoufox."
+    advisoryType: Data transfer
+    advisory: "Camoucat Pro named profiles restore cookies and storage at launch and sync them back on close."
+    sources: ["https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"]
 
 - id: sessionbox
   name: SessionBox
