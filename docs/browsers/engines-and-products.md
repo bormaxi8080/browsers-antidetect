@@ -25,6 +25,8 @@ The layers have different release schedules. A library version can identify a de
 | Gecko | [Mozilla’s Gecko overview](https://source.firefox.dev/docs/overview/gecko.html) describes components of the Firefox platform. | A Firefox result needs a channel, build and settings before it can be compared with a derivative. |
 | WebKit | [The WebKit project](https://webkit.org/project/) describes an engine that multiple applications integrate. | A WebKit port and a particular Safari release are different test environments. |
 
+[Blood Browser](https://bloodbrowser.context.dev/) is an independent headless browser written in Blood. Its [repository](https://github.com/context-dot-dev/blood-browser) documents Linux and macOS builds and an experimental Windows x64 CLI. The project supports Playwright and Puppeteer over CDP, Selenium over WebDriver and an MCP server. A working connection alone cannot establish Chrome compatibility. Check the [support matrix](https://github.com/context-dot-dev/blood-browser/blob/main/docs/SUPPORT.md) and [conformance results](https://github.com/context-dot-dev/blood-browser/blob/main/docs/CONFORMANCE.md) for the behavior under study. For example, compare the exported Markdown and a screenshot separately when a task depends on both text and layout.
+
 Record an independent runtime under its own name. For instance, [Lightpanda](https://github.com/lightpanda-io/browser) describes an independent headless implementation and [ROM](https://github.com/Rxflex/rom) describes a browser-like runtime. Compare the behavior a workload requires before accepting a speed or compatibility claim.
 
 ## Why an old comparison may expire

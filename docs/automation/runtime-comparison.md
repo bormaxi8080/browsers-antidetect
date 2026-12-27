@@ -8,7 +8,7 @@ Start with the smallest observable result. A headline, a completed click, a save
 | Check a state change on a local page | [Playwright, Puppeteer or Selenium](frameworks.md) | Target executable, controller version and the resulting state |
 | Compare event delivery | [WebDriver, BiDi or CDP](protocols.md) | Which commands and events the specific implementation supports |
 | Exercise a noninteractive test build | [Chrome headless documentation](https://developer.chrome.com/docs/automation-and-testing/headless) | Exact executable, browser generation, launch mode, fonts and viewport |
-| Compare an alternative runtime | [Lightpanda or ROM](../browsers/engines-and-products.md) | Which DOM, script and layout features the assertion needs |
+| Compare an alternative runtime | [Blood Browser, Lightpanda or ROM](../browsers/engines-and-products.md) | Which DOM, script and layout features the assertion needs |
 | Review a hosted run | [Remote browser directory](remote-browsers.md) | Who owns the machine, session, logs and output |
 | Evaluate an AI-assisted report | [Agent review](agent-review.md) | Input representation, authority and independent assertions |
 

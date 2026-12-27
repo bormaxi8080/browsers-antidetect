@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Add [Blood Browser](docs/browsers/engines-and-products.md) to Automation & AI with links to its website, repository and compatibility notes.
+
 ## [1.8.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.2) · 2026-12-21
 
 - Keep the OSINTech Yellow support badge visible on mobile and desktop across the catalog, guide and README. Check the artwork before deployment.

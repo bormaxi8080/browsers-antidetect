@@ -9,6 +9,7 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
+  blood-browser: terminal
   browser-harness: panels-top-left
   browser-harness-js: chess-knight
   browserbase-mcp-example: archive

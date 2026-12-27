@@ -340,6 +340,25 @@
   details:
     summary: "Exploratory testing project for turning interface observations into reviewable reports."
 
+- id: blood-browser
+  name: "Blood Browser"
+  aliases: ["BloodBrowser", "context-dot-dev/blood-browser"]
+  category: "Headless runtime"
+  website: https://bloodbrowser.context.dev/
+  github: https://github.com/context-dot-dev/blood-browser
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: "2026-12-27"
+  article: docs/browsers/engines-and-products.md
+  inventory: []
+  details:
+    summary: "Independent headless browser written in Blood. It runs JavaScript and exports HTML, Markdown and screenshots. Supports Playwright, Puppeteer, Selenium and MCP."
+    publisher: "Context.dev"
+    model: "Open source"
+    variants: [{"platforms": ["Linux", "macOS"], "engine": null, "javascript": null}]
+    sources: ["https://github.com/context-dot-dev/blood-browser/blob/main/docs/SUPPORT.md", "https://github.com/context-dot-dev/blood-browser/blob/main/docs/CONFORMANCE.md"]
+
 - id: lightpanda
   name: Lightpanda
   category: "Headless runtime"
