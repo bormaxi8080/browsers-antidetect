@@ -79,9 +79,9 @@
   inventory: ["E008"]
   details:
     summary: "Find alternate archived copies when a page is unavailable."
-    advisoryType: Data transfer
-    advisory: "Looking up a page through an external archive can disclose its URL to the selected service."
-    sources: ["https://github.com/arantius/resurrect-pages/blob/master/README.md"]
+    advisoryType: "Data transfer"
+    advisory: "Resurrect Pages 10 for Firefox can include the target URL in a request to one of five archive services."
+    sources: ["https://github.com/arantius/resurrect-pages/blob/master/README.md", "https://addons.mozilla.org/api/v5/addons/addon/resurrect-pages/versions/6597670/"]
 
 - id: awesome-browser-extensions-for-osint
   name: "Awesome Browser Extensions for OSINT"
@@ -183,9 +183,9 @@
   details:
     summary: Serves local copies of common web libraries. Check for differences from the published page.
     publisher: nobody
-    advisoryType: Scope limitation
-    advisory: "Local replacement does not cover every resource. Unmatched requests can still reach external CDNs."
-    sources: ["https://www.localcdn.org/"]
+    advisoryType: "Scope limitation"
+    advisory: "LocalCDN 2.6.87 for Firefox leaves missing-resource blocking off by default. Unmatched requests can reach a CDN."
+    sources: ["https://www.localcdn.org/", "https://addons.mozilla.org/api/v5/addons/addon/localcdn-fork-of-decentraleyes/versions/6645689/"]
 
 - id: clearurls
   name: ClearURLs
@@ -201,6 +201,6 @@
   details:
     summary: Removes tracking parameters. Retain the original citation before rewriting a URL.
     publisher: Kevin
-    advisoryType: Telemetry or logs
-    advisory: "When logging is enabled, ClearURLs saves URLs before and after cleanup, the rule and a timestamp."
-    sources: ["https://github.com/ClearURLs/Addon/blob/master/core_js/tools.js#L237-L260"]
+    advisoryType: "Telemetry or logs"
+    advisory: "Firefox 1.28.0 defaults to logging off. Enabling it can store original URLs locally. Rules can update separately."
+    sources: ["https://github.com/ClearURLs/Addon/blob/master/core_js/tools.js#L237-L260", "https://addons.mozilla.org/api/v5/addons/addon/clearurls/versions/6742574/"]

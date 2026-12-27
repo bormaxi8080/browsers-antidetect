@@ -76,3 +76,7 @@ To reproduce an observation, compare the download SHA-256 first. Read the indica
 For Fedora IceCat, open the RPM and then the **browser** omni.ja archive with a Mozilla-compatible ZIP reader. The exclamation mark separates the two paths. Compare the file hash before reading defaults. Record the last literal assignment per selected preference in defaults/preferences/icecat.js. This matters because the file sets extensions.update.enabled twice. These values do not include preferences from other layers or the user profile.
 
 For Iron, check the version and architecture in the Debian control archive. Read the JSON template in the data archive and compare the selected fields. The vendor URL can serve a different build later. A homepage field alone does not establish an automatic request.
+
+## Firefox extension packages
+
+[Firefox evidence](firefox-evidence.json) identifies the Firefox packages reviewed without installation. Compare the SHA-256 of the XPI with the file hash in Mozilla Add-ons metadata. Inspect the named ZIP entries without executing code. Check the manifest version and Gecko identifier against the record. File dates come from the Mozilla API. We matched hashes and observed signature files but did not independently validate the signing chain. Existing settings, network traffic and other browsers require separate checks.

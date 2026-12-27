@@ -142,6 +142,20 @@ class AdvisoryTests(unittest.TestCase):
         }.items():
             self.assertIn(rule, records[key]["details"]["advisory"], key)
 
+    def test_firefox_package_links(self):
+        import json
+        from pathlib import Path
+        _, records = load_catalog()
+        packages = json.loads(Path("reports/firefox-evidence.json").read_text())
+        self.assertEqual(set(packages), {"clearurls", "localcdn", "resurrect-pages"})
+        for key, package in packages.items():
+            details = records[key]["details"]
+            self.assertIn(package["version"], details["advisory"])
+            self.assertIn(package["metadata"], details["sources"])
+            self.assertIn("manifest.json", package["files"])
+            for digest in [package["sha256"], *package["files"].values()]:
+                self.assertRegex(digest, r"^[0-9a-f]{64}$")
+
     def test_profile_recovery_limits(self):
         _, records = load_catalog()
         for key, limit in {

@@ -1,0 +1,44 @@
+{
+  "clearurls": {
+    "reviewed": "2026-12-27",
+    "version": "1.28.0",
+    "guid": "{74145f27-f039-47ce-a470-a662b129930a}",
+    "created": "2026-11-21T16:25:15Z",
+    "metadata": "https://addons.mozilla.org/api/v5/addons/addon/clearurls/versions/6742574/",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5286652/clearurls-1.28.0.xpi",
+    "sha256": "693601ba1f21c6940374f76acc2dd4bd3201869b0fe10ab1b927b593ee2508d1",
+    "files": {
+      "manifest.json": "edcc19affa7e38494dd106635bfe7d577d77039e63a63acffd284cfdf0f93de3",
+      "core_js/storage.js": "f680b155f2f1db994664fcc5f07357fca9cd1c34eadd44df3f2773f94c1d650b",
+      "clearurls.js": "719b1c4f5067192333ccf196103a10c63cf4e6622b9e94ccb0768d2d6708b09b"
+    }
+  },
+  "localcdn": {
+    "reviewed": "2026-12-27",
+    "version": "2.6.87",
+    "guid": "{b86e4813-687a-43e6-ab65-0bde4ab75758}",
+    "created": "2026-10-31T08:54:40Z",
+    "metadata": "https://addons.mozilla.org/api/v5/addons/addon/localcdn-fork-of-decentraleyes/versions/6645689/",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5189789/localcdn_fork_of_decentraleyes-2.6.87.xpi",
+    "sha256": "e5a1dd02166c487f0409cd09df8dddb04ab0e4aeb432eeae5330501c615e2dc8",
+    "files": {
+      "manifest.json": "1d81aceec09d5328d3049a67366f355143ad3ca39c402adf09555666e4131daa",
+      "core/constants.js": "09873c3d05c587661eb055f96a2bb21bc32f3c7243e06c0160dd7985a9e171a8",
+      "core/interceptor.js": "2a686bc4c954331bb01d136a6b1f7dc1e419b1169b0022e5c6851c4967ac83cf"
+    }
+  },
+  "resurrect-pages": {
+    "reviewed": "2026-12-27",
+    "version": "10",
+    "guid": "{0c8fbd76-bdeb-4c52-9b24-d587ce7b9dc3}",
+    "created": "2026-10-20T00:04:15Z",
+    "metadata": "https://addons.mozilla.org/api/v5/addons/addon/resurrect-pages/versions/6597670/",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5141794/resurrect_pages-10.xpi",
+    "sha256": "9c3f037e30233bfdc10fec2f47c6107729b6b00d3fb22d67dc165a9e265bccf1",
+    "files": {
+      "manifest.json": "f2e8f1e7e58236087b130804ea24325070a551d380904027cae457a7ac4ccee5",
+      "background.js": "7f02fd457fcca00313f7e7084548274038829631fbf6f3ba2f81bcee23e00395",
+      "common.js": "cf7b0cf2c7e93e61122333821082d5d77e503fad7471a5df8b2edfcbdba83159"
+    }
+  }
+}

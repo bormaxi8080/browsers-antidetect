@@ -31,7 +31,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 ## Extensions, search and capture follow-up
 
 - [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
-- [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Verify Resurrect Pages providers, ClearURLs rules delivery and LocalCDN update behavior.
+- [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Check live availability and retention at the five Resurrect Pages destinations. Verify ClearURLs update frequency and LocalCDN resource refresh behavior outside packaged files.
 - [ ] Separate Yandex Search web history from the app. Identify the PeekVoya lookup processor and check whether lookup logging is active, what retention applies to logs and cached results, and how server deletion requests work. Check search API retention by plan. Verify published Marginalia and Mojeek retention rules independently. Recheck hosted Browsertrix separately from the crawler.
 - [ ] Check masking in Stillio, Visualping, Hunchly and Zeeschuimer exports. Verify backup lifetimes and deletion propagation to external storage and notifications. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
 
@@ -58,7 +58,7 @@ All previously pending resources now have scoped notices. The follow-up sections
 
 - [ ] Verify the password backend selected by each packaged Falkon release, including existing user settings. Check the GNOME Web suggestion setting in distribution defaults. Do not publish any user secrets.
 - [ ] Reconcile the Lunascape iOS marketing text with its App Store location tracking disclosure. Establish which features, permissions, regions and app versions apply. Do not generalize to other platforms.
-- [ ] Verify browser-specific ClearURLs logging defaults against signed releases, the actual archive providers in Resurrect Pages, and whether the CRX Viewer proxy is present in each distributed build.
+- [ ] Compare the [Firefox package findings](reports/firefox-evidence.json) with installed settings and Chrome builds. Check signature chains independently and verify whether the CRX Viewer proxy is present in each distributed build.
 - [ ] Review the provider and retention terms of Camoucat Pro separately from the open-source engine. Verify Epic proxy logs. Compare the current Tsurugi image to its LAB documentation.
 - [ ] Check CreepJS network retention separately from the displayed fingerprint. JA3 alone cannot attribute a connection to an individual. Confirm Blood Browser server logging outside model-assisted runs.
 

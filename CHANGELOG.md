@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Match three Mozilla Add-ons packages to published hashes. Record logging, rule downloads, archive destinations and missing-resource behavior.
+
 - Specify replay masking and plan limits for Browserless, Hyperbrowser and TestMu. Distinguish Visualping history and Stillio exports from account deletion.
 
 - Compare profile recovery rules for GoLogin, Multilogin, AdsPower and Octo without assuming backup erasure.
