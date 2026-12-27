@@ -79,6 +79,114 @@ For confidential sources, choose an independently reviewed environment until the
 
 **Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.** The project reported active exploitation on Windows and an underlying Firefox issue affecting other platforms. A browser compromise can undermine privacy. This is separate from telemetry and from the Tor network itself. [Source and scope](https://blog.torproject.org/tor-browser-607-released/).
 
+## ChatGPT Atlas
+
+**Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies.** OpenAI says Atlas no longer receives updates. Follow the retirement guidance for browser-specific data requests. Protect any exported password file until import and remove it afterward. [Source and scope](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement).
+
+## Comet
+
+**Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025.** Brave, a browser competitor, demonstrated that untrusted page content could influence the assistant across sites. Its follow-up concerns that specific demonstration. No evidence of widespread collection follows from the test. [Source and scope](https://brave.com/blog/comet-prompt-injection/).
+
+## NanoBrowser
+
+**AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled.** The extension policy lists a random identifier for analytics and a settings opt-out. Turning off analytics does not change the model provider’s role in processing tasks. [Source and scope](https://github.com/nanobrowser/nanobrowser/blob/master/PRIVACY.md).
+
+## Alibaba Page Agent
+
+**The test API processes data via Alibaba Cloud. A configured remote model receives task data.** The project warns against sensitive inputs. Verify the model endpoint and processor before use. A local model and the hosted testing API have different boundaries. [Source and scope](https://github.com/alibaba/page-agent/blob/main/docs/terms-and-privacy.md).
+
+## Skyvern
+
+**Skyvern documents usage telemetry with an opt-out for self-hosted instances.** The project documents SKYVERN_TELEMETRY=false. Check the deployed version. Analytics controls do not govern the separate model service. [Source and scope](https://github.com/skyvern-ai/skyvern).
+
+## Selenium WebDriver
+
+**Selenium Manager reports usage statistics to Plausible unless opted out.** This applies to the driver management component when invoked. The documentation explains its avoid-stats setting. This disclosure does not establish collection of visited pages. [Source and scope](https://www.selenium.dev/documentation/selenium_manager/).
+
+## Playwright
+
+**Saved traces may expose request and response bodies, headers and page state.** Inspect and restrict trace archives before uploading CI artifacts. Trace Viewer can load archives in the browser. Recording and sharing are distinct decisions. [Source and scope](https://playwright.dev/docs/trace-viewer).
+
+## Microsoft Playwright MCP
+
+**The default persistent profile can retain signed-in sessions between tasks.** Choose an isolated context for unrelated tasks and review the profile directory’s access controls. Attaching the agent to an existing browser changes which data is in scope. [Source and scope](https://github.com/microsoft/playwright-mcp).
+
+## Selenium Wire
+
+**Captured requests and responses are written to the system temporary directory by default.** A capture can contain session cookies and private responses. Limit access to the storage location and retire old captures. This is local recording. [Source and scope](https://github.com/wkeeling/selenium-wire).
+
+## Linked Helper
+
+**Standalone Linked Helper stores collected account data in a local database.** Include copies in backup and deletion policies. This statement covers local storage in the standalone edition. It does not assess integrations or network traffic. [Source and scope](https://support.linkedhelper.com/hc/en-us/articles/360015376519-Is-Linked-Helper-a-cloud-solution-Can-it-process-my-leads-while-PC-is-off).
+
+## Requests
+
+**Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081).** The GitHub advisory concerns .netrc authentication and URL handling. Verify the installed dependency including transitive copies and update to a supported patched release. [Source and scope](https://github.com/advisories/GHSA-9hjg-9r4m-mvj7).
+
+## Scrapy
+
+**Scrapy before 2.11.2 could expose local file data through unsafe redirect handling.** The May 2024 advisory requires particular control over crawl inputs and access to results. Check the deployed package and restrict access to stored output. [Source and scope](https://github.com/scrapy/scrapy/security/advisories/GHSA-23j4-mw76-5v7h).
+
+## Apify
+
+**Anyone with a resource ID may read data when the corresponding sharing mode is enabled.** Apify documents access without an account in that mode. Check dataset access before distributing run links and use restricted access for private records. [Source and scope](https://docs.apify.com/account/collaboration/general-resource-access).
+
+## Crawlee
+
+**Local Crawlee runs can persist extracted data in the working directory.** The JavaScript guide describes the default storage directory. Keep captured data out of source control and remove it when the retention period ends. [Source and scope](https://crawlee.dev/js/docs/introduction/saving-data).
+
+## Firecrawl
+
+**Hosted scraping can involve third-party data providers. Check routing and zero retention settings.** The documentation distinguishes provider-routed results from ordinary scrapes. Verify the team policy and provider metadata before processing sensitive URLs. [Source and scope](https://docs.firecrawl.dev/features/scrape).
+
+## Thunderbit
+
+**Thunderbit says extraction sends target page HTML to Google Gemini for processing.** Selected output columns may cover less information than the source HTML. Check the whole page for personal information before starting an extraction. [Source and scope](https://thunderbit.com/privacy-policy).
+
+## Zapier
+
+**Zap history retains automation run data. The retention period depends on plan and settings.** Check who can inspect past runs. Zapier documents custom retention for Enterprise administrators. Review downstream copies separately. [Source and scope](https://help.zapier.com/hc/en-us/articles/8496327478413-Customize-data-retention-in-Zapier).
+
+## Browserless
+
+**BrowserQL Session Replay can capture keyboard activity, console logs and page changes.** This concerns sessions where replay is enabled. Verify masking and recording access before testing forms containing personal information. [Source and scope](https://docs.browserless.io/browserql/session-management/session-replay).
+
+## Hyperbrowser
+
+**Recorded sessions can include DOM changes, interactions or video.** The two recording formats expose different information. Review both before sharing bug reports and verify deletion for hosted copies. [Source and scope](https://www.hyperbrowser.ai/docs/sessions/recordings).
+
+## TestMu AI
+
+**TestMu AI documents video recording as enabled by default for Selenium tests.** This scope is limited to the documented Selenium capabilities. Review recording controls and access to artifacts before testing personal accounts. [Source and scope](https://www.testmuai.com/support/docs/selenium-automation-capabilities/).
+
+## GoLogin
+
+**Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud.** Review devices, account access and sharing before opening sensitive sites. A synced profile can include active account state. [Source and scope](https://support.gologin.com/en/articles/14404855-profile-synchronization).
+
+## Multilogin
+
+**Cloud profiles can make cookies and session data available across authorized devices.** The vendor distinguishes local and cloud storage. Check the selected profile mode and who can open shared profiles. [Source and scope](https://multilogin.com/academy/multilogin-cloud-and-local-storage/).
+
+## Kameleo
+
+**Cloud profiles reside on Kameleo servers. Local workspaces and exported profiles leave separate copies.** Check the storage mode for each profile. Include exports in retention and device disposal procedures. [Source and scope](https://help.kameleo.io/article/77-what-traces-does-kameleo-leave-is-the-data-online-or-offline).
+
+## Dolphin Anty
+
+**Cloud synchronization stores browser profile data on Dolphin servers.** The vendor documents a dependency between sharing and sync settings. Review team access before changing synchronization. [Source and scope](https://docs.dolphin-anty.com/en/working-with-profiles/profile-cloud-sync).
+
+## Incogniton
+
+**Profile data and settings can synchronize through encrypted cloud storage.** The vendor describes encryption and multi-device access. Verify which team members and devices may open a profile. Encryption does not limit authorized sharing. [Source and scope](https://docs.incogniton.com/welcome/introduction-to-incogniton).
+
+## Octo Browser
+
+**Mobile cloud profiles synchronize across devices when stopped.** The mobile settings guide distinguishes storage modes. Closing a session can trigger synchronization. Check storage selection before use. [Source and scope](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/).
+
+## MoreLogin
+
+**Cookie synchronization can save generated cookies when a profile closes.** Check the synchronization settings before using shared profiles. Retained cookies may outlive the task that created them. [Source and scope](https://support.morelogin.com/en/articles/10198603-setting-center).
+
 ## Screening criteria
 
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.

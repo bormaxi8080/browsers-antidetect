@@ -6,11 +6,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B019"]
   details:
     summary: "Hosted or self-managed browser sessions for software clients."
+    advisory: "BrowserQL Session Replay can capture keyboard activity, console logs and page changes."
+    sources: ["https://docs.browserless.io/browserql/session-management/session-replay"]
 
 - id: browser-lol
   name: Browser.lol
@@ -48,11 +50,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B049"]
   details:
     summary: "Hosted browser environments for programmatic testing."
+    advisory: "Recorded sessions can include DOM changes, interactions or video."
+    sources: ["https://www.hyperbrowser.ai/docs/sessions/recordings"]
 
 - id: n-eko
   name: n.eko
@@ -90,8 +94,10 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B095"]
   details:
     summary: "Cross-browser testing across hosted devices and operating systems."
+    advisory: "TestMu AI documents video recording as enabled by default for Selenium tests."
+    sources: ["https://www.testmuai.com/support/docs/selenium-automation-capabilities/"]

@@ -8,7 +8,7 @@ The links describe how the projects position their products as of 15 December 20
 
 | Layer | Examples | What to document |
 | --- | --- | --- |
-| Browser with an assistant | [Atlas](https://openai.com/index/introducing-chatgpt-atlas/), [Comet](https://www.perplexity.ai/comet), [Dia](https://www.diabrowser.com/), [ego(lite)](https://lite.ego.app/) | Which tabs, history or active profile the task can use. Check what leaves the device. |
+| Browser with an assistant | [Atlas](https://openai.com/index/introducing-chatgpt-atlas/) ([retired](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement)), [Comet](https://www.perplexity.ai/comet), [Dia](https://www.diabrowser.com/), [ego(lite)](https://lite.ego.app/) | Which tabs, history or active profile the task can use. Check what leaves the device. |
 | In-page controller | [Alibaba Page Agent](https://github.com/alibaba/page-agent) | Which page controls the integration exposes and which state the host application supplies. |
 | Browser extension | [NanoBrowser](https://github.com/nanobrowser/nanobrowser) | Requested browser permissions and the model service receiving context. |
 | Model-assisted workflow | [HyperAgent](https://github.com/hyperbrowserai/HyperAgent), [Skyvern](https://github.com/Skyvern-AI/skyvern) | Which choices the model made and which conditions the workflow verified independently. |

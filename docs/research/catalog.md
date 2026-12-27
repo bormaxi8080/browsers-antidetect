@@ -75,16 +75,16 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) | Managed profiles | [AliasMode](../antidetect/products/aliasmode.md) | 2026-12-15 |
 | [Camoucat](https://camoubrowser.com/) (Camoufox) · [GitHub](https://github.com/daijro/camoucat) | Browser project | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-15 |
-| [Dolphin Anty](https://dolphin-anty.com/) | Managed profiles | [Dolphin Anty](../antidetect/products/dolphin-anty.md) | 2026-12-15 |
+| [Dolphin Anty](https://dolphin-anty.com/) · **[Cloud synchronization stores browser profile data on Dolphin servers.](privacy-advisories.md#dolphin-anty)** | Managed profiles | [Dolphin Anty](../antidetect/products/dolphin-anty.md) | 2026-12-27 |
 | [Donut Browser](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) | Managed profiles | [Donut Browser](../antidetect/products/donut-browser.md) | 2026-12-15 |
 | [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) · [GitHub](https://github.com/mozilla/multi-account-containers) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [Ghost Browser](https://ghostbrowser.com/) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Managed profiles | [GoLogin](../antidetect/products/gologin.md) | 2026-12-15 |
-| [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) | Managed profiles | [Incogniton](../antidetect/products/incogniton.md) | 2026-12-15 |
-| [Kameleo](https://developer.kameleo.io/concepts/teamwork/) | Managed profiles | [Kameleo](../antidetect/products/kameleo.md) | 2026-12-15 |
-| [MoreLogin](https://www.morelogin.com/) | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
-| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) | Managed profiles | [Multilogin](../antidetect/products/multilogin.md) | 2026-12-15 |
-| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) | Managed profiles | [Octo Browser](../antidetect/products/octo-browser.md) | 2026-12-15 |
+| [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) · **[Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud.](privacy-advisories.md#gologin)** | Managed profiles | [GoLogin](../antidetect/products/gologin.md) | 2026-12-27 |
+| [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) · **[Profile data and settings can synchronize through encrypted cloud storage.](privacy-advisories.md#incogniton)** | Managed profiles | [Incogniton](../antidetect/products/incogniton.md) | 2026-12-27 |
+| [Kameleo](https://developer.kameleo.io/concepts/teamwork/) · **[Cloud profiles reside on Kameleo servers. Local workspaces and exported profiles leave separate copies.](privacy-advisories.md#kameleo)** | Managed profiles | [Kameleo](../antidetect/products/kameleo.md) | 2026-12-27 |
+| [MoreLogin](https://www.morelogin.com/) · **[Cookie synchronization can save generated cookies when a profile closes.](privacy-advisories.md#morelogin)** | Managed profiles | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-27 |
+| [Multilogin](https://multilogin.com/help/cloud-and-local-storage/) · **[Cloud profiles can make cookies and session data available across authorized devices.](privacy-advisories.md#multilogin)** | Managed profiles | [Multilogin](../antidetect/products/multilogin.md) | 2026-12-27 |
+| [Octo Browser](https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/) · **[Mobile cloud profiles synchronize across devices when stopped.](privacy-advisories.md#octo-browser)** | Managed profiles | [Octo Browser](../antidetect/products/octo-browser.md) | 2026-12-27 |
 | [SessionBox](https://sessionbox.io/) | Session isolation | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 
 ## Remote and cloud browsers
@@ -92,47 +92,47 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
 | [Browser.lol](https://browser.lol/en) | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
-| [Browserless](https://docs.browserless.io/) · [GitHub](https://github.com/browserless/browserless) | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [Browserless](https://docs.browserless.io/) · [GitHub](https://github.com/browserless/browserless) · **[BrowserQL Session Replay can capture keyboard activity, console logs and page changes.](privacy-advisories.md#browserless)** | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
 | [Browserling](https://www.browserling.com/) | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
-| [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) · **[Recorded sessions can include DOM changes, interactions or video.](privacy-advisories.md#hyperbrowser)** | Hosted automation | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
 | [n.eko](https://neko.m1k1o.net/) · [GitHub](https://github.com/m1k1o/neko) | Shared workspace | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
 | [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Remote session | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
-| [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-15 |
+| [TestMu AI](https://www.testmuai.com/cross-browser-testing/) · **[TestMu AI documents video recording as enabled by default for Selenium tests.](privacy-advisories.md#testmu-ai)** | Remote testing | [Remote and cloud browsers](../automation/remote-browsers.md) | 2026-12-27 |
 
 ## Automation and agents
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [Alibaba Page Agent](https://github.com/alibaba/page-agent) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [Alibaba Page Agent](https://github.com/alibaba/page-agent) · **[The test API processes data via Alibaba Cloud. A configured remote model receives task data.](privacy-advisories.md#alibaba-page-agent)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Blood Browser](https://bloodbrowser.context.dev/) (BloodBrowser, context-dot-dev/blood-browser) · [GitHub](https://github.com/context-dot-dev/blood-browser) | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-27 |
 | [Browser Harness](https://github.com/browser-use/browser-harness) (Browser Harness Python) | Agent integration | [Agent review](../automation/agent-review.md) | 2026-12-16 |
 | [Browser Harness JS](https://github.com/browser-use/browser-harness-js) (Browser Harness JavaScript, Browser Harness TypeScript, browser-use/browser-harness-js) | Agent integration | [Agent review](../automation/agent-review.md) | 2026-12-16 |
 | [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase) · **repository archived** | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
-| [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) · **[Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies.](privacy-advisories.md#chatgpt-atlas)** | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
-| [Comet](https://www.perplexity.ai/comet) | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [Comet](https://www.perplexity.ai/comet) · **[Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025.](privacy-advisories.md#comet)** | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [CUAWright](https://github.com/microsoft/CUAWright) (Webwright) | Computer use | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [ego(lite)](https://lite.ego.app/) | AI browser | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright) | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [Lightpanda](https://github.com/lightpanda-io/browser) | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
-| [Linked Helper](https://www.linkedhelper.com/) (LinkedHelper, Linked Helper 2, LinkedHelper 2) | LinkedIn automation | [Automation frameworks](../automation/frameworks.md) | 2026-12-18 |
-| [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [Linked Helper](https://www.linkedhelper.com/) (LinkedHelper, Linked Helper 2, LinkedHelper 2) · **[Standalone Linked Helper stores collected account data in a local database.](privacy-advisories.md#linked-helper)** | LinkedIn automation | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
+| [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) · **[The default persistent profile can retain signed-in sessions between tasks.](privacy-advisories.md#microsoft-playwright-mcp)** | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Mini-browser](https://github.com/runablehq/mini-browser) | Agent interface | [Agent review](../automation/agent-review.md) | 2026-12-15 |
 | [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
-| [NanoBrowser](https://github.com/nanobrowser/nanobrowser) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [NanoBrowser](https://github.com/nanobrowser/nanobrowser) · **[AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled.](privacy-advisories.md#nanobrowser)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Noi](https://github.com/lencx/Noi) | AI workspace | [Agent review](../automation/agent-review.md) | 2026-12-15 |
 | [OpenTabs](https://github.com/opentabs-dev/opentabs) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
-| [Playwright](https://playwright.dev/docs/browsers) · [GitHub](https://github.com/microsoft/playwright) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
+| [Playwright](https://playwright.dev/docs/browsers) · [GitHub](https://github.com/microsoft/playwright) · **[Saved traces may expose request and response bodies, headers and page state.](privacy-advisories.md#playwright)** | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use) | Computer use | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [Puppeteer](https://pptr.dev/faq) · [GitHub](https://github.com/puppeteer/puppeteer) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
 | [Puppeteer examples](https://github.com/puppeteer/examples) | Example collection | [Selecting a runtime](../automation/runtime-comparison.md) | 2026-12-15 |
 | [Pydoll](https://github.com/autoscrape-labs/pydoll) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
 | [ROM](https://github.com/Rxflex/rom) | Headless runtime | [Engines and products](../browsers/engines-and-products.md) | 2026-12-15 |
-| [Selenium WebDriver](https://www.selenium.dev/documentation/webdriver/) · [GitHub](https://github.com/SeleniumHQ/selenium) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
-| [Selenium Wire](https://github.com/wkeeling/selenium-wire) · **repository archived** | Historical integration | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
+| [Selenium WebDriver](https://www.selenium.dev/documentation/webdriver/) · [GitHub](https://github.com/SeleniumHQ/selenium) · **[Selenium Manager reports usage statistics to Plausible unless opted out.](privacy-advisories.md#selenium-webdriver)** | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
+| [Selenium Wire](https://github.com/wkeeling/selenium-wire) · **repository archived** · **[Captured requests and responses are written to the system temporary directory by default.](privacy-advisories.md#selenium-wire)** | Historical integration | [Automation frameworks](../automation/frameworks.md) | 2026-12-27 |
 | [SeleniumBase](https://seleniumbase.io/) · [GitHub](https://github.com/seleniumbase/SeleniumBase) | Testing framework | [Automation frameworks](../automation/frameworks.md) | 2026-12-15 |
-| [Skyvern](https://github.com/Skyvern-AI/skyvern) | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
+| [Skyvern](https://github.com/Skyvern-AI/skyvern) · **[Skyvern documents usage telemetry with an opt-out for self-hosted instances.](privacy-advisories.md#skyvern)** | Agent or integration | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-27 |
 | [Tandem Browser](https://github.com/hydro13/tandem-browser) | Shared browser | [Agent review](../automation/agent-review.md) | 2026-12-15 |
 | [Vibetest MCP](https://github.com/browser-use/vibetest-use) | MCP server | [AI browsers, agents and MCP](../automation/agents-and-mcp.md) | 2026-12-15 |
 | [WebDriver BiDi](https://www.w3.org/TR/webdriver-bidi/) | Protocol | [Protocol map](../automation/protocols.md) | 2026-12-15 |
@@ -142,27 +142,27 @@ Review dates refer to the source material. Inclusion carries no performance or s
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [Apify](https://docs.apify.com/) | Hosted platform | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
+| [Apify](https://docs.apify.com/) · **[Anyone with a resource ID may read data when the corresponding sharing mode is enabled.](privacy-advisories.md#apify)** | Hosted platform | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) | HTML parser | [HTML parsers](../extraction/parsers.md) | 2026-12-15 |
 | [Cheerio](https://cheerio.js.org/docs/basics/loading/) · [GitHub](https://github.com/cheeriojs/cheerio) | HTML and XML processing | [HTML parsers](../extraction/parsers.md) | 2026-12-15 |
 | [Colly](https://github.com/gocolly/colly) | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [Crawlee](https://crawlee.dev/js/docs/quick-start) · [GitHub](https://github.com/apify/crawlee) | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [Firecrawl](https://github.com/firecrawl/firecrawl) | Web content | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
+| [Crawlee](https://crawlee.dev/js/docs/quick-start) · [GitHub](https://github.com/apify/crawlee) · **[Local Crawlee runs can persist extracted data in the working directory.](privacy-advisories.md#crawlee)** | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) · **[Hosted scraping can involve third-party data providers. Check routing and zero retention settings.](privacy-advisories.md#firecrawl)** | Web content | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple) | Web content | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [lxml](https://lxml.de/parsing.html) · [GitHub](https://github.com/lxml/lxml) | HTML and XML parser | [HTML parsers](../extraction/parsers.md) | 2026-12-15 |
 | [Pipet](https://github.com/bjesus/pipet) | Transformation | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [Readability](https://github.com/mozilla/readability) | Article extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [Requests](https://requests.readthedocs.io/en/latest/) · [GitHub](https://github.com/psf/requests) | HTTP client | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
+| [Requests](https://requests.readthedocs.io/en/latest/) · [GitHub](https://github.com/psf/requests) · **[Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081).](privacy-advisories.md#requests)** | HTTP client | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [RSSHub](https://github.com/DIYgod/RSSHub) | Feed generation | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Model-assisted extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [ScrapeServ](https://github.com/goodreasonai/ScrapeServ) | Screenshot service | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [Scrapy](https://docs.scrapy.org/en/latest/topics/dynamic-content.html) · [GitHub](https://github.com/scrapy/scrapy) | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
+| [Scrapy](https://docs.scrapy.org/en/latest/topics/dynamic-content.html) · [GitHub](https://github.com/scrapy/scrapy) · **[Scrapy before 2.11.2 could expose local file data through unsafe redirect handling.](privacy-advisories.md#scrapy)** | Crawler | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-27 |
 | [SearchApi](https://www.searchapi.io/docs/google) | Search result API | [Source selection](../extraction/source-types.md) | 2026-12-15 |
-| [Thunderbit](https://thunderbit.com/blog/scraping-content-from-other-websites) | Browser and cloud extraction | [Source selection](../extraction/source-types.md) | 2026-12-15 |
+| [Thunderbit](https://thunderbit.com/blog/scraping-content-from-other-websites) · **[Thunderbit says extraction sends target page HTML to Google Gemini for processing.](privacy-advisories.md#thunderbit)** | Browser and cloud extraction | [Source selection](../extraction/source-types.md) | 2026-12-27 |
 | [Trafilatura](https://github.com/adbar/trafilatura) | Article extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
 | [WebMainBench](https://github.com/opendatalab/WebMainBench) | Benchmark | [Content extraction](../extraction/content.md) | 2026-12-15 |
 | [Xberg](https://github.com/xberg-io/xberg) (Kreuzberg) | Document extraction | [Scraping ecosystem](../extraction/ecosystem.md) | 2026-12-15 |
-| [Zapier](https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide) | Workflow orchestration | [Source selection](../extraction/source-types.md) | 2026-12-15 |
+| [Zapier](https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide) · **[Zap history retains automation run data. The retention period depends on plan and settings.](privacy-advisories.md#zapier)** | Workflow orchestration | [Source selection](../extraction/source-types.md) | 2026-12-27 |
 
 ## Research extensions
 

@@ -6,11 +6,13 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["B085"]
   details:
     summary: "Python HTTP client for retrieving permitted resources and inspecting responses."
+    advisory: "Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081)."
+    sources: ["https://github.com/advisories/GHSA-9hjg-9r4m-mvj7"]
 
 - id: pipet
   name: Pipet
@@ -34,11 +36,13 @@
   engine: null
   license: BSD-3-Clause
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P025"]
   details:
     summary: "Python crawling framework for structured data collection and processing."
+    advisory: "Scrapy before 2.11.2 could expose local file data through unsafe redirect handling."
+    sources: ["https://github.com/scrapy/scrapy/security/advisories/GHSA-23j4-mw76-5v7h"]
 
 - id: colly
   name: Colly
@@ -62,11 +66,13 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P003"]
   details:
     summary: "Crawler framework with HTTP and browser-backed processing options."
+    advisory: "Local Crawlee runs can persist extracted data in the working directory."
+    sources: ["https://crawlee.dev/js/docs/introduction/saving-data"]
 
 - id: apify
   name: Apify
@@ -76,11 +82,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P002"]
   details:
     summary: "Hosted platform for scheduling, storing and reviewing collection runs."
+    advisory: "Anyone with a resource ID may read data when the corresponding sharing mode is enabled."
+    sources: ["https://docs.apify.com/account/collaboration/general-resource-access"]
 
 - id: rsshub
   name: RSSHub
@@ -147,11 +155,13 @@
   engine: null
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: []
   details:
     summary: "Web content conversion for structured and model-ready output."
+    advisory: "Hosted scraping can involve third-party data providers. Check routing and zero retention settings."
+    sources: ["https://docs.firecrawl.dev/features/scrape"]
 
 - id: firecrawl-simple
   name: "Firecrawl Simple"
@@ -273,11 +283,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/source-types.md
   inventory: ["P029"]
   details:
     summary: "Browser and cloud workflows for selecting and exporting page fields."
+    advisory: "Thunderbit says extraction sends target page HTML to Google Gemini for processing."
+    sources: ["https://thunderbit.com/privacy-policy"]
 
 - id: zapier
   name: "Zapier"
@@ -287,8 +299,10 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/source-types.md
   inventory: ["P032"]
   details:
     summary: "Connect triggers, processing steps and downstream actions in a workflow."
+    advisory: "Zap history retains automation run data. The retention period depends on plan and settings."
+    sources: ["https://help.zapier.com/hc/en-us/articles/8496327478413-Customize-data-retention-in-Zapier"]

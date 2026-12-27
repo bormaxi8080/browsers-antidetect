@@ -21,6 +21,13 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify current DuckDuckGo ad measurement exceptions. Distinguish Brave’s regular window from Tor windows and reproduce only against controlled test pages.
 - [ ] Verify family and channel differences before extending notices to Opera desktop, Firefox Developer Edition, Firefox Focus, Chromium, Chrome for Testing or Safari Technology Preview. Do not infer behavior from a shared engine.
 
+## Automation and hosted profile follow-up
+
+- [ ] Verify regional storage, key custody, deleted-profile backups and team revocation for GoLogin, Multilogin, Incogniton, Kameleo, AdsPower, Octo, Dolphin, SessionBox, Ghost Browser and MoreLogin. Do not equate encryption with provider blindness.
+- [ ] Check publisher identity, bundled binaries and optional sync in AliasMode, Donut, Camoucat and CloakBrowser Manager separately from underlying engines. Keep allegations about other distributions out of these records.
+- [ ] Confirm retention, replay masking and deletion by plan for Browserling, Browser.lol, Browserless, Hyperbrowser and TestMu. Compare hosted and self-hosted behavior separately.
+- [ ] Document Atlas retirement in the lifecycle schema. Recheck Comet mitigations and compare agent data boundaries by model, extension and build. Identify analytics versus actual task payloads for remaining agent projects.
+
 ## Browser Intelligence Database development plan
 
 The milestones below are proposed work, starting from [v1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1). Start with 1.9.0–1.12.0. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).

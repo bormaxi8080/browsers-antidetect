@@ -6,7 +6,7 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B079"]
   details:
@@ -15,7 +15,8 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
     releases: "https://github.com/microsoft/playwright/releases"
-    sources: ["https://playwright.dev/docs/intro"]
+    advisory: "Saved traces may expose request and response bodies, headers and page state."
+    sources: ["https://playwright.dev/docs/intro", "https://playwright.dev/docs/trace-viewer"]
 
 - id: puppeteer
   name: Puppeteer
@@ -39,11 +40,13 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B089"]
   details:
     summary: "Browser automation through language bindings and browser-specific drivers."
+    advisory: "Selenium Manager reports usage statistics to Plausible unless opted out."
+    sources: ["https://www.selenium.dev/documentation/selenium_manager/"]
 
 - id: seleniumbase
   name: SeleniumBase
@@ -81,11 +84,13 @@
   engine: null
   license: MIT
   status: archived
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B090"]
   details:
     summary: "Archived Selenium integration for working with HTTP traffic in test sessions."
+    advisory: "Captured requests and responses are written to the system temporary directory by default."
+    sources: ["https://github.com/wkeeling/selenium-wire"]
 
 - id: webdriver-classic
   name: "WebDriver Classic"
@@ -151,11 +156,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B009"]
   details:
-    summary: "Browser with an integrated assistant that can use page context."
+    summary: "Retired AI browser previously offering an integrated assistant with page context."
+    advisory: "Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies."
+    sources: ["https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement"]
 
 - id: comet
   name: Comet
@@ -165,11 +172,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B031"]
   details:
     summary: "Browser assistant for tasks that span the current browsing context."
+    advisory: "Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025."
+    sources: ["https://brave.com/blog/comet-prompt-injection/"]
 
 - id: ego-lite
   name: "ego(lite)"
@@ -193,11 +202,13 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B004"]
   details:
     summary: "In-page controller for connecting page actions to an assistant."
+    advisory: "The test API processes data via Alibaba Cloud. A configured remote model receives task data."
+    sources: ["https://github.com/alibaba/page-agent/blob/main/docs/terms-and-privacy.md"]
 
 - id: nanobrowser
   name: NanoBrowser
@@ -207,11 +218,13 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P015"]
   details:
     summary: "Browser extension for model-assisted workflows and page interaction."
+    advisory: "AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled."
+    sources: ["https://github.com/nanobrowser/nanobrowser/blob/master/PRIVACY.md"]
 
 - id: hyperagent
   name: HyperAgent
@@ -235,11 +248,13 @@
   engine: null
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P026"]
   details:
     summary: "Model-assisted workflow tool for browser-based processes."
+    advisory: "Skyvern documents usage telemetry with an opt-out for self-hosted instances."
+    sources: ["https://github.com/skyvern-ai/skyvern"]
 
 - id: opentabs
   name: OpenTabs
@@ -292,11 +307,13 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: []
   details:
     summary: "Microsoft’s browser integration based on Playwright and accessibility snapshots."
+    advisory: "The default persistent profile can retain signed-in sessions between tasks."
+    sources: ["https://github.com/microsoft/playwright-mcp"]
 
 - id: executeautomation-playwright-mcp
   name: "ExecuteAutomation Playwright MCP"
@@ -487,7 +504,7 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-18"
+  reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: []
   details:
@@ -495,4 +512,5 @@
     publisher: "Linked Helper"
     model: "Proprietary"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null, "javascript": null}]
-    sources: ["https://www.linkedhelper.com/downloads", "https://www.linkedhelper.com/features/contact-management-crm", "https://www.linkedhelper.com/features/data-export"]
+    advisory: "Standalone Linked Helper stores collected account data in a local database."
+    sources: ["https://www.linkedhelper.com/downloads", "https://www.linkedhelper.com/features/contact-management-crm", "https://www.linkedhelper.com/features/data-export", "https://support.linkedhelper.com/hc/en-us/articles/360015376519-Is-Linked-Helper-a-cloud-solution-Can-it-process-my-leads-while-PC-is-off"]
