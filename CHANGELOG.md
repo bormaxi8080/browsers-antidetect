@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Document the scope of Madify page and selection translation and add a reproducible offline request test.
+
 - Document Madify 1.2.3 GitHub provenance, Windows signatures, observed startup traffic and data retained after Drive sync is disabled.
 
 - Add Madify for Windows with its original icon, release and source links, and a privacy review of translation, sign-in and Drive sync.

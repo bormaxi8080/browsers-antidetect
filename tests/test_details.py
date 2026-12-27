@@ -99,6 +99,8 @@ class AdvisoryTests(unittest.TestCase):
         self.assertIn("Google Drive", details["advisory"])
         self.assertIn("bookmarked sites", details["advisory"])
         self.assertIn("Windows signatures", details["advisory"])
+        self.assertIn("hidden text", details["advisory"])
+        self.assertTrue(any(s.endswith("#translation-request-contents") for s in details["sources"]))
         self.assertIn("GitHub build provenance", report)
         for anchor in ("release-files", "windows-network-observations", "what-sync-copies-and-what-survives-opt-out"):
             self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))

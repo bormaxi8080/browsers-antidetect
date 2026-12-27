@@ -71,3 +71,19 @@ The [upload code](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4
 [Disabling sync](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/ui.rs#L2125-L2136) and [signing out](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/intro.rs#L94-L102) invoke [local cleanup](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/sync.rs#L85-L95). The replay removed the dummy token and sync marker and left local history intact. The function issues no Drive deletion or OAuth revocation request. Disconnecting the local client does not by itself erase previously uploaded history. Treat removal of the remote copy and revocation of account access as separate tasks. We did not verify live retention, in-flight uploads or cross-device deletion.
 
 To repeat the offline test, use Python 3 and Rust with serde_json 1.0.157 and its dependencies cached in Cargo. Run `python reports/madify_sync.py /path/to/Madify-Portable.zip` from the project root. The script checks the ZIP digest before compiling only the selected functions in a temporary directory.
+
+## Translation request contents
+
+The [publisher](https://getmadify.github.io/privacy.html) says translation sends text to Google. The scope of page translation matters because the visible viewport is smaller than the document. We replayed the [page script](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/translate.rs#L535-L681) from the pinned ZIP in Chromium with a local WebView message substitute. Its messages went to the release's [Rust request handler](https://github.com/madriztra/Madify-Source/blob/d87baa44dd11a4bcaab95943d0bc99648ca4093e/src/translate.rs#L251-L301). We replaced HTTP with an in-memory capture and supplied an English locale. The assertions inspect decoded form fields. No translation traffic left the test.
+
+| Synthetic action | Request built by the replay |
+| --- | --- |
+| Select a word with quick translation enabled | No translation request before pressing the button |
+| Press the quick translation button | One POST to translate.googleapis.com/translate_a/single with just the selected word in the text field |
+| Translate the entire page | One POST to translate.googleapis.com/translate_a/t containing the title, both visible strings, text below the viewport and two hidden strings |
+| Append a paragraph while translation is active | A new batch for the added paragraph |
+| Restore the original page, then append another paragraph | No new batch in the following second |
+
+Both a hidden element and a block styled with `display:none` contributed text. The sample input value, textarea, editable region, code, `translate="no"` and `.notranslate` examples did not. These exclusions are specific to the tested markup. A site can repeat information in ordinary text elsewhere. The test does not establish that every hidden string is included or that Google received or retained any content.
+
+To reproduce [the offline replay](madify_translate.cjs), install the project's Playwright dependencies and Chromium. Cache serde 1.0.230 with derive and serde_json 1.0.157 for offline Cargo use. Run `node reports/madify_translate.cjs /path/to/Madify-Portable.zip` with Python 3 and Rust available. The script checks the original ZIP digest before extracting the translation code. The WebView substitute acknowledges page batches using the input text to exercise later page changes. It does not model Google's responses.

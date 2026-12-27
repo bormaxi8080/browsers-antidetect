@@ -133,4 +133,4 @@ The [options page test](check-chrome.cjs) runs outside CI with a locally supplie
 
 ## Madify on Windows
 
-The [1.2.3 audit](madify.md) separates Windows signatures, GitHub build provenance, short network tests and an offline replay of Drive sync. The Windows job requires a disposable hosted runner. The sync replay accepts only the pinned portable archive.
+The [1.2.3 audit](madify.md) separates Windows signatures, GitHub build provenance, short network tests and an offline replay of Drive sync. The Windows job requires a disposable hosted runner. The sync and [translation replays](madify.md#translation-request-contents) accept only the pinned portable archive.
