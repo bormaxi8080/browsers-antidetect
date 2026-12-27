@@ -131,6 +131,17 @@ class AdvisoryTests(unittest.TestCase):
         row = load_catalog()[1]["srware-iron"]["details"]
         self.assertIn("Automatic loading was not established", row["advisory"])
 
+    def test_hosted_retention_scope(self):
+        _, records = load_catalog()
+        for key, rule in {
+            "browserless": "1 to 90 days by plan",
+            "visualping": "three months by default",
+            "testmu-ai": "Web Automation",
+            "hyperbrowser": "depends on the plan",
+            "stillio": "Optional Google Drive",
+        }.items():
+            self.assertIn(rule, records[key]["details"]["advisory"], key)
+
     def test_profile_recovery_limits(self):
         _, records = load_catalog()
         for key, limit in {

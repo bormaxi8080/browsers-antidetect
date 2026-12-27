@@ -229,9 +229,9 @@
   inventory: []
   details:
     summary: "Compare a selected region of a rendered page over time."
-    advisoryType: Access or retention
-    advisory: "Change history can persist for months. Visualping documents one year for Business accounts."
-    sources: ["https://help.visualping.io/en/articles/14476033"]
+    advisoryType: "Access or retention"
+    advisory: "Visualping keeps notification history for three months by default. Business monitors can use 12 months."
+    sources: ["https://help.visualping.io/en/articles/14476033", "https://help.visualping.io/en/articles/4439297", "https://help.visualping.io/en/articles/4441857"]
 
 - id: page-deltas
   name: "Page Deltas"
@@ -263,9 +263,9 @@
   inventory: []
   details:
     summary: "Schedule screenshots to retain a visual history of a page."
-    advisoryType: Access or retention
-    advisory: "Sharing a webpage link grants access to all its screenshots, even when a specific one is selected."
-    sources: ["https://support.stillio.com/article/30-share-urls-screenshots"]
+    advisoryType: "Access or retention"
+    advisory: "A Stillio webpage link exposes all its screenshots. Optional Google Drive sync creates separate copies."
+    sources: ["https://support.stillio.com/article/30-share-urls-screenshots", "https://support.stillio.com/article/23-delete-your-account", "https://support.stillio.com/article/31-sync-to-google-drive"]
 
 - id: huginn
   name: Huginn

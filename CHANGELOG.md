@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Specify replay masking and plan limits for Browserless, Hyperbrowser and TestMu. Distinguish Visualping history and Stillio exports from account deletion.
+
 - Compare profile recovery rules for GoLogin, Multilogin, AdsPower and Octo without assuming backup erasure.
 
 - Clarify Vivaldi’s retained identifier, DuckDuckGo’s ad conversion exception and the limits of Brave desktop Tor windows.

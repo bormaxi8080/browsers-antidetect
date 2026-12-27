@@ -153,15 +153,17 @@ The [Trash guide](https://help.adspower.com/docs/trash) says that restoring a pr
 
 ## Browserless
 
-**BrowserQL Session Replay can capture keyboard activity, console logs and page changes.** This concerns sessions where replay is enabled. Verify masking and recording access before testing forms containing personal information. [Source and scope](https://docs.browserless.io/browserql/session-management/session-replay).
+**BrowserQL replays can expose page text and unrecognized inputs. Hosted retention ranges from 1 to 90 days by plan.** This concerns sessions where replay is enabled. Verify masking and recording access before testing forms containing personal information. [Source and scope](https://docs.browserless.io/browserql/session-management/session-replay).
+
+Browserless masks recognized fields such as passwords, but echoed values on confirmation pages remain visible. The plan at registration sets each replay’s lifetime. Free keeps one day, Prototyping seven, Starter 30, Scale 90 and other plans 30. Changing plans does not reset existing recordings. Hourly cleanup can be delayed by retries. These timings cover hosted replay only.
 
 ## Hyperbrowser
 
-**Recorded sessions can include DOM changes, interactions or video.** The two recording formats expose different information. Review both before sharing bug reports and verify deletion for hosted copies. [Source and scope](https://www.hyperbrowser.ai/docs/sessions/recordings).
+**Hyperbrowser stores session recordings in the cloud. Retention depends on the plan.** The two recording formats expose different information. Review both before sharing bug reports and verify deletion for hosted copies. [Source and scope](https://www.hyperbrowser.ai/docs/sessions/recordings). The [plan table](https://www.hyperbrowser.ai/pricing) lists seven days for Free, 30 for Startup and Scale, and at least 180 for Enterprise. Check contract terms before recording. These are service retention periods, not verified backup deletion times.
 
 ## TestMu AI
 
-**TestMu AI documents video recording as enabled by default for Selenium tests.** This scope is limited to the documented Selenium capabilities. Review recording controls and access to artifacts before testing personal accounts. [Source and scope](https://www.testmuai.com/support/docs/selenium-automation-capabilities/).
+**TestMu AI enables Selenium video by default. Web Automation normally keeps videos, logs and screenshots for 30 days.** This scope is limited to the documented Selenium capabilities. Review recording controls and access to artifacts before testing personal accounts. [Source and scope](https://www.testmuai.com/support/docs/selenium-automation-capabilities/). The [retention policy](https://www.testmuai.com/support/docs/data-retention-policy/) measures from creation and includes network and console logs. Enterprise customers can request extensions. Check the contract before relying on expiry.
 
 ## GoLogin
 
@@ -261,11 +263,11 @@ The [Trash guide](https://help.adspower.com/docs/trash) says that restoring a pr
 
 ## Visualping
 
-**Change history can persist for months. Visualping documents one year for Business accounts.** The plan guide describes three months by default and longer retention on request. Review account history and notification recipients for confidential pages. [Source and scope](https://help.visualping.io/en/articles/14476033).
+**Visualping keeps notification history for three months by default. Business monitors can use 12 months.** Review [retention per monitor](https://help.visualping.io/en/articles/4439297) before capturing confidential pages. [Pausing](https://help.visualping.io/en/articles/4441857) retains the monitor. Deleting it removes dashboard access and prevents recovery. Neither action establishes deletion of backups or alerts delivered to recipients. See the [plan overview](https://help.visualping.io/en/articles/14476033).
 
 ## Stillio
 
-**Sharing a webpage link grants access to all its screenshots, even when a specific one is selected.** The vendor says the link cannot limit access to one screenshot. Review historical captures as well as the selected image before sharing. [Source and scope](https://support.stillio.com/article/30-share-urls-screenshots).
+**A Stillio webpage link exposes all its screenshots. Optional Google Drive sync creates separate copies.** The vendor says the link cannot limit access to one screenshot. Review historical captures as well as the selected image before sharing. [Source and scope](https://support.stillio.com/article/30-share-urls-screenshots). [Account deletion](https://support.stillio.com/article/23-delete-your-account) covers Stillio URLs, screenshots and history. Review the [Google Drive folder](https://support.stillio.com/article/31-sync-to-google-drive) separately. The account procedure gives no assurance that downstream files are erased.
 
 ## SearchApi
 

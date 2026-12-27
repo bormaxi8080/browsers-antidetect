@@ -11,8 +11,8 @@
   inventory: ["B019"]
   details:
     summary: "Hosted or self-managed browser sessions for software clients."
-    advisoryType: Access or retention
-    advisory: "BrowserQL Session Replay can capture keyboard activity, console logs and page changes."
+    advisoryType: "Access or retention"
+    advisory: "BrowserQL replays can expose page text and unrecognized inputs. Hosted retention ranges from 1 to 90 days by plan."
     sources: ["https://docs.browserless.io/browserql/session-management/session-replay"]
 
 - id: browser-lol
@@ -62,9 +62,9 @@
   inventory: ["B049"]
   details:
     summary: "Hosted browser environments for programmatic testing."
-    advisoryType: Access or retention
-    advisory: "Recorded sessions can include DOM changes, interactions or video."
-    sources: ["https://www.hyperbrowser.ai/docs/sessions/recordings"]
+    advisoryType: "Access or retention"
+    advisory: "Hyperbrowser stores session recordings in the cloud. Retention depends on the plan."
+    sources: ["https://www.hyperbrowser.ai/docs/sessions/recordings", "https://www.hyperbrowser.ai/pricing"]
 
 - id: n-eko
   name: n.eko
@@ -113,6 +113,6 @@
   inventory: ["B095"]
   details:
     summary: "Cross-browser testing across hosted devices and operating systems."
-    advisoryType: Access or retention
-    advisory: "TestMu AI documents video recording as enabled by default for Selenium tests."
-    sources: ["https://www.testmuai.com/support/docs/selenium-automation-capabilities/"]
+    advisoryType: "Access or retention"
+    advisory: "TestMu AI enables Selenium video by default. Web Automation normally keeps videos, logs and screenshots for 30 days."
+    sources: ["https://www.testmuai.com/support/docs/selenium-automation-capabilities/", "https://www.testmuai.com/support/docs/data-retention-policy/"]

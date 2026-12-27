@@ -25,7 +25,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] For [GoLogin](https://support.gologin.com/en/articles/14405342-restore-deleted-profiles), [Multilogin](https://multilogin.com/help/how-to-use-trash-bin/), [AdsPower](https://help.adspower.com/docs/trash) and [Octo](https://docs.octobrowser.net/en/profiles/trash-bin/), distinguish the documented recovery windows from backup destruction. Verify regional storage, key custody, deleted-profile backups and team revocation for GoLogin, Multilogin, Incogniton, Kameleo, AdsPower, Octo, Dolphin, SessionBox, Ghost Browser and MoreLogin. Do not equate encryption with provider blindness.
 - [ ] Check publisher identity, bundled binaries and optional sync in AliasMode, Donut, Camoucat and CloakBrowser Manager separately from underlying engines. Keep allegations about other distributions out of these records.
-- [ ] Confirm retention, replay masking and deletion by plan for Browserling, Browser.lol, Browserless, Hyperbrowser and TestMu. Compare hosted and self-hosted behavior separately.
+- [ ] Confirm Browserling saved-link expiration and Browser.lol retention. Test Browserless masking with synthetic forms. Verify Hyperbrowser and TestMu masking, custom contract overrides and actual purge times across these services. Keep self-hosted deployments separate.
 - [ ] Document Atlas retirement in the lifecycle schema. Recheck Comet mitigations and compare agent data boundaries by model, extension and build. Identify analytics versus actual task payloads for remaining agent projects.
 
 ## Extensions, search and capture follow-up
@@ -33,7 +33,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
 - [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Verify Resurrect Pages providers, ClearURLs rules delivery and LocalCDN update behavior.
 - [ ] Separate Yandex Search web history from the app. Identify the PeekVoya lookup processor and check whether lookup logging is active, what retention applies to logs and cached results, and how server deletion requests work. Check search API retention by plan. Verify published Marginalia and Mojeek retention rules independently. Recheck hosted Browsertrix separately from the crawler.
-- [ ] Recheck service-specific masking for Stillio, Visualping, Hunchly and Zeeschuimer exports and identify where deleted copies persist. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
+- [ ] Check masking in Stillio, Visualping, Hunchly and Zeeschuimer exports. Verify backup lifetimes and deletion propagation to external storage and notifications. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
 
 ## Catalog privacy review queue
 
@@ -59,7 +59,7 @@ All previously pending resources now have scoped notices. The follow-up sections
 - [ ] Verify the password backend selected by each packaged Falkon release, including existing user settings. Check the GNOME Web suggestion setting in distribution defaults. Do not publish any user secrets.
 - [ ] Reconcile the Lunascape iOS marketing text with its App Store location tracking disclosure. Establish which features, permissions, regions and app versions apply. Do not generalize to other platforms.
 - [ ] Verify browser-specific ClearURLs logging defaults against signed releases, the actual archive providers in Resurrect Pages, and whether the CRX Viewer proxy is present in each distributed build.
-- [ ] Review the provider and retention terms of Camoucat Pro separately from the open-source engine. Verify Epic proxy logs and Browserling saved-link expiration. Compare the current Tsurugi image to its LAB documentation.
+- [ ] Review the provider and retention terms of Camoucat Pro separately from the open-source engine. Verify Epic proxy logs. Compare the current Tsurugi image to its LAB documentation.
 - [ ] Check CreepJS network retention separately from the displayed fingerprint. JA3 alone cannot attribute a connection to an individual. Confirm Blood Browser server logging outside model-assisted runs.
 
 ## IceCat package follow-up

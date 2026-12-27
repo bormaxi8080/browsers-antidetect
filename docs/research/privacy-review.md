@@ -117,12 +117,12 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
 | [Browser.lol](https://browser.lol/en) | Telemetry or logs | [The remote browser service processes client IP addresses, device attributes and session identifiers.](privacy-advisories.md#browser-lol) |
-| [Browserless](https://docs.browserless.io/) | Access or retention | [BrowserQL Session Replay can capture keyboard activity, console logs and page changes.](privacy-advisories.md#browserless) |
+| [Browserless](https://docs.browserless.io/) | Access or retention | [BrowserQL replays can expose page text and unrecognized inputs. Hosted retention ranges from 1 to 90 days by plan.](privacy-advisories.md#browserless) |
 | [Browserling](https://www.browserling.com/) | Access or retention | [Users can save and share browser screenshots separately from the disposable session.](privacy-advisories.md#browserling) |
-| [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) | Access or retention | [Recorded sessions can include DOM changes, interactions or video.](privacy-advisories.md#hyperbrowser) |
+| [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) | Access or retention | [Hyperbrowser stores session recordings in the cloud. Retention depends on the plan.](privacy-advisories.md#hyperbrowser) |
 | [n.eko](https://neko.m1k1o.net/) | Access or retention | [Room participants can share control, and deployments can record session activity.](privacy-advisories.md#n-eko) |
 | [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Telemetry or logs | [The operator retains site and dashboard logs separately from the disposable browser session.](privacy-advisories.md#networkchuck-cloud-browser) |
-| [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Access or retention | [TestMu AI documents video recording as enabled by default for Selenium tests.](privacy-advisories.md#testmu-ai) |
+| [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Access or retention | [TestMu AI enables Selenium video by default. Web Automation normally keeps videos, logs and screenshots for 30 days.](privacy-advisories.md#testmu-ai) |
 
 ## Automation and agents
 
@@ -251,11 +251,11 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Safari release notes](https://developer.apple.com/documentation/safari-release-notes) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [SpiderMonkey](https://spidermonkey.dev/docs/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Startpage](https://www.startpage.com/) | Data transfer | [Startpage forwards queries anonymously to partners such as Google and Bing.](privacy-advisories.md#startpage) |
-| [Stillio](https://www.stillio.com/) | Access or retention | [Sharing a webpage link grants access to all its screenshots, even when a specific one is selected.](privacy-advisories.md#stillio) |
+| [Stillio](https://www.stillio.com/) | Access or retention | [A Stillio webpage link exposes all its screenshots. Optional Google Drive sync creates separate copies.](privacy-advisories.md#stillio) |
 | [Truth Hounds OSINT Tools Guide](https://truth-hounds.org/osint-tools/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php) | Scope limitation | [The documented LAB live session lacks password protection for its default user.](privacy-advisories.md#tsurugi-linux) |
 | [V8](https://v8.dev/docs) | Component | Attribute collection to the embedding application and version before warning about an engine. |
-| [Visualping](https://visualping.io/) | Access or retention | [Change history can persist for months. Visualping documents one year for Business accounts.](privacy-advisories.md#visualping) |
+| [Visualping](https://visualping.io/) | Access or retention | [Visualping keeps notification history for three months by default. Business monitors can use 12 months.](privacy-advisories.md#visualping) |
 | [web-platform-tests](https://github.com/web-platform-tests/wpt) | Access or retention | [Generated WPT reports can retain run metadata, test names and failure messages.](privacy-advisories.md#web-platform-tests) |
 | [WebKit](https://docs.webkit.org/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Yandex Search](https://yandex.com/) | Access or retention | [Search personalization can use previous searches and clicks on results.](privacy-advisories.md#yandex-search) |
