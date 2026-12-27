@@ -130,3 +130,7 @@ The [Firefox timer replay](extension-network.md#firefox-daily-timer) was tested 
 ## Tampermonkey in Chrome
 
 The [options page test](check-chrome.cjs) runs outside CI with a locally supplied, pinned CRX. See the [setup and interpretation](extension-network.md#chrome-options-timer) before comparing results.
+
+## Madify on Windows
+
+The [1.2.3 audit](madify.md) separates Windows signatures, GitHub build provenance, short network tests and an offline replay of Drive sync. The Windows job requires a disposable hosted runner. The sync replay accepts only the pinned portable archive.

@@ -71,14 +71,20 @@ class Sink(http.server.BaseHTTPRequestHandler):
         owner = self.owner()
         if owner in {"Madify", "WebView2"} and host.endswith((
             ".microsoft.com", ".msedge.net", ".windows.com", ".bing.com", ".googleapis.com",
-            ".microsoftonline.com", ".windows.net", ".google.com", ".github.com", ".live.com"
+            ".microsoftonline.com", ".windows.net", ".google.com", ".github.com", ".live.com", ".youtube.com"
         )):
             group = host
         self.server.counts[owner + "/" + group] += 1
         self.send_error(403)
 
     def do_GET(self):
-        if self.path == "/fixture":
+        if self.path in {"/favicon.ico", "/"}:
+            self.server.counts[self.owner() + self.path] += 1
+            self.send_error(404)
+        elif "/never-opened" in self.path or "synthetic-marker" in self.path:
+            self.server.counts[self.owner() + "/bookmark-path-or-query"] += 1
+            self.send_error(404)
+        elif self.path == "/fixture":
             self.server.counts[self.owner() + "/fixture"] += 1
             self.send_response(200)
             self.send_header("Content-Type", "text/html")
@@ -109,7 +115,8 @@ def observe(root):
                     except FileNotFoundError:
                         saved[name] = None
                     winreg.SetValueEx(settings, name, 0, typ, value)
-                for mode in ("baseline", "fresh", "updates-off", "private", "page", "private-page"):
+                for mode in ("baseline", "fresh", "updates-off", "private", "page", "private-page",
+                             "empty", "bookmark", "private-bookmark"):
                     sink.browser = None
                     sink.counts.clear()
                     with tempfile.TemporaryDirectory(dir=root, ignore_cleanup_errors=True) as folder:
@@ -122,7 +129,13 @@ def observe(root):
                             env["WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS"] = "--proxy-server=http://" + endpoint
                             if mode != "fresh":
                                 (Path(folder) / "pengaturan.json").write_text(json.dumps(
-                                    {"welcomed": True, "updates": mode != "updates-off"}))
+                                    {"welcomed": True, "updates": mode not in {
+                                        "updates-off", "empty", "bookmark", "private-bookmark"}}))
+                            if mode == "empty" or mode.endswith("bookmark"):
+                                marks = [] if mode == "empty" else [{
+                                    "url": "http://" + endpoint + "/never-opened?q=synthetic-marker",
+                                    "title": "Synthetic bookmark"}]
+                                (Path(folder) / "bookmark.json").write_text(json.dumps(marks))
                             args = [str(exe)]
                             if mode.startswith("private"):
                                 args.append("--private")
@@ -131,7 +144,7 @@ def observe(root):
                             process = subprocess.Popen(args, env=env, cwd=folder)
                             sink.browser = process.pid
                         try:
-                            time.sleep(16)
+                            time.sleep(12)
                             print("Observation", mode, "alive", process is not None and process.poll() is None,
                                   dict(sink.counts), flush=True)
                         finally:
