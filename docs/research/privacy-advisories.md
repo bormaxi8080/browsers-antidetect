@@ -215,7 +215,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Chameleon
 
-**The optional time zone IP check contacts ipapi.co.** That request exposes the network address to a separate service. The Firefox developer states that the extension itself does not collect data. The warning concerns only the optional lookup. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/).
+**Chameleon 0.22.89.1 for Firefox can contact geoip-lookup.vercel.app for IP-based time zone or language settings.** The [Firefox package](https://addons.mozilla.org/api/v5/addons/addon/chameleon-ext/versions/6635921/) calls `/api/geoip` in `background.js` when IP-based time zone or enabled IP-based language selection is configured. The destination can see the requesting network address. The [extension notice](https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/) is not evidence of endpoint retention. No lookup was made. [Package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-comparison.json).
 
 ## NoScript
 
@@ -223,11 +223,11 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Hunchly
 
-**Active capture records visited pages, URLs, timestamps and full-page images.** Private material elsewhere on the page can appear in evidence. Review capture state and exports before switching to unrelated browsing. [Source and scope](https://hunch.ly/).
+**Hunchly 2.7.1 for Chrome requests page capture, cookies and native messaging. Active capture can preserve sensitive page content.** The [Chrome package](https://chromewebstore.google.com/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf) declares broad host access and its background script connects to a native application. This does not establish that cookies are exported. The [support guide](https://support.hunch.ly/article/39-7-does-hunchly-work-on-chromium) lists Chromium browsers and excludes Firefox. Review capture state and stored screenshots before sharing evidence. [Publisher](https://hunch.ly/) · [Package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-comparison.json).
 
 ## Zeeschuimer
 
-**Active collection can retain social platform items and export them to a 4CAT instance.** The README distinguishes local collection from export. Review unrelated personal data before transferring a dataset and scope recipient access. [Source and scope](https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/README.md).
+**Zeeschuimer for Firefox supports local files and upload to a 4CAT server. Its interface lists ten recent uploads.** The [project instructions](https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/README.md) distinguish NDJSON or CSV exports from creating a dataset at the chosen 4CAT instance. Review access to both copies. Ten recent links are a display limit, not a deletion schedule. [Installation and exports](https://raw.githubusercontent.com/digitalmethodsinitiative/zeeschuimer/master/README.md).
 
 ## Wayback Machine
 
@@ -607,7 +607,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## LocalCDN
 
-**LocalCDN 2.6.87 for Firefox leaves missing-resource blocking off by default. Unmatched requests can reach a CDN.** Review the missing-resource blocking setting. The [tutorial](https://www.localcdn.org/tutorial) describes compatibility problems when an unknown dependency is blocked. A fallback request is distinct from extension analytics. [Source and scope](https://www.localcdn.org/). The [Firefox archive](https://addons.mozilla.org/api/v5/addons/addon/localcdn-fork-of-decentraleyes/versions/6645689/) bundles resources. In `core/constants.js`, `BLOCK_MISSING` defaults to false. The missing-resource branch in `core/interceptor.js` can upgrade HTTP to HTTPS or allow a request through. Existing profiles can override this setting. See [package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/firefox-evidence.json).
+**LocalCDN 2.6.87 for Firefox leaves missing-resource blocking off. The Chrome listing reviewed describes an unofficial release.** The [Chrome listing](https://chromewebstore.google.com/detail/localcdn/njdfdhgcmkocbgbhcioffdbicglldapd) names Emanuel Bennici and version 2.6.79. We did not obtain that package. Do not assume its defaults, publisher or update schedule match Firefox. Review the missing-resource blocking setting. The [tutorial](https://www.localcdn.org/tutorial) describes compatibility problems when an unknown dependency is blocked. A fallback request is distinct from extension analytics. [Source and scope](https://www.localcdn.org/). The [Firefox archive](https://addons.mozilla.org/api/v5/addons/addon/localcdn-fork-of-decentraleyes/versions/6645689/) bundles resources. In `core/constants.js`, `BLOCK_MISSING` defaults to false. The missing-resource branch in `core/interceptor.js` can upgrade HTTP to HTTPS or allow a request through. Existing profiles can override this setting. See [package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/firefox-evidence.json).
 
 ## Resurrect Pages
 

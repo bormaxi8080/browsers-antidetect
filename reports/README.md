@@ -88,3 +88,5 @@ For Iron, check the version and architecture in the Debian control archive. Read
 To repeat the review, fetch the matching item through each official distribution channel. Compare the archive digest before inspecting the named ZIP members. Check the extension ID inside the CRX3 signed header against the Chrome listing. For Firefox compare the XPI digest with the version-specific Mozilla metadata. A new digest requires a fresh comparison. We did not validate signature chains independently, install extensions or capture traffic.
 
 Manifest V2 includes host patterns in permissions. Manifest V3 can list them separately. Optional permissions require a separate grant. A declaration by itself cannot show whether a request happened, what a user allowed or how a recipient retained data.
+
+The single_platform section records Hunchly for Chrome and Chameleon for Firefox separately. Neither is evidence of a corresponding build on the other browser. The LocalCDN Chrome listing labels itself unofficial. No Chrome package was returned for that listing or for the historical ClearURLs ID in the requests we made.

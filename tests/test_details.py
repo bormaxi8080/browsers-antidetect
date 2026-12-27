@@ -142,6 +142,18 @@ class AdvisoryTests(unittest.TestCase):
         }.items():
             self.assertIn(rule, records[key]["details"]["advisory"], key)
 
+    def test_single_platform_evidence(self):
+        import json
+        from pathlib import Path
+        _, records = load_catalog()
+        packages = json.loads(Path("reports/extension-comparison.json").read_text())["single_platform"]
+        for key, platform in (("hunchly", "chrome"), ("chameleon", "firefox")):
+            self.assertEqual(packages[key]["platform"], platform)
+            self.assertIn(packages[key]["version"], records[key]["details"]["advisory"])
+        self.assertIn("nativeMessaging", packages["hunchly"]["permissions"])
+        self.assertIn("geoip-lookup.vercel.app", records["chameleon"]["details"]["advisory"])
+        self.assertIn("unofficial", records["localcdn"]["details"]["advisory"])
+
     def test_paired_store_evidence(self):
         import json
         from pathlib import Path

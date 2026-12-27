@@ -297,5 +297,69 @@
         "optional_host_permissions": []
       }
     }
+  },
+  "single_platform": {
+    "hunchly": {
+      "platform": "chrome",
+      "version": "2.7.1",
+      "manifest_version": 3,
+      "store": "https://chromewebstore.google.com/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf",
+      "sha256": "49752c40d5976f47a8c92447ae5bfbc9a9239419f7ab0cd8fd6b6311e7133bb1",
+      "files": {
+        "manifest.json": "f166fbbf285e4ea649eb62e0fd0ddb6a0e4218d58a65d861004c57491cc43805",
+        "background.js": "248055bb7f3abb14a276be24ab11b2e0438219ebe9733a4e36b63652bbd7bac8"
+      },
+      "id": "amfnegileeghgikpggcebehdepknalbf",
+      "permissions": [
+        "contextMenus",
+        "activeTab",
+        "pageCapture",
+        "tabs",
+        "storage",
+        "unlimitedStorage",
+        "alarms",
+        "downloads",
+        "nativeMessaging",
+        "webRequest",
+        "cookies",
+        "scripting"
+      ],
+      "host_permissions": [
+        "<all_urls>",
+        "https://*/*",
+        "http://*/*"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": []
+    },
+    "chameleon": {
+      "platform": "firefox",
+      "version": "0.22.89.1",
+      "manifest_version": 2,
+      "store": "https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/",
+      "sha256": "baf353ab6a07c2624740520a4fa538087a2ba5788b82f19018e3a2589671eaaa",
+      "files": {
+        "manifest.json": "798d8d4080c6952636409fae728fe3db3044cabbedddbf61f962a03477f5981a",
+        "background.js": "898f7376984541866e69091174525817be39d07f22b197c70a38fbe8dd7747ac"
+      },
+      "id": "{3579f63b-d8ee-424f-bbb6-6d0ce3285e6a}",
+      "metadata": "https://addons.mozilla.org/api/v5/addons/addon/chameleon-ext/versions/6635921/",
+      "created": "2026-10-28T23:18:04Z",
+      "permissions": [
+        "<all_urls>",
+        "alarms",
+        "contextMenus",
+        "notifications",
+        "storage",
+        "tabs",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [
+        "privacy"
+      ],
+      "optional_host_permissions": []
+    }
   }
 }
