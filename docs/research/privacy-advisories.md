@@ -2,7 +2,7 @@
 
 Reviewed 27 December 2026. These are editorial recommendations based on published evidence. We inspected package files without running the applications. A missing notice means no finding is recorded here. It conveys no assurance of safety.
 
-[Review all 200 entries and remaining questions](privacy-review.md)
+[Review all 200 entries and remaining questions](privacy-review.md) · [Extension revocation checks](#extension-revocation-checks)
 
 ## How to read a notice
 
@@ -672,3 +672,7 @@ The browser profile can show up to 30 recent searches. Selecting a saved item re
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.
 
 For capture tools such as Hunchly and Zeeschuimer, first check what the operator chooses to capture and retain. For userscript managers, review installed scripts separately. For hosted tools, document the destination and retention of uploaded content. This targeted literature review does not cover every catalog entry or its dependencies.
+
+## Extension revocation checks
+
+On 27 December 2026, the nine Firefox versions in the [audit snapshot](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-status.json) had no matches in Mozilla’s hard or soft blocklists or their incremental updates. The inspected certificates did not match OneCRL. No OCSP or CRL distribution endpoints were present in the packaged chains. Google still served the six reviewed CRX files byte for byte. Chrome Safety Check status remains unverified. See [scope and sources](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/README.md#extension-revocation-and-blocking) before interpreting these results.

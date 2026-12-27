@@ -158,6 +158,22 @@ class AdvisoryTests(unittest.TestCase):
             self.assertIn(host, report)
             self.assertTrue(any(s.endswith("/reports/extension-network.md") for s in details["sources"]))
 
+    def test_blocklist_snapshot_matches_signed_versions(self):
+        import json
+        from pathlib import Path
+        status = json.loads(Path("reports/extension-status.json").read_text())
+        packages = json.loads(Path("reports/extension-signatures.json").read_text())["packages"]
+        for key, pair in packages.items():
+            if "chrome" in pair:
+                self.assertEqual(status["chrome_update_response"][key], pair["chrome"]["sha256"])
+            if "firefox" in pair:
+                row = status["firefox"][key]
+                self.assertEqual(row["filter_key"].rsplit(":", 1)[1], pair["firefox"]["version"])
+                for leaf in ("cms_leaf", "cose_leaf"):
+                    self.assertIn(pair["firefox"][leaf], row["certificates"])
+                for flag in ("onecrl_match", "stash_match", "bloomfilter-base", "softblocks-bloomfilter-base"):
+                    self.assertIs(row[flag], False)
+
     def test_signature_snapshot(self):
         import json
         from pathlib import Path

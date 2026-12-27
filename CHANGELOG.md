@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Compare XPI certificate chains with OneCRL and check nine exact versions against Mozilla’s blocklists. Recheck six Chrome package digests.
+
 - Publish blocked-proxy observations for 14 extension builds with control profiles. Separate first-run pages from explicit NoScript and DNSlytics actions.
 
 - Validate both Wayback signer paths using Mozilla’s replacement intermediate and confirm Firefox installation.

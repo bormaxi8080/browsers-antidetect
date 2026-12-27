@@ -1,0 +1,144 @@
+{
+  "reviewed": "2026-12-27",
+  "onecrl": {
+    "sha256": "ae5cc2daa6e12e16932037df922501ea64c5d3c60d40715b1e8cf1ffe2295e01",
+    "count": 947,
+    "latest": "2026-12-16T23:59:00.404000+00:00"
+  },
+  "blocks": {
+    "sha256": "95a31073bf6d5718b2e1d240d4b87a9f9bc41435d9064b000c3367bf4152652a",
+    "count": 58,
+    "latest": "2026-12-27T12:36:56.146000+00:00",
+    "softblocks-bloomfilter-base": {
+      "sha256": "e50ea41935af142490aa3cd7e432b7358784c141336969f2356a13cb20992b4b",
+      "generated": "2026-12-13T12:35:05.474000+00:00"
+    },
+    "bloomfilter-base": {
+      "sha256": "0b69e968c0e8f96f3b644f4693c2f07f218e7ecd94cbb3e992267d7021e60714",
+      "generated": "2026-12-13T12:35:05.474000+00:00"
+    }
+  },
+  "trust_material": [
+    "c8a80e9afaef4e219b6fb5d7a71d0f101223bac5001ac28f9b0d43dc59a106db",
+    "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+    "70c7fa72bc3c71b30e7d45762b9261b9d839544b35c43f27f7f39d9cea1e31d0"
+  ],
+  "firefox": {
+    "chrome-extension-source-viewer": {
+      "filter_key": "crxviewer-firefox@robwu.nl:1.7.1",
+      "certificates": [
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "4c61afdc5eba62715f4057a7025bc050baefe20072d91a521ebddb0a414deab8",
+        "aa3644f6e1551ff64a7305d77aea84caa47323c1c4550a7a6bfb969133582e99"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "wayback-machine": {
+      "filter_key": "wayback_machine@mozilla.org:3.2",
+      "certificates": [
+        "589c5a034b36e74a9e87de2c8895f60b292e957280edf31be61d8cb7552be278",
+        "a48de1797b6873111493c6ec47ea6b1c2ab5732ddd84e163ed6051e4fa3a1664",
+        "b0f70c5c363b599bb84078a435f87ef4b8fb30e584182e11adfc7b07af02ae82"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "dnslytics": {
+      "filter_key": "jid0-jJRRRBMgoShUhb07IvnxTBAl29w@jetpack:4.0.6.6",
+      "certificates": [
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "2ecfa4ec11e287b729bbc837dde2ee1da53ed25a55e803fb629268f16f3d1502",
+        "93d8940301c04f76086b76694f9a8bae9d686866b1fe2ec8e57e8493eca3bb4a"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "noscript": {
+      "filter_key": "{73a6fe31-595d-460b-a920-fcc0f8843232}:13.6.40",
+      "certificates": [
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "caa8f1bd5d179dd8d4f4fcbcd5ee4e8e011a4ed6922a00f908ed6976b22418ff",
+        "e789fbb74f3e9f13a27a30fe0569d77ace8d1e86170174702349c42f9ce24b06"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "tampermonkey": {
+      "filter_key": "firefox@tampermonkey.net:5.5.1",
+      "certificates": [
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "5f1a2af63c3e532a5547a6b60c5fe151ad852a4283d6158b3d17ac61e4134d02",
+        "79e1dbe7aefce9f308566d6b7653c1deb377afd2b86d69113e9605fd303f7007"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "chameleon": {
+      "filter_key": "{3579f63b-d8ee-424f-bbb6-6d0ce3285e6a}:0.22.89.1",
+      "certificates": [
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "844d4c1120d125affe9923239051cc0d658b66cb5d77f88e49f7f9440c1c56ca",
+        "b96beb2b7135cb2f1665c255c0bdec5971c1f35e2812811b1c74a6ac70f37b40"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "clearurls": {
+      "filter_key": "{74145f27-f039-47ce-a470-a662b129930a}:1.28.0",
+      "certificates": [
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "974aaba620a0e18afaad0b5d013eb08a3dffe30348556c5c2ebedba9f6f97078",
+        "a6f5b2bc275e64b3331e94e9386c157b8f2ed7c287c5db478e579c1279ac0c82"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "localcdn": {
+      "filter_key": "{b86e4813-687a-43e6-ab65-0bde4ab75758}:2.6.87",
+      "certificates": [
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "1b692e18e3aacb33c313deed250201be6a3542a6720a2269096dfcd7bbfead2f",
+        "58892f2b65042573bbc5873a79b2579896605ecb2f12a0b3d9edd2c186cf4706"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    },
+    "resurrect-pages": {
+      "filter_key": "{0c8fbd76-bdeb-4c52-9b24-d587ce7b9dc3}:10",
+      "certificates": [
+        "16066d3c507a46e7d0839c1eeea27f7d12e411398a0869eb70693564f7d7afd3",
+        "16761bc97f84d14efb888f36fc923a971865ae001c9288fc4fa47212955bf4a2",
+        "d3509207657c1f0c7eb8436a85bb24f67d26d9ad172c81a5eeaf3693d42563ba"
+      ],
+      "onecrl_match": false,
+      "stash_match": false,
+      "softblocks-bloomfilter-base": false,
+      "bloomfilter-base": false
+    }
+  },
+  "chrome_update_response": {
+    "chrome-extension-source-viewer": "14f5863e621ad862c49c95aa84e0891999f3526c146a65e51c3e1df104fc258c",
+    "wayback-machine": "1ac222c5b7c4274a8795a696f3e06d3f053c77abdb57fa064f87db31df1305a1",
+    "dnslytics": "959acac5ef343dbe15a9457d947e80bb50d3a9e49afa9244149cc8e457e0244c",
+    "noscript": "5508cae10e867731b650f0e8034bac91734e34e298f9bb7e38115a8cb56a476d",
+    "tampermonkey": "b5167937817e636adeba462ed9bf9b32ff01c2888f78a9afc6aa4f8e655fe872",
+    "hunchly": "49752c40d5976f47a8c92447ae5bfbc9a9239419f7ab0cd8fd6b6311e7133bb1"
+  }
+}
