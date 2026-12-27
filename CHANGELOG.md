@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Review 20 tools and document profile reuse, telemetry boundaries, agent tracing, queue retention and exported datasets.
+
 - Review 25 more browser records, with feature conditions and primary sources for diagnostics, synchronization, saved state and privacy limitations.
 
 - Separate Yandex Search history from browser research. Record telemetry options in three automation tools and sensitive test artifacts in two more.

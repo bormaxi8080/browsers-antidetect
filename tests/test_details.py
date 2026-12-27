@@ -59,12 +59,30 @@ class AdvisoryTests(unittest.TestCase):
     def test_privacy_links_and_classification(self):
         from pathlib import Path
         _, records = load_catalog()
+        import re
         guide = Path("docs/research/privacy-advisories.md").read_text()
         index = Path("docs/research/privacy-review.md").read_text()
+        sections = re.split(r"^## ", guide, flags=re.MULTILINE)[1:]
         for key, row in records.items():
             details = row["details"]
             if "advisory" not in details:
                 continue
             self.assertIn(f"privacy-advisories.md#{key})", index)
-            self.assertTrue(any(f"({url})" in guide for url in details["sources"]), key)
+            section = next((s for s in sections if re.sub(r"[^a-z0-9]+", "-", s.splitlines()[0].lower()).strip("-") == key), "")
+            self.assertTrue(any(f"({url})" in section for url in details["sources"]), key)
             self.assertIn(f'| {details["advisoryType"]} | [{details["advisory"]}]', index)
+
+    def test_review_counts_and_remaining_queue(self):
+        from collections import Counter
+        from pathlib import Path
+        _, records = load_catalog()
+        rows = [line.split(" | ") for line in Path("docs/research/privacy-review.md").read_text().splitlines()
+                if line.startswith("| [")]
+        self.assertEqual(len(rows), len(records))
+        self.assertEqual(len({r[0] for r in rows}), len(rows))
+        table = Path("docs/research/privacy-review.md").read_text()
+        queue = Path("TODO.md").read_text().split("## Catalog privacy review queue")[1].split("## ", 1)[0]
+        for kind, count in Counter(r[1] for r in rows).items():
+            self.assertIn(f"| {kind} | {count} |", table)
+        for label, kind, _ in rows:
+            self.assertEqual(label[2:] in queue, kind in {"Open question", "Source gap"}, label)

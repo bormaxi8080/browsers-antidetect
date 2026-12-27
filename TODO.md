@@ -46,28 +46,23 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] Verify session recovery, local history, default external requests and diagnostic storage. — [NetSurf](https://www.netsurf-browser.org/), [Nyxt](https://nyxt.atlas.engineer/).
 - [ ] A telemetry-related file is not evidence of transmission. Trace release configuration and opt-out documentation. — [Nook](https://github.com/nook-browser/Nook).
 - [ ] Could not verify a product-specific data policy from the catalog link. Confirm operator and retention. — [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816), [PeekVoya](https://peekvoya.com/).
-- [ ] Review account sync, container boundaries and what remains shared on the host device. — [Camoucat](https://camoubrowser.com/), [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers), [Ghost Browser](https://ghostbrowser.com/).
-- [ ] Separate guest reset from host logs, optional recordings and operator access. — [Browserling](https://www.browserling.com/), [NetworkChuck Cloud Browser](https://browser.networkchuck.com/).
+- [ ] Review account sync, container boundaries and what remains shared on the host device. — [Camoucat](https://camoubrowser.com/).
+- [ ] Separate guest reset from host logs, optional recordings and operator access. — [Browserling](https://www.browserling.com/).
 - [ ] Project site unavailable during review. Verify worker logs, profile persistence and deletion in the released build. — [Blood Browser](https://bloodbrowser.context.dev/).
-- [ ] Identify the JS package’s own telemetry and network clients. The separate CLI disclosure is insufficient. — [Browser Harness JS](https://github.com/browser-use/browser-harness-js).
-- [ ] Example code. Check enabled capture and model settings in an actual deployment. — [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase), [Mini-browser](https://github.com/runablehq/mini-browser), [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use), [Puppeteer examples](https://github.com/puppeteer/examples).
-- [ ] Check whether screenshots and tool results reach model providers, tracing services or local artifacts. — [CUAWright](https://github.com/microsoft/CUAWright), [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright), [HyperAgent](https://github.com/hyperbrowserai/HyperAgent), [Vibetest MCP](https://github.com/browser-use/vibetest-use).
-- [ ] Verify account context boundaries, backend selection and session persistence by release. — [Noi](https://github.com/lencx/Noi), [ROM](https://github.com/Rxflex/rom).
-- [ ] Inspect library defaults independently of operator-configured destinations and logs. — [Pydoll](https://github.com/autoscrape-labs/pydoll), [Colly](https://github.com/gocolly/colly), [Pipet](https://github.com/bjesus/pipet).
-- [ ] Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. — [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple), [RSSHub](https://github.com/DIYgod/RSSHub), [ScrapeServ](https://github.com/goodreasonai/ScrapeServ).
-- [ ] Review saved test artifacts and report uploads by runner. — [WebMainBench](https://github.com/opendatalab/WebMainBench), [web-platform-tests](https://github.com/web-platform-tests/wpt).
+- [ ] Example code. Check enabled capture and model settings in an actual deployment. — [Puppeteer examples](https://github.com/puppeteer/examples).
 - [ ] Check store lookup destinations and local handling of downloaded packages. — [Chrome extension source viewer](https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin).
 - [ ] Publisher disclosure alone cannot verify rule update requests or package integrity. — [ClearURLs](https://addons.mozilla.org/en-US/firefox/addon/clearurls/), [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/).
 - [ ] Confirm active cache providers and which parts of a URL are submitted on demand. — [Resurrect Pages](https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/).
 - [ ] Separate local observations from remote reporting and retained test identifiers. — [CreepJS](https://github.com/abrahamjuliot/creepjs), [PrivacyTests](https://privacytests.org/).
 - [ ] A TLS client pattern can correlate similar software. Require deployment evidence before attributing individual tracking. — [JA3](https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/).
 - [ ] Inventory bundled packages by image and version before attributing browser behavior to the distribution. — [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php).
+- [ ] Review saved test artifacts and report uploads by runner. — [web-platform-tests](https://github.com/web-platform-tests/wpt).
 
-## Browser evidence to revisit
+## Runtime observations to verify separately
 
-- [ ] Confirm current release behavior for the older iCab 6.0 sync note, Blisk cloud uploads and Ladybird’s alpha warning. Test only with synthetic content.
-- [ ] Check actual diagnostic payloads and deletion periods in SeaMonkey, Min, Helium, Orion and Developer Edition. Distinguish optional crash reports from usage statistics.
-- [ ] Compare DNS and geolocation settings by OS in Waterfox, Pale Moon and Basilisk. Verify optional Zen startup connections by release. Verify the age and scope of SigmaOS Airis terms before generalizing to other AI tools.
+- [ ] Compare the deployed Redis job removal schedule with Firecrawl Simple defaults. Check RSSHub overrides and actual backup lifetimes without collecting real user data.
+- [ ] Verify whether upstream tags match the reviewed default branches for Browserbase MCP, CUAWright, HyperAgent and Vibetest. Confirm log redaction in ExecuteAutomation MCP and distinguish demo tracing from the Playwright Computer Use library.
+- [ ] Confirm context deletion and device revocation separately for Ghost Browser, Firefox containers and NetworkChuck. Check the scope and expiration of host-side dashboard records.
 
 ## Browser Intelligence Database development plan
 

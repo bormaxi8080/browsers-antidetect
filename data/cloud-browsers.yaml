@@ -88,11 +88,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B067"]
   details:
     summary: "Container-based remote browser workspaces."
+    advisoryType: Telemetry or logs
+    advisory: "The operator retains site and dashboard logs separately from the disposable browser session."
+    sources: ["https://browser.networkchuck.com/docs/latest/faq.html"]
 
 - id: testmu-ai
   name: "TestMu AI"

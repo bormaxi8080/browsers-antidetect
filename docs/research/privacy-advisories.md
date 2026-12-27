@@ -477,6 +477,86 @@ For confidential sources, choose an independently reviewed environment until the
 
 **Zen may contact external services at startup for updates, connectivity and browser services.** The policy lists location and push services among possible connections while separately disclaiming telemetry and crash reports. A service connection alone does not show location sharing. [Source and scope](https://zen-browser.app/privacy-policy/).
 
+## Firefox Multi-Account Containers
+
+**Container names and site assignments can sync to other signed-in devices.** Mozilla distinguishes the extension’s sync features from native container isolation. Check account membership when container names identify sensitive projects. This finding does not establish cookie synchronization. [Source and scope](https://support.mozilla.org/en-US/kb/containers).
+
+## Ghost Browser
+
+**The same permanent Identity can carry its cookies across different Workspaces.** Ghost Browser documents separate behavior for temporary identities. Moving to another workspace is insufficient to separate signed-in accounts if the same permanent Identity remains selected. [Source and scope](https://support.ghostbrowser.com/article/320-identities).
+
+## NetworkChuck Cloud Browser
+
+**The operator retains site and dashboard logs separately from the disposable browser session.** The FAQ explicitly excludes in-session interactions from those central logs. Resetting the remote session does not delete the dashboard activity record. [Source and scope](https://browser.networkchuck.com/docs/latest/faq.html).
+
+## Browser Harness JS
+
+**The JavaScript bridge keeps a browser session alive across commands until stopped.** The project documents a persistent session and a shutdown command that drops session state. End the session between unrelated tasks. No telemetry conclusion is inherited from the other Browser Harness CLI. [Source and scope](https://github.com/browser-use/browser-harness-js/blob/main/SKILL.md).
+
+## Browserbase MCP example
+
+**The MCP server documents context persistence as enabled by default.** Check the selected Browserbase context and persistence flag before reusing it. The model provider and hosted context are separate data boundaries. [Source and scope](https://github.com/browserbase/mcp-server-browserbase/blob/main/README.md).
+
+## CUAWright
+
+**CUAWright writes run trajectories and screenshots to disk for inspection.** A new browser process may still leave a prior run’s files behind. Review workspace access and exclude private captures from shared build artifacts. [Source and scope](https://github.com/microsoft/CUAWright/blob/main/README.md).
+
+## ExecuteAutomation Playwright MCP
+
+**In stdio mode the server redirects logs to a file in the user’s home directory.** The documented path is ~/playwright-mcp-server.log. Check its contents and rotation policy before sharing the home directory or a support bundle. The project does not establish that every log contains page data. [Source and scope](https://github.com/executeautomation/mcp-playwright/blob/main/README.md).
+
+## HyperAgent
+
+**Optional visual mode adds screenshots and overlays to agent observations.** The README lists enableVisualMode as false by default and describes remote model options. Verify what is visible to the selected provider before enabling visual input. [Source and scope](https://github.com/hyperbrowserai/HyperAgent/blob/main/README.md).
+
+## Mini-browser
+
+**The screenshot command defaults to shot.png in the working directory. Recordings also produce files.** Use a private working directory and check which files accompany a shared script. The documented capture commands are operator initiated. [Source and scope](https://github.com/runablehq/mini-browser/blob/main/README.md).
+
+## Noi
+
+**Noi documents local retention of history, prompts and settings.** Include the device profile and backups in cleanup. Local history storage alone does not establish what a connected chat service retains. [Source and scope](https://github.com/lencx/Noi/blob/main/README.md).
+
+## Playwright Computer Use
+
+**The demo uploads converted conversation messages to Invariant when its API key is configured.** The example creates a separate tracing client and pushes a trace after the model run. Verify inherited environment settings before testing private pages. This is specific to the demo. [Source and scope](https://github.com/invariantlabs-ai/playwright-computer-use/blob/main/demo.py).
+
+## Pydoll
+
+**HAR recording can preserve requests and response data beyond a browser session.** When recording is enabled, check exported HTTP archives for private URLs and content before attaching them to reports. The library also supports in-memory processing. [Source and scope](https://pydoll.tech/docs/guides/network-recording/).
+
+## ROM
+
+**Repeated evaluations in one native RomRuntime share cookies, storage and global state.** The Node and Python bindings document this behavior within one live runtime. Separate unrelated jobs instead of assuming an evaluation starts a clean session. [Source and scope](https://github.com/Rxflex/rom/blob/main/README.md).
+
+## Vibetest MCP
+
+**The summarizer can send agent tasks and findings to Google Gemini.** The code builds a summary request when reports exist and a Google API key is configured. Testing a local site does not guarantee that the resulting findings stay local. [Source and scope](https://github.com/browser-use/vibetest-use/blob/main/vibetest/agents.py).
+
+## Colly
+
+**Enabling the disk cache can leave copies of GET responses in the configured directory.** The backend serializes eligible responses. A cache age controls reuse, not guaranteed deletion of every old file. Check directory contents before sharing a workspace. [Source and scope](https://github.com/gocolly/colly/blob/master/http_backend.go).
+
+## Firecrawl Simple
+
+**The Redis queue sets a 25-hour removal age for both completed and failed jobs.** The reviewed configuration sets 90,000 seconds. Actual removal depends on the queue and deployment. This is not a verified deadline for purging captured content or backups. [Source and scope](https://github.com/devflowinc/firecrawl-simple/blob/main/apps/api/src/services/queue-service.ts).
+
+## Pipet
+
+**An HTML pipe can pass the entire selected element to a downstream command.** Normal text extraction and piping differ. Attributes and nested markup can include details absent from visible text. Check the receiving process and its logging. [Source and scope](https://github.com/bjesus/pipet/blob/main/README.md).
+
+## RSSHub
+
+**RSSHub defaults to an in-memory cache with separate route and content expiration settings.** The reviewed configuration sets five minutes for routes and one hour for content. Operators can change these settings or use Redis or HTTP caching. Verify the deployed instance. [Source and scope](https://github.com/DIYgod/RSSHub/blob/master/lib/config.ts).
+
+## ScrapeServ
+
+**A successful response can bundle page data, headers and multiple screenshots.** The API documents a multipart response. Check every part before logging or forwarding it. This describes the response format and does not establish server retention. [Source and scope](https://github.com/goodreasonai/ScrapeServ/blob/main/README.md).
+
+## WebMainBench
+
+**The benchmark can save original samples alongside extraction outputs in a results dataset.** The documented dataset_with_results.jsonl file can duplicate the source corpus. Inspect it separately from summary metrics before publishing benchmark results. [Source and scope](https://github.com/opendatalab/WebMainBench/blob/main/README.md).
+
 ## Screening criteria
 
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.

@@ -12,14 +12,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Result | Records |
 | --- | ---: |
-| Open question | 41 |
-| Access or retention | 35 |
-| Data transfer | 32 |
+| Access or retention | 48 |
+| Data transfer | 35 |
 | Reference | 27 |
-| Telemetry or logs | 23 |
+| Telemetry or logs | 25 |
+| Open question | 21 |
+| Scope limitation | 14 |
 | Historical finding | 13 |
 | Component | 13 |
-| Scope limitation | 12 |
 | Source gap | 3 |
 | Sensitive use warning | 1 |
 
@@ -96,8 +96,8 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Access or retention | [Profile cookies, local storage, cache and history persist across restarts.](privacy-advisories.md#cloakbrowser-manager) |
 | [Dolphin Anty](https://dolphin-anty.com/) | Data transfer | [Cloud synchronization stores browser profile data on Dolphin servers.](privacy-advisories.md#dolphin-anty) |
 | [Donut Browser](https://donutbrowser.com/) | Access or retention | [Donut stores profile cookies, logins and history on disk.](privacy-advisories.md#donut-browser) |
-| [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) | Open question | Review account sync, container boundaries and what remains shared on the host device. |
-| [Ghost Browser](https://ghostbrowser.com/) | Open question | Review account sync, container boundaries and what remains shared on the host device. |
+| [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) | Data transfer | [Container names and site assignments can sync to other signed-in devices.](privacy-advisories.md#firefox-multi-account-containers) |
+| [Ghost Browser](https://ghostbrowser.com/) | Scope limitation | [The same permanent Identity can carry its cookies across different Workspaces.](privacy-advisories.md#ghost-browser) |
 | [GoLogin](https://support.gologin.com/en/articles/14404855-profile-synchronization) | Data transfer | [Profile sync can upload cookies, local storage and extensions to GoLogin’s cloud.](privacy-advisories.md#gologin) |
 | [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) | Data transfer | [Profile data and settings can synchronize through encrypted cloud storage.](privacy-advisories.md#incogniton) |
 | [Kameleo](https://developer.kameleo.io/concepts/teamwork/) | Data transfer | [Cloud profiles reside on Kameleo servers. Local workspaces and exported profiles leave separate copies.](privacy-advisories.md#kameleo) |
@@ -115,7 +115,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Browserling](https://www.browserling.com/) | Open question | Separate guest reset from host logs, optional recordings and operator access. |
 | [Hyperbrowser](https://www.hyperbrowser.ai/docs/home) | Access or retention | [Recorded sessions can include DOM changes, interactions or video.](privacy-advisories.md#hyperbrowser) |
 | [n.eko](https://neko.m1k1o.net/) | Access or retention | [Room participants can share control, and deployments can record session activity.](privacy-advisories.md#n-eko) |
-| [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Open question | Separate guest reset from host logs, optional recordings and operator access. |
+| [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Telemetry or logs | [The operator retains site and dashboard logs separately from the disposable browser session.](privacy-advisories.md#networkchuck-cloud-browser) |
 | [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Access or retention | [TestMu AI documents video recording as enabled by default for Selenium tests.](privacy-advisories.md#testmu-ai) |
 
 ## Automation and agents
@@ -125,35 +125,35 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Alibaba Page Agent](https://github.com/alibaba/page-agent) | Data transfer | [The test API processes data via Alibaba Cloud. A configured remote model receives task data.](privacy-advisories.md#alibaba-page-agent) |
 | [Blood Browser](https://bloodbrowser.context.dev/) | Source gap | Project site unavailable during review. Verify worker logs, profile persistence and deletion in the released build. |
 | [Browser Harness](https://github.com/browser-use/browser-harness) | Telemetry or logs | [The Browser Harness CLI documents opt-out anonymous telemetry.](privacy-advisories.md#browser-harness) |
-| [Browser Harness JS](https://github.com/browser-use/browser-harness-js) | Open question | Identify the JS package’s own telemetry and network clients. The separate CLI disclosure is insufficient. |
-| [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
+| [Browser Harness JS](https://github.com/browser-use/browser-harness-js) | Access or retention | [The JavaScript bridge keeps a browser session alive across commands until stopped.](privacy-advisories.md#browser-harness-js) |
+| [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase) | Access or retention | [The MCP server documents context persistence as enabled by default.](privacy-advisories.md#browserbase-mcp-example) |
 | [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) | Scope limitation | [Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies.](privacy-advisories.md#chatgpt-atlas) |
 | [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) | Scope limitation | [Exposed remote debugging can compromise browser cookies. Chrome tightened defaults in version 136.](privacy-advisories.md#chrome-devtools-protocol) |
 | [Comet](https://www.perplexity.ai/comet) | Historical finding | [Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025.](privacy-advisories.md#comet) |
-| [CUAWright](https://github.com/microsoft/CUAWright) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
+| [CUAWright](https://github.com/microsoft/CUAWright) | Access or retention | [CUAWright writes run trajectories and screenshots to disk for inspection.](privacy-advisories.md#cuawright) |
 | [ego(lite)](https://lite.ego.app/) | Access or retention | [Connected agents can use accounts already signed in to ego(lite).](privacy-advisories.md#ego-lite) |
-| [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
-| [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
+| [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright) | Telemetry or logs | [In stdio mode the server redirects logs to a file in the user’s home directory.](privacy-advisories.md#executeautomation-playwright-mcp) |
+| [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | Access or retention | [Optional visual mode adds screenshots and overlays to agent observations.](privacy-advisories.md#hyperagent) |
 | [Lightpanda](https://github.com/lightpanda-io/browser) | Telemetry or logs | [Lightpanda discloses open-source browser usage telemetry and crash reports.](privacy-advisories.md#lightpanda) |
 | [Linked Helper](https://www.linkedhelper.com/) | Access or retention | [Standalone Linked Helper stores collected account data in a local database.](privacy-advisories.md#linked-helper) |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Access or retention | [The default persistent profile can retain signed-in sessions between tasks.](privacy-advisories.md#microsoft-playwright-mcp) |
-| [Mini-browser](https://github.com/runablehq/mini-browser) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
+| [Mini-browser](https://github.com/runablehq/mini-browser) | Access or retention | [The screenshot command defaults to shot.png in the working directory. Recordings also produce files.](privacy-advisories.md#mini-browser) |
 | [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [NanoBrowser](https://github.com/nanobrowser/nanobrowser) | Data transfer | [AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled.](privacy-advisories.md#nanobrowser) |
-| [Noi](https://github.com/lencx/Noi) | Open question | Verify account context boundaries, backend selection and session persistence by release. |
+| [Noi](https://github.com/lencx/Noi) | Access or retention | [Noi documents local retention of history, prompts and settings.](privacy-advisories.md#noi) |
 | [OpenTabs](https://github.com/opentabs-dev/opentabs) | Telemetry or logs | [OpenTabs discloses opt-out anonymous telemetry and a local audit log.](privacy-advisories.md#opentabs) |
 | [Playwright](https://playwright.dev/docs/browsers) | Access or retention | [Saved traces may expose request and response bodies, headers and page state.](privacy-advisories.md#playwright) |
-| [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
+| [Playwright Computer Use](https://github.com/invariantlabs-ai/playwright-computer-use) | Data transfer | [The demo uploads converted conversation messages to Invariant when its API key is configured.](privacy-advisories.md#playwright-computer-use) |
 | [Puppeteer](https://pptr.dev/faq) | Access or retention | [Optional protocol debugging logs can include sensitive browser information.](privacy-advisories.md#puppeteer) |
 | [Puppeteer examples](https://github.com/puppeteer/examples) | Open question | Example code. Check enabled capture and model settings in an actual deployment. |
-| [Pydoll](https://github.com/autoscrape-labs/pydoll) | Open question | Inspect library defaults independently of operator-configured destinations and logs. |
-| [ROM](https://github.com/Rxflex/rom) | Open question | Verify account context boundaries, backend selection and session persistence by release. |
+| [Pydoll](https://github.com/autoscrape-labs/pydoll) | Access or retention | [HAR recording can preserve requests and response data beyond a browser session.](privacy-advisories.md#pydoll) |
+| [ROM](https://github.com/Rxflex/rom) | Scope limitation | [Repeated evaluations in one native RomRuntime share cookies, storage and global state.](privacy-advisories.md#rom) |
 | [Selenium WebDriver](https://www.selenium.dev/documentation/webdriver/) | Telemetry or logs | [Selenium Manager reports usage statistics to Plausible unless opted out.](privacy-advisories.md#selenium-webdriver) |
 | [Selenium Wire](https://github.com/wkeeling/selenium-wire) | Access or retention | [Captured requests and responses are written to the system temporary directory by default.](privacy-advisories.md#selenium-wire) |
 | [SeleniumBase](https://seleniumbase.io/) | Access or retention | [Test failures can save screenshots and logs in the local latest_logs directory.](privacy-advisories.md#seleniumbase) |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | Telemetry or logs | [Skyvern documents usage telemetry with an opt-out for self-hosted instances.](privacy-advisories.md#skyvern) |
 | [Tandem Browser](https://github.com/hydro13/tandem-browser) | Access or retention | [The agent can share the browser’s active tabs, cookies and signed-in sessions.](privacy-advisories.md#tandem-browser) |
-| [Vibetest MCP](https://github.com/browser-use/vibetest-use) | Open question | Check whether screenshots and tool results reach model providers, tracing services or local artifacts. |
+| [Vibetest MCP](https://github.com/browser-use/vibetest-use) | Data transfer | [The summarizer can send agent tasks and findings to Google Gemini.](privacy-advisories.md#vibetest-mcp) |
 | [WebDriver BiDi](https://www.w3.org/TR/webdriver-bidi/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [WebDriver Classic](https://www.w3.org/TR/webdriver2/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 
@@ -164,22 +164,22 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Apify](https://docs.apify.com/) | Access or retention | [Anyone with a resource ID may read data when the corresponding sharing mode is enabled.](privacy-advisories.md#apify) |
 | [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) | Component | Review the installed version, dependency advisories and the application supplying input. |
 | [Cheerio](https://cheerio.js.org/docs/basics/loading/) | Component | Review the installed version, dependency advisories and the application supplying input. |
-| [Colly](https://github.com/gocolly/colly) | Open question | Inspect library defaults independently of operator-configured destinations and logs. |
+| [Colly](https://github.com/gocolly/colly) | Access or retention | [Enabling the disk cache can leave copies of GET responses in the configured directory.](privacy-advisories.md#colly) |
 | [Crawlee](https://crawlee.dev/js/docs/quick-start) | Access or retention | [Local Crawlee runs can persist extracted data in the working directory.](privacy-advisories.md#crawlee) |
 | [Firecrawl](https://github.com/firecrawl/firecrawl) | Data transfer | [Hosted scraping can involve third-party data providers. Check routing and zero retention settings.](privacy-advisories.md#firecrawl) |
-| [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple) | Open question | Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. |
+| [Firecrawl Simple](https://github.com/devflowinc/firecrawl-simple) | Access or retention | [The Redis queue sets a 25-hour removal age for both completed and failed jobs.](privacy-advisories.md#firecrawl-simple) |
 | [lxml](https://lxml.de/parsing.html) | Historical finding | [Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066).](privacy-advisories.md#lxml) |
-| [Pipet](https://github.com/bjesus/pipet) | Open question | Inspect library defaults independently of operator-configured destinations and logs. |
+| [Pipet](https://github.com/bjesus/pipet) | Access or retention | [An HTML pipe can pass the entire selected element to a downstream command.](privacy-advisories.md#pipet) |
 | [Readability](https://github.com/mozilla/readability) | Component | Review the installed version, dependency advisories and the application supplying input. |
 | [Requests](https://requests.readthedocs.io/en/latest/) | Historical finding | [Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081).](privacy-advisories.md#requests) |
-| [RSSHub](https://github.com/DIYgod/RSSHub) | Open question | Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. |
+| [RSSHub](https://github.com/DIYgod/RSSHub) | Access or retention | [RSSHub defaults to an in-memory cache with separate route and content expiration settings.](privacy-advisories.md#rsshub) |
 | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Telemetry or logs | [The Python project discloses usage telemetry with an opt-out.](privacy-advisories.md#scrapegraphai) |
-| [ScrapeServ](https://github.com/goodreasonai/ScrapeServ) | Open question | Review deployment-specific caches, generated screenshots, exposed endpoints and log retention. |
+| [ScrapeServ](https://github.com/goodreasonai/ScrapeServ) | Access or retention | [A successful response can bundle page data, headers and multiple screenshots.](privacy-advisories.md#scrapeserv) |
 | [Scrapy](https://docs.scrapy.org/en/latest/topics/dynamic-content.html) | Historical finding | [Scrapy before 2.11.2 could expose local file data through unsafe redirect handling.](privacy-advisories.md#scrapy) |
 | [SearchApi](https://www.searchapi.io/docs/google) | Telemetry or logs | [SearchApi logs full IP addresses for account access checks.](privacy-advisories.md#searchapi) |
 | [Thunderbit](https://thunderbit.com/blog/scraping-content-from-other-websites) | Data transfer | [Thunderbit says extraction sends target page HTML to Google Gemini for processing.](privacy-advisories.md#thunderbit) |
 | [Trafilatura](https://github.com/adbar/trafilatura) | Component | Review the installed version, dependency advisories and the application supplying input. |
-| [WebMainBench](https://github.com/opendatalab/WebMainBench) | Open question | Review saved test artifacts and report uploads by runner. |
+| [WebMainBench](https://github.com/opendatalab/WebMainBench) | Access or retention | [The benchmark can save original samples alongside extraction outputs in a results dataset.](privacy-advisories.md#webmainbench) |
 | [Xberg](https://github.com/xberg-io/xberg) | Component | Review the installed version, dependency advisories and the application supplying input. |
 | [Zapier](https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide) | Access or retention | [Zap history retains automation run data. The retention period depends on plan and settings.](privacy-advisories.md#zapier) |
 

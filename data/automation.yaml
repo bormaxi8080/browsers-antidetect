@@ -78,11 +78,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B083"]
   details:
     summary: "Python client for controlling Chromium-based browsers through the DevTools protocol."
+    advisoryType: Access or retention
+    advisory: "HAR recording can preserve requests and response data beyond a browser session."
+    sources: ["https://pydoll.tech/docs/guides/network-recording/"]
 
 - id: selenium-wire
   name: "Selenium Wire"
@@ -253,11 +256,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B048"]
   details:
     summary: "Framework for model-guided browser tasks."
+    advisoryType: Access or retention
+    advisory: "Optional visual mode adds screenshots and overlays to agent observations."
+    sources: ["https://github.com/hyperbrowserai/HyperAgent/blob/main/README.md"]
 
 - id: skyvern
   name: Skyvern
@@ -301,11 +307,14 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B080"]
   details:
     summary: "Visual interaction project for testing model-driven browser tasks."
+    advisoryType: Data transfer
+    advisory: "The demo uploads converted conversation messages to Invariant when its API key is configured."
+    sources: ["https://github.com/invariantlabs-ai/playwright-computer-use/blob/main/demo.py"]
 
 - id: cuawright
   name: CUAWright
@@ -315,12 +324,15 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B105"]
   aliases: ["Webwright"]
   details:
     summary: "Computer-use research project from Microsoft, previously called Webwright."
+    advisoryType: Access or retention
+    advisory: "CUAWright writes run trajectories and screenshots to disk for inspection."
+    sources: ["https://github.com/microsoft/CUAWright/blob/main/README.md"]
 
 - id: microsoft-playwright-mcp
   name: "Microsoft Playwright MCP"
@@ -347,11 +359,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B063"]
   details:
     summary: "Independent MCP server that connects hosts to Playwright."
+    advisoryType: Telemetry or logs
+    advisory: "In stdio mode the server redirects logs to a file in the user’s home directory."
+    sources: ["https://github.com/executeautomation/mcp-playwright/blob/main/README.md"]
 
 - id: browserbase-mcp-example
   name: "Browserbase MCP example"
@@ -361,11 +376,14 @@
   engine: null
   license: Apache-2.0
   status: archived
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B064"]
   details:
     summary: "Archived Browserbase server example for understanding earlier MCP integrations."
+    advisoryType: Access or retention
+    advisory: "The MCP server documents context persistence as enabled by default."
+    sources: ["https://github.com/browserbase/mcp-server-browserbase/blob/main/README.md"]
 
 - id: vibetest-mcp
   name: "Vibetest MCP"
@@ -375,11 +393,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P031"]
   details:
     summary: "Exploratory testing project for turning interface observations into reviewable reports."
+    advisoryType: Data transfer
+    advisory: "The summarizer can send agent tasks and findings to Google Gemini."
+    sources: ["https://github.com/browser-use/vibetest-use/blob/main/vibetest/agents.py"]
 
 - id: blood-browser
   name: "Blood Browser"
@@ -425,11 +446,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/engines-and-products.md
   inventory: ["B086"]
   details:
     summary: "Browser-like runtime for evaluating task-specific rendering requirements."
+    advisoryType: Scope limitation
+    advisory: "Repeated evaluations in one native RomRuntime share cookies, storage and global state."
+    sources: ["https://github.com/Rxflex/rom/blob/main/README.md"]
 
 - id: puppeteer-examples
   name: "Puppeteer examples"
@@ -474,14 +498,16 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-16"
+  reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: []
   details:
     summary: "JavaScript and TypeScript bridge to Chrome for LLM agents. The authors describe it as self-healing and recommend Browser Use for new projects."
     publisher: "Browser Use"
     model: "Open source"
-    sources: ["https://github.com/browser-use/browser-use"]
+    advisoryType: Access or retention
+    advisory: "The JavaScript bridge keeps a browser session alive across commands until stopped."
+    sources: ["https://github.com/browser-use/browser-use", "https://github.com/browser-use/browser-harness-js/blob/main/SKILL.md"]
 
 - id: mini-browser
   name: "Mini-browser"
@@ -491,11 +517,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: ["B061"]
   details:
     summary: "Command-line browser interface for agent-oriented tasks."
+    advisoryType: Access or retention
+    advisory: "The screenshot command defaults to shot.png in the working directory. Recordings also produce files."
+    sources: ["https://github.com/runablehq/mini-browser/blob/main/README.md"]
 
 - id: noi
   name: "Noi"
@@ -505,11 +534,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: ["B068"]
   details:
     summary: "AI workspace with an upstream project and a separately tracked fork."
+    advisoryType: Access or retention
+    advisory: "Noi documents local retention of history, prompts and settings."
+    sources: ["https://github.com/lencx/Noi/blob/main/README.md"]
 
 - id: tandem-browser
   name: "Tandem Browser"

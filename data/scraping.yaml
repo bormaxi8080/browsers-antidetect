@@ -23,11 +23,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P017"]
   details:
     summary: "Command-line transformations for small HTML and JSON documents."
+    advisoryType: Access or retention
+    advisory: "An HTML pipe can pass the entire selected element to a downstream command."
+    sources: ["https://github.com/bjesus/pipet/blob/main/README.md"]
 
 - id: scrapy
   name: Scrapy
@@ -54,11 +57,14 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P006"]
   details:
     summary: "Go framework for visiting linked pages and extracting records."
+    advisoryType: Access or retention
+    advisory: "Enabling the disk cache can leave copies of GET responses in the configured directory."
+    sources: ["https://github.com/gocolly/colly/blob/master/http_backend.go"]
 
 - id: crawlee
   name: Crawlee
@@ -102,11 +108,14 @@
   engine: null
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P019"]
   details:
     summary: "Feed generator for turning published material into subscribable updates."
+    advisoryType: Access or retention
+    advisory: "RSSHub defaults to an in-memory cache with separate route and content expiration settings."
+    sources: ["https://github.com/DIYgod/RSSHub/blob/master/lib/config.ts"]
 
 - id: readability
   name: Readability
@@ -176,11 +185,14 @@
   engine: null
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P005"]
   details:
     summary: "A separate implementation for lightweight web content conversion."
+    advisoryType: Access or retention
+    advisory: "The Redis queue sets a 25-hour removal age for both completed and failed jobs."
+    sources: ["https://github.com/devflowinc/firecrawl-simple/blob/main/apps/api/src/services/queue-service.ts"]
 
 - id: scrapegraphai
   name: ScrapeGraphAI
@@ -207,11 +219,14 @@
   engine: null
   license: MIT
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P022"]
   details:
     summary: "Self-hosted screenshot service for capturing visible page content."
+    advisoryType: Access or retention
+    advisory: "A successful response can bundle page data, headers and multiple screenshots."
+    sources: ["https://github.com/goodreasonai/ScrapeServ/blob/main/README.md"]
 
 - id: webmainbench
   name: WebMainBench
@@ -221,11 +236,14 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/extraction/content.md
   inventory: []
   details:
     summary: "Benchmark for evaluating main-content extraction across web pages."
+    advisoryType: Access or retention
+    advisory: "The benchmark can save original samples alongside extraction outputs in a results dataset."
+    sources: ["https://github.com/opendatalab/WebMainBench/blob/main/README.md"]
 
 - id: beautiful-soup
   name: "Beautiful Soup"

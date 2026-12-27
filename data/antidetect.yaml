@@ -255,11 +255,14 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/directory.md
   inventory: []
   details:
     summary: "View different application roles side by side during authorized QA work."
+    advisoryType: Scope limitation
+    advisory: "The same permanent Identity can carry its cookies across different Workspaces."
+    sources: ["https://support.ghostbrowser.com/article/320-identities"]
 
 - id: firefox-multi-account-containers
   name: "Firefox Multi-Account Containers"
@@ -269,8 +272,11 @@
   engine: null
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/directory.md
   inventory: []
   details:
     summary: "Mozilla extension for isolating site state across color-coded Firefox tabs."
+    advisoryType: Data transfer
+    advisory: "Container names and site assignments can sync to other signed-in devices."
+    sources: ["https://support.mozilla.org/en-US/kb/containers"]
