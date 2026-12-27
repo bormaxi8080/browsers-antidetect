@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Review 44 topic icons and use local product or site artwork for Linked Helper and eight release references. See the [artwork review](web/ASSETS.md#december-2026-icon-review).
+
 - Add [Blood Browser](docs/browsers/engines-and-products.md) to Automation & AI with links to its website, repository and compatibility notes. Use the official site icon in the catalog and comparison table.
 
 ## [1.8.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.2) · 2026-12-21

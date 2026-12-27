@@ -36,3 +36,26 @@ For discontinued products, keep the original name and artwork. Arc and Bromite u
 ## Blood Browser
 
 The [official website](https://bloodbrowser.context.dev/) uses the [Context.dev app icon](https://github.com/context-dot-dev/blood-browser/blob/122090ecb96fc79dd2f4f1afed855645023bce49/apps/web/public/brand/context-dev-app-icon.svg) as its [favicon](https://github.com/context-dot-dev/blood-browser/blob/122090ecb96fc79dd2f4f1afed855645023bce49/apps/web/app/layout.tsx). The local SVG is unchanged and identifies this entry. Context.dev owns the artwork and [excludes its brand assets from the MIT license](https://github.com/context-dot-dev/blood-browser/blob/122090ecb96fc79dd2f4f1afed855645023bce49/THIRD-PARTY.md).
+
+## December 2026 icon review
+
+On 27 December we reviewed the 44 entries with topic symbols in [the previous report](https://github.com/bormaxi8080/browsers-antidetect/blob/90316fe8be42b18b7a9adcd43ed6e3c5b0cf7c0b/reports/icon-coverage.md). Nine entries now use unchanged local artwork. The [registry](../data/icons.yaml) gives the exact sources and hashes. The marks identify products and sites. Their owners retain their rights. The [project license](../RIGHTS.md) grants no rights to reuse these marks.
+
+| Entry | Evidence and scope |
+| --- | --- |
+| Linked Helper | [Linked Helper](https://www.linkedhelper.com/) uses this compact SVG in its own header. A white backing preserves contrast. No general redistribution license was identified. |
+| Chromium Dash | Google's [application manifest](https://chromiumdash.appspot.com/static/manifest.json) supplies the 192 px Chromium icon. |
+| Firefox Release Calendar | [What Train Is It Now](https://whattrainisitnow.com/calendar/) publishes its own train icon. |
+| Firefox release archive | [Mozilla's release archive](https://www.firefox.com/en-US/releases/) declares the Firefox product icon. |
+| Chrome VersionHistory API | The [API reference](https://developer.chrome.com/docs/web-platform/versionhistory/reference) uses the Chrome for Developers favicon. |
+| Chrome for Testing data files | The [project repository](https://github.com/GoogleChromeLabs/chrome-for-testing) displays the Test badge. Reuse the catalog's static PNG for that product. |
+| Chrome Releases | The [release blog](https://chromereleases.googleblog.com/) uses a 16 px Chrome favicon. Use the existing higher-resolution Google Chrome mark. |
+| Microsoft Edge and Safari release notes | Use each browser's existing mark to identify the product covered by the publisher's release notes. |
+
+The [remaining 35 entries](../reports/icon-coverage.md#records-using-symbols) retain topic artwork for the following reasons.
+
+- **Automation (13).** Browser Harness, Browser Harness JS, HyperAgent, mini-browser and ROM provide banners, demos or diagrams. The Browserbase example, Playwright MCP, Playwright Computer Use and Puppeteer examples should not inherit a dependency or hosting logo. Selenium Wire and vibetest-mcp need a verified standalone mark. WebDriver Classic and BiDi are standards.
+- **Extraction (5).** Beautiful Soup's homepage has a book illustration. Firecrawl Simple contains an upstream Firecrawl image. ScrapeServ has a poster. No distinct project mark was verified for Readability or WebMainBench.
+- **Extension directory (1).** The OSINT collection links to multiple extensions. No single extension represents it.
+- **Research references (8).** Blink, Gecko, JavaScriptCore, JA3 and MDN Browser Compatibility Data should stay distinct from their host sites. Browser Versions and Public API Lists lack confirmed independent artwork. OpenWPM.svg is a diagram.
+- **Publications (8).** Keep study and standards symbols. A publisher or conference mark would identify a different entity.

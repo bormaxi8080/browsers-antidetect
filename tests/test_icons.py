@@ -52,7 +52,14 @@ class IconTests(unittest.TestCase):
 
     def test_reference_topics_are_stable_across_builds(self):
         icons_by_id = {row["id"]: row["icon"] for row in self.rows}
-        self.assertEqual(icons_by_id["firefox-release-calendar"], {"symbol": "calendar"})
+        for key in ("linked-helper", "chromium-dash", "firefox-release-calendar",
+                    "chrome-for-testing-data", "chrome-releases", "chrome-versionhistory-api",
+                    "firefox-release-archive", "microsoft-edge-stable-channel-notes", "safari-release-notes"):
+            with self.subTest(key=key):
+                self.assertIn("src", icons_by_id[key])
+                self.assertTrue(self.registry["logos"][key]["note"])
+        self.assertNotEqual(icons_by_id["firefox-release-calendar"]["src"],
+                            icons_by_id["firefox-release-archive"]["src"])
         self.assertEqual(icons_by_id["webdriver-bidi"], {"symbol": "arrow-left-right"})
         self.assertTrue(all("src" not in r["icon"] for r in self.rows if r["group"] == "publications"))
         self.assertNotEqual(icons_by_id["arc"]["src"], icons_by_id["dia"]["src"])

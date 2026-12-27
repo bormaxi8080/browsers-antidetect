@@ -13,7 +13,6 @@ topics:
   browser-harness-js: chess-knight
   browserbase-mcp-example: archive
   hyperagent: bot
-  linked-helper: network
   microsoft-playwright-mcp: plug
   mini-browser: panel-top
   playwright-computer-use: mouse-pointer-click
@@ -31,20 +30,12 @@ topics:
   awesome-browser-extensions-for-osint: puzzle
   blink: layers
   browser-versions: history
-  chrome-for-testing-data: flask-conical
-  chrome-releases: newspaper
-  chrome-versionhistory-api: braces
-  chromium-dash: chart-column
-  firefox-release-archive: archive
-  firefox-release-calendar: calendar
   gecko: layers
   ja3: fingerprint
   javascriptcore: code-xml
   mdn-browser-compatibility-data: table-properties
-  microsoft-edge-stable-channel-notes: file-text
   openwpm: microscope
   public-api-lists: list
-  safari-release-notes: file-text
   assessing-web-fingerprinting-risk-www-2024: graduation-cap
   beyond-the-crawl-www-2025: book-open
   fp-scanner-usenix-security-2018: file-search
@@ -954,3 +945,67 @@ logos:
     reviewed: "2026-12-16"
     sha256: 3f5ca30ce20b4f26c728cec7656f0163e060248bdf3ff6756ba6452d5e1c575d
     usage: identification
+  linked-helper:
+    format: svg
+    source: "https://www.linkedhelper.com/logo-sm.svg"
+    reviewed: "2026-12-27"
+    sha256: 80f6f218c9ebf18c6cfcbb790644ed72bbefe2ec2154c153fbe93fcc2edb6492
+    usage: identification
+    plate: light
+    note: "Linked Helper compact header logo. Use a light backing for the dark blue strokes."
+  chrome-for-testing-data:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/chrome-test/chrome-test_128x128.png"
+    reviewed: "2026-12-27"
+    sha256: 0ce23691343fd49cdf1a75ecdac0a15fc7504f737c224416d4c2930919aa6f5d
+    usage: identification
+    note: "Chrome for Testing project mark for its data files. The project publishes the same Test badge in the repository README."
+  chrome-releases:
+    format: png
+    source: "https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0"
+    reviewed: "2026-12-27"
+    sha256: 9eaac4e67bbf412b348b6ee88c2fa8b5438a50e90492aedd927ce11f1b48075f
+    usage: identification
+    note: "Chrome product mark for the official release blog, matching its small Chrome favicon."
+  chrome-versionhistory-api:
+    format: png
+    source: "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/chrome/images/favicon.png"
+    reviewed: "2026-12-27"
+    sha256: c6e9fee6fd1bc692a208ebc30f93eb9aa5fc2e91133e7d15ebfad9cc27400a24
+    usage: identification
+    note: "Chrome for Developers favicon on the VersionHistory API reference, shared across Chrome developer documentation."
+  chromium-dash:
+    format: png
+    source: "https://www.gstatic.com/images/branding/product/2x/chrome_chromium_96dp.png"
+    reviewed: "2026-12-27"
+    sha256: 282620113b515e9c8dba55fee985b05eb5ff4369a81016732194e43207b440f3
+    usage: identification
+    note: "Chromium Dash application icon from its web app manifest."
+  firefox-release-archive:
+    format: png
+    source: "https://www.firefox.com/media/img/favicons/firefox/browser/favicon-196x196.59e3822720be.png"
+    reviewed: "2026-12-27"
+    sha256: 1d58e7af9c848ae3ae30c795a16732d6ebc72d216a8e63078cf4efde4beb3805
+    usage: identification
+    note: "Firefox browser icon declared by the official release archive."
+  firefox-release-calendar:
+    format: png
+    source: "https://whattrainisitnow.com/assets/img/site_icon.png"
+    reviewed: "2026-12-27"
+    sha256: afeb1c64c51df622befc3a3c1a2fc4a71d1ccc05c33e5fa0b7a0b6eca111aae4
+    usage: identification
+    note: "What Train Is It Now site icon for the Firefox Release Calendar."
+  microsoft-edge-stable-channel-notes:
+    format: png
+    source: "https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7"
+    reviewed: "2026-12-27"
+    sha256: c1297d9d3b478a1f1a4015146a2d25a3ff260379963ca833cd4415f08471257b
+    usage: identification
+    note: "Microsoft Edge product mark for the stable channel notes."
+  safari-release-notes:
+    format: png
+    source: "https://www.npmjs.com/package/@browser-logos/safari/v/2.1.0"
+    reviewed: "2026-12-27"
+    sha256: 789814c1e170886665f8c712a23ceb581fd57035e429b9eef02c28ab100f7325
+    usage: identification
+    note: "Safari product mark for the Safari release notes."
