@@ -95,6 +95,7 @@ def publish_directory(out, data):
     page("categories/", "Categories", INTRO,
          link('../compare/', 'Comparisons →') +
          '<div class="entries">' + "".join(cards) + '</div>')
+    publish_toolkit(page, data)
     tree.write(out / "sitemap.xml", encoding="utf-8", xml_declaration=True)
 
 
@@ -179,3 +180,28 @@ COMPARISONS = {
         "Compare the default settings in clean profiles. Record blocked requests and any broken page features before changing individual controls.",
         ["brave", "librewolf"]),
 }
+
+TOOLKIT = {
+    "Browser selection": ("mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "the-hound", "yandex-browser"),
+    "Environment and reading": ("tsurugi-linux", "truth-hounds-guide", "hackers-arise-osint"),
+    "Search services": ("brave-search", "mojeek", "marginalia", "startpage", "google-search", "bing", "yandex-search"),
+    "Extensions": ("tampermonkey", "dnslytics", "noscript", "chameleon", "localcdn", "clearurls"),
+    "Preservation": ("hunchly", "archivebox", "perma-cc"),
+}
+
+
+def publish_toolkit(page, data):
+    rows = {r["id"]: r for r in data[ROWS]}
+    title = "OSINT Research Toolkit"
+    slug = "osint-research-toolkit/"
+    page("collections/", "Collections", "Explore catalog resources by research task.", link(slug, title))
+    body = link("../../guide/research/osint-browsers/", "Read the browser selection guide")
+    for heading, ids in TOOLKIT.items():
+        body += f"<h2>{esc(heading)}</h2><ul>"
+        for key in ids:
+            row = rows[key]
+            ref = link("../../resources/" + key + "/", row["name"])
+            body += f'<li>{ref} — {esc(row["details"]["summary"])}</li>'
+        body += "</ul>"
+    page("collections/" + slug, title,
+         "Compare research environments, search providers and capture tools. Inclusion does not imply endorsement.", body)

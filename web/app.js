@@ -160,6 +160,8 @@ function detail(r) {
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
     <p>${h(d.summary)}</p>
+    ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
+      ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
     <div class="links">${ext(r.website, "Primary source")}${r.github ? ext(r.github,"GitHub") : ""}
     ${d.releases ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
     <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
@@ -176,7 +178,8 @@ function detail(r) {
 function library() {
   const hits = sectionsFor(sections, params.q)
   const page = pageOf(hits)
-  return `<h2>${hits.length} ${params.q ? "matching sections" : "articles"}</h2>
+  return `<p><a href="collections/osint-research-toolkit/">OSINT Research Toolkit</a></p>
+    <h2>${hits.length} ${params.q ? "matching sections" : "articles"}</h2>
     ${slice(hits,page).map(s => {
       const pos = Math.max(0, s.text.toLowerCase().indexOf(params.q?.trim().split(/\s+/)[0]?.toLowerCase()) - 40)
       return `<a class="item" href="${h(s.href)}"><small>${h(s.page)}</small><h3>${h(s.title)} ${icon("arrow-up-right")}</h3>

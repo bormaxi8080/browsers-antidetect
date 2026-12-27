@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Publish the [OSINT Research Toolkit](https://browsers.osintech.dev/collections/osint-research-toolkit/) with 25 profiles and links from the library.
+
 - Add 17 resources and 14 sourced icons with a [browser selection guide](docs/research/osint-browsers.md) and [search index comparison](docs/research/search-engines-and-indexes.md).
 
 - Review 44 topic icons and use local product or site artwork for Linked Helper and eight release references. See the [artwork review](web/ASSETS.md#december-2026-icon-review).

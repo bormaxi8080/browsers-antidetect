@@ -33,6 +33,8 @@ A field guide to browser fingerprinting, antidetect claims, automation and relia
 
 ## More field guides
 
+[OSINT Research Toolkit](https://browsers.osintech.dev/collections/osint-research-toolkit/) groups browser, search and preservation resources by task.
+
 | Area | Chapters |
 | --- | --- |
 | **Browser ecosystems** | [Browser family tree](docs/browsers/family-tree.md) · [Browser engine matrix](docs/browsers/engine-matrix.md) · [Embedded browsers](docs/browsers/embedded.md) · [Mobile browsers](docs/browsers/mobile.md) |

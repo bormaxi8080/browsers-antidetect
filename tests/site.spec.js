@@ -329,3 +329,16 @@ test("project links stay clear of the floating guide controls", async ({page}) =
     }))).toBe(true)
   }
 })
+
+test("toolkit groups 25 unique local profiles and links the guide", async ({page}) => {
+  await page.goto("./#library")
+  await page.getByRole("link", {name: "OSINT Research Toolkit"}).click()
+  const links = await page.locator('li a[href*="/resources/"]').evaluateAll(nodes => nodes.map(n => n.href))
+  expect(new Set(links).size).toEqual(25)
+  for (const url of links) {
+    expect(new URL(url).origin).toEqual(new URL(page.url()).origin)
+    expect((await page.request.get(url)).status()).toBe(200)
+  }
+  await page.getByRole("link", {name: "Read the browser selection guide"}).click()
+  await expect(page.locator("h1").first()).toContainText("Choosing a browser for OSINT")
+})
