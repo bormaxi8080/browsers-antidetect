@@ -1,0 +1,64 @@
+{
+  "reviewed": "2026-12-27",
+  "browser": "Firefox 162.0.2",
+  "version": "5.5.1",
+  "scope": "Manual checkbox readings and blocked CONNECT attempts to publisher hosts. Time from driver launch.",
+  "profiles": {
+    "enable": [
+      {
+        "session": "install",
+        "statistics_checked": true,
+        "connect": [
+          {
+            "seconds": 4.57,
+            "host": "www.tampermonkey.net"
+          },
+          {
+            "seconds": 21.1,
+            "host": "a.tampermonkey.net"
+          },
+          {
+            "seconds": 63.65,
+            "host": "blacklist.tampermonkey.net"
+          }
+        ],
+        "elapsed_seconds": 69.86
+      },
+      {
+        "session": "restart",
+        "statistics_checked": true,
+        "connect": [
+          {
+            "seconds": 2.38,
+            "host": "a.tampermonkey.net"
+          }
+        ],
+        "elapsed_seconds": 55.54
+      }
+    ],
+    "decline": [
+      {
+        "session": "install",
+        "statistics_checked": false,
+        "connect": [
+          {
+            "seconds": 3.73,
+            "host": "www.tampermonkey.net"
+          }
+        ],
+        "elapsed_seconds": 58.01
+      },
+      {
+        "session": "restart",
+        "statistics_checked": false,
+        "connect": [
+          {
+            "seconds": 62.54,
+            "host": "blacklist.tampermonkey.net"
+          }
+        ],
+        "elapsed_seconds": 111.75
+      }
+    ]
+  }
+}

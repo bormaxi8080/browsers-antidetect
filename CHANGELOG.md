@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Record Firefox consent and restart tests for Tampermonkey 5.5.1 and distinguish blocked analytics connections from blocklist checks.
+
 - Trace Tampermonkey 5.5.1 Matomo consent, scheduled events and build-specific sampling. Separate the sampling cache from visitor retention.
 
 - Compare Tampermonkey 5.5.1 consent in store Chrome and signed Firefox, then document paired Chrome statistics tests.

@@ -66,7 +66,7 @@ Hunchly remains outside the runtime sample. Browser automation, restored tabs, d
 | --- | --- | --- |
 | Google Chrome 159.0.8154.113, Web Store | Anonymous statistics checked in Settings | Clearing it persisted across a settings page reload. This was a UI check with normal connectivity. |
 | Chrome for Testing 160.0.8195.19, unpacked verified CRX | Checked in both fresh profiles | One profile kept it on. We switched it off in the other. Both retained their choices after a browser restart. |
-| Firefox 162.0.2, signed XPI | First popup offered to enable anonymous statistics | Selecting No dismissed the prompt. Reopening the popup did not repeat it. We did not test the affirmative choice or a restart in this profile. |
+| Firefox 162.0.2, signed XPI | First popup offered to enable anonymous statistics | Selecting No dismissed the prompt. Reopening the popup did not repeat it. See [the follow-up](#firefox-consent-and-restart) for both choices in fresh profiles. |
 
 ### Network comparison
 
@@ -95,3 +95,16 @@ The [package record](tampermonkey-sampling.json) identifies the files inspected 
 4. The sampler can store a decision per site ID and threshold for 100 days when storage is available. This duration comes from comparing milliseconds against 8,640,000,000. It does not establish the lifetime of the separate mtm_visitor record. The request builder includes a visitor value, visit counters and event-specific fields. We did not collect their values.
 
 The default branch covers events without their own entry, including pageview and error categories. The code also excludes some error messages. A missing connection in a short run cannot establish an opt-out or disprove a configured telemetry path.
+
+## Firefox consent and restart
+
+On macOS arm64 we installed the signed Tampermonkey 5.5.1 XPI with WebDriver in two clean Firefox 162.0.2 profiles without userscripts. We chose Enable or No in the first popup, checked Anonymous statistics in preferences and restarted Firefox with the same profile for each choice. The extension remained active in all four sessions. Automatic extension updates were off.
+
+| Choice | Checkbox initially after choice / after restart | Install session | Restart session |
+| --- | --- | --- | --- |
+| Enable | Checked / checked | Analytics host at 21.10 s | Analytics host at 2.38 s |
+| No | Unchecked / unchecked | No analytics host in 58.01 s | No analytics host in 111.75 s |
+
+The [session log](tampermonkey-consent.json) measures elapsed time from driver launch through shutdown, including setup. Times are relative to launch, not the click. Both installs tried www.tampermonkey.net. The proxy also saw blacklist.tampermonkey.net during the Enable install and the No restart. Session lengths differed. A blocklist connection alone says nothing about analytics consent.
+
+The loopback proxy rejected CONNECT with HTTP 403 before TLS. We recorded publisher hosts only. WebDriver BiDi supplied no matching request path for a.tampermonkey.net. The host matches the packaged Matomo destination, but the test cannot identify the event or payload. No analytics request reached that server through the proxy. With one profile per choice, [sampling](#how-tampermonkey-selects-matomo-events) could differ between profiles. These observations cannot establish universal behavior or explain the earlier Chrome attempt.

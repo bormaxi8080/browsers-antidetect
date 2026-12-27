@@ -176,12 +176,34 @@ class AdvisoryTests(unittest.TestCase):
     def test_tampermonkey_consent_scope(self):
         from pathlib import Path
         details = load_catalog()[1]["tampermonkey"]["details"]
-        self.assertIn("Anonymous statistics on in Chrome", details["advisory"])
-        self.assertIn("Firefox asked for consent", details["advisory"])
+        self.assertIn("Only the Firefox profile with consent", details["advisory"])
+        guide = Path("docs/research/privacy-advisories.md").read_text().split("## Tampermonkey\n")[1].split("\n## ")[0]
+        self.assertIn("checked on first inspection", guide)
+        self.assertIn("popup offered a choice", guide)
+        for anchor in ("firefox-consent-and-restart", "how-tampermonkey-selects-matomo-events"):
+            self.assertTrue(any(s.endswith("#" + anchor) for s in details["sources"]))
+            self.assertIn("#" + anchor, guide)
         self.assertTrue(any(s.endswith("#tampermonkey-statistics") for s in details["sources"]))
         report = Path("reports/extension-network.md").read_text().split("## Tampermonkey statistics")[1]
         for choice in ("On", "Off"):
             self.assertIn(f"| {choice} | www.tampermonkey.net, blacklist.tampermonkey.net", report)
+
+    def test_firefox_statistics_restart_evidence(self):
+        import json
+        from pathlib import Path
+        reports = Path("reports")
+        audit = json.loads((reports / "tampermonkey-consent.json").read_text())
+        sampling = json.loads((reports / "tampermonkey-sampling.json").read_text())
+        self.assertEqual(audit["version"], sampling["version"])
+        for choice in ("enable", "decline"):
+            runs = audit["profiles"][choice]
+            self.assertEqual([run["session"] for run in runs], ["install", "restart"])
+            for run in runs:
+                self.assertIs(run["statistics_checked"], choice == "enable")
+                hosts = [entry["host"] for entry in run["connect"]]
+                self.assertEqual(hosts.count("a.tampermonkey.net"), int(choice == "enable"))
+                for entry in run["connect"]:
+                    self.assertLess(entry["seconds"], run["elapsed_seconds"])
 
     def test_safety_check_records_original_ids(self):
         import json
