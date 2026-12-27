@@ -74,3 +74,5 @@ A green check confirms the job completed. Open the reports to see findings. Pres
 To reproduce an observation, compare the download SHA-256 first. Read the indicated file from the archive without installing or executing the package. A different digest requires a new review.
 
 For Fedora IceCat, open the RPM and then the **browser** omni.ja archive with a Mozilla-compatible ZIP reader. The exclamation mark separates the two paths. Compare the file hash before reading defaults. Record the last literal assignment per selected preference in defaults/preferences/icecat.js. This matters because the file sets extensions.update.enabled twice. These values do not include preferences from other layers or the user profile.
+
+For Iron, check the version and architecture in the Debian control archive. Read the JSON template in the data archive and compare the selected fields. The vendor URL can serve a different build later. A homepage field alone does not establish an automatic request.

@@ -39,7 +39,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
 
-- [ ] The [vendor overview](https://www.srware.net/iron/index.php) does not establish Linux update or telemetry behavior. Verify the exact package and a platform-specific policy. — [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816).
+All previously pending resources now have scoped notices. The follow-up sections below track remaining uncertainties.
+
 
 ## Runtime observations to verify separately
 
@@ -65,6 +66,11 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 
 - [ ] Confirm effective settings with a clean Fedora 44 profile and compare distribution overrides. Check loaded add-on versions against bundled files. Verify update behavior and outbound requests separately.
 - [ ] Match the pinned f44 packaging revision to the Koji build task and check package signatures against the distribution key before making an independent provenance claim.
+
+## SRWare Iron Linux follow-up
+
+- [ ] Check whether a new isolated profile imports the homepage template. Distinguish first run, later startup and pressing Home. Verify any HTTPS upgrade before reporting plaintext traffic.
+- [ ] Verify signed release provenance, Linux update delivery and diagnostic destinations separately. Compare the package digest on each review because the vendor reuses the download URL.
 
 ## Browser Intelligence Database development plan
 

@@ -20,5 +20,27 @@
       "geo.enabled": false,
       "privacy.resistFingerprinting": true
     }
+  },
+  "srware-iron": {
+    "reviewed": "2026-12-27",
+    "build": "159.0.8350-0",
+    "architecture": "amd64",
+    "url": "https://www.srware.net/downloads/iron64.deb",
+    "sha256": "85309b573a458cddb9741263441367b08d8264d88e2b4a329bc27d10849f8eaf",
+    "path": "data.tar.xz!/usr/share/iron/master_preferences",
+    "file_sha256": "85e334e99bcb01ad04a8a752ef335371d3c3d526b3ad4f68fd3badb18836fed1",
+    "settings": {
+      "homepage": "http://iron-start.com",
+      "homepage_is_newtabpage": false,
+      "browser": {
+        "show_home_button": true,
+        "check_default_browser": false
+      },
+      "session": {
+        "restore_on_startup": 4,
+        "startup_urls": []
+      },
+      "first_run_tabs": []
+    }
   }
 }

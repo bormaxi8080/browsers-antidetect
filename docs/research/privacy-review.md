@@ -12,7 +12,7 @@ Snapshot of 200 records on 27 December 2026. Each row describes a catalog entry.
 
 ## Evidence standard
 
-We screened catalog descriptions and reviewed public documentation, privacy notices, maintainer advisories and independent reports where available. In the second pass we revisited 69 pending resources. That pass added 66 notices. A third pass covered [PeekVoya’s lookup policy](privacy-advisories.md#peekvoya) and the [Fedora 44 IceCat package](privacy-advisories.md#gnu-icecat). SRWare Iron for Linux remains under review. These notices cover documented behavior, including optional features. We found no basis in this pass to classify a new product as spyware. We did not run product binaries, inspect private user data or measure network traffic. Some product pages were unavailable. A primary link identifies the resource and does not certify its availability.
+We screened catalog descriptions and reviewed public documentation, privacy notices, maintainer advisories and independent reports where available. In the second pass we revisited 69 pending resources. That pass added 66 notices. A third pass covered [PeekVoya’s lookup policy](privacy-advisories.md#peekvoya), the [Fedora 44 IceCat package](privacy-advisories.md#gnu-icecat) and [SRWare Iron for Linux](privacy-advisories.md#srware-iron). These notices cover documented behavior, including optional features. We found no basis in this pass to classify a new product as spyware. We did not run product binaries, inspect private user data or measure network traffic. Some product pages were unavailable. A primary link identifies the resource and does not certify its availability.
 
 1. Match the publisher, package, platform and feature. Do not inherit a finding from a similarly named project.
 2. Separate a published policy from a measured finding. Preserve fixes and disputed scope. A documented transfer can be legitimate.
@@ -24,10 +24,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Data transfer | 43 |
 | Reference | 27 |
 | Telemetry or logs | 26 |
-| Scope limitation | 22 |
+| Scope limitation | 23 |
 | Historical finding | 13 |
 | Component | 13 |
-| Source gap | 1 |
 | Sensitive use warning | 1 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
@@ -83,7 +82,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) | Data transfer | [Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks.](privacy-advisories.md#samsung-browser) |
 | [SeaMonkey](https://www.seamonkey-project.org/) | Telemetry or logs | [SeaMonkey accepts diagnostic data when users choose to submit crash reports.](privacy-advisories.md#seamonkey) |
 | [SigmaOS](https://sigmaos.com/) | Data transfer | [Airis may include visible personal information in the page context sent to OpenAI.](privacy-advisories.md#sigmaos) |
-| [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Source gap | The [vendor overview](https://www.srware.net/iron/index.php) does not establish Linux update or telemetry behavior. Verify the exact package and a platform-specific policy. |
+| [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Scope limitation | [The Linux package lists an external HTTP homepage. Automatic loading was not established.](privacy-advisories.md#srware-iron) |
 | [The Hound](https://truth-hounds.org/the-hound/) | Scope limitation | [The publisher describes an integrated proxy routing traffic through servers in Hungary.](privacy-advisories.md#the-hound) |
 | [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Historical finding | [Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update.](privacy-advisories.md#tor-browser) |
 | [UC Browser](https://www.ucweb.com/) | Historical finding | [Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed.](privacy-advisories.md#uc-browser) |

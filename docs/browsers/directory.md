@@ -79,7 +79,7 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | --- | --- |
 | [iCab for Mac](https://www.icab.de/) | The publisher documents kiosk mode. Keep the Mac edition separate from iCab Mobile. |
 | [Maxthon](https://www.maxthon.com/) | Offers cross-device synchronization. Record the account setting and platform of each copy. **[Historical privacy notice](../research/privacy-advisories.md#maxthon)** |
-| [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | The Linux release notice identifies a Chromium baseline. Check every other platform against its own notice. |
+| [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Check the Home button destination in the [Linux download](https://www.srware.net/iron/). See the [package review](../research/privacy-advisories.md#srware-iron). |
 | [Lunascape](https://www.lunascape.org/en/download) | The publisher separates desktop and mobile downloads. Identify the edition before citing historical features. [Privacy notice](../research/privacy-advisories.md#lunascape) |
 | [UC Browser](https://www.ucweb.com/) | The publisher offers desktop and mobile entry points. Record the store, region and edition with a feature claim. **[Historical privacy notice](../research/privacy-advisories.md#uc-browser)** |
 | [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Fedora describes a Firefox ESR derivative with bundled extensions. See the [Fedora 44 build and add-on review](../research/privacy-advisories.md#gnu-icecat). |

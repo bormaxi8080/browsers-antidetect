@@ -655,6 +655,12 @@ The browser profile can show up to 30 recent searches. Selecting a saved item re
 
 **Evidence.** The [package record](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/package-evidence.json) identifies the RPM and the exact preference file by SHA-256. The build links use the Fedora f44 commit reviewed on 27 December 2026. No application code was run. [Source and scope](https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat.spec).
 
+## SRWare Iron
+
+**The Linux package lists an external HTTP homepage. Automatic loading was not established.** Check the Home button destination before using a sensitive profile. In the [reviewed Debian package](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/package-evidence.json) for amd64 (`iron64` version `159.0.8350-0`), `master_preferences` lists `http://iron-start.com` and enables the Home button. Both `session.startup_urls` and `first_run_tabs` are empty.
+
+[Chromium’s documentation](https://www.chromium.org/administrators/configuring-other-preferences/) describes a template for new profiles. Iron may handle this file differently. The template alone cannot establish whether Iron contacts the host, upgrades the request to HTTPS or sends any telemetry. This observation covers only the Linux download reviewed on 27 December 2026. [Source and scope](https://www.srware.net/iron/).
+
 ## Screening criteria
 
 Prioritize evidence of covert identity linkage, durable hardware identifiers, ignored consent, exposure of personal data or a compromised distribution channel. Distinguish the host, extension, publisher and product edition. For browser add-ons verify the exact store ID, maintainer, permission changes and update channel using [Mozilla’s extension review advice](https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension). Broad permissions, cloud storage and country of origin alone cannot establish misconduct.

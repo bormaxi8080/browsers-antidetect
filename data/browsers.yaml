@@ -866,11 +866,14 @@
   engine: "Blink (Linux)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B092"]
   details:
     summary: "Linux browser distribution whose release notes identify the Chromium baseline."
+    advisoryType: Scope limitation
+    advisory: "The Linux package lists an external HTTP homepage. Automatic loading was not established."
+    sources: ["https://www.srware.net/iron/", "https://www.chromium.org/administrators/configuring-other-preferences/"]
 
 - id: lunascape
   name: "Lunascape"

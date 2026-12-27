@@ -110,3 +110,19 @@ class AdvisoryTests(unittest.TestCase):
         self.assertIs(evidence["settings"]["extensions.update.enabled"], False)
         self.assertIs(evidence["settings"]["toolkit.telemetry.enabled"], False)
         self.assertEqual(evidence["settings"]["toolkit.telemetry.server"], "")
+
+    def test_iron_home_is_distinct_from_startup(self):
+        import json
+        from pathlib import Path
+        evidence = json.loads(Path("reports/package-evidence.json").read_text())
+        for key, record in evidence.items():
+            for field in ("sha256", "file_sha256"):
+                self.assertRegex(record[field], r"^[0-9a-f]{64}$")
+            self.assertEqual(record["reviewed"], str(load_catalog()[1][key]["reviewed"]))
+        settings = evidence["srware-iron"]["settings"]
+        self.assertEqual(settings["homepage"], "http://iron-start.com")
+        self.assertTrue(settings["browser"]["show_home_button"])
+        self.assertEqual(settings["session"]["startup_urls"], [])
+        self.assertEqual(settings["first_run_tabs"], [])
+        row = load_catalog()[1]["srware-iron"]["details"]
+        self.assertIn("Automatic loading was not established", row["advisory"])
