@@ -386,8 +386,8 @@
   inventory: ["B047"]
   details:
     summary: "Browser with tracker protection and support for Chromium extensions."
-    advisoryType: Telemetry or logs
-    advisory: "With explicit consent, Helium may send crash reports to a company-hosted service."
+    advisoryType: "Telemetry or logs"
+    advisory: "Optional crash reports can contain sensitive memory fragments. Helium says it keeps reports and metadata for up to 30 days."
     sources: ["https://helium.computer/privacy"]
 
 - id: cromite
@@ -745,9 +745,9 @@
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     channels: ["Developer Edition"]
-    advisoryType: Telemetry or logs
-    advisory: "Developer Edition sends data to Mozilla and sometimes partners by default."
-    sources: ["https://www.firefox.com/en-US/channel/desktop/"]
+    advisoryType: "Telemetry or logs"
+    advisory: "Developer Edition sends diagnostic data by default. A submitted desktop crash report can also include the page URL."
+    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://support.mozilla.org/en-US/kb/mozillacrashreporter"]
 
 - id: chrome-for-testing
   name: "Chrome for Testing"

@@ -156,6 +156,18 @@ class AdvisoryTests(unittest.TestCase):
             for digest in [package["sha256"], *package["files"].values()]:
                 self.assertRegex(digest, r"^[0-9a-f]{64}$")
 
+    def test_privacy_controls_preserve_scope(self):
+        _, rows = load_catalog()
+        for key, phrases in {
+            "mojeek": ("website logs", "API customers can choose"),
+            "helium": ("Optional", "up to 30 days"),
+            "amiunique": ("four-month", "five-minute"),
+            "blacklight": ("cached", "2024"),
+            "firefox-developer-edition": ("by default", "submitted"),
+        }.items():
+            for phrase in phrases:
+                self.assertIn(phrase, rows[key]["details"]["advisory"], key)
+
     def test_profile_recovery_limits(self):
         _, records = load_catalog()
         for key, limit in {

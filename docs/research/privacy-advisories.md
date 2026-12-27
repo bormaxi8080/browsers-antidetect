@@ -89,7 +89,7 @@ The [Trash guide](https://help.adspower.com/docs/trash) says that restoring a pr
 
 ## Comet
 
-**Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025.** Brave, a browser competitor, demonstrated that untrusted page content could influence the assistant across sites. Its follow-up concerns that specific demonstration. No evidence of widespread collection follows from the test. [Source and scope](https://brave.com/blog/comet-prompt-injection/).
+**Brave reported a fix for a 2025 assistant disclosure. Comet also offers site-specific task restrictions.** Brave, a browser competitor, demonstrated that untrusted page content could influence the assistant across sites. Its follow-up concerns that specific demonstration. No evidence of widespread collection follows from the test. [Source and scope](https://brave.com/blog/comet-prompt-injection/). On 13 August 2025 Brave described an apparent fix. [Perplexity’s controls](https://www.perplexity.ai/en-GB/hub/blog/introducing-privacy-snapshot) let users block tasks on selected sites or disable assistant interactions and history access. The controls alone cannot establish that later builds resist every cross-site disclosure.
 
 ## NanoBrowser
 
@@ -251,7 +251,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## AmIUnique
 
-**The fingerprint study uses a four-month cookie to link repeat measurements.** The project describes anonymization and a research purpose. If cookies are accepted, visits can be associated over time to study changes in browser attributes. [Source and scope](https://amiunique.org/privacy-policy).
+**AmIUnique uses a four-month cookie to link visits and a five-minute cookie to avoid repeat measurements.** The project describes anonymization and a research purpose. If cookies are accepted, visits can be associated over time to study changes in browser attributes. [Source and scope](https://amiunique.org/privacy-policy). Cookie expiry does not establish deletion of earlier research measurements.
 
 ## EFF Cover Your Tracks
 
@@ -259,7 +259,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Blacklight
 
-**The Markup documented a 24–48 hour scan result cache in 2024.** A later query for the same site can receive prior results. Submit only public targets. A fresh scan option is separate from deletion. [Source and scope](https://themarkup.org/blacklight/2024/03/13/blacklight-updated-with-new-tracking-info-and-caching-options).
+**Blacklight can return cached results. The 24–48 hour interval comes from a 2024 publication.** A later query for the same site can receive prior results. Submit only public targets. A fresh scan option is separate from deletion. [Source and scope](https://themarkup.org/blacklight/2024/03/13/blacklight-updated-with-new-tracking-info-and-caching-options). The [current form](https://themarkup.org/blacklight) offers a forced scan but does not specify a current expiry time.
 
 ## Visualping
 
@@ -307,7 +307,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Browsertrix Crawler
 
-**Authenticated Browsertrix profiles can contain temporary session cookies.** The crawler guide distinguishes session state from login credentials. Restrict access to the stored profile and check personalized captures before publishing. [Source and scope](https://crawler.docs.browsertrix.com/user-guide/browser-profiles/).
+**Browsertrix profiles may contain session cookies. Check collection visibility separately before sharing captures.** The crawler guide distinguishes session state from login credentials. Restrict access to the stored profile and check personalized captures before publishing. [Source and scope](https://crawler.docs.browsertrix.com/user-guide/browser-profiles/). The [Browsertrix platform](https://docs.browsertrix.com/user-guide/presentation-sharing/) defaults collections to private. An unlisted link or public gallery can expand access. Review download controls separately. Sharing a collection does not imply sharing the crawler profile itself.
 
 ## lxml
 
@@ -319,7 +319,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Mojeek
 
-**Mojeek logs request times, requested pages and potentially referrers.** The policy describes deletion of standard logs after 90 days, separate browser information logs and distinct rules for aggregated search terms. Review its stated exceptions before assuming complete non-retention. [Source and scope](https://www.mojeek.com/about/privacy/).
+**Mojeek website logs include search terms for 90 days. API customers can choose zero query retention.** The [policy](https://www.mojeek.com/about/privacy/) lists request time, requested page and possible referrer. Browser details are logged separately. Aggregate statistics may retain terms searched at least 20 times. The API uses a different policy. Queries may be kept for fault diagnosis for up to 90 days unless the customer selects zero retention. Check the calling service’s own logs separately.
 
 ## Marginalia
 
@@ -379,7 +379,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Yandex Search
 
-**Search personalization can use previous searches and clicks on results.** The service provides history-based suggestions and personalized results. Check search settings separately from browser settings. The historical Android app findings do not transfer to this search service. [Source and scope](https://yandex.com/support/search/en/search-results/settings).
+**Yandex Search uses prior queries and result clicks. Disabling personalized hints and clearing web history are separate controls.** The service provides history-based suggestions and personalized results. Check search settings separately from browser settings. The historical Android app findings do not transfer to this search service. [Source and scope](https://yandex.com/support/search/en/search-results/settings). The publisher describes a delay of a few minutes for clearing history. This does not establish deletion of backend logs or history in a separate app.
 
 ## Basilisk
 
@@ -403,7 +403,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Firefox Developer Edition
 
-**Developer Edition sends data to Mozilla and sometimes partners by default.** Mozilla describes this as pre-release testing and troubleshooting. Review the data collection settings in the Developer Edition profile. The channel notice does not say that every visited URL is transmitted. [Source and scope](https://www.firefox.com/en-US/channel/desktop/).
+**Developer Edition sends diagnostic data by default. A submitted desktop crash report can also include the page URL.** Mozilla describes this as pre-release testing and troubleshooting. Review the data collection settings in the Developer Edition profile. The channel notice does not say that every visited URL is transmitted. [Source and scope](https://www.firefox.com/en-US/channel/desktop/). In the [desktop crash reporter](https://support.mozilla.org/en-US/kb/mozillacrashreporter), the address is included when its checkbox is selected. This optional field is separate from default channel diagnostics. Confirm the dialog in the installed build.
 
 ## Floorp
 
@@ -415,7 +415,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Helium
 
-**With explicit consent, Helium may send crash reports to a company-hosted service.** The policy describes transient use of the client IP for rate limiting and says the crash service does not retain the address. This is voluntary reporting. [Source and scope](https://helium.computer/privacy).
+**Optional crash reports can contain sensitive memory fragments. Helium says it keeps reports and metadata for up to 30 days.** The policy describes transient use of the client IP for rate limiting and says the crash service does not retain the address. This is voluntary reporting. [Source and scope](https://helium.computer/privacy). The publisher lists stack data, system details and crash annotations. Its separate 24-hour limit for certain service logs does not apply to crash dumps. No report was submitted for this review.
 
 ## iCab
 

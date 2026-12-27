@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Separate crash report content, assistant controls, search retention, collection visibility, caching and study cookies in eight catalog entries.
+
 - Match three Mozilla Add-ons packages to published hashes. Record logging, rule downloads, archive destinations and missing-resource behavior.
 
 - Specify replay masking and plan limits for Browserless, Hyperbrowser and TestMu. Distinguish Visualping history and Stillio exports from account deletion.

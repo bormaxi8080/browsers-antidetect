@@ -11,9 +11,9 @@
   inventory: []
   details:
     summary: "Inspect third-party tracking behavior reported for a public page."
-    advisoryType: Access or retention
-    advisory: "The Markup documented a 24–48 hour scan result cache in 2024."
-    sources: ["https://themarkup.org/blacklight/2024/03/13/blacklight-updated-with-new-tracking-info-and-caching-options"]
+    advisoryType: "Access or retention"
+    advisory: "Blacklight can return cached results. The 24–48 hour interval comes from a 2024 publication."
+    sources: ["https://themarkup.org/blacklight/2024/03/13/blacklight-updated-with-new-tracking-info-and-caching-options", "https://themarkup.org/blacklight"]
 
 - id: creepjs
   name: CreepJS
@@ -62,8 +62,8 @@
   inventory: []
   details:
     summary: "Research project studying the diversity of browser characteristics."
-    advisoryType: Telemetry or logs
-    advisory: "The fingerprint study uses a four-month cookie to link repeat measurements."
+    advisoryType: "Telemetry or logs"
+    advisory: "AmIUnique uses a four-month cookie to link visits and a five-minute cookie to avoid repeat measurements."
     sources: ["https://amiunique.org/privacy-policy"]
 
 - id: privacytests
@@ -212,9 +212,9 @@
   inventory: []
   details:
     summary: "Browser-based crawler with tools for comparing capture and replay."
-    advisoryType: Access or retention
-    advisory: "Authenticated Browsertrix profiles can contain temporary session cookies."
-    sources: ["https://crawler.docs.browsertrix.com/user-guide/browser-profiles/"]
+    advisoryType: "Access or retention"
+    advisory: "Browsertrix profiles may contain session cookies. Check collection visibility separately before sharing captures."
+    sources: ["https://crawler.docs.browsertrix.com/user-guide/browser-profiles/", "https://docs.browsertrix.com/user-guide/presentation-sharing/"]
 
 - id: visualping
   name: Visualping
@@ -683,8 +683,8 @@
   inventory: []
   details:
     summary: Mojeek is a web search service. Check whether smaller sites appear.
-    advisoryType: Telemetry or logs
-    advisory: "Mojeek logs request times, requested pages and potentially referrers."
+    advisoryType: "Telemetry or logs"
+    advisory: "Mojeek website logs include search terms for 90 days. API customers can choose zero query retention."
     sources: ["https://www.mojeek.com/about/privacy/"]
 
 - id: marginalia
@@ -768,6 +768,6 @@
   inventory: []
   details:
     summary: Yandex Search is a web search service. Compare regional results using public, non-sensitive material.
-    advisoryType: Access or retention
-    advisory: "Search personalization can use previous searches and clicks on results."
+    advisoryType: "Access or retention"
+    advisory: "Yandex Search uses prior queries and result clicks. Disabling personalized hints and clearing web history are separate controls."
     sources: ["https://yandex.com/support/search/en/search-results/settings"]

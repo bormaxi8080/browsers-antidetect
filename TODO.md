@@ -26,14 +26,14 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] For [GoLogin](https://support.gologin.com/en/articles/14405342-restore-deleted-profiles), [Multilogin](https://multilogin.com/help/how-to-use-trash-bin/), [AdsPower](https://help.adspower.com/docs/trash) and [Octo](https://docs.octobrowser.net/en/profiles/trash-bin/), distinguish the documented recovery windows from backup destruction. Verify regional storage, key custody, deleted-profile backups and team revocation for GoLogin, Multilogin, Incogniton, Kameleo, AdsPower, Octo, Dolphin, SessionBox, Ghost Browser and MoreLogin. Do not equate encryption with provider blindness.
 - [ ] Check publisher identity, bundled binaries and optional sync in AliasMode, Donut, Camoucat and CloakBrowser Manager separately from underlying engines. Keep allegations about other distributions out of these records.
 - [ ] Confirm Browserling saved-link expiration and Browser.lol retention. Test Browserless masking with synthetic forms. Verify Hyperbrowser and TestMu masking, custom contract overrides and actual purge times across these services. Keep self-hosted deployments separate.
-- [ ] Document Atlas retirement in the lifecycle schema. Recheck Comet mitigations and compare agent data boundaries by model, extension and build. Identify analytics versus actual task payloads for remaining agent projects.
+- [ ] Document Atlas retirement in the lifecycle schema. Verify effectiveness of Comet’s per-site task restrictions by build and compare agent data boundaries by model, extension and build. Identify analytics versus actual task payloads for remaining agent projects.
 
 ## Extensions, search and capture follow-up
 
 - [ ] Check the Nook development findings against a signed release, including SponsorBlock defaults and web suggestion controls. Review retention of reports from local PrivacyTests runs. Verify manager and engine separately for CloakBrowser.
 - [ ] Validate Firefox notice dates against installed extension versions, compare Chrome package IDs, and check optional requests separately from default traffic. Check live availability and retention at the five Resurrect Pages destinations. Verify ClearURLs update frequency and LocalCDN resource refresh behavior outside packaged files.
-- [ ] Separate Yandex Search web history from the app. Identify the PeekVoya lookup processor and check whether lookup logging is active, what retention applies to logs and cached results, and how server deletion requests work. Check search API retention by plan. Verify published Marginalia and Mojeek retention rules independently. Recheck hosted Browsertrix separately from the crawler.
-- [ ] Check masking in Stillio, Visualping, Hunchly and Zeeschuimer exports. Verify backup lifetimes and deletion propagation to external storage and notifications. Refresh the Blacklight cache interval and AmIUnique cookie lifetime before relying on them.
+- [ ] Check the Yandex app’s own history controls and server retention separately from documented web settings. Identify the PeekVoya lookup processor and check whether lookup logging is active, what retention applies to logs and cached results, and how server deletion requests work. Check which Mojeek API contracts enable zero retention. Verify actual deletion independently at Marginalia and Mojeek. Check hosted Browsertrix backup expiry and revocation of links after sharing.
+- [ ] Check masking in Stillio, Visualping, Hunchly and Zeeschuimer exports. Verify backup lifetimes and deletion propagation to external storage and notifications. Confirm Blacklight’s current cache interval beyond the 2024 notice. Check AmIUnique’s research data lifetime separately from its documented cookies.
 
 ## Catalog privacy review queue
 
@@ -51,7 +51,7 @@ All previously pending resources now have scoped notices. The follow-up sections
 ## Browser evidence to revisit
 
 - [ ] Confirm current release behavior for the older iCab 6.0 sync note, Blisk cloud uploads and Ladybird’s alpha warning. Test only with synthetic content.
-- [ ] Check actual diagnostic payloads and deletion periods in SeaMonkey, Min, Helium, Orion and Developer Edition. Distinguish optional crash reports from usage statistics.
+- [ ] Verify Helium’s stated 30-day maximum for crash reports and inspect the Developer Edition URL checkbox by build. Check actual diagnostic payloads and deletion periods in SeaMonkey, Min, Helium, Orion and Developer Edition. Distinguish optional crash reports from usage statistics.
 - [ ] Compare DNS and geolocation settings by OS in Waterfox, Pale Moon and Basilisk. Verify optional Zen startup connections by release. Verify the age and scope of SigmaOS Airis terms before generalizing to other AI tools.
 
 ## Scope checks after the second privacy review

@@ -193,9 +193,9 @@
   inventory: ["B031"]
   details:
     summary: "Browser assistant for tasks that span the current browsing context."
-    advisoryType: Historical finding
-    advisory: "Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025."
-    sources: ["https://brave.com/blog/comet-prompt-injection/"]
+    advisoryType: "Historical finding"
+    advisory: "Brave reported a fix for a 2025 assistant disclosure. Comet also offers site-specific task restrictions."
+    sources: ["https://brave.com/blog/comet-prompt-injection/", "https://www.perplexity.ai/en-GB/hub/blog/introducing-privacy-snapshot"]
 
 - id: ego-lite
   name: "ego(lite)"

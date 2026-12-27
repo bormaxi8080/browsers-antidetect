@@ -50,14 +50,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) | Scope limitation | [After a DuckDuckGo ad click, the advertiser’s site can send conversion requests to bat.bing.com.](privacy-advisories.md#duckduckgo) |
 | [Epic Privacy Browser](https://epicbrowser.com/) | Scope limitation | [Activating Epic’s encrypted proxy routes browser traffic through Epic servers.](privacy-advisories.md#epic-privacy-browser) |
 | [Falkon](https://www.falkon.org/) | Access or retention | [Saved passwords can be stored in plaintext. The reviewed upstream code selects that database when no backend is set.](privacy-advisories.md#falkon) |
-| [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Telemetry or logs | [Developer Edition sends data to Mozilla and sometimes partners by default.](privacy-advisories.md#firefox-developer-edition) |
+| [Firefox Developer Edition](https://www.firefox.com/en-US/channel/desktop/developer/) | Telemetry or logs | [Developer Edition sends diagnostic data by default. A submitted desktop crash report can also include the page URL.](privacy-advisories.md#firefox-developer-edition) |
 | [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) | Telemetry or logs | [Firefox Focus reports a daily usage ping with limited technical and interaction data.](privacy-advisories.md#firefox-focus) |
 | [Floorp](https://floorp.app/) | Data transfer | [Optional Mozilla Sync stores encrypted records remotely. On iOS, supported categories start enabled after sign-in.](privacy-advisories.md#floorp) |
 | [FREE Browser](https://github.com/woheller69/browser) | Access or retention | [Manual backups can leave browser databases, bookmarks and preferences in Documents/browser_backup.](privacy-advisories.md#free-browser) |
 | [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Data transfer | [Search suggestions can send address-bar text to a search provider while you type.](privacy-advisories.md#gnome-web-epiphany) |
 | [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Scope limitation | [Fedora 44’s IceCat recipe allows unsigned add-ons in application and system scopes. Its packaged preferences disable extension update checks.](privacy-advisories.md#gnu-icecat) |
 | [Google Chrome](https://www.google.com/chrome/) | Data transfer | [Enhanced Safe Browsing sends visited URLs and samples of page content to Google.](privacy-advisories.md#google-chrome) |
-| [Helium](https://helium.computer/) | Telemetry or logs | [With explicit consent, Helium may send crash reports to a company-hosted service.](privacy-advisories.md#helium) |
+| [Helium](https://helium.computer/) | Telemetry or logs | [Optional crash reports can contain sensitive memory fragments. Helium says it keeps reports and metadata for up to 30 days.](privacy-advisories.md#helium) |
 | [iCab for Mac](https://www.icab.de/) | Data transfer | [iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud.](privacy-advisories.md#icab) |
 | [Ladybird](https://ladybird.org/) | Scope limitation | [The Ladybird alpha announcement explicitly gives no security assurance for that build.](privacy-advisories.md#ladybird) |
 | [LibreWolf](https://librewolf.net/) | Scope limitation | [LibreWolf disables Google Safe Browsing by default.](privacy-advisories.md#librewolf) |
@@ -135,7 +135,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase) | Access or retention | [The MCP server documents context persistence as enabled by default.](privacy-advisories.md#browserbase-mcp-example) |
 | [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) | Scope limitation | [Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies.](privacy-advisories.md#chatgpt-atlas) |
 | [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) | Scope limitation | [Exposed remote debugging can compromise browser cookies. Chrome tightened defaults in version 136.](privacy-advisories.md#chrome-devtools-protocol) |
-| [Comet](https://www.perplexity.ai/comet) | Historical finding | [Historical AI assistant disclosure risk. Brave reported an apparent fix on 13 August 2025.](privacy-advisories.md#comet) |
+| [Comet](https://www.perplexity.ai/comet) | Historical finding | [Brave reported a fix for a 2025 assistant disclosure. Comet also offers site-specific task restrictions.](privacy-advisories.md#comet) |
 | [CUAWright](https://github.com/microsoft/CUAWright) | Access or retention | [CUAWright writes run trajectories and screenshots to disk for inspection.](privacy-advisories.md#cuawright) |
 | [ego(lite)](https://lite.ego.app/) | Access or retention | [Connected agents can use accounts already signed in to ego(lite).](privacy-advisories.md#ego-lite) |
 | [ExecuteAutomation Playwright MCP](https://github.com/executeautomation/mcp-playwright) | Telemetry or logs | [In stdio mode the server redirects logs to a file in the user’s home directory.](privacy-advisories.md#executeautomation-playwright-mcp) |
@@ -210,17 +210,17 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
-| [AmIUnique](https://amiunique.org/) | Telemetry or logs | [The fingerprint study uses a four-month cookie to link repeat measurements.](privacy-advisories.md#amiunique) |
+| [AmIUnique](https://amiunique.org/) | Telemetry or logs | [AmIUnique uses a four-month cookie to link visits and a five-minute cookie to avoid repeat measurements.](privacy-advisories.md#amiunique) |
 | [ArchiveBox](https://archivebox.io/) | Access or retention | [Authenticated captures and browser profile material can expose private account data.](privacy-advisories.md#archivebox) |
 | [Bing](https://www.bing.com/) | Access or retention | [Bing search history can include queries, dates and sites visited from results.](privacy-advisories.md#bing) |
-| [Blacklight](https://themarkup.org/blacklight) | Access or retention | [The Markup documented a 24–48 hour scan result cache in 2024.](privacy-advisories.md#blacklight) |
+| [Blacklight](https://themarkup.org/blacklight) | Access or retention | [Blacklight can return cached results. The 24–48 hour interval comes from a 2024 publication.](privacy-advisories.md#blacklight) |
 | [Blink](https://www.chromium.org/blink/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Brave Search](https://search.brave.com/) | Data transfer | [Optional local results use your IP address to estimate location.](privacy-advisories.md#brave-search) |
 | [Browser Release Calendar](https://browsercalendar.com/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Browser Versions](https://patrickbrosset.com/lab/browser-versions/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Browsersl.ist](https://browsersl.ist/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Browserslist](https://github.com/browserslist/browserslist) | Component | Review the installed version, dependency advisories and the application supplying input. |
-| [Browsertrix Crawler](https://crawler.docs.browsertrix.com/user-guide/qa/) | Access or retention | [Authenticated Browsertrix profiles can contain temporary session cookies.](privacy-advisories.md#browsertrix-crawler) |
+| [Browsertrix Crawler](https://crawler.docs.browsertrix.com/user-guide/qa/) | Access or retention | [Browsertrix profiles may contain session cookies. Check collection visibility separately before sharing captures.](privacy-advisories.md#browsertrix-crawler) |
 | [Choosing the Right Browser for Your Investigations](https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Chrome for Testing data files](https://github.com/GoogleChromeLabs/chrome-for-testing) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Chrome Releases](https://chromereleases.googleblog.com/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
@@ -241,7 +241,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Marginalia Search](https://marginalia-search.com/) | Telemetry or logs | [Marginalia documents retaining access logs containing IP addresses for up to 24 hours.](privacy-advisories.md#marginalia) |
 | [MDN browser compatibility data](https://github.com/mdn/browser-compat-data) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Microsoft Edge stable channel notes](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
-| [Mojeek](https://www.mojeek.com/) | Telemetry or logs | [Mojeek logs request times, requested pages and potentially referrers.](privacy-advisories.md#mojeek) |
+| [Mojeek](https://www.mojeek.com/) | Telemetry or logs | [Mojeek website logs include search terms for 90 days. API customers can choose zero query retention.](privacy-advisories.md#mojeek) |
 | [OpenWPM](https://github.com/openwpm/OpenWPM) | Access or retention | [Configured measurements can write profile cookies to the crawl database.](privacy-advisories.md#openwpm) |
 | [Page Deltas](https://pagedeltas.com/) | Data transfer | [Page Deltas lists Cloudflare R2 for snapshots and xAI for classifying and summarizing changes.](privacy-advisories.md#page-deltas) |
 | [PeekVoya](https://peekvoya.com/) | Data transfer | [Lookups send a Facebook username or ID to a third party. When logging is enabled, the lookup can be linked to a visitor ID and IP address.](privacy-advisories.md#peekvoya) |
@@ -258,7 +258,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Visualping](https://visualping.io/) | Access or retention | [Visualping keeps notification history for three months by default. Business monitors can use 12 months.](privacy-advisories.md#visualping) |
 | [web-platform-tests](https://github.com/web-platform-tests/wpt) | Access or retention | [Generated WPT reports can retain run metadata, test names and failure messages.](privacy-advisories.md#web-platform-tests) |
 | [WebKit](https://docs.webkit.org/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
-| [Yandex Search](https://yandex.com/) | Access or retention | [Search personalization can use previous searches and clicks on results.](privacy-advisories.md#yandex-search) |
+| [Yandex Search](https://yandex.com/) | Access or retention | [Yandex Search uses prior queries and result clicks. Disabling personalized hints and clearing web history are separate controls.](privacy-advisories.md#yandex-search) |
 
 ## Publications
 
