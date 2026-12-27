@@ -32,3 +32,7 @@ The linked sources include official project repositories, publisher brand kits a
 Use the `topics` mapping to identify the subject of a document, dataset, protocol or collection. A calendar marks a schedule, an archive marks historical materials and a paper or book marks research. These illustrations convey subject matter. The visual label is decorative because each link includes the resource name.
 
 For discontinued products, keep the original name and artwork. Arc and Bromite use their own publisher icons. For an archived integration without a standalone mark, retain the archive or history symbol. Do not borrow the identity of a successor or of a supported browser. Track uncertain matches in [TODO](../TODO.md).
+
+## Blood Browser
+
+The [official website](https://bloodbrowser.context.dev/) uses the [Context.dev app icon](https://github.com/context-dot-dev/blood-browser/blob/122090ecb96fc79dd2f4f1afed855645023bce49/apps/web/public/brand/context-dev-app-icon.svg) as its [favicon](https://github.com/context-dot-dev/blood-browser/blob/122090ecb96fc79dd2f4f1afed855645023bce49/apps/web/app/layout.tsx). The local SVG is unchanged and identifies this entry. Context.dev owns the artwork and [excludes its brand assets from the MIT license](https://github.com/context-dot-dev/blood-browser/blob/122090ecb96fc79dd2f4f1afed855645023bce49/THIRD-PARTY.md).

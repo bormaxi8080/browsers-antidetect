@@ -9,7 +9,6 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
-  blood-browser: terminal
   browser-harness: panels-top-left
   browser-harness-js: chess-knight
   browserbase-mcp-example: archive
@@ -548,6 +547,13 @@ logos:
     sha256: ee88542314073603de2991b08793cd899d9b9c478a426601ec985459a600174b
     usage: identification
     plate: light
+  blood-browser:
+    format: svg
+    source: "https://bloodbrowser.context.dev/brand/context-dev-app-icon.svg"
+    reviewed: "2026-12-27"
+    sha256: eb79b3cb77a3538d008233f71ffcd21dae4984c036a46c0638e83a8293c13f06
+    usage: identification
+    note: "Context.dev app icon used as the Blood Browser website favicon. Brand artwork is excluded from the upstream MIT license."
   lightpanda:
     format: png
     source: "https://cdn.lightpanda.io/website/assets/images/favicon/android-icon-192x192.png"

@@ -98,6 +98,7 @@ test("Blood Browser resolves to one runtime with separate website and repository
   const hits = select(records, {q:"BloodBrowser", group:"automation", platform:"macOS"})
   assert.equal(hits.length, 1)
   assert.equal(hits[0].id, "blood-browser")
+  assert.equal(hits[0].icon.src, "assets/marks/automation/blood-browser.svg")
   assert.equal(hits[0].website, "https://bloodbrowser.context.dev/")
   assert.equal(hits[0].github, "https://github.com/context-dot-dev/blood-browser")
 })

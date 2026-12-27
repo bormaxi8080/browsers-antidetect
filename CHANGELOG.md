@@ -4,7 +4,7 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
-- Add [Blood Browser](docs/browsers/engines-and-products.md) to Automation & AI with links to its website, repository and compatibility notes.
+- Add [Blood Browser](docs/browsers/engines-and-products.md) to Automation & AI with links to its website, repository and compatibility notes. Use the official site icon in the catalog and comparison table.
 
 ## [1.8.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.2) · 2026-12-21
 
