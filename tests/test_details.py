@@ -158,6 +158,16 @@ class AdvisoryTests(unittest.TestCase):
             self.assertIn(host, report)
             self.assertTrue(any(s.endswith("/reports/extension-network.md") for s in details["sources"]))
 
+    def test_tampermonkey_consent_scope(self):
+        from pathlib import Path
+        details = load_catalog()[1]["tampermonkey"]["details"]
+        self.assertIn("Anonymous statistics on in Chrome", details["advisory"])
+        self.assertIn("Firefox asked for consent", details["advisory"])
+        self.assertTrue(any(s.endswith("#tampermonkey-statistics") for s in details["sources"]))
+        report = Path("reports/extension-network.md").read_text().split("## Tampermonkey statistics")[1]
+        for choice in ("On", "Off"):
+            self.assertIn(f"| {choice} | www.tampermonkey.net, blacklist.tampermonkey.net", report)
+
     def test_safety_check_records_original_ids(self):
         import json
         from pathlib import Path

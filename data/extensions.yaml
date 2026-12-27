@@ -112,8 +112,8 @@
     summary: Manages user scripts. Record script provenance and update sources separately.
     publisher: Jan Biniok
     advisoryType: "Telemetry or logs"
-    advisory: "Tampermonkey 5.5.1 tried www.tampermonkey.net again after restart in three Chrome test profiles. Firefox showed it only at first launch."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
+    advisory: "Tampermonkey 5.5.1 had Anonymous statistics on in Chrome. Firefox asked for consent. Both tried www.tampermonkey.net on installation."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#tampermonkey-statistics"]
 
 - id: dnslytics
   name: IP Address and Domain Information

@@ -57,3 +57,30 @@ For NoScript we accepted the initial prompt for sample.invalid. For DNSlytics we
 * Firefox reported each tested XPI active at the expected version after both sessions. The ClearURLs test left the fixture query intact while the rules host was blocked. An isolated page with a failed rules download cannot establish behavior on a normal installation.
 
 Hunchly remains outside the runtime sample. Browser automation, restored tabs, denied requests and unpacked Chrome IDs can change first-run behavior. We did not collect cookies, payloads or user browsing histories.
+
+## Tampermonkey statistics
+
+27 December 2026 · Tampermonkey 5.5.1 · no installed userscripts or signed-in accounts.
+
+| Environment | Initial observation | Follow-up |
+| --- | --- | --- |
+| Google Chrome 159.0.8154.113, Web Store | Anonymous statistics checked in Settings | Clearing it persisted across a settings page reload. This was a UI check with normal connectivity. |
+| Chrome for Testing 160.0.8195.19, unpacked verified CRX | Checked in both fresh profiles | One profile kept it on. We switched it off in the other. Both retained their choices after a browser restart. |
+| Firefox 162.0.2, signed XPI | First popup offered to enable anonymous statistics | Selecting No dismissed the prompt. Reopening the popup did not repeat it. We did not test the affirmative choice or a restart in this profile. |
+
+### Network comparison
+
+We used a rejecting HTTP proxy for the test browser and Firefox, separate from the Web Store UI check. In Chrome for Testing we opened the extension settings, selected advanced mode, checked the switch and observed 65 seconds per session. We restarted each profile and observed another 65 seconds. The two profiles ran concurrently.
+
+| Statistics | First window | After restart |
+| --- | --- | --- |
+| On | www.tampermonkey.net, blacklist.tampermonkey.net | www.tampermonkey.net |
+| Off | www.tampermonkey.net, blacklist.tampermonkey.net | www.tampermonkey.net |
+
+The off profile began with the default on until we changed it. Work scheduled before the change may run later. A third clean profile cycled off, on and off for 16 seconds each. Neither that test nor either paired test reached the analytics host at the proxy. The Firefox proxy saw the website and blocklist hosts during the installation and consent session. We did not isolate the timing of the Firefox blocklist request relative to refusal.
+
+### What remains uncertain
+
+In both reviewed background scripts the Matomo destination is a.tampermonkey.net/matomo.php. The code includes a locally stored visitor identifier and visit counters. Chrome’s initial statistics flag is true. Firefox initializes it to null and offers a choice. Package digests are in the [signature record](extension-signatures.json). The [publisher policy](https://www.tampermonkey.net/privacy.php) describes usage statistics, error reports and separate controls for update-related requests.
+
+The earlier single analytics-host attempt remains unexplained. A connection to the website or blocklist host is insufficient to identify a statistics event. The blocked tests establish neither successful delivery nor whether opting out suppresses every telemetry path. We collected no visitor identifiers or request bodies.
