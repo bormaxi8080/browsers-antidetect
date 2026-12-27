@@ -34,3 +34,16 @@ Repeat runs showed tab navigation for Tampermonkey on both browsers and Chameleo
 * DNSlytics 4.0.6.7. Open the packaged popup as a tab with no public target. In two profiles no destination appeared during the initial 1.5 seconds. Select My IP and observe for 2.5 seconds. Both runs attempted addon.dnslytics.uk. This does not exercise the separate active-tab hostname lookup.
 
 Firefox WebDriver refused navigation to NoScript’s internal page. The corresponding Firefox action remains unverified. No real hostname, account or bookmark was submitted.
+
+## Restart tests
+
+On 27 December 2026 we used the same browser versions and rejecting proxy described above. Each build had its own new profile. We closed the browser normally, reopened the same profile and repeated the procedure. Each session included at least 30 seconds of idle observation, then six seconds after navigating to a static local page at `http://sample.invalid/audit?utm_source=fixture&keep=one`. Only the local fixture received a successful response. No real site was visited. Controls used the same sequence without extensions.
+
+| Build | First session | Reopened profile |
+| --- | --- | --- |
+| NoScript 13.6.38, Chrome | Site Info prompted before attempting noscript.net | Same action attempted noscript.net without another prompt |
+| DNSlytics 4.0.6.7, Chrome | My IP attempted addon.dnslytics.uk | Same destination on My IP |
+| ClearURLs 1.28.0, Firefox | rules2.clearurls.xyz during startup | Same host after the blocked update |
+| Chameleon 0.22.89.1, Firefox | sereneblue.github.io during startup | No additional host |
+
+For NoScript we accepted the initial prompt for sample.invalid. For DNSlytics we selected My IP in the packaged popup opened as a tab. Each action had a further three-second observation window. A retry after an error cannot establish normal successful refresh frequency. The experiment does not establish what crossed a successful connection.

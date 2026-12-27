@@ -130,8 +130,8 @@
     summary: Displays DNSlytics domain and IP metadata. Check which hosts are shared with the provider.
     publisher: webdev7
     advisoryType: "Data transfer"
-    advisory: "DNSlytics 4.0.6.7 for Chrome attempted to reach addon.dnslytics.uk after My IP was selected. Firefox 4.0.6.6 also contains the lookup code."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/", "https://chromewebstore.google.com/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa", "https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md"]
+    advisory: "DNSlytics 4.0.6.7 for Chrome tried addon.dnslytics.uk on My IP before and after restart. Firefox 4.0.6.6 contains the lookup code."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/", "https://chromewebstore.google.com/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa", "https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
 
 - id: noscript
   name: NoScript
@@ -148,8 +148,8 @@
     summary: Controls active content. Blocking scripts can remove evidence from the rendered page.
     publisher: Giorgio Maone
     advisoryType: "Data transfer"
-    advisory: "NoScript 13.6.38 for Chrome prompted once for two Site Info requests to noscript.net. The Firefox 13.6.40 build shares that code."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/", "https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm", "https://addons.mozilla.org/en-US/firefox/addon/noscript/", "https://noscript.net/getit/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md"]
+    advisory: "NoScript 13.6.38 for Chrome reused Site Info consent after restart and tried noscript.net. Firefox 13.6.40 shares the consent code."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/", "https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm", "https://addons.mozilla.org/en-US/firefox/addon/noscript/", "https://noscript.net/getit/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
 
 - id: chameleon
   name: Chameleon
@@ -166,8 +166,8 @@
     summary: Changes browser attributes. A modified session can affect reproducibility.
     publisher: sereneblue
     advisoryType: "Data transfer"
-    advisory: "Chameleon 0.22.89.1 for Firefox attempted to open sereneblue.github.io at installation. Optional IP-based settings use geoip-lookup.vercel.app."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/", "https://addons.mozilla.org/api/v5/addons/addon/chameleon-ext/versions/6635921/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md"]
+    advisory: "Chameleon 0.22.89.1 for Firefox tried sereneblue.github.io on installation. Optional IP settings use geoip-lookup.vercel.app."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/", "https://addons.mozilla.org/api/v5/addons/addon/chameleon-ext/versions/6635921/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
 
 - id: localcdn
   name: LocalCDN
@@ -202,5 +202,5 @@
     summary: Removes tracking parameters. Retain the original citation before rewriting a URL.
     publisher: Kevin
     advisoryType: "Telemetry or logs"
-    advisory: "ClearURLs 1.28.0 for Firefox attempted a connection to rules2.clearurls.xyz after installation. URL logging defaults to off."
-    sources: ["https://github.com/ClearURLs/Addon/blob/master/core_js/tools.js#L237-L260", "https://addons.mozilla.org/api/v5/addons/addon/clearurls/versions/6742574/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md"]
+    advisory: "ClearURLs 1.28.0 for Firefox tried rules2.clearurls.xyz after installation and restart. URL logging defaults to off."
+    sources: ["https://github.com/ClearURLs/Addon/blob/master/core_js/tools.js#L237-L260", "https://addons.mozilla.org/api/v5/addons/addon/clearurls/versions/6742574/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
