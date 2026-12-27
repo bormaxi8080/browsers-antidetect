@@ -158,10 +158,16 @@ class AdvisoryTests(unittest.TestCase):
                 self.assertIn("manifest.json", build["files"])
                 for digest in [build["sha256"], *build["files"].values()]:
                     self.assertRegex(digest, r"^[0-9a-f]{64}$")
-                if key in {"chrome-extension-source-viewer", "wayback-machine", "dnslytics"}:
-                    details = records[key]["details"]
-                    self.assertIn(build["store"], details["sources"])
-                    self.assertIn(build["version"], details["advisory"])
+                details = records[key]["details"]
+                self.assertIn(build["store"], details["sources"])
+                self.assertIn(build["version"], details["advisory"])
+        tm = pairs["tampermonkey"]
+        self.assertIn("downloads", tm["chrome"]["optional_permissions"])
+        self.assertNotIn("downloads", tm["chrome"]["permissions"])
+        self.assertIn("downloads", tm["firefox"]["permissions"])
+        self.assertIn("proxy", tm["firefox"]["optional_permissions"])
+        self.assertEqual(pairs["noscript"]["chrome"]["files"]["ui/siteInfo.js"],
+                         pairs["noscript"]["firefox"]["files"]["ui/siteInfo.js"])
         for build in pairs["wayback-machine"].values():
             self.assertIn("bookmarks", build["optional_permissions"])
             self.assertNotIn("bookmarks", build["permissions"])

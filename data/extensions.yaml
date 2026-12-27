@@ -111,9 +111,9 @@
   details:
     summary: Manages user scripts. Record script provenance and update sources separately.
     publisher: Jan Biniok
-    advisoryType: Telemetry or logs
-    advisory: "The Firefox extension policy describes usage statistics and automatic error reports."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/"]
+    advisoryType: "Telemetry or logs"
+    advisory: "Tampermonkey 5.5.1 lists downloads as optional in Chrome and required in Firefox. Both request broad site access."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php"]
 
 - id: dnslytics
   name: IP Address and Domain Information
@@ -147,9 +147,9 @@
   details:
     summary: Controls active content. Blocking scripts can remove evidence from the rendered page.
     publisher: Giorgio Maone
-    advisoryType: Data transfer
-    advisory: "Using Site Info sends the selected domain to NoScript after a one-time prompt."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/"]
+    advisoryType: "Data transfer"
+    advisory: "Site Info can send a domain to noscript.net in Chrome 13.6.38 and Firefox 13.6.40. The consent choice can persist."
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/", "https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm", "https://addons.mozilla.org/en-US/firefox/addon/noscript/", "https://noscript.net/getit/"]
 
 - id: chameleon
   name: Chameleon

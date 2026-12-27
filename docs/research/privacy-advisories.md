@@ -211,7 +211,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## Tampermonkey
 
-**The Firefox extension policy describes usage statistics and automatic error reports.** The policy lists browser and OS details and script installation information for blocklist updates. Review Anonymous statistics and Script Blacklist Source. Individual userscripts require their own review. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/).
+**Tampermonkey 5.5.1 lists downloads as optional in Chrome and required in Firefox. Both request broad site access.** The [publisher policy](https://www.tampermonkey.net/privacy.php) describes usage statistics and automatic error reporting. Review Anonymous statistics and the separate blocklist and update settings. See also the [Firefox notice](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/). Firefox lists `proxy` as optional. Chrome declares `userScripts`. The same release number covers different manifests. Neither one establishes which userscripts run or what they send. [Chrome listing](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) · [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) · [Package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-comparison.json).
 
 ## Chameleon
 
@@ -219,7 +219,7 @@ Browserless masks recognized fields such as passwords, but echoed values on conf
 
 ## NoScript
 
-**Using Site Info sends the selected domain to NoScript after a one-time prompt.** The Firefox privacy policy says the query is used only to return the information page and is not retained. Avoid disclosing confidential hostnames. Normal script blocking is outside this finding. [Source and scope](https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/).
+**Site Info can send a domain to noscript.net in Chrome 13.6.38 and Firefox 13.6.40. The consent choice can persist.** Both `ui/siteInfo.js` files check `siteInfoConsent` in sync storage and prompt if approval is absent. After approval the destination URL includes the domain. The [Firefox notice](https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/) says the query is not retained. No server retention test was performed. Both request broad site access. Only the reviewed Chrome manifest lists `debugger`. That permission alone does not indicate active debugging. [Publisher downloads](https://noscript.net/getit/). [Chrome listing](https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm) · [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/noscript/) · [Package evidence](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-comparison.json).
 
 ## Hunchly
 
