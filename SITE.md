@@ -83,3 +83,7 @@ After a deployment, run `python -m scripts.verify_pages` from the checked-out re
 The [icon registry](data/icons.yaml) is independent of sort order. The builder verifies file hashes and formats, local symbol IDs, group membership and missing or extra files. Every new resource needs one reviewed logo or an explicit topic assignment. See the [asset guide](web/ASSETS.md) for provenance rules. Update the version before regenerating the report with `python -m scripts.icons --write`.
 
 Playwright decodes the local files, simulates a missing image and examines every page in both color schemes. To refresh the linked README image after building the portal, run `npm run preview:readme` and inspect `img/catalogue.png`. The capture uses the real site on the test server with no external assets or injected content.
+
+### Comparison pages
+
+[Comparisons](https://browsers.osintech.dev/compare/) reuse reviewed catalog profiles. The curated questions, test suggestions and stable resource IDs live in `scripts/directory.py`. Keep existing slugs stable. Build with `python -m scripts.portal` after the guide build. Check the sitemap, category index and profile backlinks. The interactive comparison remains available in the catalog.

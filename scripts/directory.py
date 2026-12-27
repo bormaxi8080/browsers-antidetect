@@ -36,10 +36,13 @@ def publish_directory(out, data):
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         root = "../" * path.count("/")
-        trail = [(BRAND, ""), ("Categories", "categories/")]
+        section = path.split("/")[0]
+        section = "categories" if section == "resources" else section
+        label = "Comparisons" if section == "compare" else section.title()
+        trail = [(BRAND, ""), (label, section + "/")]
         if category:
             trail.append(category)
-        if path == "categories/":
+        if path == section + "/":
             trail.pop()
         nav = " / ".join(link(root + p, label) for label, p in trail)
         title = name + " · " + BRAND
@@ -67,6 +70,7 @@ def publish_directory(out, data):
         entry = ET.SubElement(tree.getroot(), f"{{{ns}}}url")
         ET.SubElement(entry, f"{{{ns}}}loc").text = url
 
+    related = comparisons(page, data)
     groups = defaultdict(list)
     for row in data[ROWS]:
         groups[row[FIELD]].append(row)
@@ -80,6 +84,8 @@ def publish_directory(out, data):
         for row in rows:
             rid = row["id"]
             summary, details = profile(data, row)
+            if related[rid]:
+                details += "<h2>Comparisons</h2>" + " · ".join(related[rid])
             entries.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
                            f'<p>{esc(summary)}</p></article>')
             page(f"resources/{rid}/", row["name"], summary, details, (label, path), True)
@@ -87,6 +93,7 @@ def publish_directory(out, data):
              link("../../" + interactive, "Filter in the interactive catalog →") +
              '<div class="entries">' + "".join(entries) + '</div>')
     page("categories/", "Categories", INTRO,
+         link('../compare/', 'Comparisons →') +
          '<div class="entries">' + "".join(cards) + '</div>')
     tree.write(out / "sitemap.xml", encoding="utf-8", xml_declaration=True)
 
@@ -129,3 +136,46 @@ def profile(data, row):
             body += facts([("Platforms", edition["platforms"]), ("Engine", edition.get("engine")),
                            ("Runtime", edition.get("javascript"))])
     return d["summary"], body
+
+
+def comparisons(page, data):
+    records = {row["id"]: row for row in data[ROWS]}
+    related = defaultdict(list)
+    index = []
+    for slug, (question, check, ids) in COMPARISONS.items():
+        rows = [records[key] for key in ids]
+        title = " vs ".join(row["name"] for row in rows)
+        index.append(f'<article><h2>{link(slug + "/", title)}</h2><p>{esc(question)}</p></article>')
+        cards = []
+        for row in rows:
+            rid = row["id"]
+            related[rid].append(link("../../compare/" + slug + "/", title))
+            summary, detail = profile(data, row)
+            cards.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
+                         f'<p>{esc(summary)}</p>{detail}</article>')
+        page("compare/" + slug + "/", title, question,
+             '<div class="entries">' + "".join(cards) + '</div><h2>What to check</h2><p>' +
+             esc(check) + '</p>')
+    page("compare/", "Comparisons", PURPOSE, '<div class="entries">' + "".join(index) + '</div>')
+    return related
+
+
+PURPOSE = "Compare browsers, test builds and automation tools by task, engine and platform."
+COMPARISONS = {
+    "chrome-vs-firefox-vs-safari": (
+        "Which browser engines and platform editions belong in a cross-browser test?",
+        "Pick the target operating systems first. Run the same page in each engine and record the browser version alongside any rendering difference.",
+        ["google-chrome", "mozilla-firefox", "apple-safari"]),
+    "playwright-vs-puppeteer-vs-selenium": (
+        "Do you need WebKit coverage, a JavaScript integration or drivers for an existing test suite?",
+        "For WebKit coverage, start with Playwright. Try Puppeteer for a JavaScript suite targeting Chrome and Firefox. Check Selenium against the drivers and language bindings already used in your project.",
+        ["playwright", "puppeteer", "selenium-webdriver"]),
+    "chrome-vs-chromium-vs-chrome-for-testing": (
+        "Are you reproducing a bug in a fixed version, inspecting upstream code or testing the everyday browser?",
+        "Use a versioned test build to reproduce a failure. Record the exact version and repeat on the target release before attributing the behavior to the upstream project.",
+        ["google-chrome", "chromium", "chrome-for-testing"]),
+    "brave-vs-librewolf": (
+        "How do the browser base and privacy defaults differ?",
+        "Compare the default settings in clean profiles. Record blocked requests and any broken page features before changing individual controls.",
+        ["brave", "librewolf"]),
+}
