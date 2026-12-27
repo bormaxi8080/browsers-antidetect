@@ -1,0 +1,40 @@
+name: Madify Windows audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/madify.yml
+      - reports/madify_windows.py
+
+permissions:
+  contents: read
+  attestations: read
+
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check pinned release files and Windows signatures
+        run: python reports/madify_windows.py download
+      - name: Check GitHub build provenance separately
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          foreach ($file in "Madify-Setup.exe", "Madify-Portable.zip", "Madify.exe") {
+            gh attestation verify "$env:RUNNER_TEMP/$file" --repo madriztra/Madify-Source --format json > "$env:RUNNER_TEMP/$file.json"
+            if ($LASTEXITCODE -eq 0) {
+              $evidence = (Get-Content "$env:RUNNER_TEMP/$file.json" -Raw | ConvertFrom-Json)[0].verificationResult
+              Write-Host "Verified $file" $evidence.signature.certificate.sourceRepositoryDigest
+            } else {
+              Write-Warning "No verified provenance result for $file"
+            }
+          }
+          exit 0
+      - name: Observe synthetic browser sessions
+        run: python reports/madify_windows.py observe
