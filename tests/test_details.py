@@ -167,6 +167,10 @@ class AdvisoryTests(unittest.TestCase):
         expected = {k: v["chrome"] for k, v in evidence["packages"].items()}
         expected["hunchly"] = evidence["single_platform"]["hunchly"]
         self.assertEqual(set(items), set(expected))
+        _, records = load_catalog()
+        for key in items:
+            self.assertTrue(any(url.endswith("/chrome-safety-check.json")
+                                for url in records[key]["details"]["sources"]), key)
         for key, record in items.items():
             for field in ("id", "version"):
                 self.assertEqual(record[field], expected[key][field])

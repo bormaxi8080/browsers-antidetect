@@ -13,7 +13,7 @@
     summary: "Inspect extension source files, package identity and declared permissions."
     advisoryType: "Data transfer"
     advisory: "The web viewer can proxy download URLs. Chrome and Firefox 1.7.1 leave them unchanged in the reviewed helper."
-    sources: ["https://github.com/Rob--W/crxviewer/blob/master/src/cws_pattern.js#L262-L287", "https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin", "https://addons.mozilla.org/en-US/firefox/addon/crxviewer/"]
+    sources: ["https://github.com/Rob--W/crxviewer/blob/master/src/cws_pattern.js#L262-L287", "https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin", "https://addons.mozilla.org/en-US/firefox/addon/crxviewer/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
 
 - id: hunchly
   name: Hunchly
@@ -30,7 +30,7 @@
     summary: "Organize captured web research alongside a browsing session."
     advisoryType: "Access or retention"
     advisory: "Hunchly 2.7.1 for Chrome requests page capture, cookies and native messaging. Active capture can preserve sensitive page content."
-    sources: ["https://hunch.ly/", "https://chromewebstore.google.com/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf", "https://support.hunch.ly/article/39-7-does-hunchly-work-on-chromium"]
+    sources: ["https://hunch.ly/", "https://chromewebstore.google.com/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf", "https://support.hunch.ly/article/39-7-does-hunchly-work-on-chromium", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
 
 - id: zeeschuimer
   name: Zeeschuimer
@@ -64,7 +64,7 @@
     summary: "Look up historical snapshots of a page in the Internet Archive."
     advisoryType: "Data transfer"
     advisory: "Bookmark access enables auto-save in Chrome 3.4.9 and Firefox 3.2. Both Firefox signer chains validate with Mozilla’s replacement intermediate."
-    sources: ["https://github.com/internetarchive/wayback-machine-webextension", "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak", "https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-signatures.json", "https://github.com/mozilla-firefox/firefox/blob/main/security/manager/ssl/AppTrustDomain.cpp#L93-L100"]
+    sources: ["https://github.com/internetarchive/wayback-machine-webextension", "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak", "https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-signatures.json", "https://github.com/mozilla-firefox/firefox/blob/main/security/manager/ssl/AppTrustDomain.cpp#L93-L100", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
 
 - id: resurrect-pages
   name: "Resurrect Pages"
@@ -113,7 +113,7 @@
     publisher: Jan Biniok
     advisoryType: "Telemetry or logs"
     advisory: "Tampermonkey 5.5.1 tried www.tampermonkey.net again after restart in three Chrome test profiles. Firefox showed it only at first launch."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
 
 - id: dnslytics
   name: IP Address and Domain Information
@@ -131,7 +131,7 @@
     publisher: webdev7
     advisoryType: "Data transfer"
     advisory: "DNSlytics 4.0.6.7 for Chrome tried addon.dnslytics.uk on My IP before and after restart. Firefox 4.0.6.6 contains the lookup code."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/", "https://chromewebstore.google.com/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa", "https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/", "https://chromewebstore.google.com/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa", "https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
 
 - id: noscript
   name: NoScript
@@ -149,7 +149,7 @@
     publisher: Giorgio Maone
     advisoryType: "Data transfer"
     advisory: "NoScript 13.6.38 for Chrome reused Site Info consent after restart and tried noscript.net. Firefox 13.6.40 shares the consent code."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/", "https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm", "https://addons.mozilla.org/en-US/firefox/addon/noscript/", "https://noscript.net/getit/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/", "https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm", "https://addons.mozilla.org/en-US/firefox/addon/noscript/", "https://noscript.net/getit/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
 
 - id: chameleon
   name: Chameleon

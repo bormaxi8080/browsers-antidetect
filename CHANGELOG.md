@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Link six catalog entries to the observed Chrome profile and distinguish external installation from store installation.
+
 - Record Chrome Safety Check and extension details for six original IDs, distinguishing the disabled external Hunchly entry.
 
 - Publish restart observations for 14 builds and report the different Tampermonkey first-run and restart behavior in the tested profiles.
