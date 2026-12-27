@@ -1,0 +1,42 @@
+{
+  "reviewed": "2026-12-27",
+  "version": "5.5.1",
+  "scope": "Bundled tracker configuration, not measured traffic rates",
+  "builds": {
+    "chrome": {
+      "sha256": "b5167937817e636adeba462ed9bf9b32ff01c2888f78a9afc6aa4f8e655fe872",
+      "files": {
+        "background.js": "7377109daee3340f6f1f89d06f8099e92583229231b25d0f950653a63fb7dd32",
+        "extension.js": "4de33a82e08870c32719de1a578320f50d52760fb219de9b6093fd4d3b4bc9aa",
+        "offscreen.js": "f9852a84671832b2ba02ca392385f14f95449e50c819abf14c98223aec7f4ce6"
+      },
+      "branch": "dhdg",
+      "threshold_percent": {
+        "default": 1,
+        "script_update": 10,
+        "cloud": 0.0005
+      },
+      "without_additional_sampling": [
+        "script",
+        "deploy"
+      ]
+    },
+    "firefox": {
+      "sha256": "c0be9dbd0c5f46efdd39581bd0773a6c2f875a65ae806167fc2ed0107c89583f",
+      "files": {
+        "background.js": "c4582fd8ef81ef69b3d9d7f006c45e08cbf7eaab4da93d04a4882a94f393e85b",
+        "extension.js": "eb4f9351b30f131da4603c6fd69c532df9d5119a050a0785c271cadebe045849"
+      },
+      "branch": "fire",
+      "threshold_percent": {
+        "default": 50,
+        "script_update": 10,
+        "cloud": 0.01
+      },
+      "without_additional_sampling": [
+        "script",
+        "deploy"
+      ]
+    }
+  }
+}

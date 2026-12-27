@@ -158,6 +158,21 @@ class AdvisoryTests(unittest.TestCase):
             self.assertIn(host, report)
             self.assertTrue(any(s.endswith("/reports/extension-network.md") for s in details["sources"]))
 
+    def test_sampling_profiles_match_reviewed_archives(self):
+        import json
+        from pathlib import Path
+        reports = Path("reports")
+        audit = json.loads((reports / "tampermonkey-sampling.json").read_text())
+        packages = json.loads((reports / "extension-comparison.json").read_text())["packages"]["tampermonkey"]
+        for platform, package in packages.items():
+            build = audit["builds"][platform]
+            self.assertEqual(package["version"], audit["version"])
+            self.assertEqual(build["sha256"], package["sha256"])
+            self.assertTrue(package["id"].startswith(build["branch"]))
+            self.assertEqual(build["threshold_percent"]["script_update"], 10)
+        self.assertEqual(audit["builds"]["firefox"]["threshold_percent"]["default"], 50)
+        self.assertEqual(audit["builds"]["chrome"]["threshold_percent"]["default"], 1)
+
     def test_tampermonkey_consent_scope(self):
         from pathlib import Path
         details = load_catalog()[1]["tampermonkey"]["details"]

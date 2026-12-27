@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Trace Tampermonkey 5.5.1 Matomo consent, scheduled events and build-specific sampling. Separate the sampling cache from visitor retention.
+
 - Compare Tampermonkey 5.5.1 consent in store Chrome and signed Firefox, then document paired Chrome statistics tests.
 
 - Link six catalog entries to the observed Chrome profile and distinguish external installation from store installation.
