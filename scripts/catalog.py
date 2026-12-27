@@ -57,7 +57,7 @@ def plain(value):
 
 
 PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
-DETAIL_KEYS = {"publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary"}
+DETAIL_KEYS = {"publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory"}
 
 
 def source_url(value):
@@ -70,7 +70,9 @@ def source_url(value):
 
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
-    for key in ("publisher", "summary"):
+    if "advisory" in info:
+        require(info.get("sources"), f"{label} advisory needs evidence")
+    for key in ("publisher", "summary", "advisory"):
         if key in info:
             require(plain(info[key]), f"{label} invalid {key}")
     if "model" in info:
@@ -239,6 +241,8 @@ def catalog_page(groups, total, labels):
             if row["status"] != "listed":
                 status = "repository archived" if row["status"] == "archived" else row["status"].replace("-", " ")
                 source += " · **" + status + "**"
+            if note := row.get("details", {}).get("advisory"):
+                source += f" · **[{note}](privacy-advisories.md#{row['id']})**"
             article = link(row, CATALOG, labels[row["article"]])
             lines.append(f"| {source} | {row['category']} | {article} | {row['reviewed']} |")
     return "\n".join(lines) + "\n"

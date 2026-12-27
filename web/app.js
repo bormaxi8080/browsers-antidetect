@@ -99,13 +99,19 @@ function save(r) {
   return action("save:" + r.id, (on ? "Unsave " : "Save ") + h(r.name), on ? "bookmark-check" : "bookmark", on)
 }
 
+function advisory(r) {
+  if (!r.details.advisory) return ""
+  return `<div class="advisory"><strong>${h(r.details.advisory)}</strong>
+    <a href="guide/research/privacy-advisories/#${h(r.id)}">Evidence and scope</a></div>`
+}
+
 function card(r) {
   const url = h(link("resource/" + r.id, params))
   const engine = r.details.variants?.find(v => v.engine)?.engine || r.engine?.split(" (")[0]
   return `<article class="card">
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
       <small>${h(groupLabel(r.group))}</small></div>${save(r)}</div>
-    <p>${h(r.details.summary)}</p>
+    <p>${h(r.details.summary)}</p>${advisory(r)}
     <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}</div>
     <div class="bottom">${compareButton(r)}<a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
@@ -159,7 +165,7 @@ function detail(r) {
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
-    <p>${h(d.summary)}</p>
+    <p>${h(d.summary)}</p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
     <div class="links">${ext(r.website, "Primary source")}${r.github ? ext(r.github,"GitHub") : ""}
@@ -301,6 +307,8 @@ function comparePage() {
       <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button></th>`).join("")}</tr></thead>
     <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r =>
       `<td>${h(value(r) || "Unknown")}</td>`).join("")}</tr>`).join("")}
+      ${rows.some(r => r.details.advisory) ? `<tr><th scope="row">Advisory</th>${rows.map(r =>
+        `<td>${advisory(r) || "No assessment recorded"}</td>`).join("")}</tr>` : ""}
       <tr><th scope="row">Sources</th>${rows.map(r => `<td>${ext(r.website,"Publisher")} ${ext(r.guide,"Guide")}
         ${r.github ? ext(r.github,"Repository") : ""} ${r.details.releases ? ext(r.details.releases,"Releases") : ""}</td>`).join("")}</tr>
     </tbody></table></div>`}</div>`

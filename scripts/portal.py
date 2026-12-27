@@ -16,7 +16,7 @@ ROOT = catalog.ROOT
 SITE = ROOT / "site"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide".split()
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory".split()
 
 
 def route(article):

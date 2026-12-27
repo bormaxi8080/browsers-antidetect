@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Add [dated advisories](docs/research/privacy-advisories.md) to five product records, catalog views, comparisons and exports.
+
 - Publish the [OSINT Research Toolkit](https://browsers.osintech.dev/collections/osint-research-toolkit/) with 25 profiles and links from the library.
 
 - Add 17 resources and 14 sourced icons with a [browser selection guide](docs/research/osint-browsers.md) and [search index comparison](docs/research/search-engines-and-indexes.md).

@@ -12,6 +12,8 @@ Start with the question and the sensitivity of the material. A browser, a search
 
 [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php) is a Linux environment. Its [OSINT desktop features](https://tsurugi-linux.org/documentation_tsurugi_linux_special_features.php) organize tools. A menu change alone provides no isolation guarantee. The [Truth Hounds OSINT Tools Guide](https://truth-hounds.org/osint-tools/) is a separate Ukrainian-language reference.
 
+**Yandex Browser is unsafe for sensitive research under our editorial policy.** Read the [Android findings, reported cessation and scope](privacy-advisories.md#yandex-browser) before comparing products.
+
 ## Discovery and capture
 
 [Compare search indexes](search-engines-and-indexes.md). For each public source record the URL, UTC time, browser build, locale, extensions and visible limitations. Preserve a permitted snapshot and checksum alongside your notes. Minimize personal data and respect consent, access restrictions and retention rules.

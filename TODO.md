@@ -9,6 +9,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify operator support, image providers, API terms, retention and regional differences per search service before adding feature flags. Review search marks for product-specific alternatives to site favicons.
 - [ ] Check for dedicated artwork for the two editorial references. Retain book icons until then.
 
+## Privacy evidence follow-up
+
+- [ ] Track independent retests of current Android and desktop Yandex Browser, Edge device identifiers, Maxthon consent and UC Browser data protection. Record edition, policy and remediation before changing notices.
+- [ ] Confirm AdsPower incident scope and remediation against a first-party postmortem. Separate historic incidents from current behavior.
+- [ ] Finish a version-by-version review of other browsers, AI agents, hosted automation, profile managers and capture extensions. Prioritize permissions, publisher transfers, retention and update channel integrity. Record package IDs and dates for negative as well as positive findings. Absence of an advisory is not a safety rating.
+
 ## Browser Intelligence Database development plan
 
 The milestones below are proposed work, starting from [v1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1). Start with 1.9.0–1.12.0. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).

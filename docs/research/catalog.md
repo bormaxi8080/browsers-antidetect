@@ -38,8 +38,8 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [LibreWolf](https://librewolf.net/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Lunascape](https://www.lunascape.org/en/download) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Lynx](https://lynx.invisible-island.net/) | Alternative interface or engine | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Maxthon](https://www.maxthon.com/) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Maxthon](https://www.maxthon.com/) · **[Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope.](privacy-advisories.md#maxthon)** | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-27 |
+| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) · **[Historical privacy concern (2020). Researchers observed transmission of a device identifier.](privacy-advisories.md#microsoft-edge)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Min](https://minbrowser.org/) · [GitHub](https://github.com/minbrowser/min) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Mozilla Firefox](https://www.firefox.com/en-US/) · [GitHub](https://github.com/mozilla-firefox/firefox) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Mullvad Browser](https://mullvad.net/en/browser) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
@@ -60,18 +60,18 @@ Review dates refer to the source material. Inclusion carries no performance or s
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [The Hound](https://truth-hounds.org/the-hound/) | OSINT browser | [The Hound](../browsers/products/the-hound.md) | 2026-12-27 |
 | [Tor Browser](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [UC Browser](https://www.ucweb.com/) | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [UC Browser](https://www.ucweb.com/) · **[Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed.](privacy-advisories.md#uc-browser)** | Additional edition | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Vivaldi](https://vivaldi.com/features/) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 | [Waterfox](https://www.waterfox.com/) | Privacy and storage | [Browser directory](../browsers/directory.md) | 2026-12-15 |
-| [Yandex Browser](https://browser.yandex.com/) | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-15 |
+| [Yandex Browser](https://browser.yandex.com/) · **[Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified.](privacy-advisories.md#yandex-browser)** | Everyday browser | [Browser directory](../browsers/directory.md) | 2026-12-27 |
 | [Zen](https://zen-browser.app/) · [GitHub](https://github.com/zen-browser/desktop) | Workspaces and reading | [Browser directory](../browsers/directory.md) | 2026-12-15 |
 
 ## Antidetect browsers and profile tools
 
 | Source | Role | Guide | Reviewed |
 | --- | --- | --- | --- |
-| [AdsPower](https://help.adspower.com/docs/global_settings) | Managed profiles | [AdsPower](../antidetect/products/adspower.md) | 2026-12-15 |
+| [AdsPower](https://help.adspower.com/docs/global_settings) · **[Supply chain incident (January 2025). Compromised wallet extensions reached some users.](privacy-advisories.md#adspower)** | Managed profiles | [AdsPower](../antidetect/products/adspower.md) | 2026-12-27 |
 | [AliasMode](https://aliasmode.com/privacy/) · [GitHub](https://github.com/aliasmode/aliasmode) | Managed profiles | [AliasMode](../antidetect/products/aliasmode.md) | 2026-12-15 |
 | [Camoucat](https://camoubrowser.com/) (Camoufox) · [GitHub](https://github.com/daijro/camoucat) | Browser project | [Antidetect browsers and profiles](../antidetect/directory.md) | 2026-12-15 |
 | [CloakBrowser Manager](https://cloakbrowser.dev/manager/) | Managed profiles | [CloakBrowser Manager](../antidetect/products/cloakbrowser.md) | 2026-12-15 |

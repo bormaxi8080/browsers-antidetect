@@ -87,7 +87,7 @@ def publish_directory(out, data):
             if related[rid]:
                 details += "<h2>Comparisons</h2>" + " · ".join(related[rid])
             entries.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
-                           f'<p>{esc(summary)}</p></article>')
+                           f'<p>{esc(summary)}</p>{advisory(row)}</article>')
             page(f"resources/{rid}/", row["name"], summary, details, (label, path), True)
         page(path, label, f"{len(rows)} entries. {about}",
              link("../../" + interactive, "Filter in the interactive catalog →") +
@@ -120,6 +120,14 @@ def category_info(data, key):
     return data["groups"][key], key, NOTES[key], "#catalog?group=" + key
 
 
+def advisory(row):
+    note = row["details"].get("advisory")
+    if not note:
+        return ""
+    ref = link("../../guide/research/privacy-advisories/#" + row["id"], "Evidence and scope")
+    return f'<div class="advisory"><strong>{esc(note)}</strong> {ref}</div>'
+
+
 def profile(data, row):
     d = row["details"]
     body = facts([("Category", row["category"]), ("Publisher", d.get("publisher")),
@@ -136,7 +144,7 @@ def profile(data, row):
         for edition in d["variants"]:
             body += facts([("Platforms", edition["platforms"]), ("Engine", edition.get("engine")),
                            ("Runtime", edition.get("javascript"))])
-    return d["summary"], body
+    return d["summary"], advisory(row) + body
 
 
 def comparisons(page, data):
@@ -201,7 +209,7 @@ def publish_toolkit(page, data):
         for key in ids:
             row = rows[key]
             ref = link("../../resources/" + key + "/", row["name"])
-            body += f'<li>{ref} — {esc(row["details"]["summary"])}</li>'
+            body += f'<li>{ref} — {esc(row["details"]["summary"])}{advisory(row)}</li>'
         body += "</ul>"
     page("collections/" + slug, title,
          "Compare research environments, search providers and capture tools. Inclusion does not imply endorsement.", body)

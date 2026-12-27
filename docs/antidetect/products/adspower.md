@@ -28,3 +28,5 @@ Create a permissions table with separate read and write columns. An unchanged re
 This is a review of publisher materials. No independent audit or local product test is claimed. For legal ownership, incident history or a specific patch, record an explicit source and effective date before drawing a conclusion.
 
 [Comparison](../comparison.md) · [Profile security](../profile-security.md) · [Update checks](../update-security.md)
+
+See the [January 2025 wallet extension incident](../../research/privacy-advisories.md#adspower).

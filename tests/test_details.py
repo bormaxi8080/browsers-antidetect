@@ -37,3 +37,17 @@ class DetailTests(unittest.TestCase):
             for url in [*info.get("sources", []), info.get("releases")]:
                 if url:
                     self.assertTrue(any(p.startswith("data/") for p in sources[url.split("#")[0]]), key)
+
+class AdvisoryTests(unittest.TestCase):
+    def test_advisories_need_evidence_and_plain_text(self):
+        for obj in ({"advisory": "Unverified"}, {"advisory": "<script>", "sources": ["https://example.com/"]}):
+            with self.assertRaises(ValueError):
+                check_details(obj, "sample")
+
+    def test_advisories_are_scoped(self):
+        _, rows = load_catalog()
+        notes = {k: v["details"]["advisory"] for k, v in rows.items() if "advisory" in v["details"]}
+        self.assertEqual(set(notes), {"yandex-browser", "microsoft-edge", "uc-browser", "maxthon", "adspower"})
+        self.assertIn("stopped", notes["yandex-browser"])
+        self.assertNotIn("yandex-search", notes)
+        self.assertIn("Supply chain", notes["adspower"])

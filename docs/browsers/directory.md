@@ -12,12 +12,12 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Chromium](https://www.chromium.org/chromium-projects/) | Open-source browser project behind Chrome and several other distributions. | Identify what came from upstream and what the distributor added. |
 | [Mozilla Firefox](https://www.firefox.com/en-US/) | Reader View simplifies articles. Picture-in-Picture detaches video from a tab. | Compare extracted article text with the original page. |
 | [Apple Safari](https://www.apple.com/safari/) | Tab Groups organize pages. Profiles separate browsing contexts. | Test a named Apple OS and Safari release together. |
-| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Vertical tabs move tab management into a side pane. | Check how much horizontal space remains for a page. |
+| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Vertical tabs move tab management into a side pane. | Check how much horizontal space remains for a page. **[Historical privacy notice](../research/privacy-advisories.md#microsoft-edge)** |
 | [Opera](https://www.opera.com/features) | Tab Islands, workspaces and sidebar apps group related work. | Distinguish tab organization from storage separation. |
 | [Opera GX](https://www.opera.com/gx) | Offers CPU and memory limits alongside a customizable sidebar. | Record resource settings when comparing page performance. |
 | [Vivaldi](https://vivaldi.com/features/) | Workspaces, tab stacks and a feed reader support research across many sources. | Compare an article delivered by a feed with the web version. |
 | [Samsung Browser](https://www.samsung.com/us/apps/samsung-browser/) | Cross-device browsing, Secret Mode and content blocking on supported devices. | Distinguish the Samsung app from a WebView embedded in another app. |
-| [Yandex Browser](https://browser.yandex.com/) | The publisher describes built-in warnings about suspected phishing pages. | Record whether a message comes from the browser or the page itself. |
+| [Yandex Browser](https://browser.yandex.com/) | The publisher describes built-in warnings about suspected phishing pages. | Record whether a message comes from the browser or the page itself. **[Unsafe for sensitive research](../research/privacy-advisories.md#yandex-browser)** |
 
 ## Privacy and storage
 
@@ -78,10 +78,10 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | Browser | What to record |
 | --- | --- |
 | [iCab for Mac](https://www.icab.de/) | The publisher documents kiosk mode. Keep the Mac edition separate from iCab Mobile. |
-| [Maxthon](https://www.maxthon.com/) | Offers cross-device synchronization. Record the account setting and platform of each copy. |
+| [Maxthon](https://www.maxthon.com/) | Offers cross-device synchronization. Record the account setting and platform of each copy. **[Historical privacy notice](../research/privacy-advisories.md#maxthon)** |
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | The Linux release notice identifies a Chromium baseline. Check every other platform against its own notice. |
 | [Lunascape](https://www.lunascape.org/en/download) | The publisher separates desktop and mobile downloads. Identify the edition before citing historical features. |
-| [UC Browser](https://www.ucweb.com/) | The publisher offers desktop and mobile entry points. Record the store, region and edition with a feature claim. |
+| [UC Browser](https://www.ucweb.com/) | The publisher offers desktop and mobile entry points. Record the store, region and edition with a feature claim. **[Historical privacy notice](../research/privacy-advisories.md#uc-browser)** |
 | [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Fedora describes a Firefox ESR derivative with bundled extensions. Record the distribution revision separately. |
 | [FREE Browser](https://github.com/woheller69/browser) | The project documents script support and cookie banner controls. Match the repository owner when comparing products with similar names. |
 | [Nook](https://github.com/nook-browser/Nook) | The publisher distinguishes Mac beta builds from releases. Record hardware requirements and the exact channel. |

@@ -61,7 +61,7 @@
   engine: "Blink or Gecko (per browser family)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/antidetect/products/adspower.md
   inventory: ["B002"]
   details:
@@ -69,7 +69,8 @@
     publisher: "AdsPower"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     storage: ["Cloud"]
-    sources: ["https://www.adspower.com/download", "https://help.adspower.com/docs/creating_browser_profiles", "https://help.adspower.com/docs/global_settings", "https://www.adspower.com/release"]
+    advisory: "Supply chain incident (January 2025). Compromised wallet extensions reached some users."
+    sources: ["https://www.adspower.com/download", "https://help.adspower.com/docs/creating_browser_profiles", "https://help.adspower.com/docs/global_settings", "https://www.adspower.com/release", "https://metamask.com/en-GB/news/metamask-security-report-january-2025"]
 
 - id: gologin
   name: GoLogin

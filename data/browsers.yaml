@@ -85,7 +85,7 @@
   engine: "Blink (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B037"]
   details:
@@ -95,7 +95,8 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
-    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/"]
+    advisory: "Historical privacy concern (2020). Researchers observed transmission of a device identifier."
+    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf"]
 
 - id: opera
   name: Opera
@@ -171,11 +172,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B106"]
   details:
     summary: "Browser with built-in checks for suspected phishing pages."
+    advisory: "Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified."
+    sources: ["https://localmess.github.io/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf"]
 
 - id: duckduckgo
   name: DuckDuckGo
@@ -734,11 +737,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B060"]
   details:
     summary: "Cross-device browser with optional synchronization across operating systems."
+    advisory: "Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope."
+    sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml"]
 
 - id: srware-iron
   name: "SRWare Iron for Linux"
@@ -776,11 +781,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B098"]
   details:
     summary: "Browser with separate desktop and mobile distribution channels."
+    advisory: "Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed."
+    sources: ["https://citizenlab.ca/research/a-tough-nut-to-crack-look-privacy-and-security-issues-with-uc-browser/"]
 
 - id: gnu-icecat
   name: "GNU IceCat (Fedora package)"

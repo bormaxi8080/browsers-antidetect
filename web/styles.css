@@ -296,3 +296,8 @@ main.directory article p {margin:0;font-size:15px}
 main.directory dl {display:grid;grid-template-columns:minmax(90px,1fr) 3fr;gap:12px;margin:24px 0}
 main.directory dt {color:var(--sub,var(--dim))}
 main.directory dd {margin:0;font-weight:600}
+
+.advisory{margin:12px 0;padding:12px;border-left:4px solid #c04818;border-radius:6px;background:#fff0dd;color:#702905;font-size:14px;line-height:1.5}
+[data-theme=dark] .advisory{background:#41251b;color:#ffe1c4;border-color:#ffa566}
+.advisory a,main.directory .advisory a{color:inherit;text-decoration:underline}
+.list .card .advisory{grid-column:1/-1}

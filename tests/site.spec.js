@@ -342,3 +342,16 @@ test("toolkit groups 25 unique local profiles and links the guide", async ({page
   await page.getByRole("link", {name: "Read the browser selection guide"}).click()
   await expect(page.locator("h1").first()).toContainText("Choosing a browser for OSINT")
 })
+
+test("advisories link to scoped evidence in both catalog views", async ({page}) => {
+  await page.goto("./#catalog?q=yandex")
+  await expect(page.locator(".card .advisory")).toHaveCount(1)
+  await expect(page.locator(".advisory")).toContainText("Unsafe for sensitive research")
+  await page.goto("./#resource/yandex-browser")
+  await expect(page.locator(".panel .advisory")).toContainText("stopped")
+  for (const key of ["yandex-browser", "microsoft-edge", "adspower", "maxthon", "uc-browser"]) {
+    await page.goto("./resources/" + key + "/")
+    await page.locator(".advisory a").click()
+    await expect(page.locator("h2#" + key)).toBeVisible()
+  }
+})
