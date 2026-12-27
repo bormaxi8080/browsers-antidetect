@@ -118,6 +118,31 @@ const flags=()=>[document.cookie.includes("lab=Cookie763"),
                  localStorage.getItem("lab")==="Local763",
                  sessionStorage.getItem("lab")==="Session763"].map(Number).join("");
 fetch("/state/"+(first?"seed":"check")+"/"+flags());
+// Check durable browser APIs separately from cookie and DOM storage.
+async function cacheFlag(){
+ const cache=await caches.open("fixture");
+ if(first)await cache.put("/mark",new Response("Synthetic"));
+ const item=await cache.match("/mark");
+ return Number(!!item && await item.text()==="Synthetic");
+}
+function idbFlag(){
+ return new Promise((resolve,reject)=>{
+  const request=indexedDB.open("fixture",1);
+  request.onupgradeneeded=()=>request.result.createObjectStore("store");
+  request.onerror=reject;
+  request.onsuccess=()=>{
+   const db=request.result;
+   const tx=db.transaction("store",first?"readwrite":"readonly");
+   const store=tx.objectStore("store");
+   if(first)store.put("Synthetic","mark");
+   const read=store.get("mark");
+   tx.oncomplete=()=>{db.close();resolve(Number(read.result==="Synthetic"));};
+   tx.onabort=reject;
+  };
+ });
+}
+Promise.all([idbFlag().catch(()=>"X"),cacheFlag().catch(()=>"X")])
+ .then(result=>fetch("/state/durable/"+result.join("")));
 const watching = location.pathname==="/watch";
 setInterval(()=>fetch(watching?"/watch-pulse":"/pulse"),5000);
 if (watching) setTimeout(()=>fetch("/state/later/"+flags()),40000);
@@ -173,6 +198,8 @@ def inspect_profile(folder):
 def duration_trial(root, exe, sink, endpoint, mode):
     import ctypes as c
     base = "http://" + endpoint
+    storage = mode.startswith("storage-")
+    mode = mode.removeprefix("storage-")
     ember = mode in ("ember", "overlap")
     with tempfile.TemporaryDirectory(dir=root, ignore_cleanup_errors=True) as tmp:
         folder = Path(tmp)
@@ -211,6 +238,9 @@ def duration_trial(root, exe, sink, endpoint, mode):
                 if stage == "check":
                     time.sleep(12)
                     snapshot("reopened")
+                elif storage and not ember:
+                    time.sleep(20)
+                    snapshot("storage")
                 elif mode == "overlap":
                     time.sleep(32)
                     snapshot("seed-only")
@@ -290,7 +320,7 @@ def observe(root):
                     except FileNotFoundError:
                         saved[name] = None
                     winreg.SetValueEx(settings, name, 0, typ, value)
-                if sys.argv[1] in ("normal", "private", "ember", "overlap", "mutations"):
+                if sys.argv[1] != "observe":
                     return duration_trial(root, exe, sink, endpoint, sys.argv[1])
                 for mode in ("baseline", "fresh", "updates-off", "private", "page", "private-page",
                              "empty", "bookmark", "private-bookmark"):
@@ -343,7 +373,8 @@ if __name__ == "__main__":
     # No credentials or user profiles are needed for these tests.
     if sys.argv[1] == "download":
         download(Path(os.environ["RUNNER_TEMP"]))
-    elif sys.argv[1] in {"observe", "normal", "private", "ember", "overlap", "mutations"}:
+    elif sys.argv[1] in {"observe", "normal", "private", "ember", "overlap", "mutations",
+                         "storage-normal", "storage-private", "storage-ember"}:
         observe(Path(os.environ["RUNNER_TEMP"]))
     else:
         sys.exit("Unknown test scenario")
