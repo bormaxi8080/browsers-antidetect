@@ -19,8 +19,14 @@ def facts(fields):
     return "<dl>" + "".join(rows) + "</dl>"
 
 
+def social_preview(home):
+    """Reuse the static catalog metadata for crawlers that do not run JavaScript."""
+    return home.split("<!-- social preview -->", 1)[1].split("<!-- end social preview -->", 1)[0].strip()
+
+
 def publish_directory(out, data):
     home = (out / "index.html").read_text(encoding="utf-8")
+    preview = social_preview(home)
     network = re.search(r'<div class="os-network".*?</div>', home, re.S).group()
     beacon = re.search(r"<script>\s*if \(location.origin.*?</script>", home, re.S).group()
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -60,7 +66,7 @@ def publish_directory(out, data):
 <meta name="description" content="{esc(summary)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(summary)}">
-<meta name="twitter:card" content="summary">
+{preview}
 <script type="application/ld+json">{metadata}</script>
 <link rel="icon" href="{root}{ICON}"><link rel="stylesheet" href="{root}{CSS}">
 {beacon}</head><body>{network}<main id="{MAIN}" class="directory">

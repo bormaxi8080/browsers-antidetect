@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Use the project globe for social previews across the catalog, directory and field guide.
+
 - Document Madify 1.2.3 session recovery, readable profile traces and shared storage across overlapping Ember tabs. Publish Windows measurements and regression tests.
 
 - Document Madify Ember storage sharing, private-window cleanup, ten-minute Windows network controls and translation after page changes.

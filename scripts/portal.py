@@ -10,7 +10,7 @@ import tempfile
 from urllib.parse import unquote
 
 from scripts import catalog, icons
-from scripts.directory import publish_directory
+from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
 SITE = ROOT / "site"
@@ -135,6 +135,7 @@ def assemble(out):
     shutil.copytree(SITE, out / "guide", ignore=shutil.ignore_patterns("*.pyc", "__pycache__", ".*"))
     # Reuse the catalog switcher on every generated guide page.
     home = (WEB / "index.html").read_text(encoding="utf-8")
+    preview = social_preview(home)
     switcher = re.search(r'<div class="os-network".*?</div>', home, re.S).group()
     styles = (WEB / "styles.css").read_text(encoding="utf-8")
     (out / "network.css").write_text(styles[styles.index("/* OSINTech project navigation"):], encoding="utf-8")
@@ -152,7 +153,7 @@ def assemble(out):
     for path in pages:
         page = out / route(path) / "index.html"
         html = page.read_text(encoding="utf-8")
-        html = html.replace("</head>", beacon + "</head>", 1)
+        html = html.replace("</head>", preview + "\n" + beacon + "</head>", 1)
         # Preserve repository links without the theme's live stars/releases API calls.
         html = html.replace(' data-md-component="source"', "")
         anchors[route(path)] = set(re.findall(r' id="([^"]+)"', html))

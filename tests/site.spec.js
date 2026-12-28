@@ -364,3 +364,22 @@ test("advisories link to scoped evidence in both catalog views", async ({page}) 
     await expect(page.locator("h2#" + key)).toBeVisible()
   }
 })
+
+test("social crawlers see the project globe without JavaScript", async ({browser, baseURL}) => {
+  const page = await browser.newPage({javaScriptEnabled: false})
+  const image = "https://browsers.osintech.dev/assets/brand-preview.png"
+  try {
+    for (const path of ["", "guide/", "resources/madify/"]) {
+      await page.goto(new URL(path, baseURL).href)
+      await expect(page.locator('head meta[property="og:image"]')).toHaveAttribute("content", image)
+      await expect(page.locator('head meta[name="twitter:image"]')).toHaveAttribute("content", image)
+      if (!path) {
+        const logo = page.locator("body img").first()
+        await expect(logo).toHaveAttribute("src", "assets/brand-preview.png")
+        expect(await logo.evaluate(img => [img.naturalWidth, img.naturalHeight])).toEqual([1024, 1024])
+      }
+    }
+  } finally {
+    await page.close()
+  }
+})
