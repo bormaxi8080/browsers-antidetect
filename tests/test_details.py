@@ -83,6 +83,15 @@ class DetailTests(unittest.TestCase):
         self.assertTrue(any(url.startswith("https://www.irf.ua/") for url in info["sources"]))
         self.assertNotIn("channels", info)
 
+    def test_hound_current_builds_require_independent_evidence(self):
+        _, rows = load_catalog()
+        info = rows["the-hound"]["details"]
+        self.assertNotIn("releases", info)
+        self.assertIn("Persistence after restart was not tested", " ".join(info["storage"]))
+        self.assertEqual({p for variant in info["variants"] for p in variant["platforms"]},
+                         {"Windows", "macOS"})
+        self.assertTrue(all(v["engine"] is None for v in info["variants"]))
+
     def test_icecat_local_files_do_not_establish_active_path(self):
         import json
         from pathlib import Path

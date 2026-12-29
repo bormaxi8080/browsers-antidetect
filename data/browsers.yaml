@@ -1268,9 +1268,9 @@
   article: docs/browsers/products/the-hound.md
   inventory: []
   details:
-    summary: "Truth Hounds described a customized LibreWolf profile in March 2024. The publisher lists Windows and macOS. Current builds and update channels remain unverified."
+    summary: "The March 2024 demonstration shows LibreWolf and a saved login. Truth Hounds lists Windows and macOS without specifying current build numbers or release channels."
     publisher: Truth Hounds Investigations Department
-    storage: ["Windows Standard (April 2024 partner report) — cookies and search history cleared on close. Current profile persistence unverified.", "March 2024 presentation — local profile import on macOS and retention of manually added login entries"]
+    storage: ["Windows Standard (April 2024 partner report) — cookies and search history cleared on close. Current profile persistence unverified.", "March 2024 — local profile import on macOS described, manually added login entries shown. Persistence after restart was not tested."]
     variants:
     - platforms:
       - Windows
