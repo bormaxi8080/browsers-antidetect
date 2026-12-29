@@ -105,6 +105,8 @@ def check_details(info, label):
     if "renderingMode" in info or "pageProcessing" in info:
         require("pageProcessing" in info and info.get("renderingMode") in
                 ("On device", "Gateway reader", "Remote display"), f"{label} invalid rendering mode")
+    if info.get("integration") == "Browser mode" or info.get("kioskType") == "Browser mode":
+        require(info.get("integration") == info.get("kioskType"), f"{label} inconsistent browser mode")
     if "handheldUse" in info or "handheldType" in info:
         require("handheldUse" in info and info.get("handheldType") in
                 ("Desktop browser", "Enterprise browser", "Web client"), f"{label} invalid handheld application")
@@ -112,7 +114,7 @@ def check_details(info, label):
         require(info["consoleType"] in ("Home console", "Handheld", "Hybrid"), f"{label} invalid console type")
     if DEVICE_FIELDS.keys() & info.keys():
         require({"deviceFamily", "integration"} <= info.keys() and info.get("sources") and info.get("variants")
-                and info["integration"] in {"Built-in", "Platform app", "Installable", "Physical media", "Web runtime"}
+                and info["integration"] in {"Built-in", "Platform app", "Installable", "Physical media", "Web runtime", "Browser mode"}
                 and all(plain(info[k]) for k in DEVICE_FIELDS if k in info), f"{label} invalid device evidence")
     if IAB_FIELDS.keys() & info.keys():
         require({"hostApp", "implementation"} <= info.keys() and info.get("sources") and info.get("variants")

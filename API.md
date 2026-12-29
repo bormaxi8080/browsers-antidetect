@@ -70,4 +70,6 @@ Use `category=Microcontroller Browsers` with `renderingMode` (On device, Gateway
 
 Filter `category=Kiosk Browsers` by `kioskType` (Dedicated app, Browser mode or Managed web app). The `sessionControl` field describes documented controls and prerequisites. Both fields appear in details and CSV. A timeout alone gives no assurance of data removal.
 
+The `Browser mode` integration refers to a configuration of an existing browser. ChromeOS web kiosks use `Web runtime` integration with the `Managed web app` deployment. Count deployment profiles separately from distinct browser products.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

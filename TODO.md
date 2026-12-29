@@ -45,7 +45,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify the missing Babe32 license file, find dedicated Microbrowser and Tab5 Web Display marks and check the supported physical panel revisions. Confirm link navigation in signalwerk/mini-browser before inclusion.
 - [x] Compare dedicated kiosk applications for Android and iPad with edition-specific store artwork.
 - [ ] Verify the current Kiosk Pro Lite engine after the version 12 changes. Test exit restrictions, idle resets and storage on managed devices before making isolation claims.
-- [ ] Cover kiosks and embedded runtimes separately.
+- [x] Separate browser modes and managed ChromeOS web deployments from dedicated applications.
+- [ ] Verify download retention, crash recovery, permission prompts and relaunch on managed hardware. Review Porteus Kiosk, SiteKiosk, KioWare, SureFox and current iCab kiosk controls separately.
+- [ ] Cover embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -324,6 +326,9 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+- [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
+- [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
+- [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?
 - [ ] [Kiosk Pro Lite](https://apps.apple.com/us/app/kiosk-pro-lite/id409906264) — Which visitor form data persists after the Lite idle timer returns to the start?
 - [ ] [Kiosk Browser Lockdown](https://play.google.com/store/apps/details?id=com.procoit.kioskbrowser&hl=en_US) — Does the installed standalone edition remove form data and cookies on timeout?
 - [ ] [Fully Kiosk Browser & Lockdown](https://www.fully-kiosk.com/) — Which WebView data survives an idle reload under each clearing option?

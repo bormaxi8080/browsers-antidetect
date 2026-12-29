@@ -2113,3 +2113,90 @@
     kioskType: Dedicated app
     sessionControl: An idle timer returns visitors to the starting point. Preventing exit requires a separate restriction through Guided Access or supervised Single App Mode.
     deviceMaker: Apple
+- id: edge-kiosk
+  name: Microsoft Edge kiosk mode
+  category: Kiosk Browsers
+  website: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode
+  github: null
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: Edge offers full-screen signage for one site and a public browsing mode with multiple tabs. Both use InPrivate sessions.
+    channels:
+    - Microsoft Edge for Windows
+    variants:
+    - platforms:
+      - Windows
+      engine: Blink
+      javascript: null
+    sources:
+    - https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode
+    deviceFamily: Windows kiosks
+    integration: Browser mode
+    kioskType: Browser mode
+    sessionControl: A configured idle timeout closes Edge. Automatic relaunch requires a separate mechanism such as Windows Assigned Access.
+- id: firefox-kiosk
+  name: Firefox kiosk mode
+  category: Kiosk Browsers
+  website: https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode
+  github: https://github.com/mozilla-firefox/firefox
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: Firefox hides browser controls for full-screen use. The macOS system menu remains available. Linux requires a desktop without a unified menu.
+    channels:
+    - Firefox desktop
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Gecko
+      javascript: null
+    sources:
+    - https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode
+    - https://github.com/mozilla-firefox/firefox
+    deviceFamily: Desktop kiosks
+    integration: Browser mode
+    kioskType: Browser mode
+    sessionControl: Private browsing is a separate launch option. Mozilla recommends a private window and restrictions on keyboard access for public use.
+    model: Open source
+- id: chromeos-web-kiosk
+  name: ChromeOS web kiosk
+  category: Kiosk Browsers
+  website: https://support.google.com/chrome/a/answer/9781496?hl=en
+  github: null
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Administrators can assign a website, progressive web app or isolated web app to a managed ChromeOS kiosk.
+    channels:
+    - Google Admin console
+    variants:
+    - platforms:
+      - ChromeOS
+      engine: Blink
+      javascript: null
+    sources:
+    - https://support.google.com/chrome/a/answer/9781496?hl=en
+    deviceFamily: Managed ChromeOS devices
+    integration: Web runtime
+    kioskType: Managed web app
+    sessionControl: Google documents automatic permission grants for the configured origin, including camera and microphone access without a visitor prompt. Review additional allowed origins for sites and
+      PWAs.
+    hardwareRequirements: Managed ChromeOS device

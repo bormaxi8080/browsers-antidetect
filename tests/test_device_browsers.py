@@ -241,3 +241,13 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(rows["fully-kiosk-browser"]["kioskType"], "Dedicated app")
         self.assertIn("Guided Access", rows["kiosk-pro-lite"]["sessionControl"])
         self.assertFalse(rows["paperweb"]["kioskType"])
+
+    def test_kiosk_modes_reuse_browser_marks(self):
+        for key, base in (("edge-kiosk", "microsoft-edge"), ("firefox-kiosk", "mozilla-firefox"),
+                          ("chromeos-web-kiosk", "google-chrome")):
+            row = self.rows[key]
+            src = catalog.ROOT / "web" / row["icon"]["src"]
+            self.assertEqual(src.read_bytes(), (src.parents[1] / "browsers" / (base + ".png")).read_bytes())
+        self.assertEqual(self.rows["chromeos-web-kiosk"]["details"]["integration"], "Web runtime")
+        with self.assertRaisesRegex(ValueError, "inconsistent browser mode"):
+            catalog.check_details(self.rows["edge-kiosk"]["details"] | {"integration": "Installable"}, "Edge")

@@ -2235,3 +2235,27 @@ logos:
     sha256: a3536a27a1c529b06b50929b4209ce582c5b32c4abb671b6e958e96b5c005108
     usage: identification
     note: Apple App Store icon for Lite, ID 409906264.
+
+  edge-kiosk:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7
+    reviewed: '2026-12-30'
+    sha256: c1297d9d3b478a1f1a4015146a2d25a3ff260379963ca833cd4415f08471257b
+    usage: identification
+    note: Microsoft Edge product mark for its Windows kiosk mode.
+
+  firefox-kiosk:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10
+    reviewed: '2026-12-30'
+    sha256: 5fe5bb1300688feba171bb269db6411ee92923d454f0e30f605e245aef81f8c4
+    usage: identification
+    note: Firefox product mark for its desktop kiosk mode.
+
+  chromeos-web-kiosk:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0
+    reviewed: '2026-12-30'
+    sha256: 9eaac4e67bbf412b348b6ee88c2fa8b5438a50e90492aedd927ce11f1b48075f
+    usage: identification
+    note: Chrome browser mark for managed ChromeOS web kiosks. Individual sites may supply different artwork.

@@ -554,6 +554,10 @@ Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser r
 
 [Compare dedicated apps](https://browsers.osintech.dev/#compare?ids=fully-kiosk-browser,kiosk-browser-lockdown,kiosk-pro-lite)
 
+[Compare browser modes and managed web apps](https://browsers.osintech.dev/#compare?ids=edge-kiosk,firefox-kiosk,chromeos-web-kiosk)
+
+Use **Kiosk deployment** to distinguish a dedicated application from a launch mode of an existing browser or a web app assigned to a managed device. Edge and Firefox use their regular product icons. The Chrome mark identifies the platform browser for the ChromeOS deployment. A managed site can have its own icon.
+
 For a shared terminal, check three things separately. Which sites can the visitor open? What keeps them inside the app? What happens to the previous visitor’s data? An idle timer may simply return to the first page. Confirm cookie, form and file cleanup on the deployed configuration before letting visitors enter personal data.
 
 ### Fully Kiosk Browser & Lockdown
@@ -573,3 +577,21 @@ ProCo IT provides a restricted browser for public terminals and digital signs. T
 Kiosk Pro Lite presents web content and forms on an iPad. Operators can restrict navigation or disable touch for signage. An idle timer returns visitors to the starting point. Preventing exit requires a separate restriction through Guided Access or supervised Single App Mode.
 
 [Source 1](https://apps.apple.com/us/app/kiosk-pro-lite/id409906264) · [Source 2](https://www.kioskgroup.com/software)
+
+### Microsoft Edge kiosk mode
+
+Edge offers full-screen signage for one site and a public browsing mode with multiple tabs. Both use InPrivate sessions. A configured idle timeout closes Edge. Automatic relaunch requires a separate mechanism such as Windows Assigned Access.
+
+[Source 1](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode)
+
+### Firefox kiosk mode
+
+Firefox hides browser controls for full-screen use. The macOS system menu remains available. Linux requires a desktop without a unified menu. Private browsing is a separate launch option. Mozilla recommends a private window and restrictions on keyboard access for public use.
+
+[Source 1](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) · [Source 2](https://github.com/mozilla-firefox/firefox)
+
+### ChromeOS web kiosk
+
+Administrators can assign a website, progressive web app or isolated web app to a managed ChromeOS kiosk. Google documents automatic permission grants for the configured origin, including camera and microphone access without a visitor prompt. Review additional allowed origins for sites and PWAs.
+
+[Source 1](https://support.google.com/chrome/a/answer/9781496?hl=en)

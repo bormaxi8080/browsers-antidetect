@@ -1064,3 +1064,17 @@ test("dedicated kiosks show store artwork and visitor session controls", async (
     await expect(page.locator("table")).toContainText(label)
   }
 })
+
+test("kiosk modes and managed apps retain distinct scopes on reload", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers"
+  await page.goto(url + "&kioskType=Browser+mode")
+  await expect(page.locator(".card")).toHaveCount(2)
+  await page.goto(url + "&kioskType=Managed+web+app")
+  await page.reload()
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("ChromeOS web kiosk")
+  await page.goto("./#compare?ids=edge-kiosk,firefox-kiosk,chromeos-web-kiosk")
+  for (const label of ["Browser mode", "Managed web app", "Assigned Access", "private window", "microphone"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+})

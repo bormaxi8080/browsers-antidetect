@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 323 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 326 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 111 |
+| Open question | 114 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -97,6 +97,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) | Open question | Which items persist on the SD card after history deletion? |
 | [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) | Open question | Which browser preferences persist across console profiles? |
 | [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) | Open question | Which origin data is shared across Wii U users? |
+| [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) | Open question | How do origin grants and stored site data change after a managed device restarts? |
+| [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) | Open question | What persists if the kiosk process terminates before a private session closes? |
+| [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) | Open question | Which downloads remain after timeout under each Windows policy? |
 | [Kiosk Pro Lite](https://apps.apple.com/us/app/kiosk-pro-lite/id409906264) | Open question | Which visitor form data persists after the Lite idle timer returns to the start? |
 | [Kiosk Browser Lockdown](https://play.google.com/store/apps/details?id=com.procoit.kioskbrowser&hl=en_US) | Open question | Does the installed standalone edition remove form data and cookies on timeout? |
 | [Fully Kiosk Browser & Lockdown](https://www.fully-kiosk.com/) | Open question | Which WebView data survives an idle reload under each clearing option? |

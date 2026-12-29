@@ -292,3 +292,6 @@ The chip outline represents the platform. The following notes distinguish launch
 - [Fully Kiosk Browser & Lockdown](https://play-lh.googleusercontent.com/L2wK19gzxnI5Jf7eja4tx-ywxbc-Lef40WcufBjRf0c5ivtYzlKd_BcsOzDgbCMa4LnYaxfjvqDssRawpUw7WQ=s192) · Fully Factory GmbH · Google Play icon for de.ozerov.fully.
 - [Kiosk Browser Lockdown](https://play-lh.googleusercontent.com/M09MaSddz2EPOSAB_Yqm0W01K2YkC_e3xdCGWYzDQpOBFtNag9TvhInBZ3tYVow2uDO-t2BGeYR5IQlIgTSq2Q=s192) · ProCo IT · Google Play icon for com.procoit.kioskbrowser.
 - [Kiosk Pro Lite](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/74/eb/ae74ebe2-a0f6-d152-c298-15a873c00bc1/Placeholder.mill/200x200Icon.ApSiOS01-75.webp) · Kiosk Group, Inc. · Apple App Store icon for Lite, ID 409906264.
+- [Microsoft Edge kiosk mode](https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7) · Microsoft · Microsoft Edge product mark for its Windows kiosk mode.
+- [Firefox kiosk mode](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox product mark for its desktop kiosk mode.
+- [ChromeOS web kiosk](https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0) · Google · Chrome browser mark for managed ChromeOS web kiosks. Individual sites may supply different artwork.
