@@ -108,6 +108,11 @@ nav:
       - Incogniton: antidetect/products/incogniton.md
       - Dolphin Anty: antidetect/products/dolphin-anty.md
       - Donut Browser: antidetect/products/donut-browser.md
+      - Camoucat: antidetect/products/camoucat.md
+      - Firefox Multi-Account Containers: antidetect/products/firefox-multi-account-containers.md
+      - Ghost Browser: antidetect/products/ghost-browser.md
+      - MoreLogin: antidetect/products/morelogin.md
+      - SessionBox: antidetect/products/sessionbox.md
   - Fingerprinting reference:
       - Web observations: fingerprinting/web-observations.md
       - Headers and locale: fingerprinting/headers-locale.md

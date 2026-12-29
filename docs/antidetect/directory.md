@@ -4,7 +4,7 @@ A browser build determines which code runs. A profile manager decides how saved 
 
 The entries below summarize publisher documentation reviewed on 15 December 2026. They describe product scope and data handling. We did not install the products, audit their security or test claims about how sites classify visits.
 
-[Compare all ten reviews](comparison.md) · [Terminology](terminology.md) · [Profile security](profile-security.md) · [Update evidence](update-security.md)
+[Compare all fifteen reviews](comparison.md) · [Terminology](terminology.md) · [Profile security](profile-security.md) · [Update evidence](update-security.md)
 
 ## Kameleo, Cloak and AliasMode
 
@@ -27,16 +27,16 @@ The entries below summarize publisher documentation reviewed on 15 December 2026
 | [Incogniton](https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data) · [Review](products/incogniton.md) | Its backup guide covers local data when cloud saving is disabled. | Who is responsible for local backups and recovery? |
 | [Dolphin Anty](https://dolphin-anty.com/) · [Review](products/dolphin-anty.md) | Describes profile sharing, transfers and permission controls for teams. | Distinguish temporary access from transfer of control. Ask which audit records remain. |
 | [Donut Browser](https://donutbrowser.com/) · [Review](products/donut-browser.md) | The publisher describes local profiles, optional encrypted sync and a self-hosted sync service. | Record who operates the service and where any backups are kept. |
-| [MoreLogin](https://www.morelogin.com/) | Combines isolated browser profiles, cloud browsers, team permissions and hosted Android devices. | A cloud phone and a browser profile have different storage and execution boundaries. Name the product surface precisely. |
+| [MoreLogin](https://www.morelogin.com/) · [Review](products/morelogin.md) | Combines isolated browser profiles, cloud browsers, team permissions and hosted Android devices. | A cloud phone and a browser profile have different storage and execution boundaries. Name the product surface precisely. |
 
 ## Adjacent tools and important distinctions
 
 | Project | Why it appears here |
 | --- | --- |
-| [Camoucat (formerly Camoufox)](https://camoubrowser.com/) | CamouBrowser describes Camoucat as its Firefox-based browser and lists Camouwolf, a separate Chromium-based project, as a preview. Preserve the old name when citing earlier releases. |
-| [SessionBox](https://sessionbox.io/) | Describes separate sessions in the same browser window. Use it as a comparison when the requirement is simultaneous sign-in. |
-| [Ghost Browser](https://ghostbrowser.com/) | Lets a QA team view several application roles side by side. Determine what persists after a session ends. |
-| [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) | A Mozilla extension separates site state into color-coded tabs. It provides a useful baseline for comparing storage isolation. |
+| [Camoucat (formerly Camoufox)](https://camoubrowser.com/) · [Review](products/camoucat.md) | CamouBrowser describes Camoucat as its Firefox-based browser and lists Camouwolf, a separate Chromium-based project, as a preview. Preserve the old name when citing earlier releases. |
+| [SessionBox](https://sessionbox.io/) · [Review](products/sessionbox.md) | Describes separate sessions in the same browser window. Use it as a comparison when the requirement is simultaneous sign-in. |
+| [Ghost Browser](https://ghostbrowser.com/) · [Review](products/ghost-browser.md) | Lets a QA team view several application roles side by side. Determine what persists after a session ends. |
+| [Firefox Multi-Account Containers](https://support.mozilla.org/en-US/kb/containers) · [Review](products/firefox-multi-account-containers.md) | A Mozilla extension separates site state into color-coded tabs. It provides a useful baseline for comparing storage isolation. |
 | [Playwright browser contexts](https://playwright.dev/docs/browser-contexts) | Independent test sessions provide a baseline for checking how a site behaves with fresh state. |
 
 ## How to compare two products fairly

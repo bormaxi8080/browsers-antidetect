@@ -34,7 +34,7 @@ Published entries link to catalog records. Referenced entries have a guide citat
 | B021 | Browserling | [Browserling](../docs/automation/remote-browsers.md) |
 | B022 | Browser Release Calendar | [Browser Release Calendar](../docs/browsers/releases.md) |
 | B024 | Browser versions | [Browser Versions](../docs/browsers/releases.md) |
-| B028 | Camoufox | [Camoucat](../docs/antidetect/directory.md) |
+| B028 | Camoufox | [Camoucat](../docs/antidetect/products/camoucat.md) |
 | B031 | Comet | [Comet](../docs/automation/agents-and-mcp.md) |
 | B033 | Dia | [Dia](../docs/browsers/directory.md) |
 | B035 | Donut Browser | [Donut Browser](../docs/antidetect/products/donut-browser.md) |

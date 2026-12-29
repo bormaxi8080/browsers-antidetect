@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Link all fifteen profile tools to individual reviews covering storage, access and recovery boundaries.
+
 - Cite 14 additional bookmarks in the field guide and track these separately from catalog entries.
 
 - Document desktop editions for Opera GX and MoreLogin. Link Firefox Focus engine history and reconcile the Arc retirement notice.

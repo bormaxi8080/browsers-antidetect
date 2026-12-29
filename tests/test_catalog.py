@@ -18,6 +18,15 @@ class GuideTests(unittest.TestCase):
         cls.entries = catalog.load_inventory()
         cls.decisions = catalog.read_yaml("drafts/review.yaml")
 
+    def test_profile_review_links(self):
+        comparison = (catalog.ROOT / "docs/antidetect/comparison.md").read_text()
+        directory = (catalog.ROOT / "docs/antidetect/directory.md").read_text()
+        for record in self.groups[catalog.GROUPS["antidetect"]]:
+            path = record["article"].removeprefix("docs/antidetect/")
+            self.assertTrue(path.startswith("products/"), record["id"])
+            self.assertIn(f"]({path})", comparison)
+            self.assertIn(f"]({path})", directory)
+
     def test_duplicate_yaml_key(self):
         with self.assertRaisesRegex(ValueError, "Duplicate mapping key"):
             yaml.load("id: alpha\nid: beta", Loader=catalog.UniqueLoader)
