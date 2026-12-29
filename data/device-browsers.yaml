@@ -2024,3 +2024,92 @@
     deviceMaker: M5Stack
     hardwareRequirements: Tab5, Wi-Fi and a computer running the server
     inputMethods: Touch, keyboard and mouse
+- id: fully-kiosk-browser
+  name: Fully Kiosk Browser & Lockdown
+  category: Kiosk Browsers
+  website: https://www.fully-kiosk.com/
+  github: null
+  engine: Android WebView
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Fully Factory GmbH
+    summary: Fully displays a website or local content in a full-screen Android kiosk. Operators can restrict URLs and configure remote administration.
+    channels:
+    - Google Play
+    - Vendor APK
+    variants:
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    sources:
+    - https://www.fully-kiosk.com/
+    - https://play.google.com/store/apps/details?id=de.ozerov.fully&hl=en_US
+    - https://www.fully-kiosk.com/docs/en/faq/badweb
+    deviceFamily: Android kiosk tablets
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: An idle timer can reload the page. The administrator can configure which data to clear on reload.
+    updateMethod: Android WebView updates separately from the app.
+- id: kiosk-browser-lockdown
+  name: Kiosk Browser Lockdown
+  category: Kiosk Browsers
+  website: https://play.google.com/store/apps/details?id=com.procoit.kioskbrowser&hl=en_US
+  github: null
+  engine: Android WebView
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: ProCo IT
+    summary: ProCo IT provides a restricted browser for public terminals and digital signs. This profile covers its standalone Android app.
+    channels:
+    - Google Play
+    variants:
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    sources:
+    - https://play.google.com/store/apps/details?id=com.procoit.kioskbrowser&hl=en_US
+    - https://www.android-kiosk.com/help/what-browser-engine-does-kiosk-browserlauncher-built-in-browser-use/
+    - https://www.android-kiosk.com/release-notes/
+    deviceFamily: Android kiosk tablets
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: The operator sets the default launcher and controls exit with a password. Check timeout and data clearing settings for the installed edition.
+- id: kiosk-pro-lite
+  name: Kiosk Pro Lite
+  category: Kiosk Browsers
+  website: https://apps.apple.com/us/app/kiosk-pro-lite/id409906264
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Kiosk Group, Inc.
+    summary: Kiosk Pro Lite presents web content and forms on an iPad. Operators can restrict navigation or disable touch for signage.
+    channels:
+    - App Store
+    variants:
+    - platforms:
+      - iPadOS
+      engine: null
+      javascript: null
+    sources:
+    - https://apps.apple.com/us/app/kiosk-pro-lite/id409906264
+    - https://www.kioskgroup.com/software
+    deviceFamily: Apple iPad
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: An idle timer returns visitors to the starting point. Preventing exit requires a separate restriction through Guided Access or supervised Single App Mode.
+    deviceMaker: Apple

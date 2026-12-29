@@ -43,6 +43,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Find a dedicated PIP logo and a standalone PaperWeb mark. Confirm current board compatibility, link navigation and SD file retention on hardware. Verify PicoCalc and Raspberry Pi Pico W candidates separately.
 - [x] Distinguish local rendering, gateway reading and remote displays. Include project artwork and document its origin.
 - [ ] Verify the missing Babe32 license file, find dedicated Microbrowser and Tab5 Web Display marks and check the supported physical panel revisions. Confirm link navigation in signalwerk/mini-browser before inclusion.
+- [x] Compare dedicated kiosk applications for Android and iPad with edition-specific store artwork.
+- [ ] Verify the current Kiosk Pro Lite engine after the version 12 changes. Test exit restrictions, idle resets and storage on managed devices before making isolation claims.
 - [ ] Cover kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -322,6 +324,9 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+- [ ] [Kiosk Pro Lite](https://apps.apple.com/us/app/kiosk-pro-lite/id409906264) — Which visitor form data persists after the Lite idle timer returns to the start?
+- [ ] [Kiosk Browser Lockdown](https://play.google.com/store/apps/details?id=com.procoit.kioskbrowser&hl=en_US) — Does the installed standalone edition remove form data and cookies on timeout?
+- [ ] [Fully Kiosk Browser & Lockdown](https://www.fully-kiosk.com/) — Which WebView data survives an idle reload under each clearing option?
 
 - [ ] [Tab5 Web Display](https://github.com/yejun/tab5-web-display) — Which cookies and history survive a host server restart?
 

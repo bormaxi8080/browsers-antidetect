@@ -227,3 +227,17 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertFalse(rows["lg-web-browser"]["renderingMode"])
         with self.assertRaisesRegex(ValueError, "invalid rendering mode"):
             catalog.check_details(self.rows["babe32"]["details"] | {"renderingMode": "Unknown"}, "MCU")
+
+    def test_kiosk_evidence_and_exports(self):
+        info = self.rows["kiosk-pro-lite"]["details"]
+        for field in ("kioskType", "sessionControl"):
+            with self.assertRaises(ValueError):
+                catalog.check_details({k: v for k, v in info.items() if k != field}, "Kiosk")
+        with self.assertRaisesRegex(ValueError, "invalid kiosk deployment"):
+            catalog.check_details(info | {"kioskType": "Fullscreen"}, "Kiosk")
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        self.assertEqual(rows["fully-kiosk-browser"]["kioskType"], "Dedicated app")
+        self.assertIn("Guided Access", rows["kiosk-pro-lite"]["sessionControl"])
+        self.assertFalse(rows["paperweb"]["kioskType"])

@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Handheld Device Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Handheld+Device+Browsers) · [Microcontroller Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Microcontroller+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Handheld Device Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Handheld+Device+Browsers) · [Microcontroller Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Microcontroller+Browsers) · [Kiosk Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Kiosk+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -549,3 +549,27 @@ Microbrowser reads public websites through a local gateway. Its native applicati
 Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser running on a computer. A Python server runs Chromium on the host and sends changed image regions over Wi-Fi. The board returns touch, keyboard and mouse input.
 
 [Source 1](https://github.com/yejun/tab5-web-display) · [Source 2](https://github.com/yejun/tab5-web-display/blob/b9bfd23c9dfe1283ddefef9b341523156d56437e/README.md) · [Source 3](https://docs.m5stack.com/en/core/Tab5)
+
+## Kiosk Browsers
+
+[Compare dedicated apps](https://browsers.osintech.dev/#compare?ids=fully-kiosk-browser,kiosk-browser-lockdown,kiosk-pro-lite)
+
+For a shared terminal, check three things separately. Which sites can the visitor open? What keeps them inside the app? What happens to the previous visitor’s data? An idle timer may simply return to the first page. Confirm cookie, form and file cleanup on the deployed configuration before letting visitors enter personal data.
+
+### Fully Kiosk Browser & Lockdown
+
+Fully displays a website or local content in a full-screen Android kiosk. Operators can restrict URLs and configure remote administration. An idle timer can reload the page. The administrator can configure which data to clear on reload.
+
+[Source 1](https://www.fully-kiosk.com/) · [Source 2](https://play.google.com/store/apps/details?id=de.ozerov.fully&hl=en_US) · [Source 3](https://www.fully-kiosk.com/docs/en/faq/badweb)
+
+### Kiosk Browser Lockdown
+
+ProCo IT provides a restricted browser for public terminals and digital signs. This profile covers its standalone Android app. The operator sets the default launcher and controls exit with a password. Check timeout and data clearing settings for the installed edition.
+
+[Source 1](https://play.google.com/store/apps/details?id=com.procoit.kioskbrowser&hl=en_US) · [Source 2](https://www.android-kiosk.com/help/what-browser-engine-does-kiosk-browserlauncher-built-in-browser-use/) · [Source 3](https://www.android-kiosk.com/release-notes/)
+
+### Kiosk Pro Lite
+
+Kiosk Pro Lite presents web content and forms on an iPad. Operators can restrict navigation or disable touch for signage. An idle timer returns visitors to the starting point. Preventing exit requires a separate restriction through Guided Access or supervised Single App Mode.
+
+[Source 1](https://apps.apple.com/us/app/kiosk-pro-lite/id409906264) · [Source 2](https://www.kioskgroup.com/software)

@@ -1049,3 +1049,18 @@ test("microcontroller filters distinguish documents from remote pixels", async (
     await expect(page.locator("table")).toContainText(label)
   }
 })
+
+test("dedicated kiosks show store artwork and visitor session controls", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers&kioskType=Dedicated+app"
+  await page.goto(url)
+  const images = page.locator(".card img.mark")
+  await expect(images).toHaveCount(3)
+  await images.evaluateAll(items => Promise.all(items.map(i => i.decode())))
+  await page.goto(url + "&platform=iPadOS")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Kiosk Pro Lite")
+  await page.goto("./#compare?ids=fully-kiosk-browser,kiosk-browser-lockdown,kiosk-pro-lite")
+  for (const label of ["Visitor session", "Guided Access", "default launcher", "clear on reload"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+})

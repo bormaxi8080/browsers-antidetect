@@ -68,4 +68,6 @@ For Android terminals, use `platform=Android` in the handheld category. Filter w
 
 Use `category=Microcontroller Browsers` with `renderingMode` (On device, Gateway reader or Remote display). Read `pageProcessing` for the division of work and any optional intermediaries. Both fields appear in record details and CSV. The platform identifies the microcontroller family.
 
+Filter `category=Kiosk Browsers` by `kioskType` (Dedicated app, Browser mode or Managed web app). The `sessionControl` field describes documented controls and prerequisites. Both fields appear in details and CSV. A timeout alone gives no assurance of data removal.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

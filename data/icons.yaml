@@ -2210,3 +2210,28 @@ logos:
     usage: identification
     note: Home launcher screenshot from the project README, shown as a thumbnail.
     artwork: readme
+
+  fully-kiosk-browser:
+    format: png
+    source: https://play-lh.googleusercontent.com/L2wK19gzxnI5Jf7eja4tx-ywxbc-Lef40WcufBjRf0c5ivtYzlKd_BcsOzDgbCMa4LnYaxfjvqDssRawpUw7WQ=s192
+    reviewed: '2026-12-30'
+    sha256: b5efa4b1e331f4de9b0114968493bb93c46f483affddce55c84cf471a3e2efb8
+    usage: identification
+    note: Google Play icon for de.ozerov.fully.
+    plate: light
+
+  kiosk-browser-lockdown:
+    format: png
+    source: https://play-lh.googleusercontent.com/M09MaSddz2EPOSAB_Yqm0W01K2YkC_e3xdCGWYzDQpOBFtNag9TvhInBZ3tYVow2uDO-t2BGeYR5IQlIgTSq2Q=s192
+    reviewed: '2026-12-30'
+    sha256: 018a912482cdfe6bb1bbc6fb36bf2ccc84419c757a5ee093cf2caee0f25aaabf
+    usage: identification
+    note: Google Play icon for com.procoit.kioskbrowser.
+
+  kiosk-pro-lite:
+    format: png
+    source: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/74/eb/ae74ebe2-a0f6-d152-c298-15a873c00bc1/Placeholder.mill/200x200Icon.ApSiOS01-75.webp
+    reviewed: '2026-12-30'
+    sha256: a3536a27a1c529b06b50929b4209ce582c5b32c4abb671b6e958e96b5c005108
+    usage: identification
+    note: Apple App Store icon for Lite, ID 409906264.

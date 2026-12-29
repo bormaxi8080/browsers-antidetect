@@ -74,3 +74,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.42.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.42.0) | Embedded & Device Browsers | Compare Zebra, Datalogic and Honeywell enterprise browsers with Ivanti Velocity web sessions on Android handhelds. |
 | [1.43.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.43.0) | Embedded & Device Browsers | Compare local HTML readers on Arduino Uno and M5Stack Cardputer. Separate standalone PaperWeb from the PaperOS browser. |
 | [1.44.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.44.0) | Embedded & Device Browsers | Compare Babe32, Microbrowser and Tab5 Web Display by where HTML is processed and what reaches the board. |
+| [1.45.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.45.0) | Embedded & Device Browsers | Add dedicated Android and iPad kiosk browsers with store icons, deployment filters and visitor session notes. |

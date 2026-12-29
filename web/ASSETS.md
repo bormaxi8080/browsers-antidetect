@@ -286,3 +286,9 @@ The chip outline represents the platform. The following notes distinguish launch
 - [Babe32](https://raw.githubusercontent.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display/c427ecd4186af3325cc7305a236aaad18e053753/src/images/Babe32on-black159x290.jpg) · alunmorris · Babe32 splash artwork from the project image directory, converted to PNG.
 - [Microbrowser](https://raw.githubusercontent.com/leopck/microbrowser/05ca594660c1a850fdfe40625ffede7be6182afe/docs/screenshots/web-reader.png) · leopck · Reader screenshot from the project documentation, captured in QEMU.
 - [Tab5 Web Display](https://raw.githubusercontent.com/yejun/tab5-web-display/b9bfd23c9dfe1283ddefef9b341523156d56437e/docs/home.png) · yejun · Home launcher screenshot from the project README, shown as a thumbnail.
+
+## Kiosk Browsers
+
+- [Fully Kiosk Browser & Lockdown](https://play-lh.googleusercontent.com/L2wK19gzxnI5Jf7eja4tx-ywxbc-Lef40WcufBjRf0c5ivtYzlKd_BcsOzDgbCMa4LnYaxfjvqDssRawpUw7WQ=s192) · Fully Factory GmbH · Google Play icon for de.ozerov.fully.
+- [Kiosk Browser Lockdown](https://play-lh.googleusercontent.com/M09MaSddz2EPOSAB_Yqm0W01K2YkC_e3xdCGWYzDQpOBFtNag9TvhInBZ3tYVow2uDO-t2BGeYR5IQlIgTSq2Q=s192) · ProCo IT · Google Play icon for com.procoit.kioskbrowser.
+- [Kiosk Pro Lite](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/74/eb/ae74ebe2-a0f6-d152-c298-15a873c00bc1/Placeholder.mill/200x200Icon.ApSiOS01-75.webp) · Kiosk Group, Inc. · Apple App Store icon for Lite, ID 409906264.
