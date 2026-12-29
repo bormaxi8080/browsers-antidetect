@@ -165,13 +165,13 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 
 ### 1.10.0 — Research Backlog
 
-**High priority.** Reconcile all 153 start.me bookmark occurrences. The [tracker](drafts/STATUS.md) starts with 111 published, 28 pending, one partial and 13 excluded.
+**High priority.** The [live tracker](drafts/STATUS.md) assigns all 153 occurrences. Keep the [remaining questions](#first-review-after-0120) in one queue.
 
-- [ ] Work through the [original ID batches](#first-review-after-0120). Cover 360 Extreme Browser, AOL Desktop Gold, CCleaner Browser, Comodo IceDragon, browsers.fyi, Browsers.wiki and Wannabrowser. Keep historical and current editions separate.
-- [ ] Review AIL Project, SpiderSuite, hrequests, Oxylabs, Scrapfly, Thordata, Web-Use, ZennoLab, HeroBaza, Melissa, Monstro and the remaining leads in the tracker. Resolve the [four extension identities](#web-intelligence) and the [B030 package question](#managed-profiles).
-- [ ] Record a decision per occurrence. Published needs a cited guide link, merged needs a canonical ID, historical needs a dated record, excluded needs a reason and pending needs an open question. Keep partial coverage visible until the outstanding component is resolved. Preserve original IDs and validate totals without double counting.
+- [x] Classify the first 14 guide-only citations with [source links and scope](docs/research/collections.md#bookmark-source-review).
+- [ ] Resolve the [outstanding bookmark decisions](#first-review-after-0120). Keep historical and current editions separate.
+- [x] Validate assignment totals and reject duplicate decisions, unknown IDs and unmatched guide citations. Direct links use canonical record IDs. Keep partial matches visible.
 - [x] Confirm [Arc desktop retirement](docs/browsers/graveyard.md) from the farewell notice.
-- [ ] Investigate Bromite and verify the last Comodo IceDragon release beyond the dated announcement. Preserve announced dates and distinguish confirmed shutdowns from gaps in release history.
+- [ ] Verify the final Comodo IceDragon release beyond the 2019 announcement. See [Browser ecosystem](#browser-ecosystem) for Bromite.
 
 ### 1.11.0 — Product Profiles
 
@@ -287,10 +287,10 @@ Track progress with each release. Keep [manual accessibility checks](#manual-acc
 The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pending occurrences and one partial review. The [live tracker](drafts/STATUS.md) is authoritative for later decisions.
 
 - [x] Identify [14 guide references](docs/research/collections.md#bookmark-source-review) without creating unsupported catalog profiles. The tracker now has 111 direct, 14 referenced, 14 pending, one partial and 13 excluded.
-- [ ] **Browser sources (6 pending).** Verify the distribution channel for [360 Extreme Browser](https://browser.360totalsecurity.com/) before inferring engine support. Check the original identity and scope of B012, B015, B027, B078 and B102. Keep B027 distinct from B028. Check whether IceDragon shipped after 65.0.2.15 before claiming a final release.
+- [ ] **Browser sources (6 pending).** Verify the distribution channel for [360 Extreme Browser](https://browser.360totalsecurity.com/) before inferring engine support. Check the original identity and scope of B012, B015, B027, B078 and B102. Keep B027 distinct from B028.
 - [ ] **Extraction and services (4 pending).** Recover exact upstream identities for P004, P007, P012 and P013. Check maintenance for hrequests and retention terms for hosted APIs before product comparisons.
 - [ ] **Extensions (4 pending).** Recover the original store IDs. Compare E007 with E010 before merging. [Ubikron Pro](https://chromewebstore.google.com/detail/ubikron-pro/edfkaefjonbohokoldemepfolefiplgd) and [Web Archive](https://chromewebstore.google.com/detail/web-archive/obffcbmimfeagglkonmdmnhcolhjcobf) are candidates for E009 and E011. Titles alone cannot confirm identity. E012 still needs the original publisher and listing.
-- [ ] **Partial coverage.** Resolve the package provenance question for B030. The [CloakBrowser Manager review](docs/antidetect/products/cloakbrowser.md) covers the manager and storage boundary.
+- [ ] **Partial coverage.** Document the distribution, revision and signing trail of a specific CloakBrowser package (B030) separately from the [Manager review](docs/antidetect/products/cloakbrowser.md).
 - [ ] Review [missing metadata](reports/0.12.0/missing-metadata.md) against named platform builds and repository revisions. Keep a null value where no defensible answer exists.
 
 ## Product evidence
@@ -321,19 +321,16 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Research queue
 
-- [ ] Resolve pending bookmark identities in small batches. Preserve the original ID and attach a primary source, a dated review and a guide link before marking an entry published.
-- [ ] Review partial matches by component. Record which question remains open when a source describes only a related product.
+Preserve original IDs, date each review and attach the matching primary source and guide link. Follow the [bookmark queue](#first-review-after-0120) for individual decisions.
 - [ ] For historical entries, capture a second source when the original publisher page disappears. Label archived copies with the snapshot date.
 
 ## Browser ecosystem
 
-- [ ] Recheck the [Arc announcement](docs/browsers/graveyard.md) after 22 December 2026. Preserve the original announced date alongside any confirmed outcome.
 - [ ] Extend the matrix with platform-specific evidence for remaining distributions. Collect a dated build record before assigning an engine to a mobile edition.
 - [ ] Look for an explicit upstream maintenance statement for Bromite. Leave the reason for the gap unknown until documented.
 
 ## Managed profiles
 
-- [ ] Document the distribution, revision and signing trail for a specific CloakBrowser package separately from Manager (B030).
 - [ ] For each [product review](docs/antidetect/comparison.md), add dated legal entities, incident references, policy changes and independent findings when a source identifies the exact component and revision. Record unresolved conflicts.
 - [ ] Use authorized synthetic workspaces to study offline revocation, recovery and cache deletion. Publish sanitized observations separately from vendor statements.
 
@@ -344,7 +341,7 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 ## Automation and extraction
 
 - [ ] Compare the same malformed HTML fragment with named parser backends and document recovery differences. Keep the current single-article exercise deterministic.
-- [ ] Resolve the current owner and publication status of Web-Use (B104) before linking its repository. Confirm where hosted processors retain source documents before publishing retention comparisons.
+- [x] Record the [Web-Use repository transfer](docs/research/collections.md#bookmark-source-review) for B104. Keep hosted processor retention questions in the [bookmark queue](#first-review-after-0120).
 
 ## Research library
 
@@ -353,12 +350,12 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Web intelligence
 
-- [ ] Recover original listing IDs for E007, E009, E011 and E012. Check publisher, consent boundaries and output retention before merging any similarly named records.
+See [extension identity checks](#first-review-after-0120). Confirm the publisher, consent boundaries and output retention before merging any similarly named records.
 - [ ] Add an openly licensed archive with a known missing resource. Test offline replay and record the difference between available and recovered content.
 
 ## Maintenance follow-up
 
-- [ ] Review the [first network report](reports/0.12.0/broken-links.md) after the next weekly run. Check the nine restricted responses and seven rate-limited or skipped references manually using publisher sources. Keep the original status separate from later checks.
+- [x] Recheck the [baseline exceptions](reports/2026-12-29/source-recheck.md). Keep outstanding source checks in [Data Quality](#190--data-quality).
 - [ ] Revisit the Chromium Blog redirect and Edge vertical tabs page. Prefer a stable publisher URL without marketing parameters. Keep persistent DOIs and moving release pointers intact.
 - [ ] Add structured release sources beyond Chrome for Testing and Firefox when the publisher offers a stable feed. Preserve the difference between an announced release, staged rollout and a user’s installed build.
 - [ ] Review the new report against the 0.12.0 baseline before committing any change in license, project ownership or archive status.
