@@ -246,3 +246,7 @@ A local display outline identifies the device platform. Artwork sources and scop
 
 - [Amazon Silk for Echo Show](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/silk/silk_128x128.png) · Amazon · Amazon Internet family artwork. Exact Echo Show tile unverified.
 - [Firefox for Echo Show](https://raw.githubusercontent.com/mozilla-mobile/firefox-echo-show/0714ef714c8fec633a4f7ff79236d384e891727c/app/src/main/res/mipmap-xxhdpi/ic_launcher.png) · Mozilla · Main launcher icon from the archived Firefox for Echo Show source tree.
+- [Google Assistant Smart Display Web Access](https://www.gstatic.com/images/branding/product/2x/assistant_96dp.png) · Google · Google Assistant service mark. No separate browser icon established.
+- [Samsung Family Hub Internet](https://images.samsung.com/is/image/samsung/assets/us/explore/family-hub/features/mobile/7e-Samsung-Family-Hub-Features-Mobile-Asset.png?$140_140_PNG$) · Samsung · Internet app icon from the US Family Hub feature list.
+- [LG StanbyME Web Browser](https://www.lg.com/favicon.ico) · LG · LG corporate mark. A separate StanbyME browser tile remains unverified.
+- [Yandex Station Duo Max](https://cdn-viewer.diplodoc.com/docs-assets/alice/rev/r22885902/ru/station/_assets/screen-station-duo-max/icons/browser.svg) · Yandex · Original browser icon from the Station Duo Max guide, rendered as a static PNG.

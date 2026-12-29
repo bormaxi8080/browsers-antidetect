@@ -331,6 +331,8 @@ NeoBrowser provides full-screen reading and adjustable font size on BOOX E Ink d
 
 [Compare Echo Show browsers](https://browsers.osintech.dev/#compare?ids=amazon-silk-echo-show,firefox-echo-show)
 
+[Compare Assistant, Family Hub and StanbyME](https://browsers.osintech.dev/#compare?ids=assistant-display-web,family-hub-internet,stanbyme-browser) · [Compare Echo Show and Duo Max](https://browsers.osintech.dev/#compare?ids=amazon-silk-echo-show,yandex-station-duo-max)
+
 Record the device, region and active browser before comparing results. A saved default may now open a different product. The Echo Show example below illustrates why a historical setting cannot identify the browser serving a page today.
 
 ### Amazon Silk for Echo Show
@@ -346,3 +348,27 @@ Amazon’s [Silk FAQ](https://digprjsurvey.amazon.com/csad/help/node/200775270) 
 Firefox could be set as the default browser on Echo Show. Mozilla ended support on April 30, 2021. Devices with Firefox set as the default redirect browsing requests to Amazon Silk.
 
 [Source 1](https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices) · [Source 2](https://github.com/mozilla-mobile/firefox-echo-show)
+
+### Google Assistant Smart Display Web Access
+
+Assistant can show web results or open a website directly. Google documents different defaults depending on SafeSearch support. Check Websites in Digital Wellbeing. Web access defaults to allowed with SafeSearch and blocked without it. Supervised accounts and filters can restrict access.
+
+[Source 1](https://support.google.com/assistant/answer/11067831?hl=en)
+
+### Samsung Family Hub Internet
+
+Samsung lists Internet alongside other Family Hub apps. Its US feature page documents search and saved bookmarks. The US listing requires Wi-Fi and a Samsung account. Check the installed app list on your refrigerator.
+
+[Source 1](https://www.samsung.com/us/explore/family-hub-refrigerator/features/)
+
+### LG StanbyME Web Browser
+
+LG lists a full web browser for this movable webOS display. The specification covers model 27ART10AKPL. LG explicitly excludes China from the full browser listing. Other models need separate confirmation.
+
+[Source 1](https://www.lg.com/ph/lifestyle-screens/stanbyme/27art10akpl/)
+
+### Yandex Station Duo Max
+
+The built-in Yandex Browser accepts a URL, site name or search query. Save frequently visited pages as tiles on the browser home screen. Tap the home screen and select Browser. A child profile can restrict access to the app.
+
+[Source 1](https://alice.yandex.ru/support/ru/station/browser-duo-max) · [Source 2](https://nic.yandex.com/contact/)

@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.38.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.38.0) · 2026-12-29
+
+- Compare web access on Assistant displays, Family Hub, StanbyME and Station Duo Max with regional and account limits.
+
 ## [1.37.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.37.0) · 2026-12-29
 
 - Introduce Smart Display Browsers and distinguish Silk from the retired Firefox edition on Echo Show.

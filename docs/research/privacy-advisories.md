@@ -788,3 +788,9 @@ The uCoz support notice covers URAN. It does not apply to the website builder.
 The Russia flag identifies the address of a documented contributor, CryptoPro. It does not establish sole ownership, a single country of development or a technical compromise.
 
 [Source 1](https://github.com/deemru/chromium-gost) · [Source 2](https://cryptopro.ru/products/chromium-GOST) · [Source 3](https://cryptopro.ru/contacts)
+
+## Yandex Station Duo Max
+
+Reviewed 29 December 2026. [Yandex LLC](https://nic.yandex.com/contact/) lists its headquarters in Russia. The [Duo Max guide](https://alice.yandex.ru/support/ru/station/browser-duo-max) describes local search history on the browser home page, deletion controls and no synchronization of queries with search history on other devices. This does not establish what a search provider retains. Consider who can access the display before entering sensitive queries.
+
+The jurisdiction warning is an editorial precaution. The Android tracking report for Yandex Browser does not establish tracking on this display.

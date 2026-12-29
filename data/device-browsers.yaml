@@ -1206,3 +1206,124 @@
     - Historical
     supportSource: https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices
     supportNote: Mozilla ended support on April 30, 2021. Echo Show redirects former Firefox defaults to Silk.
+- id: assistant-display-web
+  name: Google Assistant Smart Display Web Access
+  category: Smart Display Browsers
+  website: https://support.google.com/assistant/answer/11067831?hl=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Assistant can show web results or open a website directly. Google documents different defaults depending on SafeSearch support.
+    channels:
+    - Google Assistant
+    variants:
+    - platforms:
+      - Assistant display
+      engine: null
+      javascript: null
+    sources:
+    - https://support.google.com/assistant/answer/11067831?hl=en
+    deviceFamily: Supported Google Assistant smart displays
+    integration: Web runtime
+    displayAccess: Check Websites in Digital Wellbeing. Web access defaults to allowed with SafeSearch and blocked without it. Supervised accounts and filters can restrict access.
+- id: family-hub-internet
+  name: Samsung Family Hub Internet
+  category: Smart Display Browsers
+  website: https://www.samsung.com/us/explore/family-hub-refrigerator/features/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Samsung
+    summary: Samsung lists Internet alongside other Family Hub apps. Its US feature page documents search and saved bookmarks.
+    channels:
+    - Family Hub apps
+    variants:
+    - platforms:
+      - Family Hub
+      engine: null
+      javascript: null
+    sources:
+    - https://www.samsung.com/us/explore/family-hub-refrigerator/features/
+    deviceFamily: Family Hub refrigerators (US feature list)
+    integration: Platform app
+    displayAccess: The US listing requires Wi-Fi and a Samsung account. Check the installed app list on your refrigerator.
+    deviceMaker: Samsung
+    hardwareRequirements: Wi-Fi and a Samsung account
+- id: stanbyme-browser
+  name: LG StanbyME Web Browser
+  category: Smart Display Browsers
+  website: https://www.lg.com/ph/lifestyle-screens/stanbyme/27art10akpl/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: LG
+    summary: LG lists a full web browser for this movable webOS display. The specification covers model 27ART10AKPL.
+    channels:
+    - webOS Smart
+    variants:
+    - platforms:
+      - LG StanbyME
+      engine: null
+      javascript: null
+    sources:
+    - https://www.lg.com/ph/lifestyle-screens/stanbyme/27art10akpl/
+    deviceFamily: StanbyME 27ART10AKPL
+    integration: Built-in
+    displayAccess: LG explicitly excludes China from the full browser listing. Other models need separate confirmation.
+    deviceMaker: LG
+    inputMethods: Touchscreen and remote control (device specification)
+- id: yandex-station-duo-max
+  name: Yandex Station Duo Max
+  category: Smart Display Browsers
+  website: https://alice.yandex.ru/support/ru/station/browser-duo-max
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Yandex
+    summary: The built-in Yandex Browser accepts a URL, site name or search query. Save frequently visited pages as tiles on the browser home screen.
+    channels:
+    - Station system software
+    variants:
+    - platforms:
+      - Station Duo Max
+      engine: null
+      javascript: null
+    sources:
+    - https://alice.yandex.ru/support/ru/station/browser-duo-max
+    - https://nic.yandex.com/contact/
+    deviceFamily: Station Duo Max
+    integration: Built-in
+    displayAccess: Tap the home screen and select Browser. A child profile can restrict access to the app.
+    deviceMaker: Yandex
+    country: Russia
+    countryCode: ru
+    countryBasis: Headquarters
+    countryEntity: Yandex LLC
+    countrySource: https://nic.yandex.com/contact/
+    countryReviewed: '2026-12-29'
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Search history is stored on the display.
+    inputMethods: Touch and address bar
+    storage:
+    - Local search history. Queries do not sync with search history on other devices.

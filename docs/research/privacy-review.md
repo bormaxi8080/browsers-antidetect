@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 295 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 299 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -27,8 +27,8 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Scope limitation | 24 |
 | Component | 13 |
 | Historical finding | 12 |
-| Sensitive use warning | 12 |
-| Open question | 84 |
+| Sensitive use warning | 13 |
+| Open question | 87 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -97,6 +97,10 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) | Open question | Which items persist on the SD card after history deletion? |
 | [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) | Open question | Which browser preferences persist across console profiles? |
 | [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) | Open question | Which origin data is shared across Wii U users? |
+| [Yandex Station Duo Max](https://alice.yandex.ru/support/ru/station/browser-duo-max) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Search history is stored on the display.](privacy-advisories.md#yandex-station-duo-max) |
+| [LG StanbyME Web Browser](https://www.lg.com/ph/lifestyle-screens/stanbyme/27art10akpl/) | Open question | What site data remains after clearing browsing history on model 27ART10AKPL? |
+| [Samsung Family Hub Internet](https://www.samsung.com/us/explore/family-hub-refrigerator/features/) | Open question | Are Internet bookmarks shared between household profiles on the refrigerator? |
+| [Google Assistant Smart Display Web Access](https://support.google.com/assistant/answer/11067831?hl=en) | Open question | Which website permissions persist after a supervised account is unlinked? |
 | [Firefox for Echo Show](https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices) | Open question | What happened to local Firefox data when Echo Show began redirecting requests to Silk? |
 | [Amazon Silk for Echo Show](https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html#silk-echo-show) | Open question | What history and bookmarks can a different household member see after switching profiles? |
 | [BOOX NeoBrowser](https://help.boox.com/653d4/914cc/5040c) | Open question | Which selected words are saved in the dictionary history after a lookup? |

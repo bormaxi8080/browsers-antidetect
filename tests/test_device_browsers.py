@@ -144,3 +144,17 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(silk["details"]["variants"][0]["platforms"], ["Echo Show"])
         with self.assertRaises(ValueError):
             catalog.check_details(dict(silk["details"], displayAccess=""), "Display")
+
+    def test_display_access_export_and_attribution(self):
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        self.assertIn("China", rows["stanbyme-browser"]["displayAccess"])
+        self.assertIn("Samsung account", rows["family-hub-internet"]["displayAccess"])
+        self.assertEqual(rows["kobo-web-browser"]["displayAccess"], "")
+        self.assertIsNone(self.rows["assistant-display-web"]["engine"])
+        self.assertEqual(self.rows["assistant-display-web"]["icon"]["artwork"], "provider")
+        duo = rows["yandex-station-duo-max"]
+        self.assertEqual(duo["countryCode"], "ru")
+        self.assertEqual(duo["advisoryType"], "Sensitive use warning")
+        self.assertNotIn("Android", duo["advisory"])

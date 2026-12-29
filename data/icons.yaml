@@ -2004,3 +2004,37 @@ logos:
     sha256: f7a7084aaa6465a91189157e4d93f20efc415bd40a39b618a9410e1e3c09c858
     usage: identification
     note: Main launcher icon from the archived Firefox for Echo Show source tree.
+
+  assistant-display-web:
+    format: png
+    source: https://www.gstatic.com/images/branding/product/2x/assistant_96dp.png
+    reviewed: '2026-12-29'
+    sha256: 3d0b70c16a0edb0e883adb82d4e10bb319a4a784cddf5a97ea3a4fe0a80ac0c2
+    usage: identification
+    note: Google Assistant service mark. No separate browser icon established.
+    artwork: provider
+
+  family-hub-internet:
+    format: png
+    source: https://images.samsung.com/is/image/samsung/assets/us/explore/family-hub/features/mobile/7e-Samsung-Family-Hub-Features-Mobile-Asset.png?$140_140_PNG$
+    reviewed: '2026-12-29'
+    sha256: c27908afe3895e203e79ca49e418cbe81ce7085ebab43f23bf7fedbf87439407
+    usage: identification
+    note: Internet app icon from the US Family Hub feature list.
+
+  stanbyme-browser:
+    format: ico
+    source: https://www.lg.com/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: 3b48781d908b4b8677015c44030ebc3381a80b0d3389fe511a1475a15f6bc874
+    usage: identification
+    note: LG corporate mark. A separate StanbyME browser tile remains unverified.
+    artwork: provider
+
+  yandex-station-duo-max:
+    format: png
+    source: https://cdn-viewer.diplodoc.com/docs-assets/alice/rev/r22885902/ru/station/_assets/screen-station-duo-max/icons/browser.svg
+    reviewed: '2026-12-29'
+    sha256: 0583ef0a0793ed96e41eac8946ece1152d64310b6e726ffbf803a50c325cd9ce
+    usage: identification
+    note: Original browser icon from the Station Duo Max guide, rendered as a static PNG.

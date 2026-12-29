@@ -397,9 +397,10 @@ test("toolkit groups 25 unique local profiles and links the guide", async ({page
 
 test("advisories link to scoped evidence in both catalog views", async ({page}) => {
   await page.goto("./#catalog?q=yandex")
-  await expect(page.locator(".card .advisory")).toHaveCount(3)
+  await expect(page.locator(".card .advisory")).toHaveCount(4)
   const notices = page.locator('.card .advisory[data-kind="Sensitive use warning"]')
-  await expect(notices).toHaveCount(3)
+  await expect(notices).toHaveCount(4)
+  await expect(notices.filter({hasText:"Search history is stored on the display"})).toHaveCount(1)
   await expect(notices.filter({hasText:/Unsafe for sensitive research/})).toHaveCount(1)
   await expect(notices.filter({hasText:"Potentially unsafe for sensitive searches"})).toHaveCount(1)
   await expect(notices.filter({hasText:"Lite has not been tested here"})).toHaveCount(1)
@@ -417,7 +418,7 @@ test("advisories link to scoped evidence in both catalog views", async ({page}) 
     expect(html).toContain("privacy-advisories/#" + id)
     expect(html).toContain('data-kind="' + details.advisoryType + '"')
   }
-  for (const key of ["yandex-browser", "yandex-search", "brave", "adspower"]) {
+  for (const key of ["yandex-browser", "yandex-search", "yandex-station-duo-max", "brave", "adspower"]) {
     await page.goto("./resources/" + key + "/")
     await page.locator(".advisory a").click()
     await expect(page.locator("h2#" + key)).toBeVisible()
@@ -938,6 +939,22 @@ test("Echo Show keeps the retired default separate from Silk and Fire TV", async
   await expect(page.locator(".card").filter({hasText:"Firefox"})).toContainText("Historical")
   await page.goto("./#compare?ids=amazon-silk-echo-show,firefox-echo-show")
   for (const value of ["Web access on display", "Alexa, open Silk", "redirect browsing requests"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})
+
+test("smart display access limits and warnings stay on the right product", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Smart+Display+Browsers"
+  await page.goto(url)
+  const icons = page.locator(".card img.mark")
+  await expect(icons).toHaveCount(6)
+  await icons.evaluateAll(images => Promise.all(images.map(image => image.decode())))
+  await page.goto(url + "&platform=Station+Duo+Max")
+  await expect(page.locator(".card .advisory")).toContainText("Russian origin")
+  await page.goto("./#resource/yandex-station-duo-max")
+  await expect(page.locator(".panel .advisory")).toContainText("Search history")
+  await page.goto("./#compare?ids=assistant-display-web,family-hub-internet,stanbyme-browser")
+  for (const value of ["SafeSearch", "Samsung account", "excludes China"]) {
     await expect(page.locator("table")).toContainText(value)
   }
 })

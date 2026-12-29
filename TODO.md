@@ -27,7 +27,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Locate the NeoBrowser launcher icon and higher-resolution Sony and PocketBook marks. Confirm engine versions, current website compatibility and post-reset storage on specific firmware. Review NOOK and tolino by generation before adding them.
 - [x] Compare Amazon Silk and the historical Firefox edition on Echo Show.
 - [ ] Check Echo Show launcher changes by generation and region. Verify the shipped Firefox engine against release evidence. The archived debug target alone cannot identify it.
-- [ ] Review smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [x] Cover Assistant web access, Samsung Family Hub Internet, LG StanbyME and Yandex Station Duo Max. Separate product specifications from hardware observations.
+- [ ] Verify model and firmware coverage for Nest Hub, third-party Assistant screens and Gemini for Home. Check Meta Portal, SberPortal and Lenovo separately. Find dedicated browser marks for Assistant and StanbyME.
+- [ ] Confirm Family Hub 8.5 availability by region and browser engines by firmware. Test shared history, profile changes and deletion on physical displays later, including local query history on Duo Max.
+- [ ] Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -306,6 +309,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [LG StanbyME Web Browser](https://www.lg.com/ph/lifestyle-screens/stanbyme/27art10akpl/) — What site data remains after clearing browsing history on model 27ART10AKPL?
+
+- [ ] [Samsung Family Hub Internet](https://www.samsung.com/us/explore/family-hub-refrigerator/features/) — Are Internet bookmarks shared between household profiles on the refrigerator?
+
+- [ ] [Google Assistant Smart Display Web Access](https://support.google.com/assistant/answer/11067831?hl=en) — Which website permissions persist after a supervised account is unlinked?
 
 - [ ] [Firefox for Echo Show](https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices) — What happened to local Firefox data when Echo Show began redirecting requests to Silk?
 
