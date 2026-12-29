@@ -10,6 +10,10 @@ Profile previews use the original globe and the same local DM Sans font. The npm
 
 All assets are served locally. The catalog requires no external font provider or icon API.
 
+## Additional browser marks
+
+Angelfish and Konqueror use the original KDE application directory SVGs. The [Otter Browser source](https://github.com/OtterBrowser/otter-browser/tree/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/resources/icons) supplies the PNG. The Kiwi Browser README supplies the historical SVG, copyright 2022 Geometry OU. Retain the [Kiwi BSD notice](assets/kiwi-LICENSE.txt). The images identify the products and remain subject to the original trademark and artwork terms.
+
 ## How to add a logo
 
 1. Verify the exact product and edition on the publisher's site or in its source tree. Prefer the official symbol. Check the brand guidelines, preserve the original colors and record any special conditions in `note`. Do not substitute a corporate parent, unrelated app or hosting platform.

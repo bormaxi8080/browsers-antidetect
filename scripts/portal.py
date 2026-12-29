@@ -52,6 +52,7 @@ def dataset():
         snapshot = json.loads(path.read_text())
         snapshot.pop("documented")
         changes.append(snapshot)
+    changes.sort(key=lambda item: tuple(map(int, item["version"].split("."))), reverse=True)
     return {"changes": changes, "schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
             "columns": FIELDS, "records": records}
 

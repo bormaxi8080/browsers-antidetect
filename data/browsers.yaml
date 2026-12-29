@@ -1281,3 +1281,105 @@
     advisoryType: Scope limitation
     advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
     sources: ["https://truth-hounds.org/the-hound/", "https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/items/show/128?lang=en", "https://www.youtube.com/watch?v=cZagDz_mSTg", "https://librewolf.net/", "https://developer.mozilla.org/en-US/docs/Glossary/Gecko"]
+
+- id: angelfish
+  name: Angelfish
+  category: Alternative interface or engine
+  website: https://apps.kde.org/angelfish/
+  github: https://github.com/KDE/angelfish
+  engine: Qt WebEngine
+  license: GPL-2.0-or-later
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: KDE
+    model: Open source
+    summary: Touch-oriented KDE browser for small screens and Plasma workspaces.
+    sources:
+    - https://github.com/KDE/angelfish/blob/master/CMakeLists.txt
+    - https://invent.kde.org/network/angelfish
+    - https://doc.qt.io/qt-6/qtwebengine-overview.html
+    repositoryScope: KDE mirror. See KDE Invent for the upstream project.
+    variants:
+    - platforms:
+      - Linux
+      engine: Blink
+      javascript: V8
+    licenseNote: KDE lists the application under GPL-2.0-or-later. Check individual files for exceptions.
+
+- id: konqueror
+  name: Konqueror
+  category: Alternative interface or engine
+  website: https://apps.kde.org/konqueror/
+  github: https://github.com/KDE/konqueror
+  engine: Qt WebEngine (current KDE description)
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: KDE
+    model: Open source
+    summary: KDE browser and file manager with an embedded web rendering component.
+    sources:
+    - https://github.com/KDE/konqueror/blob/master/CMakeLists.txt
+    - https://invent.kde.org/network/konqueror
+    - https://doc.qt.io/qt-6/qtwebengine-overview.html
+    repositoryScope: KDE mirror. See KDE Invent for the upstream project.
+    variants:
+    - platforms:
+      - Linux
+      engine: Blink
+      javascript: V8
+    licenseNote: Check the notices in each component before reuse. No single repository license is assigned here.
+
+- id: otter-browser
+  name: Otter Browser
+  category: Alternative interface or engine
+  website: https://github.com/OtterBrowser/otter-browser
+  github: https://github.com/OtterBrowser/otter-browser
+  engine: QtWebKit or QtWebEngine (build options)
+  license: GPL-3.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Otter Browser project
+    model: Open source
+    summary: Desktop browser inspired by the classic Opera interface. Check the selected rendering backend for the specific build.
+    sources:
+    - https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt
+    - https://github.com/OtterBrowser/otter-browser/blob/master/COPYING
+    homepage: https://otter-browser.org/
+    releases: https://github.com/OtterBrowser/otter-browser/releases
+    licenseNote: The README identifies GPL version 3. Check individual source notices for later-version permissions.
+
+- id: kiwi-browser
+  name: Kiwi Browser
+  category: Historical distribution
+  website: https://github.com/kiwibrowser/src.next
+  github: https://github.com/kiwibrowser/src.next
+  engine: Chromium (Android, historical)
+  license: BSD-3-Clause
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Geometry OU
+    model: Open source
+    summary: Historical Android browser with extension support. The publisher ended maintenance after January 2025.
+    sources:
+    - https://github.com/kiwibrowser/src.next/blob/kiwi/README.md
+    - https://github.com/kiwibrowser/src.next/blob/kiwi/LICENSE
+    variants:
+    - platforms:
+      - Android
+      engine: Blink
+      javascript: V8
+    licenseNote: Top-level license for Kiwi changes. Chromium and other dependencies retain their own notices.
+    releases: https://github.com/kiwibrowser/src.next/releases

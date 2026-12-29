@@ -2,7 +2,7 @@
 
 Reviewed 27 December 2026. These are editorial recommendations based on published evidence. We inspected package files without running the applications. A missing notice means no finding is recorded here. It conveys no assurance of safety.
 
-[Review all 201 entries and remaining questions](privacy-review.md) · [Extension revocation checks](#extension-revocation-checks)
+[Review all catalog entries and remaining questions](privacy-review.md) · [Extension revocation checks](#extension-revocation-checks)
 
 ## How to read a notice
 

@@ -137,3 +137,12 @@ A report says “broken in DuckDuckGo.” Start with the operating system. DuckD
 [Opera GX desktop downloads](https://www.opera.com/download) list Windows, macOS and Linux. Opera [identifies Chromium](https://www.opera.com/gx/compare/chrome) as the desktop base. Blink and V8 describe the [upstream architecture](https://www.chromium.org/developers/how-tos/getting-around-the-chrome-source-code/). No binary was inspected. Mobile builds are outside this mapping.
 
 Mozilla [documents the transition to GeckoView](https://hacks.mozilla.org/2018/09/focus-with-geckoview/) for Firefox Focus on Android. This is historical engine evidence. The [Android project](https://github.com/mozilla-firefox/firefox/tree/main/mobile/android/focus-android) and [iOS project](https://github.com/mozilla-mobile/firefox-ios) have separate release histories.
+
+## Additional browser references on 29 December 2026
+
+| Browser | Evidence and limits |
+| --- | --- |
+| [Angelfish](https://apps.kde.org/angelfish/) | KDE’s touch-oriented browser. The [build configuration](https://github.com/KDE/angelfish/blob/master/CMakeLists.txt) requires Qt WebEngine. Check mobile packages separately from Linux desktop packages. |
+| [Konqueror](https://apps.kde.org/konqueror/) | KDE documents web browsing alongside file management. The [current source](https://invent.kde.org/network/konqueror) includes a Qt WebEngine component. Do not extrapolate this to early KHTML editions. |
+| [Otter Browser](https://github.com/OtterBrowser/otter-browser) | A configurable interface inspired by classic Opera. [Build options](https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt) expose QtWebKit and QtWebEngine separately. The available backend depends on the package. |
+| [Kiwi Browser](https://github.com/kiwibrowser/src.next) | The Android browser’s maintainers announced the end of maintenance after January 2025. Use this entry for historical comparisons. The source repository’s availability does not indicate ongoing browser updates. |

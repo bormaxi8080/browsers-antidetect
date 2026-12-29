@@ -24,6 +24,11 @@ class QualityTests(unittest.TestCase):
     def test_loss_cannot_be_hidden_by_another_record(self):
         baseline = json.loads((portal.ROOT / "reports/2026-12-29/catalog-1.9.0.json").read_text())
         self.assertEqual(quality.losses(self.rows, baseline["documented"]), {})
+        data = portal.dataset()
+        self.assertEqual(data["version"], data["changes"][0]["version"])
+        latest = json.loads((portal.ROOT / "reports/2026-12-29/catalog-1.10.0.json").read_text())
+        self.assertEqual(quality.losses(self.rows, latest["documented"]), {})
+        self.assertEqual(latest["changes"]["kiwi-browser"]["kind"], "added")
         rows = [{"id": "a", "quality": {"engine": "Unknown"}},
                 {"id": "b", "quality": {"engine": "Documented"}}]
         self.assertEqual(quality.losses(rows, {"a": ["engine"]}), {"a": ["engine"]})

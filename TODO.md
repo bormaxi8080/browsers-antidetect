@@ -4,6 +4,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Catalog metadata follow-up
 
+- [ ] Check release and storage documentation for Angelfish, Konqueror and Otter Browser. Review Konqueror file-level licenses and package-specific Qt backends. Retain historical scope for Kiwi Browser.
+
 - [x] Check [Lunascape desktop and UC Browser for Android](docs/browsers/directory.md#edition-specific-evidence) by edition and identify the [current directory](https://truth-hounds.org/compendium/) separately from [The Hound](docs/browsers/products/the-hound.md).
 - [ ] Obtain build-specific evidence for Lunascape 0.50.1, the current Phoebe alpha and both mobile editions. Confirm the UC desktop engine and the Android U4 revision. Keep the historical Phoebe beta and the regional Android listing scoped to those editions.
 - [x] Review the 12 repository license gaps from the December 29 catalog pass. Record SDK, document and README declarations separately from repository-wide licenses.
@@ -93,7 +95,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
 
-All previously pending resources now have scoped notices. The follow-up sections below track remaining uncertainties.
+The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
+
+- [ ] [Angelfish](https://apps.kde.org/angelfish/) — Which local site data survives clearing a Plasma session?
+- [ ] [Kiwi Browser](https://github.com/kiwibrowser/src.next) — Which historical builds and extension settings are covered by archived privacy notices?
+- [ ] [Konqueror](https://apps.kde.org/konqueror/) — Which data stores are shared by embedded web views and the file manager?
+- [ ] [Otter Browser](https://github.com/OtterBrowser/otter-browser) — Which profile and cache paths apply to each rendering backend?
 
 
 ## Runtime observations to verify separately
@@ -152,7 +159,7 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 - [x] Record [redirect destinations and response changes](reports/2026-12-29/destinations.md) across the 45 flagged links.
 - [ ] Check remaining redirects for equivalent content, revisit refusals and compare the full inventory on the next scheduled source review.
 
-The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 44 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).
+The v1.9.0 snapshot contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 44 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).
 
 Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json) at v1.8.1. These are counts of populated fields before applicability review.
 
@@ -273,6 +280,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [ ] Publish a migration guide, field and ID mappings, compatibility tests and historical snapshots before any breaking change.
 
 ### Coverage targets
+
+The 1.10.0 release includes 205 resources, 59 browsers, 171 local project images, 16 guide-only citations, 12 pending bookmarks and one partial match. The original comparison baseline follows.
 
 These are editorial goals, not release gates. Keep a question open when evidence is insufficient. Count unique records separately from bookmark occurrences.
 

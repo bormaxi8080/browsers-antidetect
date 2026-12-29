@@ -1169,3 +1169,39 @@ logos:
     usage: identification
     plate: light
     note: "Mozilla Add-ons listing icon for ClearURLs."
+
+  angelfish:
+    format: svg
+    source: "https://apps.kde.org/app-icons/org.kde.angelfish.svg"
+    reviewed: "2026-12-29"
+    sha256: fe56f87acc5b74f2a466ab5b14e63baea1533c87b5d40580638f76472c0c0559
+    usage: identification
+    plate: light
+    note: "Unmodified Angelfish mark from the publisher site or upstream source tree."
+
+  konqueror:
+    format: svg
+    source: "https://apps.kde.org/app-icons/org.kde.konqueror.svg"
+    reviewed: "2026-12-29"
+    sha256: 623d2ee4c7987bcc7be993bfe5d864bde6d91e8c438ae66557b91eb0fc34db4a
+    usage: identification
+    plate: light
+    note: "Unmodified Konqueror mark from the publisher site or upstream source tree."
+
+  otter-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/OtterBrowser/otter-browser/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/resources/icons/otter-browser-128.png"
+    reviewed: "2026-12-29"
+    sha256: 9d00c6d3874546c32f13526f64b7626d0adb6aa1847f5439d6cbeffe16dc5503
+    usage: identification
+    plate: light
+    note: "Unmodified Otter Browser mark from the publisher site or upstream source tree."
+
+  kiwi-browser:
+    format: svg
+    source: "https://raw.githubusercontent.com/kiwibrowser/src.next/kiwi/kiwi_logo_circle.svg"
+    reviewed: "2026-12-29"
+    sha256: 19bfa5f5f067abf342b9cc73ad96250d32c6b6da405883b62fcb30e62718a9bb
+    usage: identification
+    plate: light
+    note: "Unmodified Kiwi Browser mark from the publisher site or upstream source tree."

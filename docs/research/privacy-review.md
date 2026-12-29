@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 201 records on 27 December 2026. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 205 records on 29 December 2026. The four latest additions await privacy review. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,6 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 2 |
+| Open question | 4 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -37,6 +38,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [Angelfish](https://apps.kde.org/angelfish/) | Open question | Which local site data survives clearing a Plasma session? |
 | [Apple Safari](https://www.apple.com/safari/) | Data transfer | [Search suggestions on Mac can disclose text to the search provider before you submit it.](privacy-advisories.md#apple-safari) |
 | [Arc](https://arc.net/) | Historical finding | [Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users.](privacy-advisories.md#arc) |
 | [Basilisk](https://www.basilisk-browser.org/) | Data transfer | [Location requests use the public IP address with IP-API.](privacy-advisories.md#basilisk) |
@@ -59,6 +61,8 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Google Chrome](https://www.google.com/chrome/) | Data transfer | [Enhanced Safe Browsing sends visited URLs and samples of page content to Google.](privacy-advisories.md#google-chrome) |
 | [Helium](https://helium.computer/) | Telemetry or logs | [Optional crash reports can contain sensitive memory fragments. Helium says it keeps reports and metadata for up to 30 days.](privacy-advisories.md#helium) |
 | [iCab for Mac](https://www.icab.de/) | Data transfer | [iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud.](privacy-advisories.md#icab) |
+| [Kiwi Browser](https://github.com/kiwibrowser/src.next) | Open question | Which historical builds and extension settings are covered by archived privacy notices? |
+| [Konqueror](https://apps.kde.org/konqueror/) | Open question | Which data stores are shared by embedded web views and the file manager? |
 | [Ladybird](https://ladybird.org/) | Scope limitation | [The Ladybird alpha announcement explicitly gives no security assurance for that build.](privacy-advisories.md#ladybird) |
 | [LibreWolf](https://librewolf.net/) | Scope limitation | [LibreWolf disables Google Safe Browsing by default.](privacy-advisories.md#librewolf) |
 | [Lunascape](https://www.lunascape.org/en/download) | Data transfer | [The iOS and iPadOS App Store disclosure lists location as potentially used for tracking across other companies’ apps and sites.](privacy-advisories.md#lunascape) |
@@ -76,6 +80,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Opera](https://www.opera.com/features) | Data transfer | [Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement.](privacy-advisories.md#opera) |
 | [Opera GX](https://www.opera.com/gx) | Telemetry or logs | [Ad personalization can use an installation ID and broad browsing interests with consent.](privacy-advisories.md#opera-gx) |
 | [Orion](https://orionbrowser.com/) | Telemetry or logs | [Voluntary crash reports can send diagnostic data to Kagi.](privacy-advisories.md#orion) |
+| [Otter Browser](https://github.com/OtterBrowser/otter-browser) | Open question | Which profile and cache paths apply to each rendering backend? |
 | [Pale Moon](https://www.palemoon.org/) | Data transfer | [An allowed location lookup can disclose the client IP and generic browser data to IP-API.](privacy-advisories.md#pale-moon) |
 | [Polypane](https://polypane.app/) | Access or retention | [Public Portal mode makes a local development preview reachable through a shareable URL.](privacy-advisories.md#polypane) |
 | [qutebrowser](https://qutebrowser.org/) | Access or retention | [Excluding URLs from completion leaves them in browsing history.](privacy-advisories.md#qutebrowser) |

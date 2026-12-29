@@ -1,4 +1,7 @@
 {
+  "angelfish": {
+    "engine": "https://github.com/KDE/angelfish/blob/master/CMakeLists.txt"
+  },
   "arc": {
     "engine": "https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes"
   },
@@ -14,11 +17,20 @@
   "ghost-browser": {
     "storage": "https://support.ghostbrowser.com/article/320-identities"
   },
+  "kiwi-browser": {
+    "engine": "https://github.com/kiwibrowser/src.next/blob/kiwi/README.md"
+  },
+  "konqueror": {
+    "engine": "https://github.com/KDE/konqueror/blob/master/CMakeLists.txt"
+  },
   "morelogin": {
     "variants": "https://www.morelogin.com/download/"
   },
   "opera-gx": {
     "engine": "https://www.opera.com/gx/compare/chrome",
     "variants": "https://www.opera.com/download"
+  },
+  "otter-browser": {
+    "engine": "https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt"
   }
 }

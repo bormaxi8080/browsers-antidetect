@@ -19,13 +19,22 @@ def check_svg(raw, key):
     document = ET.fromstring(raw)
     allowed = {"svg", "g", "defs", "title", "desc", "style", "path", "circle", "ellipse",
                "rect", "polygon", "polyline", "line", "linearGradient", "radialGradient",
-               "stop", "mask", "clipPath", "text", "filter", "feDropShadow"}
-    require(document.tag == "{http://www.w3.org/2000/svg}svg" and document.get("viewBox"),
-            f"{key} requires an SVG viewBox")
+               "stop", "mask", "clipPath", "text", "filter", "feDropShadow", "feGaussianBlur", "feOffset",
+               "feBlend", "feFlood", "feColorMatrix", "feComposite"}
+    fixed = all(re.fullmatch(r"[1-9][0-9]{0,3}", document.get(k, "")) for k in ("width", "height"))
+    require(document.tag == "{http://www.w3.org/2000/svg}svg" and (document.get("viewBox") or fixed),
+            f"{key} requires an SVG viewBox or explicit dimensions")
+    gradients = {n.get("id") for n in document.iter()
+                 if n.tag.split("}")[-1] in {"linearGradient", "radialGradient"}}
     for node in document.iter():
         require(node.tag.split("}")[-1] in allowed, f"{key} unsupported SVG element")
         for attr in node.attrib:
             name = attr.split("}")[-1].lower()
+            if name == "href" and node.tag.split("}")[-1] in {"linearGradient", "radialGradient"}:
+                ref = node.attrib[attr]
+                require(re.fullmatch(r"#[A-Za-z][a-zA-Z0-9_-]*", ref) and ref[1:] in gradients,
+                        f"{key} invalid gradient reference")
+                continue
             require(not name.startswith("on") and name not in {"href", "src", "base"},
                     f"{key} active SVG attribute")
         for value in [node.text or "", *node.attrib.values()]:

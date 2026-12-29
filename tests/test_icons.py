@@ -20,6 +20,14 @@ class IconTests(unittest.TestCase):
             else:
                 self.assertNotIn("src", icon)
 
+    def test_additional_browser_artwork_and_scope(self):
+        rows = {r["id"]: r for r in self.rows}
+        for key in ("angelfish", "konqueror", "otter-browser", "kiwi-browser"):
+            self.assertIn("src", rows[key]["icon"])
+            self.assertIn("engine", rows[key]["fieldSources"])
+        self.assertEqual(rows["kiwi-browser"]["status"], "retired")
+        self.assertNotIn("variants", rows["otter-browser"]["details"])
+
     def test_small_icon_upgrades(self):
         logos = self.registry["logos"]
         self.assertEqual((logos["arc"]["format"], logos["arc"]["plate"]), ("svg", "dark"))
@@ -82,7 +90,8 @@ class IconTests(unittest.TestCase):
         self.assertIn("2024 demo only", rows["the-hound"]["engine"])
 
     def test_no_active_content_in_sourced_vectors(self):
-        for fragment in ['<script/>', '<path onclick="bad"/>', '<image href="x"/>',
+        for fragment in ['<linearGradient href="https://example.org/x"/>', '<radialGradient href="#missing"/>',
+                         '<script/>', '<path onclick="bad"/>', '<image href="x"/>',
                          '<style>@import "bad"</style>', '<path fill="url(https://example.org/a)"/>']:
             svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">{fragment}</svg>'
             with self.subTest(fragment=fragment), self.assertRaises(ValueError):
