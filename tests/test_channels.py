@@ -41,7 +41,7 @@ class Channels(TestCase):
     def test_release_feeds_and_product_ids(self):
         from scripts import portal
         from xml.etree import ElementTree as ET
-        ids = {r["id"] for r in portal.dataset()["records"] if r["group"] == "browsers"}
+        ids = {r["id"] for r in portal.dataset()["records"] if r["group"] == "browsers" or r["id"] == "webkit"}
         self.assertTrue(all(channels.product(key) in ids for key in channels.FEEDS))
         url = channels.FEEDS["iceraven"][1]
         base = url.removesuffix(".atom") + "/tag/iceraven-"
@@ -69,6 +69,31 @@ class Channels(TestCase):
             data.find(".//title").text = "Opera 143 developer"
             with self.assertRaises(ValueError):
                 channels.parse(url, data, path)
+
+    def test_snapshot_and_preview_are_distinct_from_browser_versions(self):
+        self.assertTrue(channels.valid_for("chromium-mac", "1783588"))
+        self.assertFalse(channels.valid_for("chromium-mac", "159.0"))
+        self.assertTrue(channels.valid_for("safari-preview", "259"))
+        self.assertFalse(channels.valid_for("safari", "259"))
+
+    def test_safari_skips_beta_and_requires_release_date(self):
+        apple = {"topicSections": [{"identifiers": ["beta", "stable"]}], "references": {
+            "beta": {"title": "Safari 27.4 Beta Release Notes"},
+            "stable": {"title": "Safari 27.3 Release Notes",
+                       "url": "/documentation/safari-release-notes/safari-27_3-release-notes",
+                       "abstract": [{"text": "Released December 14, 2026"}]}}}
+        self.assertEqual(channels.parse(channels.SAFARI, apple, ())[0], "27.3")
+        apple["references"]["stable"]["abstract"][0]["text"] = "Coming soon"
+        with self.assertRaises(ValueError):
+            channels.parse(channels.SAFARI, apple, ())
+
+    def test_vivaldi_stable_ignores_snapshot_and_other_architectures(self):
+        data = "Package: vivaldi-snapshot\nArchitecture: amd64\nVersion: 8.4.1234.1-1"
+        url = channels.DEB + "amd64/Packages"
+        both = data + "\n\n" + data.replace("snapshot", "stable").replace("8.4", "8.3")
+        self.assertEqual(channels.parse(url, both, ("amd64",)), ("8.3.1234.1", {"packageRevision": "1"}))
+        with self.assertRaises(ValueError):
+            channels.parse(url, both, ("arm64",))
 
     def test_history_and_syndication(self):
         import tempfile

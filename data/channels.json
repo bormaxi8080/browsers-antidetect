@@ -368,6 +368,165 @@
     ]
   },
   {
+    "id": "chromium-linux-x64",
+    "product": "chromium",
+    "label": "Chromium · Snapshot revision · Linux x64",
+    "source": "https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/LAST_CHANGE",
+    "version": "1783581",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "1783581"
+      }
+    ]
+  },
+  {
+    "id": "chromium-win-x64",
+    "product": "chromium",
+    "label": "Chromium · Snapshot revision · Windows x64",
+    "source": "https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/LAST_CHANGE",
+    "version": "1783536",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "1783536"
+      }
+    ]
+  },
+  {
+    "id": "chromium-mac",
+    "product": "chromium",
+    "label": "Chromium · Snapshot revision · Mac Intel",
+    "source": "https://storage.googleapis.com/chromium-browser-snapshots/Mac/LAST_CHANGE",
+    "version": "1783588",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "1783588"
+      }
+    ]
+  },
+  {
+    "id": "chromium-mac-arm",
+    "product": "chromium",
+    "label": "Chromium · Snapshot revision · Mac ARM",
+    "source": "https://storage.googleapis.com/chromium-browser-snapshots/Mac_Arm/LAST_CHANGE",
+    "version": "1783589",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "1783589"
+      }
+    ]
+  },
+  {
+    "id": "safari",
+    "product": "apple-safari",
+    "label": "Safari · Release notes",
+    "source": "https://developer.apple.com/tutorials/data/documentation/safari-release-notes.json",
+    "version": "27.3",
+    "checked": "2026-12-29",
+    "stale": false,
+    "releaseUrl": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
+    "published": "2026-12-14",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "27.3"
+      }
+    ]
+  },
+  {
+    "id": "safari-preview",
+    "product": "safari-technology-preview",
+    "label": "Safari Technology Preview · macOS · Release number",
+    "source": "https://developer.apple.com/tutorials/data/documentation/safari-technology-preview-release-notes.json",
+    "version": "259",
+    "checked": "2026-12-29",
+    "stale": false,
+    "releaseUrl": "https://developer.apple.com/documentation/safari-technology-preview-release-notes/stp-release-259",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "259"
+      }
+    ]
+  },
+  {
+    "id": "webkit-gtk",
+    "product": "webkit",
+    "label": "WebKitGTK · Port release",
+    "source": "https://webkitgtk.org/atom.xml",
+    "version": "2.54.6",
+    "checked": "2026-12-29",
+    "stale": false,
+    "entryUpdated": "2026-12-23",
+    "releaseUrl": "https://webkitgtk.org/2026/12/23/webkitgtk2.54.6-released.html",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "2.54.6"
+      }
+    ]
+  },
+  {
+    "id": "vivaldi-mac",
+    "product": "vivaldi",
+    "label": "Vivaldi · Stable · macOS",
+    "source": "https://update.vivaldi.com/update/1.0/mac/appcast.xml",
+    "version": "8.3.4191.64",
+    "checked": "2026-12-29",
+    "stale": false,
+    "releaseUrl": "https://update.vivaldi.com/update/1.0/relnotes/8.3.4191.64.html",
+    "published": "2026-12-18",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "8.3.4191.64"
+      }
+    ]
+  },
+  {
+    "id": "vivaldi-amd64",
+    "product": "vivaldi",
+    "label": "Vivaldi · Stable · Debian amd64",
+    "source": "https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-amd64/Packages",
+    "version": "8.3.4191.64",
+    "checked": "2026-12-29",
+    "stale": false,
+    "packageRevision": "1",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "8.3.4191.64"
+      }
+    ]
+  },
+  {
+    "id": "vivaldi-arm64",
+    "product": "vivaldi",
+    "label": "Vivaldi · Stable · Debian arm64",
+    "source": "https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-arm64/Packages",
+    "version": "8.3.4191.64",
+    "checked": "2026-12-29",
+    "stale": false,
+    "packageRevision": "1",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "8.3.4191.64"
+      }
+    ]
+  },
+  {
     "id": "tor-linux",
     "product": "tor-browser",
     "label": "Tor Browser · Linux x64",

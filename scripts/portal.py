@@ -147,9 +147,13 @@ def validate_dna(edges, records):
     for edge in edges:
         pair = edge["parent"], edge["child"]
         url = urlsplit(edge["source"])
-        catalog.require(len(set(pair)) == 2 and set(pair) <= browsers and pair not in seen,
+        catalog.require(len(set(pair)) == 2 and edge["child"] in browsers
+                        and ((edge["kind"] == "engine" and edge["parent"] == "webkit"
+                              and any(r["id"] == "webkit" for r in records))
+                             or (edge["kind"] != "engine" and edge["parent"] in browsers))
+                        and pair not in seen,
                         f"Invalid browser relationship {pair}")
-        catalog.require(edge["kind"] in {"base", "fork", "edition"} and edge["scope"].strip()
+        catalog.require(edge["kind"] in {"base", "fork", "edition", "engine"} and edge["scope"].strip()
                         and url.scheme == "https" and url.hostname, f"Invalid evidence for {pair}")
         date.fromisoformat(edge["reviewed"])
         seen.add(pair)

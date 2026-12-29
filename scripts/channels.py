@@ -24,7 +24,14 @@ ANDROID = {
     "https://github.com/fork-maintainers/iceraven-browser/releases.atom": ("iceraven", "Iceraven", "iceraven-"),
     "https://github.com/anthonycr/Lightning-Browser/releases.atom": ("lightning-browser", "Lightning Browser", "v"),
 }
-XML = {OPERA, VIVALDI, *ANDROID}
+SAFARI = "https://developer.apple.com/tutorials/data/documentation/safari-release-notes.json"
+PREVIEW = SAFARI.replace("safari-release", "safari-technology-preview-release")
+GTK = "https://webkitgtk.org/atom.xml"
+MAC = "https://update.vivaldi.com/update/1.0/mac/appcast.xml"
+DEB = "https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-"
+SNAPS = "https://storage.googleapis.com/chromium-browser-snapshots/"
+TARGETS = {"Linux_x64": "Linux x64", "Win_x64": "Windows x64", "Mac": "Mac Intel", "Mac_Arm": "Mac ARM"}
+XML = {OPERA, VIVALDI, GTK, MAC, *ANDROID}
 PLATFORMS = {"mac": "macOS x64", "mac_arm64": "macOS ARM64", "linux": "Linux", "android": "Android"}
 FEEDS = {
     "chrome-for-testing": ("Chrome for Testing · Stable", CHROME, ("channels", "Stable", "version")),
@@ -46,6 +53,14 @@ FEEDS = {
     **{"opera-" + ch: ("Opera · Desktop · " + ch.title() + " posts", OPERA, (ch,))
        for ch in ("stable", "developer")},
     "vivaldi-snapshot": ("Vivaldi · Desktop Snapshot posts", VIVALDI, ()),
+    **{"chromium-" + name.lower().replace("_", "-"): ("Chromium · Snapshot revision · " + label,
+       SNAPS + name + "/LAST_CHANGE", ()) for name, label in TARGETS.items()},
+    "safari": ("Safari · Release notes", SAFARI, ()),
+    "safari-preview": ("Safari Technology Preview · macOS · Release number", PREVIEW, ()),
+    "webkit-gtk": ("WebKitGTK · Port release", GTK, ()),
+    "vivaldi-mac": ("Vivaldi · Stable · macOS", MAC, ()),
+    **{"vivaldi-" + arch: ("Vivaldi · Stable · Debian " + arch, DEB + arch + "/Packages", (arch,))
+       for arch in ("amd64", "arm64")},
     "tor-linux": ("Tor Browser · Linux x64", TOR + "linux-x86_64.json", ("version",)),
     "tor-windows": ("Tor Browser · Windows x64", TOR + "windows-x86_64.json", ("version",)),
 }
@@ -61,6 +76,8 @@ def read_feed(url):
         raise ValueError("Unknown feed")
     with urlopen(Request(url, headers={"User-Agent": AGENT}), timeout=12) as response:
         raw = response.read(2_000_000)
+        if url.startswith((DEB, SNAPS)):
+            return response.status, raw.decode("utf-8").strip()
         return response.status, ET.fromstring(raw) if url in XML else json.loads(raw)
 
 
@@ -88,7 +105,33 @@ def announcement(url, payload, path):
     raise ValueError("No matching release announcement")
 
 
+def apple_notes(url, payload):
+    preview = url == PREVIEW
+    for section in payload["topicSections"]:
+        for ref in section["identifiers"]:
+            item = payload["references"][ref]
+            match = re.fullmatch(r"Safari Technology Preview ([0-9]+) Release Notes" if preview
+                                 else r"Safari ([0-9]+(?:\.[0-9]+){1,2}) Release Notes", item["title"])
+            if not match:
+                continue
+            version = match[1]
+            path = ("/documentation/safari-technology-preview-release-notes/stp-release-" + version if preview
+                    else "/documentation/safari-release-notes/safari-" + version.replace(".", "_") + "-release-notes")
+            if item["url"] != path:
+                raise ValueError("Unexpected Apple release URL")
+            extra = {"releaseUrl": "https://developer.apple.com" + path}
+            if not preview:
+                stamp = re.match(r"Released ([A-Za-z]+ [0-9]+, [0-9]{4})", item["abstract"][0]["text"])
+                if not stamp:
+                    raise ValueError("Missing Safari release date")
+                extra["published"] = datetime.strptime(stamp[1], "%B %d, %Y").date().isoformat()
+            return version, extra
+    raise ValueError("No qualifying Apple notes")
+
+
 def product(key):
+    if key in ("safari", "safari-preview"):
+        return "apple-safari" if key == "safari" else "safari-technology-preview"
     if key in ("chrome-for-testing", "firefox-developer"):
         return "chrome-for-testing" if key == "chrome-for-testing" else "firefox-developer-edition"
     return {"chrome": "google-chrome", "testing": "chrome-for-testing", "firefox": "mozilla-firefox",
@@ -97,6 +140,37 @@ def product(key):
 
 
 def parse(url, payload, path):
+    if url.startswith(SNAPS):
+        return payload, {}
+    if url in (SAFARI, PREVIEW):
+        return apple_notes(url, payload)
+    if url == GTK:
+        for entry in payload.findall("{http://www.w3.org/2005/Atom}entry"):
+            match = re.fullmatch(r"WebKitGTK ([0-9]+\.[0-9]+\.[0-9]+) released!", entry.findtext("{*}title", ""))
+            if match:
+                href = entry.find("{*}link").get("href", "")
+                if not href.startswith("https://webkitgtk.org/") or match[1] not in href:
+                    raise ValueError("Unexpected WebKitGTK link")
+                return match[1], {"entryUpdated": datetime.fromisoformat(entry.findtext("{*}updated")).date().isoformat(),
+                                  "releaseUrl": href}
+        raise ValueError("Missing WebKitGTK release")
+    if url == MAC:
+        item = payload.find("channel/item")
+        version = item.findtext("{*}version", "")
+        notes = item.findtext("{*}releaseNotesLink", "")
+        if (not re.fullmatch(r"[0-9]+(?:\.[0-9]+){3}", version)
+                or not item.find("enclosure").get("url", "").startswith("https://downloads.vivaldi.com/stable-auto/")
+                or notes != "https://update.vivaldi.com/update/1.0/relnotes/" + version + ".html"):
+            raise ValueError("Unexpected Vivaldi Stable metadata")
+        return version, {"releaseUrl": notes, "published": parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()}
+    if url.startswith(DEB):
+        for stanza in payload.split("\n\n"):
+            fields = dict(line.split(": ", 1) for line in stanza.splitlines() if ": " in line and not line.startswith(" "))
+            if fields.get("Package") == "vivaldi-stable" and fields.get("Architecture") == path[0]:
+                match = re.fullmatch(r"([0-9]+(?:\.[0-9]+){3})-([0-9]+)", fields["Version"])
+                if match:
+                    return match[1], {"packageRevision": match[2]}
+        raise ValueError("No matching stable package")
     if url in XML:
         return announcement(url, payload, path)
     if url == EDGE:
@@ -119,13 +193,20 @@ def parse(url, payload, path):
     return payload, {}
 
 
+def valid_for(key, version):
+    if key.startswith("chromium-") or key == "safari-preview":
+        pattern = r"[1-9][0-9]{5,9}" if key.startswith("chromium-") else r"[1-9][0-9]{0,4}"
+        return isinstance(version, str) and bool(re.fullmatch(pattern, version))
+    return valid(version)
+
+
 def refresh(previous, day, fetch=read_feed):
     results, cache = [], {}
     for key, (label, url, path) in FEEDS.items():
         row = dict(id=key, product=product(key), label=label, source=url, version=None, checked=None, stale=True)
         history = set()
         for old in previous:
-            if not isinstance(old, dict) or old.get("id") != key or not valid(old.get("version")):
+            if not isinstance(old, dict) or old.get("id") != key or not valid_for(key, old.get("version")):
                 continue
             try:
                 checked = date.fromisoformat(old["checked"])
@@ -136,7 +217,7 @@ def refresh(previous, day, fetch=read_feed):
             if isinstance(old.get("history"), list):
                 for entry in old["history"]:
                     try:
-                        if valid(entry["version"]) and date.fromisoformat(entry["seen"]) <= day:
+                        if valid_for(key, entry["version"]) and date.fromisoformat(entry["seen"]) <= day:
                             history.add((date.fromisoformat(entry["seen"]).isoformat(), entry["version"]))
                     except ERRORS:
                         continue
@@ -149,7 +230,7 @@ def refresh(previous, day, fetch=read_feed):
             status, value = cache[url]
             if status == 200:
                 value, extra = parse(url, value, path)
-                if valid(value) and all(date.fromisoformat(extra[k]) <= day for k in ("published", "entryUpdated", "servingSince") if k in extra):
+                if valid_for(key, value) and all(date.fromisoformat(extra[k]) <= day for k in ("published", "entryUpdated", "servingSince") if k in extra):
                     row.update(version=value, checked=day.isoformat(), stale=False, **extra)
         except ERRORS:
             pass

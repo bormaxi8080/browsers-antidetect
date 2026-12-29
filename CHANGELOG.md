@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Track 35 channels and add seven relationships, including WebKit engine use distinct from forks.
+
 ## [1.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.12.0) · 2026-12-29
 
 - Connect Browser DNA and product-specific release history. Track 25 channels including four additional Chrome platforms, Android tags and desktop announcements.

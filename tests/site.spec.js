@@ -567,3 +567,12 @@ test("Android DNA links to tag observations and back", async ({page}) => {
   await page.locator("main article").getByText("Browser DNA").click()
   await expect(page.locator("#dna-browser")).toHaveValue("iceraven")
 })
+
+test("WebKit engine links preserve port scope", async ({page}) => {
+  await page.goto("./#ecosystem?view=dna&browser=apple-safari")
+  await page.locator(".panel").getByRole("link",{name:"WebKit",exact:true}).click()
+  await expect(page.locator("#dna-browser")).toHaveValue("webkit")
+  await expect(page.locator(".panel")).toContainText("uses the engine")
+  await page.locator(".panel").getByText("Release tracker").click()
+  await expect(page.locator("main article")).toContainText("WebKitGTK")
+})

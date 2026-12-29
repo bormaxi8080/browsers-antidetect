@@ -58,7 +58,7 @@ class PortalTests(unittest.TestCase):
     def test_dna_evidence(self):
         records = portal.dataset()["records"]
         edges = portal.ecosystem(records)["dna"]
-        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition"})
+        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition", "engine"})
         edge = edges[0]
         for patch in ({}, {"parent": "missing"}, {"child": edge["parent"]},
                       {"source": "http://example.org"}, {"kind": "owns"}, {"reviewed": "unknown"}):

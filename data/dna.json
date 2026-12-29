@@ -126,5 +126,61 @@
     "scope": "Original branch point",
     "source": "https://github.com/imputnet/helium#ungoogled-chromium",
     "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "chromium",
+    "child": "google-chrome",
+    "kind": "base",
+    "scope": "Desktop browser",
+    "source": "https://www.chromium.org/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "chromium",
+    "child": "vivaldi",
+    "kind": "base",
+    "scope": "Desktop browser",
+    "source": "https://vivaldi.com/blog/vivaldi-browser-vs-google-chrome/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "chromium",
+    "child": "opera",
+    "kind": "base",
+    "scope": "Opera 134 Stable · Chromium 150",
+    "source": "https://blogs.opera.com/desktop/2026/08/opera-134-stable/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "webkit",
+    "child": "apple-safari",
+    "kind": "engine",
+    "scope": "Safari rendering engine",
+    "source": "https://webkit.org/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "webkit",
+    "child": "safari-technology-preview",
+    "kind": "engine",
+    "scope": "macOS preview builds",
+    "source": "https://developer.apple.com/safari/technology-preview/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "webkit",
+    "child": "gnome-web-epiphany",
+    "kind": "engine",
+    "scope": "GNOME Web via WebKitGTK",
+    "source": "https://webkitgtk.org/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "webkit",
+    "child": "orion",
+    "kind": "engine",
+    "scope": "Apple platforms",
+    "source": "https://help.kagi.com/orion/faq/faq.html",
+    "reviewed": "2026-12-29"
   }
 ]

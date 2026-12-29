@@ -2,6 +2,10 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## Lifecycle labels
+
+- [ ] Add historical products and separate evidence-backed Historical and Outdated filters and badges for cards and details. Keep platform exceptions visible.
+
 ## Catalog metadata follow-up
 
 - [x] Trace Lightning 5.1.0 to the F-Droid build recipe and tagged WebView source. Check Iceraven 2.55.0 release metadata, Fenix baseline and artwork.
@@ -231,8 +235,9 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [ ] Cover Chrome, Chromium, Microsoft Edge, Firefox, Firefox ESR, Brave, Vivaldi, Opera, Tor Browser, Safari and WebKit. Track product, platform, channel, version, publication date, release URL and last source check.
 - [x] Track Chrome for Testing, Firefox and ESR with stale flags and last-known observations.
 - [ ] Extend automation only to stable official feeds. Use manual review otherwise. Keep scheduled dates, shipped versions, staged rollouts and installed builds distinct. Retain last known data with a visible stale flag when a feed fails.
-- [ ] Check Vivaldi Stable full build numbers and Opera major announcements separately. Verify Safari, WebKit and Chromium distribution sources before automation. Do not infer installed versions from tag dates.
-- [x] Publish [25 channels](https://browsers.osintech.dev/#ecosystem?view=releases), rolling observation history, RSS, Atom and JSON with freshness indicators.
+- [x] Add Chromium snapshot revisions, Safari release notes, Safari Technology Preview numbers, WebKitGTK and Vivaldi Stable for macOS and Debian amd64 and arm64.
+- [ ] Verify Vivaldi Windows Stable separately from Snapshot appcasts, Opera major announcements, other WebKit ports and distribution-specific Chromium releases. Do not infer installed versions from tag dates.
+- [x] Publish [35 channels](https://browsers.osintech.dev/#ecosystem?view=releases), rolling observation history, RSS, Atom and JSON with freshness indicators.
 - [ ] Add a separate release calendar and durable archives. Verify stable feeds for Chromium, Vivaldi, Opera, Safari and WebKit before replacing manual links.
 
 ### 1.15.0 — Research Library

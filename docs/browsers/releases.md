@@ -70,3 +70,10 @@ For automated tests, read [Playwright’s release notes](https://playwright.dev/
 - [Opera Desktop](https://blogs.opera.com/desktop/feed/) rows require an explicit four-part stable or developer update title. [Vivaldi Desktop](https://vivaldi.com/blog/desktop/feed/) snapshots use the short build number in the headline. Major announcements and stable Vivaldi posts can omit full versions. Check those manually.
 - [Iceraven](https://github.com/fork-maintainers/iceraven-browser/releases.atom) and [Lightning](https://github.com/anthonycr/Lightning-Browser/releases.atom) use the first matching numeric release tag in publisher feed order. The Atom entry update time can change after publication. A source tag can exist without an APK.
 - A stale result preserves the last known version and check date. A recent check can still return an old release.
+
+### Additional channel boundaries
+
+- [Chromium snapshots](https://www.chromium.org/getting-involved/download-chromium/) report a LAST_CHANGE revision per build platform. Do not compare these numbers with Chrome milestones.
+- [Safari](https://developer.apple.com/documentation/safari-release-notes) requires a dated release note. The tracker skips beta entries. [Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) has its own release counter.
+- [WebKitGTK](https://webkitgtk.org/atom.xml) publishes releases for the GTK port. Its version does not identify the WebKit build in Safari.
+- Vivaldi Stable uses the [macOS appcast](https://update.vivaldi.com/update/1.0/mac/appcast.xml) and the vivaldi-stable package in the [amd64](https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-amd64/Packages) and [arm64](https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-arm64/Packages) indexes. Both indexes also carry Snapshot packages.
