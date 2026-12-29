@@ -1926,3 +1926,101 @@
     storage:
     - Saved pages and downloaded images on SD
     scriptSupport: Redirect pattern matching only
+- id: babe32
+  name: Babe32
+  category: Microcontroller Browsers
+  website: https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display
+  github: https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display
+  engine: Babe32 HTML parser and LVGL
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: alunmorris
+    summary: Babe32 displays text, links and forms on a 480 × 320 touchscreen. Images are optional.
+    channels:
+    - PlatformIO firmware
+    variants:
+    - platforms:
+      - ESP32-S3
+      engine: Babe32 HTML parser and LVGL
+      javascript: null
+    sources:
+    - https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display
+    - https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display/blob/c427ecd4186af3325cc7305a236aaad18e053753/README.md
+    - https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display/blob/c427ecd4186af3325cc7305a236aaad18e053753/src/fetcher.cpp
+    deviceFamily: Cheap Black Display
+    integration: Installable
+    renderingMode: On device
+    pageProcessing: The board parses HTML locally. Page requests can use a fallback proxy and a separate service resizes thumbnails. The author reports that the device accepts any TLS certificate.
+    licenseNote: The README names MIT. The linked license file was absent from the reviewed revision.
+    inputMethods: Capacitive touchscreen
+    scriptSupport: No JavaScript
+- id: microbrowser
+  name: Microbrowser
+  category: Microcontroller Browsers
+  website: https://github.com/leopck/microbrowser
+  github: https://github.com/leopck/microbrowser
+  engine: Microbrowser Reader
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: leopck
+    summary: Microbrowser reads public websites through a local gateway. Its native applications use a separate scripting system.
+    channels:
+    - ESP-IDF build
+    variants:
+    - platforms:
+      - ESP32-S3
+      engine: Microbrowser Reader
+      javascript: null
+    sources:
+    - https://github.com/leopck/microbrowser
+    - https://github.com/leopck/microbrowser/blob/05ca594660c1a850fdfe40625ffede7be6182afe/README.md
+    - https://github.com/leopck/microbrowser/blob/05ca594660c1a850fdfe40625ffede7be6182afe/gateway/README.md
+    deviceFamily: ESP32-S3 display panel
+    integration: Installable
+    renderingMode: Gateway reader
+    pageProcessing: The gateway extracts text, links and images into a bounded document. Static reading skips website JavaScript. Only an explicitly approved interactive request runs it in Chromium on the
+      gateway.
+    model: Open source
+    scriptSupport: Website JavaScript only in interactive gateway sessions
+    hardwareRequirements: ESP32-S3 display and a local gateway for public sites
+- id: tab5-web-display
+  name: Tab5 Web Display
+  category: Microcontroller Browsers
+  website: https://github.com/yejun/tab5-web-display
+  github: https://github.com/yejun/tab5-web-display
+  engine: Chromium on host
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: yejun
+    summary: Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser running on a computer.
+    channels:
+    - Tab5 firmware and Python server
+    variants:
+    - platforms:
+      - ESP32-P4
+      engine: Chromium on host
+      javascript: null
+    sources:
+    - https://github.com/yejun/tab5-web-display
+    - https://github.com/yejun/tab5-web-display/blob/b9bfd23c9dfe1283ddefef9b341523156d56437e/README.md
+    - https://docs.m5stack.com/en/core/Tab5
+    deviceFamily: M5Stack Tab5
+    integration: Installable
+    renderingMode: Remote display
+    pageProcessing: A Python server runs Chromium on the host and sends changed image regions over Wi-Fi. The board returns touch, keyboard and mouse input.
+    model: Open source
+    deviceMaker: M5Stack
+    hardwareRequirements: Tab5, Wi-Fi and a computer running the server
+    inputMethods: Touch, keyboard and mouse

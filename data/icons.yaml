@@ -2184,3 +2184,29 @@ logos:
     sha256: a422d36751586273ae70f39cb6f156a007bd7c379c0beb32a5080f2879ce96c5
     usage: identification
     note: PaperWeb launcher tile extracted from the official PaperOS desktop photo.
+
+  babe32:
+    format: png
+    source: https://raw.githubusercontent.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display/c427ecd4186af3325cc7305a236aaad18e053753/src/images/Babe32on-black159x290.jpg
+    reviewed: '2026-12-30'
+    sha256: 9fc1f71920a413027256f79ba4d9ef8851f1b352ddfe6d5c95ea386e8b4415ad
+    usage: identification
+    note: Babe32 splash artwork from the project image directory, converted to PNG.
+
+  microbrowser:
+    format: png
+    source: https://raw.githubusercontent.com/leopck/microbrowser/05ca594660c1a850fdfe40625ffede7be6182afe/docs/screenshots/web-reader.png
+    reviewed: '2026-12-30'
+    sha256: 14f2fe50e81d9960aac793c2da5797717846034ca8903a129a5a5d0514adaae9
+    usage: identification
+    note: Reader screenshot from the project documentation, captured in QEMU.
+    artwork: readme
+
+  tab5-web-display:
+    format: png
+    source: https://raw.githubusercontent.com/yejun/tab5-web-display/b9bfd23c9dfe1283ddefef9b341523156d56437e/docs/home.png
+    reviewed: '2026-12-30'
+    sha256: fe21d7f3abfbd3d65ac1239f99f7f9056fa90425bb589ec5685f6dcb5d203e4f
+    usage: identification
+    note: Home launcher screenshot from the project README, shown as a thumbnail.
+    artwork: readme

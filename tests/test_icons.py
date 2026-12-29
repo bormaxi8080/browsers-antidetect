@@ -203,7 +203,8 @@ class IconTests(unittest.TestCase):
                 icons.check_svg(svg.encode(), "test")
 
     def test_readme_thumbnails_retain_provenance(self):
-        keys = {"browser-harness", "browser-harness-js", "browserbase-mcp-example", "paperweb"}
+        keys = {"browser-harness", "browser-harness-js", "browserbase-mcp-example", "paperweb",
+                "microbrowser", "tab5-web-display"}
         rows = [r for r in self.rows if r["icon"].get("artwork") == "readme"]
         self.assertEqual({r["id"] for r in rows}, keys)
         self.assertEqual(len({self.registry["logos"][k]["sha256"] for k in keys}), len(keys))

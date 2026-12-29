@@ -1031,3 +1031,21 @@ test("local readers keep standalone and integrated Cardputer editions distinct",
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("microcontroller filters distinguish documents from remote pixels", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Microcontroller+Browsers"
+  await page.goto(url)
+  const marks = page.locator(".card img.mark")
+  await expect(marks).toHaveCount(6)
+  await marks.evaluateAll(images => Promise.all(images.map(i => i.decode())))
+  for (const [mode, platform, title] of [["Gateway+reader", "ESP32-S3", "Microbrowser"],
+                                        ["Remote+display", "ESP32-P4", "Tab5 Web Display"]]) {
+    await page.goto(url + "&renderingMode=" + mode + "&platform=" + platform)
+    await expect(page.locator(".card")).toHaveCount(1)
+    await expect(page.locator(".card")).toContainText(title)
+  }
+  await page.goto("./#compare?ids=babe32,microbrowser,tab5-web-display")
+  for (const label of ["On device", "Gateway reader", "Remote display", "Chromium on host"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+})

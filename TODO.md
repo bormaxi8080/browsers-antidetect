@@ -41,7 +41,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Review [Web Crawler for Flipper Zero](https://github.com/jblanked/WebCrawler-FlipperZero) as an HTTP client. Its documentation describes saving responses through external hardware. Establish interactive page navigation before classifying it as a browser. Review historical Palm and Pocket PC browsers separately.
 - [x] Trace PIP, PaperWeb and the PaperOS browser to primary sources. Separate standalone and integrated editions.
 - [ ] Find a dedicated PIP logo and a standalone PaperWeb mark. Confirm current board compatibility, link navigation and SD file retention on hardware. Verify PicoCalc and Raspberry Pi Pico W candidates separately.
-- [ ] Cover microcontrollers, kiosks and embedded runtimes separately.
+- [x] Distinguish local rendering, gateway reading and remote displays. Include project artwork and document its origin.
+- [ ] Verify the missing Babe32 license file, find dedicated Microbrowser and Tab5 Web Display marks and check the supported physical panel revisions. Confirm link navigation in signalwerk/mini-browser before inclusion.
+- [ ] Cover kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -320,6 +322,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Tab5 Web Display](https://github.com/yejun/tab5-web-display) — Which cookies and history survive a host server restart?
+
+- [ ] [Microbrowser](https://github.com/leopck/microbrowser) — What browsing data remains on the gateway after an interactive session?
+
+- [ ] [Babe32](https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display) — What URL and image data do the configured intermediaries retain?
 
 - [ ] [PaperOS Browser](https://github.com/Artem76228/PaperOS) — Which tab histories persist after a reboot and what remains on the SD card?
 

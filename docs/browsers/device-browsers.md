@@ -506,6 +506,10 @@ Velocity supports web applications and terminal sessions. This profile covers on
 
 [Compare local readers](https://browsers.osintech.dev/#compare?ids=pip-arduino,paperweb,paperos-browser)
 
+[Compare three ESP32 designs](https://browsers.osintech.dev/#compare?ids=babe32,microbrowser,tab5-web-display)
+
+For the same web page, Babe32 parses HTML on the board, Microbrowser receives a document from a gateway and Tab5 Web Display shows image updates from a computer. Use **Rendering mode** to filter by that distinction. In the last two cases, check the gateway or host when considering page history and session data.
+
 Follow a link and ask which machine reads the HTML. On a local reader the board turns the response into text or a layout. A gateway reader receives a document prepared elsewhere. A remote display receives pixels. The rendering mode alone cannot tell you which systems receive a URL.
 
 These profiles describe publisher documentation and static project files. They do not establish performance, current site compatibility or behavior on physical boards.
@@ -527,3 +531,21 @@ The final standalone version, 1.3.0, presents text and selectable links. The dev
 The integrated PaperOS browser supports three tabs with separate navigation histories, bookmarks and find-in-page. The layout engine handles selected CSS rules. It recognizes certain redirect patterns without running website JavaScript.
 
 [Source 1](https://github.com/Artem76228/PaperOS) · [Source 2](https://github.com/Artem76228/PaperOS/blob/9f021cfb0bf45be5c5cafd9822a5675cbee443e9/README.md) · [Source 3](https://docs.m5stack.com/en/core/Cardputer)
+
+### Babe32
+
+Babe32 displays text, links and forms on a 480 × 320 touchscreen. Images are optional. The board parses HTML locally. Page requests can use a fallback proxy and a separate service resizes thumbnails. The author reports that the device accepts any TLS certificate.
+
+[Source 1](https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display) · [Source 2](https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display/blob/c427ecd4186af3325cc7305a236aaad18e053753/README.md) · [Source 3](https://github.com/alunmorris/babe32-ESP32-web-browser-for-cheap-black-display/blob/c427ecd4186af3325cc7305a236aaad18e053753/src/fetcher.cpp)
+
+### Microbrowser
+
+Microbrowser reads public websites through a local gateway. Its native applications use a separate scripting system. The gateway extracts text, links and images into a bounded document. Static reading skips website JavaScript. Only an explicitly approved interactive request runs it in Chromium on the gateway.
+
+[Source 1](https://github.com/leopck/microbrowser) · [Source 2](https://github.com/leopck/microbrowser/blob/05ca594660c1a850fdfe40625ffede7be6182afe/README.md) · [Source 3](https://github.com/leopck/microbrowser/blob/05ca594660c1a850fdfe40625ffede7be6182afe/gateway/README.md)
+
+### Tab5 Web Display
+
+Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser running on a computer. A Python server runs Chromium on the host and sends changed image regions over Wi-Fi. The board returns touch, keyboard and mouse input.
+
+[Source 1](https://github.com/yejun/tab5-web-display) · [Source 2](https://github.com/yejun/tab5-web-display/blob/b9bfd23c9dfe1283ddefef9b341523156d56437e/README.md) · [Source 3](https://docs.m5stack.com/en/core/Tab5)

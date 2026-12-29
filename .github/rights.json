@@ -170,6 +170,7 @@
   "web/assets/marks/device-browsers/amazon-silk-echo-show.png": "ee0bfc5f433845c38ffe4c45b80cbcc586a5053f6a88da6eb1cd91917cd8caea",
   "web/assets/marks/device-browsers/amazon-silk-tv.png": "ee0bfc5f433845c38ffe4c45b80cbcc586a5053f6a88da6eb1cd91917cd8caea",
   "web/assets/marks/device-browsers/assistant-display-web.png": "3d0b70c16a0edb0e883adb82d4e10bb319a4a784cddf5a97ea3a4fe0a80ac0c2",
+  "web/assets/marks/device-browsers/babe32.png": "9fc1f71920a413027256f79ba4d9ef8851f1b352ddfe6d5c95ea386e8b4415ad",
   "web/assets/marks/device-browsers/bmw-connecteddrive-internet.webp": "88f13937b9fc54108edce2b90eff18d1157184b36dd99e0a6727339405f7eb75",
   "web/assets/marks/device-browsers/boox-neobrowser.png": "30efb1a97c59f4177f500a35fe019cbbf0d0e7b745a99ca9f5d70660d92dbb20",
   "web/assets/marks/device-browsers/chrome-automotive.png": "e4f3a23bca201e513f335af30dc2b50178f385b2de2df6b362a770c59d15a1cc",
@@ -200,6 +201,7 @@
   "web/assets/marks/device-browsers/lg-web-browser.ico": "3b48781d908b4b8677015c44030ebc3381a80b0d3389fe511a1475a15f6bc874",
   "web/assets/marks/device-browsers/mbux-eqb-browser.png": "9ac6ca5906d726a9a5a62a732308cf243302f89e5ffdaf9778df55d27dc98bef",
   "web/assets/marks/device-browsers/meta-quest-browser.png": "2d8db6fc77b7fe2a24c303813a3defa501b22ea280576451abd200055d93616c",
+  "web/assets/marks/device-browsers/microbrowser.png": "14f2fe50e81d9960aac793c2da5797717846034ca8903a129a5a5d0514adaae9",
   "web/assets/marks/device-browsers/new-nintendo-3ds-browser.png": "2777b99855a415f235270a59eb16219c377ef5ce6140952bfa059895f54dd52e",
   "web/assets/marks/device-browsers/nintendo-3ds-browser.png": "2777b99855a415f235270a59eb16219c377ef5ce6140952bfa059895f54dd52e",
   "web/assets/marks/device-browsers/nintendo-ds-browser.png": "2c26080da8d4a46850582db2cc03d77b9163e789430134939dd9b44aca1403a0",
@@ -216,6 +218,7 @@
   "web/assets/marks/device-browsers/samsung-tv-browser.png": "5753491d978847fe2c4783144652d12ce80e9be8e8c1b982a6e6781c549b2d92",
   "web/assets/marks/device-browsers/sony-reader-browser.png": "3800562a07a2a7edc5adb0a751f1b936b6b7e1c1df40da7f18fcb65a1ab3755d",
   "web/assets/marks/device-browsers/stanbyme-browser.ico": "3b48781d908b4b8677015c44030ebc3381a80b0d3389fe511a1475a15f6bc874",
+  "web/assets/marks/device-browsers/tab5-web-display.png": "fe21d7f3abfbd3d65ac1239f99f7f9056fa90425bb589ec5685f6dcb5d203e4f",
   "web/assets/marks/device-browsers/tesla-model-3-browser.png": "c37c833058fc011fd18d0bfc16c56e233228ece619e88186ea4d43ecb4c6c93f",
   "web/assets/marks/device-browsers/tv-bro.png": "bc04bb71e7f659c5d507be269407ea62693626de36be556d9ba7db5bbb8d4453",
   "web/assets/marks/device-browsers/vita-browser.png": "c23f37e1273f21f24a609c710948c70de0963b18ed6a626f93ec5336314b8819",
@@ -322,7 +325,7 @@
   "web/assets/marks/scraping/trafilatura.png": "0fb40d18a517110d1e7c3c249a5d5574bb9c495f26cf4ffc605aa5fd286e95e2",
   "web/assets/marks/scraping/xberg.png": "d3fa54ee3e77b4befe93692ea75c5356de01cc29b71f1175feeebf92b1bdddc9",
   "web/assets/marks/scraping/zapier.ico": "733fdd5c9e5b3020cbae07b0f9f6b0e21653b4975b400f8fe230c2a4e10f931a",
-  "web/assets/platforms.svg": "67a04af454731d01fab69b01ef92b012101f339bf9c36d83a8cea4f20ff06b50",
+  "web/assets/platforms.svg": "1bc46bfe022ec77c0cf4adc88fa70c7af245f7504982d55c65eefb138a25fa19",
   "web/assets/rom-LICENSE.txt": "8a9bbceb93602dfb736d08c6a1a9133bf9304f132c9c3d4f393a189f58928ddb",
   "web/brand.svg": "58a87c8e5b197952de7a0b67feb8c51484172fc4f25266d59a53598ed4cdf177"
 }

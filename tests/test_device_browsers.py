@@ -215,3 +215,15 @@ class DeviceBrowserTests(unittest.TestCase):
         for field in ("pageProcessing", "renderingMode"):
             with self.assertRaises(ValueError):
                 catalog.check_details({k: v for k, v in standalone.items() if k != field}, "Reader")
+
+    def test_page_processing_export_and_modes(self):
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        for key, mode in (("babe32", "On device"), ("microbrowser", "Gateway reader"),
+                          ("tab5-web-display", "Remote display")):
+            self.assertEqual(rows[key]["renderingMode"], mode)
+            self.assertEqual(rows[key]["pageProcessing"], self.rows[key]["details"]["pageProcessing"])
+        self.assertFalse(rows["lg-web-browser"]["renderingMode"])
+        with self.assertRaisesRegex(ValueError, "invalid rendering mode"):
+            catalog.check_details(self.rows["babe32"]["details"] | {"renderingMode": "Unknown"}, "MCU")
