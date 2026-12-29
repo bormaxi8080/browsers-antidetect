@@ -1988,3 +1988,19 @@ logos:
     sha256: 30efb1a97c59f4177f500a35fe019cbbf0d0e7b745a99ca9f5d70660d92dbb20
     usage: identification
     note: Official BOOX store mark. Device brand only.
+
+  amazon-silk-echo-show:
+    format: png
+    source: https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/silk/silk_128x128.png
+    reviewed: '2026-12-29'
+    sha256: ee0bfc5f433845c38ffe4c45b80cbcc586a5053f6a88da6eb1cd91917cd8caea
+    usage: identification
+    note: Amazon Internet family artwork. Exact Echo Show tile unverified.
+
+  firefox-echo-show:
+    format: png
+    source: https://raw.githubusercontent.com/mozilla-mobile/firefox-echo-show/0714ef714c8fec633a4f7ff79236d384e891727c/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+    reviewed: '2026-12-29'
+    sha256: f7a7084aaa6465a91189157e4d93f20efc415bd40a39b618a9410e1e3c09c858
+    usage: identification
+    note: Main launcher icon from the archived Firefox for Echo Show source tree.

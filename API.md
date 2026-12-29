@@ -58,4 +58,6 @@ Headset profiles use `category=VR / AR Browsers`. Read `xrSupport` in details or
 
 Filter by `category=E-Reader Browsers` and `platform`. The `readerFeatures` field in details and CSV describes documented reading or navigation features. Check `deviceFamily` for the scope of each example.
 
+Use `category=Smart Display Browsers` and `platform=Echo Show` to compare editions on the same device. The `displayAccess` text in details and CSV describes how users reach websites and any documented restrictions. Check lifecycle before interpreting historical access.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

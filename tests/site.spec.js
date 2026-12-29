@@ -931,3 +931,13 @@ test("e-reader marks and reading controls survive navigation", async ({page}) =>
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("Echo Show keeps the retired default separate from Silk and Fire TV", async ({page}) => {
+  await page.goto("./#catalog?group=device-browsers&category=Smart+Display+Browsers&platform=Echo+Show")
+  await expect(page.locator(".card")).toHaveCount(2)
+  await expect(page.locator(".card").filter({hasText:"Firefox"})).toContainText("Historical")
+  await page.goto("./#compare?ids=amazon-silk-echo-show,firefox-echo-show")
+  for (const value of ["Web access on display", "Alexa, open Silk", "redirect browsing requests"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

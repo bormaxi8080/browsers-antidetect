@@ -132,3 +132,15 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("hotspot", rows["kobo-web-browser"]["readerFeatures"])
         self.assertEqual(rows["edge-hololens"]["readerFeatures"], "")
         self.assertIsNone(self.rows["boox-neobrowser"]["details"]["variants"][0]["engine"])
+
+    def test_echo_show_browser_transition(self):
+        silk = self.rows["amazon-silk-echo-show"]
+        firefox = self.rows["firefox-echo-show"]
+        self.assertEqual(firefox["status"], "retired")
+        self.assertEqual(firefox["details"]["deviceMaker"], "Amazon")
+        self.assertEqual(firefox["details"]["publisher"], "Mozilla")
+        self.assertIsNone(firefox["details"]["variants"][0]["engine"])
+        self.assertIn("Silk", firefox["details"]["displayAccess"])
+        self.assertEqual(silk["details"]["variants"][0]["platforms"], ["Echo Show"])
+        with self.assertRaises(ValueError):
+            catalog.check_details(dict(silk["details"], displayAccess=""), "Display")

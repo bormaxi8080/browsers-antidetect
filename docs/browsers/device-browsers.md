@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -326,3 +326,23 @@ The Verse Pro manual describes favorites, downloads, browsing history and settin
 NeoBrowser provides full-screen reading and adjustable font size on BOOX E Ink displays. Long-press a word and select Dictionary to look it up in the built-in dictionary app.
 
 [Source 1](https://help.boox.com/653d4/914cc/5040c)
+
+## Smart Display Browsers
+
+[Compare Echo Show browsers](https://browsers.osintech.dev/#compare?ids=amazon-silk-echo-show,firefox-echo-show)
+
+Record the device, region and active browser before comparing results. A saved default may now open a different product. The Echo Show example below illustrates why a historical setting cannot identify the browser serving a page today.
+
+### Amazon Silk for Echo Show
+
+Silk supports web searches and bookmarks for both sites and searches on Echo Show. Amazon identifies Chromium as the upstream project. Say “Alexa, open Silk” to launch the browser and browse websites.
+
+[Source 1](https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html#silk-echo-show) · [Source 2](https://digprjsurvey.amazon.com/csad/help/node/200775270)
+
+Amazon’s [Silk FAQ](https://digprjsurvey.amazon.com/csad/help/node/200775270) describes local history and diagnostic reports that may include URLs or recent browsing history. These disclosures cover Silk across devices. The effect of switching household profiles on Echo Show remains unverified.
+
+### Firefox for Echo Show
+
+Firefox could be set as the default browser on Echo Show. Mozilla ended support on April 30, 2021. Devices with Firefox set as the default redirect browsing requests to Amazon Silk.
+
+[Source 1](https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices) · [Source 2](https://github.com/mozilla-mobile/firefox-echo-show)

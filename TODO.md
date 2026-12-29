@@ -25,6 +25,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Check newer Kindle generations, Kobo firmware 6.x and exact rendering engines by model. Look for browser-specific artwork for Kindle and Kobo. Keep hardware checks separate.
 - [x] Document PocketBook Verse Pro, Sony PRS-T2 and BOOX NeoBrowser. Record Kobo’s hotspot instructions separately from browser availability.
 - [ ] Locate the NeoBrowser launcher icon and higher-resolution Sony and PocketBook marks. Confirm engine versions, current website compatibility and post-reset storage on specific firmware. Review NOOK and tolino by generation before adding them.
+- [x] Compare Amazon Silk and the historical Firefox edition on Echo Show.
+- [ ] Check Echo Show launcher changes by generation and region. Verify the shipped Firefox engine against release evidence. The archived debug target alone cannot identify it.
 - [ ] Review smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -304,6 +306,10 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Firefox for Echo Show](https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices) — What happened to local Firefox data when Echo Show began redirecting requests to Silk?
+
+- [ ] [Amazon Silk for Echo Show](https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html#silk-echo-show) — What history and bookmarks can a different household member see after switching profiles?
 
 - [ ] [BOOX NeoBrowser](https://help.boox.com/653d4/914cc/5040c) — Which selected words are saved in the dictionary history after a lookup?
 

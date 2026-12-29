@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.37.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.37.0) · 2026-12-29
+
+- Introduce Smart Display Browsers and distinguish Silk from the retired Firefox edition on Echo Show.
+
 ## [1.36.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.36.0) · 2026-12-29
 
 - Compare PocketBook, Sony Reader and BOOX controls and document the Kobo browser launch path.

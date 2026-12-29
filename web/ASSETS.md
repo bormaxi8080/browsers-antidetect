@@ -239,3 +239,10 @@ The local reader outline represents the platform. Product-specific and family ar
 - [Sony Reader Browser (PRS-T2)](https://helpguide.sony.net/gbmig/44458041/v1/eng/partimages/01_touch_a0080.png) · Sony · Original Browser tile cropped from the PRS-T2 Applications screen.
 - [PocketBook Browser (Verse Pro)](https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf) · PocketBook · Browser globe extracted from the Verse Pro manual, page 31.
 - [BOOX NeoBrowser](https://shop.boox.com/cdn/shop/files/20260914-111450_192x192.png?v=1789456560) · BOOX · Official BOOX store mark. Device brand only.
+
+## Smart Display Browsers
+
+A local display outline identifies the device platform. Artwork sources and scope follow.
+
+- [Amazon Silk for Echo Show](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/silk/silk_128x128.png) · Amazon · Amazon Internet family artwork. Exact Echo Show tile unverified.
+- [Firefox for Echo Show](https://raw.githubusercontent.com/mozilla-mobile/firefox-echo-show/0714ef714c8fec633a4f7ff79236d384e891727c/app/src/main/res/mipmap-xxhdpi/ic_launcher.png) · Mozilla · Main launcher icon from the archived Firefox for Echo Show source tree.

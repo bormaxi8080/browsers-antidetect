@@ -1142,3 +1142,67 @@
     readerFeatures: Long-press a word and select Dictionary to look it up in the built-in dictionary app.
     deviceMaker: BOOX
     inputMethods: Touch and long press
+- id: amazon-silk-echo-show
+  name: Amazon Silk for Echo Show
+  category: Smart Display Browsers
+  website: https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html#silk-echo-show
+  github: null
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Amazon
+    summary: Silk supports web searches and bookmarks for both sites and searches on Echo Show. Amazon identifies Chromium as the upstream project.
+    channels:
+    - Echo Show system software
+    variants:
+    - platforms:
+      - Echo Show
+      engine: Chromium
+      javascript: null
+    sources:
+    - https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html#silk-echo-show
+    - https://digprjsurvey.amazon.com/csad/help/node/200775270
+    deviceFamily: Echo Show
+    integration: Built-in
+    displayAccess: Say “Alexa, open Silk” to launch the browser and browse websites.
+    deviceMaker: Amazon
+    inputMethods: Alexa voice launch
+    storage:
+    - Local browsing history (Silk FAQ)
+- id: firefox-echo-show
+  name: Firefox for Echo Show
+  category: Smart Display Browsers
+  website: https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices
+  github: https://github.com/mozilla-mobile/firefox-echo-show
+  engine: null
+  license: MPL-2.0
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: Firefox could be set as the default browser on Echo Show. Mozilla ended support on April 30, 2021.
+    channels:
+    - Echo Show default browser (historical)
+    variants:
+    - platforms:
+      - Echo Show
+      engine: null
+      javascript: null
+    sources:
+    - https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices
+    - https://github.com/mozilla-mobile/firefox-echo-show
+    deviceFamily: Echo Show
+    integration: Built-in
+    displayAccess: Devices with Firefox set as the default redirect browsing requests to Amazon Silk.
+    deviceMaker: Amazon
+    model: Open source
+    lifecycle:
+    - Historical
+    supportSource: https://support.mozilla.org/en-US/kb/end-support-firefox-amazon-devices
+    supportNote: Mozilla ended support on April 30, 2021. Echo Show redirects former Firefox defaults to Silk.
