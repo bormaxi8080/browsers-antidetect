@@ -62,7 +62,9 @@ def local_reports(groups, records, assignments, today):
             gaps.append((key, follow_up))
         elif record["github"] and not record["license"] and not record.get("details", {}).get("licenseNote"):
             gaps.append((key, "Check repository license files for the relevant revision."))
-        if key in browsers and not record["engine"]:
+        variants = record.get("details", {}).get("variants", [])
+        if key in browsers and (not record["engine"] or
+                                (variants and not any(v.get("engine") for v in variants))):
             gaps.append((key, "Seek platform-specific evidence for the rendering engine."))
         if (key in browsers or key in profile_tools) and record["status"] not in {"retired", "archived"}:
             details = record.get("details", {})

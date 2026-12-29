@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Trace The Hound’s March 2024 demonstration to LibreWolf. Add timestamped evidence about profile retention and distribution. Keep unresolved platform engines in the offline report when only historical engine notes exist.
+
 - Document Fedora IceCat profile files from a hash-matched RPM. Scope The Hound’s reported cookie and search history cleanup to the April 2024 Windows Standard description.
 
 - Add scoped release evidence for seven products and storage details for ten. Document the limits of private browsing, selected iCloud data and historical releases. Classify Opera GX Early Bird as a settings switch.

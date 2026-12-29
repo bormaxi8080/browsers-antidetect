@@ -1261,16 +1261,16 @@
   category: OSINT browser
   website: https://truth-hounds.org/the-hound/
   github: null
-  engine: null
+  engine: "Gecko via LibreWolf — March 2024 demo only"
   license: null
   status: listed
   reviewed: "2026-12-29"
   article: docs/browsers/products/the-hound.md
   inventory: []
   details:
-    summary: "Restricted OSINT browser for Windows and macOS. A 2024 project partner described Standard and PRO editions. Current release channels and the rendering engine remain unverified."
+    summary: "Truth Hounds described a customized LibreWolf profile in March 2024. The publisher lists Windows and macOS. Current builds and update channels remain unverified."
     publisher: Truth Hounds Investigations Department
-    storage: ["Windows Standard (April 2024 partner report) — cookies and search history cleared on close. Current profile persistence unverified."]
+    storage: ["Windows Standard (April 2024 partner report) — cookies and search history cleared on close. Current profile persistence unverified.", "March 2024 presentation — local profile import on macOS and retention of manually added login entries"]
     variants:
     - platforms:
       - Windows
@@ -1279,4 +1279,4 @@
       javascript: null
     advisoryType: Scope limitation
     advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
-    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/items/show/128?lang=en", "https://www.youtube.com/watch?v=cZagDz_mSTg"]
+    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/items/show/128?lang=en", "https://www.youtube.com/watch?v=cZagDz_mSTg", "https://librewolf.net/", "https://developer.mozilla.org/en-US/docs/Glossary/Gecko"]

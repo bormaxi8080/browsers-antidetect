@@ -52,7 +52,7 @@ class IconTests(unittest.TestCase):
                     "startpage mojeek tampermonkey dnslytics noscript localcdn clearurls chameleon").split():
             self.assertIn("src", rows[key]["icon"], key)
         self.assertEqual(rows["the-hound"]["group"], "browsers")
-        self.assertIsNone(rows["the-hound"]["engine"])
+        self.assertIn("2024 demo only", rows["the-hound"]["engine"])
 
     def test_no_active_content_in_sourced_vectors(self):
         for fragment in ['<script/>', '<path onclick="bad"/>', '<image href="x"/>',

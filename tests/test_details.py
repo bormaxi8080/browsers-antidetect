@@ -35,7 +35,12 @@ class DetailTests(unittest.TestCase):
         uc = rows["uc-browser"]["details"]
         self.assertEqual(uc["variants"], [dict(platforms=["Android"], engine="U4", javascript=None)])
         self.assertTrue(any("hl=en_IN" in url for url in uc["sources"]))
-        self.assertIsNone(rows["the-hound"]["engine"])
+        hound = rows["the-hound"]
+        self.assertIn("Gecko via LibreWolf", hound["engine"])
+        self.assertIn("March 2024 demo only", hound["engine"])
+        self.assertTrue(all(v["engine"] is None and v["javascript"] is None
+                            for v in hound["details"]["variants"]))
+        self.assertIn("https://librewolf.net/", hound["details"]["sources"])
         self.assertNotIn("channels", rows["the-hound"]["details"])
         self.assertEqual(rows["truth-hounds-guide"]["website"], "https://truth-hounds.org/compendium/")
 
@@ -73,6 +78,8 @@ class DetailTests(unittest.TestCase):
         note = " ".join(info["storage"])
         for phrase in ("Windows Standard", "April 2024", "cookies and search history", "unverified"):
             self.assertIn(phrase, note)
+        self.assertIn("manually added login entries", note)
+        self.assertIn("local profile import on macOS", note)
         self.assertTrue(any(url.startswith("https://www.irf.ua/") for url in info["sources"]))
         self.assertNotIn("channels", info)
 

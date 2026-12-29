@@ -22,7 +22,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## OSINT source review
 
-- [ ] Review the [Truth Hounds presentation](https://www.youtube.com/watch?v=cZagDz_mSTg) for a versioned engine statement. Only the title and publisher were verified. If necessary, defer checking build information to an authorized Windows or macOS VM.
+- [x] Review the [2024 presentation transcript](docs/browsers/products/the-hound.md#engine-evidence) for browser lineage, profile retention and distribution. The demonstration used LibreWolf. The Gecko attribution is inferred from upstream documentation.
+- [ ] Check the original audio and frames against the automatic captions at 14:46, 36:47 and 1:05:08. Seek dated build evidence for each platform. Defer checking runtime versions, manually saved login retention and profile migration to authorized disposable Windows and macOS environments. Keep updates to the curated links separate from software releases.
 - [ ] Obtain a verifiable product mark for The Hound and remove its explicit globe exception. Confirm the engine, license, profile storage, signed distribution, current edition availability, update channels and extension versions with Truth Hounds. No restricted build was requested or installed.
 - [ ] Verify the exact DNSlytics and Chameleon packages mentioned in the article and Tsurugi edition contents. Keep independent listings separate from any bundle claims.
 - [ ] Verify operator support, image providers, API terms, retention and regional differences per search service before adding feature flags. Review search marks for product-specific alternatives to site favicons.
