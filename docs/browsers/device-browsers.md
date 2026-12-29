@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Handheld Device Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Handheld+Device+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -445,3 +445,27 @@ DietPi offers Chromium separately from desktop installation. A dedicated kiosk s
 Firefox is an optional DietPi desktop browser. DietPi lists ODROID-N2 among supported boards. Choose Firefox during desktop installation. A desktop alone does not imply that Firefox is present.
 
 [Source 1](https://dietpi.com/docs/software/desktop/#firefox) · [Source 2](https://dietpi.com/docs/hardware/) · [Source 3](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram/)
+
+## Handheld Device Browsers
+
+[Compare Steam Deck browsers](https://browsers.osintech.dev/#compare?ids=firefox-steam-deck,chrome-steam-deck,edge-steam-deck) · [Handheld consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles&consoleType=Handheld)
+
+A Steam library shortcut can launch an independently installed package. Record the SteamOS and client versions, package source and launch mode separately. These profiles cover desktop browser packages. The Steam overlay and the integrated browsers on PSP, Vita and Nintendo handhelds have different scopes.
+
+### Firefox on Steam Deck
+
+Valve moved Firefox from the OS repository to Flatpak in SteamOS 3.3. Discover handles updates for that package. In the August 2022 release, opening Firefox on the desktop for the first time prompted installation through Discover.
+
+[Source 1](https://store.steampowered.com/news/posts/?enddate=1659486521&feed=steam_community_announcements)
+
+### Google Chrome on Steam Deck
+
+Valve documented a Chrome installation fix in its March 2022 client update and a Flatpak shutdown fix in August. The March notes describe installation from the non-Steam section of the Library. Check newer clients separately.
+
+[Source 1](https://store.steampowered.com/news/posts/?enddate=1648691448&feed=steam_community_announcements) · [Source 2](https://store.steampowered.com/news/posts/?enddate=1659486521&feed=steam_community_announcements)
+
+### Microsoft Edge on Steam Deck
+
+Microsoft describes a community-maintained Edge Flatpak. Microsoft does not officially support Edge on SteamOS. Open Discover in Desktop Mode and select Edge under Web Browsers. A Steam shortcut can launch the installed package.
+
+[Source 1](https://support.microsoft.com/en-us/edge/xbox-cloud-gaming-in-microsoft-edge-with-steam-deck) · [Source 2](https://github.com/flathub/com.microsoft.Edge)

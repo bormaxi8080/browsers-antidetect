@@ -62,4 +62,6 @@ Use `category=Smart Display Browsers` and `platform=Echo Show` to compare editio
 
 Filter on `category=Single-Board Computer Browsers` and `platform=Raspberry Pi OS`. The `boardSetup` field in details and CSV describes installation for that environment. Repository and license refer to the upstream browser. Each row describes one distribution context, so counting rows does not count unique browser projects.
 
+Use `category=Handheld Device Browsers` and `platform=SteamOS` to find desktop packages for Steam Deck. The `handheldUse` field in details and CSV records device-specific launch or application behavior. Handheld consoles remain available under `category=Gaming Consoles` with `consoleType=Handheld`.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

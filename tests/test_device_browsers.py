@@ -181,3 +181,13 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("riscv64", rows["firefox-esr-armbian"]["hardwareRequirements"])
         self.assertIn("no browser", rows["chromium-dietpi"]["boardSetup"])
         self.assertEqual(rows["amazon-silk-echo-show"]["boardSetup"], "")
+
+    def test_deck_distribution_and_publisher(self):
+        edge = self.rows["edge-steam-deck"]["details"]
+        self.assertEqual(edge["deviceMaker"], "Valve")
+        self.assertEqual(edge["publisher"], "Microsoft")
+        self.assertIn("Flatpak packaging", edge["repositoryScope"])
+        self.assertEqual(self.rows["firefox-steam-deck"]["engine"], "Gecko")
+        self.assertNotIn("consoleType", edge)
+        with self.assertRaises(ValueError):
+            catalog.check_details(dict(edge, handheldUse=""), "Handheld")

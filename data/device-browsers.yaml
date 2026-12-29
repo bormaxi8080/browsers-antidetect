@@ -1597,3 +1597,96 @@
     model: Open source
     repositoryScope: Upstream browser source. Distribution patches and builds may differ.
     licenseNote: Multiple licenses. See the in-tree license notices.
+- id: firefox-steam-deck
+  name: Firefox on Steam Deck
+  category: Handheld Device Browsers
+  website: https://store.steampowered.com/news/posts/?enddate=1659486521&feed=steam_community_announcements
+  github: https://github.com/mozilla-firefox/firefox
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: Valve moved Firefox from the OS repository to Flatpak in SteamOS 3.3. Discover handles updates for that package.
+    channels:
+    - Flatpak
+    variants:
+    - platforms:
+      - SteamOS
+      engine: Gecko
+      javascript: SpiderMonkey
+    sources:
+    - https://store.steampowered.com/news/posts/?enddate=1659486521&feed=steam_community_announcements
+    - https://github.com/mozilla-firefox/firefox
+    deviceFamily: Steam Deck
+    integration: Installable
+    handheldUse: In the August 2022 release, opening Firefox on the desktop for the first time prompted installation through Discover.
+    deviceMaker: Valve
+    firmware: SteamOS 3.3 release notes
+    updateMethod: Discover Software Center
+    model: Open source
+    repositoryScope: Upstream browser source. Packaging is separate.
+    licenseNote: Multiple licenses. See the in-tree license notices.
+- id: chrome-steam-deck
+  name: Google Chrome on Steam Deck
+  category: Handheld Device Browsers
+  website: https://store.steampowered.com/news/posts/?enddate=1648691448&feed=steam_community_announcements
+  github: null
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Valve documented a Chrome installation fix in its March 2022 client update and a Flatpak shutdown fix in August.
+    channels:
+    - Flatpak
+    variants:
+    - platforms:
+      - SteamOS
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://store.steampowered.com/news/posts/?enddate=1648691448&feed=steam_community_announcements
+    - https://store.steampowered.com/news/posts/?enddate=1659486521&feed=steam_community_announcements
+    deviceFamily: Steam Deck
+    integration: Installable
+    handheldUse: The March notes describe installation from the non-Steam section of the Library. Check newer clients separately.
+    deviceMaker: Valve
+    firmware: March and August 2022 client notes
+    model: Proprietary
+- id: edge-steam-deck
+  name: Microsoft Edge on Steam Deck
+  category: Handheld Device Browsers
+  website: https://support.microsoft.com/en-us/edge/xbox-cloud-gaming-in-microsoft-edge-with-steam-deck
+  github: https://github.com/flathub/com.microsoft.Edge
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: Microsoft describes a community-maintained Edge Flatpak. Microsoft does not officially support Edge on SteamOS.
+    channels:
+    - Community Flatpak
+    variants:
+    - platforms:
+      - SteamOS
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://support.microsoft.com/en-us/edge/xbox-cloud-gaming-in-microsoft-edge-with-steam-deck
+    - https://github.com/flathub/com.microsoft.Edge
+    deviceFamily: Steam Deck
+    integration: Installable
+    handheldUse: Open Discover in Desktop Mode and select Edge under Web Browsers. A Steam shortcut can launch the installed package.
+    deviceMaker: Valve
+    repositoryScope: Community Flatpak packaging for the proprietary browser.
+    model: Proprietary

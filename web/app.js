@@ -240,6 +240,7 @@ const deviceFields = Object.entries({
   "readerFeatures": "E-reader features",
   "displayAccess": "Web access on display",
   "boardSetup": "Browser installation",
+  "handheldUse": "Handheld use",
   "deviceMaker": "Device manufacturer",
   "integration": "Integration type",
   "firmware": "System or firmware",

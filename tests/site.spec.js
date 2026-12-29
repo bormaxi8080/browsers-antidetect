@@ -988,3 +988,16 @@ test("SBC profiles distinguish installer packages and decode local marks", async
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("Steam Deck filters and comparison keep package support separate", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Handheld+Device+Browsers&platform=SteamOS"
+  await page.goto(url)
+  await expect(page.locator(".card")).toHaveCount(3)
+  await page.goto(url + "&engine=Gecko")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Firefox on Steam Deck")
+  await page.goto("./#compare?ids=firefox-steam-deck,chrome-steam-deck,edge-steam-deck")
+  for (const value of ["Handheld use", "Discover", "non-Steam", "Community Flatpak"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

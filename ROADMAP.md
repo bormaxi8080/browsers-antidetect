@@ -70,3 +70,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.38.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.38.0) | Embedded & Device Browsers | Compare web access on Assistant displays, Family Hub, StanbyME and Station Duo Max with regional and account limits. |
 | [1.39.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.39.0) | Embedded & Device Browsers | Compare Raspberry Pi OS browser choices and trace the historical Epiphany edition on Raspbian. |
 | [1.40.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.40.0) | Embedded & Device Browsers | Compare Armbian desktop package selection on ARM and RISC-V with optional DietPi browsers. |
+| [1.41.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.41.0) | Embedded & Device Browsers | Document Firefox, Chrome and Edge on Steam Deck with separate installation and support notes. |

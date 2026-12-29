@@ -263,3 +263,11 @@ The board outline identifies an OS environment. These entries reuse the verified
 - [GNOME Web on Armbian Ubuntu](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/web/web_128x128.png) · GNOME · GNOME Web product mark.
 - [Chromium on DietPi](https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1) · Chromium Project · Chromium project mark.
 - [Firefox on DietPi](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox product mark. Exact package channel remains unverified.
+
+## Handheld Device Browsers
+
+The handheld outline identifies a platform. Steam Deck profiles reuse local browser marks. A custom Steam library shortcut can have different artwork.
+
+- [Firefox on Steam Deck](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox desktop mark.
+- [Google Chrome on Steam Deck](https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0) · Google · Chrome desktop mark.
+- [Microsoft Edge on Steam Deck](https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7) · Microsoft · Edge desktop mark.

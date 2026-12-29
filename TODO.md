@@ -34,6 +34,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify exact browser packages by dated Full image and architecture. Compare the OS edition table with the release announcement before inferring preinstallation. Check current Vivaldi ARM64 support on Pi separately from its older ARMhf guide. Confirm NetSurf in specific RISC OS Pi images.
 - [x] Compare Armbian desktop tiers and DietPi browser choices. Record ROCK 5B, Orange Pi 5, VisionFive 2 and ODROID-N2 as hardware examples.
 - [ ] Verify installed package versions and browser artwork on dated images. Check graphics acceleration, display sessions and profile persistence on hardware later. Review DietPi kiosk mode separately from desktop installation.
+- [x] Document three desktop browsers on Steam Deck. Keep handheld console records in Gaming Consoles.
+- [ ] Verify current SteamOS first-launch prompts, installed Flatpak revisions and per-user data retention on hardware. Check ROG Ally and Legion Go against vendor-specific guidance.
 - [ ] Cover handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -313,6 +315,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Microsoft Edge on Steam Deck](https://support.microsoft.com/en-us/edge/xbox-cloud-gaming-in-microsoft-edge-with-steam-deck) — Do a cloud gaming shortcut and normal browsing share the same Edge cookies?
+
+- [ ] [Google Chrome on Steam Deck](https://store.steampowered.com/news/posts/?enddate=1648691448&feed=steam_community_announcements) — Which Chrome profile is used when launching from the Steam library?
+
+- [ ] [Firefox on Steam Deck](https://store.steampowered.com/news/posts/?enddate=1659486521&feed=steam_community_announcements) — Which profile data migrated when SteamOS switched Firefox to Flatpak?
 
 - [ ] [Firefox on DietPi](https://dietpi.com/docs/software/desktop/#firefox) — Which Firefox profile files persist across reboots on a standard DietPi desktop?
 
