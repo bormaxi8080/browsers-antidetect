@@ -145,7 +145,7 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 - [ ] Publish **Data Quality & Freshness** with the last catalog update, per-record review dates, stale entries, unavailable sources, completeness, correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
 - [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.
 
-The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 43 have at least one platform variant. This measures presence only. See the [current group counts](reports/generated/research-coverage.md).
+The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 43 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).
 
 Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json) at v1.8.1. These are counts of populated fields before applicability review.
 
