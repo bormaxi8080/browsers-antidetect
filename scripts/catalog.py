@@ -57,7 +57,7 @@ def plain(value):
 
 
 PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
-DETAIL_KEYS = {"homepage", "repositoryScope", "licenseNote", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+DETAIL_KEYS = {"homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -79,6 +79,9 @@ def check_details(info, label):
     for key in ("publisher", "summary", "advisory", "repositoryScope", "licenseNote"):
         if key in info:
             require(plain(info[key]), f"{label} invalid {key}")
+    if "licenseFollowUp" in info:
+        require(plain(info["licenseFollowUp"]) and info.get("licenseNote") and info.get("sources"),
+                f"{label} pending license review requires a note and sources")
     if "model" in info:
         require(info["model"] in {"Open source", "Proprietary", "Mixed", "Source available"},
                 f"{label} unknown model")
@@ -115,6 +118,8 @@ def check_record(row, label):
             f"{label} has missing or unknown fields")
     if "details" in row:
         check_details(row["details"], label)
+        if "licenseFollowUp" in row["details"]:
+            require(row["license"] is None, f"{label} pending repository license already set")
         if {"repositoryScope", "licenseNote"} & row["details"].keys():
             require(row["github"], f"{label} repository information requires a GitHub link")
     for key in FIELDS - {"inventory"}:

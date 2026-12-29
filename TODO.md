@@ -7,12 +7,17 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Check [Lunascape desktop and UC Browser for Android](docs/browsers/directory.md#edition-specific-evidence) by edition and identify the [current directory](https://truth-hounds.org/compendium/) separately from [The Hound](docs/browsers/products/the-hound.md).
 - [ ] Obtain build-specific evidence for Lunascape 0.50.1, the current Phoebe alpha and both mobile editions. Confirm the UC desktop engine and the Android U4 revision. Keep the historical Phoebe beta and the regional Android listing scoped to those editions.
 - [x] Review the 12 repository license gaps from the December 29 catalog pass. Record SDK, document and README declarations separately from repository-wide licenses.
-- [ ] Seek explicit terms for the Lunascape and Maxthon distributions, AdsPower examples, GoLogin Python SDK (empty LICENSE), mini-browser, Noi and the 2026 fingerprinting paper artifacts. Verify a standalone license for vibetest and the scope of any licenses outside the three Kameleo SDK directories or W3C documents.
+- [x] Review the seven remaining repositories at pinned revisions. Keep distribution terms, package metadata and publication rights separate. The offline missing-metadata report uses each unresolved record’s `licenseFollowUp` even when a license note is present.
+- [ ] Verify the Phoebe desktop agreement given the different scopes of sections 1.1 and 2.2 of the [group terms](https://terms.gu-group.com/terms). Check redistribution of Maxthon release files separately from the [end-user license](https://www.maxthon.com/en/docs/eula/).
+- [ ] Obtain explicit licenses for AdsPower localAPI examples, GoLogin’s Python SDK, Runable’s mini-browser CLI and npm package, and Noi’s public resources and desktop binaries. Recheck release-specific notices later in authorized disposable environments if public documentation remains insufficient.
+- [ ] Verify the 2026 fingerprinting [code and datasets](https://fingerprinting.study/download.html) separately. Only the extended paper has a confirmed CC BY 4.0 notice.
+- [ ] Verify a standalone license for vibetest and the scope of any licenses outside the three Kameleo SDK directories or W3C documents.
 - [ ] Verify missing channels and storage modes against product manuals using the offline metadata report. Check UC Browser profile persistence, separate settings sync from cookie storage and confirm whether Opera GX Early Bird is a release channel or a feature switch.
 - [ ] Defer installation, VM work and runtime measurements. With authorized disposable environments, verify profile boundaries, shared passwords, persistence after normal exit and crashes, and actual update behavior for the documented editions.
 
 ## OSINT source review
 
+- [ ] Review the [Truth Hounds presentation](https://www.youtube.com/watch?v=cZagDz_mSTg) for a versioned engine statement. Only the title and publisher were verified. If necessary, defer checking build information to an authorized Windows or macOS VM.
 - [ ] Obtain a verifiable product mark for The Hound and remove its explicit globe exception. Confirm the engine, license, profile storage, signed distribution, current edition availability, update channels and extension versions with Truth Hounds. No restricted build was requested or installed.
 - [ ] Verify the exact DNSlytics and Chameleon packages mentioned in the article and Tsurugi edition contents. Keep independent listings separate from any bundle claims.
 - [ ] Verify operator support, image providers, API terms, retention and regional differences per search service before adding feature flags. Review search marks for product-specific alternatives to site favicons.

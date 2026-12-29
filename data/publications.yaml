@@ -139,7 +139,7 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/research/reading-list.md
   inventory: []
   citation:
@@ -154,6 +154,9 @@
     code: "https://github.com/tomrittervg/fingerprinting_paper_artifacts"
     dataset: "https://fingerprinting.study/download.html"
   details:
+    sources: ["https://fingerprinting.study/fingerprinting-in-the-wild-extended.pdf", "https://fingerprinting.study/download.html", "https://github.com/tomrittervg/fingerprinting_paper_artifacts/tree/9771fada0254aec46cc3efea81a345ede8d400c0"]
+    licenseNote: "The extended paper states CC BY 4.0 on page 1. Separate reuse terms for the analysis code and downloadable datasets remain unverified."
+    licenseFollowUp: "Confirm permissions for code and datasets independently of the paper."
     publisher: "ACM"
     repositoryScope: "Research artifacts"
     summary: "The study reports a lower singleton share under the evaluated Firefox protections. Its companion site supplies aggregate data and analysis materials."

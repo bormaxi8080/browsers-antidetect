@@ -57,7 +57,10 @@ def local_reports(groups, records, assignments, today):
             stale.append((key, record["reviewed"], age))
         if record["status"] == "archived":
             archived.append((key, record["github"], record["reviewed"]))
-        if record["github"] and not record["license"] and not record.get("details", {}).get("licenseNote"):
+        follow_up = record.get("details", {}).get("licenseFollowUp")
+        if follow_up:
+            gaps.append((key, follow_up))
+        elif record["github"] and not record["license"] and not record.get("details", {}).get("licenseNote"):
             gaps.append((key, "Check repository license files for the relevant revision."))
         if key in browsers and not record["engine"]:
             gaps.append((key, "Seek platform-specific evidence for the rendering engine."))

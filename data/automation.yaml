@@ -633,10 +633,12 @@
   engine: "Chromium target"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/agent-review.md
   inventory: ["B061"]
   details:
+    licenseNote: "No license file found in the reviewed tree. Both package.json and npm metadata for @runablehq/mini-browser 1.0.0 omit the license field."
+    licenseFollowUp: "Seek explicit terms for the CLI source and npm package."
     publisher: "Runable"
     model: "Source available"
     releases: "https://github.com/runablehq/mini-browser/releases"
@@ -644,7 +646,7 @@
     summary: "Command-line browser interface for agent-oriented tasks."
     advisoryType: Access or retention
     advisory: "The screenshot command defaults to shot.png in the working directory. Recordings also produce files."
-    sources: ["https://github.com/runablehq/mini-browser/blob/main/README.md"]
+    sources: ["https://github.com/runablehq/mini-browser/blob/main/README.md", "https://registry.npmjs.org/@runablehq/mini-browser/1.0.0", "https://github.com/runablehq/mini-browser/blob/b1c9736355d4fcd604787210368cacccbe74750d/package.json", "https://github.com/runablehq/mini-browser/tree/b1c9736355d4fcd604787210368cacccbe74750d"]
 
 - id: noi
   name: "Noi"
@@ -654,19 +656,22 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/agent-review.md
   inventory: ["B068"]
   details:
+    repositoryScope: "Extensions, configuration, prompts and website resources"
+    storage: ["Local history, prompts and settings"]
+    licenseNote: "The reviewed public tree includes extensions, prompts and configuration files without a repository license. The website copyright notice does not specify desktop app terms."
+    licenseFollowUp: "Verify separate terms for the desktop binaries and public resources."
     publisher: "lencx"
     homepage: "https://noib.app/"
-    model: "Source available"
     releases: "https://github.com/lencx/Noi/releases"
     channels: ["Release", "Pre-release"]
     summary: "AI workspace with an upstream project and a separately tracked fork."
     advisoryType: Access or retention
     advisory: "Noi documents local retention of history, prompts and settings."
-    sources: ["https://github.com/lencx/Noi/blob/main/README.md"]
+    sources: ["https://github.com/lencx/Noi/blob/main/README.md", "https://github.com/lencx/Noi/issues/402", "https://noib.app/", "https://github.com/lencx/Noi/tree/8187ea35a56379b40541147efcfa3e60a5a0864e"]
 
 - id: tandem-browser
   name: "Tandem Browser"

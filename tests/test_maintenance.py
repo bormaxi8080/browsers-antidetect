@@ -21,6 +21,8 @@ class ReviewTests(TestCase):
 
     def test_metadata_gaps_include_dedicated_pages_and_exclude_reference_entries(self):
         report = review.generate("offline")["missing-metadata"]
+        self.assertIn("| gologin | Seek an explicit Python SDK license", report)
+        self.assertIn("| maxthon | Confirm which terms", report)
         self.assertIn("| the-hound | Seek platform-specific", report)
         self.assertIn("| the-hound | Check release channels", report)
         self.assertIn("| uc-browser | Check documented profile storage", report)

@@ -39,6 +39,30 @@ class DetailTests(unittest.TestCase):
         self.assertNotIn("channels", rows["the-hound"]["details"])
         self.assertEqual(rows["truth-hounds-guide"]["website"], "https://truth-hounds.org/compendium/")
 
+    def test_unresolved_licenses_keep_revision_and_scope(self):
+        _, rows = load_catalog()
+        for key, evidence in {
+            "maxthon": "EULA", "lunascape": "section 2.2", "gologin": "empty LICENSE",
+            "adspower": "localAPI", "mini-browser": "npm", "noi": "desktop app",
+            "mozilla-fingerprinting-in-the-wild-2026": "extended paper",
+        }.items():
+            row = rows[key]
+            info = row["details"]
+            self.assertIsNone(row["license"], key)
+            self.assertIn(evidence, info["licenseNote"])
+            self.assertTrue(info["licenseFollowUp"])
+            self.assertRegex(next(url for url in info["sources"] if url.startswith(row["github"] + "/tree/")),
+                             r"/tree/[0-9a-f]{40}$")
+        self.assertNotIn("model", rows["noi"]["details"])
+        self.assertIn("https://www.youtube.com/watch?v=cZagDz_mSTg", rows["the-hound"]["details"]["sources"])
+
+    def test_pending_license_needs_evidence(self):
+        for missing in ("licenseNote", "sources"):
+            info = dict(licenseFollowUp="Check SDK", licenseNote="Empty file", sources=["https://example.org/"])
+            del info[missing]
+            with self.assertRaises(ValueError):
+                check_details(info, "fixture")
+
     def test_repository_scope_and_profile_evidence(self):
         _, rows = load_catalog()
         sdk = rows["kameleo"]

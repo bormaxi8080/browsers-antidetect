@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Document seven repository license checks at pinned revisions. Keep unresolved permissions visible in offline reports. Add the Truth Hounds presentation and clarify which Noi resources are public.
+
 - Scope Lunascape and UC Browser engine claims to the documented editions, update the Truth Hounds directory link and distinguish historical editions from update channels.
 - Add release and profile references, document repository and component licensing evidence, and include dedicated browser pages in the offline metadata review.
 

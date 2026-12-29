@@ -1073,6 +1073,8 @@
   article: docs/browsers/directory.md
   inventory: ["B060"]
   details:
+    licenseNote: "The Maxthon EULA grants a personal, non-exclusive license to use the software with its services. Redistribution rights for GitHub release files remain unverified."
+    licenseFollowUp: "Confirm which terms cover redistribution of the release files."
     storage: ["Optional sync"]
     publisher: "Maxthon"
     repositoryScope: "Release files"
@@ -1083,7 +1085,7 @@
     summary: "Cross-device browser with optional synchronization across operating systems."
     advisoryType: Historical finding
     advisory: "Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope."
-    sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml", "https://www.chromium.org/blink/", "https://www.maxthon.com/beta/"]
+    sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml", "https://www.chromium.org/blink/", "https://www.maxthon.com/beta/", "https://www.maxthon.com/en/docs/eula/", "https://github.com/maxthon/Maxthon/tree/dc613655f7fcd3cf5254cbb25c7a19be1640eceb"]
 
 - id: srware-iron
   name: "SRWare Iron for Linux"
@@ -1117,6 +1119,8 @@
   article: docs/browsers/directory.md
   inventory: ["B058"]
   details:
+    licenseNote: "G.U.Group names Lunascape in section 1.1, but section 2.2 defines the software around its wallet extension. Phoebe installer terms remain unclear."
+    licenseFollowUp: "Check for an edition-specific Phoebe installer agreement."
     storage: ["Local (desktop)", "Private windows (desktop)"]
     releases: "https://github.com/lunascape/phoebe-installer/releases"
     channels: ["Desktop release", "Beta (Phoebe)", "Alpha (Phoebe)"]
@@ -1125,7 +1129,7 @@
     summary: "Desktop and mobile browser family. Desktop profiles separate cookies and history, but the built-in password manager shares saved passwords across profiles."
     advisoryType: Data transfer
     advisory: "The iOS and iPadOS App Store disclosure lists location as potentially used for tracking across other companies’ apps and sites."
-    sources: ["https://apps.apple.com/us/app/lunascape-browser/id380065805", "https://github.com/lunascape/phoebe-installer/blob/d564848353fa5e9ed24d0a6a49c8c22b0ecdc883/RELEASENOTES.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/profiles.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/private-window.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/getting-started/update.md", "https://releases.electronjs.org/release/v42.5.2", "https://github.com/lunascape/phoebe-installer/releases/tag/v0.50.1", "https://github.com/lunascape/phoebe-installer/releases/tag/v1.2.0-alpha.9", "https://play.google.com/store/apps/details?id=jp.co.lunascape.android.ilunascape&hl=en"]
+    sources: ["https://apps.apple.com/us/app/lunascape-browser/id380065805", "https://github.com/lunascape/phoebe-installer/blob/d564848353fa5e9ed24d0a6a49c8c22b0ecdc883/RELEASENOTES.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/profiles.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/private-window.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/getting-started/update.md", "https://releases.electronjs.org/release/v42.5.2", "https://github.com/lunascape/phoebe-installer/releases/tag/v0.50.1", "https://github.com/lunascape/phoebe-installer/releases/tag/v1.2.0-alpha.9", "https://play.google.com/store/apps/details?id=jp.co.lunascape.android.ilunascape&hl=en", "https://terms.gu-group.com/terms", "https://github.com/lunascape/phoebe-installer/tree/d564848353fa5e9ed24d0a6a49c8c22b0ecdc883"]
 
 - id: uc-browser
   name: "UC Browser"
@@ -1249,7 +1253,7 @@
   inventory: []
   details:
     summary: "Restricted OSINT browser for Windows and macOS. A 2024 project partner described Standard and PRO editions. Current release channels and the rendering engine remain unverified."
-    publisher: Truth Hounds
+    publisher: Truth Hounds Investigations Department
     variants:
     - platforms:
       - Windows
@@ -1258,4 +1262,4 @@
       javascript: null
     advisoryType: Scope limitation
     advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
-    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/index.php/items/show/128"]
+    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/index.php/items/show/128", "https://www.youtube.com/watch?v=cZagDz_mSTg"]
