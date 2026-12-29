@@ -1,6 +1,6 @@
 import {escapeHtml as h, link, labels} from "./catalog.js"
 
-const tabs = {family:"Family tree",dna:"Browser DNA",ownership:"Ownership map",timeline:"Timeline",releases:"Release tracker",statistics:"Statistics"}
+const tabs = {family:"Family tree",dna:"Browser DNA",ownership:"Ownership map",timeline:"Timeline",releases:"Release tracker",tv:"TV engines",statistics:"Statistics"}
 const product = {Firefox:"mozilla-firefox", Chrome:"google-chrome", Edge:"microsoft-edge",
   IceCat:"gnu-icecat", Safari:"apple-safari", "Mullvad Browser":"mullvad-browser"}
 
@@ -51,6 +51,24 @@ function timeline(events, params) {
       <p>${h(e.note)}</p></div></li>`).join("")}</ol>
     <div class="links"><a href="guide/browsers/graveyard/">Browser graveyard</a>
       <a href="guide/browsers/releases/">Release sources</a></div>`
+}
+
+function tvEngines(rows, params) {
+  const platforms = new Map(rows.map(r => [r.profile, r.platform]))
+  const active = platforms.has(params.browser) ? params.browser : ""
+  const items = rows.filter(r => !active || active === r.profile)
+  return `<p>Compare the web engines documented for each model year. Check the device firmware before applying a row to an installed browser.</p>
+    <nav class="links" aria-label="TV platforms">${[["","All platforms"], ...platforms].map(([id, name]) =>
+      `<a href="${h(link("ecosystem", {view:"tv",browser:id}))}" ${id === active ? 'aria-current="page"' : ""}>${h(name)}</a>`).join("")}</nav>
+    <p>Early LG browser apps used Chromium while web apps used WebKit. A dash means no separate browser version is recorded.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="TV engine versions">
+    <table><thead><tr>${["Model year","Platform","Web engine","Browser exception","Evidence"].map(label => `<th scope="col">${label}</th>`).join("")}</tr></thead>
+    <tbody>${items.map(r => `<tr><th scope="row">${h(r.year)}</th>
+      <td><a href="#resource/${h(r.profile)}">${h(r.platform)} ${h(r.version)}</a></td>
+      <td>${h(r.webEngine)}</td><td>${h(r.browserException || "—")}</td>
+      <td><a href="${h(r.source)}">Source ↗</a> · ${h(r.reviewed)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="links"><a href="downloads/tv-engines.json" download>Download JSON</a>
+      <a href="#catalog?group=device-browsers">Device browsers</a><a href="guide/browsers/device-browsers/">Field guide</a></div>`
 }
 
 function releases(db, data, params) {
@@ -134,7 +152,7 @@ function dna(records, edges, params, releases = []) {
 export function ecosystem(db, data, params) {
   const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
   const content = view === "dna" ? dna(db.records,data.dna,params,data.releases) : view === "statistics" ? statistics(db) :
-    view === "releases" ? releases(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
+    view === "tv" ? tvEngines(data.tv || [],params) : view === "releases" ? releases(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
   return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
     <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>
       `<a href="#ecosystem?view=${key}" ${key === view ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</nav>

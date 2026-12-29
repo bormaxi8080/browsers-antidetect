@@ -6,8 +6,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [x] Introduce the Smart TV category with Samsung, LG, Amazon and Hisense device evidence.
 - [ ] Check standalone LG and Odin launcher icons against official firmware artwork. Check the current Silk icon by region and generation.
-- [ ] Add Android TV apps and a version table for Tizen and webOS TV. Keep platform engines distinct from verified browser binaries.
+- [x] Add Android TV apps and a version table for Tizen and webOS TV. Keep platform engines distinct from verified browser binaries.
 - [ ] Review automotive, consoles, VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
 ## In-App Browsers
@@ -245,6 +246,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Amazon Silk for Fire TV](https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html) — What persists after closing a private TV session?
 
 - [ ] [Odin Browser](https://dtc-aus-api.hisense.com/medias/100U6SAU-Spec.pdf?context=bWFzdGVyfG1hbnVhbHw2MDkyNHxhcHBsaWNhdGlvbi9wZGZ8YURWaUwyZzFOUzg0T1RBNE1qa3hOekF5T0RFMEx6RXdNRlUyVTBGVkxWTndaV011Y0dSbXwwNGE3ODZkNmRlMjdiYmU1YmNkOTA0MTVhMWVkM2EwNTcxYTQyN2FhYjY2ODFkYzkwYmU3YjlhMGIyZWEzY2I5#page=1) — Which controls are available for clearing browsing data on U6SAU?
+
+- [ ] [TV Bro](https://play.google.com/store/apps/details?id=com.phlox.tvwebbrowser&hl=en) — Which provider and storage policy apply to each installed package?
+
+- [ ] [JioSphere for TV](https://play.google.com/store/apps/details?id=com.jio.web.androidtv&hl=en) — Which regional builds support private sessions and how is data cleared?
+
+- [ ] [HiBrowser](https://play.google.com/store/apps/details?id=com.hisense.odinbrowser&hl=en) — How does the Android edition handle history and account data?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

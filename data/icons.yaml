@@ -1744,3 +1744,24 @@ logos:
     usage: identification
     note: Official VIDAA platform symbol. A separate Odin mark remains unverified.
     artwork: provider
+
+  tv-bro:
+    format: png
+    source: https://play-lh.googleusercontent.com/g1ttfxvYNmgwEvWNPKdQc2ZarPMbroMBAN4g-8OMIyjoVEHQHKTM7Mhk8wh6DUHEh4IC8pegVofwAckjrgw1=s256
+    reviewed: '2026-12-29'
+    sha256: bc04bb71e7f659c5d507be269407ea62693626de36be556d9ba7db5bbb8d4453
+    usage: identification
+
+  jiosphere-tv:
+    format: webp
+    source: https://play-lh.googleusercontent.com/xlKa8e2YinHfDebkweziKEjgbu8AscJ6hF48MHjdc9Bq7e6TQBsBPraaxgLpPjzLDR0B-5dNqpWgZeUJjUhJcTw=s256-rw
+    reviewed: '2026-12-29'
+    sha256: ba456f8f5ff5c2f054ccc314f479b40c9c54cdb856a5e284a1c33a577cdfa387
+    usage: identification
+
+  hibrowser-tv:
+    format: png
+    source: https://play-lh.googleusercontent.com/fxquzH94BIFwRCPTOJLhfBoUm3XbaL8S5JFkAO6YTK408DNZfgBeerAi1hnWuJthQAX506rh39ZwDyqUWLYSXKk=s256
+    reviewed: '2026-12-29'
+    sha256: 352e221e2878c8acfd4d813e800931a5d8c973a69fc88b3014dedd53f24c17df
+    usage: identification

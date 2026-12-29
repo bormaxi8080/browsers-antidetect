@@ -112,3 +112,102 @@
     integration: Built-in
     deviceMaker: Hisense
     firmware: VIDAA U8.5
+
+- id: tv-bro
+  name: TV Bro
+  category: Smart TV
+  website: https://play.google.com/store/apps/details?id=com.phlox.tvwebbrowser&hl=en
+  github: https://github.com/truefedex/tv-bro
+  engine: WebView and GeckoView are separate build variants. Check the installed package.
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Fedir Tsapana
+    summary: TV Bro supports remote navigation and tabs. Project releases distinguish WebView and GeckoView builds.
+    channels:
+    - Google Play
+    variants:
+    - platforms:
+      - Android TV
+      engine: Android WebView
+      javascript: null
+    - platforms:
+      - Android TV
+      engine: GeckoView
+      javascript: null
+    sources:
+    - https://play.google.com/store/apps/details?id=com.phlox.tvwebbrowser&hl=en
+    - https://github.com/truefedex/tv-bro
+    - https://github.com/truefedex/tv-bro/releases
+    deviceFamily: Android TV devices
+    integration: Installable
+    inputMethods: TV remote
+    model: Open source
+    releases: https://github.com/truefedex/tv-bro/releases
+    updateMethod: Google Play or project releases, depending on package
+
+- id: jiosphere-tv
+  name: JioSphere for TV
+  category: Smart TV
+  website: https://play.google.com/store/apps/details?id=com.jio.web.androidtv&hl=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Jio Platforms Limited
+    summary: JioSphere, formerly JioPages, offers voice search and remote navigation on Android TV.
+    channels:
+    - Google Play
+    variants:
+    - platforms:
+      - Android TV
+      engine: null
+      javascript: null
+    sources:
+    - https://play.google.com/store/apps/details?id=com.jio.web.androidtv&hl=en
+    deviceFamily: Android TV devices
+    integration: Installable
+    inputMethods: TV remote and voice search
+    updateMethod: Google Play
+  aliases:
+  - JioPages TV
+
+- id: hibrowser-tv
+  name: HiBrowser
+  category: Smart TV
+  website: https://play.google.com/store/apps/details?id=com.hisense.odinbrowser&hl=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Hisense Group
+    summary: Hisense lists HiBrowser for Android TV and Google TV. Its package name alone cannot establish equivalence with Odin on VIDAA.
+    channels:
+    - Google Play
+    variants:
+    - platforms:
+      - Android TV
+      engine: null
+      javascript: null
+    - platforms:
+      - Google TV
+      engine: null
+      javascript: null
+    sources:
+    - https://play.google.com/store/apps/details?id=com.hisense.odinbrowser&hl=en
+    deviceFamily: Android TV and Google TV devices
+    integration: Installable
+    inputMethods: Remote, gamepad, keyboard or mouse
+    hardwareRequirements: Android 7.0 or later according to Google Play
+    updateMethod: Google Play

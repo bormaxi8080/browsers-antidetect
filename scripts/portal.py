@@ -1,6 +1,7 @@
 """Assemble the public Pages artifact from a clean Zensical build and reviewed data."""
 import csv
 from collections import Counter
+from datetime import date
 from html import unescape
 import json
 from pathlib import Path
@@ -139,7 +140,6 @@ def events(markdown):
 
 
 def validate_dna(edges, records):
-    from datetime import date
     from urllib.parse import urlsplit
 
     browsers = {r["id"] for r in records if r["group"] == "browsers"}
@@ -160,12 +160,32 @@ def validate_dna(edges, records):
     return edges
 
 
+def tv_engines(records):
+    rows = json.loads((ROOT / "data/tv-engines.json").read_text(encoding="utf-8"))
+    profiles = {r["id"]: r["details"] for r in records if r["group"] == "device-browsers"}
+    seen = set()
+    for row in rows:
+        d = profiles.get(row["profile"], {})
+        key = row["platform"], row["version"]
+        catalog.require(key not in seen and row["source"] in d.get("sources", [])
+                        and any(row["platform"] in v["platforms"] for v in d["variants"])
+                        and re.fullmatch(r"20[0-9]{2}(?:–20[0-9]{2})?", row["year"])
+                        and catalog.plain(row["version"]) and catalog.plain(row["webEngine"])
+                        and (row["browserException"] is None or catalog.plain(row["browserException"])),
+                        f"Check TV engine scope for {key}")
+        date.fromisoformat(row["reviewed"])
+        seen.add(key)
+    return sorted(rows, key=lambda row: (-int(row["year"][:4]), row["platform"]))
+
+
 def ecosystem(records=None):
     def article(slug):
         return (ROOT / "docs/browsers" / (slug + ".md")).read_text(encoding="utf-8")
 
     edges = json.loads((ROOT / "data/dna.json").read_text(encoding="utf-8"))
-    return {"dna": validate_dna(edges, dataset()["records"] if records is None else records),
+    if records is None:
+        records = dataset()["records"]
+    return {"dna": validate_dna(edges, records), "tv": tv_engines(records),
             "family": graph(article("family-tree")), "ownership": graph(article("ownership")),
             "timeline": events(article("timeline"))}
 
@@ -230,6 +250,7 @@ def assemble(out):
     write_json(out / "sections.json", sections)
     network = ecosystem(data["records"])
     network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
+    write_json(downloads / "tv-engines.json", network["tv"])
     write_json(downloads / "releases.json", network["releases"])
     channels.syndicate(network["releases"], downloads)
     write_json(out / "ecosystem.json", network)

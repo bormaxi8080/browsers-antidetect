@@ -163,7 +163,7 @@ function card(r) {
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
       <small>${country(r)}${h(groupLabel(r.group))}</small>${platforms(r)}${extensionHosts(r)}${lifecycle(r)}</div>${save(r)}</div>
     <p>${editionNotice(r)}${h(r.details.summary)}</p>${advisory(r)}
-    <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
+    <div class="tags">${[engine || r.category, r.details.integration, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
     <div class="bottom">${compareButton(r)}<a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
   </article>`
@@ -283,6 +283,8 @@ function detail(r) {
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
     ${country(r,true)}${platforms(r,true)}${extensionHosts(r,true)}${lifecycle(r,true)}
     <p>${editionNotice(r)}${h(d.summary)}</p>
+    ${connections.tv?.some(row => row.profile === r.id) ?
+      `<p><a href="#ecosystem?view=tv&amp;browser=${h(r.id)}">TV engines by year</a></p>` : ""}
     <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}

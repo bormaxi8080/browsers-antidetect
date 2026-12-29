@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.28.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.28.0) · 2026-12-29
+
+- Add TV Bro, JioSphere and HiBrowser. Compare Tizen and webOS TV platform engines by year with separate browser evidence.
+
 ## [1.27.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.27.0) · 2026-12-29
 
 - Introduce Smart TV profiles, device and integration filters, comparison and portable device metadata.

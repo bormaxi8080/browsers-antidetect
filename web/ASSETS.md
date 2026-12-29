@@ -189,3 +189,6 @@ The platform symbols are local TV outlines with initials. The browser artwork id
 - [LG Web Browser](https://www.lg.com/favicon.ico) · LG Electronics · LG corporate favicon. The manual illustrates the browser window only.
 - [Amazon Silk for Fire TV](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/silk/silk_128x128.png) · Amazon · Amazon Internet app artwork from a pinned browser-logos revision. Current launcher artwork may vary.
 - [Odin Browser](https://www.vidaa.com/wp-content/uploads/2020/11/Vidaa_Symbol_OnWhite_RGB-300x300.png) · Hisense device documentation · Official VIDAA platform symbol. A separate Odin mark remains unverified.
+- [TV Bro](https://play-lh.googleusercontent.com/g1ttfxvYNmgwEvWNPKdQc2ZarPMbroMBAN4g-8OMIyjoVEHQHKTM7Mhk8wh6DUHEh4IC8pegVofwAckjrgw1=s256) · Fedir Tsapana
+- [JioSphere for TV](https://play-lh.googleusercontent.com/xlKa8e2YinHfDebkweziKEjgbu8AscJ6hF48MHjdc9Bq7e6TQBsBPraaxgLpPjzLDR0B-5dNqpWgZeUJjUhJcTw=s256-rw) · Jio Platforms Limited
+- [HiBrowser](https://play-lh.googleusercontent.com/fxquzH94BIFwRCPTOJLhfBoUm3XbaL8S5JFkAO6YTK408DNZfgBeerAi1hnWuJthQAX506rh39ZwDyqUWLYSXKk=s256) · Hisense Group

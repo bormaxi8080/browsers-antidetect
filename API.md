@@ -47,3 +47,5 @@ A Web platform denotes the service interface. Docker denotes a documented contai
 ## Device profiles
 
 Filter products on `group=device-browsers` in the exported dataset. The required detail fields are `deviceFamily` and `integration`. Optional fields include `deviceMaker`, `firmware`, `inputMethods`, `updateMethod`, `hardwareRequirements`, `scriptSupport` and `deviceUserAgent`. CSV uses the same names. Device support is scoped to the listed models.
+
+[TV engines](https://browsers.osintech.dev/downloads/tv-engines.json) maps a model year or range to a platform version and web engine. Each record links a profile and a dated source review. A null `browserException` means no separate browser version is recorded. Do not infer installed firmware, patch status or a standalone browser version.

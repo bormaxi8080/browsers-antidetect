@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 263 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 266 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 52 |
+| Open question | 55 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -77,6 +77,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [LG Web Browser](https://eguide.lgappstv.com/manual/w20_mr10/atsc/Contents/useful/webbrowser_k_u_b/enga/w50__useful__webbrowser_k_u_b__enga.html) | Open question | Which webOS versions retain cookies after history deletion? |
 | [Amazon Silk for Fire TV](https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html) | Open question | What persists after closing a private TV session? |
 | [Odin Browser](https://dtc-aus-api.hisense.com/medias/100U6SAU-Spec.pdf?context=bWFzdGVyfG1hbnVhbHw2MDkyNHxhcHBsaWNhdGlvbi9wZGZ8YURWaUwyZzFOUzg0T1RBNE1qa3hOekF5T0RFMEx6RXdNRlUyVTBGVkxWTndaV011Y0dSbXwwNGE3ODZkNmRlMjdiYmU1YmNkOTA0MTVhMWVkM2EwNTcxYTQyN2FhYjY2ODFkYzkwYmU3YjlhMGIyZWEzY2I5#page=1) | Open question | Which controls are available for clearing browsing data on U6SAU? |
+| [TV Bro](https://play.google.com/store/apps/details?id=com.phlox.tvwebbrowser&hl=en) | Open question | Which provider and storage policy apply to each installed package? |
+| [JioSphere for TV](https://play.google.com/store/apps/details?id=com.jio.web.androidtv&hl=en) | Open question | Which regional builds support private sessions and how is data cleared? |
+| [HiBrowser](https://play.google.com/store/apps/details?id=com.hisense.odinbrowser&hl=en) | Open question | How does the Android edition handle history and account data? |
 | [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
 | [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |

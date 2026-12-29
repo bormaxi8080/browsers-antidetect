@@ -1,0 +1,232 @@
+[
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "10.0",
+    "year": "2026",
+    "webEngine": "Chromium 130",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "9.0",
+    "year": "2025",
+    "webEngine": "Chromium 120",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "8.0",
+    "year": "2024",
+    "webEngine": "Chromium 108",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "7.0",
+    "year": "2023",
+    "webEngine": "Chromium 94",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "6.5",
+    "year": "2022",
+    "webEngine": "Chromium 85",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "6.0",
+    "year": "2021",
+    "webEngine": "Chromium 76",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "5.5",
+    "year": "2020",
+    "webEngine": "Chromium 69",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "5.0",
+    "year": "2019",
+    "webEngine": "Chromium 63",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "4.0",
+    "year": "2018",
+    "webEngine": "Chromium 56",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "3.0",
+    "year": "2017",
+    "webEngine": "Chromium 47",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "2.4",
+    "year": "2016",
+    "webEngine": "WebKit r152340",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "samsung-tv-browser",
+    "platform": "Tizen",
+    "version": "2.3",
+    "year": "2015",
+    "webEngine": "WebKit r152340",
+    "browserException": null,
+    "source": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "26",
+    "year": "2026",
+    "webEngine": "Chromium 132",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "25",
+    "year": "2025",
+    "webEngine": "Chromium 120",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "24",
+    "year": "2024",
+    "webEngine": "Chromium 108",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "23",
+    "year": "2023",
+    "webEngine": "Chromium 94",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "22",
+    "year": "2022",
+    "webEngine": "Chromium 87",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "6.x",
+    "year": "2021",
+    "webEngine": "Chromium 79",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "5.x",
+    "year": "2020",
+    "webEngine": "Chromium 68",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "4.x",
+    "year": "2018–2019",
+    "webEngine": "Chromium 53",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "3.x",
+    "year": "2016–2017",
+    "webEngine": "Chromium 38",
+    "browserException": null,
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "2.x",
+    "year": "2015",
+    "webEngine": "WebKit 538.2",
+    "browserException": "Chromium 34",
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "profile": "lg-web-browser",
+    "platform": "webOS TV",
+    "version": "1.x",
+    "year": "2014",
+    "webEngine": "WebKit 537.41",
+    "browserException": "Chromium 26",
+    "source": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine",
+    "reviewed": "2026-12-29"
+  }
+]

@@ -28,3 +28,21 @@ class DeviceBrowserTests(unittest.TestCase):
                 catalog.check_details({k: v for k, v in d.items() if k != field}, "TV")
         with self.assertRaises(ValueError):
             catalog.check_details(dict(d, integration="Assumed"), "TV")
+
+    def test_engine_evidence_is_platform_specific(self):
+        rows = portal.tv_engines(self.rows.values())
+        versions = {(r["platform"], r["version"]): r for r in rows}
+        self.assertEqual(len(versions), 23)
+        self.assertEqual(versions["Tizen", "10.0"]["webEngine"], "Chromium 130")
+        self.assertEqual(versions["webOS TV", "26"]["webEngine"], "Chromium 132")
+        self.assertEqual(versions["webOS TV", "1.x"]["browserException"], "Chromium 26")
+        self.assertEqual(versions["webOS TV", "2.x"]["browserException"], "Chromium 34")
+        self.assertIsNone(self.rows["samsung-tv-browser"]["engine"])
+        with self.assertRaises(ValueError):
+            portal.tv_engines([self.rows["odin-vidaa"]])
+
+    def test_hisense_models_have_separate_evidence(self):
+        hi = self.rows["hibrowser-tv"]
+        self.assertEqual(hi["details"]["integration"], "Installable")
+        self.assertNotEqual(hi["icon"]["src"], self.rows["odin-vidaa"]["icon"]["src"])
+        self.assertNotIn("firmware", hi["details"])
