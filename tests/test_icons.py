@@ -118,6 +118,18 @@ class IconTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing local file"):
             icons.check_logo("missing", self.registry["logos"]["brave"], icons.MARKS / "absent.png")
 
+    def test_topic_decisions_are_exhaustive(self):
+        decisions = catalog.read_yaml("reports/artwork-review.yaml")
+        self.assertEqual(icons.topic_review(self.rows, decisions),
+                         sum(v.startswith("Pending") for v in decisions.values()))
+        self.assertTrue(decisions["webdriver-bidi"].startswith("Reference"))
+        for change in ({"arc": "Pending — invalid"}, {"ja3": "Pending — "}):
+            with self.assertRaises(ValueError):
+                icons.topic_review(self.rows, decisions | change)
+        del decisions["ja3"]
+        with self.assertRaises(ValueError):
+            icons.topic_review(self.rows, decisions)
+
     def test_coverage_accounts_for_every_record(self):
         stats = icons.coverage({"version": "test", "records": self.rows})
         self.assertEqual(stats["logos"], len(self.registry["logos"]))

@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Link every topic icon to its source and distinguish intentional reference symbols from outstanding artwork requests.
+
 - Upgrade five small catalog icons with publisher artwork and check their resolution and contrast settings.
 
 - Review 37 topic symbols and add local artwork for HyperAgent, ROM and Public API Lists. Record artwork sources, adaptations and notices.

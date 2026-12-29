@@ -298,6 +298,7 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 - [x] Review the [37 remaining topic entries](web/ASSETS.md#29-december-2026-follow-up). Identify HyperAgent, ROM and Public API Lists. Check the public release pages for Browserbase MCP, Selenium Wire and JA3.
 - [ ] Track separate icon files for HyperAgent and ROM and explicit artwork terms for the Public API Lists avatar.
+- [x] Separate 13 intentional reference symbols from 21 unresolved artwork requests. Validate one decision per topic in CI.
 - [ ] Recheck [remaining topic symbols](reports/icon-coverage.md#records-using-symbols) when maintainers publish dedicated artwork. Prioritize Browser Harness and its JS edition, mini-browser, the Browserbase example, Playwright MCP and Computer Use, Puppeteer examples, Selenium Wire, vibetest-mcp, Beautiful Soup, Firecrawl Simple, Readability, ScrapeServ, WebMainBench, OpenWPM, JA3 and Browser Versions. Keep unrelated publisher, dependency and sponsor marks out of product cards.
 
 - [x] Upgrade Arc, MoreLogin, lxml, Google Search and Chrome VersionHistory with [publisher artwork](web/ASSETS.md#small-image-review).

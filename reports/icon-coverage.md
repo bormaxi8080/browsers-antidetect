@@ -19,41 +19,41 @@ See the [source registry](../data/icons.yaml) and [review notes](../web/ASSETS.m
 
 ## Records using symbols
 
-Papers, standards and release pages use subject icons intentionally. A tool with no verified standalone logo uses the closest topic until a source is confirmed.
+21 await project artwork. 13 use reference symbols by design. Each source link opens the catalogued resource.
 
-| Record | Catalog type | Symbol |
-| --- | --- | --- |
-| [Browser Harness](https://browsers.osintech.dev/#resource/browser-harness) | Agent integration | `panels-top-left` |
-| [Browser Harness JS](https://browsers.osintech.dev/#resource/browser-harness-js) | Agent integration | `chess-knight` |
-| [Browserbase MCP example](https://browsers.osintech.dev/#resource/browserbase-mcp-example) | MCP server | `archive` |
-| [Microsoft Playwright MCP](https://browsers.osintech.dev/#resource/microsoft-playwright-mcp) | MCP server | `plug` |
-| [Mini-browser](https://browsers.osintech.dev/#resource/mini-browser) | Agent interface | `panel-top` |
-| [Playwright Computer Use](https://browsers.osintech.dev/#resource/playwright-computer-use) | Computer use | `mouse-pointer-click` |
-| [Puppeteer examples](https://browsers.osintech.dev/#resource/puppeteer-examples) | Example collection | `folder-code` |
-| [Selenium Wire](https://browsers.osintech.dev/#resource/selenium-wire) | Historical integration | `history` |
-| [Vibetest MCP](https://browsers.osintech.dev/#resource/vibetest-mcp) | MCP server | `list-checks` |
-| [WebDriver BiDi](https://browsers.osintech.dev/#resource/webdriver-bidi) | Protocol | `arrow-left-right` |
-| [WebDriver Classic](https://browsers.osintech.dev/#resource/webdriver-classic) | Protocol | `network` |
-| [Beautiful Soup](https://browsers.osintech.dev/#resource/beautiful-soup) | HTML parser | `file-code` |
-| [Firecrawl Simple](https://browsers.osintech.dev/#resource/firecrawl-simple) | Web content | `scan-text` |
-| [Readability](https://browsers.osintech.dev/#resource/readability) | Article extraction | `text-align-start` |
-| [ScrapeServ](https://browsers.osintech.dev/#resource/scrapeserv) | Screenshot service | `camera` |
-| [WebMainBench](https://browsers.osintech.dev/#resource/webmainbench) | Benchmark | `chart-column` |
-| [Awesome Browser Extensions for OSINT](https://browsers.osintech.dev/#resource/awesome-browser-extensions-for-osint) | Discovery directory | `puzzle` |
-| [Blink](https://browsers.osintech.dev/#resource/blink) | Engine documentation | `layers` |
-| [Browser Versions](https://browsers.osintech.dev/#resource/browser-versions) | Release reference | `history` |
-| [Choosing the Right Browser for Your Investigations](https://browsers.osintech.dev/#resource/hackers-arise-osint) | Articles & practitioner guides | `book-open` |
-| [Gecko](https://browsers.osintech.dev/#resource/gecko) | Engine documentation | `layers` |
-| [JA3](https://browsers.osintech.dev/#resource/ja3) | Network measurement | `fingerprint` |
-| [JavaScriptCore](https://browsers.osintech.dev/#resource/javascriptcore) | Engine documentation | `code-xml` |
-| [MDN browser compatibility data](https://browsers.osintech.dev/#resource/mdn-browser-compatibility-data) | Compatibility | `table-properties` |
-| [OpenWPM](https://browsers.osintech.dev/#resource/openwpm) | Privacy research | `microscope` |
-| [Truth Hounds OSINT Tools Guide](https://browsers.osintech.dev/#resource/truth-hounds-guide) | Research directory | `book-open` |
-| [Assessing Web Fingerprinting Risk · WWW 2024](https://browsers.osintech.dev/#resource/assessing-web-fingerprinting-risk-www-2024) | Paper | `graduation-cap` |
-| [Beyond the Crawl, WWW 2025](https://browsers.osintech.dev/#resource/beyond-the-crawl-www-2025) | Paper | `book-open` |
-| [FP-Scanner · USENIX Security 2018](https://browsers.osintech.dev/#resource/fp-scanner-usenix-security-2018) | Paper | `file-search` |
-| [FP-STALKER · 2018](https://browsers.osintech.dev/#resource/fp-stalker-2018) | Paper | `book-text` |
-| [Mozilla · Fingerprinting in the Wild · 2026](https://browsers.osintech.dev/#resource/mozilla-fingerprinting-in-the-wild-2026) | Research report | `chart-column` |
-| [State of the Krawlers, USENIX Security 2024](https://browsers.osintech.dev/#resource/state-of-the-krawlers-usenix-security-2024) | Paper | `scroll-text` |
-| [Taming the Shape Shifter · 2020](https://browsers.osintech.dev/#resource/taming-the-shape-shifter-2020) | Paper | `graduation-cap` |
-| [W3C · Mitigating Browser Fingerprinting in Web Specifications](https://browsers.osintech.dev/#resource/w3c-mitigating-browser-fingerprinting-in-web-specifications) | Guidance | `file-check` |
+| Record | Catalog type | Symbol | Decision | Source |
+| --- | --- | --- | --- | --- |
+| [Browser Harness](https://browsers.osintech.dev/#resource/browser-harness) | Agent integration | `panels-top-left` | Pending — The project banner includes a horse illustration. Look for a separate mark. | [Source](https://github.com/browser-use/browser-harness) |
+| [Browser Harness JS](https://browsers.osintech.dev/#resource/browser-harness-js) | Agent integration | `chess-knight` | Pending — Confirm a JS edition mark before reusing the Python banner. | [Source](https://github.com/browser-use/browser-harness-js) |
+| [Browserbase MCP example](https://browsers.osintech.dev/#resource/browserbase-mcp-example) | MCP server | `archive` | Pending — Cover art for the archived example does not establish a separate logo. | [Source](https://github.com/browserbase/mcp-server-browserbase) |
+| [Microsoft Playwright MCP](https://browsers.osintech.dev/#resource/microsoft-playwright-mcp) | MCP server | `plug` | Pending — The registry displays a Microsoft avatar. Check for an integration mark. | [Source](https://github.com/microsoft/playwright-mcp) |
+| [Mini-browser](https://browsers.osintech.dev/#resource/mini-browser) | Agent interface | `panel-top` | Pending — Check future releases for a project icon distinct from Runable. | [Source](https://github.com/runablehq/mini-browser) |
+| [Playwright Computer Use](https://browsers.osintech.dev/#resource/playwright-computer-use) | Computer use | `mouse-pointer-click` | Pending — Confirm whether the cursor illustration identifies the project. | [Source](https://github.com/invariantlabs-ai/playwright-computer-use) |
+| [Puppeteer examples](https://browsers.osintech.dev/#resource/puppeteer-examples) | Example collection | `folder-code` | Pending — Look for dedicated examples artwork before using Puppeteer branding. | [Source](https://github.com/puppeteer/examples) |
+| [Selenium Wire](https://browsers.osintech.dev/#resource/selenium-wire) | Historical integration | `history` | Pending — Archived project. Keep Selenium branding separate. | [Source](https://github.com/wkeeling/selenium-wire) |
+| [Vibetest MCP](https://browsers.osintech.dev/#resource/vibetest-mcp) | MCP server | `list-checks` | Pending — Verify a dedicated mark independent of Browser Use. | [Source](https://github.com/browser-use/vibetest-use) |
+| [WebDriver BiDi](https://browsers.osintech.dev/#resource/webdriver-bidi) | Protocol | `arrow-left-right` | Reference — Protocol specification. | [Source](https://www.w3.org/TR/webdriver-bidi/) |
+| [WebDriver Classic](https://browsers.osintech.dev/#resource/webdriver-classic) | Protocol | `network` | Reference — Protocol specification. | [Source](https://www.w3.org/TR/webdriver2/) |
+| [Beautiful Soup](https://browsers.osintech.dev/#resource/beautiful-soup) | HTML parser | `file-code` | Pending — The book illustration needs a verified compact version. | [Source](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) |
+| [Firecrawl Simple](https://browsers.osintech.dev/#resource/firecrawl-simple) | Web content | `scan-text` | Pending — Confirm the wrapper has its own artwork. | [Source](https://github.com/devflowinc/firecrawl-simple) |
+| [Readability](https://browsers.osintech.dev/#resource/readability) | Article extraction | `text-align-start` | Pending — Look for a library mark distinct from Firefox Reader View. | [Source](https://github.com/mozilla/readability) |
+| [ScrapeServ](https://browsers.osintech.dev/#resource/scrapeserv) | Screenshot service | `camera` | Pending — The poster is unsuitable at card size. | [Source](https://github.com/goodreasonai/ScrapeServ) |
+| [WebMainBench](https://browsers.osintech.dev/#resource/webmainbench) | Benchmark | `chart-column` | Pending — The architecture diagram describes the benchmark. | [Source](https://github.com/opendatalab/WebMainBench) |
+| [Awesome Browser Extensions for OSINT](https://browsers.osintech.dev/#resource/awesome-browser-extensions-for-osint) | Discovery directory | `puzzle` | Reference — Directory covering multiple extensions. | [Source](https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT) |
+| [Blink](https://browsers.osintech.dev/#resource/blink) | Engine documentation | `layers` | Pending — Keep Chromium and Blink identities separate. | [Source](https://www.chromium.org/blink/) |
+| [Browser Versions](https://browsers.osintech.dev/#resource/browser-versions) | Release reference | `history` | Pending — Confirm an independent mark for this tracker. | [Source](https://patrickbrosset.com/lab/browser-versions/) |
+| [Choosing the Right Browser for Your Investigations](https://browsers.osintech.dev/#resource/hackers-arise-osint) | Articles & practitioner guides | `book-open` | Reference — Editorial article. | [Source](https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/) |
+| [Gecko](https://browsers.osintech.dev/#resource/gecko) | Engine documentation | `layers` | Pending — Verify a standalone Gecko mark before using Firefox imagery. | [Source](https://source.firefox.dev/docs/overview/gecko.html) |
+| [JA3](https://browsers.osintech.dev/#resource/ja3) | Network measurement | `fingerprint` | Pending — Check the archived project for a dedicated fingerprint format mark. | [Source](https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/) |
+| [JavaScriptCore](https://browsers.osintech.dev/#resource/javascriptcore) | Engine documentation | `code-xml` | Pending — Keep WebKit and its JavaScript engine distinct. | [Source](https://docs.webkit.org/Deep%20Dive/JSC/JavaScriptCore.html) |
+| [MDN browser compatibility data](https://browsers.osintech.dev/#resource/mdn-browser-compatibility-data) | Compatibility | `table-properties` | Pending — Verify a dataset mark independent of MDN. | [Source](https://github.com/mdn/browser-compat-data) |
+| [OpenWPM](https://browsers.osintech.dev/#resource/openwpm) | Privacy research | `microscope` | Pending — The diagram and account avatar do not establish a standalone mark. | [Source](https://github.com/openwpm/OpenWPM) |
+| [Truth Hounds OSINT Tools Guide](https://browsers.osintech.dev/#resource/truth-hounds-guide) | Research directory | `book-open` | Reference — Research guide. | [Source](https://truth-hounds.org/compendium/) |
+| [Assessing Web Fingerprinting Risk · WWW 2024](https://browsers.osintech.dev/#resource/assessing-web-fingerprinting-risk-www-2024) | Paper | `graduation-cap` | Reference — Research publication or guidance. | [Source](https://research.google/pubs/assessing-web-fingerprinting-risk/) |
+| [Beyond the Crawl, WWW 2025](https://browsers.osintech.dev/#resource/beyond-the-crawl-www-2025) | Paper | `book-open` | Reference — Research publication or guidance. | [Source](https://research.google/pubs/beyond-the-crawl-unmasking-browser-fingerprinting-in-real-user-interactions/) |
+| [FP-Scanner · USENIX Security 2018](https://browsers.osintech.dev/#resource/fp-scanner-usenix-security-2018) | Paper | `file-search` | Reference — Research publication or guidance. | [Source](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) |
+| [FP-STALKER · 2018](https://browsers.osintech.dev/#resource/fp-stalker-2018) | Paper | `book-text` | Reference — Research publication or guidance. | [Source](https://ieeexplore.ieee.org/document/8418634/) |
+| [Mozilla · Fingerprinting in the Wild · 2026](https://browsers.osintech.dev/#resource/mozilla-fingerprinting-in-the-wild-2026) | Research report | `chart-column` | Reference — Research publication or guidance. | [Source](https://fingerprinting.study/) |
+| [State of the Krawlers, USENIX Security 2024](https://browsers.osintech.dev/#resource/state-of-the-krawlers-usenix-security-2024) | Paper | `scroll-text` | Reference — Research publication or guidance. | [Source](https://www.usenix.org/conference/usenixsecurity24/presentation/stafeev) |
+| [Taming the Shape Shifter · 2020](https://browsers.osintech.dev/#resource/taming-the-shape-shifter-2020) | Paper | `graduation-cap` | Reference — Research publication or guidance. | [Source](https://researchconnect.stonybrook.edu/en/publications/short-paper-taming-the-shape-shifter-detecting-anti-fingerprintin/) |
+| [W3C · Mitigating Browser Fingerprinting in Web Specifications](https://browsers.osintech.dev/#resource/w3c-mitigating-browser-fingerprinting-in-web-specifications) | Guidance | `file-check` | Reference — Research publication or guidance. | [Source](https://www.w3.org/TR/fingerprinting-guidance/) |
