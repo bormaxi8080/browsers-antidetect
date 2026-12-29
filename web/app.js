@@ -236,6 +236,7 @@ const deviceFields = Object.entries({
   "deviceFamily": "Device family",
   "vehicleUse": "Vehicle use",
   "consoleType": "Console type",
+  "xrSupport": "XR support",
   "deviceMaker": "Device manufacturer",
   "integration": "Integration type",
   "firmware": "System or firmware",

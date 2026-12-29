@@ -219,3 +219,10 @@ Local controller and handheld outlines indicate the console type. Sony manual ar
 - [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/common/img/icon_browser.png) · Nintendo · Official 3DS family browser icon from Nintendo.
 - [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/common/img/icon_browser.png) · Nintendo · Nintendo uses one icon on the shared 3DS family browser page.
 - [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/common/img/icon_internetbrowser.png) · Nintendo · Nintendo Wii U browser menu icon from the Japanese hardware guide.
+
+## VR / AR Browsers
+
+The headset outline identifies a platform. The following product marks are stored locally.
+
+- [Firefox Reality](https://raw.githubusercontent.com/MozillaReality/FirefoxReality/bc6f43f64e241ebe737778f8327c2dd6375ed507/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png) · Mozilla · Original launcher PNG from Mozilla’s archived repository.
+- [Wolvic](https://raw.githubusercontent.com/Igalia/wolvic/369342fd397be45e6def3015bb7ef6fc9f44835f/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png) · Igalia · Original launcher PNG from Igalia’s repository.

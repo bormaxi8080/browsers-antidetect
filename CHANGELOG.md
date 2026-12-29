@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.33.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.33.0) · 2026-12-29
+
+- Trace Firefox Reality to Wolvic and compare Gecko and Chromium headset packages.
+
 ## [1.32.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.32.0) · 2026-12-29
 
 - Compare six Nintendo browsers with model-specific Opera and NetFront documentation, hardware requirements and historical distribution notes.

@@ -818,3 +818,80 @@
     - Historical
     supportSource: https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html
     supportNote: Historical Wii U edition. Current website compatibility has not been tested.
+- id: firefox-reality
+  name: Firefox Reality
+  category: VR / AR Browsers
+  website: https://blog.mozilla.org/en/mozilla/news/update-on-firefox-reality/
+  github: https://github.com/MozillaReality/FirefoxReality
+  engine: Gecko
+  license: MPL-2.0
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: Mozilla published this VR browser for headsets including Oculus Go. Igalia continued its codebase in Wolvic.
+    channels:
+    - Oculus Store (historical)
+    variants:
+    - platforms:
+      - Oculus Go
+      engine: Gecko
+      javascript: null
+    sources:
+    - https://blog.mozilla.org/en/mozilla/news/update-on-firefox-reality/
+    - https://blog.mozilla.org/en/firefox/firefox-reality-oculus-go-vr/
+    - https://github.com/MozillaReality/FirefoxReality
+    deviceFamily: Oculus Go (documented example)
+    integration: Installable
+    xrSupport: The Oculus Go guide describes pointing and clicking with a controller to open VR experiences.
+    inputMethods: Oculus Go controller
+    model: Open source
+    lifecycle:
+    - Historical
+    supportSource: https://blog.mozilla.org/en/mozilla/news/update-on-firefox-reality/
+    supportNote: Mozilla announced store removal in 2022. The source repository was archived in 2024.
+- id: wolvic
+  name: Wolvic
+  category: VR / AR Browsers
+  website: https://wolvic.com/en/
+  github: https://github.com/Igalia/wolvic
+  engine: null
+  license: MPL-2.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Igalia
+    summary: Wolvic offers separate Gecko and Chromium packages. The download page excludes mainland China for the listed Huawei builds.
+    channels:
+    - Headset stores
+    - Direct APK
+    variants:
+    - platforms:
+      - Meta Quest
+      - PICO
+      - Huawei VR Glass
+      - Huawei Vision Glass
+      engine: Gecko
+      javascript: null
+    - platforms:
+      - Meta Quest
+      - PICO
+      - Huawei VR Glass
+      - Huawei Vision Glass
+      - Magic Leap 2
+      engine: Chromium
+      javascript: null
+    sources:
+    - https://wolvic.com/en/
+    - https://www.wolvic.com/dl/
+    - https://www.wolvic.com/en/faq/
+    - https://github.com/Igalia/wolvic
+    deviceFamily: Quest 2, 3 and Pro, PICO Neo3, 4 and 4E, Huawei VR Glass and Vision Glass, Magic Leap 2
+    integration: Installable
+    xrSupport: Igalia documents AR support in the Chromium edition.
+    releases: https://www.wolvic.com/dl/
+    model: Open source

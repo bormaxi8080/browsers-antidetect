@@ -881,3 +881,15 @@ test("Nintendo generation, engine and cartridge filters retain scope", async ({p
   await expect(page.locator("table")).toContainText("AppleWebKit/536.30")
   await expect(page.locator("table")).toContainText("AppleWebKit/536.28")
 })
+
+test("XR packages preserve engine and headset scope", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=VR+%2F+AR+Browsers&platform=Magic+Leap+2"
+  await page.goto(url + "&engine=Chromium")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Wolvic")
+  await page.goto(url + "&engine=Gecko")
+  await expect(page.locator(".card")).toHaveCount(0)
+  await page.goto("./#compare?ids=firefox-reality,wolvic")
+  await expect(page.locator("table")).toContainText("XR support")
+  await expect(page.locator("table")).toContainText("Oculus Go controller")
+})

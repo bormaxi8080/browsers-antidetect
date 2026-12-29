@@ -54,4 +54,6 @@ Automotive profiles use `group=device-browsers` and `category=Automotive`. The `
 
 Gaming console profiles use `group=device-browsers` and `category=Gaming Consoles`. Filter by `consoleType` (Home console, Handheld or Hybrid). Historical labels refer to documented editions and do not establish whether a particular unit can still open web pages.
 
+Headset profiles use `category=VR / AR Browsers`. Read `xrSupport` in details or CSV for the documented scope. Match platform and engine in the same variant. A headset entry alone does not establish support for an immersive session mode.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

@@ -1908,3 +1908,19 @@ logos:
     sha256: ea5e597ee88a5a9d26e12f065198cc6c686e27fe161af3892db6c834ca6519f1
     usage: identification
     note: Nintendo Wii U browser menu icon from the Japanese hardware guide.
+
+  firefox-reality:
+    format: png
+    source: https://raw.githubusercontent.com/MozillaReality/FirefoxReality/bc6f43f64e241ebe737778f8327c2dd6375ed507/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+    reviewed: '2026-12-29'
+    sha256: 97a108e924a65a5a5e6c8d44642abd6fd0d26761c2d9616d696d9e8d3b1bead7
+    usage: identification
+    note: Original launcher PNG from Mozilla’s archived repository.
+
+  wolvic:
+    format: png
+    source: https://raw.githubusercontent.com/Igalia/wolvic/369342fd397be45e6def3015bb7ef6fc9f44835f/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+    reviewed: '2026-12-29'
+    sha256: b679d167bca7817a3379c1ae25f59663259443d5e2eac44b2d839bbab4e98108
+    usage: identification
+    note: Original launcher PNG from Igalia’s repository.

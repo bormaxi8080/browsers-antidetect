@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -250,3 +250,21 @@ The Wii U browser supports tabs and GamePad navigation. Nintendo documents parti
 **Device family** · Wii U · Home console
 
 [Source 1](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) · [Source 2](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/index.html) · [Source 3](https://en-americas-support.nintendo.com/app/answers/detail/a_id/1484)
+
+## VR / AR Browsers
+
+[Compare Firefox Reality and Wolvic](https://browsers.osintech.dev/#compare?ids=firefox-reality,wolvic)
+
+Check the headset and package together. For example, the Wolvic download table lists both engines for Quest 3 and a Chromium package for Magic Leap 2. A working page in a floating window tells you little about immersive rendering, hand input or camera permissions.
+
+### Firefox Reality
+
+Mozilla published this VR browser for headsets including Oculus Go. Igalia continued its codebase in Wolvic. The Oculus Go guide describes pointing and clicking with a controller to open VR experiences.
+
+[Source 1](https://blog.mozilla.org/en/mozilla/news/update-on-firefox-reality/) · [Source 2](https://blog.mozilla.org/en/firefox/firefox-reality-oculus-go-vr/) · [Source 3](https://github.com/MozillaReality/FirefoxReality)
+
+### Wolvic
+
+Wolvic offers separate Gecko and Chromium packages. The download page excludes mainland China for the listed Huawei builds. Igalia documents AR support in the Chromium edition.
+
+[Source 1](https://wolvic.com/en/) · [Source 2](https://www.wolvic.com/dl/) · [Source 3](https://www.wolvic.com/en/faq/) · [Source 4](https://github.com/Igalia/wolvic)

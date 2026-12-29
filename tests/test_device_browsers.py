@@ -95,3 +95,12 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("9.3", self.rows["wii-internet-channel"]["engine"])
         self.assertIn("Expansion Pak", self.rows["nintendo-ds-browser"]["details"]["hardwareRequirements"])
         self.assertNotIn("hardwareRequirements", self.rows["nintendo-dsi-browser"]["details"])
+
+    def test_xr_packages_and_history(self):
+        wolvic = self.rows["wolvic"]["details"]
+        variants = {v["engine"]: v["platforms"] for v in wolvic["variants"]}
+        self.assertIn("Magic Leap 2", variants["Chromium"])
+        self.assertNotIn("Magic Leap 2", variants["Gecko"])
+        self.assertIn("Historical", self.rows["firefox-reality"]["details"]["lifecycle"])
+        with self.assertRaises(ValueError):
+            catalog.check_details(dict(wolvic, xrSupport=""), "XR")
