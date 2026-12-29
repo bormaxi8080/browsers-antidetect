@@ -68,3 +68,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.36.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.36.0) | Embedded & Device Browsers | Compare PocketBook, Sony Reader and BOOX controls and document the Kobo browser launch path. |
 | [1.37.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.37.0) | Embedded & Device Browsers | Introduce Smart Display Browsers and distinguish Silk from the retired Firefox edition on Echo Show. |
 | [1.38.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.38.0) | Embedded & Device Browsers | Compare web access on Assistant displays, Family Hub, StanbyME and Station Duo Max with regional and account limits. |
+| [1.39.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.39.0) | Embedded & Device Browsers | Compare Raspberry Pi OS browser choices and trace the historical Epiphany edition on Raspbian. |

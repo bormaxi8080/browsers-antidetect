@@ -958,3 +958,16 @@ test("smart display access limits and warnings stay on the right product", async
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("Pi desktop choices stay separate from historical Raspbian", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Single-Board+Computer+Browsers"
+  await page.goto(url + "&platform=Raspberry+Pi+OS")
+  await expect(page.locator(".card")).toHaveCount(2)
+  await page.goto(url + "&platform=Raspbian")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Historical")
+  await page.goto("./#compare?ids=chromium-raspberry-pi,firefox-raspberry-pi,epiphany-raspbian")
+  for (const value of ["Browser installation", "raspi-config", "epiphany-browser"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -372,3 +372,29 @@ LG lists a full web browser for this movable webOS display. The specification co
 The built-in Yandex Browser accepts a URL, site name or search query. Save frequently visited pages as tiles on the browser home screen. Tap the home screen and select Browser. A child profile can restrict access to the app.
 
 [Source 1](https://alice.yandex.ru/support/ru/station/browser-duo-max) · [Source 2](https://nic.yandex.com/contact/)
+
+## Single-Board Computer Browsers
+
+[Compare Raspberry Pi browsers](https://browsers.osintech.dev/#compare?ids=chromium-raspberry-pi,firefox-raspberry-pi,epiphany-raspbian)
+
+On a freshly installed board, record the image date and edition before checking the browser version. The [OS edition table](https://www.raspberrypi.com/documentation/computers/os.html) lists both browsers for Full. Lite has no graphical desktop. The [release announcement](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/) describes downloading a selected browser during setup or when first opening a URL. Check the actual image before assuming both browsers are present.
+
+Engine, runtime, repository and license describe the upstream project. A distribution can patch the browser or use different release settings.
+
+### Chromium on Raspberry Pi OS
+
+Chromium is a desktop browser choice on Raspberry Pi OS. The Full edition lists both Chromium and Firefox. Choose Chromium during setup. If no browser was installed, opening a URL can trigger the installer.
+
+[Source 1](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/) · [Source 2](https://www.raspberrypi.com/documentation/computers/configuration.html) · [Source 3](https://www.raspberrypi.com/documentation/computers/os.html)
+
+### Firefox on Raspberry Pi OS
+
+The Bookworm release introduced an officially supported Firefox build optimized for Raspberry Pi. Select Firefox during desktop setup. The default browser can be changed later in raspi-config.
+
+[Source 1](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/) · [Source 2](https://www.raspberrypi.com/documentation/computers/configuration.html) · [Source 3](https://www.raspberrypi.com/documentation/computers/os.html) · [Source 4](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/)
+
+### Epiphany on Raspbian
+
+Collabora adapted GNOME Web for Raspberry Pi. The 2014 release replaced Midori as the planned default. Raspbian offered epiphany-browser via APT. The 2016 PIXEL image retained it alongside Chromium.
+
+[Source 1](https://www.raspberrypi.com/news/web-browser-released/) · [Source 2](https://www.raspberrypi.com/news/introducing-pixel/)

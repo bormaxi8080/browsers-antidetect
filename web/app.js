@@ -239,6 +239,7 @@ const deviceFields = Object.entries({
   "xrSupport": "XR support",
   "readerFeatures": "E-reader features",
   "displayAccess": "Web access on display",
+  "boardSetup": "Browser installation",
   "deviceMaker": "Device manufacturer",
   "integration": "Integration type",
   "firmware": "System or firmware",

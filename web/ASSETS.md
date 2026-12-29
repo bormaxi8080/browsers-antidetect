@@ -250,3 +250,11 @@ A local display outline identifies the device platform. Artwork sources and scop
 - [Samsung Family Hub Internet](https://images.samsung.com/is/image/samsung/assets/us/explore/family-hub/features/mobile/7e-Samsung-Family-Hub-Features-Mobile-Asset.png?$140_140_PNG$) · Samsung · Internet app icon from the US Family Hub feature list.
 - [LG StanbyME Web Browser](https://www.lg.com/favicon.ico) · LG · LG corporate mark. A separate StanbyME browser tile remains unverified.
 - [Yandex Station Duo Max](https://cdn-viewer.diplodoc.com/docs-assets/alice/rev/r22885902/ru/station/_assets/screen-station-duo-max/icons/browser.svg) · Yandex · Original browser icon from the Station Duo Max guide, rendered as a static PNG.
+
+## Single-Board Computer Browsers
+
+The board outline identifies an OS environment. These entries reuse the verified local upstream browser marks. Desktop themes and historical package icons may differ.
+
+- [Chromium on Raspberry Pi OS](https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1) · Chromium Project · Chromium project mark.
+- [Firefox on Raspberry Pi OS](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Mozilla Firefox product mark.
+- [Epiphany on Raspbian](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/web/web_128x128.png) · GNOME · GNOME Web family mark for the historical port.

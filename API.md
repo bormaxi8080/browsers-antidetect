@@ -60,4 +60,6 @@ Filter by `category=E-Reader Browsers` and `platform`. The `readerFeatures` fiel
 
 Use `category=Smart Display Browsers` and `platform=Echo Show` to compare editions on the same device. The `displayAccess` text in details and CSV describes how users reach websites and any documented restrictions. Check lifecycle before interpreting historical access.
 
+Filter on `category=Single-Board Computer Browsers` and `platform=Raspberry Pi OS`. The `boardSetup` field in details and CSV describes installation for that environment. Repository and license refer to the upstream browser. Each row describes one distribution context, so counting rows does not count unique browser projects.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

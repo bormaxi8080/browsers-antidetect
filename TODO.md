@@ -30,6 +30,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Cover Assistant web access, Samsung Family Hub Internet, LG StanbyME and Yandex Station Duo Max. Separate product specifications from hardware observations.
 - [ ] Verify model and firmware coverage for Nest Hub, third-party Assistant screens and Gemini for Home. Check Meta Portal, SberPortal and Lenovo separately. Find dedicated browser marks for Assistant and StanbyME.
 - [ ] Confirm Family Hub 8.5 availability by region and browser engines by firmware. Test shared history, profile changes and deletion on physical displays later, including local query history on Duo Max.
+- [x] Document Chromium and Firefox selection on Raspberry Pi OS and the historical Raspbian Epiphany package.
+- [ ] Verify exact browser packages by dated Full image and architecture. Compare the OS edition table with the release announcement before inferring preinstallation. Check current Vivaldi ARM64 support on Pi separately from its older ARMhf guide. Confirm NetSurf in specific RISC OS Pi images.
 - [ ] Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -309,6 +311,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Epiphany on Raspbian](https://www.raspberrypi.com/news/web-browser-released/) — Which files held cookies in the original Raspbian build?
+
+- [ ] [Firefox on Raspberry Pi OS](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/) — Which Firefox preferences are set by the distribution on first launch?
+
+- [ ] [Chromium on Raspberry Pi OS](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/) — Which Chromium profile settings survive an OS upgrade on a shared Pi?
 
 - [ ] [LG StanbyME Web Browser](https://www.lg.com/ph/lifestyle-screens/stanbyme/27art10akpl/) — What site data remains after clearing browsing history on model 27ART10AKPL?
 

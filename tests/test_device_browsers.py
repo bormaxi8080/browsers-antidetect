@@ -158,3 +158,14 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(duo["countryCode"], "ru")
         self.assertEqual(duo["advisoryType"], "Sensitive use warning")
         self.assertNotIn("Android", duo["advisory"])
+
+    def test_pi_installation_scope(self):
+        chromium = self.rows["chromium-raspberry-pi"]["details"]
+        self.assertEqual(chromium["integration"], "Installable")
+        self.assertEqual(chromium["variants"][0]["platforms"], ["Raspberry Pi OS"])
+        self.assertEqual(self.rows["firefox-raspberry-pi"]["engine"], "Gecko")
+        old = self.rows["epiphany-raspbian"]["details"]
+        self.assertIn("Historical", old["lifecycle"])
+        self.assertEqual(old["variants"][0]["platforms"], ["Raspbian"])
+        with self.assertRaises(ValueError):
+            catalog.check_details(dict(chromium, boardSetup=""), "Board")

@@ -1327,3 +1327,106 @@
     inputMethods: Touch and address bar
     storage:
     - Local search history. Queries do not sync with search history on other devices.
+- id: chromium-raspberry-pi
+  name: Chromium on Raspberry Pi OS
+  category: Single-Board Computer Browsers
+  website: https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/
+  github: https://github.com/chromium/chromium
+  engine: Blink
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Chromium Project
+    summary: Chromium is a desktop browser choice on Raspberry Pi OS. The Full edition lists both Chromium and Firefox.
+    channels:
+    - Raspberry Pi OS desktop
+    variants:
+    - platforms:
+      - Raspberry Pi OS
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/
+    - https://www.raspberrypi.com/documentation/computers/configuration.html
+    - https://www.raspberrypi.com/documentation/computers/os.html
+    - https://github.com/chromium/chromium
+    deviceFamily: Raspberry Pi
+    integration: Installable
+    boardSetup: Choose Chromium during setup. If no browser was installed, opening a URL can trigger the installer.
+    hardwareRequirements: Graphical desktop
+    deviceMaker: Raspberry Pi
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+- id: firefox-raspberry-pi
+  name: Firefox on Raspberry Pi OS
+  category: Single-Board Computer Browsers
+  website: https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/
+  github: https://github.com/mozilla-firefox/firefox
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: The Bookworm release introduced an officially supported Firefox build optimized for Raspberry Pi.
+    channels:
+    - Raspberry Pi OS desktop
+    variants:
+    - platforms:
+      - Raspberry Pi OS
+      engine: Gecko
+      javascript: SpiderMonkey
+    sources:
+    - https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/
+    - https://www.raspberrypi.com/documentation/computers/configuration.html
+    - https://www.raspberrypi.com/documentation/computers/os.html
+    - https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/
+    - https://github.com/mozilla-firefox/firefox
+    deviceFamily: Raspberry Pi
+    integration: Installable
+    boardSetup: Select Firefox during desktop setup. The default browser can be changed later in raspi-config.
+    hardwareRequirements: Graphical desktop
+    deviceMaker: Raspberry Pi
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+    licenseNote: Multiple licenses. See the in-tree license notices.
+- id: epiphany-raspbian
+  name: Epiphany on Raspbian
+  category: Single-Board Computer Browsers
+  website: https://www.raspberrypi.com/news/web-browser-released/
+  github: https://github.com/GNOME/epiphany
+  engine: WebKitGTK
+  license: GPL-3.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: GNOME
+    summary: Collabora adapted GNOME Web for Raspberry Pi. The 2014 release replaced Midori as the planned default.
+    channels:
+    - Raspbian archive
+    variants:
+    - platforms:
+      - Raspbian
+      engine: WebKitGTK
+      javascript: JavaScriptCore
+    sources:
+    - https://www.raspberrypi.com/news/web-browser-released/
+    - https://www.raspberrypi.com/news/introducing-pixel/
+    - https://github.com/GNOME/epiphany
+    deviceFamily: Raspberry Pi
+    integration: Built-in
+    boardSetup: Raspbian offered epiphany-browser via APT. The 2016 PIXEL image retained it alongside Chromium.
+    lifecycle:
+    - Historical
+    supportSource: https://www.raspberrypi.com/news/introducing-pixel/
+    supportNote: This label covers the Raspbian edition documented in 2014 and 2016. GNOME Web has its own release cycle.
+    deviceMaker: Raspberry Pi
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
