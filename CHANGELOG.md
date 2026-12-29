@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Replace The Hound’s globe with a local SVG based on the hand in the publisher’s start page mockup.
+
 - Link The Hound’s official static mockup and record the Windows and macOS package searches. Keep the generic icon and unconfirmed release fields pending publisher evidence.
 
 - Verify LibreWolf branding and a saved login in the original The Hound presentation. Distinguish the historical Windows page from current platform claims and separate observed storage from restart behavior.

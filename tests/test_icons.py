@@ -41,10 +41,13 @@ class IconTests(unittest.TestCase):
     def test_browser_groups_have_product_artwork(self):
         for row in self.rows:
             if row["group"] in {"browsers", "antidetect", "cloud-browsers"}:
-                if row["id"] == "the-hound":
-                    self.assertEqual(row["icon"], {"symbol": "globe"})
-                    continue
                 self.assertIn("src", row["icon"], row["id"])
+
+    def test_hound_uses_the_publisher_mockup(self):
+        mark = self.registry["logos"]["the-hound"]
+        self.assertEqual(mark["source"], "https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp")
+        self.assertEqual(mark["usage"], "identification")
+        self.assertNotIn("the-hound", self.registry["topics"])
 
     def test_toolkit_artwork(self):
         rows = {r["id"]: r for r in self.rows}

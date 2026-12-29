@@ -39,6 +39,6 @@ The [LibreWolf project page](https://librewolf.net/) cannot date a downstream pa
 
 ## Product artwork
 
-The [publisher’s static mockup](https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp) shows a lime hand silhouette beside the product name on the start page. A small tab icon is also visible. Neither identifies the application icon installed by Windows or macOS. The [Browser Logos snapshot](https://github.com/alrra/browser-logos/tree/58881b84c4d73adc03c06fa2c275a7abee02d935) had no path containing “hound”. The catalog uses a globe until a standalone product icon can be verified.
+The [publisher’s static mockup](https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp) shows a lime hand silhouette beside the product name on the start page. A small tab icon is also visible. Neither identifies the application icon installed by Windows or macOS. The [Browser Logos snapshot](https://github.com/alrra/browser-logos/tree/58881b84c4d73adc03c06fa2c275a7abee02d935) had no path containing “hound”. The [catalog icon](https://github.com/bormaxi8080/browsers-antidetect/blob/main/web/assets/marks/browsers/the-hound.svg) adapts the start page hand to a rounded black square. The native Windows and macOS icons remain unverified.
 
 [Compare research environments](../../research/osint-browsers.md)

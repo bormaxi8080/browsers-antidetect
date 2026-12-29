@@ -188,6 +188,16 @@ test("support links use local images and only contact the service on request", a
   expect(external).toEqual([destination])
 })
 
+test("The Hound uses the local hand mark in the catalog and details", async ({page}) => {
+  const mark = page.locator('img[data-mark="the-hound"]')
+  for (const route of ["#catalog?q=the%20hound", "#resource/the-hound"]) {
+    await page.goto("./" + route)
+    await expect(mark).toBeVisible()
+    await expect(mark).toHaveAttribute("src", "assets/marks/browsers/the-hound.svg")
+    await expect.poll(() => mark.evaluate(img => img.naturalWidth)).toBeGreaterThan(0)
+  }
+})
+
 test("a missing image degrades to a local category symbol", async ({page}) => {
   await page.route("**/marks/browsers/brave.png", route => route.abort())
   await page.goto("./#resource/brave")

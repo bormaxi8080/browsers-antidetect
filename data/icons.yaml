@@ -11,7 +11,6 @@ defaults:
 topics:
   hackers-arise-osint: book-open
   truth-hounds-guide: book-open
-  the-hound: globe
   browser-harness: panels-top-left
   browser-harness-js: chess-knight
   browserbase-mcp-example: archive
@@ -349,6 +348,13 @@ logos:
     sha256: 83658990009912be1bf5966c337ec066837e1424c14da80ebbdf788973c907ae
     usage: identification
     note: "Iron Portable distribution icon from PortableApps."
+  the-hound:
+    format: svg
+    source: https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp
+    reviewed: "2026-12-29"
+    sha256: c6700591fc7052e42df4791f1cbb4a207c559d8eba565d1eacb7f330baa59304
+    usage: identification
+    note: "Catalog adaptation of the Truth Hounds start page hand on a rounded black square."
   tor-browser:
     format: png
     source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/tor/tor_128x128.png"

@@ -62,7 +62,7 @@ The [remaining 35 entries](../reports/icon-coverage.md#records-using-symbols) re
 
 ## Research toolkit
 
-Seven search site icons, the Tsurugi Linux favicon and six Mozilla Add-ons listing icons are stored unchanged for identification. See data/icons.yaml for publishers’ asset URLs and checksums. Rights remain with their respective owners. The Hound uses a globe. The [artwork review](../docs/browsers/products/the-hound.md#product-artwork) distinguishes the start page illustration and tab icon from an application icon. The two reading resources use book symbols.
+Seven search site icons, the Tsurugi Linux favicon and six Mozilla Add-ons listing icons are stored unchanged for identification. See data/icons.yaml for publishers’ asset URLs and checksums. Rights remain with their respective owners. The Hound uses a hand-traced SVG of the lime hand from the [Truth Hounds mockup](https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp) on a rounded black square for product identification. Rights remain with Truth Hounds. The [artwork review](../docs/browsers/products/the-hound.md#product-artwork) distinguishes this catalog adaptation from a native app icon. The two reading resources use book symbols.
 
 ## Madify
 
