@@ -30,7 +30,9 @@ class DetailTests(unittest.TestCase):
         luna = rows["lunascape"]
         self.assertIn("1.0.1-beta.10", luna["engine"])
         self.assertIn("Chromium 148", luna["engine"])
-        self.assertNotIn("variants", luna["details"])
+        editions = luna["details"]["variants"]
+        self.assertEqual(set(editions[0]["platforms"]), {"Windows", "macOS", "iOS", "iPadOS", "Android"})
+        self.assertTrue(all(v["engine"] is None and v["javascript"] is None for v in editions))
         self.assertIn("password manager", luna["details"]["summary"])
         uc = rows["uc-browser"]["details"]
         self.assertEqual(uc["variants"], [dict(platforms=["Android"], engine="U4", javascript=None)])

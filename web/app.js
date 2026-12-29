@@ -113,6 +113,15 @@ function advisory(r) {
     <a href="guide/research/privacy-advisories/#${h(r.id)}">Evidence and scope</a></div>`
 }
 
+function platforms(r, expanded = false) {
+  const names = [...new Set((r.details.variants || []).flatMap(v => v.platforms))]
+  if (!names.length) return ""
+  return `<div class="platforms" role="group" aria-label="Documented platforms">
+    ${expanded ? "<strong>Documented platforms</strong>" : ""}
+    ${names.map(name => `<span title="${h(name)}" ${expanded ? "" : `role="img" aria-label="${h(name)}"`}>
+      <svg aria-hidden="true"><use href="assets/platforms.svg#${h(name)}"></use></svg>${expanded ? h(name) : ""}</span>`).join("")}</div>`
+}
+
 function lifecycle(r, expanded = false) {
   const d = r.details
   if (!d.lifecycle) return ""
@@ -125,7 +134,7 @@ function card(r) {
   const engine = r.details.variants?.find(v => v.engine)?.engine || r.engine?.split(" (")[0]
   return `<article class="card">
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
-      <small>${h(groupLabel(r.group))}</small>${lifecycle(r)}</div>${save(r)}</div>
+      <small>${h(groupLabel(r.group))}</small>${platforms(r)}${lifecycle(r)}</div>${save(r)}</div>
     <p>${editionNotice(r)}${h(r.details.summary)}</p>${advisory(r)}
     <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
@@ -214,7 +223,7 @@ function detail(r) {
       current === "releases" && ["Status","Channels","Reviewed"].includes(name))
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
-    ${lifecycle(r,true)}
+    ${platforms(r,true)}${lifecycle(r,true)}
     <p>${editionNotice(r)}${h(d.summary)}</p>
     <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)

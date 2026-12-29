@@ -165,3 +165,9 @@ Mozilla [documents the transition to GeckoView](https://hacks.mozilla.org/2018/0
 - **Iceraven**. The [build configuration](https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/app/build.gradle) combines io.github.forkmaintainers with the .iceraven suffix for the release build. The upstream Fenix version is separate from the Iceraven package version. The [maintainers](https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md) give no guarantee of update frequency or stability.
 
 These checks cover published metadata and source only. They do not verify APK signatures or runtime behavior.
+
+## Platform icons
+
+Icons show the union of documented editions. Open the product profile for individual platform and runtime pairings. For historical releases, the icons describe past availability. For development builds, check the release channel before assuming general availability. Missing icons indicate insufficient edition data or an inapplicable field.
+
+For example, [Blisk](https://blisk.io/product) emulates mobile layouts on desktop hosts. [Lunascape](https://www.lunascape.org/en/download) lists both desktop and mobile apps. Its desktop beta engine evidence does not establish the engine used on mobile. For [Nyxt](https://nyxt.atlas.engineer/download), the catalog distinguishes GNU/Linux packages from ports under development.

@@ -41,7 +41,7 @@ class ReviewTests(TestCase):
         self.assertNotIn("| gnu-icecat | Check documented profile storage", report)
         self.assertNotIn("| the-hound | Check documented profile storage", report)
         self.assertNotIn("| uc-browser | Check documented profile storage", report)
-        self.assertNotIn("| lunascape | Seek platform-specific", report)
+        self.assertIn("| lunascape | Seek platform-specific", report)
         self.assertNotIn("| web-platform-tests |", report)
         self.assertNotIn("| yandex-search |", report)
 

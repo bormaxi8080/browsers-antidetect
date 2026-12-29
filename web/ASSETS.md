@@ -93,3 +93,5 @@ Lightning Browser, SmartCookieWeb and SmartCookieWeb Preview use PNGs linked fro
 Iceraven uses the unchanged [release launcher icon](https://raw.githubusercontent.com/fork-maintainers/iceraven-browser/iceraven-2.55.0/app/src/forkRelease/res/mipmap-xxxhdpi/ic_launcher.png) from the 2.55.0 Android project. The [source notice](https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md#license) identifies MPL-2.0.
 
 Internet Explorer 11, Microsoft Edge Legacy and Netscape Navigator 9 use unchanged 128 px PNGs from [Browser Logos](https://github.com/alrra/browser-logos/tree/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive). The original brand owners retain their rights.
+
+The local [platform sprite](assets/platforms.svg) contains monochrome pictograms drawn for this catalog. They identify documented operating systems and environments. They are not vendor certification marks. Compact labels expose names to assistive technology and expanded profiles display them in text.

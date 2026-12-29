@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.14.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.14.0) · 2026-12-29
+
+- Display local platform icons in cards and named platforms in profiles. Document editions for the remaining 15 browsers without inferring missing engines.
+
 ## [1.13.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.13.0) · 2026-12-29
 
 - Add historical and outdated lifecycle filters and scoped notices for retired software. Document IE 11, Edge Legacy, Navigator 9 and Flash Player and add three historical relationships.

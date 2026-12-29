@@ -11,6 +11,15 @@ class IconTests(unittest.TestCase):
         cls.rows = portal.dataset()["records"]
         cls.registry = catalog.read_yaml("data/icons.yaml")
 
+    def test_local_platform_symbols(self):
+        from xml.etree import ElementTree as ET
+        root = ET.parse(catalog.ROOT / "web/assets/platforms.svg")
+        ids = [s.get("id") for s in root.findall("{*}symbol") if len(s)]
+        self.assertCountEqual(ids, catalog.PLATFORMS)
+        for row in self.rows:
+            if row["group"] == "browsers":
+                self.assertTrue(row["details"].get("variants"), row["id"])
+
     def test_android_release_identity(self):
         records = {r["id"]: r for r in self.rows}
         self.assertIn("forkRelease/", self.registry["logos"]["iceraven"]["source"])
@@ -45,7 +54,8 @@ class IconTests(unittest.TestCase):
             self.assertIn("src", rows[key]["icon"])
             self.assertIn("engine", rows[key]["fieldSources"])
         self.assertEqual(rows["kiwi-browser"]["status"], "retired")
-        self.assertNotIn("variants", rows["otter-browser"]["details"])
+        self.assertEqual(rows["otter-browser"]["details"]["variants"],
+                         [{"platforms": ["Linux", "Windows"], "engine": None, "javascript": None}])
 
     def test_small_icon_upgrades(self):
         logos = self.registry["logos"]

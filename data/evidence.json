@@ -5,8 +5,14 @@
   "arc": {
     "engine": "https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes"
   },
+  "blisk": {
+    "variants": "https://blisk.io/product"
+  },
   "camoucat": {
     "storage": "https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"
+  },
+  "epic-privacy-browser": {
+    "variants": "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"
   },
   "firefox-focus": {
     "engine": "https://hacks.mozilla.org/2018/09/focus-with-geckoview/"
@@ -20,8 +26,17 @@
   "ghost-browser": {
     "storage": "https://support.ghostbrowser.com/article/320-identities"
   },
+  "gnu-icecat": {
+    "variants": "https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html"
+  },
+  "icab": {
+    "variants": "https://icab.de/news.html"
+  },
   "iceraven": {
     "engine": "https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md"
+  },
+  "internet-explorer-11": {
+    "variants": "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support"
   },
   "kiwi-browser": {
     "engine": "https://github.com/kiwibrowser/src.next/blob/kiwi/README.md"
@@ -29,23 +44,51 @@
   "konqueror": {
     "engine": "https://github.com/KDE/konqueror/blob/master/CMakeLists.txt"
   },
+  "ladybird": {
+    "variants": "https://ladybird.org/posts/alpha/"
+  },
   "lightning-browser": {
     "engine": "https://github.com/anthonycr/Lightning-Browser/blob/v5.1.0/app/src/main/java/acr/browser/lightning/view/LightningView.kt"
   },
+  "lunascape": {
+    "variants": "https://www.lunascape.org/en/download"
+  },
+  "lynx": {
+    "variants": "https://lynx.invisible-island.net/lynx2.9.1/index.html"
+  },
+  "microsoft-edge-legacy": {
+    "variants": "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/"
+  },
   "morelogin": {
     "variants": "https://www.morelogin.com/download/"
+  },
+  "netscape-navigator-9": {
+    "variants": "https://www-archive.mozilla.org/university/hof"
+  },
+  "netsurf": {
+    "variants": "https://www.netsurf-browser.org/downloads/"
+  },
+  "nyxt": {
+    "variants": "https://nyxt.atlas.engineer/download"
   },
   "opera-gx": {
     "engine": "https://www.opera.com/gx/compare/chrome",
     "variants": "https://www.opera.com/download"
   },
   "otter-browser": {
-    "engine": "https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt"
+    "engine": "https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt",
+    "variants": "https://otter-browser.org/"
+  },
+  "sigmaos": {
+    "variants": "https://sigmaos.com/"
   },
   "smartcookieweb": {
     "engine": "https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136"
   },
   "smartcookieweb-preview": {
     "engine": "https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136"
+  },
+  "srware-iron": {
+    "variants": "https://www.srware.net/iron/"
   }
 }

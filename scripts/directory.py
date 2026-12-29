@@ -93,7 +93,7 @@ def publish_directory(out, data):
             if related[rid]:
                 details += "<h2>Comparisons</h2>" + " · ".join(related[rid])
             entries.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
-                           f'<p>{esc(summary)}</p>{lifecycle(row)}{advisory(row)}</article>')
+                           f'<p>{esc(summary)}</p>{platforms(row, True)}{lifecycle(row)}{advisory(row)}</article>')
             page(f"resources/{rid}/", row["name"], summary, details, (label, path), True)
         page(path, label, f"{len(rows)} entries. {about}",
              link("../../" + interactive, "Filter in the interactive catalog →") +
@@ -124,6 +124,21 @@ NOTES = {
 
 def category_info(data, key):
     return data["groups"][key], key, NOTES[key], "#catalog?group=" + key
+
+
+def platforms(row, compact=False):
+    names = dict.fromkeys(name for v in row["details"].get("variants", []) for name in v["platforms"])
+    if not names:
+        return ""
+    title = "" if compact else "<strong>Documented platforms</strong>"
+    icons = []
+    for name in names:
+        label = esc(name)
+        attrs = f'role="img" aria-label="{label}"' if compact else ""
+        icons.append(f'<span title="{label}" {attrs}><svg aria-hidden="true">'
+                     f'<use href="../../assets/platforms.svg#{label}"></use></svg>'
+                     f'{" " if compact else label}</span>')
+    return f'<div class="platforms" role="group" aria-label="Documented platforms">{title}{"".join(icons)}</div>'
 
 
 def lifecycle(row):
@@ -167,7 +182,7 @@ def profile(data, row):
         for edition in d["variants"]:
             body += facts([("Platforms", edition["platforms"]), ("Engine", edition.get("engine")),
                            ("Runtime", edition.get("javascript"))])
-    return d["summary"], lifecycle(row) + advisory(row) + body
+    return d["summary"], platforms(row) + lifecycle(row) + advisory(row) + body
 
 
 def comparisons(page, data):

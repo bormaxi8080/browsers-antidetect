@@ -2,6 +2,15 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## Publisher countries
+
+- [ ] Add source-backed publisher country flags to compact cards and full profiles. Show the organization and evidence, preserve ambiguity for international projects and distinguish publisher location from ownership, user jurisdiction and hosting.
+
+## Platform icons
+
+- [x] Show local accessible platform symbols on compact and expanded cards. Use reviewed editions for both badges and filters.
+- [ ] Review remaining mobile editions and platform evidence for tools and extensions. Separate host OS, emulated targets and remote services. Revisit historical platform lists without assuming current support.
+
 ## Lifecycle labels
 
 - [x] Add historical products and separate evidence-backed Historical and Outdated filters and badges for cards and details. Keep platform exceptions visible.

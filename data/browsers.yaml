@@ -437,6 +437,7 @@
   article: docs/browsers/directory.md
   inventory: ["B039"]
   details:
+    variants: [{"platforms": ["Windows", "macOS"], "engine": "Blink", "javascript": null}, {"platforms": ["iOS", "iPadOS"], "engine": null, "javascript": null}]
     releases: "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"
     channels: ["iOS release (historical, 2020)"]
     storage: ["Private sessions"]
@@ -600,6 +601,7 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": null}]
     releases: "https://sigmaos.com/updates/1-16-6"
     storage: ["Local session data", "Optional cloud sync including history and cookies (off by default)"]
     channels: ["Historical release (1.16.6)"]
@@ -789,6 +791,7 @@
   article: docs/browsers/directory.md
   inventory: ["B070"]
   details:
+    variants: [{"platforms": ["Linux"], "engine": null, "javascript": null}]
     storage: ["Local"]
     publisher: "Atlas Engineer"
     homepage: "https://nyxt-browser.com/"
@@ -799,7 +802,7 @@
     summary: "Programmable browser with searchable commands and operations across tabs."
     advisoryType: Access or retention
     advisory: "Nyxt’s history file can retain visited URLs and page titles."
-    sources: ["https://github.com/atlas-engineer/nyxt/blob/master/source/history.lisp", "https://raw.githubusercontent.com/atlas-engineer/nyxt/master/nyxt.asd", "https://raw.githubusercontent.com/atlas-engineer/nyxt/master/source/history.lisp"]
+    sources: ["https://github.com/atlas-engineer/nyxt/blob/master/source/history.lisp", "https://raw.githubusercontent.com/atlas-engineer/nyxt/master/nyxt.asd", "https://raw.githubusercontent.com/atlas-engineer/nyxt/master/source/history.lisp", "https://nyxt.atlas.engineer/download"]
 
 - id: lynx
   name: Lynx
@@ -813,6 +816,7 @@
   article: docs/browsers/directory.md
   inventory: ["B059"]
   details:
+    variants: [{"platforms": ["Windows"], "engine": "Text-mode HTML renderer", "javascript": null}]
     storage: ["Local"]
     publisher: "Lynx Developers"
     model: "Open source"
@@ -821,7 +825,7 @@
     summary: "Text browser for checking whether content remains useful without visual layout."
     advisoryType: Access or retention
     advisory: "Persistent cookies can be written to a file on exit and loaded on a later launch."
-    sources: ["https://lynx.invisible-island.net/lynx_help/body.html", "https://lynx.invisible-island.net/lynx_help/Lynx_users_guide.html"]
+    sources: ["https://lynx.invisible-island.net/lynx_help/body.html", "https://lynx.invisible-island.net/lynx_help/Lynx_users_guide.html", "https://lynx.invisible-island.net/lynx2.9.1/index.html"]
 
 - id: netsurf
   name: NetSurf
@@ -835,6 +839,7 @@
   article: docs/browsers/directory.md
   inventory: ["B066"]
   details:
+    variants: [{"platforms": ["Windows", "Linux"], "engine": "NetSurf", "javascript": null}]
     storage: ["Local cookie file (GTK)"]
     channels: ["Release", "Continuous builds"]
     releases: "https://www.netsurf-browser.org/downloads/"
@@ -844,7 +849,7 @@
     summary: "Compact cross-platform browser with its own layout engine."
     advisoryType: Access or retention
     advisory: "The GTK front end saves cookies to a file and reloads them on startup."
-    sources: ["https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c", "https://github.com/netsurf-browser/netsurf/blob/master/COPYING", "https://ci.netsurf-browser.org/builds/", "https://www.netsurf-browser.org/downloads/source/"]
+    sources: ["https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c", "https://github.com/netsurf-browser/netsurf/blob/master/COPYING", "https://ci.netsurf-browser.org/builds/", "https://www.netsurf-browser.org/downloads/source/", "https://www.netsurf-browser.org/downloads/"]
 
 - id: pale-moon
   name: "Pale Moon"
@@ -928,6 +933,7 @@
   article: docs/browsers/directory.md
   inventory: ["B055"]
   details:
+    variants: [{"platforms": ["macOS", "Linux"], "engine": "LibWeb", "javascript": null}]
     storage: ["Local", "Temporary"]
     publisher: "Ladybird Browser Initiative"
     model: "Open source"
@@ -1045,6 +1051,7 @@
   article: docs/browsers/directory.md
   inventory: ["B011"]
   details:
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": null}]
     storage: ["Incognito (v25, separate cookies, cache and site storage)"]
     releases: "https://blisk.io/blog/release"
     channels: ["Release"]
@@ -1053,7 +1060,7 @@
     summary: "Preview desktop and mobile layouts side by side in an emulated environment."
     advisoryType: Data transfer
     advisory: "Blisk documents automatic cloud upload after a video recording finishes."
-    sources: ["https://www.blisk.io/questions/getting-started-with-blisk-browser", "https://blisk.io/questions/getting-started-with-blisk-browser/", "https://www.chromium.org/blink/", "https://blisk.io/blog/25-0-115-28"]
+    sources: ["https://www.blisk.io/questions/getting-started-with-blisk-browser", "https://blisk.io/questions/getting-started-with-blisk-browser/", "https://www.chromium.org/blink/", "https://blisk.io/blog/25-0-115-28", "https://blisk.io/product"]
 
 - id: icab
   name: "iCab for Mac"
@@ -1067,6 +1074,7 @@
   article: docs/browsers/directory.md
   inventory: ["B050"]
   details:
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": null}]
     storage: ["Saved sessions (including navigation history on macOS 12+)", "Private tabs", "iCloud sync for tabs, bookmarks, reading list, filters and search engine"]
     channels: ["Release"]
     publisher: "Alexander Clauss"
@@ -1115,6 +1123,7 @@
   article: docs/browsers/directory.md
   inventory: ["B092"]
   details:
+    variants: [{"platforms": ["Linux"], "engine": "Blink", "javascript": null}, {"platforms": ["Windows", "macOS", "Android"], "engine": null, "javascript": null}]
     storage: ["Local Profile folder (Windows portable edition, historical)"]
     channels: ["Stable (Linux)"]
     publisher: "SRWare"
@@ -1136,6 +1145,7 @@
   article: docs/browsers/directory.md
   inventory: ["B058"]
   details:
+    variants: [{"platforms": ["Windows", "macOS", "iOS", "iPadOS", "Android"], "engine": null, "javascript": null}]
     licenseNote: "G.U.Group names Lunascape in section 1.1, but section 2.2 defines the software around its wallet extension. Phoebe installer terms remain unclear."
     licenseFollowUp: "Check for an edition-specific Phoebe installer agreement."
     storage: ["Local (desktop)", "Private windows (desktop)"]
@@ -1183,6 +1193,7 @@
   article: docs/browsers/directory.md
   inventory: ["B051"]
   details:
+    variants: [{"platforms": ["Linux"], "engine": "Gecko", "javascript": null}]
     publisher: "GNU Project"
     storage: ["Local profile files (Fedora 44 RPM, static review)", "Profile timestamps and optional bookmark backups"]
     homepage: "https://www.gnu.org/software/gnuzilla/"
@@ -1353,10 +1364,12 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    variants: [{"platforms": ["Linux", "Windows"], "engine": null, "javascript": null}]
     publisher: Otter Browser project
     model: Open source
     summary: Desktop browser inspired by the classic Opera interface. Check the selected rendering backend for the specific build.
     sources:
+    - https://otter-browser.org/
     - https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt
     - https://github.com/OtterBrowser/otter-browser/blob/master/COPYING
     homepage: https://otter-browser.org/
@@ -1561,6 +1574,7 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    variants: [{"platforms": ["Windows"], "engine": "MSHTML", "javascript": null}]
     publisher: Microsoft
     model: Proprietary
     sources:
@@ -1588,6 +1602,7 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    variants: [{"platforms": ["Windows"], "engine": "EdgeHTML", "javascript": null}]
     publisher: Microsoft
     model: Proprietary
     sources:
@@ -1615,6 +1630,7 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    variants: [{"platforms": ["Windows"], "engine": "Gecko", "javascript": null}]
     publisher: AOL / Netscape
     sources:
     - https://arstechnica.com/uncategorized/2008/02/aol-ending-all-support-for-netscape-on-march-1/

@@ -320,3 +320,9 @@ main.directory dd {margin:0;font-weight:600}
 .life-label{display:inline-block;padding:3px 8px;border-radius:6px;font-size:12px;font-weight:700;background:#e9e6fc;color:#47357f}
 .life-label[data-life="Outdated"]{color:#863604;background:#ffebcb}
 .life-note{border-inline-start:3px solid #c17624;padding-inline-start:12px}
+
+.platforms{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;margin:10px 0;color:var(--dim);font-size:14px}
+.platforms span{display:inline-flex;align-items:center;gap:5px}
+.platforms svg{display:block;width:18px;height:18px;fill:currentColor}
+.card .platforms,.directory article .platforms{margin:6px 0 0;gap:8px}
+.card .platforms svg{width:16px;height:16px}
