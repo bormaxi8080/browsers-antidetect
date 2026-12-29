@@ -506,7 +506,7 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.17.1")
+  await expect(page.locator("main h2").first()).toContainText("1.17.2")
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -677,4 +677,20 @@ test("browser artwork loads in both catalog views and profiles", async ({page}) 
       return Math.min(el.naturalWidth, el.naturalHeight)
     })).toBeGreaterThanOrEqual(90)
   }
+})
+
+test("historical engine and player marks stay local across views", async ({page}) => {
+  const items = [["gecko", "research-tools/gecko.png"], ["adobe-flash-player", "extensions/adobe-flash-player.svg"]]
+  for (const [id, path] of items) {
+    for (const route of ["catalog?q=" + id, "catalog?q=" + id + "&view=list", "resource/" + id, "compare?ids=gecko,adobe-flash-player"]) {
+      await page.goto("./#" + route)
+      const mark = page.locator(`main img[data-mark="${id}"]`).first()
+      await expect(mark).toBeVisible()
+      await expect(mark).toHaveAttribute("src", "assets/marks/" + path)
+      await mark.evaluate(img => img.decode())
+    }
+  }
+  const license = await page.request.get("./assets/gecko-LICENSE.txt")
+  expect(license.ok()).toBeTruthy()
+  expect(await license.text()).toContain("MOZILLA PUBLIC LICENSE")
 })

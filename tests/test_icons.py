@@ -202,6 +202,17 @@ class IconTests(unittest.TestCase):
             with self.subTest(fragment=fragment), self.assertRaises(ValueError):
                 icons.check_svg(svg.encode(), "test")
 
+    def test_historical_marks_are_product_specific(self):
+        rows = {r["id"]: r for r in self.rows}
+        for key, suffix in (("gecko", "250px-Mozillagecko-logo.svg.png"),
+                            ("adobe-flash-player", "Adobe_Flash_Player_32.svg")):
+            self.assertTrue(self.registry["logos"][key]["source"].endswith(suffix))
+            self.assertIn("Historical", self.registry["logos"][key]["note"])
+            self.assertNotIn(key, self.registry["topics"])
+            self.assertIn("src", rows[key]["icon"])
+        self.assertNotEqual(rows["gecko"]["icon"]["src"], rows["mozilla-firefox"]["icon"]["src"])
+        self.assertEqual(rows["adobe-flash-player"]["status"], "retired")
+
     def test_reference_topics_are_stable_across_builds(self):
         icons_by_id = {row["id"]: row["icon"] for row in self.rows}
         for key in ("linked-helper", "chromium-dash", "firefox-release-calendar",

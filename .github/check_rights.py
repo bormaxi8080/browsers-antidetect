@@ -11,6 +11,7 @@ REQUIRED = [
     "web/assets/dm-sans-LICENSE.txt",
     "web/assets/lucide-LICENSE.txt",
     "web/assets/kiwi-LICENSE.txt",
+    "web/assets/gecko-LICENSE.txt",
     "web/assets/flags/LICENSE.txt",
     "web/assets/madify-LICENSE.txt"
 ]

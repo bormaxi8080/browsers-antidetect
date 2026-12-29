@@ -19,7 +19,6 @@ webmainbench: Pending — The architecture diagram describes the benchmark.
 awesome-browser-extensions-for-osint: Reference — Directory covering multiple extensions.
 blink: Pending — Keep Chromium and Blink identities separate.
 browser-versions: Pending — Confirm an independent mark for this tracker.
-gecko: Pending — Verify a standalone Gecko mark before using Firefox imagery.
 ja3: Pending — Check the archived project for a dedicated fingerprint format mark.
 javascriptcore: Pending — Keep WebKit and its JavaScript engine distinct.
 mdn-browser-compatibility-data: Pending — Verify a dataset mark independent of MDN.
@@ -32,4 +31,3 @@ mozilla-fingerprinting-in-the-wild-2026: Reference — Research publication or g
 state-of-the-krawlers-usenix-security-2024: Reference — Research publication or guidance.
 taming-the-shape-shifter-2020: Reference — Research publication or guidance.
 w3c-mitigating-browser-fingerprinting-in-web-specifications: Reference — Research publication or guidance.
-adobe-flash-player: Pending — Confirm an original historical plug-in mark and reuse terms.

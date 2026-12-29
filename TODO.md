@@ -369,6 +369,9 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 ## Product artwork
 
+- [x] Recheck all 35 topic cards in 1.17.1. Restore the historical Gecko emblem and Flash Player 32 icon. Keep the 13 reference symbols intentional.
+- [ ] Revisit the [20 unresolved identities and primary sources](reports/2026-12-29/artwork-1.17.2.md#pending) when standalone artwork appears. Include Blink, JavaScriptCore and MDN Browser Compat Data. Confirm the two Browser Harness editions separately. A shared motif in banner art alone is insufficient.
+
 - [ ] Track explicit reuse terms for the Linked Helper compact site mark. The [artwork review](web/ASSETS.md#december-2026-icon-review) documents its identification-only use.
 
 - [x] Review the [37 remaining topic entries](web/ASSETS.md#29-december-2026-follow-up). Identify HyperAgent, ROM and Public API Lists. Check the public release pages for Browserbase MCP, Selenium Wire and JA3.

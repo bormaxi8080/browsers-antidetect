@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.17.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.2) · 2026-12-29
+
+- Review 35 topic symbols and add historical Gecko and Adobe Flash Player marks. Keep 20 unresolved product images and 13 reference symbols separate in the [review](reports/2026-12-29/artwork-1.17.2.md).
+- Ship the Gecko attribution and license with the static site and verify the new artwork in both catalog layouts, profiles and comparison.
+
 ## [1.17.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.1) · 2026-12-29
 
 - Replace the remaining eight browser symbols with sourced local artwork. All 77 browser entries now have product marks.

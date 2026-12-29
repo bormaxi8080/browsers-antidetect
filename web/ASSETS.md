@@ -116,3 +116,10 @@ These marks identify products in editorial profiles. The respective owners retai
 | URAN | [uCoz](https://uran-browser.ucoz.com/) | Official 152 px touch icon on the URAN product page. |
 
 [Libymax’s February 2011 coverage](https://libymax.ru/rambler-vypustil-veselyj-veb-brauzer/) confirms the Nichrome mark.
+
+## Historical engine and plug-in artwork
+
+- [Gecko](https://commons.wikimedia.org/wiki/File:Mozillagecko-logo.svg) uses the unmodified 250 px Commons rendering of Mozilla’s 2006 emblem. The vector is credited to Gnoeee (Jinoytommanjaly). The [MPL 1.1 notice and source link](assets/gecko-LICENSE.txt) ship with the site. This historical emblem identifies the engine and makes no claim about current Firefox branding.
+- [Adobe Flash Player 32](https://commons.wikimedia.org/wiki/File:Adobe_Flash_Player_32.svg) uses Adobe’s plug-in icon. Only SVG line endings changed. Commons identifies the design as simple shapes. Adobe retains its trademark. The icon identifies the retired player, without linking to an installer.
+
+See the [review of 35 cards](../reports/2026-12-29/artwork-1.17.2.md) for the retained symbols.

@@ -9,7 +9,6 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
-  adobe-flash-player: plug
   hackers-arise-osint: book-open
   truth-hounds-guide: book-open
   browser-harness: panels-top-left
@@ -31,7 +30,6 @@ topics:
   awesome-browser-extensions-for-osint: puzzle
   blink: layers
   browser-versions: history
-  gecko: layers
   ja3: fingerprint
   javascriptcore: code-xml
   mdn-browser-compatibility-data: table-properties
@@ -1368,3 +1366,21 @@ logos:
     usage: identification
     plate: light
     note: "Official 152 px touch icon on the URAN product page."
+
+  gecko:
+    format: png
+    source: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mozillagecko-logo.svg/250px-Mozillagecko-logo.svg.png"
+    reviewed: "2026-12-29"
+    sha256: efceaf741fb833827f58322582afa6306729932a591e4f8a3650b7c6df97f0ca
+    usage: identification
+    plate: light
+    note: "Historical Gecko emblem from 2006. Mozilla artwork, vector by Gnoeee. Unmodified Commons PNG. See gecko-LICENSE.txt."
+
+  adobe-flash-player:
+    format: svg
+    source: "https://upload.wikimedia.org/wikipedia/commons/3/31/Adobe_Flash_Player_32.svg"
+    reviewed: "2026-12-29"
+    sha256: e39c524fe92f4359a8981923479db946202612cc23a17b01f4b2e282996d6e30
+    usage: identification
+    plate: light
+    note: "Historical Adobe Flash Player 32 icon via Wikimedia Commons. SVG line endings normalized."
