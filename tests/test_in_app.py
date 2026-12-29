@@ -53,3 +53,11 @@ class InAppTests(unittest.TestCase):
         self.assertEqual(logos[line["id"]]["sha256"], logos[liff["id"]]["sha256"])
         self.assertIn("KAKAOTALK", self.apps["kakaotalk"]["details"]["userAgent"])
         self.assertIn("OpenURLType", self.apps["viber"]["details"]["externalBrowser"])
+
+    def test_google_apps_keep_platform_evidence_separate(self):
+        search, mail = (self.apps[k]["details"] for k in ("google", "gmail"))
+        self.assertEqual([v["platforms"] for v in search["variants"]], [["Android"], ["iOS"]])
+        self.assertEqual([v["platforms"] for v in mail["variants"]], [["Android"]])
+        self.assertIn("Open web links in Gmail", mail["externalBrowser"])
+        self.assertNotEqual(search["hostApp"], mail["hostApp"])
+        self.assertTrue(all(v["engine"] is None for d in (search, mail) for v in d["variants"]))

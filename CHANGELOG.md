@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.23.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.23.0) · 2026-12-29
+
+- Document Google app search results and Gmail message links separately. Compare external browser settings across mobile platforms.
+
 ## [1.22.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.22.0) · 2026-12-29
 
 - Separate LINE web links from LIFF launches. Add KakaoTalk and Viber, host filtering tests and a direct LINE comparison.

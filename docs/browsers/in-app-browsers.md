@@ -113,3 +113,15 @@ Kakao Login can return eligible users to a signed-in service page inside KakaoTa
 Rakuten Viber documents an Open links internally preference for web links. The settings guide covers Android and iOS. The availability of individual controls may vary by platform and release.
 
 [Primary evidence](https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings) · [Supporting evidence 1](https://developers.viber.com/docs/tools/keyboards/) · [Host app](https://apps.apple.com/us/app/id382617920)
+
+## Google app In-App Browser
+
+Search results can open within the Google app on Android and iOS. Google documents in-app pages on both platforms. The help pages describe controls without specifying a rendering engine.
+
+[Primary evidence](https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DAndroid&hl=en) · [Supporting evidence 1](https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DiOS&hl=en) · [Supporting evidence 2](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox) · [Host app](https://apps.apple.com/us/app/id284815942)
+
+## Gmail In-App Browser
+
+Gmail for Android offers a preference for opening web links from email inside the app. The Android general settings cover message links. This preference alone does not identify the browser provider or cookie store.
+
+[Primary evidence](https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en) · [Supporting evidence 1](https://play.google.com/store/apps/details?id=com.google.android.gm) · [Host app](https://apps.apple.com/us/app/id422689480)

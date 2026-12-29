@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 239 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 241 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 28 |
+| Open question | 30 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -53,6 +53,8 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [LIFF Browser](https://developers.line.biz/en/docs/liff/overview/) | Open question | What cached content remains after the LIFF window closes on each OS? |
 | [KakaoTalk In-App Browser](https://developers.kakao.com/docs/en/kakaologin/utilize) | Open question | When does a linked service session persist across browser restarts? |
 | [Viber In-App Browser](https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings) | Open question | Which setting takes precedence when a bot requests a different browser? |
+| [Google app In-App Browser](https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DAndroid&hl=en) | Open question | Which site data follows a search result when reopened in an external browser? |
+| [Gmail In-App Browser](https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en) | Open question | How do account policy and browser choice affect Android links, and which iOS builds offer internal viewing? |
 | [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
 | [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |

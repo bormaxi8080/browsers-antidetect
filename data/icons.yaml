@@ -1544,3 +1544,21 @@ logos:
     usage: identification
     artwork: host
     note: "Viber host application icon from the US App Store. Identifies the host only."
+
+  google-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 51cdf37c141290126485cfc979fecbf56790c6197d3910e8a7444b9d2a54729d
+    usage: identification
+    artwork: host
+    note: "Google app host application icon from the US App Store. Identifies the host only."
+
+  gmail-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: e0aa371e54003a621493e9ea103cbf86020528c8bfda736bde52684f898d9584
+    usage: identification
+    artwork: host
+    note: "Gmail host application icon from the US App Store. Identifies the host only."

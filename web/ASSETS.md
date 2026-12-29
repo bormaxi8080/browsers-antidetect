@@ -153,5 +153,7 @@ Unmodified host icons from the linked store listings identify the apps that open
 - [LINE](https://apps.apple.com/us/app/id443904275) · LY Corporation
 - [KakaoTalk](https://apps.apple.com/us/app/id362057947) · Kakao Corp.
 - [Viber](https://apps.apple.com/us/app/id382617920) · Viber Media SARL
+- [Google app](https://apps.apple.com/us/app/id284815942) · Google LLC
+- [Gmail](https://apps.apple.com/us/app/id422689480) · Google LLC
 
 The LINE and LIFF profiles share the same LINE host artwork and checksum. LIFF runs inside LINE. The registry retains separate catalog paths for the two contexts.

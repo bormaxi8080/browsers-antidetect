@@ -4,6 +4,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## In-App Browsers
 
+- [x] Third group, part one. Compare Google app search links and Gmail message links. Keep app identity separate from the browser provider.
+- [ ] Third group, part two. Check Slack, Discord and Bluesky mobile link routes against release notes and source revisions.
+
 - [ ] Resolve Telegram’s no-history statement against the pinned Android non-bot WebView history writer. Map source to signed build before testing persistence, restart, cache clearing and private state in an isolated environment. Keep iOS separate.
 - [ ] Seek a VK publisher reference for ordinary outbound links, including iOS. Confirm the underlying engines of current Instagram and WeChat builds. Separate Mini Apps from regular navigation.
 
@@ -167,6 +170,10 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [KakaoTalk In-App Browser](https://developers.kakao.com/docs/en/kakaologin/utilize) — When does a linked service session persist across browser restarts?
 
 - [ ] [Viber In-App Browser](https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings) — Which setting takes precedence when a bot requests a different browser?
+
+- [ ] [Google app In-App Browser](https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DAndroid&hl=en) — Which site data follows a search result when reopened in an external browser?
+
+- [ ] [Gmail In-App Browser](https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en) — How do account policy and browser choice affect Android links, and which iOS builds offer internal viewing?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

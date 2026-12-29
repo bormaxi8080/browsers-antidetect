@@ -556,3 +556,69 @@
     - https://apps.apple.com/us/app/id382617920
     implementation: The settings guide covers Android and iOS. The availability of individual controls may vary by platform and release.
     externalBrowser: The app preference controls internal opening. Bot keyboard buttons can separately request an internal or external browser with OpenURLType.
+- id: google-in-app-browser
+  name: Google app In-App Browser
+  category: Search app
+  aliases:
+  - IAB
+  website: https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DAndroid&hl=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Google LLC
+    summary: Search results can open within the Google app on Android and iOS.
+    hostApp: Google app
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DAndroid&hl=en
+    - https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DiOS&hl=en
+    - https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox
+    - https://apps.apple.com/us/app/id284815942
+    implementation: Google documents in-app pages on both platforms. The help pages describe controls without specifying a rendering engine.
+    externalBrowser: On Android, change Open web pages in the app or send an individual page to a browser. On iOS, use the page menu to reopen the link in a browser.
+
+- id: gmail-in-app-browser
+  name: Gmail In-App Browser
+  category: Email app
+  aliases:
+  - IAB
+  website: https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Google LLC
+    summary: Gmail for Android offers a preference for opening web links from email inside the app.
+    hostApp: Gmail
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en
+    - https://play.google.com/store/apps/details?id=com.google.android.gm
+    - https://apps.apple.com/us/app/id422689480
+    implementation: The Android general settings cover message links. This preference alone does not identify the browser provider or cookie store.
+    externalBrowser: Open web links in Gmail switches between internal viewing and a separate browser window on Android.
