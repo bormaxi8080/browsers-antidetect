@@ -1,6 +1,6 @@
 # Resource catalog
 
-The eight catalog YAML files describe resources discussed in the [field guide](../docs/index.md). Each file is a list. A project gets one stable identifier even when it appears under several bookmarks or has changed names. The article supplies the explanation and evidence. The structured record supplies the lookup fields.
+The nine catalog YAML files describe resources discussed in the [field guide](../docs/index.md). Each file is a list. A project gets one stable identifier even when it appears under several bookmarks or has changed names. The article supplies the explanation and evidence. The structured record supplies the lookup fields.
 
 | Field | Meaning |
 | --- | --- |

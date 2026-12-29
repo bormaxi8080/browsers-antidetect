@@ -34,3 +34,7 @@ Version 1.9.0 omits missing release channels from the denominator for remote ses
 `fieldSources` maps individual JSON fields to cited links. Every row includes its primary URL. Additional field links in [the evidence registry](data/evidence.json) are selective. A source can support one platform or historical observation only. Consult the guide for scope.
 
 [What’s new](https://browsers.osintech.dev/#changes) compares tagged catalog data by stable ID. `changes.json` lists additions, removals and the changed field names in each update. It excludes editorial page text and artwork. Dates refer to snapshots. A record can change without a new product release. The filtered JSON export limits change IDs to the selection and retains the overall release counts.
+
+## In-App Browsers
+
+The `in-app-browsers` group requires `details.hostApp`, `implementation`, platform variants and sources. The optional notes `userAgent`, `isolation`, `injection`, `externalBrowser`, `linkHistory`, `telemetry`, `miniApps` and `verifiedVersion` describe the scoped evidence. Omitted fields are unconfirmed. Review dates describe editorial checks. Only use a version when the browsing behavior was documented for that build. The download uses `icon.artwork: host` for host icons. Filter the interactive catalog with `hostApp`. The API includes these records in products and categories, outside the standalone browser index.

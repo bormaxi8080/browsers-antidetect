@@ -48,3 +48,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.17.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.1) | Browser artwork | Check all 77 browser marks and their source records. |
 | [1.17.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.2) | Historical artwork | Distinguish verified product marks from publication symbols and unresolved identities. |
 | [1.18.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.18.0) | Project illustrations | Distinguish README thumbnails from standalone marks and generic topic symbols. |
+| [1.19.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.19.0) | In-App Browsers | Introduce In-App Browsers with Facebook, Instagram and X. Compare host applications and distinguish dated platform observations from current behavior. |

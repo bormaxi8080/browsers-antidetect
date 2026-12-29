@@ -506,7 +506,7 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.18.0")
+  await expect(page.locator("main h2").first()).toContainText("1.19.0")
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -709,4 +709,17 @@ test("README thumbnails identify the correct edition across views", async ({page
     }
     await expect(page.locator(".panel")).toContainText("standalone logo remains unverified")
   }
+})
+
+test("in-app profiles expose scoped evidence and distinct host icons", async ({page}) => {
+  await page.goto("./#catalog?group=in-app-browsers&hostApp=Instagram")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator('.card img[data-artwork="host"]')).toBeVisible()
+  await page.goto("./#resource/instagram-in-app-browser?section=privacy")
+  await expect(page.locator(".panel")).toContainText("August 2022")
+  await page.goto("./#compare?ids=facebook-in-app-browser,x-in-app-browser")
+  await expect(page.locator("table")).toContainText("SFSafariViewController")
+  await expect(page.locator("table")).toContainText("Host application")
+  const result = await page.request.get("./resources/facebook-in-app-browser/")
+  expect(await result.text()).toContain("bundled Chromium-based WebView")
 })

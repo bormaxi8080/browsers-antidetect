@@ -85,6 +85,7 @@ select{appearance:none;padding:0 23px 0 0;field-sizing:content;max-width:150px;h
 .topic-scraping{background:#ffeadb;color:#974425}
 [data-theme=dark] .topic-automation,[data-theme=dark] .topic-extensions{background:#342d4c;color:#c6baf3}
 [data-theme=dark] .topic-scraping{background:#493023;color:#fbc49f}
+.mark[data-artwork="host"]{border-radius:22%}
 .mark[data-artwork="readme"]{object-fit:cover;object-position:75% center;border-radius:9px}
 .mark[data-artwork="readme"][data-mark="browserbase-mcp-example"]{object-position:93% center}
 .plate-light,.plate-dark{padding:4px;border-radius:10px}

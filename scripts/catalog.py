@@ -20,6 +20,7 @@ INVENTORY = Path("drafts/2026-12-15/osintech-source-inventory.md")
 GROUPS = {
     "browsers": "Browsers",
     "antidetect": "Antidetect browsers and profile tools",
+    "in-app-browsers": "In-App Browsers",
     "cloud-browsers": "Remote and cloud browsers",
     "automation": "Automation and agents",
     "scraping": "Web extraction",
@@ -59,7 +60,8 @@ def plain(value):
 PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
-DETAIL_KEYS = COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+IAB_FIELDS = {'hostApp': 'Host application', 'implementation': 'Browser implementation', 'userAgent': 'User-Agent evidence', 'isolation': 'Cookies and storage', 'injection': 'JavaScript injection', 'externalBrowser': 'External browser', 'linkHistory': 'Link history', 'telemetry': 'Tracking and telemetry', 'miniApps': 'Mini apps', 'verifiedVersion': 'Last verified app version'}
+DETAIL_KEYS = IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -73,6 +75,9 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if IAB_FIELDS.keys() & info.keys():
+        require({"hostApp", "implementation"} <= info.keys() and info.get("sources") and info.get("variants")
+                and all(plain(info[k]) for k in IAB_FIELDS if k in info), f"{label} invalid in-app evidence")
     if "extensionHosts" in info:
         hosts = info["extensionHosts"]
         require(isinstance(hosts, list) and hosts and all(h in ("Chrome", "Firefox") for h in hosts)
@@ -183,6 +188,8 @@ def load_catalog():
         require(isinstance(rows, list) and rows, f"Expected entries for {title}")
         for i, row in enumerate(rows, 1):
             check_record(row, f"{key}.yaml entry {i}")
+            require(("hostApp" in row.get("details", {})) == (key == "in-app-browsers"),
+                    f"Check host application for {row['id']}")
             require(("citation" in row) == (key == "publications"), f"Check citation fields for {row['id']}")
             require(row["id"] not in records, f"Duplicate identifier {row['id']}")
             records[row["id"]] = row

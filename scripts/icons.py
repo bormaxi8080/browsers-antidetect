@@ -71,7 +71,7 @@ def check_logo(key, info, path):
     require(info["usage"] == "identification" and source_url(info["source"]), f"{key} invalid source or usage")
     require(info.get("plate", "none") in {"none", "light", "dark"}, f"{key} invalid plate")
     if "artwork" in info:
-        require(info["artwork"] == "readme" and info.get("note"), f"{key} invalid artwork evidence")
+        require(info["artwork"] in {"readme", "host"} and info.get("note"), f"{key} invalid artwork evidence")
     reviewed = date.fromisoformat(info["reviewed"])
     require(reviewed <= datetime.now(ZoneInfo("Asia/Almaty")).date(), f"{key} future review")
     require(path.is_file() and not path.is_symlink(), f"{key} missing local file")
@@ -152,6 +152,9 @@ def report(data):
              "| Group | Product or project images | Topic symbols | Total |", "| --- | ---: | ---: | ---: |"]
     for slug, counts in stats["groups"].items():
         lines.append(f"| {GROUPS[slug]} | {counts['logos']} | {counts['topics']} | {sum(counts.values())} |")
+    hosts = [r for r in data["records"] if r["icon"].get("artwork") == "host"]
+    if hosts:
+        lines += ["", f"{len(hosts)} in-app browser images identify the host application."]
     covers = [r["name"] for r in data["records"] if r["icon"].get("artwork") == "readme"]
     if covers:
         lines += ["", f"Project images include {len(covers)} README illustrations for "

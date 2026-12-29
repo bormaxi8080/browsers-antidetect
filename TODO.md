@@ -2,6 +2,12 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## In-App Browsers
+
+- [ ] Complete the first group with TikTok, Telegram, WeChat and VK. Check mobile implementations separately.
+- [ ] Review Messenger, LinkedIn, Reddit, Snapchat, LINE and LIFF, KakaoTalk and Viber next. Confirm host versions and platform behavior before adding other candidates. Keep runtime experiments for a later pass.
+- [ ] Verify current app versions, user agents, cookie boundaries, history, external handoff and script behavior per platform. Do not infer monitoring from the presence of a WebView.
+
 ## Browser provenance follow-up
 
 - [ ] Confirm the Loona shutdown year, Orbitum maintenance status, the last Rambler build and the Atom end date from publisher archives. Check whether Internet@Mail.ru warrants a separate edition record.
@@ -125,6 +131,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 ## Catalog privacy review queue
 
 See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
+
+- [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
+
+- [ ] [Instagram In-App Browser](https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser) — Do current iOS and Android builds handle external links and cookies differently?
+
+- [ ] [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) — Which implementation handles links on each current platform?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

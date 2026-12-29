@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.19.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.19.0) · 2026-12-29
+
+- Introduce In-App Browsers with Facebook, Instagram and X. Compare host applications and distinguish dated platform observations from current behavior.
+
 ## [1.18.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.18.0) · 2026-12-29
 
 - Review 20 unresolved identities against repository history, registries and project pages. Use three distinct README illustrations and identify them in the Sources tab and catalog download.

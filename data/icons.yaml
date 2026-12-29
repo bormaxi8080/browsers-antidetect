@@ -1,6 +1,7 @@
 # Local files live at web/assets/marks/<catalog group>/<record ID>.<format>.
 defaults:
   browsers: globe
+  in-app-browsers: panels-top-left
   antidetect: shield-check
   cloud-browsers: cloud
   automation: bot
@@ -1408,3 +1409,30 @@ logos:
     usage: identification
     artwork: readme
     note: "Browserbase archived MCP example. Thumbnail of its own README cover."
+
+  facebook-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/3b/aa/e53baaed-2cb9-2fea-c17c-44ae9755e437/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 9962691583ebf26e6b505e197f132c8b085e80f994acaddb58d3ac5824012b63
+    usage: identification
+    artwork: host
+    note: "Facebook host application icon from the US App Store. Identifies the host only."
+
+  instagram-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/98/51/5d98512a-c223-3a97-feee-5a77f92cf44a/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: b725bb2d5bc1687a1bb59f87f5060c49364c7e0635f5c3c031e3dde94bfc4c19
+    usage: identification
+    artwork: host
+    note: "Instagram host application icon from the US App Store. Identifies the host only."
+
+  x-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/48/49/d3484936-afa9-2221-710e-468a8ce83cc0/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: c334b3afc102cf733b2b6aeee46d3db19a2bd4162f380a8fd5f1072461e7a3fd
+    usage: identification
+    artwork: host
+    note: "X host application icon from the US App Store. Identifies the host only."

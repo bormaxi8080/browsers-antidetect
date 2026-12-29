@@ -26,10 +26,14 @@ def changes(old, current):
 
 def snapshot(tag, day):
     previous, current, documented = {}, {}, {}
+    old_paths = set(subprocess.check_output(
+        ["git", "ls-tree", "-r", "--name-only", f"refs/tags/{tag}", "data"], cwd=catalog.ROOT,
+        text=True).splitlines())
     for group in catalog.GROUPS:
         path = f"data/{group}.yaml"
-        raw = subprocess.check_output(["git", "show", f"refs/tags/{tag}:{path}"], cwd=catalog.ROOT)
-        previous.update({r["id"]: r for r in yaml.safe_load(raw)})
+        if path in old_paths:
+            raw = subprocess.check_output(["git", "show", f"refs/tags/{tag}:{path}"], cwd=catalog.ROOT)
+            previous.update({r["id"]: r for r in yaml.safe_load(raw)})
         for r in catalog.read_yaml(path):
             key = r["id"]
             current[key] = r

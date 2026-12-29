@@ -134,3 +134,11 @@ The three local PNG thumbnails preserve the source aspect ratio at 310 pixels wi
 - Browserbase, [archived MCP reference implementation](https://github.com/browserbase/mcp-server-browserbase/tree/3e6f53461949037d5e65dd425da3ceb1263f11d6). The catalog displays the illustration on the right of its cover. [Apache 2.0 repository license and notices](assets/browserbase-LICENSE.txt).
 
 [Review evidence and unresolved standalone logos](../reports/2026-12-29/artwork-1.18.0.md).
+
+## In-App Browsers
+
+Unmodified host icons from the linked store listings identify the apps that open links. These are not separate browser logos. All marks remain with their owners. The registry records the image source and checksum. No store requests occur at runtime.
+
+- [Facebook](https://apps.apple.com/us/app/id284882215) · Meta Platforms, Inc.
+- [Instagram](https://apps.apple.com/us/app/id389801252) · Instagram, Inc.
+- [X](https://apps.apple.com/us/app/id333903271) · X Corp.

@@ -1,0 +1,104 @@
+- id: facebook-in-app-browser
+  name: Facebook In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  website: https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/
+  github: null
+  engine: Chromium-based WebView on Android in the 2022 rollout.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Meta Platforms, Inc.
+    summary: Opens links from Facebook. Meta documented its Android WebView rollout in September 2022.
+    hostApp: Facebook
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: Chromium
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://apps.apple.com/us/app/id284882215
+    implementation: Meta described a bundled Chromium-based WebView on Android. Separate iOS observations date to August 2022.
+    injection: The 2022 iOS study observed script injection. Current versions need review.
+    externalBrowser: An external browser option was observed on iOS in 2022.
+
+- id: instagram-in-app-browser
+  name: Instagram In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  website: https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Instagram, Inc.
+    summary: Opens websites from Instagram. A published iOS study documented the embedded view in August 2022.
+    hostApp: Instagram
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://apps.apple.com/us/app/id389801252
+    implementation: An app-controlled browser was observed on iOS in 2022. Current implementation unverified.
+    injection: Researchers observed JavaScript handling taps on iOS in August 2022. This does not establish current collection or retention.
+    externalBrowser: An external browser option was observed on iOS in 2022.
+
+- id: x-in-app-browser
+  name: X In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  - Twitter
+  - Twitter browser
+  website: https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: X Corp.
+    summary: X tested an iOS link view with post controls in October 2025. Availability can vary by build.
+    hostApp: X
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://technastic.com/disable-in-app-browsers-android/
+    - https://apps.apple.com/us/app/id333903271
+    implementation: Twitter used SFSafariViewController in an August 2022 iOS study. The 2025 X interface test does not establish its engine.
+    externalBrowser: An Android walkthrough documents a setting to disable the in-app browser.

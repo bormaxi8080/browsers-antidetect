@@ -43,6 +43,7 @@ nav:
   - Resource catalog: research/catalog.md
   - Case study: research/dashboard-coverage.md
   - Reference:
+      - In-App Browsers: browsers/in-app-browsers.md
       - Browser directory: browsers/directory.md
       - Antidetect browsers and profiles: antidetect/directory.md
       - Versions and releases: browsers/releases.md

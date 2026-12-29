@@ -39,7 +39,8 @@ function topicMark(r) {
 
 function mark(r) {
   if (!r.icon?.src) return topicMark(r)
-  const credit = r.icon.artwork === "readme" ? 'data-artwork="readme" title="Project README illustration"' : ""
+  const credit = r.icon.artwork === "host" ? 'data-artwork="host" title="Host application icon"' :
+    r.icon.artwork === "readme" ? 'data-artwork="readme" title="Project README illustration"' : ""
   return `<img class="mark plate-${r.icon.plate}" alt="" width="44" height="44"
     data-mark="${r.id}" ${credit} src="${h(r.icon.src)}">`
 }
@@ -230,6 +231,19 @@ function related(r) {
       <small>${h(reasons.join(" / "))}</small></li>`).join("")}</ul>` : ""}`
 }
 
+const inAppFields = Object.entries({
+  "hostApp": "Host application",
+  "implementation": "Browser implementation",
+  "userAgent": "User-Agent evidence",
+  "isolation": "Cookies and storage",
+  "injection": "JavaScript injection",
+  "externalBrowser": "External browser",
+  "linkHistory": "Link history",
+  "telemetry": "Tracking and telemetry",
+  "miniApps": "Mini apps",
+  "verifiedVersion": "Last verified app version"
+})
+
 function detail(r) {
   if (!r) return empty("Unknown resource")
   const d = r.details
@@ -238,13 +252,17 @@ function detail(r) {
     ["Source model", d.model], ["Repository scope", d.repositoryScope],
     ["Repository license", r.license], ["License notes", d.licenseNote], ["Channels", d.channels?.join(", ")],
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
+  if (d.hostApp) fields.push(...inAppFields.map(([key, label]) => [label, d[key]]))
   const tech = fields.filter(([name,v]) => v && ["Engine notes","Source model","Repository scope","Repository license","License notes","Profile storage"].includes(name))
-  const sections = {overview:true,technical:tech.length || d.variants,privacy:d.advisory || d.storage,
+  const relatedFields = keys => inAppFields.filter(([key]) => keys.includes(key)).map(([, label]) => label)
+  const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
+  if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
+  const sections = {overview:true,technical:tech.length || d.variants,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
     releases:d.releases || d.channels,research:r.citation,sources:true}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
   const visible = current === "overview" ? fields : current === "technical" ? tech :
-    fields.filter(([name]) => current === "privacy" ? name === "Profile storage" :
+    fields.filter(([name]) => current === "privacy" ? privacyFields.includes(name) :
       current === "releases" && ["Status","Channels","Reviewed"].includes(name))
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
@@ -463,6 +481,8 @@ function comparePage() {
   const rows = selection()
   const fields = [
     ["Publisher", r => r.details.publisher], ["Description", r => r.details.summary],
+    ...inAppFields.filter(([key]) => rows.some(r => r.details[key]))
+      .map(([key,label]) => [label, r => r.details[key]]),
     ["Extension browsers", r => r.details.extensionHosts?.join(", ")],
     ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],
     ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["Repository scope", r => r.details.repositoryScope],
