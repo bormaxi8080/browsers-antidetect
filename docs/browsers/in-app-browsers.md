@@ -143,3 +143,15 @@ Discord documents a browser preference for opening links inside its Android app.
 Bluesky offers a choice between in-app viewing and the default browser. Revision f48f479 calls Expo openBrowserAsync for internal viewing. Expo documents Custom Tabs on Android and SFSafariViewController on iOS. A signed release has yet to be matched to this code.
 
 [Primary evidence](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts) · [Supporting evidence 1](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/components/dialogs/InAppBrowserConsent.tsx) · [Supporting evidence 2](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/package.json) · [Supporting evidence 3](https://docs.expo.dev/versions/latest/sdk/webbrowser/) · [Host app](https://apps.apple.com/us/app/id6444370199)
+
+## Alipay In-App Browser
+
+Alipay documents merchant checkout pages opened in its in-app browser. The integration article covers mobile checkout and recommends checking iOS and Android separately. A kernel rollout does not identify the provider for every merchant URL.
+
+[Source 1](https://aipay.alipay.com/article/97406) · [Source 2](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement) · [Source 3](https://apps.apple.com/cn/app/id333206289)
+
+## Taobao In-App Browser
+
+Mobile Taobao documented embedded shopping pages in its 2015 HTML5 architecture. The 2015 presentation covers Android and iOS integration with WindVane. Current releases and handling of arbitrary outbound links remain unverified.
+
+[Source 1](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf) · [Source 2](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=31) · [Source 3](https://apps.apple.com/cn/app/id387682726)

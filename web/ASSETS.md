@@ -172,3 +172,11 @@ The China flag uses the same flag-icons release and license as the other flags. 
 - [QQ Browser](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/88/68/b68868c9-0967-95eb-3a42-10eed48ccd7c/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/256x256bb.png) · Tencent
 - [360 Secure Browser](https://p4.ssl.qhimg.com/t110b9a93016f838be146a5b14d.png) · 360
 - [360 Extreme Browser](https://browser.360.cn/ee/favicon.ico) · 360
+- [ArkWeb](https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/huawei-logo.png) · Huawei · Huawei corporate mark from the official product site.
+- [Tencent X5](https://x5.tencent.com/favicon.ico) · Tencent · Official Tencent Browsing Service favicon.
+- [UC Kernel for mPaaS](https://img.alicdn.com/imgextra/i1/O1CN012QgtoH1c1Mu70xD3w_!!6000000003540-2-tps-640-640.png) · Alibaba Cloud documentation · Alibaba Cloud mark from the mPaaS product page.
+- [mPaaS Browser Kernel](https://img.alicdn.com/imgextra/i1/O1CN012QgtoH1c1Mu70xD3w_!!6000000003540-2-tps-640-640.png) · Ant Group · Alibaba Cloud distribution mark from its mPaaS page.
+- [Alipay Mini-Program Engine](https://gw.alipayobjects.com/os/c/cms/images/17o9w91my6ak/d20ee7a1-ff73-4dae-8de4-b412ed5233c4_w32_h32.png) · Alipay · Alipay developer portal favicon.
+- [Taobao WindVane](https://www.taobao.com/favicon.ico) · Mobile Taobao · Taobao site mark for the host application.
+- [Alipay In-App Browser](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/58/9e/3a589eaa-0b67-043c-2746-67ad634060f3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png) · Alipay (Hangzhou) Technology Co., Ltd. · Official Alipay app icon from the China App Store.
+- [Taobao In-App Browser](https://www.taobao.com/favicon.ico) · Zhejiang Taobao Network Co., Ltd. · Standard Taobao site icon in place of seasonal store artwork.

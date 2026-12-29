@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 251 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 259 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 40 |
+| Open question | 48 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -65,6 +65,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [QQ Browser](https://browser.qq.com/) | Open question | Which editions synchronize website data with a QQ account? |
 | [360 Secure Browser](https://browser.360.cn/) | Open question | What does the Windows edition synchronize by default? |
 | [360 Extreme Browser](https://browser.360.cn/ee/) | Open question | How do Windows and Mac editions handle account data? |
+| [ArkWeb](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview) | Open question | How do different host applications partition ArkWeb data? |
+| [Tencent X5](https://x5.tencent.com/) | Open question | Which settings and storage boundaries apply when the system provider takes over? |
+| [UC Kernel for mPaaS](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-10-1-68-upgrade-guide) | Open question | Which deployments still load the older component? |
+| [mPaaS Browser Kernel](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-kernel-introduction) | Open question | Which signed releases use which kernel revisions and storage configuration? |
+| [Alipay Mini-Program Engine](https://open.alipay.com/channel/ampe.htm) | Open question | What data is shared between mini programs on supported devices? |
+| [Taobao WindVane](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=1) | Open question | Which cached resources survive a change of account? |
+| [Alipay In-App Browser](https://aipay.alipay.com/article/97406) | Open question | Which ordinary URLs open internally and which share state with payment pages? |
+| [Taobao In-App Browser](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf) | Open question | Which current mobile versions still use WindVane and how do they open outside links? |
 | [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
 | [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |

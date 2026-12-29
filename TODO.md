@@ -21,6 +21,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Chinese browsers and embedded components
 
+- [x] Add ArkWeb, Tencent X5, UC Kernel, mPaaS, AMPE, WindVane and the Alipay and Taobao web views. Scope the evidence to the documented integration.
+- [ ] Look for standalone marks for ArkWeb, UCCORE, mPaaS, AMPE and WindVane. The catalog labels the original organization or host artwork.
+- [ ] Find current Taobao and Alipay documentation for arbitrary external links. The available material covers shopping or payment pages. Verify the actual runtime per signed build in a later lab review.
+
 - [x] Publish Huawei, Lenovo, Mi, Quark, QQ and the two 360 desktop lines. Keep UC Browser as its own record.
 - [ ] Verify Lenovo mobile distribution, QQ per-platform runtimes and 360 regional builds. Look for larger edition-specific artwork for both 360 products.
 
@@ -29,8 +33,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Compare [Quark](https://www.quark.cn/documents/help/get-started) with the existing [UC Browser](https://www.ucweb.com/) entry. Check [Alibaba’s positioning](https://home.alibabagroup.com/en-US/document-1837325276262957056) and avoid sharing engine evidence between products.
 - [ ] Verify [QQ Browser](https://www.tencent.com/zh-cn/products/qq-browser/) by edition. Document [Tencent X5](https://x5.tencent.com/) and [Huawei Web components](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview) separately. An available SDK does not establish the runtime of a particular host.
 - [x] Review [360 Secure Browser](https://browser.360.cn/) by desktop edition. Distinguish it from 360 Extreme Browser.
-- [ ] Follow [Alibaba Cloud’s UC to mPaaS migration notice](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement) by SDK version before attributing a kernel to an application.
-- [ ] Separate [Alipay Mini-Program Engine](https://open.alipay.com/channel/ampe.htm) from ordinary web links in Alipay. Seek direct evidence for regular link handling in Alipay and Taobao before listing in-app profiles.
+- [x] Follow [Alibaba Cloud’s UC to mPaaS migration notice](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement) by SDK version before attributing a kernel to an application.
+- [x] Separate [Alipay Mini-Program Engine](https://open.alipay.com/channel/ampe.htm) from ordinary web links in Alipay. Limit both in-app profiles to documented web entry points.
 
 ## Browser provenance follow-up
 
@@ -209,6 +213,22 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [360 Secure Browser](https://browser.360.cn/) — What does the Windows edition synchronize by default?
 
 - [ ] [360 Extreme Browser](https://browser.360.cn/ee/) — How do Windows and Mac editions handle account data?
+
+- [ ] [ArkWeb](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview) — How do different host applications partition ArkWeb data?
+
+- [ ] [Tencent X5](https://x5.tencent.com/) — Which settings and storage boundaries apply when the system provider takes over?
+
+- [ ] [UC Kernel for mPaaS](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-10-1-68-upgrade-guide) — Which deployments still load the older component?
+
+- [ ] [mPaaS Browser Kernel](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-kernel-introduction) — Which signed releases use which kernel revisions and storage configuration?
+
+- [ ] [Alipay Mini-Program Engine](https://open.alipay.com/channel/ampe.htm) — What data is shared between mini programs on supported devices?
+
+- [ ] [Taobao WindVane](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=1) — Which cached resources survive a change of account?
+
+- [ ] [Alipay In-App Browser](https://aipay.alipay.com/article/97406) — Which ordinary URLs open internally and which share state with payment pages?
+
+- [ ] [Taobao In-App Browser](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf) — Which current mobile versions still use WindVane and how do they open outside links?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

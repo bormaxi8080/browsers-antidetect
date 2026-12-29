@@ -1034,3 +1034,209 @@
     advisoryType: "Sensitive use warning"
     advisory: "Potentially unsafe for sensitive searches. Yandex uses previous queries and result clicks for personalization. Keep confidential terms out of searches."
     sources: ["https://yandex.com/support/search/en/search-results/settings", "https://yandex.com/support/search/en/troubleshooting/searchsettings/personal", "https://yandex.com/"]
+
+- id: arkweb
+  name: ArkWeb
+  category: Engine documentation
+  website: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview
+  github: null
+  engine: Chromium revision depends on the system release.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/embedded.md
+  inventory: []
+  details:
+    publisher: Huawei
+    summary: HarmonyOS applications can embed web pages through ArkWeb. Huawei maps Chromium revisions to system versions. The version 5 guide cites M114.
+    channels:
+    - HarmonyOS system releases
+    variants:
+    - platforms:
+      - HarmonyOS
+      engine: Chromium
+      javascript: null
+    sources:
+    - https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview
+    - https://developer.huawei.com/consumer/cn/doc/HarmonyOS-Guides/web-component-overview/
+    - https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-v5/web-component-overview-V5/
+    country: China
+    countryCode: cn
+    countryBasis: Headquarters
+    countryEntity: Huawei
+    countrySource: https://www.huawei.com/en/media-center/company-facts
+    countryReviewed: '2026-12-29'
+  aliases:
+  - Huawei ArkWeb
+
+- id: tencent-x5
+  name: Tencent X5
+  category: Engine documentation
+  website: https://x5.tencent.com/
+  github: null
+  engine: X5 web runtime
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/embedded.md
+  inventory: []
+  details:
+    publisher: Tencent
+    summary: Tencent Browsing Service exposes a WebView API for Android integrations. Confirm the selected runtime for each host and build.
+    channels:
+    - Tencent Browsing Service SDK
+    variants:
+    - platforms:
+      - Android
+      engine: X5
+      javascript: null
+    sources:
+    - https://x5.tencent.com/
+    - https://x5.tencent.com/docs/tbsapi/reference/com/tencent/smtt/sdk/WebSettings.html
+    - https://developer.cloud.tencent.com/article/1395230
+    country: China
+    countryCode: cn
+    countryBasis: Headquarters
+    countryEntity: Tencent Group
+    countrySource: https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=282
+    countryReviewed: '2026-12-29'
+  aliases:
+  - TBS
+  - Tencent Browsing Service
+
+- id: uc-kernel
+  name: UC Kernel for mPaaS
+  category: Engine documentation
+  website: https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-10-1-68-upgrade-guide
+  github: null
+  engine: UC kernel 3.0 in this SDK guide.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/embedded.md
+  inventory: []
+  details:
+    publisher: Alibaba Cloud documentation
+    summary: The mPaaS 10.1.68 SDK baseline for Android documents optional UCCORE 3.0 for HTML5 containers and mini programs. The migration notice names the mPaaS replacement.
+    channels:
+    - mPaaS SDK baseline 10.1.68
+    variants:
+    - platforms:
+      - Android
+      engine: UC kernel
+      javascript: null
+    sources:
+    - https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-10-1-68-upgrade-guide
+    - https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: Alibaba Group, principal executive offices
+    countrySource: https://www.alibabagroup.com/en-US/faqs-corporate-information
+    countryReviewed: '2026-12-29'
+  aliases:
+  - UCCORE
+
+- id: mpaas-kernel
+  name: mPaaS Browser Kernel
+  category: Engine documentation
+  website: https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-kernel-introduction
+  github: null
+  engine: Chromium-based WebView for Android.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/embedded.md
+  inventory: []
+  details:
+    publisher: Ant Group
+    summary: The mPaaS Android runtime bundles a Chromium WebView. Alibaba Cloud describes a phased Alipay rollout beginning in 2023. Check the component version independently of the host.
+    channels:
+    - mPaaS SDK
+    variants:
+    - platforms:
+      - Android
+      engine: Chromium
+      javascript: null
+    sources:
+    - https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/mpaas-kernel-introduction
+    - https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement
+    - https://www.aliyun.com/product/mpaas
+    country: China
+    countryCode: cn
+    countryBasis: Headquarters
+    countryEntity: Ant Group
+    countrySource: https://www.antgroup.com/about/our-offices
+    countryReviewed: '2026-12-29'
+  aliases:
+  - Ant mPaaS
+
+- id: alipay-ampe
+  name: Alipay Mini-Program Engine
+  category: Engine documentation
+  website: https://open.alipay.com/channel/ampe.htm
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/embedded.md
+  inventory: []
+  details:
+    publisher: Alipay
+    summary: AMPE embeds Alipay mini programs on compatible Android hardware. Its documentation covers a mini-program environment, separate from opening merchant web pages.
+    channels:
+    - Hardware vendor integration
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://open.alipay.com/channel/ampe.htm
+    - https://aipay.alipay.com/article/97406
+    country: China
+    countryCode: cn
+    countryBasis: Headquarters
+    countryEntity: Ant Group
+    countrySource: https://www.antgroup.com/about/our-offices
+    countryReviewed: '2026-12-29'
+  aliases:
+  - AMPE
+
+- id: taobao-windvane
+  name: Taobao WindVane
+  category: Engine documentation
+  website: https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=1
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/embedded.md
+  inventory: []
+  details:
+    publisher: Mobile Taobao
+    summary: The 2015 Mobile Taobao presentation describes WindVane as an HTML5 container with URL handling and resource preloading. It does not establish a current rendering engine.
+    channels:
+    - Mobile Taobao integration documented in 2015
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=1
+    - https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=31
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: Alibaba Group, principal executive offices
+    countrySource: https://www.alibabagroup.com/en-US/faqs-corporate-information
+    countryReviewed: '2026-12-29'
+  aliases:
+  - WindVane

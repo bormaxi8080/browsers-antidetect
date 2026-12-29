@@ -723,3 +723,85 @@
     - https://apps.apple.com/us/app/id6444370199
     implementation: Revision f48f479 calls Expo openBrowserAsync for internal viewing. Expo documents Custom Tabs on Android and SFSafariViewController on iOS. A signed release has yet to be matched to this code.
     externalBrowser: The choice dialog offers the default browser. The link handler can also try an app handoff first or fall back to the system URL handler.
+
+- id: alipay-in-app-browser
+  name: Alipay In-App Browser
+  category: Payment app
+  website: https://aipay.alipay.com/article/97406
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Alipay (Hangzhou) Technology Co., Ltd.
+    summary: Alipay documents merchant checkout pages opened in its in-app browser.
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://aipay.alipay.com/article/97406
+    - https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement
+    - https://apps.apple.com/cn/app/id333206289
+    country: China
+    countryCode: cn
+    countryBasis: Headquarters
+    countryEntity: Ant Group
+    countrySource: https://www.antgroup.com/about/our-offices
+    countryReviewed: '2026-12-29'
+    hostApp: Alipay
+    implementation: The integration article covers mobile checkout and recommends checking iOS and Android separately. A kernel rollout does not identify the provider for every merchant URL.
+  aliases:
+  - IAB
+  - Alipay H5
+
+- id: taobao-in-app-browser
+  name: Taobao In-App Browser
+  category: Shopping app
+  website: https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Zhejiang Taobao Network Co., Ltd.
+    summary: Mobile Taobao documented embedded shopping pages in its 2015 HTML5 architecture.
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf
+    - https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=31
+    - https://apps.apple.com/cn/app/id387682726
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: Alibaba Group, principal executive offices
+    countrySource: https://www.alibabagroup.com/en-US/faqs-corporate-information
+    countryReviewed: '2026-12-29'
+    hostApp: Taobao
+    implementation: The 2015 presentation covers Android and iOS integration with WindVane. Current releases and handling of arbitrary outbound links remain unverified.
+  aliases:
+  - IAB
+  - Taobao H5

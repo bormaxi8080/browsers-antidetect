@@ -1639,3 +1639,74 @@ logos:
     reviewed: '2026-12-29'
     sha256: eb11e02318a389cf4b9e06a8ca66694d2d544fbe8bfd28555e2189727675bd8e
     usage: identification
+
+  arkweb:
+    format: png
+    source: https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/huawei-logo.png
+    reviewed: '2026-12-29'
+    sha256: 0278d182b0ef44b7c4fe048f5a0728b637b08c7f971e81d29e3df78eb01f3479
+    usage: identification
+    artwork: provider
+    note: Huawei corporate mark from the official product site.
+
+  tencent-x5:
+    format: ico
+    source: https://x5.tencent.com/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: 736deb439c106dc9296ae66ecf4c1224ea307c276f896ec78e4a0a8508475a10
+    usage: identification
+    note: Official Tencent Browsing Service favicon.
+
+  uc-kernel:
+    format: png
+    source: https://img.alicdn.com/imgextra/i1/O1CN012QgtoH1c1Mu70xD3w_!!6000000003540-2-tps-640-640.png
+    reviewed: '2026-12-29'
+    sha256: 29b56eab881e30b513161168be1b1630a70d7eebec13f824cf045eb2e22d2487
+    usage: identification
+    artwork: provider
+    note: Alibaba Cloud mark from the mPaaS product page.
+
+  mpaas-kernel:
+    format: png
+    source: https://img.alicdn.com/imgextra/i1/O1CN012QgtoH1c1Mu70xD3w_!!6000000003540-2-tps-640-640.png
+    reviewed: '2026-12-29'
+    sha256: 29b56eab881e30b513161168be1b1630a70d7eebec13f824cf045eb2e22d2487
+    usage: identification
+    artwork: provider
+    note: Alibaba Cloud distribution mark from its mPaaS page.
+
+  alipay-ampe:
+    format: png
+    source: https://gw.alipayobjects.com/os/c/cms/images/17o9w91my6ak/d20ee7a1-ff73-4dae-8de4-b412ed5233c4_w32_h32.png
+    reviewed: '2026-12-29'
+    sha256: b5ffa739449d0e7f5f94258b50601e15feb2a493e612e06440a2b03f1ac017ae
+    usage: identification
+    artwork: provider
+    note: Alipay developer portal favicon.
+
+  taobao-windvane:
+    format: ico
+    source: https://www.taobao.com/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: 705c7072059cbf59389d20029a0edf33c1dd6b54c9063025da871fc9a42cac8e
+    usage: identification
+    artwork: provider
+    note: Taobao site mark for the host application.
+
+  alipay-in-app-browser:
+    format: png
+    source: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/58/9e/3a589eaa-0b67-043c-2746-67ad634060f3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png
+    reviewed: '2026-12-29'
+    sha256: 8081843dee82591af2f31768c47d507445f61990405d61a9e5228e6800699880
+    usage: identification
+    note: Official Alipay app icon from the China App Store.
+    artwork: host
+
+  taobao-in-app-browser:
+    format: ico
+    source: https://www.taobao.com/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: 705c7072059cbf59389d20029a0edf33c1dd6b54c9063025da871fc9a42cac8e
+    usage: identification
+    note: Standard Taobao site icon in place of seasonal store artwork.
+    artwork: host
