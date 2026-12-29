@@ -1,5 +1,5 @@
 import {ecosystem} from "./ecosystem.js"
-import {labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV} from "./catalog.js"
+import {labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
 const $ = sel => document.querySelector(sel)
@@ -112,7 +112,7 @@ function card(r) {
   return `<article class="card">
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
       <small>${h(groupLabel(r.group))}</small></div>${save(r)}</div>
-    <p>${h(r.details.summary)}</p>${advisory(r)}
+    <p>${editionNotice(r)}${h(r.details.summary)}</p>${advisory(r)}
     <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
     <div class="bottom">${compareButton(r)}<a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
@@ -149,13 +149,18 @@ function results() {
       <div class="box views">${action("grid", "Grid view", "layout-grid", !list)}${action("list", "List view", "list", list)}</div>
       ${exportMenu()}</div>
     </div>
-    ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || "Since"} · ${h(params[k])} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
+    ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || (k === "evidence" ? "Unconfirmed editions" : "Since")} · ${h(params[k])} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
     ${chosen().length ? `<a class="hits" href="${h(toCompare())}">Compare selected (${chosen().length}) ${icon("arrow-right")}</a>` : ""}
     ${filterPanel()}
     ${hits ? `<a class="hits" href="${h(link("library",{q:params.q}))}">Search the field guide · ${hits.length} matching sections ${icon("arrow-right")}</a>` : ""}
     <div class="cards ${list ? "list" : ""}">${slice(rows,page).map(card).join("")}</div>
     ${rows.length ? pager(rows.length,page) : empty(params.saved ? "No saved resources match" : "No matching resources")}
     </section>`
+}
+
+function editionNotice(r) {
+  return params.evidence === "include" && editionMatch(r,params) === "Unconfirmed"
+    ? "<strong>Unconfirmed edition match</strong><br>" : ""
 }
 
 function detail(r) {
@@ -168,7 +173,7 @@ function detail(r) {
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
-    <p>${h(d.summary)}</p>
+    <p>${editionNotice(r)}${h(d.summary)}</p>
     <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
@@ -257,7 +262,7 @@ function updateQuery(patch) {
 const chosen = () => comparison(params.ids, index)
 const toCompare = () => link("compare", params)
 const selection = () => chosen().map(id => index.get(id))
-const filterKeys = [...Object.keys(facets), "since"]
+const filterKeys = [...Object.keys(facets), "since", "evidence"]
 
 function compareButton(r) {
   const on = chosen().includes(r.id)
@@ -268,10 +273,13 @@ function compareButton(r) {
 function filterPanel() {
   return `<dialog aria-labelledby="filters-heading" id="filters"><form id="facets">
     <div class="toolbar"><h2 id="filters-heading">Filters</h2><button type="button" aria-label="Close" data-act="close">${icon("x")}</button></div>
-    <p>Platform, engine and runtime must match a single documented edition. Unknown values are excluded when a filter is set.</p>
+    <p>Platform, engine and runtime must match a single documented edition. Strict matching excludes missing values. Include unconfirmed editions to see partial matches with a missing engine or runtime. Conflicting values are always excluded.</p>
     <div class="filter-grid">${Object.entries(facets).map(([key, label]) =>
       `<label>${label}<select name="${key}"><option value="">Any</option>${options(db.records,key).map(v =>
         `<option value="${h(v)}" ${params[key] === v ? "selected" : ""}>${h(v)}</option>`).join("")}</select></label>`).join("")}
+      <label>Edition evidence<select name="evidence"><option value="">Strict matches only</option>
+        <option value="include" ${params.evidence === "include" ? "selected" : ""}>Include unconfirmed editions</option>
+      </select></label>
       <label>Reviewed since<input type="date" name="since" value="${h(params.since || "")}"></label>
     </div>
     <div class="toolbar"><button type="button" data-act="reset">Clear filters</button><button class="primary">Apply filters</button></div>
@@ -286,7 +294,12 @@ function exportMenu() {
 function exportRows(format) {
   const rows = route === "compare" ? selection() : select(db.records,params,saved)
   const csv = format === "csv"
-  const content = csv ? asCSV(rows,db.columns) : JSON.stringify({...db,records:rows},null,2)
+  const include = route === "catalog" && params.evidence === "include"
+  const records = include ? rows.map(r => ({...r,editionMatch:editionMatch(r,params)})) : rows
+  const columns = include ? [...db.columns,"editionMatch","editionFilter"] : db.columns
+  const filter = Object.fromEntries(["platform","engine","runtime","evidence"].filter(k => params[k]).map(k => [k,params[k]]))
+  if (include) for (const record of records) record.editionFilter = filter
+  const content = csv ? asCSV(records,columns) : JSON.stringify({...db,columns,records},null,2)
   const a = document.createElement("a")
   a.href = URL.createObjectURL(new Blob([content], {type:csv ? "text/csv;charset=utf-8" : "application/json"}))
   a.download = `browsers-${db.version}-${rows.length}.${format}`

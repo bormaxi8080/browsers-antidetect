@@ -143,7 +143,7 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 - [x] Keep platform, engine and runtime in the same edition for strict filtering. Test Firefox Focus with and without a platform filter.
 - [x] Check Firefox Focus for Android, Arc for macOS and Opera GX desktop against publisher documentation. Record [MoreLogin host platforms](docs/antidetect/directory.md#morelogin-platform-scope) separately from selectable profile settings.
 - [ ] Seek an edition-specific MoreLogin host and kernel compatibility table. Leave engine and runtime pairs unassigned until then. Defer installation and binary checks for desktop and mobile variants.
-- [ ] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
+- [x] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
 - [x] Publish **Data Quality & Freshness** with the latest editorial review, per-record dates, stale entries, field coverage and a changelog link.
 - [ ] Add the last catalog change date, unavailable sources, per-record correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
 - [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.

@@ -445,3 +445,27 @@ test("quality totals, review links and gap filter agree", async ({page}) => {
   await page.reload()
   await expect(page.locator(".results h2 .count")).toHaveText(String(gaps.length))
 })
+
+test("unconfirmed edition matching is opt-in and survives reload and exports", async ({page}) => {
+  await page.goto("./#catalog?q=morelogin&platform=Windows&engine=Blink")
+  await expect(page.locator(".card")).toHaveCount(0)
+  await page.locator('[data-act="filter"]').click()
+  await page.getByLabel("Edition evidence").selectOption("include")
+  await page.getByText("Apply filters").click()
+  await expect(page.getByText("Unconfirmed edition match")).toBeVisible()
+  await page.reload()
+  await expect(page.getByText("Unconfirmed edition match")).toBeVisible()
+  for (const format of ["JSON","CSV"]) {
+    await page.getByLabel("Export results").click()
+    const ready = page.waitForEvent("download")
+    await page.getByText("Download " + format).click()
+    const body = await (await import("node:fs/promises")).readFile(await (await ready).path(), "utf8")
+    expect(body).toContain("Unconfirmed")
+    expect(body).toContain("editionFilter")
+    if (format === "JSON") {
+      const [record] = JSON.parse(body).records
+      expect(record.editionFilter.engine).toBe("Blink")
+      expect(record.details.variants[0].engine).toBeNull()
+    }
+  }
+})

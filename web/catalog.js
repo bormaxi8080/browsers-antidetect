@@ -64,13 +64,26 @@ export function options(records, key) {
   return [...new Set(records.flatMap(r => values(r, key)).filter(Boolean))].sort()
 }
 
+export function editionMatch(r, p) {
+  if (!p.platform && !p.engine && !p.runtime) return "No edition filter"
+  let fallback = null
+  for (const v of r.details.variants || []) {
+    if (p.platform && !v.platforms.includes(p.platform)) continue
+    if (p.engine && v.engine && v.engine !== p.engine) continue
+    if (p.runtime && v.javascript && v.javascript !== p.runtime) continue
+    if ((!p.engine || v.engine) && (!p.runtime || v.javascript)) return "Documented"
+    // Require at least one positive match within this same edition.
+    if (p.platform || (p.engine && v.engine) || (p.runtime && v.javascript)) fallback = "Unconfirmed"
+  }
+  return fallback
+}
+
 function accepts(r, p) {
   if (p.since && r.reviewed < p.since) return false
-  if (p.platform || p.engine || p.runtime) {
-    if (!r.details.variants?.some(v => (!p.platform || v.platforms.includes(p.platform)) &&
-      (!p.engine || v.engine === p.engine) && (!p.runtime || v.javascript === p.runtime))) return false
-  }
-  return Object.keys(facets).every(k => !p[k] || values(r,k).includes(p[k]))
+  const match = editionMatch(r, p)
+  if (!match || (match === "Unconfirmed" && p.evidence !== "include")) return false
+  return Object.keys(facets).every(k =>
+    ["platform","engine","runtime"].includes(k) || !p[k] || values(r,k).includes(p[k]))
 }
 
 export function comparison(input, index) {

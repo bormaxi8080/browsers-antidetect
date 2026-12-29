@@ -150,3 +150,13 @@ test("download platforms stay distinct from profile choices", () => {
   }
   assert.equal(select(more, {platform:"Android"}).length, 0)
 })
+
+test("partial edition results require positive evidence and reject conflicts", () => {
+  const p = {platform:"Windows", engine:"Blink", evidence:"include"}
+  const more = records.filter(r => r.id === "morelogin")
+  assert.equal(select(more,p).length, 1)
+  assert.equal(select(more,{...p,platform:""}).length, 0)
+  assert.equal(select(more,{...p,platform:"Android"}).length, 0)
+  const gx = records.filter(r => r.id === "opera-gx")
+  assert.equal(select(gx,{...p,runtime:"SpiderMonkey"}).length, 0)
+})

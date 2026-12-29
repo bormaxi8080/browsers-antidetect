@@ -42,7 +42,7 @@ For browser tests, run `npm ci`, `npx playwright install chromium` and `npm run 
 
 ## Filtering, comparison and export
 
-Filters intersect. Platform, engine and JavaScript runtime must belong to one variant. A blank field does not match a selected value. A record can list several storage modes or channels across its product family. The release link is the publisher's source. Review dates are editorial dates.
+Filters intersect. Platform, engine and JavaScript runtime must belong to one variant. By default a blank field does not match a selected value. **Edition evidence → Include unconfirmed editions** adds a labeled result only if one selected criterion matches and a requested engine or runtime is missing in that same edition. A conflicting field excludes that edition. A documented match takes precedence. The URL retains `evidence=include`. Filtered JSON and CSV include `editionMatch` and `editionFilter` without filling gaps in the source data. A record can list several storage modes or channels across its product family. The release link is the publisher's source. Review dates are editorial dates.
 
 Choose **Compare** on up to four cards and open **Compare** in the header. Comparison IDs travel in the URL. Remove a column with its close button. Use **Back to catalog** to preserve selections and filters. The export menu on the catalog downloads all matching records, including later pages. On the comparison page it downloads just the selected columns as records. Both use the same JSON envelope and CSV columns as the full dataset.
 
