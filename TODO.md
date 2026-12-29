@@ -6,7 +6,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [ ] Confirm the Loona shutdown year, Orbitum maintenance status, the last Rambler build and the Atom end date from publisher archives. Check whether Internet@Mail.ru warrants a separate edition record.
 - [ ] Check upstream licenses and current distribution for Aurora Browser and Chromium-Gost. Seek independent project-origin evidence before broadening the latter’s contributor attribution. Keep binary and network testing separate from these editorial precautions.
-- [ ] Verify remaining product marks in the artwork review queue.
+- [x] Replace eight browser placeholders with local product artwork. See [edition evidence](web/ASSETS.md#browser-marks-reviewed-for-1171).
+- [ ] Check the Windows Atom installer icon against the Android product mark when an authenticated historical source is available. Look for a higher-resolution original Nichrome PNG from Rambler. The 2011 archive provides 90 px.
 
 ## Publisher countries
 

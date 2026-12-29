@@ -9,14 +9,6 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
-  chromium-gost: globe
-  uran: history
-  atom-browser: history
-  sputnik-browser: history
-  rambler-nichrome: history
-  orbitum: globe
-  loona-browser: globe
-  aurora-browser: globe
   adobe-flash-player: plug
   hackers-arise-osint: book-open
   truth-hounds-guide: book-open
@@ -1304,3 +1296,75 @@ logos:
     usage: identification
     plate: light
     note: "Unmodified edition-specific PNG from Browser Logos."
+
+  aurora-browser:
+    format: png
+    source: "https://static.tildacdn.com/tild3038-3139-4334-a336-653166623866/IMG_0531.PNG"
+    reviewed: "2026-12-29"
+    sha256: 830a075e76f2ee691ca0c2917e869df07892c86752209d71957e099bdd0f050e
+    usage: identification
+    plate: light
+    note: "Official Aurora Browser social image. JPEG converted to PNG at 256 px."
+
+  atom-browser:
+    format: png
+    source: "https://static.rustore.ru/993e8467-4131-462e-8d2b-e43625c60243"
+    reviewed: "2026-12-29"
+    sha256: 72df16bb47b835037af48598074fe7215621396854061baeaa89cd0a636368b3
+    usage: identification
+    plate: light
+    note: "Atom product mark from the Android listing ru.mail.browser. Windows build artwork remains unverified."
+
+  chromium-gost:
+    format: png
+    source: "https://raw.githubusercontent.com/deemru/chromium-gost/573b219e9056ac3b52c667ce4e30b3c178cd1d39/extra/mac/Assets.xcassets/AppIcon.appiconset/appicon_128.png"
+    reviewed: "2026-12-29"
+    sha256: 0e01524c99d4e98658b3f8765cd9edbbaa050ec0f1b09fbb216e27c45b0d4a52
+    usage: identification
+    plate: light
+    note: "Pinned macOS application icon from the project repository."
+
+  loona-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/f9/9e/fff99e3a-144f-4125-ae92-57d70556cdfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/400x400.png"
+    reviewed: "2026-12-29"
+    sha256: 9dd0e7d7f090f6788e644ea73d8263869d18712181df1f5059fe47437f9105b1
+    usage: identification
+    plate: light
+    note: "Apple artwork for app 1665892408, matched by title and developer through AppFollow."
+
+  orbitum:
+    format: png
+    source: "https://www.orbitum.com/icons/logo_128.png"
+    reviewed: "2026-12-29"
+    sha256: 9c4903514cdadae9c3b875e38ba7361813a087c20e3e5f088ae1ec66a13425ed
+    usage: identification
+    plate: light
+    note: "Official 128 px site icon."
+
+  rambler-nichrome:
+    format: png
+    source: "https://freevi.net/wp-content/uploads/2011/02/NiChrom-logo.png"
+    reviewed: "2026-12-29"
+    sha256: cd31a9eedd6b95c1d1321e482c8c91aef9f590c8345c1ae96843be663cc44539
+    usage: identification
+    plate: light
+    note: "Original 90 px launch-era PNG archived by Freevi. Matched against the 2011 Libymax report."
+
+  sputnik-browser:
+    format: png
+    source: "https://static.rustore.ru/apk/2063596032/content/ICON/389099ed-5964-4cb3-b53a-7e8dbbe9240c.jpg"
+    reviewed: "2026-12-29"
+    sha256: ad6f9eae10b14d9fd9e5c73e4a737210bf1595038b6644633176c5f56e9c719d
+    usage: identification
+    plate: light
+    note: "Android listing ru.sputnik.browser. JPEG converted to PNG at 280 px."
+
+  uran:
+    format: png
+    source: "https://browsers.ucoz.ru/uran/img/apple-touch-icon-152x152.png"
+    reviewed: "2026-12-29"
+    sha256: 3afd508c11d2da084778fee0b6b55fdd2b23a1257250cfbba914098cb5d7d010
+    usage: identification
+    plate: light
+    note: "Official 152 px touch icon on the URAN product page."

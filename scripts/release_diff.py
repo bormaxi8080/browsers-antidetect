@@ -35,6 +35,11 @@ def snapshot(tag, day):
             current[key] = r
             states = quality.assess(dict(r, group=group))
             documented[key] = sorted(k for k, state in states.items() if state == "Documented")
+    old_icons = yaml.safe_load(subprocess.check_output(
+        ["git", "show", f"refs/tags/{tag}:data/icons.yaml"], cwd=catalog.ROOT))
+    for rows, registry in ((previous, old_icons), (current, catalog.read_yaml("data/icons.yaml"))):
+        for key, row in rows.items():
+            row["icon"] = registry["logos"].get(key, {}).get("sha256") or registry["topics"].get(key)
     return {"base": tag, "date": date.fromisoformat(day).isoformat(),
             "version": (catalog.ROOT / "VERSION").read_text().strip(),
             "before": len(previous), "after": len(current),

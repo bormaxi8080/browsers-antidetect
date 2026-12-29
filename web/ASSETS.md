@@ -99,3 +99,20 @@ The local [platform sprite](assets/platforms.svg) contains monochrome pictograms
 Country symbols use unchanged 4:3 SVGs from [flag-icons v7.3.2](https://github.com/lipis/flag-icons/tree/v7.3.2/flags/4x3), copyright Panayiotis Lipiridis, distributed under the [MIT license](assets/flags/LICENSE.txt). The site uses only local files.
 
 Amigo and Yandex Browser Lite use unchanged 128 px PNGs from [Browser Logos](https://github.com/alrra/browser-logos/tree/58881b84c4d73adc03c06fa2c275a7abee02d935/src) for identification. Per-file sources and hashes are recorded in `data/icons.yaml`. The Aurora OS platform glyph is an original generic phone symbol.
+
+## Browser marks reviewed for 1.17.1
+
+These marks identify products in editorial profiles. The respective owners retain their rights. No trademark license is granted. Files are unchanged except for the two format conversions noted below. Direct artwork URLs and hashes are in [the registry](../data/icons.yaml).
+
+| Product | Source and attribution | Edition |
+| --- | --- | --- |
+| Aurora Browser | [Open Mobile Platform](https://auroraos.ru/applications/aurora_browser) | Official Aurora Browser social image. JPEG converted to PNG at 256 px. |
+| Atom Browser | [Mail.ru / VK](https://www.rustore.ru/catalog/app/ru.mail.browser) | Atom product mark from the Android listing ru.mail.browser. Windows build artwork remains unverified. |
+| Chromium-Gost | [Chromium-Gost community](https://github.com/deemru/chromium-gost) | Pinned macOS application icon from the project repository. |
+| Loona Browser | [Innovative Development LLC](https://apps.appfollow.io/ios/brauzer-luna/1665892408?country=ru) | Apple artwork for app 1665892408, matched by title and developer through AppFollow. |
+| Orbitum | [Orbitum](https://www.orbitum.com/ru/about/) | Official 128 px site icon. |
+| Rambler Nichrome | [Rambler](https://freevi.net/brauzer-rambler-nixrom-polnaya-kopiya-google-chrome-opozdavshaya-na-polgoda/) | Original 90 px launch-era PNG archived by Freevi. Matched against the 2011 Libymax report. |
+| Sputnik Browser | [Sputnik](https://www.rustore.ru/catalog/app/ru.sputnik.browser) | Android listing ru.sputnik.browser. JPEG converted to PNG at 280 px. |
+| URAN | [uCoz](https://uran-browser.ucoz.com/) | Official 152 px touch icon on the URAN product page. |
+
+[Libymax’s February 2011 coverage](https://libymax.ru/rambler-vypustil-veselyj-veb-brauzer/) confirms the Nichrome mark.

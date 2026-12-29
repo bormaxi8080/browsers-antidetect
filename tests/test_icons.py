@@ -151,16 +151,23 @@ class IconTests(unittest.TestCase):
             icons.assign(self.rows, registry)
 
     def test_browser_groups_have_product_artwork(self):
-        pending = {"aurora-browser", "loona-browser", "orbitum", "rambler-nichrome",
-                   "sputnik-browser", "atom-browser", "uran", "chromium-gost"}
-        review = catalog.read_yaml("reports/artwork-review.yaml")
         for row in self.rows:
             if row["group"] in {"browsers", "antidetect", "cloud-browsers"}:
-                if row["id"] in pending and "src" not in row["icon"]:
-                    self.assertTrue(review[row["id"]].startswith("Pending"))
-                    self.assertIn(row["icon"]["symbol"], {"history", "globe"})
-                    continue
                 self.assertIn("src", row["icon"], row["id"])
+
+    def test_browser_mark_provenance(self):
+        sources = {
+            "aurora-browser": "static.tildacdn.com/", "atom-browser": "static.rustore.ru/",
+            "chromium-gost": "raw.githubusercontent.com/deemru/chromium-gost/",
+            "loona-browser": "is1-ssl.mzstatic.com/", "orbitum": "www.orbitum.com/icons/",
+            "rambler-nichrome": "freevi.net/wp-content/uploads/2011/02/",
+            "sputnik-browser": "static.rustore.ru/apk/2063596032/", "uran": "browsers.ucoz.ru/uran/",
+        }
+        for key, prefix in sources.items():
+            mark = self.registry["logos"][key]
+            self.assertTrue(mark["source"].startswith("https://" + prefix), key)
+            self.assertNotIn(key, self.registry["topics"])
+        self.assertEqual(len({self.registry["logos"][key]["sha256"] for key in sources}), 8)
 
     def test_hound_uses_the_publisher_mockup(self):
         mark = self.registry["logos"]["the-hound"]

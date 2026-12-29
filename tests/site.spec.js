@@ -506,7 +506,7 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.17.0")
+  await expect(page.locator("main h2").first()).toContainText("1.17.1")
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -656,4 +656,25 @@ test("Russian browser warnings preserve their attribution and edition", async ({
   await expect(page.locator('.panel use[href$="#Aurora-OS"]').first()).toBeAttached()
   await page.goto("./#catalog?q=Internet%40Mail.ru")
   await expect(page.locator(".card").first()).toContainText("Amigo")
+})
+
+test("browser artwork loads in both catalog views and profiles", async ({page}) => {
+  const ids = ["aurora-browser","atom-browser","chromium-gost","loona-browser","orbitum","rambler-nichrome","sputnik-browser","uran"]
+  for (const view of ["grid", "list"]) {
+    await page.goto("./#catalog?group=browsers&country=Russia&view=" + view)
+    for (const id of ids) {
+      const img = page.locator(`.card img[data-mark="${id}"]`)
+      await expect(img).toBeVisible()
+      await expect(img).toHaveAttribute("src", "assets/marks/browsers/" + id + ".png")
+    }
+  }
+  for (const id of ids) {
+    await page.goto("./#resource/" + id)
+    const img = page.locator(`.panel img[data-mark="${id}"]`)
+    await expect(img).toBeVisible()
+    expect(await img.evaluate(async el => {
+      await el.decode()
+      return Math.min(el.naturalWidth, el.naturalHeight)
+    })).toBeGreaterThanOrEqual(90)
+  }
 })

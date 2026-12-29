@@ -45,3 +45,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.15.0) | Country evidence | Filter products by the documented country and the basis for attribution. |
 | [1.16.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.16.0) | Publisher and platform coverage | Check the publisher evidence and distinguish extension hosts, operating systems and remote services. |
 | [1.17.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.0) | Browser provenance | Review eleven profiles and distinguish jurisdiction precautions from measured behavior. |
+| [1.17.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.1) | Browser artwork | Check all 77 browser marks and their source records. |

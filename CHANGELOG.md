@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.17.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.1) · 2026-12-29
+
+- Replace the remaining eight browser symbols with sourced local artwork. All 77 browser entries now have product marks.
+- Include icon changes in the release comparison and document edition-specific artwork in the asset credits.
+
 ## [1.17.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.0) · 2026-12-29
 
 - Add ten browser editions and document the basis for sensitive-use warnings across eleven profiles. Distinguish the Chromium-Gost contributor address from ownership.
