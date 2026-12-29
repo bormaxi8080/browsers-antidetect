@@ -113,3 +113,11 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("discontinued", rows["edge-hololens"]["xrSupport"])
         self.assertIn("OculusBrowser", rows["meta-quest-browser"]["deviceUserAgent"])
         self.assertEqual(rows["ps4-browser"]["xrSupport"], "")
+
+    def test_reader_features_and_model_scope(self):
+        kindle = self.rows["kindle-paperwhite-browser"]["details"]
+        self.assertIn("Article Mode", kindle["readerFeatures"])
+        self.assertIn("Historical", kindle["lifecycle"])
+        self.assertIn("Clara BW", self.rows["kobo-web-browser"]["details"]["deviceFamily"])
+        with self.assertRaises(ValueError):
+            catalog.check_details(dict(kindle, readerFeatures=""), "Reader")

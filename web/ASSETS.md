@@ -229,3 +229,10 @@ The headset outline identifies a platform. The following product marks are store
 - [Meta Quest Browser](https://www.meta.com/experiences/browser/1916519981771802/) · Meta · Square crop of the browser mark in Meta Store product artwork.
 - [Safari for Apple Vision Pro](https://ipcdn-web.apple.com/assets/v2/web/65bb36e6-cce0-4492-aeea-5fd1f4bafe8f) · Apple · Safari app icon from the Apple Vision Pro user guide.
 - [Microsoft Edge for HoloLens 2](https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7) · Microsoft · Higher-resolution Edge family mark matching the HoloLens guide.
+
+## E-Reader Browsers
+
+The local reader outline represents the platform. Product-specific and family artwork are identified below.
+
+- [Kindle Paperwhite Experimental Browser](https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf) · Amazon · Kindle reading silhouette from the guide cover. Family artwork, not a browser launcher.
+- [Kobo Web Browser](https://help.kobo.com/hc/theming_assets/01M002V169X37H3Z0MMHDRD4ZG) · Rakuten Kobo · Kobo wordmark from the Rakuten Kobo help centre header. Identifies the device family.

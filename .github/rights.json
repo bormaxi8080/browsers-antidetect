@@ -176,6 +176,8 @@
   "web/assets/marks/device-browsers/hibrowser-tv.png": "352e221e2878c8acfd4d813e800931a5d8c973a69fc88b3014dedd53f24c17df",
   "web/assets/marks/device-browsers/ie-xbox-360.png": "6ba5e8d5628117a322279536d4659b6aa08fe9833915fe40710298af42135709",
   "web/assets/marks/device-browsers/jiosphere-tv.webp": "ba456f8f5ff5c2f054ccc314f479b40c9c54cdb856a5e284a1c33a577cdfa387",
+  "web/assets/marks/device-browsers/kindle-paperwhite-browser.png": "7ebd385d6e1b7538a4f7657b7110d34d4905b10aafc0e1df40e11dd6680cb912",
+  "web/assets/marks/device-browsers/kobo-web-browser.png": "d62e3159c6b75376b8024792f5042aaae80fe10a6703b83c8d9107614f94236e",
   "web/assets/marks/device-browsers/lg-web-browser.ico": "3b48781d908b4b8677015c44030ebc3381a80b0d3389fe511a1475a15f6bc874",
   "web/assets/marks/device-browsers/mbux-eqb-browser.png": "9ac6ca5906d726a9a5a62a732308cf243302f89e5ffdaf9778df55d27dc98bef",
   "web/assets/marks/device-browsers/meta-quest-browser.png": "2d8db6fc77b7fe2a24c303813a3defa501b22ea280576451abd200055d93616c",
@@ -293,7 +295,7 @@
   "web/assets/marks/scraping/trafilatura.png": "0fb40d18a517110d1e7c3c249a5d5574bb9c495f26cf4ffc605aa5fd286e95e2",
   "web/assets/marks/scraping/xberg.png": "d3fa54ee3e77b4befe93692ea75c5356de01cc29b71f1175feeebf92b1bdddc9",
   "web/assets/marks/scraping/zapier.ico": "733fdd5c9e5b3020cbae07b0f9f6b0e21653b4975b400f8fe230c2a4e10f931a",
-  "web/assets/platforms.svg": "a24b8cc96710eb6380e1a21ec8cadc094c66c57f02433b7038fba2884304409c",
+  "web/assets/platforms.svg": "af34932e8872d6f3cf98f655ec4eeedbc8b05a175a6b9bfefbc628bbe0d7dc99",
   "web/assets/rom-LICENSE.txt": "8a9bbceb93602dfb736d08c6a1a9133bf9304f132c9c3d4f393a189f58928ddb",
   "web/brand.svg": "58a87c8e5b197952de7a0b67feb8c51484172fc4f25266d59a53598ed4cdf177"
 }

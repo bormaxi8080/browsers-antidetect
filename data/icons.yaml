@@ -1948,3 +1948,19 @@ logos:
     sha256: c1297d9d3b478a1f1a4015146a2d25a3ff260379963ca833cd4415f08471257b
     usage: identification
     note: Higher-resolution Edge family mark matching the HoloLens guide.
+
+  kindle-paperwhite-browser:
+    format: png
+    source: https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf
+    reviewed: '2026-12-29'
+    sha256: 7ebd385d6e1b7538a4f7657b7110d34d4905b10aafc0e1df40e11dd6680cb912
+    usage: identification
+    note: Kindle reading silhouette from the guide cover. Family artwork, not a browser launcher.
+
+  kobo-web-browser:
+    format: png
+    source: https://help.kobo.com/hc/theming_assets/01M002V169X37H3Z0MMHDRD4ZG
+    reviewed: '2026-12-29'
+    sha256: d62e3159c6b75376b8024792f5042aaae80fe10a6703b83c8d9107614f94236e
+    usage: identification
+    note: Kobo wordmark from the Rakuten Kobo help centre header. Identifies the device family.

@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.35.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.35.0) · 2026-12-29
+
+- Compare the Kindle Paperwhite experimental browser with Kobo’s model-specific beta feature.
+
 ## [1.34.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.34.0) · 2026-12-29
 
 - Compare headset browser input and WebXR evidence on Quest, Apple Vision Pro and HoloLens 2.

@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -290,3 +290,21 @@ Safari 18 on visionOS 2 introduced immersive VR sessions in the browser. WebXR i
 Windows Holographic 21H1 introduced Chromium-based Edge on HoloLens 2. First launch imports legacy Edge settings and data. Microsoft documents the WebXR AR module from Edge 91 and hand input from Edge 93. Microsoft has discontinued WebXR support in Windows Mixed Reality.
 
 [Source 1](https://learn.microsoft.com/en-us/hololens/hololens-new-edge) · [Source 2](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/javascript/webxr-overview)
+
+## E-Reader Browsers
+
+[Compare Kindle and Kobo](https://browsers.osintech.dev/#compare?ids=kindle-paperwhite-browser,kobo-web-browser)
+
+These profiles cover browsing websites on an e-reader. Kindle for Web runs in a separate browser on another device. A beta label alone tells you nothing about the rendering engine. Check the model and firmware before relying on a particular feature.
+
+### Kindle Paperwhite Experimental Browser
+
+Open Experimental Browser from the Home menu. Amazon’s guide requires Wi-Fi for most sites and describes bookmarks and separate history and cookie controls. Article Mode puts the text in a single column and removes surrounding images and ads.
+
+[Source 1](https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf)
+
+### Kobo Web Browser
+
+Kobo lists the web browser under Beta Features. Check the availability table for the exact reader model. Clara BW and Libra Colour include the browser even though Kobo lists no beta games on either model.
+
+[Source 1](https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features)

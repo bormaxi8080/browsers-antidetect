@@ -907,3 +907,14 @@ test("headset filters, profile and comparison keep XR evidence scoped", async ({
     await expect(page.locator("table")).toContainText(evidence)
   }
 })
+
+test("reader platform filters and comparison distinguish beta and historical scope", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=E-Reader+Browsers"
+  await page.goto(url + "&platform=Kobo+eReader")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Kobo Web Browser")
+  await page.goto("./#compare?ids=kindle-paperwhite-browser,kobo-web-browser")
+  for (const value of ["E-reader features", "Article Mode", "Clara BW", "Beta Features"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

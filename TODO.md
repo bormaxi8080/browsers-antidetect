@@ -21,6 +21,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Check Lynx builds and regional stores separately. Verify headset permissions, passthrough and storage on hardware in a later review.
 - [x] Compare Meta Quest Browser, Safari on visionOS and Edge on HoloLens 2.
 - [ ] Check PICO Browser, Samsung Internet for Gear VR, Android XR Chrome and VIVE Browser against first-party package and retirement records. Seek higher-resolution headset-specific artwork and verify current immersive modes separately by build.
+- [x] Document Kindle and Kobo browser scope and reading features.
+- [ ] Check newer Kindle generations, Kobo firmware 6.x and exact rendering engines by model. Look for browser-specific artwork for Kindle and Kobo. Keep hardware checks separate.
 - [ ] Review e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -300,6 +302,10 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Kobo Web Browser](https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features) — Which beta browser data survives a restart on Clara BW?
+
+- [ ] [Kindle Paperwhite Experimental Browser](https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf) — Does clearing history also remove the address field’s last URL?
 
 - [ ] [Microsoft Edge for HoloLens 2](https://learn.microsoft.com/en-us/hololens/hololens-new-edge) — Which legacy site permissions survive the first-launch import?
 

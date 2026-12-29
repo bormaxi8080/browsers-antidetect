@@ -987,3 +987,63 @@
     deviceMaker: Microsoft
     firmware: Windows Holographic 21H1 introduction
     inputMethods: HoloLens gestures. The guide describes articulated hand joints as disabled by default.
+- id: kindle-paperwhite-browser
+  name: Kindle Paperwhite Experimental Browser
+  category: E-Reader Browsers
+  website: https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Amazon
+    summary: Open Experimental Browser from the Home menu. Amazon’s guide requires Wi-Fi for most sites and describes bookmarks and separate history and cookie controls.
+    channels:
+    - Kindle system software
+    variants:
+    - platforms:
+      - Kindle Paperwhite
+      engine: null
+      javascript: null
+    sources:
+    - https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf
+    deviceFamily: Kindle Paperwhite (second edition of the user guide, pp. 27–28)
+    integration: Built-in
+    readerFeatures: Article Mode puts the text in a single column and removes surrounding images and ads.
+    deviceMaker: Amazon
+    inputMethods: Touch, pinch zoom and on-screen keyboard
+    scriptSupport: JavaScript and images can be disabled separately.
+    lifecycle:
+    - Historical
+    supportSource: https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf
+    supportNote: Historical menu and features from the second edition of the guide. Check later firmware separately.
+- id: kobo-web-browser
+  name: Kobo Web Browser
+  category: E-Reader Browsers
+  website: https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Rakuten Kobo
+    summary: Kobo lists the web browser under Beta Features. Check the availability table for the exact reader model.
+    channels:
+    - Beta Features
+    variants:
+    - platforms:
+      - Kobo eReader
+      engine: null
+      javascript: null
+    sources:
+    - https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features
+    deviceFamily: Kobo Clara Colour, Clara BW, Libra Colour, Elipsa 2E, Clara 2E and Sage (examples)
+    integration: Built-in
+    readerFeatures: Clara BW and Libra Colour include the browser even though Kobo lists no beta games on either model.
+    deviceMaker: Rakuten Kobo

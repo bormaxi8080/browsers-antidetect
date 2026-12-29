@@ -56,4 +56,6 @@ Gaming console profiles use `group=device-browsers` and `category=Gaming Console
 
 Headset profiles use `category=VR / AR Browsers`. Read `xrSupport` in details or CSV for the documented scope. Match platform and engine in the same variant. A headset entry alone does not establish support for an immersive session mode.
 
+Filter by `category=E-Reader Browsers` and `platform`. The `readerFeatures` field in details and CSV describes documented reading or navigation features. Check `deviceFamily` for the scope of each example.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.
