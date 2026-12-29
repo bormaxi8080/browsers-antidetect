@@ -49,3 +49,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.17.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.2) | Historical artwork | Distinguish verified product marks from publication symbols and unresolved identities. |
 | [1.18.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.18.0) | Project illustrations | Distinguish README thumbnails from standalone marks and generic topic symbols. |
 | [1.19.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.19.0) | In-App Browsers | Introduce In-App Browsers with Facebook, Instagram and X. Compare host applications and distinguish dated platform observations from current behavior. |
+| [1.20.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.20.0) | In-App Browsers | Add TikTok, Telegram, WeChat and VK to In-App Browsers. Compare Telegram source revisions with the publisher’s history statement. |

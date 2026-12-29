@@ -23,3 +23,13 @@ class InAppTests(unittest.TestCase):
         for field in ("sources", "variants", "hostApp", "implementation"):
             with self.subTest(field=field), self.assertRaises(ValueError):
                 catalog.check_details({k: v for k, v in details.items() if k != field}, "in-app")
+
+    def test_first_group_and_source_boundaries(self):
+        self.assertTrue({"TikTok", "Telegram", "WeChat", "VK"} <= self.apps.keys())
+        tg = self.apps["Telegram"]["details"]
+        self.assertIn("unresolved", tg["linkHistory"])
+        self.assertTrue(any("BrowserHistory.java" in url for url in tg["sources"]))
+        self.assertIn("30 days", self.apps["Instagram"]["details"]["linkHistory"])
+        self.assertIn("MicroMessenger", self.apps["WeChat"]["details"]["userAgent"])
+        self.assertIsNone(self.apps["VK"]["engine"])
+        self.assertEqual(self.apps["VK"]["details"]["variants"][0]["platforms"], ["Android"])

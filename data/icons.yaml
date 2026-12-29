@@ -1436,3 +1436,39 @@ logos:
     usage: identification
     artwork: host
     note: "X host application icon from the US App Store. Identifies the host only."
+
+  tiktok-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 96da1a198b04b593a3fbaff0ef7dcda7936d9c3848d3c695ab34d9ca2eb713e2
+    usage: identification
+    artwork: host
+    note: "TikTok host application icon from the US App Store. Identifies the host only."
+
+  telegram-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/65/85/866585fb-bc8a-cdfd-df18-759409d68938/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 7ce8f09e14998729be303c4a845dfdda7751f181c1cb0d084e1b982a8023dac4
+    usage: identification
+    artwork: host
+    note: "Telegram host application icon from the US App Store. Identifies the host only."
+
+  wechat-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 5b9983714728c82f01ab193bf7137edad3fddf85651a543817a931348fd49f53
+    usage: identification
+    artwork: host
+    note: "WeChat host application icon from the US App Store. Identifies the host only."
+
+  vk-in-app-browser:
+    format: png
+    source: "https://static.rustore.ru/2026/11/30/16/apk/317631/content/ICON/7d1bc001-4de9-407b-8413-3c565670dc82.png"
+    reviewed: "2026-12-29"
+    sha256: 7a94c4ed717946467e6fe07f28be650e775e672a56015330e9f6ae89acbd0eae
+    usage: identification
+    artwork: host
+    note: "VK host application icon from RuStore. Identifies the host only."

@@ -4,7 +4,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## In-App Browsers
 
-- [ ] Complete the first group with TikTok, Telegram, WeChat and VK. Check mobile implementations separately.
+- [ ] Resolve Telegram’s no-history statement against the pinned Android non-bot WebView history writer. Map source to signed build before testing persistence, restart, cache clearing and private state in an isolated environment. Keep iOS separate.
+- [ ] Seek a VK publisher reference for ordinary outbound links, including iOS. Confirm the underlying engines of current Instagram and WeChat builds. Separate Mini Apps from regular navigation.
+
+- [x] Complete the first group with TikTok, Telegram, WeChat and VK. Check mobile implementations separately.
 - [ ] Review Messenger, LinkedIn, Reddit, Snapchat, LINE and LIFF, KakaoTalk and Viber next. Confirm host versions and platform behavior before adding other candidates. Keep runtime experiments for a later pass.
 - [ ] Verify current app versions, user agents, cookie boundaries, history, external handoff and script behavior per platform. Do not infer monitoring from the presence of a WebView.
 
@@ -134,9 +137,17 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 
 - [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
 
-- [ ] [Instagram In-App Browser](https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser) — Do current iOS and Android builds handle external links and cookies differently?
+- [ ] [Instagram In-App Browser](https://help.instagram.com/1076828371437103/) — Do current iOS and Android builds handle external links and cookies differently?
 
 - [ ] [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) — Which implementation handles links on each current platform?
+
+- [ ] [TikTok In-App Browser](https://ads.tiktok.com/resources/help/article/about-clear-cookies-and-cache-in-tiktoks-in-app-browser?lang=en) — Which data survives browser clearing on each platform?
+
+- [ ] [Telegram Browser](https://telegram.org/blog/w3-browser-mini-app-store) — Does the Android history writer run in current releases and what persists?
+
+- [ ] [WeChat In-App Browser](https://pay.wechatpay.cn/doc/v3/merchant/4012791869) — Which cookies are shared between merchant pages and Mini Programs?
+
+- [ ] [VK In-App Browser](https://www.rustore.ru/catalog/app/com.vkontakte.android) — Do ordinary links and VK Mini Apps share browser state?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

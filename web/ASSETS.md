@@ -142,3 +142,7 @@ Unmodified host icons from the linked store listings identify the apps that open
 - [Facebook](https://apps.apple.com/us/app/id284882215) · Meta Platforms, Inc.
 - [Instagram](https://apps.apple.com/us/app/id389801252) · Instagram, Inc.
 - [X](https://apps.apple.com/us/app/id333903271) · X Corp.
+- [TikTok](https://apps.apple.com/us/app/id835599320) · TikTok Pte. Ltd.
+- [Telegram](https://apps.apple.com/us/app/id686449807) · Telegram FZ-LLC
+- [WeChat](https://apps.apple.com/us/app/id414478124) · Tencent Technology (Shenzhen) Company Limited
+- [VK](https://www.rustore.ru/catalog/app/com.vkontakte.android) · VK

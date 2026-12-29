@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.20.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.20.0) · 2026-12-29
+
+- Add TikTok, Telegram, WeChat and VK to In-App Browsers. Document optional Instagram link history. Compare Telegram source revisions with the publisher’s history statement.
+
 ## [1.19.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.19.0) · 2026-12-29
 
 - Introduce In-App Browsers with Facebook, Instagram and X. Compare host applications and distinguish dated platform observations from current behavior.

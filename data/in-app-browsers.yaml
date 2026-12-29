@@ -39,7 +39,7 @@
   category: Social network
   aliases:
   - IAB
-  website: https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+  website: https://help.instagram.com/1076828371437103/
   github: null
   engine: null
   license: null
@@ -49,11 +49,15 @@
   inventory: []
   details:
     publisher: Instagram, Inc.
-    summary: Opens websites from Instagram. A published iOS study documented the embedded view in August 2022.
+    summary: Instagram opens links inside the app on Android and iPhone. Optional link history excludes chat links.
     hostApp: Instagram
     channels:
     - Host application updates
     variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
     - platforms:
       - iOS
       engine: null
@@ -61,7 +65,11 @@
     sources:
     - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
     - https://apps.apple.com/us/app/id389801252
-    implementation: An app-controlled browser was observed on iOS in 2022. Current implementation unverified.
+    - https://help.instagram.com/1076828371437103/
+    - https://help.instagram.com/1335687273948910/
+    linkHistory: On Android and iPhone, optional link history keeps eligible visits for 30 days. Chat links are excluded. Availability varies.
+    telemetry: Meta says it may use enabled link history to improve ads. Actual transmission has not been measured.
+    implementation: An app-controlled browser was observed on iOS in 2022. The current engine remains unverified.
     injection: Researchers observed JavaScript handling taps on iOS in August 2022. This does not establish current collection or retention.
     externalBrowser: An external browser option was observed on iOS in 2022.
 
@@ -102,3 +110,160 @@
     - https://apps.apple.com/us/app/id333903271
     implementation: Twitter used SFSafariViewController in an August 2022 iOS study. The 2025 X interface test does not establish its engine.
     externalBrowser: An Android walkthrough documents a setting to disable the in-app browser.
+- id: tiktok-in-app-browser
+  name: TikTok In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  website: https://ads.tiktok.com/resources/help/article/about-clear-cookies-and-cache-in-tiktoks-in-app-browser?lang=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: TikTok Pte. Ltd.
+    summary: TikTok lets users clear website cookies and cached data through the browser menu or app settings.
+    hostApp: TikTok
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://ads.tiktok.com/resources/help/article/about-clear-cookies-and-cache-in-tiktoks-in-app-browser?lang=en
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically
+    - https://pure.rug.nl/ws/portalfiles/portal/630834016/proceedings.pdf#page=25
+    - https://apps.apple.com/us/app/id835599320
+    implementation: The March 2026 help page describes the in-app browser without specifying the engine.
+    isolation: Clearing cookies and cache signs users out of most sites. Shared storage with external browsers has not been verified.
+    injection: An August 2022 iOS study observed scripts listening for input events. This does not establish current behavior or transmission.
+
+- id: telegram-in-app-browser
+  name: Telegram Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  - Telegram In-App Browser
+  website: https://telegram.org/blog/w3-browser-mini-app-store
+  github: https://github.com/TelegramMessenger/Telegram-Android
+  engine: Android WebView and iOS WebKit in the linked client source.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Telegram FZ-LLC
+    summary: Telegram supports multiple tabs and TON sites. It lets users switch between chats, websites and mini apps.
+    hostApp: Telegram
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    - platforms:
+      - iOS
+      engine: WebKit
+      javascript: null
+    sources:
+    - https://telegram.org/blog/w3-browser-mini-app-store
+    - https://telegram.org/blog/watch-apps-and-more
+    - https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ArticleViewer.java#L15112
+    - https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/web/BotWebViewContainer.java#L4235-L4244
+    - https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/web/BrowserHistory.java#L118-L162
+    - https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/BrowserUI/Sources/BrowserWebContent.swift#L243-L309
+    - https://core.telegram.org/bots/webapps
+    - https://apps.apple.com/us/app/id686449807
+    implementation: The linked Android and iOS source revisions use Android WebView and WKWebView respectively. No release binary was tested.
+    miniApps: Mini apps have their own API. An ordinary page does not automatically receive it.
+    externalBrowser: Long-press a link to choose a browser. Android and iOS also support site-specific preferences.
+    linkHistory: Telegram says it does not store browsing history. The Android source includes a non-bot history writer. Behavior in released builds remains unresolved.
+    injection: The iOS source configures document-start scripts for touch handling and a message bridge. This does not establish remote logging.
+    userAgent: The iOS source constructs a Safari-style application suffix. It does not establish a unique Telegram identifier.
+    repositoryScope: Android client only. The linked iOS file is separate.
+    licenseNote: Android client source headers specify GPL version 2 or later.
+
+- id: wechat-in-app-browser
+  name: WeChat In-App Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  - Weixin
+  website: https://pay.wechatpay.cn/doc/v3/merchant/4012791869
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Tencent Technology (Shenzhen) Company Limited
+    summary: WeChat can open merchant pages inside the app and initiate payment through the JSAPI flow.
+    hostApp: WeChat
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://pay.wechatpay.cn/doc/v3/merchant/4012791869
+    - https://pay.wechatpay.cn/doc/v3/partner/4013334850
+    - https://pay.wechatpay.cn/doc/v3/partner/4012079332
+    - https://play.google.com/store/apps/details?id=com.tencent.mm
+    - https://gist.github.com/ShinChven/8aa1953e4a559230bab874dd4ebe3ee7
+    - https://apps.apple.com/us/app/id414478124
+    implementation: WeChat Pay documents the internal browser separately from external mobile checkout.
+    userAgent: WeChat Pay uses the MicroMessenger token as a browser hint. It does not authenticate a client or identify an engine.
+    miniApps: Merchant documentation distinguishes Mini Program web views from ordinary WeChat browser pages.
+
+- id: vk-in-app-browser
+  name: VK In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  - VKontakte
+  website: https://www.rustore.ru/catalog/app/com.vkontakte.android
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: VK
+    summary: VK can display external links inside the Android app. The store listing identifies the host application.
+    hostApp: VK
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://www.rustore.ru/catalog/app/com.vkontakte.android
+    - https://ivankornev.com/ru/articles/technology-and-computing/computing/kak-otkryt-sayt-ili-vneshnyuyu-ssylku-vnutri-prilozheniya-vkontakte/
+    - https://qna.habr.com/q/513868
+    - https://github.com/VKCOM/vk-bridge/blob/master/packages/core/README.md
+    implementation: Secondary sources describe in-app link handling. The engine and exact current settings remain unverified.
+    miniApps: VK Bridge documents WebView integration for mini apps. This does not establish how ordinary links are rendered.
