@@ -5,7 +5,13 @@
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "159.0.8154.112",
     "checked": "2026-12-29",
-    "stale": false
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "159.0.8154.112"
+      }
+    ]
   },
   {
     "id": "firefox",
@@ -13,7 +19,13 @@
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "162.0.2",
     "checked": "2026-12-29",
-    "stale": false
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "162.0.2"
+      }
+    ]
   },
   {
     "id": "firefox-esr",
@@ -21,6 +33,200 @@
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "153.9.0esr",
     "checked": "2026-12-29",
-    "stale": false
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "153.9.0esr"
+      }
+    ]
+  },
+  {
+    "id": "firefox-beta",
+    "label": "Firefox · Beta",
+    "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
+    "version": "163.0b7",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "163.0b7"
+      }
+    ]
+  },
+  {
+    "id": "firefox-developer",
+    "label": "Firefox · Developer Edition",
+    "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
+    "version": "163.0b7",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "163.0b7"
+      }
+    ]
+  },
+  {
+    "id": "firefox-nightly",
+    "label": "Firefox · Nightly",
+    "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
+    "version": "164.0a1",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "164.0a1"
+      }
+    ]
+  },
+  {
+    "id": "testing-beta",
+    "label": "Chrome for Testing · Beta",
+    "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
+    "version": "161.0.8219.4",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "161.0.8219.4"
+      }
+    ]
+  },
+  {
+    "id": "testing-dev",
+    "label": "Chrome for Testing · Dev",
+    "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
+    "version": "162.0.8222.0",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "162.0.8222.0"
+      }
+    ]
+  },
+  {
+    "id": "testing-canary",
+    "label": "Chrome for Testing · Canary",
+    "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
+    "version": "162.0.8246.0",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "162.0.8246.0"
+      }
+    ]
+  },
+  {
+    "id": "chrome-win64",
+    "label": "Chrome · Stable · Windows x64",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/stable/versions/all/releases?pageSize=5",
+    "version": "159.0.8154.113",
+    "checked": "2026-12-29",
+    "stale": false,
+    "servingSince": "2026-12-21",
+    "fraction": 0.99,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "159.0.8154.113"
+      }
+    ]
+  },
+  {
+    "id": "edge-stable",
+    "label": "Edge · Stable · Windows x64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "159.0.4402.78",
+    "checked": "2026-12-29",
+    "stale": false,
+    "published": "2026-12-21",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "159.0.4402.78"
+      }
+    ]
+  },
+  {
+    "id": "edge-beta",
+    "label": "Edge · Beta · Windows x64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "160.0.4443.35",
+    "checked": "2026-12-29",
+    "stale": false,
+    "published": "2026-12-22",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "160.0.4443.35"
+      }
+    ]
+  },
+  {
+    "id": "edge-dev",
+    "label": "Edge · Dev · Windows x64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "161.0.4465.0",
+    "checked": "2026-12-29",
+    "stale": false,
+    "published": "2026-12-16",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "161.0.4465.0"
+      }
+    ]
+  },
+  {
+    "id": "brave",
+    "label": "Brave · Latest GitHub release",
+    "source": "https://api.github.com/repos/brave/brave-browser/releases/latest",
+    "version": "1.101.68",
+    "checked": "2026-12-29",
+    "stale": false,
+    "published": "2026-12-22",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "1.101.68"
+      }
+    ]
+  },
+  {
+    "id": "tor-linux",
+    "label": "Tor Browser · Linux x64",
+    "source": "https://aus1.torproject.org/torbrowser/update_3/release/download-linux-x86_64.json",
+    "version": "16.0.4",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "16.0.4"
+      }
+    ]
+  },
+  {
+    "id": "tor-windows",
+    "label": "Tor Browser · Windows x64",
+    "source": "https://aus1.torproject.org/torbrowser/update_3/release/download-windows-x86_64.json",
+    "version": "16.0.4",
+    "checked": "2026-12-29",
+    "stale": false,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "16.0.4"
+      }
+    ]
   }
 ]

@@ -23,7 +23,9 @@ Share the static `resources/<id>/` URL. A URL fragment cannot supply product met
 
 ## Channel observations
 
-The [release tracker](https://browsers.osintech.dev/#ecosystem?view=releases) records UTC observation dates. Pages checks two official JSON feeds for three channels on pushes to main and daily at 06:43 UTC. A failed lookup retains the most recent valid observation from the published data or committed fallback. The UI also flags observations older than 48 hours. Scheduled builds never commit or change editorial reviews.
+The [release tracker](https://browsers.osintech.dev/#ecosystem?view=releases) records UTC observation dates. Pages checks seven official JSON endpoints for 16 channels on pushes to main and daily at 06:43 UTC. A failed lookup retains the most recent valid observation from the published data or committed fallback. The UI also flags observations older than 48 hours. Scheduled builds never commit or change editorial reviews.
+
+The [RSS](https://browsers.osintech.dev/downloads/releases.rss) and [Atom](https://browsers.osintech.dev/downloads/releases.atom) feeds record the earliest retained observation for each version in the last 30 observations per channel. A fresh deployment can recover published history. If both the published history and an upstream endpoint are unavailable, only committed observations are available. Edge is limited to Windows x64. Chrome reports the latest active serving interval among the returned Windows x64 records. Brave uses the latest non-preview GitHub release. Tor uses platform-specific metadata.
 
 For offline builds use the committed snapshot. To refresh locally, run `python -m scripts.channels` before building. Chrome for Testing is a separate distribution. The manual directory links to vendor pages for additional checks.
 

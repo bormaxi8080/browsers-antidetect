@@ -222,7 +222,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [ ] Cover Chrome, Chromium, Microsoft Edge, Firefox, Firefox ESR, Brave, Vivaldi, Opera, Tor Browser, Safari and WebKit. Track product, platform, channel, version, publication date, release URL and last source check.
 - [x] Track Chrome for Testing, Firefox and ESR with stale flags and last-known observations.
 - [ ] Extend automation only to stable official feeds. Use manual review otherwise. Keep scheduled dates, shipped versions, staged rollouts and installed builds distinct. Retain last known data with a visible stale flag when a feed fails.
-- [ ] Publish release history, a calendar, RSS, Atom, JSON and a comparison of source freshness.
+- [x] Publish [16 channels](https://browsers.osintech.dev/#ecosystem?view=releases), rolling observation history, RSS, Atom and JSON with freshness indicators.
+- [ ] Add a separate release calendar and durable archives. Verify stable feeds for Chromium, Vivaldi, Opera, Safari and WebKit before replacing manual links.
 
 ### 1.15.0 — Research Library
 

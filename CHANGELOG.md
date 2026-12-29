@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Expand release tracking to 16 channels. Add rolling history and RSS and Atom exports.
+
 ## [1.10.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.10.0) · 2026-12-29
 
 - Add Angelfish, Konqueror, Otter Browser and the retired Kiwi Browser with local project artwork and source references.

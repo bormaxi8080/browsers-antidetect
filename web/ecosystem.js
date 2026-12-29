@@ -55,12 +55,19 @@ function timeline(events, params) {
 
 function releases(db, data) {
   const feed = data.releases || []
-  const manual = ["google-chrome","chromium","microsoft-edge","brave","vivaldi","opera","tor-browser","apple-safari","webkit"]
+  const manual = ["chromium","vivaldi","opera","apple-safari","webkit"]
+  const history = feed.flatMap(row => (row.history || []).map(e => ({...e,label:row.label})))
+    .sort((a,b) => b.seen.localeCompare(a.seen))
   return `<p>Feed observations show the version reported when checked. Release dates, installed versions and rollout coverage can differ.</p>
     <div class="files">${feed.map(item => `<article class="item"><h3>${h(item.label)}</h3><p>${h(item.version || "No observation")}</p>
-      <p>${h(item.checked || "Awaiting check")}${item.stale || Date.now()-Date.parse(item.checked)>172800000 ? " · Stale" : ""}</p>
+      ${item.published ? `<p>Published ${h(item.published)}</p>` : ""}
+      ${item.servingSince ? `<p>Serving since ${h(item.servingSince)} · ${(item.fraction*100).toFixed(2)}% of this feed segment</p>` : ""}
+      <p>Checked · ${h(item.checked || "Awaiting check")}${item.stale || Date.now()-Date.parse(item.checked)>172800000 ? " · Stale" : ""}</p>
       <a class="more" href="${h(item.source)}">Official feed ↗</a></article>`).join("")}</div>
-    <p><a href="downloads/releases.json">Download observations</a> · <a href="guide/browsers/releases/">Release sources</a></p>
+    <p><a href="downloads/releases.rss">RSS</a> · <a href="downloads/releases.atom">Atom</a> · <a href="downloads/releases.json">Download observations</a> · <a href="guide/browsers/releases/">Release sources</a></p>
+    <details><summary>Observation history</summary>
+    <p>First observed dates in UTC. Up to 30 versions per channel.</p>
+    <ol>${history.map(e => `<li>${h(e.seen)} · ${h(e.label)} · ${h(e.version)}</li>`).join("")}</ol></details>
     <h2>Manual release checks</h2><ul>${manual.map(id => db.records.find(r => r.id === id)).filter(Boolean).map(r =>
       `<li><a href="#resource/${h(r.id)}">${h(r.name)}</a> · <a href="${h(r.details.releases || r.website)}">Publisher ↗</a></li>`).join("")}</ul>`
 }
