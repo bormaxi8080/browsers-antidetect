@@ -125,7 +125,7 @@ test("keyboard access, themes, modal focus and WCAG checks", async ({page}) => {
 test("all major routes fit a narrow phone", async ({page}) => {
   await page.setViewportSize({width:360,height:800})
   for (const path of ["catalog","catalog?view=list","resource/kameleo","compare?ids=brave,chromium,apple-safari",
-    "library","downloads","quality","ecosystem?view=family","ecosystem?view=ownership","ecosystem?view=timeline","ecosystem?view=statistics"]) {
+    "library","downloads","quality","changes","ecosystem?view=family","ecosystem?view=ownership","ecosystem?view=timeline","ecosystem?view=statistics"]) {
     await page.goto("./#"+path)
     await page.waitForFunction(() => !!document.querySelector("main h1"))
     await page.evaluate(() => document.fonts.ready)
@@ -489,4 +489,12 @@ test("unconfirmed edition matching is opt-in and survives reload and exports", a
       expect(record.details.variants[0].engine).toBeNull()
     }
   }
+})
+
+test("quality links the release comparison and edition evidence", async ({page}) => {
+  await page.goto("./#quality")
+  await page.getByText(/Last catalog snapshot/).click()
+  await expect(page.locator("main h1")).toHaveText("What’s new")
+  await page.locator('main a[href="#resource/morelogin"]').first().click()
+  await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })

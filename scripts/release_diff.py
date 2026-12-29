@@ -1,0 +1,49 @@
+"""Create an offline, reviewable field history from a local tag and the working catalog."""
+import json
+import subprocess
+import sys
+from datetime import date
+
+import yaml
+from scripts import catalog, quality
+
+
+def flat(row):
+    return {**{key: value for key, value in row.items() if key != "details"}, **row.get("details", {})}
+
+
+def changes(old, current):
+    result = {}
+    for key in sorted(old.keys() | current.keys()):
+        before, after = flat(old.get(key, {})), flat(current.get(key, {}))
+        if before == after:
+            continue
+        kind = "added" if not before else "removed" if not after else "updated"
+        fields = sorted(f for f in before.keys() | after.keys() if before.get(f) != after.get(f))
+        result[key] = {"kind": kind, "fields": fields if kind == "updated" else []}
+    return result
+
+
+def snapshot(tag, day):
+    previous, current, documented = {}, {}, {}
+    for group in catalog.GROUPS:
+        path = f"data/{group}.yaml"
+        raw = subprocess.check_output(["git", "show", f"refs/tags/{tag}:{path}"], cwd=catalog.ROOT)
+        previous.update({r["id"]: r for r in yaml.safe_load(raw)})
+        for r in catalog.read_yaml(path):
+            key = r["id"]
+            current[key] = r
+            states = quality.assess(dict(r, group=group))
+            documented[key] = sorted(k for k, state in states.items() if state == "Documented")
+    return {"base": tag, "date": date.fromisoformat(day).isoformat(),
+            "version": (catalog.ROOT / "VERSION").read_text().strip(),
+            "before": len(previous), "after": len(current),
+            "changes": changes(previous, current), "documented": dict(sorted(documented.items()))}
+
+
+if __name__ == "__main__":
+    tag, day = sys.argv[1:]
+    value = snapshot(tag, day)
+    path = catalog.ROOT / "reports" / day / ("catalog-" + value["version"] + ".json")
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")

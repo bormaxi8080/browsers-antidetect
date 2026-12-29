@@ -26,3 +26,11 @@ Recorded values always count. For missing values the following rules apply.
 Reference categories are Protocol, Discovery directory, Example collection, Articles & practitioner guides, Release reference, Research directory and Engine documentation. The [implementation](scripts/quality.py) defines exact matches. Optional evidence beyond the group scope counts when present.
 
 Use the Field coverage filter to find gaps. Complete means all applicable fields in this report have a value. It does not mean that every platform, dependency or version has been reviewed.
+
+## Release comparisons and evidence
+
+Version 1.9.0 omits missing release channels from the denominator for remote sessions, remote testing, hosted automation, hosted platforms, search result APIs, workflow orchestration and benchmarks. Missing engine notes are out of scope for session isolation and shared workspaces. Recorded values still count.
+
+`fieldSources` maps individual JSON fields to cited links. Every row includes its primary URL. Additional field links in [the evidence registry](data/evidence.json) are selective. A source can support one platform or historical observation only. Consult the guide for scope.
+
+[What’s new](https://browsers.osintech.dev/#changes) compares tagged catalog data by stable ID. `changes.json` lists additions, removals and the changed field names in each update. It excludes editorial page text and artwork. Dates refer to snapshots. A record can change without a new product release. The filtered JSON export limits change IDs to the selection and retains the overall release counts.

@@ -11,6 +11,17 @@ REFERENCE = {"Protocol", "Discovery directory", "Example collection", "Articles 
              "Release reference", "Research directory", "Engine documentation"}
 
 
+HOSTED = {"Remote session", "Remote testing", "Hosted automation", "Hosted platform",
+          "Search result API", "Workflow orchestration"}
+
+
+def losses(rows, baseline):
+    """Identify losses even when another record fills the same field."""
+    now = {r["id"]: r["quality"] for r in rows}
+    return {key: sorted(missing) for key, fields in baseline.items()
+            if (missing := {f for f in fields if now.get(key, {}).get(f) != "Documented"})}
+
+
 def assess(row):
     d = row["details"]
     group = row["group"]
@@ -21,8 +32,12 @@ def assess(row):
         applicable.update(("engine", "variants", "storage"))
     if group != "publications" and row["category"] not in REFERENCE:
         applicable.add("model")
-        if group in BROWSERS | {"extensions", "automation", "scraping"} and row["status"] not in {"retired", "archived"}:
+        if (group in BROWSERS | {"extensions", "automation", "scraping"}
+                and row["category"] not in HOSTED | {"Benchmark"}
+                and row["status"] not in {"retired", "archived"}):
             applicable.add("channels")
+    if row["category"] in {"Session isolation", "Shared workspace"}:
+        applicable.discard("engine")
     if row["github"]:
         applicable.add("license")
 

@@ -139,13 +139,15 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 
 - [x] Define which fields apply to each resource type. Distinguish `Unknown`, `Not applicable` and `Not reviewed` while preserving the meaning of existing null values. Document the mapping in `DATA_DICTIONARY.md`.
 - [x] Publish [field coverage by group](https://browsers.osintech.dev/#quality), show coverage on each card and export field states.
-- [ ] Refine the group rules for individual specialties. Track evidence per field and detect losses on individual records even when group totals increase.
+- [x] Refine specialty rules, validate selected field citations and flag lost fields by ID against [v1.9.0](reports/2026-12-29/catalog-1.9.0.json).
+- [ ] Extend explicit field evidence across remaining platform and license claims.
 - [x] Keep platform, engine and runtime in the same edition for strict filtering. Test Firefox Focus with and without a platform filter.
 - [x] Check Firefox Focus for Android, Arc for macOS and Opera GX desktop against publisher documentation. Record [MoreLogin host platforms](docs/antidetect/directory.md#morelogin-platform-scope) separately from selectable profile settings.
 - [ ] Seek an edition-specific MoreLogin host and kernel compatibility table. Leave engine and runtime pairs unassigned until then. Defer installation and binary checks for desktop and mobile variants.
 - [x] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
 - [x] Publish **Data Quality & Freshness** with the latest editorial review, per-record dates, stale entries, field coverage and a changelog link.
-- [ ] Add the last catalog change date, unavailable sources, per-record correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
+- [x] Publish snapshot dates, endpoint outcomes, record-level field changes and catalog growth in [What’s new](https://browsers.osintech.dev/#changes). Preserve dated summaries in Git.
+- [ ] Classify corrections separately from other field changes and identify the reason for each correction.
 - [x] [Triage all 45 flagged URLs](reports/2026-12-29/source-recheck.md) from the 430-URL baseline and retain a dated [coverage snapshot](reports/2026-12-29/quality.json). CI checks documented counts by group.
 - [x] Record [redirect destinations and response changes](reports/2026-12-29/destinations.md) across the 45 flagged links.
 - [ ] Check remaining redirects for equivalent content, revisit refusals and compare the full inventory on the next scheduled source review.
@@ -191,7 +193,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [x] Publish static [resource pages](https://browsers.osintech.dev/resources/arc/) at `/resources/<id>/` with titles, descriptions, canonical URLs, Open Graph metadata, core facts, sources and [sitemap entries](https://browsers.osintech.dev/sitemap.xml). Retain `#resource/<id>` for interactive views.
 - [ ] Evaluate compatibility aliases for singular `/resource/<id>/`. Verify per-product social images beyond the shared site preview and test Telegram and LinkedIn.
 - [ ] Verify shared filters, comparison selections and back navigation across static and interactive pages. Check reload, stale data and invalid IDs under the deployed prefix.
-- [ ] Add **What's New** from versioned data differences. Separate additions, edits, corrections, new publications and research, discontinuations and ownership changes. Link to the affected records and historical snapshots. Retain the project changelog.
+- [x] Compare catalog records by stable ID and link to the prior tag.
+- [ ] Separate new research, ownership changes and discontinuations in the release comparison.
 
 ### 1.13.0 — Browser Intelligence
 

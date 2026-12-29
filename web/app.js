@@ -194,6 +194,9 @@ function detail(r) {
     ${r.citation ? `<h2>${h(r.citation.venue)} · ${r.citation.year}</h2><p>${h(r.citation.authors.join(", "))}</p>
       <p>${h(r.citation.finding)}</p><p>${h(r.citation.limitation)}</p>` : ""}
     ${supporting.length ? `<h2>Supporting sources</h2><ol>${supporting.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
+    ${Object.keys(r.fieldSources || {}).length > 1 ? `<h2>Field sources</h2>
+      <ul>${Object.entries(r.fieldSources).map(([k,u]) => `<li>${ext(u,k)}</li>`).join("")}</ul>` : ""}
+    ${(db.changes || []).filter(s => s.changes[r.id]).map(s => `<p><a href="#changes">v${h(s.version)}</a> · ${changeLine(s.changes[r.id])}</p>`).join("")}
     <p>Only documented fields are shown. Repository licenses apply to the linked code. Inclusion does not imply endorsement.</p>
     </article></div>`
 }
@@ -211,10 +214,11 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
+    <p><a href="#changes">What’s new in the catalog</a></p>
     <h2>Release history</h2><p>Open the source snapshot for each tagged edition.</p>
     <div class="files">${db.history.map(v => `<a class="item" href="${h(v.url)}">v${v.version} · ${v.date} ${icon("arrow-up-right")}</a>`).join("")}</div>
     </section>`
@@ -248,6 +252,7 @@ function render() {
     ${input(params.q,"Search every guide section…")}<div id="results">${library()}</div></section>`
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
+  else if (route === "changes") $("#main").innerHTML = changesPage()
   else if (route === "quality") $("#main").innerHTML = qualityPage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
   else if (route.startsWith("resource/")) {
@@ -306,7 +311,10 @@ function exportRows(format) {
   const columns = include ? [...db.columns,"editionMatch","editionFilter"] : db.columns
   const filter = Object.fromEntries(["platform","engine","runtime","evidence"].filter(k => params[k]).map(k => [k,params[k]]))
   if (include) for (const record of records) record.editionFilter = filter
-  const content = csv ? asCSV(records,columns) : JSON.stringify({...db,columns,records},null,2)
+  const ids = new Set(records.map(r => r.id))
+  const changes = (db.changes || []).map(s => ({...s,changes:Object.fromEntries(
+    Object.entries(s.changes).filter(([id]) => ids.has(id)))}))
+  const content = csv ? asCSV(records,columns) : JSON.stringify({...db,columns,records,changes},null,2)
   const a = document.createElement("a")
   a.href = URL.createObjectURL(new Blob([content], {type:csv ? "text/csv;charset=utf-8" : "application/json"}))
   a.download = `browsers-${db.version}-${rows.length}.${format}`
@@ -323,6 +331,24 @@ function coverage(r) {
   return states.length ? `<span>${states.filter(v => v === "Documented").length}/${states.length} fields documented</span>` : ""
 }
 
+function changeLine(item) {
+  return item.kind === "updated" ? "Updated · " + h(item.fields.join(", ")) : h(item.kind)
+}
+
+function changesPage() {
+  return `<section class="wrap inner">${back()}<h1>What’s new</h1>
+    <p>Catalog field differences between published versions. Review dates and editorial corrections are distinct from product releases.</p>
+    ${(db.changes || []).map(s => `<h2>${h(s.base)} → v${h(s.version)}</h2>
+      <p>${h(s.date)} · ${s.before} → ${s.after} resources ·
+      ${ext(repo+"/compare/"+s.base+"...v"+s.version,"Compare snapshots")}</p>
+      ${["added","updated","removed"].map(kind => {
+        const items = Object.entries(s.changes).filter(([,item]) => item.kind === kind)
+        return items.length ? `<h3>${h(kind[0].toUpperCase()+kind.slice(1))} (${items.length})</h3>
+          <ul>${items.map(([id,item]) => `<li>${index.has(id) ? `<a href="#resource/${h(id)}">${h(index.get(id).name)}</a>` : h(id)}
+          ${item.fields.length ? " · "+h(item.fields.join(", ")) : ""}</li>`).join("")}</ul>` : ""
+      }).join("")}`).join("")}</section>`
+}
+
 function qualityPage() {
   const rows = [...db.records].sort((a,b) => a.reviewed.localeCompare(b.reviewed))
   if (!rows[0]?.quality) return empty("Reload to get the latest coverage data")
@@ -337,8 +363,10 @@ function qualityPage() {
     <p><a href="#catalog?coverage=Has+gaps">Browse gaps</a> · <a href="downloads/quality.json">Download totals</a> ·
     ${ext(repo+"/blob/main/DATA_DICTIONARY.md","Field rules")} · ${ext(repo+"/blob/main/CHANGELOG.md","Change history")} ·
     ${ext(repo+"/blob/main/reports/2026-12-29/source-recheck.md","Source recheck")}</p>
-    <p>29 December 2026 snapshot · 201 records, up from 182 at v1.8.1.
-    Of 45 flagged URLs, 6 responded directly, 29 redirected and 10 were blocked, limited or deferred.
+    ${db.changes?.length ? `<p><a href="#changes">Last catalog snapshot · ${h(db.changes[0].date)}</a> ·
+      ${db.changes[0].before} → ${db.changes[0].after} records</p>` : ""}
+    <p>${ext(repo+"/blob/main/reports/2026-12-29/destinations.md","29 December 2026 destination check")} ·
+    Of 45 URLs, 28 redirected, 6 responded directly, 2 returned 404 and 9 were denied, limited or deferred.
     These automated results do not change editorial review dates.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Coverage by group"><table>
     <thead><tr><th scope="col">Group</th>${Object.values(fields).map(label => `<th scope="col">${label}</th>`).join("")}</tr></thead>

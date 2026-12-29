@@ -21,6 +21,22 @@ class QualityTests(unittest.TestCase):
                 with self.subTest(group=group, field=key):
                     self.assertGreaterEqual(current[group][key]["Documented"], counts.get("Documented", 0))
 
+    def test_loss_cannot_be_hidden_by_another_record(self):
+        baseline = json.loads((portal.ROOT / "reports/2026-12-29/catalog-1.9.0.json").read_text())
+        self.assertEqual(quality.losses(self.rows, baseline["documented"]), {})
+        rows = [{"id": "a", "quality": {"engine": "Unknown"}},
+                {"id": "b", "quality": {"engine": "Documented"}}]
+        self.assertEqual(quality.losses(rows, {"a": ["engine"]}), {"a": ["engine"]})
+
+    def test_history_and_field_links(self):
+        from scripts.release_diff import changes
+        diff = changes({"a": {"details": {"model": "X"}}, "b": {"id": "b"}},
+                       {"a": {"details": {"model": "Y"}}, "c": {"id": "c"}})
+        self.assertEqual(diff["a"]["fields"], ["model"])
+        self.assertEqual((diff["b"]["kind"], diff["c"]["kind"]), ("removed", "added"))
+        self.assertIn("morelogin.com/download", self.by_id["morelogin"]["fieldSources"]["variants"])
+        self.assertNotIn("engine", self.by_id["morelogin"]["fieldSources"])
+
     def test_scope_and_review_differ(self):
         self.assertEqual(self.by_id["the-hound"]["quality"]["channels"], "Unknown")
         self.assertEqual(self.by_id["yandex-search"]["quality"]["storage"], "Not applicable")

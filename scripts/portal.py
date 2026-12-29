@@ -33,12 +33,26 @@ def dataset():
     icons.assign(records)
     for record in records:
         record["quality"] = quality.assess(record)
+    evidence = json.loads((ROOT / "data/evidence.json").read_text())
+    catalog.require(evidence.keys() <= {r["id"] for r in records}, "Unknown field evidence ID")
+    for r in records:
+        refs = {"website": r["website"], **evidence.get(r["id"], {})}
+        for field, url in refs.items():
+            catalog.require(r["quality"].get(field) == "Documented" and
+                            url in [r["website"], *r["details"].get("sources", [])],
+                            f"Check field evidence for {r['id']} {field}")
+        r["fieldSources"] = refs
     log = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     history = [{"version": v, "url": url, "date": day} for v, url, day in
                re.findall(r"^## \[([\d.]+)\]\((https://[^)]+)\) · ([\d-]+)", log, re.M)]
     version = (ROOT / "VERSION").read_text().strip()
     catalog.require(history and history[0]["version"] == version, "Missing release history")
-    return {"schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
+    changes = []
+    for path in sorted((ROOT / "reports").glob("*/catalog-*.json"), reverse=True):
+        snapshot = json.loads(path.read_text())
+        snapshot.pop("documented")
+        changes.append(snapshot)
+    return {"changes": changes, "schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
             "columns": FIELDS, "records": records}
 
 
@@ -174,6 +188,7 @@ def assemble(out):
     downloads = out / "downloads"
     downloads.mkdir()
     write_json(downloads / "catalog.json", data)
+    write_json(downloads / "changes.json", data["changes"])
     write_json(downloads / "quality.json", quality.summary(data["records"]))
     write_json(downloads / "statistics.json", statistics(data))
     write_json(downloads / "icon-coverage.json", icons.coverage(data))

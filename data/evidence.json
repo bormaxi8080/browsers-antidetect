@@ -1,0 +1,24 @@
+{
+  "arc": {
+    "engine": "https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes"
+  },
+  "camoucat": {
+    "storage": "https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"
+  },
+  "firefox-focus": {
+    "engine": "https://hacks.mozilla.org/2018/09/focus-with-geckoview/"
+  },
+  "firefox-multi-account-containers": {
+    "storage": "https://blog.mozilla.org/security/2020/02/06/multi-account-containers-sync/"
+  },
+  "ghost-browser": {
+    "storage": "https://support.ghostbrowser.com/article/320-identities"
+  },
+  "morelogin": {
+    "variants": "https://www.morelogin.com/download/"
+  },
+  "opera-gx": {
+    "engine": "https://www.opera.com/gx/compare/chrome",
+    "variants": "https://www.opera.com/download"
+  }
+}

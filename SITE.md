@@ -22,6 +22,7 @@ Zensical renders the guide. The portal build reads its section index, checks eve
 | File in the built site | Contents |
 | --- | --- |
 | `downloads/quality.json` | Field counts by group and latest editorial review. See the [field rules](DATA_DICTIONARY.md) and [quality page](https://browsers.osintech.dev/#quality). |
+| `downloads/changes.json` | [Release differences](DATA_DICTIONARY.md#release-comparisons-and-evidence) by field and record ID. |
 | `downloads/catalog.json` | Version, schema, group labels, release history, CSV columns and complete records. Each has a stable ID, a group and a relative guide path. |
 | `downloads/catalog.csv` | One row per record. UTF-8 with BOM, quoted cells, blank unknowns, nested lists as compact JSON. Text starting with spreadsheet operators receives a protective apostrophe. |
 | `downloads/icon-coverage.json` | Counts by group and resource IDs with topic symbols. See the [icon report](reports/icon-coverage.md). |

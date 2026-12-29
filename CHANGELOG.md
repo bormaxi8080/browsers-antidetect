@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.9.0) · 2026-12-29
+
+- Publish a field-level comparison with v1.8.2, explicit source links for selected facts and per-record regression checks.
+
 - Review source destinations and refresh links for Chromium, Edge and the Wayback Machine.
 
 - Retry a failed local product image once before showing its topic symbol.
@@ -28,7 +32,7 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 - Replace The Hound’s globe with a local SVG based on the hand in the publisher’s start page mockup.
 
-- Link The Hound’s official static mockup and record the Windows and macOS package searches. Keep the generic icon and unconfirmed release fields pending publisher evidence.
+- Link The Hound’s official static mockup and record the Windows and macOS package searches. Keep unconfirmed release fields pending publisher evidence.
 
 - Verify LibreWolf branding and a saved login in the original The Hound presentation. Distinguish the historical Windows page from current platform claims and separate observed storage from restart behavior.
 

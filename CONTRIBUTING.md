@@ -58,3 +58,9 @@ Run `.venv/bin/python -m scripts.maintenance` for local reports. Read [the maint
 Add reader-facing changes under **Unreleased** in the [changelog](CHANGELOG.md). For a release, move those notes to a dated section, update VERSION and the README version link, then run the checks above. Commit the tested tree and create an annotated Git tag using the version prefixed with `v`. Publish the commit and tag together. If a published version needs a correction, make a new release and leave the existing tag in place.
 
 For site changes, follow the [public build, browser tests and compatibility policy](SITE.md). Confirm that Guide checks and Pages has completed its public verification step after pushing a release.
+
+### Catalog history
+
+After updating VERSION and before tagging, compare with the previous local annotated tag. For example, the 1.9.0 snapshot uses `python -m scripts.release_diff v1.8.2 2026-12-29`. Inspect the new file in reports, regenerate icon coverage, and run the tests. Preserve earlier snapshots. The comparison uses local Git objects and the working YAML files. No network is needed once the tag is available.
+
+Record a specific field citation in `data/evidence.json` only when the source appears on the same record and supports the field. Include platform or edition limitations in the guide. CI checks each documented field against the 1.9.0 baseline. Review a legitimate removal explicitly and document its reason before updating the regression test.
