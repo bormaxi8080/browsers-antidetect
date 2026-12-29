@@ -524,3 +524,20 @@ test("profile sections retain filters, warnings and family links", async ({page}
   await expect(page.locator(".panel .advisory")).toBeVisible()
   await expect(nav.getByText("Research")).toHaveCount(0)
 })
+
+test("ecosystem controls persist and releases reflect the download", async ({page}) => {
+  await page.goto("./#ecosystem")
+  await page.getByText("120%", {exact:true}).click()
+  await page.reload()
+  await expect(page.locator(".graph")).toHaveAttribute("style",/120%/)
+  await page.goto("./#ecosystem?view=timeline")
+  await page.locator("#timeline-year").selectOption("2004")
+  await expect(page.locator(".timeline")).toContainText("Firefox 1.0")
+  await page.goto("./#ecosystem?view=releases")
+  const rows = await (await page.request.get("./downloads/releases.json")).json()
+  for (const r of rows) {
+    const card = page.locator("main article").filter({hasText:r.label})
+    await expect(card).toContainText(r.version || "No observation")
+    await expect(card.locator("a")).toHaveAttribute("href", r.source)
+  }
+})

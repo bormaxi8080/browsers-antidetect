@@ -21,6 +21,12 @@ Zensical renders the guide. The portal build reads its section index, checks eve
 
 Share the static `resources/<id>/` URL. A URL fragment cannot supply product metadata to a crawler. The Python build supplies a shared fallback. After installing the locked Node dependencies and Chromium, run `node scripts/previews.mjs` to render a 1200 × 630 PNG per product. The browser test command runs this step automatically before the Pages artifact is uploaded. Rendering uses the local font and globe with network requests blocked.
 
+## Channel observations
+
+The [release tracker](https://browsers.osintech.dev/#ecosystem?view=releases) records UTC observation dates. Pages checks two official JSON feeds for three channels on pushes to main and daily at 06:43 UTC. A failed lookup retains the most recent valid observation from the published data or committed fallback. The UI also flags observations older than 48 hours. Scheduled builds never commit or change editorial reviews.
+
+For offline builds use the committed snapshot. To refresh locally, run `python -m scripts.channels` before building. Chrome for Testing is a separate distribution. The manual directory links to vendor pages for additional checks.
+
 ## Public files
 
 | File in the built site | Contents |

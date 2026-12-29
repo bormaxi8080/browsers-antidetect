@@ -204,7 +204,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 **High priority.** Extend the [ecosystem](https://browsers.osintech.dev/#ecosystem) with dated relationships.
 
 - [ ] Build **Browser DNA** with parent projects, upstream repositories, rendering and JavaScript engines, first releases, forks, developers, owners, engine transitions, end of support and successors. Distinguish forks, engine use, editions and corporate relationships.
-- [ ] Add graph zoom, year filtering, historical views, accessible text equivalents and links to product pages.
+- [x] Add graph text scaling, exact timeline year filtering and product links.
+- [ ] Add dated historical graph views and expand the text equivalents.
 - [ ] Build **Browser Ownership Intelligence** with company pages, developer, legal entity, parent, jurisdiction, founding year, acquisitions, related products, privacy policy, terms and dated sources. Preserve conflicting evidence and historical ownership.
 
 ### 1.14.0 — Release Tracker
@@ -212,7 +213,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 **High priority.** Extend the [release directory](docs/browsers/releases.md) and source maintenance workflow.
 
 - [ ] Cover Chrome, Chromium, Microsoft Edge, Firefox, Firefox ESR, Brave, Vivaldi, Opera, Tor Browser, Safari and WebKit. Track product, platform, channel, version, publication date, release URL and last source check.
-- [ ] Automate only stable official feeds. Use manual review otherwise. Keep scheduled dates, shipped versions, staged rollouts and installed builds distinct. Retain last known data with a visible stale flag when a feed fails.
+- [x] Track Chrome for Testing, Firefox and ESR with stale flags and last-known observations.
+- [ ] Extend automation only to stable official feeds. Use manual review otherwise. Keep scheduled dates, shipped versions, staged rollouts and installed builds distinct. Retain last known data with a visible stale flag when a feed fails.
 - [ ] Publish release history, a calendar, RSS, Atom, JSON and a comparison of source freshness.
 
 ### 1.15.0 — Research Library

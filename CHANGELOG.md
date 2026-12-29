@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Add graph text scaling, an exact timeline year filter and a channel tracker with dated observations.
+
 - Generate separate 1200 × 630 previews for static product pages before deployment.
 
 - Add focused profile sections, related resources and links to documented ecosystem relationships.

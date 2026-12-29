@@ -203,7 +203,10 @@ def assemble(out):
         path, _, fragment = section["href"].partition("#")
         catalog.require(not fragment or unquote(fragment) in anchors[path], f"Missing anchor {section['href']}")
     write_json(out / "sections.json", sections)
-    write_json(out / "ecosystem.json", ecosystem())
+    network = ecosystem()
+    network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
+    write_json(downloads / "releases.json", network["releases"])
+    write_json(out / "ecosystem.json", network)
     for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")

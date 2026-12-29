@@ -245,8 +245,8 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
-  return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="#quality">Data Quality &amp; Freshness</a></p>
+  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
     <p><a href="#changes">What’s new in the catalog</a></p>
@@ -457,6 +457,7 @@ function setup() {
   })
   document.addEventListener("change", e => {
     if (e.target.id === "group") location.hash = go({group:e.target.value})
+    if (e.target.id === "timeline-year") location.hash = go({year:e.target.value, decade:""})
     if (e.target.id === "node") location.hash = go({node:e.target.value})
     if (e.target.id === "sort") {
       updateQuery({sort:e.target.value})

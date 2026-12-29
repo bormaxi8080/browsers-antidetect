@@ -311,3 +311,5 @@ main.directory dd {margin:0;font-weight:600}
 .profile-sections a{padding-block:10px}
 .profile-sections [aria-current]{border-bottom:3px solid var(--green)}
 .panel li small{display:block;margin:3px 0 10px}
+
+.graph .edge{font-size:.86em}.graph .vertex,.graph .edge{overflow-wrap:anywhere}
