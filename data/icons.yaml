@@ -11,9 +11,6 @@ defaults:
 topics:
   hackers-arise-osint: book-open
   truth-hounds-guide: book-open
-  browser-harness: panels-top-left
-  browser-harness-js: chess-knight
-  browserbase-mcp-example: archive
   microsoft-playwright-mcp: plug
   mini-browser: panel-top
   playwright-computer-use: mouse-pointer-click
@@ -1384,3 +1381,30 @@ logos:
     usage: identification
     plate: light
     note: "Historical Adobe Flash Player 32 icon via Wikimedia Commons. SVG line endings normalized."
+
+  browser-harness:
+    format: png
+    source: "https://raw.githubusercontent.com/browser-use/media/a85a0eb082c412075dc67a2f7653e525771625b9/browser-harness/banner-ink.svg"
+    reviewed: "2026-12-29"
+    sha256: ee7ab678e613529e6728300169b87f16dbab3af442ba1170483a30562f584836
+    usage: identification
+    artwork: readme
+    note: "Browser Use Python README artwork. Thumbnail of the embedded static PNG only."
+
+  browser-harness-js:
+    format: png
+    source: "https://r2.browser-use.com/github/asbfgihsbfbaosfjla.png"
+    reviewed: "2026-12-29"
+    sha256: f1ea7a20a726259408730db8d42a3b00c33b8833bed7c3ab7891370a574b06e8
+    usage: identification
+    artwork: readme
+    note: "Browser Use JavaScript README artwork. Thumbnail of the edition-specific horse scene."
+
+  browserbase-mcp-example:
+    format: png
+    source: "https://raw.githubusercontent.com/browserbase/mcp-server-browserbase/3e6f53461949037d5e65dd425da3ceb1263f11d6/assets/cover.png"
+    reviewed: "2026-12-29"
+    sha256: 84b37e9451ba4800194875ef56db120ee7da02b68c50be36dadd139032bee233
+    usage: identification
+    artwork: readme
+    note: "Browserbase archived MCP example. Thumbnail of its own README cover."

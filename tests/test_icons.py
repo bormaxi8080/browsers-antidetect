@@ -202,6 +202,19 @@ class IconTests(unittest.TestCase):
             with self.subTest(fragment=fragment), self.assertRaises(ValueError):
                 icons.check_svg(svg.encode(), "test")
 
+    def test_readme_thumbnails_retain_provenance(self):
+        keys = {"browser-harness", "browser-harness-js", "browserbase-mcp-example"}
+        rows = [r for r in self.rows if r["icon"].get("artwork") == "readme"]
+        self.assertEqual({r["id"] for r in rows}, keys)
+        self.assertEqual(len({self.registry["logos"][k]["sha256"] for k in keys}), 3)
+        for key in keys:
+            meta = self.registry["logos"][key]
+            path = icons.MARKS / "automation" / (key + ".png")
+            self.assertLess(path.stat().st_size, 100_000)
+            for invalid in [{"artwork": "logo"}, {"note": ""}]:
+                with self.assertRaisesRegex(ValueError, "invalid artwork evidence"):
+                    icons.check_logo(key, meta | invalid, path)
+
     def test_historical_marks_are_product_specific(self):
         rows = {r["id"]: r for r in self.rows}
         for key, suffix in (("gecko", "250px-Mozillagecko-logo.svg.png"),

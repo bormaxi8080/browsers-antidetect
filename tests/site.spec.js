@@ -506,7 +506,7 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.17.2")
+  await expect(page.locator("main h2").first()).toContainText("1.18.0")
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -693,4 +693,20 @@ test("historical engine and player marks stay local across views", async ({page}
   const license = await page.request.get("./assets/gecko-LICENSE.txt")
   expect(license.ok()).toBeTruthy()
   expect(await license.text()).toContain("MOZILLA PUBLIC LICENSE")
+})
+
+test("README thumbnails identify the correct edition across views", async ({page}) => {
+  const ids = ["browser-harness", "browser-harness-js", "browserbase-mcp-example"]
+  for (const id of ids) {
+    for (const route of ["catalog?q=" + id, "catalog?q=" + id + "&view=list",
+      "compare?ids=" + ids.join(","), "resource/" + id + "?section=sources"]) {
+      await page.goto("./#" + route)
+      const img = page.locator(`main img[data-artwork="readme"][data-mark="${id}"]`).first()
+      await expect(img).toBeVisible()
+      await expect(img).toHaveAttribute("src", "assets/marks/automation/" + id + ".png")
+      await expect(img).toHaveCSS("object-fit", "cover")
+      await img.evaluate(el => el.decode())
+    }
+    await expect(page.locator(".panel")).toContainText("standalone logo remains unverified")
+  }
 })

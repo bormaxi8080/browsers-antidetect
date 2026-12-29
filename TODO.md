@@ -370,14 +370,15 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 ## Product artwork
 
 - [x] Recheck all 35 topic cards in 1.17.1. Restore the historical Gecko emblem and Flash Player 32 icon. Keep the 13 reference symbols intentional.
-- [ ] Revisit the [20 unresolved identities and primary sources](reports/2026-12-29/artwork-1.17.2.md#pending) when standalone artwork appears. Include Blink, JavaScriptCore and MDN Browser Compat Data. Confirm the two Browser Harness editions separately. A shared motif in banner art alone is insufficient.
+- [x] Revisit the [20 unresolved identities and primary sources](reports/2026-12-29/artwork-1.17.2.md#pending) when standalone artwork appears. Include Blink, JavaScriptCore and MDN Browser Compat Data. Confirm the two Browser Harness editions separately. A shared motif in banner art alone is insufficient.
 
 - [ ] Track explicit reuse terms for the Linked Helper compact site mark. The [artwork review](web/ASSETS.md#december-2026-icon-review) documents its identification-only use.
 
 - [x] Review the [37 remaining topic entries](web/ASSETS.md#29-december-2026-follow-up). Identify HyperAgent, ROM and Public API Lists. Check the public release pages for Browserbase MCP, Selenium Wire and JA3.
 - [ ] Track separate icon files for HyperAgent and ROM and explicit artwork terms for the Public API Lists avatar.
 - [x] Separate 13 intentional reference symbols from 21 unresolved artwork requests. Validate one decision per topic in CI.
-- [ ] Recheck [remaining topic symbols](reports/icon-coverage.md#records-using-symbols) when maintainers publish dedicated artwork. Prioritize Browser Harness and its JS edition, mini-browser, the Browserbase example, Playwright MCP and Computer Use, Puppeteer examples, Selenium Wire, vibetest-mcp, Beautiful Soup, Firecrawl Simple, Readability, ScrapeServ, WebMainBench, OpenWPM, JA3 and Browser Versions. Keep unrelated publisher, dependency and sponsor marks out of product cards.
+- [ ] Follow up on the [20 standalone marks](reports/2026-12-29/artwork-1.18.0.md). Browser Harness, Browser Harness JS and the archived Browserbase MCP example use edition-specific illustrations until dedicated marks can be confirmed.
+- [ ] Recheck [remaining topic symbols](reports/icon-coverage.md#records-using-symbols) when maintainers publish dedicated artwork. Prioritize mini-browser, Playwright MCP and Computer Use, Puppeteer examples, Selenium Wire, vibetest-mcp, Beautiful Soup, Firecrawl Simple, Readability, ScrapeServ, WebMainBench, OpenWPM, JA3 and Browser Versions. Keep unrelated publisher, dependency and sponsor marks out of product cards.
 
 - [x] Upgrade Arc, MoreLogin, lxml, Google Search and Chrome VersionHistory with [publisher artwork](web/ASSETS.md#small-image-review).
 - [ ] Find larger originals for Bing, Marginalia, Mojeek, Tsurugi Linux and the Wayback Machine. Check for higher resolution replacement symbols for isbot, CreepJS and Resurrect Pages. The isbot banner includes animated HTML and cannot be embedded as a static logo. Prefer standalone artwork over wide wordmarks for Blacklight, CUAWright and Trafilatura when a publisher supplies it.

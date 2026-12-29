@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.18.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.18.0) · 2026-12-29
+
+- Review 20 unresolved identities against repository history, registries and project pages. Use three distinct README illustrations and identify them in the Sources tab and catalog download.
+- Keep the search for standalone marks open in the [artwork review](reports/2026-12-29/artwork-1.18.0.md).
+
 ## [1.17.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.2) · 2026-12-29
 
 - Review 35 topic symbols and add historical Gecko and Adobe Flash Player marks. Keep 20 unresolved product images and 13 reference symbols separate in the [review](reports/2026-12-29/artwork-1.17.2.md).

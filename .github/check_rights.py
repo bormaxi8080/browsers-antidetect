@@ -12,6 +12,8 @@ REQUIRED = [
     "web/assets/lucide-LICENSE.txt",
     "web/assets/kiwi-LICENSE.txt",
     "web/assets/gecko-LICENSE.txt",
+    "web/assets/browserbase-LICENSE.txt",
+    "web/assets/browser-use-LICENSE.txt",
     "web/assets/flags/LICENSE.txt",
     "web/assets/madify-LICENSE.txt"
 ]

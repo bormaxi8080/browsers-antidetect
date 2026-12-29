@@ -39,8 +39,9 @@ function topicMark(r) {
 
 function mark(r) {
   if (!r.icon?.src) return topicMark(r)
+  const credit = r.icon.artwork === "readme" ? 'data-artwork="readme" title="Project README illustration"' : ""
   return `<img class="mark plate-${r.icon.plate}" alt="" width="44" height="44"
-    data-mark="${r.id}" src="${h(r.icon.src)}">`
+    data-mark="${r.id}" ${credit} src="${h(r.icon.src)}">`
 }
 
 // The capture listener also covers cards added after a search or route change.
@@ -260,6 +261,7 @@ function detail(r) {
       `<a href="${h(link("resource/"+r.id,{...params,section:k === "overview" ? "" : k}))}"
       ${current === k ? 'aria-current="page"' : ""}>${k[0].toUpperCase()+k.slice(1)}</a>`).join("")}</nav>
     ${current === "sources" ? "<h2>Sources and evidence</h2>" : ""}
+    ${current === "sources" && r.icon.artwork === "readme" ? "<p>The thumbnail shows artwork from the project README. A standalone logo remains unverified.</p>" : ""}
     <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
     ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h([v.platforms.join(", "), v.engine, v.javascript].filter(Boolean).join(" · "))}</p>`).join("")}` : ""}

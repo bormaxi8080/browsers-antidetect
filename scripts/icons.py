@@ -65,11 +65,13 @@ def validate_image(raw, kind, key):
 
 
 def check_logo(key, info, path):
-    require(isinstance(info, dict) and FIELDS <= info.keys() <= FIELDS | {"plate", "note"},
+    require(isinstance(info, dict) and FIELDS <= info.keys() <= FIELDS | {"plate", "note", "artwork"},
             f"{key} invalid logo metadata")
     require(info["format"] in FORMATS, f"{key} invalid format")
     require(info["usage"] == "identification" and source_url(info["source"]), f"{key} invalid source or usage")
     require(info.get("plate", "none") in {"none", "light", "dark"}, f"{key} invalid plate")
+    if "artwork" in info:
+        require(info["artwork"] == "readme" and info.get("note"), f"{key} invalid artwork evidence")
     reviewed = date.fromisoformat(info["reviewed"])
     require(reviewed <= datetime.now(ZoneInfo("Asia/Almaty")).date(), f"{key} future review")
     require(path.is_file() and not path.is_symlink(), f"{key} missing local file")
@@ -104,6 +106,8 @@ def assign(records, registry=None, root=MARKS):
             check_logo(key, meta, path)
             used.add(path)
             icon.update(src=f"assets/marks/{group}/{path.name}", plate=meta.get("plate", "none"))
+            if "artwork" in meta:
+                icon["artwork"] = meta["artwork"]
         record["icon"] = icon
     files = {path for path in root.rglob("*") if path.is_file() and not path.name.startswith(".")}
     require(files == used, f"Unregistered logo files {files - used}")
@@ -148,6 +152,10 @@ def report(data):
              "| Group | Product or project images | Topic symbols | Total |", "| --- | ---: | ---: | ---: |"]
     for slug, counts in stats["groups"].items():
         lines.append(f"| {GROUPS[slug]} | {counts['logos']} | {counts['topics']} | {sum(counts.values())} |")
+    covers = [r["name"] for r in data["records"] if r["icon"].get("artwork") == "readme"]
+    if covers:
+        lines += ["", f"Project images include {len(covers)} README illustrations for "
+                  + ", ".join(covers) + ". Separate logos remain unverified."]
     lines += ["", "## Records using symbols", "",
               f"{pending} await project artwork. {len(decisions) - pending} use reference symbols by design. "
               "Each source link opens the catalogued resource.", "",

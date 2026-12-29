@@ -123,3 +123,14 @@ These marks identify products in editorial profiles. The respective owners retai
 - [Adobe Flash Player 32](https://commons.wikimedia.org/wiki/File:Adobe_Flash_Player_32.svg) uses Adobe’s plug-in icon. Only SVG line endings changed. Commons identifies the design as simple shapes. Adobe retains its trademark. The icon identifies the retired player, without linking to an installer.
 
 See the [review of 35 cards](../reports/2026-12-29/artwork-1.17.2.md) for the retained symbols.
+
+## README illustrations
+
+The catalog download sets `icon.artwork` to `readme` for a project illustration. It is optional and applies only to these thumbnails. The site labels them in the Sources tab. The API v1 export continues to omit artwork. A missing image falls back to the local topic sprite.
+
+The three local PNG thumbnails preserve the source aspect ratio at 310 pixels wide. CSS frames the illustration inside the square card. The images identify the respective projects and imply no endorsement. See [the registry](../data/icons.yaml) for direct sources and local hashes.
+
+- Browser Use, copyright 2026. [Python](https://github.com/browser-use/browser-harness/tree/c65052db6345c6225418da1ef6d955ebdc6c9f59) uses the static PNG embedded in its banner. No animation or SVG code ships. [JavaScript](https://github.com/browser-use/browser-harness-js/tree/10aaae50f14b6f8e23155a2f79161022680eb7fb) uses its own horse illustration. The [MIT notice](assets/browser-use-LICENSE.txt) covers the repositories. The media is hosted separately and these references confer no independent artwork license.
+- Browserbase, [archived MCP reference implementation](https://github.com/browserbase/mcp-server-browserbase/tree/3e6f53461949037d5e65dd425da3ceb1263f11d6). The catalog displays the illustration on the right of its cover. [Apache 2.0 repository license and notices](assets/browserbase-LICENSE.txt).
+
+[Review evidence and unresolved standalone logos](../reports/2026-12-29/artwork-1.18.0.md).
