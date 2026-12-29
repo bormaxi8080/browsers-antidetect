@@ -39,3 +39,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.9.0) | Field history | Inspect catalog changes and follow sources for individual fields. |
 | [1.10.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.10.0) | Public API | Download static product data, checksums and dated channel observations. |
 | [1.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.11.0) | Browser DNA and release history | Trace documented forks and editions, compare four Android browsers and follow 16 channels via RSS or Atom. |
+| [1.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.12.0) | Android releases and lineage | Open product-specific observations from Browser DNA and distinguish release tags from package builds. |

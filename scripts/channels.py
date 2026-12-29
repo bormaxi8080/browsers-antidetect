@@ -2,7 +2,7 @@
 from datetime import date, datetime, timezone
 from http.client import HTTPException
 import json
-from email.utils import format_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 from xml.etree import ElementTree as ET
 from pathlib import Path
 import re
@@ -18,6 +18,14 @@ EDGE = "https://edgeupdates.microsoft.com/api/products?view=enterprise"
 BRAVE = "https://api.github.com/repos/brave/brave-browser/releases/latest"
 WIN64 = "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/stable/versions/all/releases?pageSize=5"
 TOR = "https://aus1.torproject.org/torbrowser/update_3/release/download-"
+OPERA = "https://blogs.opera.com/desktop/feed/"
+VIVALDI = "https://vivaldi.com/blog/desktop/feed/"
+ANDROID = {
+    "https://github.com/fork-maintainers/iceraven-browser/releases.atom": ("iceraven", "Iceraven", "iceraven-"),
+    "https://github.com/anthonycr/Lightning-Browser/releases.atom": ("lightning-browser", "Lightning Browser", "v"),
+}
+XML = {OPERA, VIVALDI, *ANDROID}
+PLATFORMS = {"mac": "macOS x64", "mac_arm64": "macOS ARM64", "linux": "Linux", "android": "Android"}
 FEEDS = {
     "chrome-for-testing": ("Chrome for Testing · Stable", CHROME, ("channels", "Stable", "version")),
     "firefox": ("Firefox · Release", FIREFOX, ("LATEST_FIREFOX_VERSION",)),
@@ -31,10 +39,17 @@ FEEDS = {
     **{"edge-" + ch.lower(): ("Edge · " + ch + " · Windows x64", EDGE, (ch,))
        for ch in ("Stable", "Beta", "Dev")},
     "brave": ("Brave · Latest GitHub release", BRAVE, ()),
+    **{"chrome-" + platform.replace("_", "-"): ("Chrome · Stable · " + label, WIN64.replace("win64", platform), ())
+       for platform, label in PLATFORMS.items()},
+    **{key: (name + " · Android · GitHub tag", url, (prefix,))
+       for url, (key, name, prefix) in ANDROID.items()},
+    **{"opera-" + ch: ("Opera · Desktop · " + ch.title() + " posts", OPERA, (ch,))
+       for ch in ("stable", "developer")},
+    "vivaldi-snapshot": ("Vivaldi · Desktop Snapshot posts", VIVALDI, ()),
     "tor-linux": ("Tor Browser · Linux x64", TOR + "linux-x86_64.json", ("version",)),
     "tor-windows": ("Tor Browser · Windows x64", TOR + "windows-x86_64.json", ("version",)),
 }
-ERRORS = (OSError, HTTPException, ValueError, TypeError, KeyError, AttributeError)
+ERRORS = (ET.ParseError, OverflowError, IndexError, OSError, HTTPException, ValueError, TypeError, KeyError, AttributeError)
 
 
 def valid(value):
@@ -45,16 +60,51 @@ def read_feed(url):
     if url not in {entry[1] for entry in FEEDS.values()}:
         raise ValueError("Unknown feed")
     with urlopen(Request(url, headers={"User-Agent": AGENT}), timeout=12) as response:
-        return response.status, json.loads(response.read(2_000_000))
+        raw = response.read(2_000_000)
+        return response.status, ET.fromstring(raw) if url in XML else json.loads(raw)
+
+
+def announcement(url, payload, path):
+    """Accept only publisher links and explicit version markers in feed order."""
+    if url in ANDROID:
+        base = url.removesuffix(".atom") + "/tag/" + path[0]
+        for entry in payload.findall("{http://www.w3.org/2005/Atom}entry"):
+            link = entry.find("{*}link[@rel='alternate']")
+            href = link.get("href", "") if link is not None else ""
+            version = href.removeprefix(base)
+            if href.startswith(base) and re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version) and valid(version):
+                updated = datetime.fromisoformat(entry.findtext("{*}updated", ""))
+                return version, {"entryUpdated": updated.date().isoformat(), "releaseUrl": href}
+    else:
+        pattern = (r"Opera ([0-9]+(?:\.[0-9]+){3}) " + path[0] + " update" if url == OPERA
+                   else r".*Desktop Snapshot ([0-9]+\.[0-9]+)")
+        for item in payload.findall("channel/item"):
+            match = re.fullmatch(pattern, item.findtext("title", ""), re.I)
+            href = item.findtext("link", "")
+            if match and href.startswith(url.removesuffix("feed/")):
+                stamp = parsedate_to_datetime(item.findtext("pubDate", ""))
+                return match[1], {"published": stamp.astimezone(timezone.utc).date().isoformat(),
+                                  "releaseUrl": href}
+    raise ValueError("No matching release announcement")
+
+
+def product(key):
+    if key in ("chrome-for-testing", "firefox-developer"):
+        return "chrome-for-testing" if key == "chrome-for-testing" else "firefox-developer-edition"
+    return {"chrome": "google-chrome", "testing": "chrome-for-testing", "firefox": "mozilla-firefox",
+            "tor": "tor-browser", "edge": "microsoft-edge", "lightning": "lightning-browser"}.get(
+                key.split("-")[0], key.split("-")[0])
 
 
 def parse(url, payload, path):
+    if url in XML:
+        return announcement(url, payload, path)
     if url == EDGE:
         rows = [r for product in payload if product["Product"] == path[0] for r in product["Releases"]
                 if r["Platform"] == "Windows" and r["Architecture"] == "x64"]
         latest = max(rows, key=lambda r: datetime.fromisoformat(r["PublishedTime"]))
         return latest["ProductVersion"], {"published": latest["PublishedTime"][:10]}
-    if url == WIN64:
+    if url.startswith("https://versionhistory.googleapis.com/"):
         active = [r for r in payload["releases"] if not r["serving"].get("endTime")
                   and 0 < r["fraction"] <= 1]
         latest = max(active, key=lambda r: datetime.fromisoformat(r["serving"]["startTime"]))
@@ -72,7 +122,7 @@ def parse(url, payload, path):
 def refresh(previous, day, fetch=read_feed):
     results, cache = [], {}
     for key, (label, url, path) in FEEDS.items():
-        row = dict(id=key, label=label, source=url, version=None, checked=None, stale=True)
+        row = dict(id=key, product=product(key), label=label, source=url, version=None, checked=None, stale=True)
         history = set()
         for old in previous:
             if not isinstance(old, dict) or old.get("id") != key or not valid(old.get("version")):
@@ -99,7 +149,7 @@ def refresh(previous, day, fetch=read_feed):
             status, value = cache[url]
             if status == 200:
                 value, extra = parse(url, value, path)
-                if valid(value):
+                if valid(value) and all(date.fromisoformat(extra[k]) <= day for k in ("published", "entryUpdated", "servingSince") if k in extra):
                     row.update(version=value, checked=day.isoformat(), stale=False, **extra)
         except ERRORS:
             pass

@@ -505,7 +505,7 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.11.0")
+  await expect(page.locator("main h2").first()).toContainText("1.12.0")
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -539,7 +539,7 @@ test("ecosystem controls persist and releases reflect the download", async ({pag
   for (const r of rows) {
     const card = page.locator("main article").filter({hasText:r.label})
     await expect(card).toContainText(r.version || "No observation")
-    await expect(card.locator("a")).toHaveAttribute("href", r.source)
+    await expect(card.locator("a.more")).toHaveAttribute("href", r.source)
   }
 })
 
@@ -555,4 +555,15 @@ test("Browser DNA separates editions from forks and supports direct links", asyn
   await page.reload()
   await expect(page.locator(".panel")).toContainText("is an edition of")
   await expect(page.locator(".panel")).toContainText("SpiderMonkey")
+})
+
+test("Android DNA links to tag observations and back", async ({page}) => {
+  await page.goto("./#ecosystem?view=dna&browser=iceraven")
+  await expect(page.locator(".panel")).toContainText("Fenix 162.0")
+  await page.locator(".panel").getByRole("link",{name:"Release tracker"}).click()
+  await expect(page.locator("main article")).toHaveCount(1)
+  await expect(page.locator("main article")).toContainText("Iceraven")
+  await page.reload()
+  await page.locator("main article").getByText("Browser DNA").click()
+  await expect(page.locator("#dna-browser")).toHaveValue("iceraven")
 })

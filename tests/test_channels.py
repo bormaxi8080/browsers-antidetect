@@ -38,6 +38,38 @@ class Channels(TestCase):
         self.assertTrue(channels.valid("163.0b7"))
         self.assertTrue(channels.valid("164.0a1"))
 
+    def test_release_feeds_and_product_ids(self):
+        from scripts import portal
+        from xml.etree import ElementTree as ET
+        ids = {r["id"] for r in portal.dataset()["records"] if r["group"] == "browsers"}
+        self.assertTrue(all(channels.product(key) in ids for key in channels.FEEDS))
+        url = channels.FEEDS["iceraven"][1]
+        base = url.removesuffix(".atom") + "/tag/iceraven-"
+        def feed(href):
+            return ET.fromstring(f'<feed xmlns="http://www.w3.org/2005/Atom"><entry>'
+                                 f'<link rel="alternate" href="{href}"/><updated>2026-12-14T12:00:00Z</updated>'
+                                 '</entry></feed>')
+        for bad in ("https://example.org/2.55.0", base+"2.55.0-rc", base+"2.55.0/foo"):
+            with self.assertRaises(ValueError):
+                channels.parse(url, feed(bad), ("iceraven-",))
+        version, info = channels.parse(url, feed(base+"2.55.0"), ("iceraven-",))
+        self.assertEqual((version, info["entryUpdated"]), ("2.55.0", "2026-12-14"))
+        self.assertNotIn("published", info)
+
+    def test_desktop_posts_require_explicit_channel_and_version(self):
+        from xml.etree import ElementTree as ET
+        for url, path, name, version in (
+            (channels.OPERA, ("stable",), "Opera 142.0.6098.63 stable update", "142.0.6098.63"),
+            (channels.VIVALDI, (), "Fixes — Desktop Snapshot 4255.6", "4255.6")
+        ):
+            data = ET.fromstring(f'<rss><channel><item><title>{name}</title>'
+                                 f'<link>{url.removesuffix("feed/")}release/</link>'
+                                 '<pubDate>Fri, 18 Dec 2026 11:44:17 +0000</pubDate></item></channel></rss>')
+            self.assertEqual(channels.parse(url, data, path)[0], version)
+            data.find(".//title").text = "Opera 143 developer"
+            with self.assertRaises(ValueError):
+                channels.parse(url, data, path)
+
     def test_history_and_syndication(self):
         import tempfile
         from pathlib import Path

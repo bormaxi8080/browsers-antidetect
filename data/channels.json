@@ -1,6 +1,7 @@
 [
   {
     "id": "chrome-for-testing",
+    "product": "chrome-for-testing",
     "label": "Chrome for Testing · Stable",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "159.0.8154.112",
@@ -15,6 +16,7 @@
   },
   {
     "id": "firefox",
+    "product": "mozilla-firefox",
     "label": "Firefox · Release",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "162.0.2",
@@ -29,6 +31,7 @@
   },
   {
     "id": "firefox-esr",
+    "product": "mozilla-firefox",
     "label": "Firefox · ESR",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "153.9.0esr",
@@ -43,6 +46,7 @@
   },
   {
     "id": "firefox-beta",
+    "product": "mozilla-firefox",
     "label": "Firefox · Beta",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "163.0b7",
@@ -57,6 +61,7 @@
   },
   {
     "id": "firefox-developer",
+    "product": "firefox-developer-edition",
     "label": "Firefox · Developer Edition",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "163.0b7",
@@ -71,6 +76,7 @@
   },
   {
     "id": "firefox-nightly",
+    "product": "mozilla-firefox",
     "label": "Firefox · Nightly",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "164.0a1",
@@ -85,6 +91,7 @@
   },
   {
     "id": "testing-beta",
+    "product": "chrome-for-testing",
     "label": "Chrome for Testing · Beta",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "161.0.8219.4",
@@ -99,6 +106,7 @@
   },
   {
     "id": "testing-dev",
+    "product": "chrome-for-testing",
     "label": "Chrome for Testing · Dev",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "162.0.8222.0",
@@ -113,6 +121,7 @@
   },
   {
     "id": "testing-canary",
+    "product": "chrome-for-testing",
     "label": "Chrome for Testing · Canary",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "162.0.8246.0",
@@ -127,6 +136,7 @@
   },
   {
     "id": "chrome-win64",
+    "product": "google-chrome",
     "label": "Chrome · Stable · Windows x64",
     "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/stable/versions/all/releases?pageSize=5",
     "version": "159.0.8154.113",
@@ -143,6 +153,7 @@
   },
   {
     "id": "edge-stable",
+    "product": "microsoft-edge",
     "label": "Edge · Stable · Windows x64",
     "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
     "version": "159.0.4402.78",
@@ -158,6 +169,7 @@
   },
   {
     "id": "edge-beta",
+    "product": "microsoft-edge",
     "label": "Edge · Beta · Windows x64",
     "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
     "version": "160.0.4443.35",
@@ -173,6 +185,7 @@
   },
   {
     "id": "edge-dev",
+    "product": "microsoft-edge",
     "label": "Edge · Dev · Windows x64",
     "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
     "version": "161.0.4465.0",
@@ -188,12 +201,12 @@
   },
   {
     "id": "brave",
+    "product": "brave",
     "label": "Brave · Latest GitHub release",
     "source": "https://api.github.com/repos/brave/brave-browser/releases/latest",
     "version": "1.101.68",
     "checked": "2026-12-29",
-    "stale": false,
-    "published": "2026-12-22",
+    "stale": true,
     "history": [
       {
         "seen": "2026-12-29",
@@ -202,7 +215,161 @@
     ]
   },
   {
+    "id": "chrome-mac",
+    "product": "google-chrome",
+    "label": "Chrome · Stable · macOS x64",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/mac/channels/stable/versions/all/releases?pageSize=5",
+    "version": "159.0.8154.113",
+    "checked": "2026-12-29",
+    "stale": false,
+    "servingSince": "2026-12-21",
+    "fraction": 0.99,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "159.0.8154.113"
+      }
+    ]
+  },
+  {
+    "id": "chrome-mac-arm64",
+    "product": "google-chrome",
+    "label": "Chrome · Stable · macOS ARM64",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/mac_arm64/channels/stable/versions/all/releases?pageSize=5",
+    "version": "159.0.8154.113",
+    "checked": "2026-12-29",
+    "stale": false,
+    "servingSince": "2026-12-21",
+    "fraction": 0.99,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "159.0.8154.113"
+      }
+    ]
+  },
+  {
+    "id": "chrome-linux",
+    "product": "google-chrome",
+    "label": "Chrome · Stable · Linux",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/linux/channels/stable/versions/all/releases?pageSize=5",
+    "version": "159.0.8154.112",
+    "checked": "2026-12-29",
+    "stale": false,
+    "servingSince": "2026-12-17",
+    "fraction": 1,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "159.0.8154.112"
+      }
+    ]
+  },
+  {
+    "id": "chrome-android",
+    "product": "google-chrome",
+    "label": "Chrome · Stable · Android",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/android/channels/stable/versions/all/releases?pageSize=5",
+    "version": "159.0.8154.112",
+    "checked": "2026-12-29",
+    "stale": false,
+    "servingSince": "2026-12-21",
+    "fraction": 0.995,
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "159.0.8154.112"
+      }
+    ]
+  },
+  {
+    "id": "iceraven",
+    "product": "iceraven",
+    "label": "Iceraven · Android · GitHub tag",
+    "source": "https://github.com/fork-maintainers/iceraven-browser/releases.atom",
+    "version": "2.55.0",
+    "checked": "2026-12-29",
+    "stale": false,
+    "entryUpdated": "2026-12-14",
+    "releaseUrl": "https://github.com/fork-maintainers/iceraven-browser/releases/tag/iceraven-2.55.0",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "2.55.0"
+      }
+    ]
+  },
+  {
+    "id": "lightning-browser",
+    "product": "lightning-browser",
+    "label": "Lightning Browser · Android · GitHub tag",
+    "source": "https://github.com/anthonycr/Lightning-Browser/releases.atom",
+    "version": "5.1.0",
+    "checked": "2026-12-29",
+    "stale": false,
+    "entryUpdated": "2019-10-01",
+    "releaseUrl": "https://github.com/anthonycr/Lightning-Browser/releases/tag/v5.1.0",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "5.1.0"
+      }
+    ]
+  },
+  {
+    "id": "opera-stable",
+    "product": "opera",
+    "label": "Opera · Desktop · Stable posts",
+    "source": "https://blogs.opera.com/desktop/feed/",
+    "version": "142.0.6098.63",
+    "checked": "2026-12-29",
+    "stale": false,
+    "published": "2026-12-22",
+    "releaseUrl": "https://blogs.opera.com/desktop/2026/12/opera-142-0-6098-63-stable-update/",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "142.0.6098.63"
+      }
+    ]
+  },
+  {
+    "id": "opera-developer",
+    "product": "opera",
+    "label": "Opera · Desktop · Developer posts",
+    "source": "https://blogs.opera.com/desktop/feed/",
+    "version": "144.0.6129.0",
+    "checked": "2026-12-29",
+    "stale": false,
+    "published": "2026-12-29",
+    "releaseUrl": "https://blogs.opera.com/desktop/2026/12/opera-144-0-6129-0-developer-update/",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "144.0.6129.0"
+      }
+    ]
+  },
+  {
+    "id": "vivaldi-snapshot",
+    "product": "vivaldi",
+    "label": "Vivaldi · Desktop Snapshot posts",
+    "source": "https://vivaldi.com/blog/desktop/feed/",
+    "version": "4255.6",
+    "checked": "2026-12-29",
+    "stale": false,
+    "published": "2026-12-18",
+    "releaseUrl": "https://vivaldi.com/blog/desktop/friday-fixes-desktop-snapshot-4255-6/",
+    "history": [
+      {
+        "seen": "2026-12-29",
+        "version": "4255.6"
+      }
+    ]
+  },
+  {
     "id": "tor-linux",
+    "product": "tor-browser",
     "label": "Tor Browser · Linux x64",
     "source": "https://aus1.torproject.org/torbrowser/update_3/release/download-linux-x86_64.json",
     "version": "16.0.4",
@@ -217,6 +384,7 @@
   },
   {
     "id": "tor-windows",
+    "product": "tor-browser",
     "label": "Tor Browser · Windows x64",
     "source": "https://aus1.torproject.org/torbrowser/update_3/release/download-windows-x86_64.json",
     "version": "16.0.4",

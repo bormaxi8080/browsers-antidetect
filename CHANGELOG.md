@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.12.0) · 2026-12-29
+
+- Connect Browser DNA and product-specific release history. Track 25 channels including four additional Chrome platforms, Android tags and desktop announcements.
+
 - Add Iceraven, trace Lightning to its F-Droid flavor and document five more Browser DNA links.
 
 ## [1.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.11.0) · 2026-12-29

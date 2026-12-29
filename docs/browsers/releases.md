@@ -61,3 +61,12 @@ For automated tests, read [Playwright’s release notes](https://playwright.dev/
 | Evidence | Local version observation, publisher’s release URL, date checked and any unknowns |
 
 [Find a browser](directory.md) · [Read engine documentation](engine-documentation.md) · [Compare WebKit with Safari](../automation/webkit-and-safari.md)
+
+## Reading the automated tracker
+
+[Release tracker](https://browsers.osintech.dev/#ecosystem?view=releases) links observations to Browser DNA through catalog product IDs. Use the tracker link on a DNA page to isolate that product.
+
+- Chrome desktop and Android rows show one recent active segment per platform. A rollout fraction applies to that segment only.
+- [Opera Desktop](https://blogs.opera.com/desktop/feed/) rows require an explicit four-part stable or developer update title. [Vivaldi Desktop](https://vivaldi.com/blog/desktop/feed/) snapshots use the short build number in the headline. Major announcements and stable Vivaldi posts can omit full versions. Check those manually.
+- [Iceraven](https://github.com/fork-maintainers/iceraven-browser/releases.atom) and [Lightning](https://github.com/anthonycr/Lightning-Browser/releases.atom) use the first matching numeric release tag in publisher feed order. The Atom entry update time can change after publication. A source tag can exist without an APK.
+- A stale result preserves the last known version and check date. A recent check can still return an old release.

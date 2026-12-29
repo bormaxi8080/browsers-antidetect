@@ -53,17 +53,23 @@ function timeline(events, params) {
       <a href="guide/browsers/releases/">Release sources</a></div>`
 }
 
-function releases(db, data) {
-  const feed = data.releases || []
+function releases(db, data, params) {
+  const all = data.releases || []
+  const selected = db.records.find(r => r.id === params.browser && all.some(row => row.product === r.id))
+  const feed = selected ? all.filter(row => row.product === selected.id) : all
   const manual = ["chromium","vivaldi","opera","apple-safari","webkit"]
   const history = feed.flatMap(row => (row.history || []).map(e => ({...e,label:row.label})))
     .sort((a,b) => b.seen.localeCompare(a.seen))
-  return `<p>Feed observations show the version reported when checked. Release dates, installed versions and rollout coverage can differ.</p>
+  return `${selected ? `<p>${h(selected.name)} · <a href="#ecosystem?view=releases">All channels</a></p>` : ""}
+    <p>Feed observations show the version reported when checked. Release dates, installed versions and rollout coverage can differ.</p>
     <div class="files">${feed.map(item => `<article class="item"><h3>${h(item.label)}</h3><p>${h(item.version || "No observation")}</p>
       ${item.published ? `<p>Published ${h(item.published)}</p>` : ""}
       ${item.servingSince ? `<p>Serving since ${h(item.servingSince)} · ${(item.fraction*100).toFixed(2)}% of this feed segment</p>` : ""}
+      ${item.entryUpdated ? `<p>Tag entry updated ${h(item.entryUpdated)}</p>` : ""}
       <p>Checked · ${h(item.checked || "Awaiting check")}${item.stale || Date.now()-Date.parse(item.checked)>172800000 ? " · Stale" : ""}</p>
-      <a class="more" href="${h(item.source)}">Official feed ↗</a></article>`).join("")}</div>
+      <a class="more" href="${h(item.source)}">Official feed ↗</a>
+      ${item.releaseUrl ? ` · <a href="${h(item.releaseUrl)}">Release post ↗</a>` : ""}
+      ${item.product ? ` · <a href="${h(link("ecosystem",{view:"dna",browser:item.product}))}">Browser DNA</a>` : ""}</article>`).join("")}</div>
     <p><a href="downloads/releases.rss">RSS</a> · <a href="downloads/releases.atom">Atom</a> · <a href="downloads/releases.json">Download observations</a> · <a href="guide/browsers/releases/">Release sources</a></p>
     <details><summary>Observation history</summary>
     <p>First observed dates in UTC. Up to 30 versions per channel.</p>
@@ -94,7 +100,7 @@ function statistics(db) {
     <a class="more" href="downloads/statistics.json" download>Download statistics ↓</a>`
 }
 
-function dna(records, edges, params) {
+function dna(records, edges, params, releases = []) {
   const browsers = records.filter(r => r.group === "browsers")
   const byId = new Map(browsers.map(r => [r.id,r]))
   const r = byId.get(params.browser) || byId.get("mozilla-firefox") || browsers[0]
@@ -106,6 +112,7 @@ function dna(records, edges, params) {
       `<li>${profile(e.child)} ${verbs[e.kind]} ${profile(e.parent)} · ${h(e.scope)}
         · <a href="${h(e.source)}">Source</a> · Reviewed ${h(e.reviewed)}</li>`).join("")}</ul>` : ""
   }
+  const tracked = releases.filter(row => row.product === r.id)
   const lineage = section("child","Upstream") + section("parent","Downstream")
   const variants = r.details.variants || []
   return `<label>Browser <select class="box" id="dna-browser">${browsers.map(b =>
@@ -115,6 +122,8 @@ function dna(records, edges, params) {
     <div class="links"><a href="#resource/${h(r.id)}">Product profile</a>
     ${r.github ? `<a href="${h(r.github)}">GitHub</a>` : ""}
     <a href="${h(r.guide)}">Field guide</a></div>
+    ${tracked.length ? `<h3><a href="${h(link("ecosystem",{view:"releases",browser:r.id}))}">Release tracker</a></h3>
+    <ul>${tracked.map(row => `<li>${h(row.label)} · ${h(row.version || "No observation")} · ${h(row.checked || "Awaiting check")}${row.stale || Date.now()-Date.parse(row.checked)>172800000 ? " · Stale" : ""}</li>`).join("")}</ul>` : ""}
     <h3>Rendering and JavaScript</h3>
     ${variants.length ? `<ul>${variants.map(v => `<li>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unverified")} · ${h(v.javascript || "JavaScript runtime unverified")}</li>`).join("")}</ul>` : h(r.engine || "No reviewed platform data.")}
     ${lineage || "<p>No reviewed upstream or downstream links yet.</p>"}
@@ -123,8 +132,8 @@ function dna(records, edges, params) {
 
 export function ecosystem(db, data, params) {
   const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
-  const content = view === "dna" ? dna(db.records,data.dna,params) : view === "statistics" ? statistics(db) :
-    view === "releases" ? releases(db,data) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
+  const content = view === "dna" ? dna(db.records,data.dna,params,data.releases) : view === "statistics" ? statistics(db) :
+    view === "releases" ? releases(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
   return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
     <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>
       `<a href="#ecosystem?view=${key}" ${key === view ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
