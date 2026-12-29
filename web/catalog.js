@@ -39,13 +39,17 @@ export function sectionsFor(sections, query) {
 }
 
 export const facets = {
-  platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
+  coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
   publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
   license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"
 }
 
 function values(r, key) {
   const d = r.details
+  if (key === "coverage") {
+    const states = Object.values(r.quality || {})
+    return states.length ? [states.some(v => v === "Unknown" || v === "Not reviewed") ? "Has gaps" : "Complete"] : []
+  }
   if (key === "github") return [r.github ? "Linked" : "No link"]
   if (key === "channel") return d.channels || []
   if (key === "storage") return d.storage || []
@@ -75,7 +79,7 @@ export function comparison(input, index) {
 
 export function asCSV(rows, columns) {
   function quote(value) {
-    const text = Array.isArray(value) ? JSON.stringify(value) : String(value ?? "")
+    const text = value && typeof value === "object" ? JSON.stringify(value) : String(value ?? "")
     return '"' + (/^\s*[=+@-]/.test(text) ? "'" : "") + text.replaceAll('"', '""') + '"'
   }
   const lines = rows.map(r => columns.map(field => r[field] ?? r.details[field]))

@@ -114,7 +114,7 @@ function card(r) {
       <small>${h(groupLabel(r.group))}</small></div>${save(r)}</div>
     <p>${h(r.details.summary)}</p>${advisory(r)}
     <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" ? r.status : ""].filter(Boolean).map(v =>
-      `<span>${h(v)}</span>`).join("")}</div>
+      `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
     <div class="bottom">${compareButton(r)}<a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
   </article>`
 }
@@ -168,7 +168,8 @@ function detail(r) {
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
-    <p>${h(d.summary)}</p>${advisory(r)}
+    <p>${h(d.summary)}</p>
+    <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
     <div class="links">${d.homepage ? ext(d.homepage,"Website") : ""}${ext(r.website, r.website === r.github ? "Primary source · GitHub" : "Primary source")}
@@ -198,8 +199,8 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
-  return `<section class="wrap inner">${back()}<h1>Downloads</h1>
+  const files = ["catalog.json","catalog.csv","statistics.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
     <h2>Release history</h2><p>Open the source snapshot for each tagged edition.</p>
@@ -235,6 +236,7 @@ function render() {
     ${input(params.q,"Search every guide section…")}<div id="results">${library()}</div></section>`
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
+  else if (route === "quality") $("#main").innerHTML = qualityPage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
   else if (route.startsWith("resource/")) {
     const id = route.slice("resource/".length)
@@ -293,6 +295,40 @@ function exportRows(format) {
   $("details.export").open = false
 }
 
+const comparisonKeys = {"Publisher":"publisher", "Editions":"variants", "Engine notes":"engine",
+  "Source model":"model", "License":"license", "Release channels":"channels", "Profile storage":"storage"}
+
+function coverage(r) {
+  const states = Object.values(r.quality || {}).filter(v => v !== "Not applicable")
+  return states.length ? `<span>${states.filter(v => v === "Documented").length}/${states.length} fields documented</span>` : ""
+}
+
+function qualityPage() {
+  const rows = [...db.records].sort((a,b) => a.reviewed.localeCompare(b.reviewed))
+  if (!rows[0]?.quality) return empty("Reload to get the latest coverage data")
+  const stale = rows.filter(r => Date.now() - Date.parse(r.reviewed) >= 180 * 86400000)
+  const fields = {publisher:"Publisher", website:"Source", model:"Source model", engine:"Engine notes",
+    variants:"Editions", channels:"Channels", storage:"Storage", license:"License"}
+  return `<section class="wrap inner">${back()}<h1>Data Quality &amp; Freshness</h1>
+    <p>${rows.length} resources · Latest editorial review ${h(rows.at(-1).reviewed)} · ${stale.length} reviewed at least 180 days ago</p>
+    <p>Counts show documented fields out of applicable fields. They measure catalog coverage only.
+    Unknown means the review was inconclusive. Not reviewed means no field review is recorded.
+    Not applicable fields are excluded. A license note alone does not establish a license.</p>
+    <p><a href="#catalog?coverage=Has+gaps">Browse gaps</a> · <a href="downloads/quality.json">Download totals</a> ·
+    ${ext(repo+"/blob/main/DATA_DICTIONARY.md","Field rules")} · ${ext(repo+"/blob/main/CHANGELOG.md","Change history")}</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Coverage by group"><table>
+    <thead><tr><th scope="col">Group</th>${Object.values(fields).map(label => `<th scope="col">${label}</th>`).join("")}</tr></thead>
+    <tbody>${Object.keys(db.groups).map(group => {
+      const members = rows.filter(r => r.group === group)
+      return `<tr><th scope="row"><a href="#catalog?group=${h(group)}">${h(groupLabel(group))}</a></th>${Object.keys(fields).map(key => {
+        const values = members.map(r => r.quality[key]).filter(v => v !== "Not applicable")
+        return `<td>${values.length ? values.filter(v => v === "Documented").length + "/" + values.length : "—"}</td>`
+      }).join("")}</tr>`
+    }).join("")}</tbody></table></div>
+    <h2>Reviews by date</h2><ol>${rows.map((r,i) => `<li>${h(r.reviewed)}${i < stale.length ? " · Due" : ""} ·
+    <a href="#resource/${h(r.id)}">${h(r.name)}</a> · ${coverage(r)}</li>`).join("")}</ol></section>`
+}
+
 function comparePage() {
   const rows = selection()
   const fields = [
@@ -305,13 +341,13 @@ function comparePage() {
   ]
   return `<div class="wrap compare-view">${back()}<div class="toolbar"><h1>Compare resources</h1>
     <div class="tools">${rows.length ? `<button class="box" data-act="share">${icon("link")}Copy link</button>${exportMenu()}` : ""}</div></div>
-    <p>Choose up to four records. Unknown values include fields outside the scope of a record.</p>
+    <p>Choose up to four records. See <a href="#quality">field coverage and missing values</a>.</p>
     ${!rows.length ? empty("Select Compare on a resource card") : `<div class="table-wrap" tabindex="0" role="region" aria-label="Comparison">
     <table><thead><tr><th scope="col">Field</th>${rows.map(r =>
       `<th scope="col">${mark(r)}<a href="${h(link("resource/"+r.id,params))}">${h(r.name)}</a>
       <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button></th>`).join("")}</tr></thead>
     <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r =>
-      `<td>${h(value(r) || "Unknown")}</td>`).join("")}</tr>`).join("")}
+      `<td>${h(value(r) || r.quality?.[comparisonKeys[key]] || "Not reviewed")}</td>`).join("")}</tr>`).join("")}
       ${rows.some(r => r.details.advisory) ? `<tr><th scope="row">Advisory</th>${rows.map(r =>
         `<td>${advisory(r) || "No assessment recorded"}</td>`).join("")}</tr>` : ""}
       <tr><th scope="row">Sources</th>${rows.map(r => `<td>${r.details.homepage ? ext(r.details.homepage,"Website") : ""} ${ext(r.website,"Primary source")} ${ext(r.guide,"Guide")}

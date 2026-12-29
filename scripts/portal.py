@@ -9,14 +9,14 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import catalog, icons
+from scripts import catalog, icons, quality
 from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
 SITE = ROOT / "site"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote".split()
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality".split()
 
 
 def route(article):
@@ -31,6 +31,8 @@ def dataset():
         for row in groups[label]:
             records.append(dict(row, group=slug, guide=route(row["article"])))
     icons.assign(records)
+    for record in records:
+        record["quality"] = quality.assess(record)
     log = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     history = [{"version": v, "url": url, "date": day} for v, url, day in
                re.findall(r"^## \[([\d.]+)\]\((https://[^)]+)\) · ([\d-]+)", log, re.M)]
@@ -52,7 +54,7 @@ def statistics(data):
 def cell(value):
     if value is None:
         return ""
-    if isinstance(value, list):
+    if isinstance(value, (list, dict)):
         return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
     return "'" + value if value.lstrip().startswith(("=", "+", "-", "@")) else value
 
@@ -172,6 +174,7 @@ def assemble(out):
     downloads = out / "downloads"
     downloads.mkdir()
     write_json(downloads / "catalog.json", data)
+    write_json(downloads / "quality.json", quality.summary(data["records"]))
     write_json(downloads / "statistics.json", statistics(data))
     write_json(downloads / "icon-coverage.json", icons.coverage(data))
     with (downloads / "catalog.csv").open("w", newline="", encoding="utf-8-sig") as stream:

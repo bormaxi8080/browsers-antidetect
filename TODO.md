@@ -137,12 +137,14 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 
 **High priority.** Make missing evidence visible in search, comparisons and exports.
 
-- [ ] Define which fields apply to each resource type. Distinguish `Unknown`, `Not applicable` and `Not reviewed` while preserving the meaning of existing null values. Document the mapping in `DATA_DICTIONARY.md`.
-- [ ] Generate completeness reports by category and field, with applicable records as the denominator. Show coverage on each card. Add CI checks for invalid values, missing evidence and coverage regressions.
+- [x] Define which fields apply to each resource type. Distinguish `Unknown`, `Not applicable` and `Not reviewed` while preserving the meaning of existing null values. Document the mapping in `DATA_DICTIONARY.md`.
+- [x] Publish [field coverage by group](https://browsers.osintech.dev/#quality), show coverage on each card and export field states.
+- [ ] Refine the group rules for individual specialties. Track field evidence and review coverage regressions against dated snapshots in CI.
 - [x] Keep platform, engine and runtime in the same edition for strict filtering. Test Firefox Focus with and without a platform filter.
 - [ ] Verify platform, edition, publisher, rendering engine and JavaScript runtime against dated primary sources. Prioritize Firefox Focus on Android, Opera GX and MoreLogin on Windows, and Arc on macOS. Existing variants for Firefox Focus and Arc still need a dated source check. Opera GX and MoreLogin lack structured editions.
 - [ ] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
-- [ ] Publish **Data Quality & Freshness** with the last catalog update, per-record review dates, stale entries, unavailable sources, completeness, correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
+- [x] Publish **Data Quality & Freshness** with the latest editorial review, per-record dates, stale entries, field coverage and a changelog link.
+- [ ] Add the last catalog change date, unavailable sources, per-record correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
 - [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.
 
 The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 43 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).

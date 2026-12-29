@@ -124,7 +124,7 @@ test("keyboard access, themes, modal focus and WCAG checks", async ({page}) => {
 test("all major routes fit a narrow phone", async ({page}) => {
   await page.setViewportSize({width:360,height:800})
   for (const path of ["catalog","catalog?view=list","resource/kameleo","compare?ids=brave,chromium,apple-safari",
-    "library","downloads","ecosystem?view=family","ecosystem?view=ownership","ecosystem?view=timeline","ecosystem?view=statistics"]) {
+    "library","downloads","quality","ecosystem?view=family","ecosystem?view=ownership","ecosystem?view=timeline","ecosystem?view=statistics"]) {
     await page.goto("./#"+path)
     await page.waitForFunction(() => !!document.querySelector("main h1"))
     await page.evaluate(() => document.fonts.ready)
@@ -430,4 +430,18 @@ test("documented product facts and scoped repository links survive both views", 
       await expect(page.locator('main a[href="' + url + '"]').first()).toBeVisible()
     }
   }
+})
+
+test("quality totals, review links and gap filter agree", async ({page}) => {
+  await page.goto("./#downloads")
+  await page.getByRole("link", {name:"Data Quality & Freshness"}).click()
+  const {records, groups} = await (await page.request.get("./downloads/catalog.json")).json()
+  await expect(page.locator("main tbody tr")).toHaveCount(Object.keys(groups).length)
+  await expect(page.locator("main ol li")).toHaveCount(records.length)
+  await page.getByText("Browse gaps").click()
+  const gaps = records.filter(r => Object.values(r.quality).some(s => ["Not reviewed", "Unknown"].includes(s)))
+  await expect(page.locator(".results h2 .count")).toHaveText(String(gaps.length))
+  await expect(page.locator(".card").first()).toContainText("fields documented")
+  await page.reload()
+  await expect(page.locator(".results h2 .count")).toHaveText(String(gaps.length))
 })
