@@ -58,13 +58,14 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
-PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV", "Android Automotive OS", "Tesla infotainment", "MBUX", "BMW iDrive"}
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV", "Android Automotive OS", "Tesla infotainment", "MBUX", "BMW iDrive", "PlayStation 3", "PlayStation 4", "PSP", "PS Vita", "Xbox", "Xbox 360"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine', 'cn': 'China'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
 IAB_FIELDS = {'hostApp': 'Host application', 'implementation': 'Browser implementation', 'userAgent': 'User-Agent evidence', 'isolation': 'Cookies and storage', 'injection': 'JavaScript injection', 'externalBrowser': 'External browser', 'linkHistory': 'Link history', 'telemetry': 'Tracking and telemetry', 'miniApps': 'Mini apps', 'verifiedVersion': 'Last verified app version'}
 DEVICE_FIELDS = {
     "deviceFamily": "Device family",
     "vehicleUse": "Vehicle use",
+    "consoleType": "Console type",
     "deviceMaker": "Device manufacturer",
     "integration": "Integration type",
     "firmware": "System or firmware",
@@ -88,6 +89,8 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if "consoleType" in info:
+        require(info["consoleType"] in ("Home console", "Handheld", "Hybrid"), f"{label} invalid console type")
     if DEVICE_FIELDS.keys() & info.keys():
         require({"deviceFamily", "integration"} <= info.keys() and info.get("sources") and info.get("variants")
                 and info["integration"] in {"Built-in", "Platform app", "Installable", "Web runtime"}
@@ -207,6 +210,9 @@ def load_catalog():
             check_record(row, f"{key}.yaml entry {i}")
             require(("deviceFamily" in row.get("details", {})) == (key == "device-browsers"),
                     f"Check device family for {row['id']}")
+            require(("consoleType" in row.get("details", {})) ==
+                    (key == "device-browsers" and row["category"] == "Gaming Consoles"),
+                    f"Check console type for {row['id']}")
             require(("vehicleUse" in row.get("details", {})) ==
                     (key == "device-browsers" and row["category"] == "Automotive"),
                     f"Check vehicle use evidence for {row['id']}")

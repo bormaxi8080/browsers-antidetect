@@ -384,3 +384,215 @@
     - Historical
     supportSource: https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17
     supportNote: This record covers the October 2008 internet option in Germany. Current ConnectedDrive features require separate evidence.
+
+- id: ps4-browser
+  name: PlayStation 4 Internet Browser
+  category: Gaming Consoles
+  website: https://manuals.playstation.net/document/en/ps4/browser/browse.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Sony Interactive Entertainment
+    summary: Launch Internet Browser from the content area. Use the controller to search, enter addresses and switch windows.
+    channels:
+    - System software
+    variants:
+    - platforms:
+      - PlayStation 4
+      engine: null
+      javascript: null
+    sources:
+    - https://manuals.playstation.net/document/en/ps4/browser/browse.html
+    - https://manuals.playstation.net/document/en/ps4/browser/bookmark.html
+    deviceFamily: PlayStation 4
+    deviceMaker: Sony Interactive Entertainment
+    consoleType: Home console
+    integration: Built-in
+    inputMethods: Controller, including the OPTIONS menu
+    storage:
+    - Sony documents bookmarks and a Clear Browsing History command.
+  aliases:
+  - PS4 Browser
+
+- id: ps3-browser
+  name: PlayStation 3 Internet Browser
+  category: Gaming Consoles
+  website: https://manuals.playstation.net/document/en/ps3/current/browser/browser.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Sony Interactive Entertainment
+    summary: The PS3 guide distinguishes window and browse modes. START opens the address keyboard.
+    channels:
+    - System software
+    variants:
+    - platforms:
+      - PlayStation 3
+      engine: null
+      javascript: null
+    sources:
+    - https://manuals.playstation.net/document/en/ps3/current/browser/browser.html
+    - https://manuals.playstation.net/document/en/ps3/current/network/index.html
+    deviceFamily: PlayStation 3
+    deviceMaker: Sony Interactive Entertainment
+    consoleType: Home console
+    integration: Built-in
+    inputMethods: Controller and on-screen keyboard
+    lifecycle:
+    - Historical
+    supportSource: https://manuals.playstation.net/document/en/ps3/current/browser/browser.html
+    supportNote: PS3 system software documentation. No claim of current site compatibility.
+  aliases:
+  - PS3 Browser
+
+- id: psp-browser
+  name: PSP Internet Browser
+  category: Gaming Consoles
+  website: https://manuals.playstation.net/document/en/psp/current/network/browser/index.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Sony Interactive Entertainment
+    summary: The handheld browser includes tabs and a history menu. Sony excludes the Network category on PSP-E1000.
+    channels:
+    - System software
+    variants:
+    - platforms:
+      - PSP
+      engine: null
+      javascript: null
+    sources:
+    - https://manuals.playstation.net/document/en/psp/current/network/browser/index.html
+    - https://manuals.playstation.net/document/en/psp/current/network/index.html
+    - https://manuals.playstation.net/document/en/psp/current/network/browser/menu.html
+    deviceFamily: PlayStation Portable
+    deviceMaker: Sony Interactive Entertainment
+    consoleType: Handheld
+    integration: Built-in
+    hardwareRequirements: A network-capable PSP. The PSP-E1000 lacks the Network category.
+    lifecycle:
+    - Historical
+    supportSource: https://manuals.playstation.net/document/en/psp/current/network/browser/index.html
+    supportNote: Legacy PlayStation Portable edition. Check the model before assuming network access.
+  aliases:
+  - PlayStation Portable Browser
+
+- id: vita-browser
+  name: PlayStation Vita Browser
+  category: Gaming Consoles
+  website: https://manuals.playstation.net/document/en/psvita/browser/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Sony Interactive Entertainment
+    summary: The Vita guide documents bookmarks, browsing history and optional rear touch pad control.
+    channels:
+    - System software
+    variants:
+    - platforms:
+      - PS Vita
+      engine: null
+      javascript: null
+    sources:
+    - https://manuals.playstation.net/document/en/psvita/browser/
+    - https://manuals.playstation.net/document/en/psvita/browser/websettings.html
+    deviceFamily: PlayStation Vita
+    deviceMaker: Sony Interactive Entertainment
+    consoleType: Handheld
+    integration: Built-in
+    firmware: Guide for system software 3.73 or later
+    storage:
+    - Browser settings include a cookie preference.
+    inputMethods: Optional rear touch pad control
+    lifecycle:
+    - Historical
+    supportSource: https://manuals.playstation.net/document/en/psvita/browser/
+    supportNote: Documented for the PS Vita generation. Current service availability remains unverified.
+
+- id: edge-xbox
+  name: Microsoft Edge for Xbox
+  category: Gaming Consoles
+  website: https://news.xbox.com/en-us/2021/09/23/september-2021-xbox-update/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: The September 2021 Xbox update added mouse support and the ability to send a tab to another signed-in device.
+    channels:
+    - Xbox system update
+    variants:
+    - platforms:
+      - Xbox
+      engine: null
+      javascript: null
+    sources:
+    - https://news.xbox.com/en-us/2021/09/23/september-2021-xbox-update/
+    deviceFamily: Xbox
+    deviceMaker: Microsoft
+    consoleType: Home console
+    integration: Platform app
+    inputMethods: Mouse support documented in the September update
+    storage:
+    - Xbox Wire documents profile sync.
+  aliases:
+  - Xbox Edge
+
+- id: ie-xbox-360
+  name: Internet Explorer for Xbox 360
+  category: Gaming Consoles
+  website: https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: Xbox Wire described pinning web pages to the dashboard or web hub in the 2012 release.
+    channels:
+    - Xbox 360 dashboard release
+    variants:
+    - platforms:
+      - Xbox 360
+      engine: null
+      javascript: null
+    sources:
+    - https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/
+    - https://news.microsoft.com/en-hk/2012/06/05/20120605/
+    deviceFamily: Xbox 360
+    deviceMaker: Microsoft
+    consoleType: Home console
+    integration: Platform app
+    lifecycle:
+    - Historical
+    supportSource: https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/
+    supportNote: The 2012 Xbox generation predates the Edge rollout. No current service claim.
+  aliases:
+  - Xbox IE

@@ -202,3 +202,14 @@ Local car outlines identify platforms. Store icons identify the browser, without
 - [Tesla Web Browser](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/f2/b9/c7f2b952-d7a8-3b98-e544-43d31a06304a/ProdAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.png) · Tesla · Tesla manufacturer artwork from the official mobile app. The car browser icon remains unverified.
 - [Mercedes-Benz MBUX Browser](https://assets.oneweb.mercedes-benz.com/global/1.22.0/favicon/apple-touch-icon.png) · Mercedes-Benz · Official Mercedes-Benz touch icon for the manufacturer. A separate EQB browser mark remains unverified.
 - [BMW ConnectedDrive Internet (2008)](https://www.bmw.com/favicon.ico) · BMW · BMW corporate favicon identifies the manufacturer. It does not reproduce the 2008 user interface.
+
+## Console browsers
+
+Local controller and handheld outlines indicate the console type. Sony manual artwork retains its source dimensions. GIFs are stored as static PNGs. Xbox records reuse the existing Microsoft browser family marks.
+
+- [PlayStation 4 Internet Browser](https://manuals.playstation.net/document/imgps4/icon_browser.png) · Sony Interactive Entertainment · PS4 Internet Browser icon from the official guide.
+- [PlayStation 3 Internet Browser](https://manuals.playstation.net/document/en/ps3/current/imgs/cat_0051.gif) · Sony Interactive Entertainment · Internet Browser heading icon from the PS3 Network guide. Static PNG conversion.
+- [PSP Internet Browser](https://manuals.playstation.net/document/en/psp/current/img/cmn/in_browser.gif) · Sony Interactive Entertainment · PSP manual browser glyph. Static PNG conversion.
+- [PlayStation Vita Browser](https://manuals.playstation.net/document/imgpsvita/icon_menu_browser.png) · Sony Interactive Entertainment · Browser application icon from the Vita guide.
+- [Microsoft Edge for Xbox](https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7) · Microsoft · Microsoft Edge family mark. Exact console tile unverified.
+- [Internet Explorer for Xbox 360](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive/internet-explorer_9-11/internet-explorer_9-11_128x128.png) · Microsoft · Internet Explorer family mark. It does not identify the console engine version.

@@ -1808,3 +1808,53 @@ logos:
     usage: identification
     note: BMW corporate favicon identifies the manufacturer. It does not reproduce the 2008 user interface.
     artwork: provider
+
+  ps4-browser:
+    format: png
+    source: https://manuals.playstation.net/document/imgps4/icon_browser.png
+    reviewed: '2026-12-29'
+    sha256: 80a2dcdc89e4ab305097cc3906204f3a57831e2ef99c14c2aa8d1031c75548fd
+    usage: identification
+    note: PS4 Internet Browser icon from the official guide.
+
+  ps3-browser:
+    format: png
+    source: https://manuals.playstation.net/document/en/ps3/current/imgs/cat_0051.gif
+    reviewed: '2026-12-29'
+    sha256: d4333694f718e0f16d0f9e2837bf373f25723e2882fe104e1372e753ca847728
+    usage: identification
+    note: Internet Browser heading icon from the PS3 Network guide. Static PNG conversion.
+    plate: dark
+
+  psp-browser:
+    format: png
+    source: https://manuals.playstation.net/document/en/psp/current/img/cmn/in_browser.gif
+    reviewed: '2026-12-29'
+    sha256: db0e7831e2eabc48c6b1111c1cd3951e107bf8b9d37d4ebe70d90c016e306f17
+    usage: identification
+    note: PSP manual browser glyph. Static PNG conversion.
+    plate: dark
+
+  vita-browser:
+    format: png
+    source: https://manuals.playstation.net/document/imgpsvita/icon_menu_browser.png
+    reviewed: '2026-12-29'
+    sha256: c23f37e1273f21f24a609c710948c70de0963b18ed6a626f93ec5336314b8819
+    usage: identification
+    note: Browser application icon from the Vita guide.
+
+  edge-xbox:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7
+    reviewed: '2026-12-29'
+    sha256: c1297d9d3b478a1f1a4015146a2d25a3ff260379963ca833cd4415f08471257b
+    usage: identification
+    note: Microsoft Edge family mark. Exact console tile unverified.
+
+  ie-xbox-360:
+    format: png
+    source: https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive/internet-explorer_9-11/internet-explorer_9-11_128x128.png
+    reviewed: '2026-12-29'
+    sha256: 6ba5e8d5628117a322279536d4659b6aa08fe9833915fe40710298af42135709
+    usage: identification
+    note: Internet Explorer family mark. It does not identify the console engine version.

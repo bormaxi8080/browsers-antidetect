@@ -163,7 +163,7 @@ function card(r) {
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
       <small>${country(r)}${h(groupLabel(r.group))}</small>${platforms(r)}${extensionHosts(r)}${lifecycle(r)}</div>${save(r)}</div>
     <p>${editionNotice(r)}${h(r.details.summary)}</p>${advisory(r)}
-    <div class="tags">${[engine || r.category, r.details.integration, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
+    <div class="tags">${[r.details.consoleType || engine || r.category, r.details.integration, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
     <div class="bottom">${compareButton(r)}<a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
   </article>`
@@ -235,6 +235,7 @@ function related(r) {
 const deviceFields = Object.entries({
   "deviceFamily": "Device family",
   "vehicleUse": "Vehicle use",
+  "consoleType": "Console type",
   "deviceMaker": "Device manufacturer",
   "integration": "Integration type",
   "firmware": "System or firmware",

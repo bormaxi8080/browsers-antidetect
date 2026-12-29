@@ -41,7 +41,7 @@ export function sectionsFor(sections, query) {
 }
 
 export const facets = {
-  deviceMaker:"Device manufacturer", deviceFamily:"Device family", integration:"Integration type",
+  consoleType:"Console type", deviceMaker:"Device manufacturer", deviceFamily:"Device family", integration:"Integration type",
   hostApp:"Host application", host:"Extension browser", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
   publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
   license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"

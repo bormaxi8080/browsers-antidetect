@@ -12,7 +12,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Document Tesla Model 3, Mercedes-Benz EQB and the historical German BMW ConnectedDrive option separately from Play Store apps.
 - [ ] Locate model-specific launcher artwork for Tesla, MBUX and the 2008 BMW browser. Keep manufacturer marks labeled until then.
 - [ ] Check the exact Tesla browser restrictions by build, the platform and installation mode for Vivaldi in the Mercedes E-Class, and the end of the 2008 BMW internet option. Confirm engines and user agents independently. Keep parked-device and multi-profile tests for a later lab review.
-- [ ] Review consoles, VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [x] Add Sony and Microsoft console browsers. Separate Xbox 360 Internet Explorer from Edge.
+- [ ] Check PS5 web views separately. The [launch FAQ](https://blog.playstation.com/2020/11/09/ps5-the-ultimate-faq/) describes no dedicated app. Verify current firmware and check for higher-resolution Sony artwork and Xbox-specific tiles.
+- [ ] Review Nintendo home and handheld editions. Check storefront history independently of offline access.
+- [ ] Review VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -267,6 +270,18 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Mercedes-Benz MBUX Browser](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=434) — Does deleting cookies, form data and cache also clear account sessions and history?
 
 - [ ] [BMW ConnectedDrive Internet (2008)](https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17) — What did the intermediary BMW service retain, and when did the original service end?
+
+- [ ] [PlayStation 4 Internet Browser](https://manuals.playstation.net/document/en/ps4/browser/browse.html) — Does clearing browsing history affect saved bookmarks or site data?
+
+- [ ] [PlayStation 3 Internet Browser](https://manuals.playstation.net/document/en/ps3/current/browser/browser.html) — Which PS3 firmware versions offer separate site data deletion?
+
+- [ ] [PSP Internet Browser](https://manuals.playstation.net/document/en/psp/current/network/browser/index.html) — How do history and cache settings vary by PSP firmware?
+
+- [ ] [PlayStation Vita Browser](https://manuals.playstation.net/document/en/psvita/browser/) — Which data can be removed independently of bookmarks?
+
+- [ ] [Microsoft Edge for Xbox](https://news.xbox.com/en-us/2021/09/23/september-2021-xbox-update/) — Which browser data is removed when an Xbox profile is deleted?
+
+- [ ] [Internet Explorer for Xbox 360](https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/) — Which local records survive removal of a dashboard pin?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

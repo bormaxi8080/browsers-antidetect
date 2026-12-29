@@ -51,3 +51,5 @@ Filter products on `group=device-browsers` in the exported dataset. The required
 [TV engines](https://browsers.osintech.dev/downloads/tv-engines.json) maps a model year or range to a platform version and web engine. Each record links a profile and a dated source review. A null `browserException` means no separate browser version is recorded. Do not infer installed firmware, patch status or a standalone browser version.
 
 Automotive profiles use `group=device-browsers` and `category=Automotive`. The `vehicleUse` field describes the documented scope and limitations. Never infer a driving interlock from the OS or browser name. The `deviceMaker` field refers to the cited vehicle example.
+
+Gaming console profiles use `group=device-browsers` and `category=Gaming Consoles`. Filter by `consoleType` (Home console, Handheld or Hybrid). Historical labels refer to documented editions and do not establish whether a particular unit can still open web pages.

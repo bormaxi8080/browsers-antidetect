@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.31.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.31.0) · 2026-12-29
+
+- Introduce Gaming Consoles. Compare PlayStation and Xbox browsers by device, controls and software generation.
+
 ## [1.30.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.30.0) · 2026-12-29
 
 - Compare the Tesla Model 3 and Mercedes-Benz EQB built-in browsers. Archive BMW’s 2008 ConnectedDrive internet option with its original market scope.

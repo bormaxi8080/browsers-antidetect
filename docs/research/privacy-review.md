@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 271 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 277 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 60 |
+| Open question | 66 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -85,6 +85,12 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Tesla Web Browser](https://www.tesla.com/ownersmanual/model3/en_us/GUID-94B0E05E-F642-4C8E-8FED-E5EB45FA27DA.html) | Open question | Which settings and site data remain after Clear Web Cache Data on each Model 3 build? |
 | [Mercedes-Benz MBUX Browser](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=434) | Open question | Does deleting cookies, form data and cache also clear account sessions and history? |
 | [BMW ConnectedDrive Internet (2008)](https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17) | Open question | What did the intermediary BMW service retain, and when did the original service end? |
+| [PlayStation 4 Internet Browser](https://manuals.playstation.net/document/en/ps4/browser/browse.html) | Open question | Does clearing browsing history affect saved bookmarks or site data? |
+| [PlayStation 3 Internet Browser](https://manuals.playstation.net/document/en/ps3/current/browser/browser.html) | Open question | Which PS3 firmware versions offer separate site data deletion? |
+| [PSP Internet Browser](https://manuals.playstation.net/document/en/psp/current/network/browser/index.html) | Open question | How do history and cache settings vary by PSP firmware? |
+| [PlayStation Vita Browser](https://manuals.playstation.net/document/en/psvita/browser/) | Open question | Which data can be removed independently of bookmarks? |
+| [Microsoft Edge for Xbox](https://news.xbox.com/en-us/2021/09/23/september-2021-xbox-update/) | Open question | Which browser data is removed when an Xbox profile is deleted? |
+| [Internet Explorer for Xbox 360](https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/) | Open question | Which local records survive removal of a dashboard pin? |
 | [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
 | [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |

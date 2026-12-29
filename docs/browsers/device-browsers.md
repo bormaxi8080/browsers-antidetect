@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -129,3 +129,59 @@ BMW described web addresses and favorites on the central display for selected Ge
 Historical evidence covers the center display. Check the specific vehicle manual for restrictions. Use only while parked.
 
 [Source 1](https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17) · [Source 2](https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=18)
+
+## Gaming consoles
+
+[Home consoles](https://browsers.osintech.dev/#catalog?consoleType=Home+console) · [Handhelds](https://browsers.osintech.dev/#catalog?consoleType=Handheld) · [Compare PlayStation browsers](https://browsers.osintech.dev/#compare?ids=ps3-browser,ps4-browser,psp-browser,vita-browser) · [Compare Xbox editions](https://browsers.osintech.dev/#compare?ids=edge-xbox,ie-xbox-360)
+
+Check the generation before using a shortcut or clearing data. Dedicated browsers allow navigation to web addresses. A help viewer or account sign-in page alone does not establish general browsing support. Sony's [PS5 launch FAQ](https://blog.playstation.com/2020/11/09/ps5-the-ultimate-faq/) explicitly excluded a dedicated browser app at launch.
+
+Historical profiles preserve manual and launch evidence. A storefront closure alone cannot establish the behavior of an installed copy.
+
+## PlayStation 4 Internet Browser
+
+Launch Internet Browser from the content area. Use the controller to search, enter addresses and switch windows.
+
+**Device family** · PlayStation 4 · Home console
+
+[Source 1](https://manuals.playstation.net/document/en/ps4/browser/browse.html) · [Source 2](https://manuals.playstation.net/document/en/ps4/browser/bookmark.html)
+
+## PlayStation 3 Internet Browser
+
+The PS3 guide distinguishes window and browse modes. START opens the address keyboard.
+
+**Device family** · PlayStation 3 · Home console
+
+[Source 1](https://manuals.playstation.net/document/en/ps3/current/browser/browser.html) · [Source 2](https://manuals.playstation.net/document/en/ps3/current/network/index.html)
+
+## PSP Internet Browser
+
+The handheld browser includes tabs and a history menu. Sony excludes the Network category on PSP-E1000.
+
+**Device family** · PlayStation Portable · Handheld
+
+[Source 1](https://manuals.playstation.net/document/en/psp/current/network/browser/index.html) · [Source 2](https://manuals.playstation.net/document/en/psp/current/network/index.html) · [Source 3](https://manuals.playstation.net/document/en/psp/current/network/browser/menu.html)
+
+## PlayStation Vita Browser
+
+The Vita guide documents bookmarks, browsing history and optional rear touch pad control.
+
+**Device family** · PlayStation Vita · Handheld
+
+[Source 1](https://manuals.playstation.net/document/en/psvita/browser/) · [Source 2](https://manuals.playstation.net/document/en/psvita/browser/websettings.html)
+
+## Microsoft Edge for Xbox
+
+The September 2021 Xbox update added mouse support and the ability to send a tab to another signed-in device.
+
+**Device family** · Xbox · Home console
+
+[Source 1](https://news.xbox.com/en-us/2021/09/23/september-2021-xbox-update/)
+
+## Internet Explorer for Xbox 360
+
+Xbox Wire described pinning web pages to the dashboard or web hub in the 2012 release.
+
+**Device family** · Xbox 360 · Home console
+
+[Source 1](https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/) · [Source 2](https://news.microsoft.com/en-hk/2012/06/05/20120605/)

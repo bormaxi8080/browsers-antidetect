@@ -69,3 +69,16 @@ class DeviceBrowserTests(unittest.TestCase):
             self.assertEqual(row["icon"]["artwork"], "provider")
             self.assertEqual(row["details"]["integration"], "Built-in")
             self.assertIsNone(row["engine"])
+
+    def test_console_editions_and_export(self):
+        consoles = [r for r in self.rows.values() if r["category"] == "Gaming Consoles"]
+        stream = io.StringIO()
+        portal.write_csv(consoles, stream)
+        result = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        self.assertEqual(result["vita-browser"]["consoleType"], "Handheld")
+        self.assertEqual(result["edge-xbox"]["consoleType"], "Home console")
+        self.assertIn("PSP-E1000", result["psp-browser"]["hardwareRequirements"])
+        self.assertIn("Historical", result["ie-xbox-360"]["lifecycle"])
+        self.assertIsNone(self.rows["ie-xbox-360"]["engine"])
+        with self.assertRaises(ValueError):
+            catalog.check_details(dict(self.rows["ps4-browser"]["details"], consoleType="TV"), "PS4")
