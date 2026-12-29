@@ -53,3 +53,27 @@ WeChat can open merchant pages inside the app and initiate payment through the J
 VK can display external links inside the Android app. The store listing identifies the host application. Secondary sources describe in-app link handling. The engine and exact current settings remain unverified.
 
 [Primary evidence](https://www.rustore.ru/catalog/app/com.vkontakte.android) · [Supporting evidence 1](https://ivankornev.com/ru/articles/technology-and-computing/computing/kak-otkryt-sayt-ili-vneshnyuyu-ssylku-vnutri-prilozheniya-vkontakte/) · [Supporting evidence 2](https://qna.habr.com/q/513868) · [Supporting evidence 3](https://github.com/VKCOM/vk-bridge/blob/master/packages/core/README.md) · [Host app](https://www.rustore.ru/catalog/app/com.vkontakte.android)
+
+## Messenger In-App Browser
+
+Opens links from Messenger conversations. The host and its settings differ from the Facebook app. On 16 January 2024 Open Web Advocacy recorded a bundled engine on Android and a WebView on iOS. Current engine versions remain unverified.
+
+[Primary evidence](https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=46) · [Supporting evidence 1](https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser) · [Supporting evidence 2](https://www.guidingtech.com/fix-messenger-links-not-opening-working-android-iphone/) · [Host app](https://apps.apple.com/us/app/id454638411)
+
+## LinkedIn In-App Browser
+
+LinkedIn can display an article while keeping reactions and other post controls accessible. On 16 January 2024 Open Web Advocacy observed Android Custom Tabs and an iOS WebView. A Custom Tab can use the selected browser provider.
+
+[Primary evidence](https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=42) · [Supporting evidence 1](https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=46) · [Supporting evidence 2](https://dbgao.github.io/raid-21.pdf#page=7) · [Host app](https://apps.apple.com/us/app/id288429040)
+
+## Reddit In-App Browser
+
+Reddit has offered both app-controlled and system-provided ways to open links. The 2021 RAID study recorded multiple browsing modes. In August 2022 a separate iOS review observed SFSafariViewController. Neither establishes a current default.
+
+[Primary evidence](https://dbgao.github.io/raid-21.pdf#page=7) · [Supporting evidence 1](https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser) · [Supporting evidence 2](https://pure.rug.nl/ws/portalfiles/portal/630834016/proceedings.pdf#page=25) · [Host app](https://apps.apple.com/us/app/id1064216828)
+
+## Snapchat In-App Browser
+
+Snap documents web page attachments for ads, including control over preloading. An August 2022 iOS review observed an in-app browser. Snap’s WEB_VIEW ad attachment describes a placement, not an engine.
+
+[Primary evidence](https://developers.snap.com/marketing-api/Ads-API/creatives) · [Supporting evidence 1](https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser) · [Supporting evidence 2](https://www.snapchat.com/) · [Host app](https://apps.apple.com/us/app/id447188370)

@@ -267,3 +267,145 @@
     - https://github.com/VKCOM/vk-bridge/blob/master/packages/core/README.md
     implementation: Secondary sources describe in-app link handling. The engine and exact current settings remain unverified.
     miniApps: VK Bridge documents WebView integration for mini apps. This does not establish how ordinary links are rendered.
+
+- id: messenger-in-app-browser
+  name: Messenger In-App Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  - Facebook Messenger
+  - FB Messenger
+  website: https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=46
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Meta Platforms, Inc.
+    summary: Opens links from Messenger conversations. The host and its settings differ from the Facebook app.
+    hostApp: Messenger
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=46
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://www.guidingtech.com/fix-messenger-links-not-opening-working-android-iphone/
+    - https://apps.apple.com/us/app/id454638411
+    implementation: On 16 January 2024 Open Web Advocacy recorded a bundled engine on Android and a WebView on iOS. Current engine versions remain unverified.
+    injection: An August 2022 iOS study observed JavaScript injection in Messenger. It does not establish current collection.
+    externalBrowser: A 2024 walkthrough describes handing links to the phone browser. Check the current app settings.
+
+- id: linkedin-in-app-browser
+  name: LinkedIn In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  website: https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=42
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: LinkedIn Corporation
+    summary: LinkedIn can display an article while keeping reactions and other post controls accessible.
+    hostApp: LinkedIn
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=42
+    - https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=46
+    - https://dbgao.github.io/raid-21.pdf#page=7
+    - https://apps.apple.com/us/app/id288429040
+    implementation: On 16 January 2024 Open Web Advocacy observed Android Custom Tabs and an iOS WebView. A Custom Tab can use the selected browser provider.
+    externalBrowser: The Android remote tab observation does not establish a full switch to another app.
+
+- id: reddit-in-app-browser
+  name: Reddit In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  website: https://dbgao.github.io/raid-21.pdf#page=7
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Reddit, Inc.
+    summary: Reddit has offered both app-controlled and system-provided ways to open links.
+    hostApp: Reddit
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://dbgao.github.io/raid-21.pdf#page=7
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://pure.rug.nl/ws/portalfiles/portal/630834016/proceedings.pdf#page=25
+    - https://apps.apple.com/us/app/id1064216828
+    implementation: The 2021 RAID study recorded multiple browsing modes. In August 2022 a separate iOS review observed SFSafariViewController. Neither establishes a current default.
+
+- id: snapchat-in-app-browser
+  name: Snapchat In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  website: https://developers.snap.com/marketing-api/Ads-API/creatives
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Snap Inc.
+    summary: Snap documents web page attachments for ads, including control over preloading.
+    hostApp: Snapchat
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://developers.snap.com/marketing-api/Ads-API/creatives
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://www.snapchat.com/
+    - https://apps.apple.com/us/app/id447188370
+    implementation: An August 2022 iOS review observed an in-app browser. Snap’s WEB_VIEW ad attachment describes a placement, not an engine.
+    externalBrowser: The iOS study reported an option to open the page externally. Current availability needs confirmation.

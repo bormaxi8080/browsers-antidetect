@@ -1472,3 +1472,39 @@ logos:
     usage: identification
     artwork: host
     note: "VK host application icon from RuStore. Identifies the host only."
+
+  messenger-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/00/fa/ec00fab5-a1ae-922f-7274-e1256753dc83/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: c84ed86d3649e5f174f16fca787563909430c5608690758d9c63a55630f0f1ae
+    usage: identification
+    artwork: host
+    note: "Messenger host application icon from the US App Store. Identifies the host only."
+
+  linkedin-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/8e/e7/8d8ee7e0-5de7-7991-77c6-d1cd93c919f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: c13487822581790818ef19519de7999964e65ff85ac827aaf507d167d3c205e1
+    usage: identification
+    artwork: host
+    note: "LinkedIn host application icon from the US App Store. Identifies the host only."
+
+  reddit-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: a56869abb3240ea7a8227a06c713309bcc183ab6b1b02785dc27289cf9ba3c02
+    usage: identification
+    artwork: host
+    note: "Reddit host application icon from the US App Store. Identifies the host only."
+
+  snapchat-in-app-browser:
+    format: png
+    source: "https://www.snapchat.com/apple-touch-icon.png"
+    reviewed: "2026-12-29"
+    sha256: e43fdb8eb95a0cf5a5027633152640a8df4ab802ad13d498643ed2a4bed21d72
+    usage: identification
+    artwork: host
+    note: "Snapchat host application icon from the Snapchat site. Identifies the host only."

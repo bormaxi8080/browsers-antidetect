@@ -8,7 +8,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Seek a VK publisher reference for ordinary outbound links, including iOS. Confirm the underlying engines of current Instagram and WeChat builds. Separate Mini Apps from regular navigation.
 
 - [x] Complete the first group with TikTok, Telegram, WeChat and VK. Check mobile implementations separately.
-- [ ] Review Messenger, LinkedIn, Reddit, Snapchat, LINE and LIFF, KakaoTalk and Viber next. Confirm host versions and platform behavior before adding other candidates. Keep runtime experiments for a later pass.
+- [x] Review Messenger, LinkedIn, Reddit and Snapchat. Retain the date and platform for each implementation claim.
+- [ ] Confirm Snapchat Android link handling outside ads and recheck current versions of Messenger, LinkedIn and Reddit before updating historical observations.
+- [ ] Review LINE and LIFF, KakaoTalk and Viber next. Confirm host versions and platform behavior before adding other candidates. Keep runtime experiments for a later pass.
 - [ ] Verify current app versions, user agents, cookie boundaries, history, external handoff and script behavior per platform. Do not infer monitoring from the presence of a WebView.
 
 ## Browser provenance follow-up
@@ -148,6 +150,14 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [WeChat In-App Browser](https://pay.wechatpay.cn/doc/v3/merchant/4012791869) — Which cookies are shared between merchant pages and Mini Programs?
 
 - [ ] [VK In-App Browser](https://www.rustore.ru/catalog/app/com.vkontakte.android) — Do ordinary links and VK Mini Apps share browser state?
+
+- [ ] [Messenger In-App Browser](https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=46) — Which links use the system browser, and is storage shared with Facebook?
+
+- [ ] [LinkedIn In-App Browser](https://open-web-advocacy.org/files/OWA%20-%20DMA%20Interventions%20-%20In-App%20Browsers%20v1.2.pdf#page=42) — How do browser choice and entry point affect cookies on current Android and iOS?
+
+- [ ] [Reddit In-App Browser](https://dbgao.github.io/raid-21.pdf#page=7) — Which current link types allow a browser handoff on Android and iOS?
+
+- [ ] [Snapchat In-App Browser](https://developers.snap.com/marketing-api/Ads-API/creatives) — How do ordinary links differ from ad attachments on Android and iOS?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

@@ -33,3 +33,11 @@ class InAppTests(unittest.TestCase):
         self.assertIn("MicroMessenger", self.apps["WeChat"]["details"]["userAgent"])
         self.assertIsNone(self.apps["VK"]["engine"])
         self.assertEqual(self.apps["VK"]["details"]["variants"][0]["platforms"], ["Android"])
+
+    def test_dated_social_app_observations(self):
+        for host in ("LinkedIn", "Messenger"):
+            app = self.apps[host]
+            self.assertIn("16 January 2024", app["details"]["implementation"])
+            self.assertIsNone(app["engine"])
+        self.assertIn("SFSafariViewController", self.apps["Reddit"]["details"]["implementation"])
+        self.assertEqual(self.apps["Snapchat"]["details"]["variants"][0]["platforms"], ["iOS"])

@@ -146,3 +146,7 @@ Unmodified host icons from the linked store listings identify the apps that open
 - [Telegram](https://apps.apple.com/us/app/id686449807) · Telegram FZ-LLC
 - [WeChat](https://apps.apple.com/us/app/id414478124) · Tencent Technology (Shenzhen) Company Limited
 - [VK](https://www.rustore.ru/catalog/app/com.vkontakte.android) · VK
+- [Messenger](https://apps.apple.com/us/app/id454638411) · Meta Platforms, Inc.
+- [LinkedIn](https://apps.apple.com/us/app/id288429040) · LinkedIn Corporation
+- [Reddit](https://apps.apple.com/us/app/id1064216828) · Reddit, Inc.
+- [Snapchat](https://www.snapchat.com/) · Snap Inc. The site’s standard touch icon avoids the seasonal store variant.
