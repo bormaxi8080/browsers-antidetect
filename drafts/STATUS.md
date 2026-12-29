@@ -9,9 +9,9 @@ Published entries link to catalog records. Referenced entries have a guide citat
 | Status | Bookmarks |
 | --- | ---: |
 | [Published](#published) | 111 |
-| [Referenced](#referenced) | 14 |
+| [Referenced](#referenced) | 16 |
 | [Partial](#partial) | 1 |
-| [Pending](#pending) | 14 |
+| [Pending](#pending) | 12 |
 | [Excluded](#excluded) | 13 |
 
 ## Published
@@ -134,11 +134,13 @@ Published entries link to catalog records. Referenced entries have a guide citat
 
 | ID | Bookmark | Guide or decision |
 | --- | --- | --- |
+| B001 | 360 Extreme Browser | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://browser.360totalsecurity.com/) |
 | B008 | AOL Desktop Gold | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://www.aol.com/products/browsers/desktop-gold/) |
 | B017 | browsers.fyi | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://www.browsers.fyi/) |
 | B025 | Browsers.wiki | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://browsers.wiki/) |
 | B029 | CCleaner Browser | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://support.ccleaner.com/s/article/updating-ccleaner-browser?language=en_US) |
 | B032 | Comodo IceDragon | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://forums.comodo.com/t/comodo-icedragon-v65-0-2-15-is-now-available-for-download/318001) |
+| B102 | Wannabrowser | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://www.wannabrowser.net/) |
 | B104 | Web-Use | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://github.com/Jeomon/Web-Use) |
 | P001 | AIL Project | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://ail-project.org/) |
 | P008 | hrequests | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://github.com/daijro/hrequests) |
@@ -159,12 +161,10 @@ Published entries link to catalog records. Referenced entries have a guide citat
 
 | ID | Bookmark | Guide or decision |
 | --- | --- | --- |
-| B001 | 360 Extreme Browser | Check the exact edition and distribution channel before assigning an engine. |
 | B012 | BotBrowser | Record the publisher’s claims and the date. No effectiveness verdict. |
 | B015 | BrowserForge | Research context for synthetic data. Distinguish generated values from observations. |
 | B027 | Camofox Browser | Preserve the distinction between this project and B028. |
 | B078 | Patchright | Review as a derivative project. Keep protocol comparisons on upstream documentation. |
-| B102 | Wannabrowser | Check what this diagnostic actually reports before citing it. |
 | P004 | Fingerprint Suite | Research lead on synthetic data. Keep the provenance of generated samples explicit. |
 | P007 | HeroBaza | Verify the service’s purpose before assigning it to a parser category. |
 | P012 | Melissa | Check the project spelling, authorship and intended dataset. |

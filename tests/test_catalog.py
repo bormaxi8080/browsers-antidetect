@@ -69,7 +69,8 @@ class GuideTests(unittest.TestCase):
     def test_guide_references_require_the_matching_source(self):
         assigned = catalog.align(self.entries, self.records, self.decisions)
         self.assertEqual(len(assigned), 153)
-        self.assertEqual(assigned["B032"][0], "Referenced")
+        for code in ("B032", "B001", "B102"):
+            self.assertEqual(assigned[code][0], "Referenced")
         self.assertEqual(assigned["B030"][0], "Partial")
         self.assertEqual(assigned["E007"][0], "Pending")
         wrong = self.decisions | {"referenced": {"B032": self.decisions["referenced"]["B017"]}}
