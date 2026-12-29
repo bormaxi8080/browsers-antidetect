@@ -79,6 +79,13 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | Browser | What to record |
 | --- | --- |
 | [iCab for Mac](https://www.icab.de/) | The publisher documents kiosk mode. Keep the Mac edition separate from iCab Mobile. |
+| [HUAWEI Browser](https://consumer.huawei.com/en/mobileservices/browser/) | Huawei describes AppGallery updates on EMUI and extension support on selected HarmonyOS computers. Check the device and region. [Edition evidence](https://consumer.huawei.com/ae-en/support/content/en-us00706913/) |
+| [Lenovo Browser](https://browser.lenovo.com.cn/) | The Windows 10 and later edition uses Chromium and can open PDFs. Mobile engine coverage remains open. [Edition evidence](https://lestore.lenovo.com/detail/L80050) |
+| [Mi Browser](https://play.google.com/store/apps/details?id=com.mi.globalbrowser&hl=en) | The global Android package offers private browsing. Xiaomi documents history controls for MIUI 13. [Edition evidence](https://trust.mi.com/docs/miui-privacy-white-paper-global/4/7/) |
+| [Quark Browser](https://www.quark.cn/documents/help/get-started) | Quark combines browsing, search and cloud file tools. Its platform guide does not establish the engine used by each edition. [Edition evidence](https://home.alibabagroup.com/en-US/document-1837325276262957056) |
+| [QQ Browser](https://browser.qq.com/) | Tencent describes X5 for the product family. The current runtime needs separate evidence for each edition. [Edition evidence](https://www.tencent.com/zh-cn/products/qq-browser/) |
+| [360 Secure Browser](https://browser.360.cn/) | The Windows download page promotes tab management and AI tools. Compare its installer with the separate Extreme edition. [Edition evidence](https://browser.360.cn/ee/) |
+| [360 Extreme Browser](https://browser.360.cn/ee/) | 360 advertises Chromium for Windows. A separate Mac privacy notice covers Extreme Browser X. [Edition evidence](https://browser.360.cn/mac/userx_privacy.html) |
 | [Maxthon](https://www.maxthon.com/) | Offers cross-device synchronization. Record the account setting and platform of each copy. **[Historical privacy notice](../research/privacy-advisories.md#maxthon)** |
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Check the Home button destination in the [Linux download](https://www.srware.net/iron/). See the [package review](../research/privacy-advisories.md#srware-iron). |
 | [Lunascape](https://www.lunascape.org/en/download) | The [Phoebe release notes](https://github.com/lunascape/phoebe-installer/blob/d564848353fa5e9ed24d0a6a49c8c22b0ecdc883/RELEASENOTES.md) record Electron 42.5.2 for desktop 1.0.1-beta.10. Check the build before applying this finding. [Privacy notice](../research/privacy-advisories.md#lunascape) |

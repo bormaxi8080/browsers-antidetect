@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.25.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.25.0) · 2026-12-29
+
+- Add seven Chinese browser profiles, edition-specific Chromium evidence, country attribution and HarmonyOS and EMUI filters.
+
 ## [1.24.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.24.0) · 2026-12-29
 
 - Add Bluesky, Discord and Slack. Separate ordinary LINE link parameters from LIFF window controls.

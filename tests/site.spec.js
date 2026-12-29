@@ -260,10 +260,17 @@ test("all registered local images decode under the project prefix", async ({page
 
 test("page two shows product artwork in both views, details and comparison", async ({page}) => {
   await page.goto("./#catalog?page=2")
+  await expect(page.locator(".card")).toHaveCount(12)
+  const pageMarks = await page.locator(".card img[data-mark]").evaluateAll(images => images.map(i => i.dataset.mark))
+  expect(pageMarks.length).toBeGreaterThan(0)
+  await page.goto("./#catalog?page=2&view=list")
+  await expect(page.locator(".list img[data-mark]")).toHaveCount(pageMarks.length)
+  expect(await page.locator(".list img[data-mark]").evaluateAll(images => images.map(i => i.dataset.mark))).toEqual(pageMarks)
   for (const id of ["apify", "arc", "archivebox", "basilisk"]) {
+    await page.goto("./#catalog?q=" + id)
     await expect(page.locator(`.card img[data-mark="${id}"]`)).toBeVisible()
   }
-  await page.goto("./#catalog?page=2&view=list")
+  await page.goto("./#catalog?q=apify&view=list")
   await expect(page.locator('.list img[data-mark="apify"]')).toBeVisible()
   await page.goto("./#resource/apify")
   const file = "assets/marks/scraping/apify.svg"
@@ -506,7 +513,7 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.24.0")
+  await expect(page.locator("main h2").first()).toContainText("1.25.0")
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -775,4 +782,15 @@ test("mobile browser comparison preserves version and source scope", async ({pag
   for (const evidence of ["Slack 22.05.20", "6 April 2026", "openBrowserAsync"]) {
     await expect(page.locator("table")).toContainText(evidence)
   }
+})
+
+test("China and mobile platform filters keep edition boundaries", async ({page}) => {
+  const url = "./#catalog?group=browsers&country=China&platform="
+  await page.goto(url + "HarmonyOS")
+  await expect(page.locator(".card")).toHaveCount(2)
+  await expect(page.locator(".card .country-flag")).toHaveCount(2)
+  await page.locator(".card img").evaluateAll(images => Promise.all(images.map(i => i.decode())))
+  await page.goto(url + "EMUI")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("HUAWEI Browser")
 })

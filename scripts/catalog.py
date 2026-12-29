@@ -57,8 +57,8 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
-PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS"}
-COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine'}
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI"}
+COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine', 'cn': 'China'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
 IAB_FIELDS = {'hostApp': 'Host application', 'implementation': 'Browser implementation', 'userAgent': 'User-Agent evidence', 'isolation': 'Cookies and storage', 'injection': 'JavaScript injection', 'externalBrowser': 'External browser', 'linkHistory': 'Link history', 'telemetry': 'Tracking and telemetry', 'miniApps': 'Mini apps', 'verifiedVersion': 'Last verified app version'}
 DETAIL_KEYS = IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}

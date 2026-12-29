@@ -1589,3 +1589,53 @@ logos:
     usage: identification
     artwork: host
     note: "Bluesky host application icon from the US App Store. Identifies the host only."
+
+  huawei-browser:
+    format: png
+    source: https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/mobile-services/browser/img/Huawei-Browser-logo-2x.png
+    reviewed: '2026-12-29'
+    sha256: 7df660f16474719f07fafa13316c15722879f1ac599c79f5d2aeaeac6c59e671
+    usage: identification
+
+  lenovo-browser:
+    format: ico
+    source: https://browser.lenovo.com.cn/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: 432a219796eab0bcab7000b10feecdec96dd29a6cfb929ff734b5bcdb3e9ce91
+    usage: identification
+
+  mi-browser:
+    format: png
+    source: https://play-lh.googleusercontent.com/f_hDtPj-Z7idGVnd4EY66YSrBtfIT72wYIZYiWA2yxcDWOcVORuv6j-_q9g2QKTWEx6YxEa0iWNYc_tmPIGJPg=s256
+    reviewed: '2026-12-29'
+    sha256: cc858bfb0f12330458a98138df8c4a3d7ab598f3ab4b6ccd1814e7102444cc52
+    usage: identification
+    note: The global Play listing uses a PRO badge.
+
+  quark-browser:
+    format: png
+    source: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/fd/21/92fd211d-f9a6-83d1-2ce6-df75a4ba898b/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/256x256bb.png
+    reviewed: '2026-12-29'
+    sha256: 55fe78f9d91ef1f233060cb56b0e446149b9d5674d4db8af6765533b901d4e22
+    usage: identification
+
+  qq-browser:
+    format: png
+    source: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/88/68/b68868c9-0967-95eb-3a42-10eed48ccd7c/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/256x256bb.png
+    reviewed: '2026-12-29'
+    sha256: 02845a3488a3458d65ad7983ff95584e04850d34cedca1145a462664e4623475
+    usage: identification
+
+  360-secure-browser:
+    format: png
+    source: https://p4.ssl.qhimg.com/t110b9a93016f838be146a5b14d.png
+    reviewed: '2026-12-29'
+    sha256: 3363c9c2dd239ab6ac3a59501bf609cc2a94664ab5a1b8f0f0a2bec21aaab34a
+    usage: identification
+
+  360-extreme-browser:
+    format: ico
+    source: https://browser.360.cn/ee/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: eb11e02318a389cf4b9e06a8ca66694d2d544fbe8bfd28555e2189727675bd8e
+    usage: identification

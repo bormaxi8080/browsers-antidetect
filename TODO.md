@@ -21,11 +21,14 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Chinese browsers and embedded components
 
+- [x] Publish Huawei, Lenovo, Mi, Quark, QQ and the two 360 desktop lines. Keep UC Browser as its own record.
+- [ ] Verify Lenovo mobile distribution, QQ per-platform runtimes and 360 regional builds. Look for larger edition-specific artwork for both 360 products.
+
 - [ ] Check edition and distribution per region for [HUAWEI Browser](https://consumer.huawei.com/en/mobileservices/browser/) and [Mi Browser](https://trust.mi.com/docs/miui-privacy-white-paper-global/4/7/). The Xiaomi source covers MIUI 13. Verify current builds separately.
-- [ ] Review [Lenovo Browser](https://lestore.lenovo.com/detail/L80050) for Windows 10 and later. Do not apply the Chromium claim to mobile software.
-- [ ] Compare [Quark](https://www.quark.cn/documents/help/get-started) with the existing [UC Browser](https://www.ucweb.com/) entry. Check [Alibaba’s positioning](https://home.alibabagroup.com/en-US/document-1837325276262957056) and avoid sharing engine evidence between products.
+- [x] Review [Lenovo Browser](https://lestore.lenovo.com/detail/L80050) for Windows 10 and later. Do not apply the Chromium claim to mobile software.
+- [x] Compare [Quark](https://www.quark.cn/documents/help/get-started) with the existing [UC Browser](https://www.ucweb.com/) entry. Check [Alibaba’s positioning](https://home.alibabagroup.com/en-US/document-1837325276262957056) and avoid sharing engine evidence between products.
 - [ ] Verify [QQ Browser](https://www.tencent.com/zh-cn/products/qq-browser/) by edition. Document [Tencent X5](https://x5.tencent.com/) and [Huawei Web components](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview) separately. An available SDK does not establish the runtime of a particular host.
-- [ ] Review [360 Secure Browser](https://browser.360.cn/) by desktop edition. Distinguish it from 360 Extreme Browser.
+- [x] Review [360 Secure Browser](https://browser.360.cn/) by desktop edition. Distinguish it from 360 Extreme Browser.
 - [ ] Follow [Alibaba Cloud’s UC to mPaaS migration notice](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement) by SDK version before attributing a kernel to an application.
 - [ ] Separate [Alipay Mini-Program Engine](https://open.alipay.com/channel/ampe.htm) from ordinary web links in Alipay. Seek direct evidence for regular link handling in Alipay and Taobao before listing in-app profiles.
 
@@ -192,6 +195,20 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Discord In-App Browser](https://discord.com/blog/discord-patch-notes-april-6-2026) — Which iOS link routes support internal viewing and which Android builds contain the fix?
 
 - [ ] [Bluesky In-App Browser](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts) — Which signed releases match the reviewed link handler and persist the browser choice?
+
+- [ ] [HUAWEI Browser](https://consumer.huawei.com/en/mobileservices/browser/) — What persists after private browsing on each supported device?
+
+- [ ] [Lenovo Browser](https://browser.lenovo.com.cn/) — Which profile data syncs between PC and mobile editions?
+
+- [ ] [Mi Browser](https://play.google.com/store/apps/details?id=com.mi.globalbrowser&hl=en) — How do regional releases differ from the MIUI 13 policy?
+
+- [ ] [Quark Browser](https://www.quark.cn/documents/help/get-started) — Which cloud and browsing functions require a signed-in account?
+
+- [ ] [QQ Browser](https://browser.qq.com/) — Which editions synchronize website data with a QQ account?
+
+- [ ] [360 Secure Browser](https://browser.360.cn/) — What does the Windows edition synchronize by default?
+
+- [ ] [360 Extreme Browser](https://browser.360.cn/ee/) — How do Windows and Mac editions handle account data?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

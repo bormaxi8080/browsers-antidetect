@@ -160,3 +160,15 @@ Unmodified host icons from the linked store listings identify the apps that open
 - [Bluesky](https://apps.apple.com/us/app/id6444370199) · Bluesky PBLLC
 
 The LINE and LIFF profiles share the same LINE host artwork and checksum. LIFF runs inside LINE. The registry retains separate catalog paths for the two contexts.
+
+## Chinese browsers and web components
+
+The China flag uses the same flag-icons release and license as the other flags. EMUI and HarmonyOS use local schematic platform symbols. Store artwork identifies the cited edition. A company address identifies the named organization only.
+
+- [HUAWEI Browser](https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/mobile-services/browser/img/Huawei-Browser-logo-2x.png) · Huawei
+- [Lenovo Browser](https://browser.lenovo.com.cn/favicon.ico) · Lenovo
+- [Mi Browser](https://play-lh.googleusercontent.com/f_hDtPj-Z7idGVnd4EY66YSrBtfIT72wYIZYiWA2yxcDWOcVORuv6j-_q9g2QKTWEx6YxEa0iWNYc_tmPIGJPg=s256) · Xiaomi · The global Play listing uses a PRO badge.
+- [Quark Browser](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/fd/21/92fd211d-f9a6-83d1-2ce6-df75a4ba898b/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/256x256bb.png) · Alibaba Group
+- [QQ Browser](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/88/68/b68868c9-0967-95eb-3a42-10eed48ccd7c/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/256x256bb.png) · Tencent
+- [360 Secure Browser](https://p4.ssl.qhimg.com/t110b9a93016f838be146a5b14d.png) · 360
+- [360 Extreme Browser](https://browser.360.cn/ee/favicon.ico) · 360

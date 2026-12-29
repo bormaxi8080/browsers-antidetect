@@ -2193,3 +2193,276 @@
     channels:
     - GitHub releases
     licenseNote: Confirm file scope and downstream license notices before assigning a single license.
+
+- id: huawei-browser
+  name: HUAWEI Browser
+  category: Additional edition
+  website: https://consumer.huawei.com/en/mobileservices/browser/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Huawei
+    summary: Huawei describes AppGallery updates on EMUI and extension support on selected HarmonyOS computers. Check the device and region.
+    channels:
+    - AppGallery on supported phones
+    variants:
+    - platforms:
+      - EMUI
+      engine: null
+      javascript: null
+    - platforms:
+      - HarmonyOS
+      engine: null
+      javascript: null
+    sources:
+    - https://consumer.huawei.com/en/mobileservices/browser/
+    - https://consumer.huawei.com/ae-en/support/content/en-us00706913/
+    - https://consumer.huawei.com/cn/support/content/zh-cn16055938/
+    - https://consumer.huawei.com/en/privacy/protect/
+    country: China
+    countryCode: cn
+    countryBasis: Headquarters
+    countryEntity: Huawei
+    countrySource: https://www.huawei.com/en/media-center/company-facts
+    countryReviewed: '2026-12-29'
+    storage:
+    - Huawei describes private mode as excluding browsing and search history.
+
+- id: lenovo-browser
+  name: Lenovo Browser
+  category: Additional edition
+  website: https://browser.lenovo.com.cn/
+  github: null
+  engine: Chromium on Windows 10 and later
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Lenovo
+    summary: The Windows 10 and later edition uses Chromium and can open PDFs. Mobile engine coverage remains open.
+    channels:
+    - Windows installer
+    - Lenovo App Store
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium
+      javascript: null
+    sources:
+    - https://browser.lenovo.com.cn/
+    - https://lestore.lenovo.com/detail/L80050
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: Lenovo Group, Beijing office
+    countrySource: https://investor.lenovo.com/en/about/corpinfo.php
+    countryReviewed: '2026-12-29'
+
+- id: mi-browser
+  name: Mi Browser
+  category: Additional edition
+  website: https://play.google.com/store/apps/details?id=com.mi.globalbrowser&hl=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Xiaomi
+    summary: The global Android package offers private browsing. Xiaomi documents history controls for MIUI 13.
+    channels:
+    - Google Play
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://play.google.com/store/apps/details?id=com.mi.globalbrowser&hl=en
+    - https://trust.mi.com/docs/miui-privacy-white-paper-global/4/7/
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: Xiaomi Corporation
+    countrySource: https://ir.mi.com/investor-resources/ir-contacts
+    countryReviewed: '2026-12-29'
+    storage:
+    - MIUI 13 documents clearing browsing history.
+  aliases:
+  - Xiaomi Browser
+
+- id: quark-browser
+  name: Quark Browser
+  category: Additional edition
+  website: https://www.quark.cn/documents/help/get-started
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Alibaba Group
+    summary: Quark combines browsing, search and cloud file tools. Its platform guide does not establish the engine used by each edition.
+    channels:
+    - Official downloads
+    - App Store China
+    variants:
+    - platforms:
+      - Windows
+      engine: null
+      javascript: null
+    - platforms:
+      - macOS
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    - platforms:
+      - iPadOS
+      engine: null
+      javascript: null
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - HarmonyOS
+      engine: null
+      javascript: null
+    sources:
+    - https://www.quark.cn/documents/help/get-started
+    - https://home.alibabagroup.com/en-US/document-1837325276262957056
+    - https://apps.apple.com/cn/app/id1160172628
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: Alibaba Group, principal executive offices
+    countrySource: https://www.alibabagroup.com/en-US/faqs-corporate-information
+    countryReviewed: '2026-12-29'
+  aliases:
+  - Alibaba Quark
+
+- id: qq-browser
+  name: QQ Browser
+  category: Additional edition
+  website: https://browser.qq.com/
+  github: null
+  engine: Tencent mentions X5 without a per-build mapping.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Tencent
+    summary: Tencent describes X5 for the product family. The current runtime needs separate evidence for each edition.
+    channels:
+    - Desktop download
+    - App Store China
+    variants:
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    - platforms:
+      - Windows
+      engine: null
+      javascript: null
+    sources:
+    - https://browser.qq.com/
+    - https://www.tencent.com/zh-cn/products/qq-browser/
+    - https://apps.apple.com/cn/app/id370139302
+    country: China
+    countryCode: cn
+    countryBasis: Headquarters
+    countryEntity: Tencent Group
+    countrySource: https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=282
+    countryReviewed: '2026-12-29'
+
+- id: 360-secure-browser
+  name: 360 Secure Browser
+  category: Additional edition
+  website: https://browser.360.cn/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: '360'
+    summary: The Windows download page promotes tab management and AI tools. Compare its installer with the separate Extreme edition.
+    channels:
+    - Windows installer
+    variants:
+    - platforms:
+      - Windows
+      engine: null
+      javascript: null
+    sources:
+    - https://browser.360.cn/
+    - https://browser.360.cn/ee/
+    - https://www.360.cn/privacy/v3/anquanliulanqi.html
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: 360 privacy office, Beijing
+    countrySource: https://browser.360.cn/mac/userx_privacy.html
+    countryReviewed: '2026-12-29'
+  aliases:
+  - 360 Safe Browser
+  - 360 SE
+
+- id: 360-extreme-browser
+  name: 360 Extreme Browser
+  category: Additional edition
+  website: https://browser.360.cn/ee/
+  github: null
+  engine: Chromium on the Windows product page
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: '360'
+    summary: 360 advertises Chromium for Windows. A separate Mac privacy notice covers Extreme Browser X.
+    channels:
+    - Windows 32-bit and 64-bit installers
+    - Mac edition
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium
+      javascript: null
+    - platforms:
+      - macOS
+      engine: null
+      javascript: null
+    sources:
+    - https://browser.360.cn/ee/
+    - https://browser.360.cn/mac/userx_privacy.html
+    - https://browser.360.cn/
+    country: China
+    countryCode: cn
+    countryBasis: Publisher address
+    countryEntity: 360 privacy office, Beijing
+    countrySource: https://browser.360.cn/mac/userx_privacy.html
+    countryReviewed: '2026-12-29'
+  aliases:
+  - 360 Chrome
+  - 360 Speed Browser

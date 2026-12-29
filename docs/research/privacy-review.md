@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 244 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 251 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 33 |
+| Open question | 40 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -58,6 +58,13 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Slack In-App Browser](https://slack.com/release-notes/ios) | Open question | Which current Slack builds offer internal links outside managed workspaces? |
 | [Discord In-App Browser](https://discord.com/blog/discord-patch-notes-april-6-2026) | Open question | Which iOS link routes support internal viewing and which Android builds contain the fix? |
 | [Bluesky In-App Browser](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts) | Open question | Which signed releases match the reviewed link handler and persist the browser choice? |
+| [HUAWEI Browser](https://consumer.huawei.com/en/mobileservices/browser/) | Open question | What persists after private browsing on each supported device? |
+| [Lenovo Browser](https://browser.lenovo.com.cn/) | Open question | Which profile data syncs between PC and mobile editions? |
+| [Mi Browser](https://play.google.com/store/apps/details?id=com.mi.globalbrowser&hl=en) | Open question | How do regional releases differ from the MIUI 13 policy? |
+| [Quark Browser](https://www.quark.cn/documents/help/get-started) | Open question | Which cloud and browsing functions require a signed-in account? |
+| [QQ Browser](https://browser.qq.com/) | Open question | Which editions synchronize website data with a QQ account? |
+| [360 Secure Browser](https://browser.360.cn/) | Open question | What does the Windows edition synchronize by default? |
+| [360 Extreme Browser](https://browser.360.cn/ee/) | Open question | How do Windows and Mac editions handle account data? |
 | [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
 | [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |
