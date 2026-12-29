@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Add scoped release evidence for seven products and storage details for ten. Document the limits of private browsing, selected iCloud data and historical releases. Classify Opera GX Early Bird as a settings switch.
+
 - Document seven repository license checks at pinned revisions. Keep unresolved permissions visible in offline reports. Add the Truth Hounds presentation and clarify which Noi resources are public.
 
 - Scope Lunascape and UC Browser engine claims to the documented editions, update the Truth Hounds directory link and distinguish historical editions from update channels.

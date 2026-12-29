@@ -187,6 +187,7 @@
   article: docs/antidetect/products/incogniton.md
   inventory: []
   details:
+    channels: ["Desktop browser release (documented for v125)"]
     releases: "https://incogniton.com/download/"
     homepage: "https://incogniton.com/"
     model: "Proprietary"
@@ -196,7 +197,7 @@
     storage: ["Local", "Cloud"]
     advisoryType: Data transfer
     advisory: "Profile data and settings can synchronize through encrypted cloud storage."
-    sources: ["https://docs.incogniton.com/getting-started/download-and-install-incogniton", "https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data", "https://docs.incogniton.com/welcome/introduction-to-incogniton", "https://incogniton.com/blog/octo-browser-vs-incogniton-which-anti-detect-browser-is-best-for-you/", "https://www.chromium.org/blink/"]
+    sources: ["https://docs.incogniton.com/getting-started/download-and-install-incogniton", "https://docs.incogniton.com/account-management/cloud-saving/backup-locally-saved-data", "https://docs.incogniton.com/welcome/introduction-to-incogniton", "https://incogniton.com/blog/octo-browser-vs-incogniton-which-anti-detect-browser-is-best-for-you/", "https://www.chromium.org/blink/", "https://incogniton.com/blog/no-more-streaming-errors-how-incognitons-widevinecdm-integration-transforms-your-browsing-experience/"]
 
 - id: dolphin-anty
   name: "Dolphin Anty"
@@ -210,6 +211,7 @@
   article: docs/antidetect/products/dolphin-anty.md
   inventory: []
   details:
+    channels: ["Browser release (automatic updates)"]
     releases: "https://dolphin-anty.com/download/"
     model: "Proprietary"
     storage: ["Local", "Cloud"]
@@ -255,14 +257,15 @@
   article: docs/antidetect/directory.md
   inventory: []
   details:
-    releases: "https://www.morelogin.com/download"
+    channels: ["Numbered releases (version log)"]
+    releases: "https://support.morelogin.com/en/collections/10925292-version-log"
     publisher: "MoreLogin"
     model: "Proprietary"
     storage: ["Local", "Cloud"]
     summary: "Combines managed browser profiles, team permissions and hosted mobile devices."
     advisoryType: Access or retention
     advisory: "Cookie synchronization can save generated cookies when a profile closes."
-    sources: ["https://support.morelogin.com/en/articles/10198603-setting-center", "https://support.morelogin.com/en/articles/10137636-quick-create", "https://www.chromium.org/blink/"]
+    sources: ["https://support.morelogin.com/en/articles/10198603-setting-center", "https://support.morelogin.com/en/articles/10137636-quick-create", "https://www.chromium.org/blink/", "https://support.morelogin.com/en/collections/10925292-version-log", "https://support.morelogin.com/en/articles/17763887-october-2026"]
 
 - id: camoucat
   name: Camoucat
@@ -299,13 +302,15 @@
   article: docs/antidetect/directory.md
   inventory: []
   details:
+    releases: "https://chromewebstore.google.com/detail/sessionbox-one-multi-logi/gmechnknnhcmhlciielglhgodjlcbien?hl=en"
+    channels: ["SessionBox One extension release (Chrome)"]
     publisher: "SessionBox"
     model: "Proprietary"
     storage: ["Local", "Cloud"]
     summary: "Separate browsing sessions in a single browser window."
     advisoryType: Telemetry or logs
     advisory: "SessionBox reports using Google Analytics for usage data and generating crash logs."
-    sources: ["https://sessionbox.io/security", "https://sessionbox.io/pricing"]
+    sources: ["https://sessionbox.io/security", "https://sessionbox.io/pricing", "https://sessionbox.io/download", "https://chromewebstore.google.com/detail/sessionbox-one-multi-logi/gmechnknnhcmhlciielglhgodjlcbien?hl=en", "https://sessionbox.io/blog/general/sessionbox-extension-only-update"]
 
 - id: ghost-browser
   name: "Ghost Browser"

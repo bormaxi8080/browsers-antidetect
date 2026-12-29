@@ -95,6 +95,28 @@ The [desktop manual](https://github.com/gu-corp/lunascape-user-guide/blob/d71f73
 
 **UC Browser.** The [English listing](https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en) and the Indian English listing describe the same Android package, `com.UCMobile.intl`. Only the latter named U4 during this review. The [private browsing page](https://www.ucweb.com/feature/privacy-protection) discusses recording visits. It does not identify a persistent profile directory or establish what remains after a crash.
 
+## Release channels and profile storage
+
+A numbered release documents a published build. Labels such as Stable, Beta and Nightly require explicit publisher evidence. A historical entry carries no promise of current support.
+
+- [Opera GX Early Bird](https://blogs.opera.com/news/2026/06/step-into-summer-with-a-massive-update-from-gx/) enables experimental features in Settings. The desktop release entry stays the same when the switch is enabled.
+- [Epic 1.2](https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811) appears in the 2020 iOS history. [UC Browser](https://apps.apple.com/ca/app/uc-browser/id1048518592) has a separate Canadian iOS version history. Neither listing identifies a desktop update channel.
+- [SessionBox One](https://chromewebstore.google.com/detail/sessionbox-one-multi-logi/gmechnknnhcmhlciielglhgodjlcbien?hl=en) has a versioned Chrome extension. Its [publisher](https://sessionbox.io/blog/general/sessionbox-extension-only-update) describes extension-only operation. Workstation updates require separate evidence.
+- [Dolphin Anty](https://docs.dolphin-anty.com/en/faq/browser-version-update.md) describes automatic browser updates. [Incogniton](https://incogniton.com/blog/no-more-streaming-errors-how-incognitons-widevinecdm-integration-transforms-your-browsing-experience/) documents a feature requiring browser version 125 or later. [MoreLogin](https://support.morelogin.com/en/collections/10925292-version-log) maintains a numbered release log. A browser component version alone cannot identify the desktop application's update track.
+
+Storage entries identify the data and mode covered by the source. A private window tells us little about what survives a crash in a regular profile.
+
+| Product | What the source documents | What remains open |
+| --- | --- | --- |
+| [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/) | iCloud exposes Safari favorites, bookmarks and Reading List. | Cookie sharing and separation of local data stores. |
+| [SigmaOS](https://docs.sigmaos.com/privacy-policy) | The policy describes local storage and optional sync of history, cookies and workspace names. Sync defaults to off. | Availability after the announced sunset. |
+| [iCab](https://icab.de/news.html) | Saved sessions can include navigation history on macOS 12 and later. iCloud covers selected data including tabs and bookmarks. | Whether session cookies transfer. |
+| [Blisk 25](https://blisk.io/blog/25-0-115-28) and [Cromite](https://github.com/uazo/cromite/blob/master/docs/PRIVACY_POLICY.md) | Blisk describes a fresh incognito profile. Cromite describes in-memory private browsing until the last private window closes. | Residual data on disk after a crash. |
+| [Nook profile model](https://github.com/nook-browser/Nook/blob/92e4fcd56eb43b2a620fb38cd7ec6c5993085596/Nook/Models/Profile/ProfileEntity.swift) and [page sessions](https://github.com/nook-browser/Nook/blob/92e4fcd56eb43b2a620fb38cd7ec6c5993085596/Packages/NookWeb/Sources/NookWeb/PageSession.swift) | SwiftData persists profile records. The same development revision describes private window profiles as ephemeral. | Correspondence to signed releases and actual deletion. |
+| [Onion Browser](https://github.com/OnionBrowser/OnionBrowser/blob/fcdf1a10ff4e82cf64beb92fa6609d81f8400ffa/OnionBrowser/Helpers/WebsiteStorage.swift) | WebKit site data cleanup can exclude selected domains. | When cleanup runs and how exceptions behave after a restart. |
+| [Bromite preferences](https://github.com/bromite/bromite/wiki/New-preferences) | The historical setting lets users disable tab persistence. | Storage of cookies and other data independently of tabs. |
+| [Iron Portable](https://www.srware.net/forum/topic/52) | A 2008 SRWare administrator reply identifies a local Profile folder. A [2024 Windows discussion](https://www.srware.net/forum/topic/4658) also describes it. | Current Windows builds and Linux paths. |
+
 ## A practical example
 
 A report says “broken in DuckDuckGo.” Start with the operating system. DuckDuckGo’s [platform comparison](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) describes WebKit behavior on Mac and Android WebView behavior on Android. Record the app release and system version before comparing the result with another browser.

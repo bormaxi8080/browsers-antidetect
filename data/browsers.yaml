@@ -157,10 +157,10 @@
     storage: ["Optional sync"]
     publisher: "Opera"
     model: "Proprietary"
-    summary: "Opera edition with controls for memory, processor use and visual customization."
+    summary: "Opera edition with controls for memory, processor use and visual customization. Early Bird is a settings switch for trying upcoming features within GX."
     advisoryType: Telemetry or logs
     advisory: "Ad personalization can use an installation ID and broad browsing interests with consent."
-    sources: ["https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/", "https://www.chromium.org/blink/", "https://www.opera.com/gx/features"]
+    sources: ["https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/", "https://www.chromium.org/blink/", "https://www.opera.com/gx/features", "https://blogs.opera.com/news/2026/06/step-into-summer-with-a-massive-update-from-gx/"]
 
 - id: vivaldi
   name: Vivaldi
@@ -361,10 +361,11 @@
   engine: "WebKit (iOS)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B072"]
   details:
+    storage: ["Local WebKit site data and cookies with per-domain cleanup exceptions"]
     publisher: "Onion Browser Project"
     model: "Open source"
     licenseNote: "Onion Browser and Endless license terms"
@@ -374,7 +375,7 @@
     summary: "Tor browsing on Apple mobile devices with controls for short-lived tabs."
     advisoryType: Scope limitation
     advisory: "On iOS some embedded audio or video traffic may bypass Tor."
-    sources: ["https://onionbrowser.com/about", "https://github.com/OnionBrowser/OnionBrowser/blob/3.X/LICENSE"]
+    sources: ["https://onionbrowser.com/about", "https://github.com/OnionBrowser/OnionBrowser/blob/3.X/LICENSE", "https://github.com/OnionBrowser/OnionBrowser/blob/fcdf1a10ff4e82cf64beb92fa6609d81f8400ffa/OnionBrowser/Helpers/WebsiteStorage.swift"]
 
 - id: librewolf
   name: LibreWolf
@@ -435,13 +436,15 @@
   article: docs/browsers/directory.md
   inventory: ["B039"]
   details:
+    releases: "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"
+    channels: ["iOS release (historical, 2020)"]
     storage: ["Private sessions"]
     publisher: "Hidden Reflex"
     model: "Proprietary"
     summary: "Chromium-based distribution with ad and tracker blocking."
     advisoryType: Scope limitation
     advisory: "Activating Epic’s encrypted proxy routes browser traffic through Epic servers."
-    sources: ["https://epicbrowser.com/encrypted_proxy/", "https://epicbrowser.com/privacy-policy.html"]
+    sources: ["https://epicbrowser.com/encrypted_proxy/", "https://epicbrowser.com/privacy-policy.html", "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"]
 
 - id: helium
   name: Helium
@@ -476,10 +479,11 @@
   engine: Blink
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    storage: ["Incognito in memory until the last private window closes"]
     channels: ["Release"]
     summary: "Bromite fork with content blocking and privacy changes."
     publisher: "Cromite"
@@ -488,7 +492,7 @@
     releases: "https://github.com/uazo/cromite/releases"
     advisoryType: Scope limitation
     advisory: "The project warns against relying on its fingerprint protections for high-risk journalism."
-    sources: ["https://github.com/uazo/cromite", "https://github.com/uazo/cromite/blob/master/README.md"]
+    sources: ["https://github.com/uazo/cromite", "https://github.com/uazo/cromite/blob/master/README.md", "https://github.com/uazo/cromite/blob/master/docs/PRIVACY_POLICY.md"]
 
 - id: ungoogled-chromium
   name: ungoogled-chromium
@@ -595,12 +599,15 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    releases: "https://sigmaos.com/updates/1-16-6"
+    storage: ["Local session data", "Optional cloud sync including history and cookies (off by default)"]
+    channels: ["Historical release (1.16.6)"]
     publisher: "SigmaOS"
     model: "Proprietary"
-    summary: "Workspace browser with split-screen views. The publisher announced its sunset and points users to Dew."
+    summary: "Workspace browser with split-screen views. The publisher announced its sunset and points users to Dew. Its privacy policy describes optional session sync, including cookies."
     advisoryType: Data transfer
     advisory: "Airis may include visible personal information in the page context sent to OpenAI."
-    sources: ["https://docs.sigmaos.com/terms-conditions", "https://docs.sigmaos.com/ad-blockers"]
+    sources: ["https://docs.sigmaos.com/terms-conditions", "https://docs.sigmaos.com/ad-blockers", "https://docs.sigmaos.com/privacy-policy", "https://sigmaos.com/updates/1-16-6"]
 
 - id: dia
   name: Dia
@@ -981,10 +988,11 @@
   engine: WebKit
   license: null
   status: preview
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    storage: ["iCloud access to Safari favorites, bookmarks and Reading List"]
     releases: "https://developer.apple.com/documentation/safari-technology-preview-release-notes"
     model: "Proprietary"
     homepage: "https://developer.apple.com/safari/technology-preview/"
@@ -1027,10 +1035,11 @@
   engine: "Blink (desktop Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B011"]
   details:
+    storage: ["Incognito (v25, separate cookies, cache and site storage)"]
     releases: "https://blisk.io/blog/release"
     channels: ["Release"]
     publisher: "Blisk"
@@ -1038,7 +1047,7 @@
     summary: "Preview desktop and mobile layouts side by side in an emulated environment."
     advisoryType: Data transfer
     advisory: "Blisk documents automatic cloud upload after a video recording finishes."
-    sources: ["https://www.blisk.io/questions/getting-started-with-blisk-browser", "https://blisk.io/questions/getting-started-with-blisk-browser/", "https://www.chromium.org/blink/"]
+    sources: ["https://www.blisk.io/questions/getting-started-with-blisk-browser", "https://blisk.io/questions/getting-started-with-blisk-browser/", "https://www.chromium.org/blink/", "https://blisk.io/blog/25-0-115-28"]
 
 - id: icab
   name: "iCab for Mac"
@@ -1052,6 +1061,7 @@
   article: docs/browsers/directory.md
   inventory: ["B050"]
   details:
+    storage: ["Saved sessions (including navigation history on macOS 12+)", "Private tabs", "iCloud sync for tabs, bookmarks, reading list, filters and search engine"]
     channels: ["Release"]
     publisher: "Alexander Clauss"
     model: "Proprietary"
@@ -1099,13 +1109,14 @@
   article: docs/browsers/directory.md
   inventory: ["B092"]
   details:
+    storage: ["Local Profile folder (Windows portable edition, historical)"]
     channels: ["Stable (Linux)"]
     publisher: "SRWare"
     homepage: "https://www.srware.net/iron/"
-    summary: "Linux browser distribution whose release notes identify the Chromium baseline."
+    summary: "The Linux release notes identify the Chromium baseline. Historical Windows portable builds kept profile files inside the portable folder."
     advisoryType: Scope limitation
     advisory: "The Linux package lists an external HTTP homepage. Automatic loading was not established."
-    sources: ["https://www.srware.net/iron/", "https://www.chromium.org/administrators/configuring-other-preferences/"]
+    sources: ["https://www.srware.net/iron/", "https://www.chromium.org/administrators/configuring-other-preferences/", "https://www.srware.net/forum/topic/52", "https://www.srware.net/forum/topic/4658"]
 
 - id: lunascape
   name: "Lunascape"
@@ -1143,6 +1154,8 @@
   article: docs/browsers/directory.md
   inventory: ["B098"]
   details:
+    storage: ["Private mode omits search and visit history (vendor claim)"]
+    channels: ["iOS release (Canadian version history)"]
     variants: [{"platforms": ["Android"], "engine": "U4", "javascript": null}]
     releases: "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en_IN"
     publisher: "UCWeb"
@@ -1150,7 +1163,7 @@
     summary: "UCWeb describes U4 for its Android app in the English (India) listing. Other editions and the underlying engine version remain unverified."
     advisoryType: Historical finding
     advisory: "Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed."
-    sources: ["https://citizenlab.ca/research/a-tough-nut-to-crack-look-privacy-and-security-issues-with-uc-browser/", "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en_IN", "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en", "https://www.ucweb.com/feature/privacy-protection"]
+    sources: ["https://citizenlab.ca/research/a-tough-nut-to-crack-look-privacy-and-security-issues-with-uc-browser/", "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en_IN", "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en", "https://www.ucweb.com/feature/privacy-protection", "https://www.ucweb.com/blog/incognito-mode", "https://apps.apple.com/ca/app/uc-browser/id1048518592"]
 
 - id: gnu-icecat
   name: "GNU IceCat (Fedora package)"
@@ -1181,10 +1194,11 @@
   engine: "Blink (Android Chromium)"
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/graveyard.md
   inventory: ["B014"]
   details:
+    storage: ["Optional tab non-persistence (historical)"]
     publisher: "Bromite"
     homepage: "https://www.bromite.org/"
     model: "Open source"
@@ -1193,7 +1207,7 @@
     summary: "Historical distribution with public release records and a documented link to Cromite."
     advisoryType: Scope limitation
     advisory: "Bromite removed Safe Browsing, so do not assume Google’s URL reputation checks are present."
-    sources: ["https://github.com/bromite/bromite/blob/master/README.md", "https://www.chromium.org/blink/"]
+    sources: ["https://github.com/bromite/bromite/blob/master/README.md", "https://www.chromium.org/blink/", "https://github.com/bromite/bromite/wiki/New-preferences"]
 
 - id: free-browser
   name: "FREE Browser"
@@ -1226,19 +1240,20 @@
   engine: "WebKit (macOS)"
   license: GPL-3.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B069"]
   details:
+    storage: ["Persistent profile records (SwiftData, development revision)", "Ephemeral private window profile (development revision)"]
     publisher: "Nook Browser"
     model: "Open source"
     releases: "https://github.com/nook-browser/Nook/releases"
     channels: ["Release"]
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
-    summary: "Mac browser with separate beta and release channels for Apple Silicon."
+    summary: "Mac browser for Apple Silicon. The cited development revision separates private windows from saved profile records."
     advisoryType: Data transfer
     advisory: "Nook’s development branch reports viewed segment IDs to SponsorBlock when enabled outside private pages."
-    sources: ["https://github.com/nook-browser/Nook/blob/develop/Packages/NookTweaks/Sources/NookTweaks/SponsorBlockManager.swift#L200-L213"]
+    sources: ["https://github.com/nook-browser/Nook/blob/develop/Packages/NookTweaks/Sources/NookTweaks/SponsorBlockManager.swift#L200-L213", "https://github.com/nook-browser/Nook/blob/92e4fcd56eb43b2a620fb38cd7ec6c5993085596/Nook/Models/Profile/ProfileEntity.swift", "https://github.com/nook-browser/Nook/blob/92e4fcd56eb43b2a620fb38cd7ec6c5993085596/Packages/NookWeb/Sources/NookWeb/PageSession.swift"]
 
 - id: the-hound
   name: The Hound

@@ -39,6 +39,36 @@ class DetailTests(unittest.TestCase):
         self.assertNotIn("channels", rows["the-hound"]["details"])
         self.assertEqual(rows["truth-hounds-guide"]["website"], "https://truth-hounds.org/compendium/")
 
+    def test_release_evidence_is_scoped_to_product_and_platform(self):
+        _, rows = load_catalog()
+        for key, scope in {
+            "epic-privacy-browser": "historical, 2020", "uc-browser": "iOS",
+            "sigmaos": "Historical", "sessionbox": "extension",
+            "dolphin-anty": "automatic updates", "incogniton": "browser release",
+            "morelogin": "Numbered releases",
+        }.items():
+            info = rows[key]["details"]
+            self.assertIn(scope, " ".join(info["channels"]), key)
+            self.assertTrue(info["sources"], key)
+        gx = rows["opera-gx"]["details"]
+        self.assertIn("Early Bird", gx["summary"])
+        self.assertNotIn("Early Bird", " ".join(gx["channels"]))
+
+    def test_storage_scope_and_unresolved_profiles(self):
+        _, rows = load_catalog()
+        for key, scope in {
+            "blisk": "Incognito", "bromite": "historical", "cromite": "in memory",
+            "icab": "Saved sessions", "onion-browser": "exceptions",
+            "nook-browser": "development revision", "srware-iron": "Windows portable",
+            "uc-browser": "vendor claim", "sigmaos": "cookies (off by default)",
+            "safari-technology-preview": "Reading List",
+        }.items():
+            info = rows[key]["details"]
+            self.assertIn(scope, " ".join(info["storage"]), key)
+            self.assertTrue(info["sources"], key)
+        for key in ("gnu-icecat", "the-hound"):
+            self.assertNotIn("storage", rows[key]["details"])
+
     def test_unresolved_licenses_keep_revision_and_scope(self):
         _, rows = load_catalog()
         for key, evidence in {
