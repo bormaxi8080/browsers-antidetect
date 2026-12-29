@@ -296,8 +296,9 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 
 - [ ] Track explicit reuse terms for the Linked Helper compact site mark. The [artwork review](web/ASSETS.md#december-2026-icon-review) documents its identification-only use.
 
-- [ ] Check archived releases for standalone artwork for Selenium Wire, the Browserbase example and JA3. Keep their topic symbols while the historical record is uncertain.
-- [ ] Check Browser Harness, Browser Harness JS, HyperAgent, Firecrawl Simple, Beautiful Soup and OpenWPM for project-specific marks. Avoid assigning a dependency’s logo or a README banner to the tool.
+- [x] Review the [37 remaining topic entries](web/ASSETS.md#29-december-2026-follow-up). Identify HyperAgent, ROM and Public API Lists. Check the public release pages for Browserbase MCP, Selenium Wire and JA3.
+- [ ] Track separate icon files for HyperAgent and ROM and explicit artwork terms for the Public API Lists avatar.
+- [ ] Recheck [remaining topic symbols](reports/icon-coverage.md#records-using-symbols) when maintainers publish dedicated artwork. Prioritize Browser Harness and its JS edition, mini-browser, the Browserbase example, Playwright MCP and Computer Use, Puppeteer examples, Selenium Wire, vibetest-mcp, Beautiful Soup, Firecrawl Simple, Readability, ScrapeServ, WebMainBench, OpenWPM, JA3 and Browser Versions. Keep unrelated publisher, dependency and sponsor marks out of product cards.
 
 - [ ] Check for higher resolution replacement symbols for isbot, lxml, CreepJS and Resurrect Pages. Prefer standalone artwork over wide wordmarks for Blacklight, CUAWright and Trafilatura when a publisher supplies it.
 - [ ] Review the desktop Comet artwork and AmIUnique website symbol separately from the App Store and Mozilla Add-ons sources. Maintain their scope notes until the publisher confirms a shared identity.

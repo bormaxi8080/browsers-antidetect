@@ -198,6 +198,20 @@ test("The Hound uses the local hand mark in the catalog and details", async ({pa
   }
 })
 
+test("reviewed project marks survive comparison and detail navigation", async ({page}) => {
+  const ids = ["hyperagent", "rom", "public-api-lists"]
+  await page.goto("./#compare?ids=" + ids.join(","))
+  for (const id of ids) {
+    await expect(page.locator(`th img[data-mark="${id}"]`)).toBeVisible()
+  }
+  for (const id of ids) {
+    await page.goto("./#resource/" + id)
+    const img = page.locator(`.panel img[data-mark="${id}"]`)
+    await expect(img).toBeVisible()
+    await img.evaluate(el => el.decode())
+  }
+})
+
 test("a missing image degrades to a local category symbol", async ({page}) => {
   await page.route("**/marks/browsers/brave.png", route => route.abort())
   await page.goto("./#resource/brave")

@@ -49,6 +49,17 @@ class IconTests(unittest.TestCase):
         self.assertEqual(mark["usage"], "identification")
         self.assertNotIn("the-hound", self.registry["topics"])
 
+    def test_reviewed_tool_marks_keep_distinct_sources(self):
+        rows = {row["id"]: row for row in self.rows}
+        for key, source in (("hyperagent", "hyperagent-banner.png"),
+                            ("rom", "rom-header.svg"),
+                            ("public-api-lists", "avatars.githubusercontent.com/u/59540994")):
+            with self.subTest(key=key):
+                self.assertIn(source, self.registry["logos"][key]["source"])
+                self.assertTrue(self.registry["logos"][key]["note"])
+                self.assertIn("src", rows[key]["icon"])
+                self.assertNotIn(key, self.registry["topics"])
+
     def test_toolkit_artwork(self):
         rows = {r["id"]: r for r in self.rows}
         for key in ("tsurugi-linux brave-search bing yandex-search google-search marginalia "

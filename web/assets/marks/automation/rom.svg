@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="402 7 116 116" width="116" height="116">
+  <title>ROM</title>
+  <!-- Copyright (c) 2026 Rxflex. MIT. See ../../rom-LICENSE.txt -->
+  <defs>
+    <linearGradient id="rustGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="402" y="7" width="116" height="116" rx="24" fill="#fff"/>
+  <g transform="translate(460, 65)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -35 -12 L -50 0 L -35 12" fill="none" stroke="url(#rustGrad)" />
+    <path d="M 35 -12 L 50 0 L 35 12" fill="none" stroke="url(#tealGrad)" />
+
+    <rect x="-14" y="-14" width="28" height="28" rx="5" fill="none" stroke="#475569" stroke-width="2.5"/>
+    <circle cx="-6" cy="-6" r="1.5" fill="#475569"/>
+    <circle cx="0" cy="-6" r="1.5" fill="#475569"/>
+    <circle cx="6" cy="-6" r="1.5" fill="#475569"/>
+    <line x1="-14" y1="2" x2="14" y2="2" stroke="#475569" stroke-width="1.5" />
+  </g>
+</svg>

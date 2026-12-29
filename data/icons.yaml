@@ -14,12 +14,10 @@ topics:
   browser-harness: panels-top-left
   browser-harness-js: chess-knight
   browserbase-mcp-example: archive
-  hyperagent: bot
   microsoft-playwright-mcp: plug
   mini-browser: panel-top
   playwright-computer-use: mouse-pointer-click
   puppeteer-examples: folder-code
-  rom: terminal
   selenium-wire: history
   vibetest-mcp: list-checks
   webdriver-bidi: arrow-left-right
@@ -37,7 +35,6 @@ topics:
   javascriptcore: code-xml
   mdn-browser-compatibility-data: table-properties
   openwpm: microscope
-  public-api-lists: list
   assessing-web-fingerprinting-risk-www-2024: graduation-cap
   beyond-the-crawl-www-2025: book-open
   fp-scanner-usenix-security-2018: file-search
@@ -47,6 +44,27 @@ topics:
   taming-the-shape-shifter-2020: graduation-cap
   w3c-mitigating-browser-fingerprinting-in-web-specifications: file-check
 logos:
+  hyperagent:
+    format: svg
+    source: "https://raw.githubusercontent.com/hyperbrowserai/HyperAgent/a7ec1f45e2f7b99ea505218b0516d156da7597b5/assets/hyperagent-banner.png"
+    reviewed: "2026-12-29"
+    sha256: 52f32b666fdd6d233ebd142993a36fce252e806f27bcea3c3d4a92739d635712
+    usage: identification
+    note: "Catalog SVG tracing of the HyperAgent lightning bolt on black. Original banner by S2 Labs Inc."
+  rom:
+    format: svg
+    source: "https://raw.githubusercontent.com/Rxflex/rom/9c66a06f217940732c5a14d8231f9f59842d3cad/assets/rom-header.svg"
+    reviewed: "2026-12-29"
+    sha256: 3cf5b9fa3218b4eeaf3832485a39a35795bdf43d836bb5aec5b0370b3cd23be6
+    usage: identification
+    note: "Original bracket and browser group and gradients from the ROM header, isolated on a white square. MIT, Rxflex."
+  public-api-lists:
+    format: png
+    source: "https://avatars.githubusercontent.com/u/59540994?s=200&v=4"
+    reviewed: "2026-12-29"
+    sha256: f15578249f076e7a694a0de07e3d8c0a6d6d650ba1abab81b8eaaf6d929e5aa0
+    usage: identification
+    note: "Unchanged project avatar from github.com/public-api-lists. The project website uses a generic link emoji."
   madify:
     format: png
     source: "https://raw.githubusercontent.com/madriztra/Madify/85593b0dae538e585ca86e658360099177ca9d8d/images/icon.png"

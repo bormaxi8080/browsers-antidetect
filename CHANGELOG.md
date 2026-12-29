@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Review 37 topic symbols and add local artwork for HyperAgent, ROM and Public API Lists. Record artwork sources, adaptations and notices.
+
 - Replace The Hound’s globe with a local SVG based on the hand in the publisher’s start page mockup.
 
 - Link The Hound’s official static mockup and record the Windows and macOS package searches. Keep the generic icon and unconfirmed release fields pending publisher evidence.

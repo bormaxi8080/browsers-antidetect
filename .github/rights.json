@@ -12,6 +12,7 @@
   "web/assets/dm-sans-LICENSE.txt": "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7",
   "web/assets/dm-sans.woff2": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
   "web/assets/globe.svg": "9d3b638257be79eca93bf9fb0fb8f65dff13f2ab71ceaf788157599e0153ee22",
+  "web/assets/hyperagent-LICENSE.txt": "8f86997eb738a1d16ff5bb242c5ff8fb8a69dcd73a0424f04499dd987b0611f0",
   "web/assets/icons.svg": "f2b29876bde940adf2f99e364c5b66a574317b2111bb6fe8a929fa90638a7533",
   "web/assets/lucide-LICENSE.txt": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
   "web/assets/madify-LICENSE.txt": "a5f6cbc4da03b9f73b96fa97403885fe915f5eb408223142277dc0f4ce63a72c",
@@ -38,6 +39,7 @@
   "web/assets/marks/automation/cuawright.svg": "05eecc9d1e3c124ad00dd920b80de7e28605f177feeccbae2f81005e698b92ed",
   "web/assets/marks/automation/ego-lite.png": "ee88542314073603de2991b08793cd899d9b9c478a426601ec985459a600174b",
   "web/assets/marks/automation/executeautomation-playwright-mcp.svg": "72cd78b984ae9f40cf045ddaa1ef285aaf7a566061805de3e83650e6fbd08c55",
+  "web/assets/marks/automation/hyperagent.svg": "52f32b666fdd6d233ebd142993a36fce252e806f27bcea3c3d4a92739d635712",
   "web/assets/marks/automation/lightpanda.png": "e3bc38bed7f595eecb8bc9890d1439fe3d5ed9c5c177101900918592e4d97a6a",
   "web/assets/marks/automation/linked-helper.svg": "80f6f218c9ebf18c6cfcbb790644ed72bbefe2ec2154c153fbe93fcc2edb6492",
   "web/assets/marks/automation/model-context-protocol.png": "6157492751a00108601a9227297fa4c2db97f6070484dd08166a0774ce84a057",
@@ -47,6 +49,7 @@
   "web/assets/marks/automation/playwright.svg": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9",
   "web/assets/marks/automation/puppeteer.ico": "287a7b710657e51d5dd9edc2fa0a50c6303d9b77fed1f90077753c1288e1627e",
   "web/assets/marks/automation/pydoll.png": "d93e493dfb3418102086a1640a9fe8db8e895059e58ff2646f1afce4bf46adbd",
+  "web/assets/marks/automation/rom.svg": "3cf5b9fa3218b4eeaf3832485a39a35795bdf43d836bb5aec5b0370b3cd23be6",
   "web/assets/marks/automation/selenium-webdriver.png": "b82098603f0fae2de8f2041f18653a40e7b9b52b754798ce2a28c12e2b0bf0ea",
   "web/assets/marks/automation/seleniumbase.png": "b83e7f64c3893ff4c8474c8457ba8433d07d618756bb920f20419c5389e43ddc",
   "web/assets/marks/automation/skyvern.png": "d0534cc9066ff205cbe31af1b07f8948c9e3a3138e2232f68d16857092dd8359",
@@ -153,6 +156,7 @@
   "web/assets/marks/research-tools/peekvoya.png": "3f5ca30ce20b4f26c728cec7656f0163e060248bdf3ff6756ba6452d5e1c575d",
   "web/assets/marks/research-tools/perma-cc.ico": "7f4920e1831b63dd18d263566c2fe536028f1792c5c1a3c3cdc7ef3d27469757",
   "web/assets/marks/research-tools/privacytests.png": "88f62a7bb2d0ccbd5aca8f7a31e95991570d9bf8de0ba8033b128efcc7b01a2b",
+  "web/assets/marks/research-tools/public-api-lists.png": "f15578249f076e7a694a0de07e3d8c0a6d6d650ba1abab81b8eaaf6d929e5aa0",
   "web/assets/marks/research-tools/safari-release-notes.png": "789814c1e170886665f8c712a23ceb581fd57035e429b9eef02c28ab100f7325",
   "web/assets/marks/research-tools/spidermonkey.png": "84987f8c8a249c75cf1c460319545a319ec9fef9da27a0a5cf882041169ec363",
   "web/assets/marks/research-tools/startpage.png": "814ec8d88f3477288d8ab86c3803aa70296150219484be31de07d45b9bb5fd8c",
@@ -179,5 +183,6 @@
   "web/assets/marks/scraping/trafilatura.png": "0fb40d18a517110d1e7c3c249a5d5574bb9c495f26cf4ffc605aa5fd286e95e2",
   "web/assets/marks/scraping/xberg.png": "d3fa54ee3e77b4befe93692ea75c5356de01cc29b71f1175feeebf92b1bdddc9",
   "web/assets/marks/scraping/zapier.ico": "733fdd5c9e5b3020cbae07b0f9f6b0e21653b4975b400f8fe230c2a4e10f931a",
+  "web/assets/rom-LICENSE.txt": "8a9bbceb93602dfb736d08c6a1a9133bf9304f132c9c3d4f393a189f58928ddb",
   "web/brand.svg": "58a87c8e5b197952de7a0b67feb8c51484172fc4f25266d59a53598ed4cdf177"
 }

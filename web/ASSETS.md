@@ -52,13 +52,23 @@ On 27 December we reviewed the 44 entries with topic symbols in [the previous re
 | Chrome Releases | The [release blog](https://chromereleases.googleblog.com/) uses a 16 px Chrome favicon. Use the existing higher-resolution Google Chrome mark. |
 | Microsoft Edge and Safari release notes | Use each browser's existing mark to identify the product covered by the publisher's release notes. |
 
-The [remaining 35 entries](../reports/icon-coverage.md#records-using-symbols) retain topic artwork for the following reasons.
+## 29 December 2026 follow-up
 
-- **Automation (13).** Browser Harness, Browser Harness JS, HyperAgent, mini-browser and ROM provide banners, demos or diagrams. The Browserbase example, Playwright MCP, Playwright Computer Use and Puppeteer examples should not inherit a dependency or hosting logo. Selenium Wire and vibetest-mcp need a verified standalone mark. WebDriver Classic and BiDi are standards.
-- **Extraction (5).** Beautiful Soup's homepage has a book illustration. Firecrawl Simple contains an upstream Firecrawl image. ScrapeServ has a poster. No distinct project mark was verified for Readability or WebMainBench.
-- **Extension directory (1).** The OSINT collection links to multiple extensions. No single extension represents it.
-- **Research references (8).** Blink, Gecko, JavaScriptCore, JA3 and MDN Browser Compatibility Data should stay distinct from their host sites. Browser Versions and Public API Lists lack confirmed independent artwork. OpenWPM.svg is a diagram.
-- **Publications (8).** Keep study and standards symbols. A publisher or conference mark would identify a different entity.
+The [37 previous topic entries](https://github.com/bormaxi8080/browsers-antidetect/blob/14d25cef76c5fa8599563a829bba83fca3a95425/reports/icon-coverage.md#records-using-symbols) were reviewed against static project materials. Three have identifiable project artwork. All three are served locally. The [registry](../data/icons.yaml) records their source URLs and local hashes.
+
+| Entry | Source and changes |
+| --- | --- |
+| HyperAgent | S2 Labs Inc. places a lime lightning bolt beside the project name in the [official banner](https://github.com/hyperbrowserai/HyperAgent/blob/a7ec1f45e2f7b99ea505218b0516d156da7597b5/assets/hyperagent-banner.png). The [editable SVG](assets/marks/automation/hyperagent.svg) traces that bolt on a black square. Adapted 29 December 2026. [Upstream notice and AGPL text](assets/hyperagent-LICENSE.txt). |
+| ROM | The [Rxflex header](https://github.com/Rxflex/rom/blob/9c66a06f217940732c5a14d8231f9f59842d3cad/assets/rom-header.svg) contains a separate browser and brackets group. The [square SVG](assets/marks/automation/rom.svg) preserves the group and gradients on white without the banner text. [MIT notice](assets/rom-LICENSE.txt). |
+| Public API Lists | The [project account](https://github.com/public-api-lists) uses a braces avatar for the directory. The [150 px PNG](assets/marks/research-tools/public-api-lists.png) is unchanged and used for identification. The [website](https://public-api-lists.github.io/public-api-lists/) uses a link emoji. No separate artwork license was confirmed. |
+
+The [34 remaining entries](../reports/icon-coverage.md#records-using-symbols) keep topic symbols.
+
+- **Automation (11).** The [Browser Harness media directory](https://github.com/browser-use/media/tree/main/browser-harness) and JS README provide banners. The Browserbase example has cover art. The Playwright MCP registry uses the Microsoft avatar. Playwright Computer Use has a cursor graphic. Puppeteer examples, mini-browser, Selenium Wire and vibetest-mcp lack a verified project mark in the material reviewed. WebDriver Classic and BiDi are standards.
+- **Extraction (5).** Beautiful Soup uses a book illustration. Firecrawl Simple references upstream artwork. ScrapeServ provides a poster and WebMainBench an architecture diagram. Readability lacks a verified separate mark.
+- **Extension directory (1).** The OSINT collection represents many extensions.
+- **Research (9).** Blink, Gecko, JavaScriptCore, JA3 and MDN Browser Compatibility Data are distinct from their hosts. Browser Versions lacks a confirmed independent mark. OpenWPM has a diagram and a generic account avatar. Hackers-Arise and the Truth Hounds guide are editorial references.
+- **Publications (8).** The study, paper and guidance entries retain subject icons. Publisher and venue marks do not distinguish individual publications.
 
 ## Research toolkit
 
