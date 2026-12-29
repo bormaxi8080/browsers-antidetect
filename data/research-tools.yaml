@@ -3,13 +3,18 @@
   category: "Privacy research"
   website: https://themarkup.org/blacklight
   github: https://github.com/the-markup/blacklight-collector
-  engine: null
+  engine: "Chromium target"
   license: GPL-3.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    publisher: "The Markup"
+    repositoryScope: "Collector component"
+    model: "Open source"
+    releases: "https://github.com/the-markup/blacklight-collector/releases"
+    channels: ["Release"]
     summary: "Inspect third-party tracking behavior reported for a public page."
     advisoryType: "Access or retention"
     advisory: "Blacklight can return cached results. The 24–48 hour interval comes from a 2024 publication."
@@ -27,6 +32,9 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    publisher: "Abraham Juliot"
+    homepage: "https://abrahamjuliot.github.io/creepjs/"
+    model: "Open source"
     summary: "Study browser-exposed characteristics and the limits of a diagnostic reading."
     advisoryType: Scope limitation
     advisory: "The fingerprint report displays a fingerprint ID and a similarity value that can link shared results."
@@ -44,6 +52,9 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    publisher: "Electronic Frontier Foundation"
+    homepage: "https://coveryourtracks.eff.org/"
+    model: "Open source"
     summary: "Compare observations with a volunteer sample using EFF’s published methodology."
     advisoryType: Telemetry or logs
     advisory: "The fingerprint test collects browser attributes and a hashed IP value for research."
@@ -53,14 +64,16 @@
   name: AmIUnique
   category: "Privacy research"
   website: https://amiunique.org/
-  github: null
+  github: https://github.com/DIVERSIFY-project/amiunique
   engine: null
-  license: null
+  license: "MIT"
   status: listed
   reviewed: "2026-12-27"
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    publisher: "AmIUnique"
+    model: "Open source"
     summary: "Research project studying the diversity of browser characteristics."
     advisoryType: "Telemetry or logs"
     advisory: "AmIUnique uses a four-month cookie to link visits and a five-minute cookie to avoid repeat measurements."
@@ -78,6 +91,8 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    publisher: "PrivacyTests.org"
+    model: "Open source"
     summary: "Open test suite for comparing specific browser privacy mechanisms."
     advisoryType: Scope limitation
     advisory: "The local Mac test runner may require Full Disk Access for Terminal. Reading published results requires no such permission."
@@ -88,17 +103,24 @@
   category: "Privacy research"
   website: https://github.com/openwpm/OpenWPM
   github: https://github.com/openwpm/OpenWPM
-  engine: null
+  engine: "Firefox backend"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    publisher: "OpenWPM"
+    homepage: "https://openwpm.readthedocs.io/"
+    model: "Open source"
+    licenseNote: "GPL v3 with separately licensed components"
+    storage: ["Local"]
+    releases: "https://github.com/openwpm/OpenWPM/releases"
+    channels: ["Release"]
     summary: "Browser measurement framework for reproducible web privacy research."
     advisoryType: Access or retention
     advisory: "Configured measurements can write profile cookies to the crawl database."
-    sources: ["https://openwpm.readthedocs.io/en/latest/Configuration.html"]
+    sources: ["https://openwpm.readthedocs.io/en/latest/Configuration.html", "https://github.com/openwpm/OpenWPM/blob/master/LICENSE"]
 
 - id: isbot
   name: isbot
@@ -112,6 +134,9 @@
   article: docs/research/dashboard-coverage.md
   inventory: ["B053", "P009"]
   details:
+    publisher: "Omri Lotan"
+    homepage: "https://isbot.js.org/"
+    model: "Open source"
     summary: "User-agent classification library and an example of a duplicate inventory source."
 
 - id: ja3
@@ -126,6 +151,8 @@
   article: docs/fingerprinting/ja3-ja4.md
   inventory: []
   details:
+    publisher: "Salesforce"
+    model: "Open source"
     summary: "Historical method for summarizing a TLS handshake from a network observer’s perspective."
     advisoryType: Scope limitation
     advisory: "TLS handshakes can expose a recognizable client pattern even when the application payload is encrypted."
@@ -143,10 +170,15 @@
   article: docs/fingerprinting/ja3-ja4.md
   inventory: []
   details:
+    publisher: "FoxIO"
+    model: "Source available"
+    licenseNote: "FoxIO License 1.1 for listed methods. JA4 has a separate license."
+    releases: "https://github.com/FoxIO-LLC/ja4/releases"
+    channels: ["Release"]
     summary: "Family of summaries for different TLS, HTTP and transport observations."
     advisoryType: Scope limitation
     advisory: "The JA4H component can support linking activity across requests on a site."
-    sources: ["https://foxio.io/blog/ja4-network-fingerprinting"]
+    sources: ["https://foxio.io/blog/ja4-network-fingerprinting", "https://github.com/FoxIO-LLC/ja4/blob/main/LICENSE"]
 
 - id: internet-archive-wayback-machine
   name: "Internet Archive Wayback Machine"
@@ -160,6 +192,7 @@
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    publisher: "Internet Archive"
     summary: "Search preserved pages by address and snapshot date."
     advisoryType: Historical finding
     advisory: "In 2024 an Internet Archive breach exposed email addresses, screen names and password hashes."
@@ -169,7 +202,7 @@
   name: Perma.cc
   category: "Web archive"
   website: https://perma.cc/about
-  github: null
+  github: https://github.com/harvard-lil/perma
   engine: null
   license: null
   status: listed
@@ -177,23 +210,30 @@
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    publisher: "Harvard Library Innovation Lab"
+    model: "Source available"
+    licenseNote: "Dual MIT and GPL terms in the README"
     summary: "Preserve and cite a specific copy of an online source."
     advisoryType: Access or retention
     advisory: "Perma records are generally public by default to anyone with the link."
-    sources: ["https://perma.cc/docs/perma-link-creation"]
+    sources: ["https://perma.cc/docs/perma-link-creation", "https://github.com/harvard-lil/perma"]
 
 - id: archivebox
   name: ArchiveBox
   category: "Web archive"
   website: https://archivebox.io/
   github: https://github.com/ArchiveBox/ArchiveBox
-  engine: null
+  engine: "Optional Chromium backend"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    publisher: "ArchiveBox"
+    model: "Open source"
+    releases: "https://github.com/ArchiveBox/ArchiveBox/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Self-hosted collection manager supporting multiple capture formats."
     advisoryType: Access or retention
     advisory: "Authenticated captures and browser profile material can expose private account data."
@@ -204,13 +244,19 @@
   category: "Web archive"
   website: https://crawler.docs.browsertrix.com/user-guide/qa/
   github: https://github.com/webrecorder/browsertrix-crawler
-  engine: null
+  engine: "Chromium target"
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    publisher: "Webrecorder"
+    homepage: "https://crawler.docs.browsertrix.com/"
+    model: "Open source"
+    storage: ["Local"]
+    releases: "https://github.com/webrecorder/browsertrix-crawler/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Browser-based crawler with tools for comparing capture and replay."
     advisoryType: "Access or retention"
     advisory: "Browsertrix profiles may contain session cookies. Check collection visibility separately before sharing captures."
@@ -228,6 +274,7 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    publisher: "Visualping"
     summary: "Compare a selected region of a rendered page over time."
     advisoryType: "Access or retention"
     advisory: "Visualping keeps notification history for three months by default. Business monitors can use 12 months."
@@ -245,6 +292,7 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    publisher: "Page Deltas"
     summary: "Track differences between successive page observations."
     advisoryType: Data transfer
     advisory: "Page Deltas lists Cloudflare R2 for snapshots and xAI for classifying and summarizing changes."
@@ -262,6 +310,7 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    publisher: "Stillio"
     summary: "Schedule screenshots to retain a visual history of a page."
     advisoryType: "Access or retention"
     advisory: "A Stillio webpage link exposes all its screenshots. Optional Google Drive sync creates separate copies."
@@ -279,6 +328,10 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    publisher: "Huginn"
+    model: "Open source"
+    releases: "https://github.com/huginn/huginn/releases"
+    channels: ["Release"]
     summary: "Build event-driven workflows for monitoring and comparing source changes."
     advisoryType: Access or retention
     advisory: "Self-hosted agents can persist event data according to their retention schedule."
@@ -296,6 +349,7 @@
   article: docs/browsers/releases.md
   inventory: ["B052"]
   details:
+    publisher: "Chromium Project"
     summary: "Lookup for Chromium release milestones, branches and schedules."
 
 - id: chrome-releases
@@ -310,6 +364,7 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    publisher: "Google"
     summary: "Official Chrome release announcements by platform and channel."
 
 - id: chrome-versionhistory-api
@@ -324,6 +379,7 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    publisher: "Google"
     summary: "Reference for querying Chrome versions and rollout history."
 
 - id: chrome-for-testing-data
@@ -338,6 +394,11 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    channels: ["Stable", "Beta", "Dev", "Canary"]
+    publisher: "Google"
+    repositoryScope: "Download data and tooling"
+    homepage: "https://googlechromelabs.github.io/chrome-for-testing/"
+    model: "Open source"
     summary: "Machine-readable manifests of test builds and matching downloads."
 
 - id: firefox-release-archive
@@ -352,6 +413,7 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    publisher: "Mozilla"
     summary: "Release and maintenance notes for desktop Firefox and ESR."
 
 - id: firefox-release-calendar
@@ -366,6 +428,8 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    channels: ["Release", "Beta", "Nightly", "ESR"]
+    publisher: "Mozilla"
     summary: "Mozilla’s calendar for upcoming release milestones."
 
 - id: safari-release-notes
@@ -380,6 +444,7 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    publisher: "Apple"
     summary: "Apple’s release notes for Safari and its web platform changes."
 
 - id: microsoft-edge-stable-channel-notes
@@ -394,6 +459,8 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    channels: ["Stable"]
+    publisher: "Microsoft"
     summary: "Microsoft’s history of published stable Edge builds."
 
 - id: browser-release-calendar
@@ -408,6 +475,7 @@
   article: docs/browsers/releases.md
   inventory: ["B022"]
   details:
+    publisher: "BrowserCalendar.com"
     summary: "Independent calendar for comparing browser release schedules."
 
 - id: browser-versions
@@ -422,6 +490,7 @@
   article: docs/browsers/releases.md
   inventory: ["B024"]
   details:
+    publisher: "Patrick Brosset"
     summary: "Historical version lookup across browser families."
 
 - id: browserslist
@@ -436,6 +505,11 @@
   article: docs/browsers/engines-and-products.md
   inventory: ["B046"]
   details:
+    publisher: "Browserslist"
+    homepage: "https://browsersl.ist/"
+    model: "Open source"
+    releases: "https://github.com/browserslist/browserslist/releases"
+    channels: ["Release"]
     summary: "Shared browser target queries for development tools."
 
 - id: mdn-browser-compatibility-data
@@ -450,6 +524,10 @@
   article: docs/browsers/engines-and-products.md
   inventory: []
   details:
+    publisher: "MDN Web Docs"
+    model: "Open source"
+    releases: "https://github.com/mdn/browser-compat-data/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Structured browser support data for individual web features."
 
 - id: web-platform-tests
@@ -460,10 +538,15 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/engines-and-products.md
   inventory: []
   details:
+    publisher: "web-platform-tests"
+    homepage: "https://web-platform-tests.org/"
+    model: "Open source"
+    releases: "https://github.com/web-platform-tests/wpt/releases"
+    channels: ["Release"]
     summary: "Cross-browser conformance tests and implementation results."
     advisoryType: Access or retention
     advisory: "Generated WPT reports can retain run metadata, test names and failure messages."
@@ -473,98 +556,129 @@
   name: Browsersl.ist
   category: Compatibility
   website: https://browsersl.ist/
-  github: null
+  github: https://github.com/browserslist/browsersl.ist
   engine: null
-  license: null
+  license: "MIT"
   status: listed
   reviewed: "2026-12-15"
   article: docs/index.md
   inventory: ["B018"]
   details:
+    publisher: "Browserslist"
+    model: "Open source"
     summary: "Interactive tool for inspecting the browsers matched by a target query."
 
 - id: blink
   name: Blink
   category: "Engine documentation"
   website: https://www.chromium.org/blink/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/chromium/chromium
+  engine: "Blink (Chromium rendering engine)"
+  license: "BSD-3-Clause"
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/browsers/engine-documentation.md
   inventory: []
   details:
+    publisher: "Chromium Project"
+    repositoryScope: "Chromium tree including Blink"
+    model: "Open source"
     summary: "Chromium’s rendering engine and its engineering documentation."
 
 - id: v8
   name: V8
   category: "Engine documentation"
   website: https://v8.dev/docs
-  github: null
-  engine: null
+  github: https://github.com/v8/v8
+  engine: "Chromium (JavaScript runtime)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/browsers/engine-documentation.md
   inventory: []
   details:
+    publisher: "V8 Project"
+    repositoryScope: "Official mirror"
+    homepage: "https://v8.dev/"
+    model: "Open source"
+    licenseNote: "V8 license with separate third-party notices"
+    sources: ["https://github.com/v8/v8/blob/main/LICENSE"]
     summary: "JavaScript and WebAssembly engine used by Chromium."
 
 - id: gecko
   name: Gecko
   category: "Engine documentation"
   website: https://source.firefox.dev/docs/overview/gecko.html
-  github: null
-  engine: null
+  github: https://github.com/mozilla-firefox/firefox
+  engine: "Gecko (Firefox rendering engine)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/browsers/engine-documentation.md
   inventory: []
   details:
+    publisher: "Mozilla"
+    repositoryScope: "Firefox tree including Gecko"
+    model: "Open source"
+    licenseNote: "Multiple licenses. See the in-tree license notices."
+    sources: ["https://github.com/mozilla-firefox/firefox/blob/main/LICENSE"]
     summary: "Mozilla’s rendering platform for Firefox and related applications."
 
 - id: spidermonkey
   name: SpiderMonkey
   category: "Engine documentation"
   website: https://spidermonkey.dev/docs/
-  github: null
-  engine: null
+  github: https://github.com/mozilla-firefox/firefox
+  engine: "Gecko (JavaScript runtime)"
   license: null
   status: listed
   reviewed: "2026-12-15"
   article: docs/browsers/engine-documentation.md
   inventory: []
   details:
+    publisher: "Mozilla"
+    repositoryScope: "Firefox tree including SpiderMonkey"
+    model: "Open source"
+    licenseNote: "Multiple licenses. See the in-tree license notices."
+    sources: ["https://github.com/mozilla-firefox/firefox/blob/main/LICENSE"]
     summary: "Mozilla’s JavaScript engine and developer manuals."
 
 - id: webkit
   name: WebKit
   category: "Engine documentation"
   website: https://docs.webkit.org/
-  github: null
-  engine: null
+  github: https://github.com/WebKit/WebKit
+  engine: "WebKit rendering engine"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/browsers/engine-documentation.md
   inventory: []
   details:
+    publisher: "WebKit Project"
+    homepage: "https://webkit.org/"
+    model: "Open source"
+    licenseNote: "BSD and LGPL terms vary by component"
+    sources: ["https://webkit.org/licensing-webkit/"]
     summary: "Documentation for the engine behind Safari and several embedded browser ports."
 
 - id: javascriptcore
   name: JavaScriptCore
   category: "Engine documentation"
   website: https://docs.webkit.org/Deep%20Dive/JSC/JavaScriptCore.html
-  github: null
-  engine: null
+  github: https://github.com/WebKit/WebKit
+  engine: "WebKit (JavaScript runtime)"
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/browsers/engine-documentation.md
   inventory: []
   details:
+    publisher: "WebKit Project"
+    repositoryScope: "WebKit tree including JavaScriptCore"
+    model: "Open source"
+    licenseNote: "BSD and LGPL terms vary by component"
+    sources: ["https://webkit.org/licensing-webkit/"]
     summary: "WebKit’s JavaScript engine and implementation notes."
 
 - id: public-api-lists
@@ -579,6 +693,8 @@
   article: docs/research/public-data.md
   inventory: ["P018"]
   details:
+    publisher: "Public API Lists"
+    model: "Open source"
     summary: "Discovery directory for public APIs and publisher documentation."
 
 - id: peekvoya
@@ -613,6 +729,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    publisher: "Tsurugi Linux"
     summary: Linux distribution with digital forensics tools and a dedicated OSINT workspace.
     variants:
     - platforms:
@@ -665,6 +782,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    publisher: "Brave Software"
     summary: Brave Search is a web search service. Compare coverage outside the largest indexes.
     advisoryType: Data transfer
     advisory: "Optional local results use your IP address to estimate location."
@@ -682,6 +800,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    publisher: "Mojeek"
     summary: Mojeek is a web search service. Check whether smaller sites appear.
     advisoryType: "Telemetry or logs"
     advisory: "Mojeek website logs include search terms for 90 days. API customers can choose zero query retention."
@@ -691,7 +810,7 @@
   name: Marginalia Search
   category: Search engines & discovery
   website: https://marginalia-search.com/
-  github: null
+  github: https://github.com/MarginaliaSearch/MarginaliaSearch
   engine: null
   license: null
   status: listed
@@ -699,10 +818,13 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    publisher: "Marginalia Search"
+    model: "Source available"
+    licenseNote: "AGPL-3.0-or-later with component exceptions"
     summary: Marginalia Search is a web search service. Look for personal and text-heavy pages.
     advisoryType: Telemetry or logs
     advisory: "Marginalia documents retaining access logs containing IP addresses for up to 24 hours."
-    sources: ["https://about.marginalia-search.com/article/privacy/"]
+    sources: ["https://about.marginalia-search.com/article/privacy/", "https://github.com/MarginaliaSearch/MarginaliaSearch/blob/master/LICENSE.md"]
 
 - id: startpage
   name: Startpage
@@ -716,6 +838,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    publisher: "Startpage"
     summary: Startpage is a web search service. Check provider overlap before counting corroboration.
     advisoryType: Data transfer
     advisory: "Startpage forwards queries anonymously to partners such as Google and Bing."
@@ -733,6 +856,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    publisher: "Google"
     summary: Google Search is a web search service. Compare localized web and image results.
     advisoryType: Access or retention
     advisory: "Account activity controls can retain searches and related location information."
@@ -750,6 +874,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    publisher: "Microsoft"
     summary: Bing is a web search service. Compare web and image rankings with Google.
     advisoryType: Access or retention
     advisory: "Bing search history can include queries, dates and sites visited from results."
@@ -763,11 +888,13 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    publisher: "Yandex"
+    model: "Proprietary"
     summary: Yandex Search is a web search service. Compare regional results using public, non-sensitive material.
-    advisoryType: "Access or retention"
-    advisory: "Yandex Search uses prior queries and result clicks. Disabling personalized hints and clearing web history are separate controls."
-    sources: ["https://yandex.com/support/search/en/search-results/settings"]
+    advisoryType: "Sensitive use warning"
+    advisory: "Potentially unsafe for sensitive searches. Yandex uses previous queries and result clicks for personalization. Keep confidential terms out of searches."
+    sources: ["https://yandex.com/support/search/en/search-results/settings", "https://yandex.com/support/search/en/troubleshooting/searchsettings/personal"]

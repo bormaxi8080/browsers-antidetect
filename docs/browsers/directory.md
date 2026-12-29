@@ -43,13 +43,13 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Floorp](https://floorp.app/) | Firefox-based browser with workspaces, container integration and split views. |
 | [Zen](https://zen-browser.app/) | Workspaces, Compact Mode and Split View organize a research session. |
 | [Orion](https://orionbrowser.com/) | Combines WebKit with support for extensions from several browser ecosystems. Confirm compatibility extension by extension. |
-| [SigmaOS](https://sigmaos.com/) | Offers split-screen workspaces and optional separate profiles. |
+| [SigmaOS](https://sigmaos.com/) | The developer announced the end of SigmaOS and points users to Dew. Older editions offered split-screen workspaces. |
 | [Dia](https://www.diabrowser.com/) | Integrates an assistant that can work across tabs. Review which page content a task shares. |
 | [Min](https://minbrowser.org/) | Groups tabs into tasks and offers local full-text search over visited pages. |
 | [GNOME Web / Epiphany](https://apps.gnome.org/Epiphany/) | Integrates web browsing into the GNOME desktop. Useful when comparing a Linux application with other WebKit ports. |
 | [Falkon](https://www.falkon.org/) | KDE browser with themes, extensions and an integrated ad blocker. [Privacy notice](../research/privacy-advisories.md#falkon) |
 | [SeaMonkey](https://www.seamonkey-project.org/) | Bundles a browser, mail and news clients, feeds and an HTML editor. Identify which component produced an observation. |
-| [Arc](https://arc.net/) | **Transition notice.** The publisher announced a 22 December 2026 sunset for Arc on macOS and Windows and describes migration to Dia. Retain the product name when interpreting older reports. |
+| [Arc](https://arc.net/) | **Desktop retirement.** The publisher says Arc is no longer available and describes migration to Dia. Retain the product name when interpreting older reports. |
 
 ## Alternative interfaces and engines
 

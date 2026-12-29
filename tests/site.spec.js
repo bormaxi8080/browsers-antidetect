@@ -346,8 +346,14 @@ test("toolkit groups 25 unique local profiles and links the guide", async ({page
 test("advisories link to scoped evidence in both catalog views", async ({page}) => {
   await page.goto("./#catalog?q=yandex")
   await expect(page.locator(".card .advisory")).toHaveCount(2)
-  await expect(page.locator('.card .advisory[data-kind="Sensitive use warning"]')).toHaveCount(1)
-  await expect(page.locator('.card .advisory[data-kind="Sensitive use warning"]')).toContainText("Unsafe for sensitive research")
+  const notices = page.locator('.card .advisory[data-kind="Sensitive use warning"]')
+  await expect(notices).toHaveCount(2)
+  await expect(notices.filter({hasText:"Unsafe for sensitive research"})).toHaveCount(1)
+  await expect(notices.filter({hasText:"Potentially unsafe for sensitive searches"})).toHaveCount(1)
+  await page.goto("./#resource/yandex-search?q=yandex")
+  await expect(page.locator(".panel .advisory")).toContainText("result clicks")
+  await expect(page.locator(".panel .advisory")).not.toContainText("spyware")
+  await expect(page.locator(".panel dt").filter({hasText:"Profile storage"})).toHaveCount(0)
   await page.goto("./#resource/yandex-browser")
   await expect(page.locator(".panel .advisory")).toContainText("stopped")
   const {records} = await (await page.request.get("./downloads/catalog.json")).json()
@@ -358,7 +364,7 @@ test("advisories link to scoped evidence in both catalog views", async ({page}) 
     expect(html).toContain("privacy-advisories/#" + id)
     expect(html).toContain('data-kind="' + details.advisoryType + '"')
   }
-  for (const key of ["yandex-browser", "brave", "adspower"]) {
+  for (const key of ["yandex-browser", "yandex-search", "brave", "adspower"]) {
     await page.goto("./resources/" + key + "/")
     await page.locator(".advisory a").click()
     await expect(page.locator("h2#" + key)).toBeVisible()
@@ -381,5 +387,23 @@ test("social crawlers see the project globe without JavaScript", async ({browser
     }
   } finally {
     await page.close()
+  }
+})
+
+test("documented product facts and scoped repository links survive both views", async ({page}) => {
+  for (const path of ["./#resource/yandex-browser?q=yandex", "./resources/yandex-browser/"]) {
+    await page.goto(path)
+    const facts = page.locator("dl").first()
+    for (const text of ["Yandex", "Blink", "Proprietary", "Stable, Beta", "Local"]) {
+      await expect(facts).toContainText(text)
+    }
+    await expect(facts).not.toContainText("Unknown")
+  }
+  for (const path of ["./#resource/apify", "./resources/apify/"]) {
+    await page.goto(path)
+    await expect(page.locator("dl").first()).toContainText("JavaScript SDK")
+    for (const url of ["https://apify.com/", "https://docs.apify.com/", "https://github.com/apify/apify-sdk-js"]) {
+      await expect(page.locator('main a[href="' + url + '"]').first()).toBeVisible()
+    }
   }
 })

@@ -10,6 +10,10 @@
   article: docs/extraction/ecosystem.md
   inventory: ["B085"]
   details:
+    publisher: "Python Software Foundation"
+    model: "Open source"
+    releases: "https://github.com/psf/requests/releases"
+    channels: ["Release"]
     summary: "Python HTTP client for retrieving permitted resources and inspecting responses."
     advisoryType: Historical finding
     advisory: "Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081)."
@@ -27,6 +31,10 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P017"]
   details:
+    publisher: "bjesus"
+    model: "Open source"
+    releases: "https://github.com/bjesus/pipet/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Command-line transformations for small HTML and JSON documents."
     advisoryType: Access or retention
     advisory: "An HTML pipe can pass the entire selected element to a downstream command."
@@ -44,6 +52,11 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P025"]
   details:
+    publisher: "Scrapy"
+    homepage: "https://scrapy.org/"
+    model: "Open source"
+    releases: "https://github.com/scrapy/scrapy/releases"
+    channels: ["Release"]
     summary: "Python crawling framework for structured data collection and processing."
     advisoryType: Historical finding
     advisory: "Scrapy before 2.11.2 could expose local file data through unsafe redirect handling."
@@ -61,6 +74,11 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P006"]
   details:
+    publisher: "Colly"
+    homepage: "https://go-colly.org/"
+    model: "Open source"
+    releases: "https://github.com/gocolly/colly/releases"
+    channels: ["Release"]
     summary: "Go framework for visiting linked pages and extracting records."
     advisoryType: Access or retention
     advisory: "Enabling the disk cache can leave copies of GET responses in the configured directory."
@@ -71,13 +89,18 @@
   category: Crawler
   website: https://crawlee.dev/js/docs/quick-start
   github: https://github.com/apify/crawlee
-  engine: null
+  engine: "Chromium, Firefox and WebKit via optional browser crawlers"
   license: Apache-2.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P003"]
   details:
+    publisher: "Apify"
+    homepage: "https://crawlee.dev/"
+    model: "Open source"
+    releases: "https://github.com/apify/crawlee/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Crawler framework with HTTP and browser-backed processing options."
     advisoryType: Access or retention
     advisory: "Local Crawlee runs can persist extracted data in the working directory."
@@ -87,18 +110,22 @@
   name: Apify
   category: "Hosted platform"
   website: https://docs.apify.com/
-  github: null
+  github: https://github.com/apify/apify-sdk-js
   engine: null
-  license: null
+  license: "Apache-2.0"
   status: listed
   reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P002"]
   details:
+    publisher: "Apify"
+    repositoryScope: "JavaScript SDK"
+    homepage: "https://apify.com/"
+    model: "Mixed"
     summary: "Hosted platform for scheduling, storing and reviewing collection runs."
     advisoryType: Access or retention
     advisory: "Anyone with a resource ID may read data when the corresponding sharing mode is enabled."
-    sources: ["https://docs.apify.com/account/collaboration/general-resource-access"]
+    sources: ["https://docs.apify.com/account/collaboration/general-resource-access", "https://github.com/apify/apify-sdk-js"]
 
 - id: rsshub
   name: RSSHub
@@ -112,6 +139,10 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P019"]
   details:
+    publisher: "DIYgod"
+    model: "Open source"
+    releases: "https://github.com/DIYgod/RSSHub/releases"
+    channels: ["Release"]
     summary: "Feed generator for turning published material into subscribable updates."
     advisoryType: Access or retention
     advisory: "RSSHub defaults to an in-memory cache with separate route and content expiration settings."
@@ -129,6 +160,8 @@
   article: docs/extraction/ecosystem.md
   inventory: []
   details:
+    publisher: "Mozilla"
+    model: "Open source"
     summary: "Mozilla library for selecting a readable article from a document."
 
 - id: trafilatura
@@ -143,6 +176,11 @@
   article: docs/extraction/ecosystem.md
   inventory: []
   details:
+    publisher: "Adrien Barbaresi"
+    homepage: "https://trafilatura.readthedocs.io/"
+    model: "Open source"
+    releases: "https://github.com/adbar/trafilatura/releases"
+    channels: ["Release"]
     summary: "Text and metadata extraction from web documents."
 
 - id: xberg
@@ -158,6 +196,11 @@
   inventory: ["P011"]
   aliases: ["Kreuzberg"]
   details:
+    publisher: "Xberg"
+    homepage: "https://docs.xberg.io/"
+    model: "Open source"
+    releases: "https://github.com/xberg-io/xberg/releases"
+    channels: ["Release"]
     summary: "Document extraction pipeline for HTML and other formats. Formerly Kreuzberg."
 
 - id: firecrawl
@@ -165,13 +208,18 @@
   category: "Web content"
   website: https://github.com/firecrawl/firecrawl
   github: https://github.com/firecrawl/firecrawl
-  engine: null
+  engine: "Optional Chromium backend"
   license: AGPL-3.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: []
   details:
+    publisher: "Firecrawl"
+    homepage: "https://www.firecrawl.dev/"
+    model: "Open source"
+    releases: "https://github.com/firecrawl/firecrawl/releases"
+    channels: ["Release"]
     summary: "Web content conversion for structured and model-ready output."
     advisoryType: Data transfer
     advisory: "Hosted scraping can involve third-party data providers. Check routing and zero retention settings."
@@ -189,6 +237,10 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P005"]
   details:
+    publisher: "devflowinc"
+    model: "Open source"
+    releases: "https://github.com/devflowinc/firecrawl-simple/releases"
+    channels: ["Release"]
     summary: "A separate implementation for lightweight web content conversion."
     advisoryType: Access or retention
     advisory: "The Redis queue sets a 25-hour removal age for both completed and failed jobs."
@@ -206,6 +258,11 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P021"]
   details:
+    publisher: "ScrapeGraphAI"
+    homepage: "https://scrapegraphai.com/"
+    model: "Open source"
+    releases: "https://github.com/ScrapeGraphAI/Scrapegraph-ai/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Model-assisted pipeline for extracting structured fields from documents."
     advisoryType: Telemetry or logs
     advisory: "The Python project discloses usage telemetry with an opt-out."
@@ -216,13 +273,15 @@
   category: "Screenshot service"
   website: https://github.com/goodreasonai/ScrapeServ
   github: https://github.com/goodreasonai/ScrapeServ
-  engine: null
+  engine: "Firefox backend"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/extraction/ecosystem.md
   inventory: ["P022"]
   details:
+    publisher: "goodreasonai"
+    model: "Open source"
     summary: "Self-hosted screenshot service for capturing visible page content."
     advisoryType: Access or retention
     advisory: "A successful response can bundle page data, headers and multiple screenshots."
@@ -240,6 +299,9 @@
   article: docs/extraction/content.md
   inventory: []
   details:
+    publisher: "OpenDataLab"
+    homepage: "https://huggingface.co/datasets/opendatalab/WebMainBench"
+    model: "Open source"
     summary: "Benchmark for evaluating main-content extraction across web pages."
     advisoryType: Access or retention
     advisory: "The benchmark can save original samples alongside extraction outputs in a results dataset."
@@ -257,6 +319,9 @@
   article: docs/extraction/parsers.md
   inventory: []
   details:
+    publisher: "Leonard Richardson"
+    homepage: "https://www.crummy.com/software/BeautifulSoup/"
+    model: "Open source"
     summary: "Python library for navigating parsed HTML and XML trees."
 
 - id: lxml
@@ -271,6 +336,11 @@
   article: docs/extraction/parsers.md
   inventory: []
   details:
+    publisher: "lxml project"
+    homepage: "https://lxml.de/"
+    model: "Open source"
+    releases: "https://github.com/lxml/lxml/releases"
+    channels: ["Release"]
     summary: "Python toolkit for processing XML and HTML with XPath support."
     advisoryType: Historical finding
     advisory: "Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066)."
@@ -288,6 +358,11 @@
   article: docs/extraction/parsers.md
   inventory: []
   details:
+    publisher: "Cheerio"
+    homepage: "https://cheerio.js.org/"
+    model: "Open source"
+    releases: "https://github.com/cheeriojs/cheerio/releases"
+    channels: ["Release", "Pre-release"]
     summary: "JavaScript library for loading, selecting and transforming HTML and XML."
 
 - id: searchapi
@@ -302,6 +377,8 @@
   article: docs/extraction/source-types.md
   inventory: ["P023"]
   details:
+    publisher: "SearchApi"
+    homepage: "https://www.searchapi.io/"
     summary: "Service returning search result fields, snippets and associated metadata."
     advisoryType: Telemetry or logs
     advisory: "SearchApi logs full IP addresses for account access checks."
@@ -319,6 +396,8 @@
   article: docs/extraction/source-types.md
   inventory: ["P029"]
   details:
+    publisher: "Thunderbit"
+    homepage: "https://thunderbit.com/"
     summary: "Browser and cloud workflows for selecting and exporting page fields."
     advisoryType: Data transfer
     advisory: "Thunderbit says extraction sends target page HTML to Google Gemini for processing."
@@ -336,6 +415,8 @@
   article: docs/extraction/source-types.md
   inventory: ["P032"]
   details:
+    publisher: "Zapier"
+    homepage: "https://zapier.com/"
     summary: "Connect triggers, processing steps and downstream actions in a workflow."
     advisoryType: Access or retention
     advisory: "Zap history retains automation run data. The retention period depends on plan and settings."

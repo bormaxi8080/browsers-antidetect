@@ -427,7 +427,7 @@ The [signature audit](https://github.com/bormaxi8080/browsers-antidetect/blob/ma
 
 ## Yandex Search
 
-**Yandex Search uses prior queries and result clicks. Disabling personalized hints and clearing web history are separate controls.** The service provides history-based suggestions and personalized results. Check search settings separately from browser settings. The historical Android app findings do not transfer to this search service. [Source and scope](https://yandex.com/support/search/en/search-results/settings). The publisher describes a delay of a few minutes for clearing history. This does not establish deletion of backend logs or history in a separate app.
+**Potentially unsafe for sensitive searches. Yandex uses previous queries and result clicks for personalization. Keep confidential terms out of searches.** This editorial warning concerns the [personalization of search results](https://yandex.com/support/search/en/troubleshooting/searchsettings/personal). Disabling hints and clearing search history are separate actions. Check search settings separately from browser settings. The historical Android app findings do not transfer to this search service. [Source and scope](https://yandex.com/support/search/en/search-results/settings). The publisher describes a delay of a few minutes for clearing history. This does not establish deletion of backend logs or history in a separate app.
 
 ## Basilisk
 

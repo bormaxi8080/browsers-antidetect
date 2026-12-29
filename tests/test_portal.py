@@ -17,6 +17,17 @@ class PortalTests(unittest.TestCase):
         self.assertTrue(all(r["guide"] in pages for r in data["records"]))
         self.assertEqual(data["version"], data["history"][0]["version"])
 
+    def test_project_and_repository_evidence_in_exports(self):
+        rows = portal.dataset()["records"]
+        stream = io.StringIO()
+        portal.write_csv(rows, stream)
+        exported = {row["id"]: row for row in csv.DictReader(io.StringIO(stream.getvalue()))}
+        for row in rows:
+            for field in ("homepage", "repositoryScope", "licenseNote"):
+                self.assertEqual(exported[row["id"]][field], row["details"].get(field, ""))
+        self.assertEqual(exported["apify"]["homepage"], "https://apify.com/")
+        self.assertEqual(exported["apify"]["website"], "https://docs.apify.com/")
+
     def test_csv_round_trip_and_spreadsheet_safety(self):
         stream = io.StringIO()
         variants = [{"platforms": ["macOS", "Windows"], "engine": None}]

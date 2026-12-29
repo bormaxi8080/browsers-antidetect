@@ -6,10 +6,11 @@
   engine: "Blink (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B045"]
   details:
+    storage: ["Local"]
     summary: "Google’s Chromium-based browser with built-in developer tools and cross-device sync."
     publisher: "Google"
     model: "Proprietary"
@@ -18,7 +19,7 @@
     releases: "https://chromereleases.googleblog.com/"
     advisoryType: Data transfer
     advisory: "Enhanced Safe Browsing sends visited URLs and samples of page content to Google."
-    sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/", "https://support.google.com/chrome/answer/13844634?hl=en"]
+    sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/", "https://support.google.com/chrome/answer/13844634?hl=en", "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md"]
 
 - id: chromium
   name: Chromium
@@ -32,6 +33,9 @@
   article: docs/browsers/directory.md
   inventory: ["B096"]
   details:
+    homepage: "https://www.chromium.org/Home/"
+    storage: ["Local"]
+    channels: ["Snapshots"]
     summary: "Open-source browser project behind Chrome, Edge and a family of desktop applications."
     publisher: "Chromium Project"
     model: "Open source"
@@ -39,7 +43,7 @@
     releases: "https://chromiumdash.appspot.com/releases"
     advisoryType: Scope limitation
     advisory: "Chromium builds from the project download page do not auto-update."
-    sources: ["https://www.chromium.org/getting-involved/download-chromium/"]
+    sources: ["https://www.chromium.org/getting-involved/download-chromium/", "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md"]
 
 - id: mozilla-firefox
   name: "Mozilla Firefox"
@@ -49,10 +53,12 @@
   engine: "Gecko (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B040"]
   details:
+    licenseNote: "Multiple licenses. See the in-tree license notices."
+    storage: ["Local"]
     summary: "Mozilla’s independent browser with tracking protection and customizable privacy controls."
     publisher: "Mozilla"
     model: "Open source"
@@ -61,7 +67,7 @@
     releases: "https://www.firefox.com/en-US/releases/"
     advisoryType: Telemetry or logs
     advisory: "Firefox telemetry can send device details and feature interactions to Mozilla."
-    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/", "https://support.mozilla.org/en-US/kb/technical-and-interaction-data"]
+    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/", "https://support.mozilla.org/en-US/kb/technical-and-interaction-data", "https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data", "https://github.com/mozilla-firefox/firefox/blob/main/LICENSE"]
 
 - id: apple-safari
   name: "Apple Safari"
@@ -71,10 +77,11 @@
   engine: WebKit
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B087"]
   details:
+    storage: ["Local", "iCloud sync"]
     summary: "Apple’s WebKit browser with tab groups, profiles and integrated privacy reporting."
     publisher: "Apple"
     model: "Proprietary"
@@ -83,7 +90,7 @@
     releases: "https://developer.apple.com/documentation/safari-release-notes"
     advisoryType: Data transfer
     advisory: "Search suggestions on Mac can disclose text to the search provider before you submit it."
-    sources: ["https://webkit.org/project/", "https://support.apple.com/guide/safari/customize-searching-ibrwe75c2a3c/mac"]
+    sources: ["https://webkit.org/project/", "https://support.apple.com/guide/safari/customize-searching-ibrwe75c2a3c/mac", "https://support.apple.com/en-ie/105100"]
 
 - id: microsoft-edge
   name: "Microsoft Edge"
@@ -93,10 +100,12 @@
   engine: "Blink (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B037"]
   details:
+    homepage: "https://www.microsoft.com/edge/"
+    storage: ["Local"]
     summary: "Microsoft’s Chromium-based browser with vertical tabs and workspace features."
     publisher: "Microsoft"
     model: "Proprietary"
@@ -105,120 +114,147 @@
     releases: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
     advisoryType: Historical finding
     advisory: "Historical privacy concern (2020). Researchers observed transmission of a device identifier."
-    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf"]
+    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/userdatadir"]
 
 - id: opera
   name: Opera
   category: "Everyday browser"
   website: https://www.opera.com/features
   github: null
-  engine: null
+  engine: "Blink (desktop Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B074"]
   details:
+    homepage: "https://www.opera.com/"
+    storage: ["Local"]
+    channels: ["Stable", "Developer"]
+    releases: "https://www.opera.com/download"
     summary: "Organize related tabs into islands and keep common tools in a sidebar."
     publisher: "Opera"
     model: "Proprietary"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     advisoryType: Data transfer
     advisory: "Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement."
-    sources: ["https://www.opera.com/download", "https://www.opera.com/legal/privacy"]
+    sources: ["https://www.opera.com/download", "https://www.opera.com/legal/privacy", "https://www.opera.com/opera/developer", "https://help.opera.com/en/latest/crashes-and-issues/"]
 
 - id: opera-gx
   name: "Opera GX"
   category: "Everyday browser"
   website: https://www.opera.com/gx
   github: null
-  engine: null
+  engine: "Blink (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B075"]
   details:
+    storage: ["Optional sync"]
+    publisher: "Opera"
+    model: "Proprietary"
     summary: "Opera edition with controls for memory, processor use and visual customization."
     advisoryType: Telemetry or logs
     advisory: "Ad personalization can use an installation ID and broad browsing interests with consent."
-    sources: ["https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/"]
+    sources: ["https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/", "https://www.chromium.org/blink/", "https://www.opera.com/gx/features"]
 
 - id: vivaldi
   name: Vivaldi
   category: "Everyday browser"
   website: https://vivaldi.com/features/
   github: null
-  engine: null
+  engine: "Blink (desktop Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B101"]
   details:
+    homepage: "https://vivaldi.com/"
+    storage: ["Local"]
+    releases: "https://vivaldi.com/blog/desktop/snapshots/"
     summary: "Arrange research in tab stacks, split views, workspaces and a built-in feed reader."
     publisher: "Vivaldi Technologies"
     model: "Mixed"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
-    channels: ["Stable"]
+    channels: ["Stable", "Snapshot"]
     advisoryType: "Telemetry or logs"
     advisory: "Vivaldi retained the installation profile ID used in daily check-ins."
-    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/", "https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/"]
+    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/", "https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/", "https://help.vivaldi.com/desktop/install-update/about-page/", "https://vivaldi.com/blog/desktop/snapshots/"]
 
 - id: samsung-browser
   name: "Samsung Browser"
   category: "Everyday browser"
   website: https://www.samsung.com/us/apps/samsung-browser/
   github: null
-  engine: null
+  engine: "Blink (Android Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   aliases: ["Samsung Internet"]
   details:
+    storage: ["Optional sync"]
+    publisher: "Samsung"
+    model: "Proprietary"
+    channels: ["Stable", "Beta"]
+    releases: "https://developer.samsung.com/browser/release-note/android-release-note.html"
+    variants: [{"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}]
     summary: "Samsung’s browser with Secret Mode and content blocking on supported devices."
     advisoryType: Data transfer
     advisory: "Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks."
-    sources: ["https://www.samsung.com/us/account/customization-service/"]
+    sources: ["https://www.samsung.com/us/account/customization-service/", "https://developer.samsung.com/browser/release-note/android-release-note.html", "https://developer.samsung.com/browser/release-note.html", "https://developer.samsung.com/browser/blog/en/2021/07/20/introducing-samsung-internet-150-beta", "https://www.chromium.org/blink/"]
 
 - id: yandex-browser
   name: "Yandex Browser"
   category: "Everyday browser"
   website: https://browser.yandex.com/
   github: null
-  engine: null
+  engine: "Blink (desktop Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B106"]
   details:
-    summary: "Browser with built-in checks for suspected phishing pages."
+    publisher: "Yandex"
+    model: "Proprietary"
+    storage: ["Local", "Optional sync"]
+    channels: ["Stable", "Beta"]
+    releases: "https://browser.yandex.com/beta"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    summary: "Chromium-based desktop browser with separate local profiles, optional synchronization and built-in phishing checks."
     advisoryType: Sensitive use warning
     advisory: "Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified."
-    sources: ["https://localmess.github.io/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf"]
+    sources: ["https://localmess.github.io/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://yandex.com/support/browser/en/personalization/profile", "https://browser.yandex.com/beta", "https://yandex.com/legal/browser_agreement/", "https://www.chromium.org/blink/", "https://yandex.com/support/browser/en/about/install"]
 
 - id: duckduckgo
   name: DuckDuckGo
   category: "Privacy and storage"
   website: https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections
-  github: null
+  github: https://github.com/duckduckgo/apple-browsers
   engine: "WebKit (macOS), Android WebView (Android)"
-  license: null
+  license: "Apache-2.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B036"]
   details:
+    channels: ["Release (Apple)", "Pre-release (Apple)"]
+    storage: ["Optional sync"]
+    repositoryScope: "macOS and iOS apps"
+    homepage: "https://duckduckgo.com/windows"
+    model: "Mixed"
     summary: "Privacy browser with tracker blocking and a different web component on each platform."
     publisher: "DuckDuckGo"
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"], "engine": "Android WebView", "javascript": null}]
     releases: "https://github.com/duckduckgo/apple-browsers/releases"
     advisoryType: "Scope limitation"
     advisory: "After a DuckDuckGo ad click, the advertiser’s site can send conversion requests to bat.bing.com."
-    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/", "https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections"]
+    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/", "https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections", "https://github.com/duckduckgo/Android", "https://github.com/duckduckgo/apple-browsers", "https://duckduckgo.com/duckduckgo-help-pages/sync-and-backup"]
 
 - id: brave
   name: Brave
@@ -228,10 +264,12 @@
   engine: "Blink (desktop)"
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B013"]
   details:
+    homepage: "https://brave.com/"
+    storage: ["Local"]
     summary: "Chromium-based browser with built-in ad blocking and fingerprinting protections."
     publisher: "Brave Software"
     model: "Open source"
@@ -240,7 +278,7 @@
     releases: "https://brave.com/latest/"
     advisoryType: "Historical finding"
     advisory: "Brave fixed a regular-window onion DNS leak in 1.20.110. Its desktop Tor windows have separate limits."
-    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974", "https://support.brave.app/hc/en-us/articles/360018121491-What-is-a-Private-Window-with-Tor-Connectivity"]
+    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974", "https://support.brave.app/hc/en-us/articles/360018121491-What-is-a-Private-Window-with-Tor-Connectivity", "https://support.brave.app/hc/en-us/articles/4413256282765-How-do-I-delete-my-data-in-Brave"]
 
 - id: tor-browser
   name: "Tor Browser"
@@ -250,72 +288,90 @@
   engine: "Gecko (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B097"]
   details:
+    homepage: "https://download.torproject.org/tor-browser-for-desktop/"
+    storage: ["Local"]
     summary: "Privacy browser that routes traffic through Tor and reduces differences between users."
     publisher: "Tor Project"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux", "Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
-    channels: ["Stable"]
+    channels: ["Stable", "Alpha"]
     advisoryType: Historical finding
     advisory: "Historical Windows exploitation reported in 2016. Tor Browser 6.0.7 shipped the security update."
-    sources: ["https://www.torproject.org/download/", "https://blog.torproject.org/tor-browser-607-released/"]
+    sources: ["https://www.torproject.org/download/", "https://blog.torproject.org/tor-browser-607-released/", "https://download.torproject.org/tor-browser-for-desktop/", "https://blog.torproject.org/new-alpha-release-tor-browser-170a2/", "https://gitlab.torproject.org/tpo/applications/tor-browser/", "https://support.torproject.org/tor-browser/getting-started/uninstalling/"]
 
 - id: mullvad-browser
   name: "Mullvad Browser"
   category: "Privacy and storage"
   website: https://mullvad.net/en/browser
-  github: null
+  github: https://github.com/mullvad/mullvad-browser
   engine: Gecko
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    releases: "https://github.com/mullvad/mullvad-browser/releases"
+    storage: ["Local"]
+    channels: ["Stable", "Alpha"]
+    repositoryScope: "Source on release branches and tags"
+    licenseNote: "MPL-2.0 according to the project README"
     summary: "Desktop browser developed with the Tor Project to reduce browser fingerprinting."
     publisher: "Mullvad and Tor Project"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     advisoryType: Scope limitation
     advisory: "Mullvad Browser alone does not mask the client IP address."
-    sources: ["https://mullvad.net/en/download/browser/", "https://mullvad.net/en/browser/hard-facts"]
+    sources: ["https://mullvad.net/en/download/browser/", "https://mullvad.net/en/browser/hard-facts", "https://github.com/mullvad/mullvad-browser", "https://mullvad.net/en/help/install-mullvad-browser"]
 
 - id: firefox-focus
   name: "Firefox Focus"
   category: "Privacy and storage"
   website: https://www.firefox.com/en-US/mobile/focus/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/mozilla-mobile/firefox-ios
+  engine: "GeckoView (Android), WebKit (iOS)"
+  license: "MPL-2.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    channels: ["Release (Android)", "Beta (Android)", "Nightly (Android)"]
+    publisher: "Mozilla"
+    repositoryScope: "iOS monorepo including Focus"
+    model: "Open source"
+    variants: [{"platforms": ["Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["iOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     summary: "Minimal mobile browser with a prominent control for clearing browsing data."
     advisoryType: Telemetry or logs
     advisory: "Firefox Focus reports a daily usage ping with limited technical and interaction data."
-    sources: ["https://www.mozilla.org/en-US/privacy/firefox-focus/"]
+    sources: ["https://www.mozilla.org/en-US/privacy/firefox-focus/", "https://github.com/mozilla-firefox/firefox/tree/main/mobile/android/focus-android", "https://github.com/mozilla-mobile/firefox-ios", "https://firefox-source-docs.mozilla.org/mobile/android/focus-android/"]
 
 - id: onion-browser
   name: "Onion Browser"
   category: "Privacy and storage"
   website: https://onionbrowser.com/
-  github: null
-  engine: null
+  github: https://github.com/OnionBrowser/OnionBrowser
+  engine: "WebKit (iOS)"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B072"]
   details:
+    publisher: "Onion Browser Project"
+    model: "Open source"
+    licenseNote: "Onion Browser and Endless license terms"
+    releases: "https://github.com/OnionBrowser/OnionBrowser/releases"
+    channels: ["Release"]
+    variants: [{"platforms": ["iOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     summary: "Tor browsing on Apple mobile devices with controls for short-lived tabs."
     advisoryType: Scope limitation
     advisory: "On iOS some embedded audio or video traffic may bypass Tor."
-    sources: ["https://onionbrowser.com/about"]
+    sources: ["https://onionbrowser.com/about", "https://github.com/OnionBrowser/OnionBrowser/blob/3.X/LICENSE"]
 
 - id: librewolf
   name: LibreWolf
@@ -325,36 +381,44 @@
   engine: Gecko
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B056"]
   details:
+    releases: "https://librewolf.dev/librewolf/bsys6/releases"
+    channels: ["Release"]
+    storage: ["Local"]
     summary: "Firefox derivative with stricter privacy defaults and reduced telemetry."
     publisher: "LibreWolf"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     advisoryType: Scope limitation
     advisory: "LibreWolf disables Google Safe Browsing by default."
-    sources: ["https://librewolf.net/installation/", "https://librewolf.net/docs/faq/"]
+    sources: ["https://librewolf.net/installation/", "https://librewolf.net/docs/faq/", "https://codeberg.org/librewolf/source", "https://librewolf.net/docs/settings/"]
 
 - id: waterfox
   name: Waterfox
   category: "Privacy and storage"
   website: https://www.waterfox.com/
-  github: null
+  github: https://github.com/BrowserWorks/Waterfox
   engine: "Gecko (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B103"]
   details:
+    model: "Open source"
+    licenseNote: "Multiple licenses. See the in-tree license notices."
+    storage: ["Local"]
+    releases: "https://www.waterfox.com/download/"
+    channels: ["Release"]
     summary: "Customizable browser with ad blocking and DNS privacy options."
     publisher: "Waterfox"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     advisoryType: Data transfer
     advisory: "New profiles use a split DNS service involving Fastly and Cloudflare by default."
-    sources: ["https://www.waterfox.net/download/", "https://www.waterfox.com/docs/policies/privacy/"]
+    sources: ["https://www.waterfox.net/download/", "https://www.waterfox.com/docs/policies/privacy/", "https://www.waterfox.com/download/", "https://github.com/BrowserWorks/waterfox/blob/current/LICENSE", "https://www.waterfox.com/support/profile-management/"]
 
 - id: epic-privacy-browser
   name: "Epic Privacy Browser"
@@ -364,31 +428,42 @@
   engine: "Blink (desktop)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B039"]
   details:
+    storage: ["Private sessions"]
+    publisher: "Hidden Reflex"
+    model: "Proprietary"
     summary: "Chromium-based distribution with ad and tracker blocking."
     advisoryType: Scope limitation
     advisory: "Activating Epic’s encrypted proxy routes browser traffic through Epic servers."
-    sources: ["https://epicbrowser.com/encrypted_proxy/"]
+    sources: ["https://epicbrowser.com/encrypted_proxy/", "https://epicbrowser.com/privacy-policy.html"]
 
 - id: helium
   name: Helium
   category: "Privacy and storage"
   website: https://helium.computer/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/imputnet/helium
+  engine: "Blink (desktop Chromium)"
+  license: "GPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B047"]
   details:
+    publisher: "imput"
+    repositoryScope: "Browser repository with separately licensed components"
+    model: "Open source"
+    licenseNote: "GPL-3.0 and BSD-3-Clause files. Check the component."
+    storage: ["Local"]
+    releases: "https://github.com/imputnet/helium/releases"
+    channels: ["Release"]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     summary: "Browser with tracker protection and support for Chromium extensions."
     advisoryType: "Telemetry or logs"
     advisory: "Optional crash reports can contain sensitive memory fragments. Helium says it keeps reports and metadata for up to 30 days."
-    sources: ["https://helium.computer/privacy"]
+    sources: ["https://helium.computer/privacy", "https://www.chromium.org/blink/", "https://github.com/imputnet/helium", "https://helium.computer/download"]
 
 - id: cromite
   name: Cromite
@@ -402,6 +477,7 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    channels: ["Release"]
     summary: "Bromite fork with content blocking and privacy changes."
     publisher: "Cromite"
     model: "Open source"
@@ -423,13 +499,17 @@
   article: docs/browsers/directory.md
   inventory: ["B100"]
   details:
+    storage: ["Local"]
+    homepage: "https://ungoogled-software.github.io/ungoogled-chromium-binaries/"
+    releases: "https://github.com/ungoogled-software/ungoogled-chromium/releases"
+    channels: ["Release"]
     summary: "Community project that reduces Chromium’s dependencies on Google web services."
     publisher: "ungoogled-chromium"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     advisoryType: Scope limitation
     advisory: "The project cannot guarantee authenticity for all community-submitted binaries."
-    sources: ["https://github.com/ungoogled-software/ungoogled-chromium", "https://github.com/ungoogled-software/ungoogled-chromium/blob/master/README.md"]
+    sources: ["https://github.com/ungoogled-software/ungoogled-chromium", "https://github.com/ungoogled-software/ungoogled-chromium/blob/master/README.md", "https://ungoogled-software.github.io/ungoogled-chromium-wiki/faq"]
 
 - id: floorp
   name: Floorp
@@ -439,17 +519,20 @@
   engine: Gecko
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B041"]
   details:
+    storage: ["Local"]
+    channels: ["Release", "Daylight"]
+    releases: "https://github.com/Floorp-Projects/Floorp/releases"
     summary: "Firefox-based browser with split views, workspaces and container integration."
     publisher: "Floorp"
     model: "Open source"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
     advisoryType: Data transfer
     advisory: "Optional Mozilla Sync stores encrypted records remotely. On iOS, supported categories start enabled after sign-in."
-    sources: ["https://floorp.app/en/download/", "https://floorp.app/en/privacy"]
+    sources: ["https://floorp.app/en/download/", "https://floorp.app/en/privacy", "https://docs.floorp.app/docs/features/backup/"]
 
 - id: zen
   name: Zen
@@ -459,10 +542,12 @@
   engine: Gecko
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B107"]
   details:
+    storage: ["Local"]
+    channels: ["Beta", "Twilight"]
     summary: "Firefox-based browser organized around workspaces, vertical tabs and split views."
     publisher: "Zen Browser"
     model: "Open source"
@@ -470,7 +555,7 @@
     releases: "https://github.com/zen-browser/desktop/releases"
     advisoryType: Data transfer
     advisory: "Zen may contact external services at startup for updates, connectivity and browser services."
-    sources: ["https://zen-browser.app/download/", "https://zen-browser.app/privacy-policy/"]
+    sources: ["https://zen-browser.app/download/", "https://zen-browser.app/privacy-policy/", "https://docs.zen-browser.app/guides/manage-profiles"]
 
 - id: orion
   name: Orion
@@ -480,202 +565,264 @@
   engine: WebKit
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B076"]
   details:
+    publisher: "Kagi"
+    model: "Proprietary"
+    storage: ["Local"]
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     summary: "WebKit browser for Apple devices with support for multiple extension formats."
     advisoryType: Telemetry or logs
     advisory: "Voluntary crash reports can send diagnostic data to Kagi."
-    sources: ["https://browser.kagi.com/privacy.html"]
+    sources: ["https://browser.kagi.com/privacy.html", "https://help.kagi.com/orion/features/profiles.html", "https://help.kagi.com/orion/misc/technical.html"]
 
 - id: sigmaos
   name: SigmaOS
   category: "Workspaces and reading"
   website: https://sigmaos.com/
   github: null
-  engine: null
+  engine: "WebKit with optional WebKit+"
   license: null
-  status: listed
-  reviewed: "2026-12-27"
+  status: retirement-announced
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
-    summary: "Workspace browser with split-screen views and optional profile separation."
+    publisher: "SigmaOS"
+    model: "Proprietary"
+    summary: "Workspace browser with split-screen views. The publisher announced its sunset and points users to Dew."
     advisoryType: Data transfer
     advisory: "Airis may include visible personal information in the page context sent to OpenAI."
-    sources: ["https://docs.sigmaos.com/terms-conditions"]
+    sources: ["https://docs.sigmaos.com/terms-conditions", "https://docs.sigmaos.com/ad-blockers"]
 
 - id: dia
   name: Dia
   category: "Workspaces and reading"
   website: https://www.diabrowser.com/
   github: null
-  engine: null
+  engine: "Blink (desktop Chromium)"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B033"]
   details:
+    releases: "https://www.diabrowser.com/changelog"
+    channels: ["Release"]
+    publisher: "The Browser Company"
+    model: "Proprietary"
+    variants: [{"platforms": ["macOS"], "engine": "Blink", "javascript": "V8"}]
     summary: "Browser with a built-in assistant that can work across tabs."
     advisoryType: Data transfer
     advisory: "AI requests can send prompts and relevant page content to external model providers."
-    sources: ["https://trust.diabrowser.com/faq"]
+    sources: ["https://trust.diabrowser.com/faq", "https://www.diabrowser.com/security", "https://www.chromium.org/blink/", "https://www.diabrowser.com/privacy"]
 
 - id: min
   name: Min
   category: "Workspaces and reading"
   website: https://minbrowser.org/
   github: https://github.com/minbrowser/min
-  engine: null
+  engine: "Blink (Electron)"
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B062"]
   details:
+    storage: ["Local"]
+    publisher: "Min Browser"
+    model: "Open source"
+    releases: "https://github.com/minbrowser/min/releases"
+    channels: ["Release", "Pre-release"]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     summary: "Groups tabs into tasks and supports local full-text search over visited pages."
     advisoryType: Telemetry or logs
     advisory: "Default usage reports include an installation ID and feature-use frequency."
-    sources: ["https://github.com/minbrowser/min/blob/master/docs/statistics.md"]
+    sources: ["https://github.com/minbrowser/min/blob/master/docs/statistics.md", "https://raw.githubusercontent.com/minbrowser/min/master/package.json", "https://www.chromium.org/blink/", "https://github.com/minbrowser/min/blob/master/main/main.js"]
 
 - id: gnome-web-epiphany
   name: "GNOME Web / Epiphany"
   category: "Workspaces and reading"
   website: https://apps.gnome.org/Epiphany/
-  github: null
+  github: https://github.com/GNOME/epiphany
   engine: WebKitGTK
-  license: null
+  license: "GPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B043"]
   aliases: ["Epiphany"]
   details:
+    releases: "https://download.gnome.org/sources/epiphany/"
+    storage: ["Local"]
+    publisher: "GNOME"
+    repositoryScope: "GNOME mirror"
+    model: "Open source"
+    variants: [{"platforms": ["Linux"], "engine": "WebKitGTK", "javascript": "JavaScriptCore"}]
     summary: "GNOME’s WebKitGTK browser for the Linux desktop."
     advisoryType: Data transfer
     advisory: "Search suggestions can send address-bar text to a search provider while you type."
-    sources: ["https://github.com/GNOME/epiphany/blob/main/src/ephy-suggestion-model.c#L690-L716"]
+    sources: ["https://github.com/GNOME/epiphany/blob/main/src/ephy-suggestion-model.c#L690-L716", "https://raw.githubusercontent.com/GNOME/epiphany/main/lib/ephy-file-helpers.c", "https://help.gnome.org/epiphany/pref-cookies.html"]
 
 - id: falkon
   name: Falkon
   category: "Workspaces and reading"
   website: https://www.falkon.org/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/KDE/falkon
+  engine: "Qt WebEngine (Chromium)"
+  license: "GPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    releases: "https://invent.kde.org/network/falkon/-/tags"
+    storage: ["Local"]
+    channels: ["Release", "Nightly"]
+    publisher: "KDE"
+    repositoryScope: "KDE mirror"
+    model: "Open source"
+    variants: [{"platforms": ["Linux"], "engine": "Qt WebEngine", "javascript": "V8"}]
     summary: "KDE browser with themes, extension support and a built-in ad blocker."
     advisoryType: Access or retention
     advisory: "Saved passwords can be stored in plaintext. The reviewed upstream code selects that database when no backend is set."
-    sources: ["https://github.com/KDE/falkon/blob/master/src/lib/autofill/passwordmanager.cpp#L65-L84"]
+    sources: ["https://github.com/KDE/falkon/blob/master/src/lib/autofill/passwordmanager.cpp#L65-L84", "https://www.chromium.org/blink/", "https://raw.githubusercontent.com/KDE/falkon/master/src/lib/app/profilemanager.cpp", "https://apps.kde.org/falkon/"]
 
 - id: seamonkey
   name: SeaMonkey
   category: "Workspaces and reading"
   website: https://www.seamonkey-project.org/
   github: null
-  engine: null
+  engine: "Gecko"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B091"]
   details:
+    publisher: "SeaMonkey Project"
+    model: "Open source"
+    channels: ["Stable"]
+    releases: "https://www.seamonkey-project.org/releases/"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    storage: ["Local"]
     summary: "A single desktop suite for browsing, mail, feeds and HTML editing."
     advisoryType: Telemetry or logs
     advisory: "SeaMonkey accepts diagnostic data when users choose to submit crash reports."
-    sources: ["https://www.seamonkey-project.org/en/legal/privacy"]
+    sources: ["https://www.seamonkey-project.org/en/legal/privacy", "https://www.seamonkey-project.org/releases/", "https://www.seamonkey-project.org/doc/profiles"]
 
 - id: arc
   name: Arc
   category: "Workspaces and reading"
   website: https://arc.net/
   github: null
-  engine: null
+  engine: "Blink (desktop, historical)"
   license: null
-  status: retirement-announced
-  reviewed: "2026-12-27"
+  status: retired
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B007"]
   details:
-    summary: "Workspace browser with an announced desktop transition. Check the dated support notice."
+    publisher: "The Browser Company"
+    model: "Proprietary"
+    storage: ["Local"]
+    variants: [{"platforms": ["Windows", "macOS"], "engine": "Blink", "javascript": "V8"}]
+    summary: "Retired desktop workspace browser. The publisher directs users to Dia and provides data export guidance."
     advisoryType: Historical finding
     advisory: "Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users."
-    sources: ["https://arc.net/blog/investing-in-security"]
+    sources: ["https://arc.net/blog/investing-in-security", "https://www.chromium.org/blink/", "https://resources.arc.net/hc/en-us/articles/19434846038935-Privacy-Security"]
 
 - id: qutebrowser
   name: qutebrowser
   category: "Alternative interface or engine"
   website: https://qutebrowser.org/
   github: https://github.com/qutebrowser/qutebrowser
-  engine: null
+  engine: "Qt WebEngine (Chromium), optional QtWebKit"
   license: GPL-3.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B084"]
   details:
+    publisher: "qutebrowser"
+    model: "Open source"
+    storage: ["Local"]
+    releases: "https://github.com/qutebrowser/qutebrowser/releases"
+    channels: ["Release"]
+    variants: [{"platforms": ["Linux"], "engine": "Qt WebEngine", "javascript": "V8"}]
     summary: "Keyboard-driven browser with a minimal interface and configurable commands."
     advisoryType: Access or retention
     advisory: "Excluding URLs from completion leaves them in browsing history."
-    sources: ["https://qutebrowser.org/doc/help/settings.html"]
+    sources: ["https://qutebrowser.org/doc/help/settings.html", "https://qutebrowser.org/doc/changelog.html", "https://www.chromium.org/blink/"]
 
 - id: nyxt
   name: Nyxt
   category: "Alternative interface or engine"
   website: https://nyxt.atlas.engineer/
-  github: null
-  engine: null
+  github: https://github.com/atlas-engineer/nyxt
+  engine: "WebKitGTK (GTK renderer)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B070"]
   details:
+    storage: ["Local"]
+    publisher: "Atlas Engineer"
+    homepage: "https://nyxt-browser.com/"
+    model: "Open source"
+    licenseNote: "BSD 3-Clause in the project definition"
+    releases: "https://github.com/atlas-engineer/nyxt/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Programmable browser with searchable commands and operations across tabs."
     advisoryType: Access or retention
     advisory: "Nyxt’s history file can retain visited URLs and page titles."
-    sources: ["https://github.com/atlas-engineer/nyxt/blob/master/source/history.lisp"]
+    sources: ["https://github.com/atlas-engineer/nyxt/blob/master/source/history.lisp", "https://raw.githubusercontent.com/atlas-engineer/nyxt/master/nyxt.asd", "https://raw.githubusercontent.com/atlas-engineer/nyxt/master/source/history.lisp"]
 
 - id: lynx
   name: Lynx
   category: "Alternative interface or engine"
   website: https://lynx.invisible-island.net/
   github: null
-  engine: null
+  engine: "Text-mode HTML renderer"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B059"]
   details:
+    storage: ["Local"]
+    publisher: "Lynx Developers"
+    model: "Open source"
+    channels: ["Stable", "Development"]
+    releases: "https://lynx.invisible-island.net/current/"
     summary: "Text browser for checking whether content remains useful without visual layout."
     advisoryType: Access or retention
     advisory: "Persistent cookies can be written to a file on exit and loaded on a later launch."
-    sources: ["https://lynx.invisible-island.net/lynx_help/body.html"]
+    sources: ["https://lynx.invisible-island.net/lynx_help/body.html", "https://lynx.invisible-island.net/lynx_help/Lynx_users_guide.html"]
 
 - id: netsurf
   name: NetSurf
   category: "Alternative interface or engine"
   website: https://www.netsurf-browser.org/
-  github: null
-  engine: null
+  github: https://github.com/netsurf-browser/netsurf
+  engine: "NetSurf layout engine"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B066"]
   details:
+    releases: "https://www.netsurf-browser.org/downloads/"
+    publisher: "NetSurf Project"
+    model: "Open source"
+    licenseNote: "GPL-2.0 with exceptions"
     summary: "Compact cross-platform browser with its own layout engine."
     advisoryType: Access or retention
     advisory: "The GTK front end saves cookies to a file and reloads them on startup."
-    sources: ["https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c"]
+    sources: ["https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c", "https://github.com/netsurf-browser/netsurf/blob/master/COPYING"]
 
 - id: pale-moon
   name: "Pale Moon"
@@ -689,23 +836,31 @@
   article: docs/browsers/directory.md
   inventory: ["B077"]
   details:
+    channels: ["Release"]
+    publisher: "Moonchild Productions"
+    model: "Open source"
+    storage: ["Local"]
+    releases: "https://www.palemoon.org/releasenotes.shtml"
+    variants: [{"platforms": ["Windows", "Linux"], "engine": "Goanna", "javascript": "SpiderMonkey"}]
     summary: "Desktop browser built on Goanna with a separate extension ecosystem."
     advisoryType: Data transfer
     advisory: "An allowed location lookup can disclose the client IP and generic browser data to IP-API."
-    sources: ["https://www.palemoon.org/policies/privacy.shtml"]
+    sources: ["https://www.palemoon.org/policies/privacy.shtml", "https://www.palemoon.org/download.shtml", "https://repo.palemoon.org/MoonchildProductions/Pale-Moon/", "https://www.palemoon.org/backuptool.shtml"]
 
 - id: madify
   name: Madify
   category: "Alternative interface or engine"
   website: https://getmadify.github.io/
-  github: https://github.com/madriztra/Madify
+  github: https://github.com/madriztra/Madify-Source
   engine: "Microsoft WebView2 (Chromium)"
   license: MIT
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    repositoryScope: "Application source"
+    storage: ["Local"]
     summary: "Rust browser for Windows 10 and 11 with a native interface, WebView2 rendering, encrypted DNS, tracker blocking and self-closing private tabs."
     publisher: "madriztra"
     model: "Open source"
@@ -714,54 +869,67 @@
     releases: "https://github.com/madriztra/Madify/releases"
     advisoryType: "Data transfer"
     advisory: "Madify 1.2.3 shares cookies, localStorage, IndexedDB and Cache Storage across overlapping Ember tabs on the same origin. Page translation can include hidden text and later additions."
-    sources: ["https://getmadify.github.io/privacy.html", "https://github.com/madriztra/Madify/releases/tag/v1.2.3", "https://github.com/madriztra/Madify-Source", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/sync.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/translate.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/server/src/index.js", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/update.rs", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#release-files", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#windows-network-observations", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#what-sync-copies-and-what-survives-opt-out", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#translation-request-contents", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#ember-tabs-and-private-windows", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#translation-on-windows", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#ten-minute-network-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#crash-recovery-and-profile-residue", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#storage-isolation-across-tabs"]
+    sources: ["https://getmadify.github.io/privacy.html", "https://github.com/madriztra/Madify/releases/tag/v1.2.3", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/sync.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/translate.rs", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/server/src/index.js", "https://github.com/madriztra/Madify-Source/blob/6a484e8d38da0df375dd1c452b95c91a427cd510/src/update.rs", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#release-files", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#windows-network-observations", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#what-sync-copies-and-what-survives-opt-out", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#translation-request-contents", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#ember-tabs-and-private-windows", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#translation-on-windows", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#ten-minute-network-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#crash-recovery-and-profile-residue", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/madify.md#storage-isolation-across-tabs"]
 
 - id: basilisk
   name: Basilisk
   category: "Alternative interface or engine"
   website: https://www.basilisk-browser.org/
   github: null
-  engine: null
+  engine: "Goanna (UXP)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B010"]
   details:
+    channels: ["Release"]
+    publisher: "Basilisk Development Team"
+    model: "Open source"
+    releases: "https://www.basilisk-browser.org/releasenotes.html"
+    variants: [{"platforms": ["Windows", "Linux"], "engine": "Goanna", "javascript": "SpiderMonkey"}]
     summary: "Desktop browser built on the Unified XUL Platform with classic extension support."
     advisoryType: Data transfer
     advisory: "Location requests use the public IP address with IP-API."
-    sources: ["https://www.basilisk-browser.org/privacy.html"]
+    sources: ["https://www.basilisk-browser.org/privacy.html", "https://www.basilisk-browser.org/download.shtml", "https://repo.palemoon.org/Basilisk-Dev/Basilisk"]
 
 - id: ladybird
   name: Ladybird
   category: "Alternative interface or engine"
   website: https://ladybird.org/
   github: https://github.com/LadybirdBrowser/ladybird
-  engine: null
+  engine: "Ladybird (LibWeb)"
   license: BSD-2-Clause
   status: in-development
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B055"]
   details:
+    storage: ["Local", "Temporary"]
+    publisher: "Ladybird Browser Initiative"
+    model: "Open source"
+    channels: ["Alpha"]
+    releases: "https://github.com/LadybirdBrowser/ladybird/releases"
     summary: "Independent browser and engine under development. Compare named revisions."
     advisoryType: Scope limitation
     advisory: "The Ladybird alpha announcement explicitly gives no security assurance for that build."
-    sources: ["https://ladybird.org/posts/alpha/"]
+    sources: ["https://ladybird.org/posts/alpha/", "https://ladybird.org/newsletter/2026-07-31"]
 
 - id: firefox-developer-edition
   name: "Firefox Developer Edition"
   category: "Development and testing"
   website: https://www.firefox.com/en-US/channel/desktop/developer/
-  github: null
+  github: https://github.com/mozilla-firefox/firefox
   engine: Gecko
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    repositoryScope: "Shared Firefox source tree"
+    licenseNote: "Multiple licenses. See the in-tree license notices."
+    storage: ["Local"]
     summary: "Developer-oriented Firefox edition for testing tools and upcoming changes."
     publisher: "Mozilla"
     model: "Open source"
@@ -769,20 +937,23 @@
     channels: ["Developer Edition"]
     advisoryType: "Telemetry or logs"
     advisory: "Developer Edition sends diagnostic data by default. A submitted desktop crash report can also include the page URL."
-    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://support.mozilla.org/en-US/kb/mozillacrashreporter"]
+    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://support.mozilla.org/en-US/kb/mozillacrashreporter", "https://support.mozilla.org/en-US/kb/dedicated-profiles-firefox-installation", "https://github.com/mozilla-firefox/firefox/blob/main/LICENSE"]
 
 - id: chrome-for-testing
   name: "Chrome for Testing"
   category: "Development and testing"
   website: https://googlechromelabs.github.io/chrome-for-testing/
-  github: null
+  github: https://github.com/GoogleChromeLabs/chrome-for-testing
   engine: Blink
-  license: null
+  license: "Apache-2.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    repositoryScope: "Build and download tooling"
+    model: "Proprietary"
+    storage: ["Local"]
     summary: "Versioned Chrome builds for repeatable testing on supported platforms."
     publisher: "Google"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
@@ -790,7 +961,7 @@
     releases: "https://googlechromelabs.github.io/chrome-for-testing/"
     advisoryType: Scope limitation
     advisory: "Chrome for Testing has no automatic updates. Pinned builds can lack later security fixes."
-    sources: ["https://developer.chrome.com/blog/chrome-for-testing", "https://developer.chrome.com/docs/automation-and-testing/chrome-for-testing"]
+    sources: ["https://developer.chrome.com/blog/chrome-for-testing", "https://developer.chrome.com/docs/automation-and-testing/chrome-for-testing", "https://developer.chrome.com/blog/chrome-for-testing/", "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md", "https://github.com/GoogleChromeLabs/chrome-for-testing"]
 
 - id: safari-technology-preview
   name: "Safari Technology Preview"
@@ -804,6 +975,9 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    releases: "https://developer.apple.com/documentation/safari-technology-preview-release-notes"
+    model: "Proprietary"
+    homepage: "https://developer.apple.com/safari/technology-preview/"
     summary: "Preview edition for examining upcoming Safari and WebKit changes."
     publisher: "Apple"
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
@@ -817,68 +991,89 @@
   category: "Development and testing"
   website: https://polypane.app/
   github: null
-  engine: null
+  engine: "Blink (Chromium)"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: []
   details:
+    releases: "https://polypane.app/docs/changelog/"
+    storage: ["Local session data"]
+    channels: ["Release"]
+    publisher: "Polypane"
+    model: "Proprietary"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     summary: "Development browser for comparing layouts and accessibility across viewports."
     advisoryType: Access or retention
     advisory: "Public Portal mode makes a local development preview reachable through a shareable URL."
-    sources: ["https://polypane.app/docs/portal/"]
+    sources: ["https://polypane.app/docs/portal/", "https://www.chromium.org/blink/", "https://polypane.app/docs/session-management/"]
 
 - id: blisk
   name: Blisk
   category: "Development and testing"
   website: https://blisk.io/
   github: null
-  engine: null
+  engine: "Blink (desktop Chromium)"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B011"]
   details:
+    releases: "https://blisk.io/blog/release"
+    channels: ["Release"]
+    publisher: "Blisk"
+    model: "Proprietary"
     summary: "Preview desktop and mobile layouts side by side in an emulated environment."
     advisoryType: Data transfer
     advisory: "Blisk documents automatic cloud upload after a video recording finishes."
-    sources: ["https://www.blisk.io/questions/getting-started-with-blisk-browser"]
+    sources: ["https://www.blisk.io/questions/getting-started-with-blisk-browser", "https://blisk.io/questions/getting-started-with-blisk-browser/", "https://www.chromium.org/blink/"]
 
 - id: icab
   name: "iCab for Mac"
   category: "Additional edition"
   website: https://www.icab.de/
   github: null
-  engine: null
+  engine: "WebKit (documented Mac releases)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B050"]
   details:
+    channels: ["Release"]
+    publisher: "Alexander Clauss"
+    model: "Proprietary"
+    releases: "https://www.icab.de/news.html"
     summary: "Mac browser with kiosk mode for controlled public workstations."
     advisoryType: Data transfer
     advisory: "iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud."
-    sources: ["https://icab.de/news.html"]
+    sources: ["https://icab.de/news.html", "https://user-agents.net/browsers/icab"]
 
 - id: maxthon
   name: "Maxthon"
   category: "Additional edition"
   website: https://www.maxthon.com/
-  github: null
-  engine: null
+  github: https://github.com/maxthon/Maxthon
+  engine: "Blink (desktop Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B060"]
   details:
+    storage: ["Optional sync"]
+    publisher: "Maxthon"
+    repositoryScope: "Release files"
+    model: "Proprietary"
+    channels: ["Final", "Beta"]
+    releases: "https://github.com/maxthon/Maxthon/releases"
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     summary: "Cross-device browser with optional synchronization across operating systems."
     advisoryType: Historical finding
     advisory: "Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope."
-    sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml"]
+    sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml", "https://www.chromium.org/blink/", "https://www.maxthon.com/beta/"]
 
 - id: srware-iron
   name: "SRWare Iron for Linux"
@@ -892,6 +1087,9 @@
   article: docs/browsers/directory.md
   inventory: ["B092"]
   details:
+    channels: ["Stable (Linux)"]
+    publisher: "SRWare"
+    homepage: "https://www.srware.net/iron/"
     summary: "Linux browser distribution whose release notes identify the Chromium baseline."
     advisoryType: Scope limitation
     advisory: "The Linux package lists an external HTTP homepage. Automatic loading was not established."
@@ -901,7 +1099,7 @@
   name: "Lunascape"
   category: "Additional edition"
   website: https://www.lunascape.org/en/download
-  github: null
+  github: https://github.com/lunascape/phoebe-installer
   engine: null
   license: null
   status: listed
@@ -909,6 +1107,10 @@
   article: docs/browsers/directory.md
   inventory: ["B058"]
   details:
+    releases: "https://github.com/lunascape/phoebe-installer/releases"
+    channels: ["Alpha (Phoebe)"]
+    publisher: "Lunascape"
+    repositoryScope: "Phoebe installer"
     summary: "Desktop and mobile browser editions with distinct distribution histories."
     advisoryType: Data transfer
     advisory: "The iOS and iPadOS App Store disclosure lists location as potentially used for tracking across other companies’ apps and sites."
@@ -926,6 +1128,8 @@
   article: docs/browsers/directory.md
   inventory: ["B098"]
   details:
+    publisher: "UCWeb"
+    model: "Proprietary"
     summary: "Browser with separate desktop and mobile distribution channels."
     advisoryType: Historical finding
     advisory: "Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed."
@@ -943,6 +1147,10 @@
   article: docs/browsers/directory.md
   inventory: ["B051"]
   details:
+    publisher: "GNU Project"
+    homepage: "https://www.gnu.org/software/gnuzilla/"
+    model: "Open source"
+    channels: ["Test builds", "Fedora stable", "Fedora testing"]
     summary: "Fedora’s package of GNU IceCat combines a Firefox ESR base with extra extensions."
     advisoryType: Scope limitation
     advisory: "Fedora 44’s IceCat recipe allows unsigned add-ons in application and system scopes. Its packaged preferences disable extension update checks."
@@ -953,47 +1161,63 @@
   category: "Historical distribution"
   website: https://github.com/bromite/bromite/releases
   github: https://github.com/bromite/bromite
-  engine: null
+  engine: "Blink (Android Chromium)"
   license: GPL-3.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/graveyard.md
   inventory: ["B014"]
   details:
+    publisher: "Bromite"
+    homepage: "https://www.bromite.org/"
+    model: "Open source"
+    channels: ["Stable (historical)"]
+    variants: [{"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}]
     summary: "Historical distribution with public release records and a documented link to Cromite."
     advisoryType: Scope limitation
     advisory: "Bromite removed Safe Browsing, so do not assume Google’s URL reputation checks are present."
-    sources: ["https://github.com/bromite/bromite/blob/master/README.md"]
+    sources: ["https://github.com/bromite/bromite/blob/master/README.md", "https://www.chromium.org/blink/"]
 
 - id: free-browser
   name: "FREE Browser"
   category: "Additional edition"
   website: https://github.com/woheller69/browser
   github: https://github.com/woheller69/browser
-  engine: null
+  engine: "Android WebView"
   license: GPL-3.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B042"]
   details:
+    publisher: "woheller69"
+    model: "Open source"
+    storage: ["Local"]
+    releases: "https://github.com/woheller69/browser/releases"
+    channels: ["Release"]
+    variants: [{"platforms": ["Android"], "engine": "Android WebView", "javascript": "V8"}]
     summary: "Community browser with script support and controls for cookie banners."
     advisoryType: Access or retention
     advisory: "Manual backups can leave browser databases, bookmarks and preferences in Documents/browser_backup."
-    sources: ["https://github.com/woheller69/browser/blob/newmaster/README.md"]
+    sources: ["https://github.com/woheller69/browser/blob/newmaster/README.md", "https://raw.githubusercontent.com/woheller69/browser/newmaster/app/src/main/java/de/baumann/browser/view/NinjaWebView.java", "https://www.chromium.org/blink/"]
 
 - id: nook-browser
   name: "Nook"
   category: "Additional edition"
   website: https://github.com/nook-browser/Nook
   github: https://github.com/nook-browser/Nook
-  engine: null
+  engine: "WebKit (macOS)"
   license: GPL-3.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/directory.md
   inventory: ["B069"]
   details:
+    publisher: "Nook Browser"
+    model: "Open source"
+    releases: "https://github.com/nook-browser/Nook/releases"
+    channels: ["Release"]
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
     summary: "Mac browser with separate beta and release channels for Apple Silicon."
     advisoryType: Data transfer
     advisory: "Nook’s development branch reports viewed segment IDs to SponsorBlock when enabled outside private pages."

@@ -10,7 +10,7 @@ A result page is a discovery aid. Two services can surface the same underlying d
 | [Startpage](https://www.startpage.com/) | [Google and Microsoft Bing results](https://support.startpage.com/hc/en-us/articles/5138782571796-Why-isn-t-a-particular-site-appearing-in-the-results) | Check provider overlap before counting corroboration. |
 | [Google Search](https://www.google.com/) | Google | Compare localized web and image results. |
 | [Bing](https://www.bing.com/) | Microsoft | Compare web and image rankings with Google. |
-| [Yandex Search](https://yandex.com/) | Yandex | Compare regional results using public, non-sensitive material. |
+| [Yandex Search](https://yandex.com/) | Yandex | Use public terms only. See the [sensitive search warning](privacy-advisories.md#yandex-search). |
 
 ## Record a comparable sample
 

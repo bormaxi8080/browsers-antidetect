@@ -2,6 +2,13 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## Catalog metadata follow-up
+
+- [ ] Confirm rendering engines for current UC Browser and Lunascape editions by platform. Keep historical engine lists separate from current builds. The Hound remains in the OSINT queue below.
+- [ ] Review the unresolved repositories in `reports/generated/missing-metadata.md` after running `python -m scripts.maintenance`. Locate actual license files before assigning identifiers, especially for installers and SDK examples.
+- [ ] Recheck the [Truth Hounds guide](https://truth-hounds.org/osint-tools/) when its access challenge clears. Confirm the guide and browser links separately.
+- [ ] Verify missing profile storage and release channels against edition-specific manuals. Distinguish settings sync from full profile persistence.
+
 ## OSINT source review
 
 - [ ] Obtain a verifiable product mark for The Hound and remove its explicit globe exception. Confirm engine, license, signed distribution, updates and installed extension versions with Truth Hounds.

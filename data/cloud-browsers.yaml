@@ -3,47 +3,58 @@
   category: "Hosted automation"
   website: https://docs.browserless.io/
   github: https://github.com/browserless/browserless
-  engine: null
+  engine: "Chromium (hosted or self-managed)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/remote-browsers.md
   inventory: ["B019"]
   details:
+    repositoryScope: "Self-hosted browser service"
+    publisher: "Browserless"
+    homepage: "https://www.browserless.io/"
+    model: "Source available"
+    licenseNote: "Server Side Public License or a commercial license"
+    storage: ["Cloud", "Self-hosted"]
+    releases: "https://github.com/browserless/browserless/releases"
+    channels: ["Release"]
     summary: "Hosted or self-managed browser sessions for software clients."
     advisoryType: "Access or retention"
     advisory: "BrowserQL replays can expose page text and unrecognized inputs. Hosted retention ranges from 1 to 90 days by plan."
-    sources: ["https://docs.browserless.io/browserql/session-management/session-replay"]
+    sources: ["https://docs.browserless.io/browserql/session-management/session-replay", "https://docs.browserless.io/enterprise/user-data-directory", "https://docs.browserless.io/baas/session-management/persisting-state", "https://github.com/browserless/browserless/blob/main/LICENSE", "https://docs.browserless.io/cli/llms.txt"]
 
 - id: browser-lol
   name: Browser.lol
   category: "Remote session"
   website: https://browser.lol/en
   github: null
-  engine: null
+  engine: "Hosted Chrome, Firefox, Edge and Brave"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/remote-browsers.md
   inventory: ["B020"]
   details:
+    publisher: "Browser.lol"
+    storage: ["Temporary remote session", "Cloud"]
     summary: "Access a remotely hosted browsing session from an existing browser."
     advisoryType: Telemetry or logs
     advisory: "The remote browser service processes client IP addresses, device attributes and session identifiers."
-    sources: ["https://browser.lol/en/legal/privacy?lang=en"]
+    sources: ["https://browser.lol/en/legal/privacy?lang=en", "https://browser.lol/en/pricing"]
 
 - id: browserling
   name: Browserling
   category: "Remote testing"
   website: https://www.browserling.com/
   github: null
-  engine: null
+  engine: "Hosted Chrome, Firefox, Edge and Safari"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B021"]
   details:
+    publisher: "Browserling"
     summary: "Interactive browser testing across remote browser and OS combinations."
     advisoryType: Access or retention
     advisory: "Users can save and share browser screenshots separately from the disposable session."
@@ -53,18 +64,23 @@
   name: Hyperbrowser
   category: "Hosted automation"
   website: https://www.hyperbrowser.ai/docs/home
-  github: null
+  github: https://github.com/hyperbrowserai/python-sdk
   engine: null
-  license: null
+  license: "MIT"
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B049"]
   details:
+    storage: ["Cloud"]
+    publisher: "Hyperbrowser"
+    repositoryScope: "Python SDK"
+    homepage: "https://www.hyperbrowser.ai/"
+    model: "Mixed"
     summary: "Hosted browser environments for programmatic testing."
     advisoryType: "Access or retention"
     advisory: "Hyperbrowser stores session recordings in the cloud. Retention depends on the plan."
-    sources: ["https://www.hyperbrowser.ai/docs/sessions/recordings", "https://www.hyperbrowser.ai/pricing"]
+    sources: ["https://www.hyperbrowser.ai/docs/sessions/recordings", "https://www.hyperbrowser.ai/pricing", "https://github.com/hyperbrowserai/python-sdk", "https://www.hyperbrowser.ai/docs/sessions/profiles.md"]
 
 - id: n-eko
   name: n.eko
@@ -78,6 +94,10 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B065"]
   details:
+    publisher: "m1k1o"
+    model: "Open source"
+    releases: "https://github.com/m1k1o/neko/releases"
+    channels: ["Release"]
     summary: "Share a self-hosted browser view over WebRTC."
     advisoryType: Access or retention
     advisory: "Room participants can share control, and deployments can record session activity."
@@ -95,6 +115,7 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B067"]
   details:
+    publisher: "NetworkChuck"
     summary: "Container-based remote browser workspaces."
     advisoryType: Telemetry or logs
     advisory: "The operator retains site and dashboard logs separately from the disposable browser session."
@@ -105,13 +126,14 @@
   category: "Remote testing"
   website: https://www.testmuai.com/cross-browser-testing/
   github: null
-  engine: null
+  engine: "Chrome, Edge, Firefox and Safari test environments"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/remote-browsers.md
   inventory: ["B095"]
   details:
+    publisher: "TestMu AI"
     summary: "Cross-browser testing across hosted devices and operating systems."
     advisoryType: "Access or retention"
     advisory: "TestMu AI enables Selenium video by default. Web Automation normally keeps videos, logs and screenshots for 30 days."

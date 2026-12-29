@@ -4,6 +4,9 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Expand metadata across all eight catalog groups, distinguish product pages from cited sources and label component repositories and license exceptions. Show documented facts on resource pages and preserve missing values in exports.
+- Flag Yandex Search for sensitive queries based on its documented use of search and click history. Keep the Android browser findings separate.
+
 - Use the project globe for social previews across the catalog, directory and field guide.
 
 - Document Madify 1.2.3 session recovery, readable profile traces and shared storage across overlapping Ember tabs. Publish Windows measurements and regression tests.

@@ -108,7 +108,8 @@ test("Madify has a Windows browser card, original icon and scoped transfer notic
   assert.equal(hits.length, 1)
   const [app] = hits
   assert.equal(app.id, "madify")
-  assert.equal(app.github, "https://github.com/madriztra/Madify")
+  assert.equal(app.github, "https://github.com/madriztra/Madify-Source")
+  assert.equal(app.details.releases, "https://github.com/madriztra/Madify/releases")
   assert.equal(app.icon.src, "assets/marks/browsers/madify.png")
   assert.equal(app.details.advisoryType, "Data transfer")
   assert.ok(app.details.sources.includes("https://getmadify.github.io/privacy.html"))

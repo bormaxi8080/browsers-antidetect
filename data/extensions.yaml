@@ -3,13 +3,15 @@
   category: "Source review"
   website: https://chromewebstore.google.com/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin
   github: https://github.com/Rob--W/crxviewer
-  engine: null
+  engine: "Blink and Gecko (extension builds)"
   license: MPL-2.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/research/extensions.md
   inventory: ["E003"]
   details:
+    publisher: "Rob Wu"
+    model: "Open source"
     summary: "Inspect extension source files, package identity and declared permissions."
     advisoryType: "Data transfer"
     advisory: "The web viewer can proxy download URLs. Chrome and Firefox 1.7.1 leave them unchanged in the reviewed helper."
@@ -27,6 +29,8 @@
   article: docs/research/extensions.md
   inventory: ["E005"]
   details:
+    publisher: "Hunchly"
+    model: "Proprietary"
     summary: "Organize captured web research alongside a browsing session."
     advisoryType: "Access or retention"
     advisory: "Hunchly 2.7.1 for Chrome requests page capture, cookies and native messaging. Active capture can preserve sensitive page content."
@@ -37,30 +41,39 @@
   category: "Research capture"
   website: https://github.com/digitalmethodsinitiative/zeeschuimer
   github: https://github.com/digitalmethodsinitiative/zeeschuimer
-  engine: null
+  engine: "Gecko (Firefox extension)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/extensions.md
   inventory: ["E013"]
   details:
+    publisher: "Digital Methods Initiative"
+    model: "Open source"
+    licenseNote: "MPL-2.0 except bundled third-party libraries"
+    releases: "https://github.com/digitalmethodsinitiative/zeeschuimer/releases"
+    channels: ["Release"]
     summary: "Preserve observations from supported pages during a research session."
     advisoryType: "Access or retention"
     advisory: "Zeeschuimer for Firefox supports local files and upload to a 4CAT server. Its interface lists ten recent uploads."
-    sources: ["https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/README.md", "https://raw.githubusercontent.com/digitalmethodsinitiative/zeeschuimer/master/README.md"]
+    sources: ["https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/README.md", "https://raw.githubusercontent.com/digitalmethodsinitiative/zeeschuimer/master/README.md", "https://github.com/digitalmethodsinitiative/zeeschuimer/blob/master/LICENSE"]
 
 - id: wayback-machine
   name: "Wayback Machine"
   category: "Archive lookup"
   website: https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/internetarchive/wayback-machine-webextension
+  engine: "Blink and Gecko (extension builds)"
+  license: "AGPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/extensions.md
   inventory: ["E010"]
   details:
+    publisher: "Internet Archive"
+    model: "Open source"
+    releases: "https://github.com/internetarchive/wayback-machine-webextension/releases"
+    channels: ["Release"]
     summary: "Look up historical snapshots of a page in the Internet Archive."
     advisoryType: "Data transfer"
     advisory: "Bookmark access enables auto-save in Chrome 3.4.9 and Firefox 3.2. Both Firefox signer chains validate with Mozilla’s replacement intermediate."
@@ -70,14 +83,16 @@
   name: "Resurrect Pages"
   category: "Archive lookup"
   website: https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/arantius/resurrect-pages
+  engine: "Gecko (Firefox extension)"
+  license: "MIT"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/extensions.md
   inventory: ["E008"]
   details:
+    publisher: "arantius"
+    model: "Open source"
     summary: "Find alternate archived copies when a page is unavailable."
     advisoryType: "Data transfer"
     advisory: "Resurrect Pages 10 for Firefox can include the target URL in a request to one of five archive services."
@@ -95,25 +110,30 @@
   article: docs/index.md
   inventory: ["E002"]
   details:
+    publisher: "osinttoolsio"
+    model: "Open source"
     summary: "Discovery list for browser extensions used in public-source research."
 
 - id: tampermonkey
   name: Tampermonkey
   category: Research extensions
   website: https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/
-  github: null
+  github: https://github.com/Tampermonkey/tampermonkey
   engine: null
-  license: null
+  license: "GPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    homepage: "https://www.tampermonkey.net/"
+    model: "Proprietary"
+    repositoryScope: "Historical source through version 2.9 only"
     summary: Manages user scripts. Record script provenance and update sources separately.
     publisher: Jan Biniok
     advisoryType: "Telemetry or logs"
     advisory: "Tampermonkey 5.5.1 kept the local Matomo visitor ID after opt-out. In a simulated day, a sampled Chrome settings tab still attempted a ping. Reload it after opting out."
-    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#tampermonkey-statistics", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#firefox-consent-and-restart", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#how-tampermonkey-selects-matomo-events", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#firefox-consent-withdrawal", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#firefox-daily-timer", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#chrome-consent-withdrawal", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#chrome-options-timer"]
+    sources: ["https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/", "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo", "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/", "https://www.tampermonkey.net/privacy.php", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#tampermonkey-statistics", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#firefox-consent-and-restart", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#how-tampermonkey-selects-matomo-events", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#firefox-consent-withdrawal", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#firefox-daily-timer", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#chrome-consent-withdrawal", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#chrome-options-timer", "https://github.com/Tampermonkey/tampermonkey"]
 
 - id: dnslytics
   name: IP Address and Domain Information
@@ -127,6 +147,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    homepage: "https://dnslytics.com/"
     summary: Displays DNSlytics domain and IP metadata. Check which hosts are shared with the provider.
     publisher: webdev7
     advisoryType: "Data transfer"
@@ -137,14 +158,18 @@
   name: NoScript
   category: Research extensions
   website: https://addons.mozilla.org/en-US/firefox/addon/noscript/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/hackademix/noscript
+  engine: "Blink and Gecko (extension builds)"
+  license: "GPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    homepage: "https://noscript.net/"
+    model: "Open source"
+    releases: "https://github.com/hackademix/noscript/releases"
+    channels: ["Stable", "Release candidate"]
     summary: Controls active content. Blocking scripts can remove evidence from the rendered page.
     publisher: Giorgio Maone
     advisoryType: "Data transfer"
@@ -155,14 +180,18 @@
   name: Chameleon
   category: Research extensions
   website: https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/sereneblue/chameleon
+  engine: "Gecko (Firefox extension)"
+  license: "GPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    homepage: "https://sereneblue.github.io/chameleon/"
+    model: "Open source"
+    releases: "https://github.com/sereneblue/chameleon/releases"
+    channels: ["Release", "Pre-release"]
     summary: Changes browser attributes. A modified session can affect reproducibility.
     publisher: sereneblue
     advisoryType: "Data transfer"
@@ -181,24 +210,30 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    homepage: "https://www.localcdn.org/"
+    model: "Open source"
     summary: Serves local copies of common web libraries. Check for differences from the published page.
     publisher: nobody
     advisoryType: "Scope limitation"
     advisory: "LocalCDN 2.6.87 for Firefox leaves missing-resource blocking off. The Chrome listing reviewed describes an unofficial release."
-    sources: ["https://www.localcdn.org/", "https://addons.mozilla.org/api/v5/addons/addon/localcdn-fork-of-decentraleyes/versions/6645689/", "https://chromewebstore.google.com/detail/localcdn/njdfdhgcmkocbgbhcioffdbicglldapd"]
+    sources: ["https://www.localcdn.org/", "https://addons.mozilla.org/api/v5/addons/addon/localcdn-fork-of-decentraleyes/versions/6645689/", "https://chromewebstore.google.com/detail/localcdn/njdfdhgcmkocbgbhcioffdbicglldapd", "https://codeberg.org/nobody/LocalCDN"]
 
 - id: clearurls
   name: ClearURLs
   category: Research extensions
   website: https://addons.mozilla.org/en-US/firefox/addon/clearurls/
-  github: null
+  github: https://github.com/ClearURLs/Addon
   engine: null
-  license: null
+  license: "LGPL-3.0"
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    homepage: "https://docs.clearurls.xyz/"
+    model: "Open source"
+    releases: "https://github.com/ClearURLs/Addon/releases"
+    channels: ["Release"]
     summary: Removes tracking parameters. Retain the original citation before rewriting a URL.
     publisher: Kevin
     advisoryType: "Telemetry or logs"

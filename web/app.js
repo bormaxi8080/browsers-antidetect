@@ -161,24 +161,27 @@ function results() {
 function detail(r) {
   if (!r) return empty("Unknown resource")
   const d = r.details
+  const supporting = (d.sources || []).filter(url => ![r.website, r.github, d.homepage, d.releases].includes(url))
   const fields = [["Category", r.category], ["Publisher or project", d.publisher], ["Engine notes", r.engine],
-    ["Source model", d.model], ["Repository license", r.license], ["Channels", d.channels?.join(", ")],
+    ["Source model", d.model], ["Repository scope", d.repositoryScope],
+    ["Repository license", r.license], ["License notes", d.licenseNote], ["Channels", d.channels?.join(", ")],
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
     <p>${h(d.summary)}</p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
-    <div class="links">${ext(r.website, "Primary source")}${r.github ? ext(r.github,"GitHub") : ""}
-    ${d.releases ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
+    <div class="links">${d.homepage ? ext(d.homepage,"Website") : ""}${ext(r.website, r.website === r.github ? "Primary source · GitHub" : "Primary source")}
+    ${r.github && r.github !== r.website ? ext(r.github,"GitHub") : ""}
+    ${d.releases && d.releases !== r.website ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
     <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
-    <dl>${fields.map(([k,v]) => `<dt>${k}</dt><dd>${h(v || "Unknown")}</dd>`).join("")}</dl>
+    <dl>${fields.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
     ${d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
-      `<p>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unknown")} · ${h(v.javascript || "Runtime unknown")}</p>`).join("")}` : ""}
+      `<p>${h([v.platforms.join(", "), v.engine, v.javascript].filter(Boolean).join(" · "))}</p>`).join("")}` : ""}
     ${r.citation ? `<h2>${h(r.citation.venue)} · ${r.citation.year}</h2><p>${h(r.citation.authors.join(", "))}</p>
       <p>${h(r.citation.finding)}</p><p>${h(r.citation.limitation)}</p>` : ""}
-    ${d.sources ? `<h2>Supporting sources</h2><ol>${d.sources.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
-    <p>Unknown fields lack reviewed evidence or do not apply. Listed status records inclusion only. See the linked guide for scope and limitations.</p>
+    ${supporting.length ? `<h2>Supporting sources</h2><ol>${supporting.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
+    <p>Only documented fields are shown. Repository licenses apply to the linked code. Inclusion does not imply endorsement.</p>
     </article></div>`
 }
 
@@ -295,7 +298,8 @@ function comparePage() {
   const fields = [
     ["Publisher", r => r.details.publisher], ["Description", r => r.details.summary],
     ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],
-    ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["License", r => r.license],
+    ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["Repository scope", r => r.details.repositoryScope],
+    ["License", r => [r.license, r.details.licenseNote].filter(Boolean).join(" · ")],
     ["Release channels", r => r.details.channels?.join(", ")], ["Profile storage", r => r.details.storage?.join(", ")],
     ["Status", r => r.status], ["Reviewed", r => r.reviewed]
   ]
@@ -310,8 +314,8 @@ function comparePage() {
       `<td>${h(value(r) || "Unknown")}</td>`).join("")}</tr>`).join("")}
       ${rows.some(r => r.details.advisory) ? `<tr><th scope="row">Advisory</th>${rows.map(r =>
         `<td>${advisory(r) || "No assessment recorded"}</td>`).join("")}</tr>` : ""}
-      <tr><th scope="row">Sources</th>${rows.map(r => `<td>${ext(r.website,"Publisher")} ${ext(r.guide,"Guide")}
-        ${r.github ? ext(r.github,"Repository") : ""} ${r.details.releases ? ext(r.details.releases,"Releases") : ""}</td>`).join("")}</tr>
+      <tr><th scope="row">Sources</th>${rows.map(r => `<td>${r.details.homepage ? ext(r.details.homepage,"Website") : ""} ${ext(r.website,"Primary source")} ${ext(r.guide,"Guide")}
+        ${r.github && r.github !== r.website ? ext(r.github,"Repository") : ""} ${r.details.releases && r.details.releases !== r.website ? ext(r.details.releases,"Releases") : ""}</td>`).join("")}</tr>
     </tbody></table></div>`}</div>`
 }
 

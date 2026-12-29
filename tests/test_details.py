@@ -12,6 +12,19 @@ class DetailTests(unittest.TestCase):
         self.assertEqual(next(v["engine"] for v in variants if "Android" in v["platforms"]), "Android WebView")
         self.assertFalse(any("Android" in v["platforms"] and v["engine"] == "WebKit" for v in variants))
 
+    def test_product_metadata_links(self):
+        _, records = load_catalog()
+        for key, row in records.items():
+            info = row["details"]
+            self.assertTrue(info.get("publisher"), key)
+            if info.get("homepage"):
+                self.assertNotEqual(info["homepage"], row["website"], key)
+            if info.get("licenseNote") or info.get("repositoryScope"):
+                self.assertTrue(row["github"], key)
+        self.assertIn("Historical", records["tampermonkey"]["details"]["repositoryScope"])
+        self.assertIn("MIT", records["cloakbrowser-manager"]["details"]["licenseNote"])
+        self.assertIsNone(records["yandex-browser"]["license"])
+
     def test_missing_evidence_can_remain_unknown(self):
         check_details({"variants": [{"platforms": ["macOS"], "engine": None, "javascript": None}]}, "item")
 
@@ -20,6 +33,7 @@ class DetailTests(unittest.TestCase):
         for details in ({"model": "Maybe"}, {"channels": ["Stable", "Stable"]}, {"storage": "Local"},
                         {"variants": [variant, variant]}, {"variants": [variant | {"platforms": ["Desktop"]}]},
                         {"publisher": ""}, {"sources": ["file:///test"]}, {"releases": "https://user@example.org"},
+                        {"homepage": "http://example.com"}, {"repositoryScope": ""}, {"licenseNote": "<script>"},
                         {"unknown": "value"}):
             with self.subTest(details=details), self.assertRaises(ValueError):
                 check_details(details, "item")
@@ -53,7 +67,10 @@ class AdvisoryTests(unittest.TestCase):
         self.assertTrue({"yandex-browser", "microsoft-edge", "uc-browser", "maxthon", "adspower",
                          "brave", "apple-safari", "dia", "onion-browser"} <= notes.keys())
         self.assertIn("stopped", notes["yandex-browser"])
-        self.assertNotIn("Unsafe", notes["yandex-search"])
+        self.assertEqual(rows["yandex-search"]["details"]["advisoryType"], "Sensitive use warning")
+        self.assertIn("Potentially unsafe", notes["yandex-search"])
+        self.assertIn("queries", notes["yandex-search"])
+        self.assertNotIn("spyware", notes["yandex-search"].lower())
         self.assertIn("Supply chain", notes["adspower"])
         self.assertEqual(rows["duckduckgo"]["details"]["advisoryType"], "Scope limitation")
         self.assertIn("ad click", notes["duckduckgo"])

@@ -3,13 +3,16 @@
   category: "Testing framework"
   website: https://playwright.dev/docs/browsers
   github: https://github.com/microsoft/playwright
-  engine: null
+  engine: "Chromium, Firefox and WebKit via Playwright"
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/frameworks.md
   inventory: ["B079"]
   details:
+    homepage: "https://playwright.dev/"
+    storage: ["Local"]
+    channels: ["Release"]
     summary: "Cross-browser testing framework with Chromium, Firefox and WebKit targets."
     publisher: "Microsoft"
     model: "Open source"
@@ -17,37 +20,48 @@
     releases: "https://github.com/microsoft/playwright/releases"
     advisoryType: Access or retention
     advisory: "Saved traces may expose request and response bodies, headers and page state."
-    sources: ["https://playwright.dev/docs/intro", "https://playwright.dev/docs/trace-viewer"]
+    sources: ["https://playwright.dev/docs/intro", "https://playwright.dev/docs/trace-viewer", "https://playwright.dev/docs/api/class-browsertype#browser-type-launch-persistent-context"]
 
 - id: puppeteer
   name: Puppeteer
   category: "Testing framework"
   website: https://pptr.dev/faq
   github: https://github.com/puppeteer/puppeteer
-  engine: null
+  engine: "Chrome and Firefox targets"
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/frameworks.md
   inventory: ["B081"]
   details:
+    publisher: "Puppeteer"
+    homepage: "https://pptr.dev/"
+    model: "Open source"
+    storage: ["Local"]
+    releases: "https://github.com/puppeteer/puppeteer/releases"
+    channels: ["Release"]
     summary: "JavaScript library for controlling Chrome and Firefox in automated tests."
     advisoryType: Access or retention
     advisory: "Optional protocol debugging logs can include sensitive browser information."
-    sources: ["https://pptr.dev/guides/debugging"]
+    sources: ["https://pptr.dev/guides/debugging", "https://pptr.dev/api/puppeteer.launchoptions"]
 
 - id: selenium-webdriver
   name: "Selenium WebDriver"
   category: "Testing framework"
   website: https://www.selenium.dev/documentation/webdriver/
   github: https://github.com/SeleniumHQ/selenium
-  engine: null
+  engine: "Browser-dependent WebDriver targets"
   license: Apache-2.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B089"]
   details:
+    publisher: "Selenium Project"
+    homepage: "https://www.selenium.dev/"
+    model: "Open source"
+    releases: "https://github.com/SeleniumHQ/selenium/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Browser automation through language bindings and browser-specific drivers."
     advisoryType: Telemetry or logs
     advisory: "Selenium Manager reports usage statistics to Plausible unless opted out."
@@ -58,13 +72,17 @@
   category: "Testing framework"
   website: https://seleniumbase.io/
   github: https://github.com/seleniumbase/SeleniumBase
-  engine: null
+  engine: "Chromium target"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B088"]
   details:
+    publisher: "SeleniumBase"
+    model: "Open source"
+    releases: "https://github.com/seleniumbase/SeleniumBase/releases"
+    channels: ["Release"]
     summary: "Python testing framework with high-level assertions and browser fixtures."
     advisoryType: Access or retention
     advisory: "Test failures can save screenshots and logs in the local latest_logs directory."
@@ -75,13 +93,18 @@
   category: "Testing framework"
   website: https://github.com/autoscrape-labs/pydoll
   github: https://github.com/autoscrape-labs/pydoll
-  engine: null
+  engine: "Chromium target"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B083"]
   details:
+    publisher: "Autoscrape Labs"
+    homepage: "https://pydoll.tech/"
+    model: "Open source"
+    releases: "https://github.com/autoscrape-labs/pydoll/releases"
+    channels: ["Release"]
     summary: "Python client for controlling Chromium-based browsers through the DevTools protocol."
     advisoryType: Access or retention
     advisory: "HAR recording can preserve requests and response data beyond a browser session."
@@ -92,13 +115,15 @@
   category: "Historical integration"
   website: https://github.com/wkeeling/selenium-wire
   github: https://github.com/wkeeling/selenium-wire
-  engine: null
+  engine: "Browser-dependent WebDriver targets"
   license: MIT
   status: archived
   reviewed: "2026-12-27"
   article: docs/automation/frameworks.md
   inventory: ["B090"]
   details:
+    publisher: "wkeeling"
+    model: "Open source"
     summary: "Archived Selenium integration for working with HTTP traffic in test sessions."
     advisoryType: Access or retention
     advisory: "Captured requests and responses are written to the system temporary directory by default."
@@ -108,7 +133,7 @@
   name: "WebDriver Classic"
   category: Protocol
   website: https://www.w3.org/TR/webdriver2/
-  github: null
+  github: https://github.com/w3c/webdriver
   engine: null
   license: null
   status: listed
@@ -116,13 +141,18 @@
   article: docs/automation/protocols.md
   inventory: []
   details:
+    publisher: "W3C"
+    repositoryScope: "Specification"
+    licenseNote: "W3C Software and Document License for repository documents"
+    sources: ["https://github.com/w3c/webdriver/blob/master/LICENSE.md"]
+    model: "Source available"
     summary: "Standard interface for sending commands to a browser during automated tests."
 
 - id: webdriver-bidi
   name: "WebDriver BiDi"
   category: Protocol
   website: https://www.w3.org/TR/webdriver-bidi/
-  github: null
+  github: https://github.com/w3c/webdriver-bidi
   engine: null
   license: null
   status: listed
@@ -130,20 +160,26 @@
   article: docs/automation/protocols.md
   inventory: []
   details:
+    publisher: "W3C"
+    repositoryScope: "Specification"
+    model: "Source available"
     summary: "Bidirectional WebDriver protocol for commands and browser events."
 
 - id: chrome-devtools-protocol
   name: "Chrome DevTools Protocol"
   category: Protocol
   website: https://chromedevtools.github.io/devtools-protocol/
-  github: null
-  engine: null
-  license: null
+  github: https://github.com/ChromeDevTools/devtools-protocol
+  engine: "Chrome via DevTools Protocol"
+  license: "BSD-3-Clause"
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/protocols.md
   inventory: []
   details:
+    publisher: "Chrome DevTools"
+    repositoryScope: "Protocol definitions"
+    model: "Open source"
     summary: "Protocol reference for debugging and inspecting Chromium targets."
     advisoryType: Scope limitation
     advisory: "Exposed remote debugging can compromise browser cookies. Chrome tightened defaults in version 136."
@@ -153,7 +189,7 @@
   name: "Model Context Protocol"
   category: Protocol
   website: https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture
-  github: null
+  github: https://github.com/modelcontextprotocol/modelcontextprotocol
   engine: null
   license: null
   status: listed
@@ -161,6 +197,12 @@
   article: docs/automation/protocols.md
   inventory: []
   details:
+    publisher: "Model Context Protocol"
+    repositoryScope: "Specification"
+    homepage: "https://modelcontextprotocol.io/"
+    licenseNote: "MIT to Apache-2.0 transition. Check the revision and contribution date."
+    sources: ["https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE"]
+    model: "Source available"
     summary: "Architecture specification for connecting model hosts to external tools."
 
 - id: chatgpt-atlas
@@ -168,47 +210,56 @@
   category: "AI browser"
   website: https://openai.com/index/introducing-chatgpt-atlas/
   github: null
-  engine: null
+  engine: "Blink (Chromium)"
   license: null
-  status: listed
-  reviewed: "2026-12-27"
+  status: retired
+  reviewed: "2026-12-29"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B009"]
   details:
+    publisher: "OpenAI"
+    model: "Proprietary"
+    variants: [{"platforms": ["macOS"], "engine": "Blink", "javascript": "V8"}]
     summary: "Retired AI browser previously offering an integrated assistant with page context."
     advisoryType: Scope limitation
     advisory: "Retired browser. Deleting ChatGPT chats does not erase Atlas browser memories or cookies."
-    sources: ["https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement"]
+    sources: ["https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement", "https://openai.com/index/building-chatgpt-atlas/", "https://www.chromium.org/blink/"]
 
 - id: comet
   name: Comet
   category: "AI browser"
   website: https://www.perplexity.ai/comet
   github: null
-  engine: null
+  engine: "Blink (desktop Chromium)"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B031"]
   details:
+    publisher: "Perplexity"
+    model: "Proprietary"
     summary: "Browser assistant for tasks that span the current browsing context."
     advisoryType: "Historical finding"
     advisory: "Brave reported a fix for a 2025 assistant disclosure. Comet also offers site-specific task restrictions."
-    sources: ["https://brave.com/blog/comet-prompt-injection/", "https://www.perplexity.ai/en-GB/hub/blog/introducing-privacy-snapshot"]
+    sources: ["https://brave.com/blog/comet-prompt-injection/", "https://www.perplexity.ai/en-GB/hub/blog/introducing-privacy-snapshot", "https://www.perplexity.ai/en-GB/hub/blog/comet-browser-vs-chrome", "https://www.chromium.org/blink/"]
 
 - id: ego-lite
   name: "ego(lite)"
   category: "AI browser"
   website: https://lite.ego.app/
-  github: null
+  github: https://github.com/citrolabs/ego-lite
   engine: null
-  license: null
+  license: "MIT"
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B038"]
   details:
+    publisher: "Citro Labs"
+    model: "Open source"
+    releases: "https://github.com/citrolabs/ego-lite/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Assistant-oriented browser for exploring how session context is shared."
     advisoryType: Access or retention
     advisory: "Connected agents can use accounts already signed in to ego(lite)."
@@ -226,6 +277,11 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B004"]
   details:
+    publisher: "Alibaba"
+    homepage: "https://alibaba.github.io/page-agent/"
+    model: "Open source"
+    releases: "https://github.com/alibaba/page-agent/releases"
+    channels: ["Release"]
     summary: "In-page controller for connecting page actions to an assistant."
     advisoryType: Data transfer
     advisory: "The test API processes data via Alibaba Cloud. A configured remote model receives task data."
@@ -236,13 +292,18 @@
   category: "Agent or integration"
   website: https://github.com/nanobrowser/nanobrowser
   github: https://github.com/nanobrowser/nanobrowser
-  engine: null
+  engine: "Chromium target"
   license: Apache-2.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P015"]
   details:
+    publisher: "Nanobrowser"
+    homepage: "https://nanobrowser.ai/"
+    model: "Open source"
+    releases: "https://github.com/nanobrowser/nanobrowser/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Browser extension for model-assisted workflows and page interaction."
     advisoryType: Data transfer
     advisory: "AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled."
@@ -260,10 +321,16 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B048"]
   details:
+    publisher: "Hyperbrowser"
+    homepage: "https://docs.hyperbrowser.ai/hyperagent/overview"
+    model: "Open source"
+    licenseNote: "AGPL-3.0-or-later"
+    releases: "https://github.com/hyperbrowserai/HyperAgent/releases"
+    channels: ["Release"]
     summary: "Framework for model-guided browser tasks."
     advisoryType: Access or retention
     advisory: "Optional visual mode adds screenshots and overlays to agent observations."
-    sources: ["https://github.com/hyperbrowserai/HyperAgent/blob/main/README.md"]
+    sources: ["https://github.com/hyperbrowserai/HyperAgent/blob/main/README.md", "https://github.com/hyperbrowserai/HyperAgent/blob/main/LICENSE"]
 
 - id: skyvern
   name: Skyvern
@@ -277,6 +344,11 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["P026"]
   details:
+    publisher: "Skyvern"
+    homepage: "https://www.skyvern.com/"
+    model: "Open source"
+    releases: "https://github.com/Skyvern-AI/skyvern/releases"
+    channels: ["Release"]
     summary: "Model-assisted workflow tool for browser-based processes."
     advisoryType: Telemetry or logs
     advisory: "Skyvern documents usage telemetry with an opt-out for self-hosted instances."
@@ -294,6 +366,9 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B073"]
   details:
+    publisher: "OpenTabs"
+    homepage: "https://opentabs.dev/"
+    model: "Open source"
     summary: "Application integration that can use an existing browser session."
     advisoryType: Telemetry or logs
     advisory: "OpenTabs discloses opt-out anonymous telemetry and a local audit log."
@@ -311,6 +386,8 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B080"]
   details:
+    publisher: "Invariant Labs"
+    model: "Open source"
     summary: "Visual interaction project for testing model-driven browser tasks."
     advisoryType: Data transfer
     advisory: "The demo uploads converted conversation messages to Invariant when its API key is configured."
@@ -321,7 +398,7 @@
   category: "Computer use"
   website: https://github.com/microsoft/CUAWright
   github: https://github.com/microsoft/CUAWright
-  engine: null
+  engine: "Chromium target"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
@@ -329,6 +406,8 @@
   inventory: ["B105"]
   aliases: ["Webwright"]
   details:
+    publisher: "Microsoft"
+    model: "Open source"
     summary: "Computer-use research project from Microsoft, previously called Webwright."
     advisoryType: Access or retention
     advisory: "CUAWright writes run trajectories and screenshots to disk for inspection."
@@ -339,13 +418,17 @@
   category: "MCP server"
   website: https://github.com/microsoft/playwright-mcp
   github: https://github.com/microsoft/playwright-mcp
-  engine: null
+  engine: "Chromium, Firefox and WebKit via Playwright"
   license: Apache-2.0
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: []
   details:
+    publisher: "Microsoft"
+    model: "Open source"
+    releases: "https://github.com/microsoft/playwright-mcp/releases"
+    channels: ["Release"]
     summary: "Microsoft’s browser integration based on Playwright and accessibility snapshots."
     advisoryType: Access or retention
     advisory: "The default persistent profile can retain signed-in sessions between tasks."
@@ -356,13 +439,15 @@
   category: "MCP server"
   website: https://github.com/executeautomation/mcp-playwright
   github: https://github.com/executeautomation/mcp-playwright
-  engine: null
+  engine: "Chromium, Firefox and WebKit via Playwright"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B063"]
   details:
+    publisher: "ExecuteAutomation"
+    model: "Open source"
     summary: "Independent MCP server that connects hosts to Playwright."
     advisoryType: Telemetry or logs
     advisory: "In stdio mode the server redirects logs to a file in the user’s home directory."
@@ -373,13 +458,17 @@
   category: "MCP server"
   website: https://github.com/browserbase/mcp-server-browserbase
   github: https://github.com/browserbase/mcp-server-browserbase
-  engine: null
+  engine: "Chromium target"
   license: Apache-2.0
   status: archived
   reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["B064"]
   details:
+    publisher: "Browserbase"
+    model: "Open source"
+    releases: "https://github.com/browserbase/mcp-server-browserbase/releases"
+    channels: ["Release"]
     summary: "Archived Browserbase server example for understanding earlier MCP integrations."
     advisoryType: Access or retention
     advisory: "The MCP server documents context persistence as enabled by default."
@@ -390,13 +479,15 @@
   category: "MCP server"
   website: https://github.com/browser-use/vibetest-use
   github: https://github.com/browser-use/vibetest-use
-  engine: null
+  engine: "Chromium target"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P031"]
   details:
+    publisher: "Browser Use"
+    model: "Source available"
     summary: "Exploratory testing project for turning interface observations into reviewable reports."
     advisoryType: Data transfer
     advisory: "The summarizer can send agent tasks and findings to Google Gemini."
@@ -408,13 +499,15 @@
   category: "Headless runtime"
   website: https://bloodbrowser.context.dev/
   github: https://github.com/context-dot-dev/blood-browser
-  engine: null
+  engine: "Independent headless engine written in Blood"
   license: MIT
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/engines-and-products.md
   inventory: []
   details:
+    releases: "https://github.com/context-dot-dev/blood-browser/releases"
+    channels: ["Release"]
     summary: "Independent headless browser written in Blood. It runs JavaScript and exports HTML, Markdown and screenshots. Supports Playwright, Puppeteer, Selenium and MCP."
     publisher: "Context.dev"
     model: "Open source"
@@ -428,13 +521,18 @@
   category: "Headless runtime"
   website: https://github.com/lightpanda-io/browser
   github: https://github.com/lightpanda-io/browser
-  engine: null
+  engine: "Independent headless engine written in Zig"
   license: AGPL-3.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/engines-and-products.md
   inventory: ["B057"]
   details:
+    publisher: "Lightpanda"
+    homepage: "https://lightpanda.io/"
+    model: "Open source"
+    releases: "https://github.com/lightpanda-io/browser/releases"
+    channels: ["Release", "Pre-release"]
     summary: "Independent headless browser for workloads that need a programmatic web runtime."
     advisoryType: Telemetry or logs
     advisory: "Lightpanda discloses open-source browser usage telemetry and crash reports."
@@ -445,13 +543,17 @@
   category: "Headless runtime"
   website: https://github.com/Rxflex/rom
   github: https://github.com/Rxflex/rom
-  engine: null
+  engine: "Rust browser runtime without Chromium"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/browsers/engines-and-products.md
   inventory: ["B086"]
   details:
+    publisher: "Rxflex"
+    model: "Open source"
+    releases: "https://github.com/Rxflex/rom/releases"
+    channels: ["Release"]
     summary: "Browser-like runtime for evaluating task-specific rendering requirements."
     advisoryType: Scope limitation
     advisory: "Repeated evaluations in one native RomRuntime share cookies, storage and global state."
@@ -469,6 +571,8 @@
   article: docs/automation/runtime-comparison.md
   inventory: ["B082"]
   details:
+    publisher: "Puppeteer"
+    model: "Open source"
     summary: "Example collection for matching Puppeteer use cases to browser versions."
     advisoryType: Access or retention
     advisory: "The crawlsite example logs page URLs and writes crawl.json. Screenshots are optional."
@@ -480,13 +584,16 @@
   category: "Agent integration"
   website: https://github.com/browser-use/browser-harness
   github: https://github.com/browser-use/browser-harness
-  engine: null
+  engine: "Chrome via DevTools Protocol"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: ["B016"]
   details:
+    homepage: "https://browser-harness.com/"
+    releases: "https://github.com/browser-use/browser-harness/releases"
+    channels: ["Release"]
     summary: "Python helpers for agents working with an existing Chrome session. The project now powers Browser Use."
     publisher: "Browser Use"
     model: "Open source"
@@ -500,13 +607,14 @@
   category: "Agent integration"
   website: https://github.com/browser-use/browser-harness-js
   github: https://github.com/browser-use/browser-harness-js
-  engine: null
+  engine: "Chrome via DevTools Protocol"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: []
   details:
+    homepage: "https://browser-harness.com/"
     summary: "JavaScript and TypeScript bridge to Chrome for LLM agents. The authors describe it as self-healing and recommend Browser Use for new projects."
     publisher: "Browser Use"
     model: "Open source"
@@ -519,13 +627,17 @@
   category: "Agent interface"
   website: https://github.com/runablehq/mini-browser
   github: https://github.com/runablehq/mini-browser
-  engine: null
+  engine: "Chromium target"
   license: null
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: ["B061"]
   details:
+    publisher: "Runable"
+    model: "Source available"
+    releases: "https://github.com/runablehq/mini-browser/releases"
+    channels: ["Release"]
     summary: "Command-line browser interface for agent-oriented tasks."
     advisoryType: Access or retention
     advisory: "The screenshot command defaults to shot.png in the working directory. Recordings also produce files."
@@ -543,6 +655,11 @@
   article: docs/automation/agent-review.md
   inventory: ["B068"]
   details:
+    publisher: "lencx"
+    homepage: "https://noib.app/"
+    model: "Source available"
+    releases: "https://github.com/lencx/Noi/releases"
+    channels: ["Release", "Pre-release"]
     summary: "AI workspace with an upstream project and a separately tracked fork."
     advisoryType: Access or retention
     advisory: "Noi documents local retention of history, prompts and settings."
@@ -553,17 +670,22 @@
   category: "Shared browser"
   website: https://github.com/hydro13/tandem-browser
   github: https://github.com/hydro13/tandem-browser
-  engine: null
+  engine: "Blink (Electron)"
   license: MIT
   status: listed
   reviewed: "2026-12-27"
   article: docs/automation/agent-review.md
   inventory: ["B094"]
   details:
+    publisher: "hydro13"
+    homepage: "https://tandembrowser.org/"
+    model: "Open source"
+    releases: "https://github.com/hydro13/tandem-browser/releases"
+    channels: ["Release"]
     summary: "Browser project exploring shared interaction between a person and an agent."
     advisoryType: Access or retention
     advisory: "The agent can share the browser’s active tabs, cookies and signed-in sessions."
-    sources: ["https://github.com/hydro13/tandem-browser"]
+    sources: ["https://github.com/hydro13/tandem-browser", "https://www.chromium.org/blink/"]
 
 - id: linked-helper
   name: "Linked Helper"
@@ -578,10 +700,11 @@
   article: docs/automation/frameworks.md
   inventory: []
   details:
+    releases: "https://www.linkedhelper.com/downloads"
     summary: "Desktop app for LinkedIn outreach with scheduled follow-ups, a built-in contact manager and CSV export."
     publisher: "Linked Helper"
     model: "Proprietary"
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null, "javascript": null}]
     advisoryType: Access or retention
     advisory: "Standalone Linked Helper stores collected account data in a local database."
-    sources: ["https://www.linkedhelper.com/downloads", "https://www.linkedhelper.com/features/contact-management-crm", "https://www.linkedhelper.com/features/data-export", "https://support.linkedhelper.com/hc/en-us/articles/360015376519-Is-Linked-Helper-a-cloud-solution-Can-it-process-my-leads-while-PC-is-off"]
+    sources: ["https://www.linkedhelper.com/downloads", "https://www.linkedhelper.com/features/contact-management-crm", "https://www.linkedhelper.com/features/data-export", "https://support.linkedhelper.com/hc/en-us/articles/360015376519-Is-Linked-Helper-a-cloud-solution-Can-it-process-my-leads-while-PC-is-off", "https://support.linkedhelper.com/hc/en-us/articles/360016640219-Linked-Helper-lists-explained"]

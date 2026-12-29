@@ -20,14 +20,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Result | Records |
 | --- | ---: |
-| Access or retention | 54 |
+| Access or retention | 53 |
 | Data transfer | 44 |
 | Reference | 27 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
 | Component | 13 |
 | Historical finding | 12 |
-| Sensitive use warning | 1 |
+| Sensitive use warning | 2 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -259,7 +259,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Visualping](https://visualping.io/) | Access or retention | [Visualping keeps notification history for three months by default. Business monitors can use 12 months.](privacy-advisories.md#visualping) |
 | [web-platform-tests](https://github.com/web-platform-tests/wpt) | Access or retention | [Generated WPT reports can retain run metadata, test names and failure messages.](privacy-advisories.md#web-platform-tests) |
 | [WebKit](https://docs.webkit.org/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
-| [Yandex Search](https://yandex.com/) | Access or retention | [Yandex Search uses prior queries and result clicks. Disabling personalized hints and clearing web history are separate controls.](privacy-advisories.md#yandex-search) |
+| [Yandex Search](https://yandex.com/) | Sensitive use warning | [Potentially unsafe for sensitive searches. Yandex uses previous queries and result clicks for personalization. Keep confidential terms out of searches.](privacy-advisories.md#yandex-search) |
 
 ## Publications
 

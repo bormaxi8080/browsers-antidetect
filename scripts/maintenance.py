@@ -55,7 +55,7 @@ def local_reports(groups, records, assignments, today):
             stale.append((key, record["reviewed"], age))
         if record["status"] == "archived":
             archived.append((key, record["github"], record["reviewed"]))
-        if record["github"] and not record["license"]:
+        if record["github"] and not record["license"] and not record.get("details", {}).get("licenseNote"):
             gaps.append((key, "Check repository license files for the relevant revision."))
         if record["article"] == "docs/browsers/directory.md" and not record["engine"]:
             gaps.append((key, "Seek platform-specific evidence for the rendering engine."))
@@ -81,7 +81,7 @@ def citations():
         path = f"data/{key}.yaml"
         for record in catalog.read_yaml(path):
             details = record.get("details", {})
-            for url in [*details.get("sources", []), details.get("releases")]:
+            for url in [*details.get("sources", []), details.get("releases"), details.get("homepage")]:
                 if url:
                     sources[urldefrag(url).url].add(path)
     return sources

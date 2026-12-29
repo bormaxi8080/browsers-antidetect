@@ -139,13 +139,20 @@ def profile(data, row):
     d = row["details"]
     body = facts([("Category", row["category"]), ("Publisher", d.get("publisher")),
                   ("Engine", row["engine"]), ("Source model", d.get("model")),
-                  ("License", row["license"]), ("Channels", d.get("channels")),
+                  ("Repository scope", d.get("repositoryScope")), ("Repository license", row["license"]),
+                  ("License notes", d.get("licenseNote")), ("Channels", d.get("channels")),
                   ("Profile storage", d.get("storage")), ("Status", row["status"]),
                   ("Reviewed", row["reviewed"])])
-    links = [(row["website"], "Primary source ↗"), (row["github"], "GitHub ↗"),
-             (d.get("releases"), "Releases ↗"), ("../../" + row["guide"], "Field guide"),
+    links = [(d.get("homepage"), "Website ↗"), (row["website"], "Primary source · GitHub ↗" if row["github"] == row["website"] else "Primary source ↗"),
+             (row["github"] if row["github"] != row["website"] else None, "GitHub ↗"),
+             (d.get("releases") if d.get("releases") != row["website"] else None, "Releases ↗"), ("../../" + row["guide"], "Field guide"),
              ("../../#resource/" + row["id"], "Open and compare →")]
     body += " · ".join(link(path, label) for path, label in links if path)
+    primary = {path for path, _ in links}
+    sources = [url for url in d.get("sources", []) if url not in primary]
+    if sources:
+        body += "<h2>Supporting sources</h2><ol>" + "".join(
+            f"<li>{link(url, url)}</li>" for url in sources) + "</ol>"
     if d.get("variants"):
         body += "<h2>Documented editions</h2>"
         for edition in d["variants"]:

@@ -11,7 +11,7 @@ The eight catalog YAML files describe resources discussed in the [field guide](.
 | `github` | Optional repository URL for the project or a relevant component, such as a test suite |
 | `license` | License identifier reported for that repository by GitHub at review time. Check the actual license files for the revision and component you use. This field does not describe a hosted service's terms. |
 | `engine` | Rendering family or port for the indicated build or platform, where documented |
-| `status` | `listed` means the guide covers the resource. `archived` refers to a repository marked archived. `in-development`, `preview` and `retirement-announced` describe a dated project or product state. |
+| `status` | `listed` means the guide covers the resource. `archived` refers to a repository marked archived. `in-development`, `preview`, `retirement-announced` and `retired` describe a dated project or product state. |
 | `reviewed` | Quoted ISO calendar date of the editorial review. This date says nothing about installation, support or performance. |
 | `article` | Path from the repository root to the relevant Markdown page |
 | `inventory` | List of original bookmark IDs that directly correspond to this entry. An empty list is valid for a supplementary source. |
@@ -43,19 +43,24 @@ The publications file adds a required `citation` block. Keep title, author list 
 
 ## Optional details
 
-The `details` mapping supplements the original fields. The stable `id`, original `engine` text, article and primary URL remain unchanged. Editorial dates follow Asia/Almaty.
+The `details` mapping supplements the original fields. Keep the stable `id` and cited primary URL when adding product details. Record the browser target for tools that control a separate browser. Editorial dates follow Asia/Almaty.
 
 | Field | Interpretation |
 | --- | --- |
 | `summary`, `publisher` | Short editorial description and the project or organization that distributes it |
 | `model` | Distribution model for the named product. A public component repository alone cannot determine this value. |
 | `variants` | Each entry binds a list of platforms to one engine and JavaScript runtime. A null component means the version or implementation is unresolved. |
+| `homepage` | Optional project, distribution or documentation landing page when the cited source is more specific. |
+| `repositoryScope` | What the GitHub link covers, especially when it contains an SDK, a mirror, a single edition or historical code. |
+| `licenseNote` | Additional licensing evidence for repositories with multiple terms, exceptions or no single GitHub license identifier. |
 | `channels`, `storage` | Documented release lines and profile storage modes. Check each platform and service plan before drawing a conclusion. |
 | `releases`, `sources` | Release reference and supplementary evidence URLs. Use HTTPS and retain the primary citation in the guide. |
 
 An omitted field means unrecorded or inapplicable. Filters must match operating system, renderer and script engine within the same variant. For example, the DuckDuckGo record ties Android to its WebView and macOS to WebKit. Matching a field from each of those rows would invent an unsupported combination.
 
 ## Editorial coverage
+
+Release and Pre-release indicate published builds and preview builds. GitHub release labels refer to the linked repository. Their presence does not imply ongoing support. Local storage can coexist with optional synchronization. The storage field describes profile or browser state, independent of logging and telemetry. A missing field can mean that no evidence has been reviewed or the property does not apply.
 
 Every published item has a short English summary. The linked article supplies context and limitations. For records with platform evidence, inspect the additional primary sources in `details.sources`. The publisher field may identify a project or brand. It does not establish beneficial ownership. A model describes the product distribution, while a license may apply to one named repository only.
 
