@@ -21,4 +21,10 @@
 <symbol id="Aurora-OS" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 15 12 6l5 9h-2l-3-5-3 5zM10 18h4v1h-4z"/></symbol>
 <symbol id="HarmonyOS" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="7"/><path d="M5 21h14"/></g></symbol>
 <symbol id="EMUI" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 2h14v20H5zM15 7H9v9h6m-6-5h5"/></symbol>
+<symbol id="Tizen" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M8 7h8m-4 0v7"/></symbol>
+<symbol id="webOS-TV" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M7 7l2 7 3-5 3 5 2-7"/></symbol>
+<symbol id="Fire-TV" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M15 7H9v7m0-4h5"/></symbol>
+<symbol id="VIDAA" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M8 7l4 7 4-7"/></symbol>
+<symbol id="Android-TV" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M8 14l4-7 4 7m-6-2h4"/></symbol>
+<symbol id="Google-TV" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M15 7H9v7h6v-3h-3"/></symbol>
 </svg>

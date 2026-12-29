@@ -1,5 +1,6 @@
 export const featured = ["google-chrome", "mozilla-firefox", "brave", "apple-safari", "microsoft-edge", "chromium", "opera", "vivaldi"]
 export const labels = {
+  "device-browsers": ["Embedded & Device Browsers", "monitor"],
   "in-app-browsers": ["In-App Browsers", "panels-top-left"],
   browsers: ["Browsers", "globe"], antidetect: ["Antidetect", "shield-check"],
   "cloud-browsers": ["Cloud browsers", "cloud"], automation: ["Automation & AI", "bot"],
@@ -40,6 +41,7 @@ export function sectionsFor(sections, query) {
 }
 
 export const facets = {
+  deviceFamily:"Device family", integration:"Integration type",
   hostApp:"Host application", host:"Extension browser", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
   publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
   license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"

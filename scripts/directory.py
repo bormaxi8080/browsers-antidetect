@@ -1,6 +1,6 @@
 """Generate crawlable catalog pages from the same data as the interactive view."""
 from collections import defaultdict
-from scripts.catalog import IAB_FIELDS
+from scripts.catalog import DEVICE_FIELDS, IAB_FIELDS
 from html import escape as esc
 import json
 import re
@@ -114,6 +114,7 @@ INTRO = "Explore browser engines, profile management, automation, extensions and
 NOTES = {
     "browsers": "Compare engines, platform editions and release channels for desktop and mobile browsers.",
     "automation": "Browse automation libraries and agents by supported browsers and source model.",
+    "device-browsers": "Compare device browsers by TV platform, integration and model.",
     "in-app-browsers": "Explore how social and messaging apps open web links.",
     "cloud-browsers": "Explore hosted browsing environments and remote browser services.",
     "research-tools": "Find browser testing utilities, technical references and measurement projects.",
@@ -199,6 +200,8 @@ def profile(data, row):
                   ("License notes", d.get("licenseNote")), ("Channels", d.get("channels")),
                   ("Profile storage", d.get("storage")), ("Status", row["status"]),
                   ("Reviewed", row["reviewed"])])
+    if d.get("deviceFamily"):
+        body += "<h2>Device support</h2>" + facts([(label, d.get(k)) for k, label in DEVICE_FIELDS.items()])
     if d.get("hostApp"):
         body += "<h2>In-app browsing</h2>" + facts([(label, d.get(k)) for k, label in IAB_FIELDS.items()])
     links = [(d.get("homepage"), "Website ↗"), (row["website"], "Primary source · GitHub ↗" if row["github"] == row["website"] else "Primary source ↗"),

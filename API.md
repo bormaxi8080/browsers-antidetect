@@ -43,3 +43,7 @@ The optional details fields `country`, `countryCode` (lowercase ISO alpha-2), `c
 The optional `details.extensionHosts` array lists documented extension builds for Chrome or Firefox. It is also exported as `extensionHosts` in CSV. The [Chrome filter](https://browsers.osintech.dev/#catalog?host=Chrome) and [Firefox filter](https://browsers.osintech.dev/#catalog?host=Firefox) are independent of the platform filter. Combining them finds records with both kinds of evidence. It does not verify that an extension runs on a particular OS. See the individual store entries for version limits.
 
 A Web platform denotes the service interface. Docker denotes a documented container deployment. Neither identifies the operating system of a remote browser. A missing engine on a mobile edition cannot inherit a desktop engine from the same product.
+
+## Device profiles
+
+Filter products on `group=device-browsers` in the exported dataset. The required detail fields are `deviceFamily` and `integration`. Optional fields include `deviceMaker`, `firmware`, `inputMethods`, `updateMethod`, `hardwareRequirements`, `scriptSupport` and `deviceUserAgent`. CSV uses the same names. Device support is scoped to the listed models.

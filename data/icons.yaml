@@ -1,5 +1,6 @@
 # Local files live at web/assets/marks/<catalog group>/<record ID>.<format>.
 defaults:
+  device-browsers: monitor
   browsers: globe
   in-app-browsers: panels-top-left
   antidetect: shield-check
@@ -1710,3 +1711,36 @@ logos:
     usage: identification
     note: Standard Taobao site icon in place of seasonal store artwork.
     artwork: host
+
+  samsung-tv-browser:
+    format: png
+    source: https://d1oxlq5h9kq8q5.cloudfront.net/tvstore/contents/3202010022079/icon_198x198_20260612095108666.png
+    reviewed: '2026-12-29'
+    sha256: 5753491d978847fe2c4783144652d12ce80e9be8e8c1b982a6e6781c549b2d92
+    usage: identification
+
+  lg-web-browser:
+    format: ico
+    source: https://www.lg.com/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: 3b48781d908b4b8677015c44030ebc3381a80b0d3389fe511a1475a15f6bc874
+    usage: identification
+    note: LG corporate favicon. The manual illustrates the browser window only.
+    artwork: provider
+
+  amazon-silk-tv:
+    format: png
+    source: https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/silk/silk_128x128.png
+    reviewed: '2026-12-29'
+    sha256: ee0bfc5f433845c38ffe4c45b80cbcc586a5053f6a88da6eb1cd91917cd8caea
+    usage: identification
+    note: Amazon Internet app artwork from a pinned browser-logos revision. Current launcher artwork may vary.
+
+  odin-vidaa:
+    format: png
+    source: https://www.vidaa.com/wp-content/uploads/2020/11/Vidaa_Symbol_OnWhite_RGB-300x300.png
+    reviewed: '2026-12-29'
+    sha256: 66786e4a9153afc2a3686d6161314067198aee1c6730eedb4a76e893dd8244b2
+    usage: identification
+    note: Official VIDAA platform symbol. A separate Odin mark remains unverified.
+    artwork: provider

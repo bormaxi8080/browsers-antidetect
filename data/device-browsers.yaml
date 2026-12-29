@@ -1,0 +1,114 @@
+- id: samsung-tv-browser
+  name: Samsung Browser for TV
+  category: Smart TV
+  website: https://www.samsung.com/us/tvs/smart-tv/samsung-tv-apps-detail/?appId=3202010022079
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Samsung
+    summary: Samsung lists a large-screen browser under Internet. Its TV edition has a separate application ID.
+    channels:
+    - Samsung TV Apps
+    variants:
+    - platforms:
+      - Tizen
+      engine: null
+      javascript: null
+    sources:
+    - https://www.samsung.com/us/tvs/smart-tv/samsung-tv-apps-detail/?appId=3202010022079
+    - https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html
+    deviceFamily: Samsung Smart TV
+    integration: Platform app
+    deviceMaker: Samsung
+
+- id: lg-web-browser
+  name: LG Web Browser
+  category: Smart TV
+  website: https://eguide.lgappstv.com/manual/w20_mr10/atsc/Contents/useful/webbrowser_k_u_b/enga/w50__useful__webbrowser_k_u_b__enga.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: LG Electronics
+    summary: Open web addresses from Home and manage visit history on supported LG TVs.
+    channels:
+    - LG TV software
+    variants:
+    - platforms:
+      - webOS TV
+      engine: null
+      javascript: null
+    sources:
+    - https://eguide.lgappstv.com/manual/w20_mr10/atsc/Contents/useful/webbrowser_k_u_b/enga/w50__useful__webbrowser_k_u_b__enga.html
+    - https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine
+    deviceFamily: LG webOS TV
+    integration: Built-in
+    inputMethods: TV remote
+    deviceMaker: LG Electronics
+    storage:
+    - The TV guide describes deleting visit history.
+
+- id: amazon-silk-tv
+  name: Amazon Silk for Fire TV
+  category: Smart TV
+  website: https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Amazon
+    summary: Silk supports bookmarks and private browsing on Fire TV. Amazon WebView has a separate role in hybrid apps.
+    channels:
+    - Fire TV app
+    variants:
+    - platforms:
+      - Fire TV
+      engine: null
+      javascript: null
+    sources:
+    - https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html
+    - https://developer.amazon.com/docs/fire-tv/web-hybrid-app-faq
+    deviceFamily: Fire TV devices
+    integration: Platform app
+
+- id: odin-vidaa
+  name: Odin Browser
+  category: Smart TV
+  website: https://dtc-aus-api.hisense.com/medias/100U6SAU-Spec.pdf?context=bWFzdGVyfG1hbnVhbHw2MDkyNHxhcHBsaWNhdGlvbi9wZGZ8YURWaUwyZzFOUzg0T1RBNE1qa3hOekF5T0RFMEx6RXdNRlUyVTBGVkxWTndaV011Y0dSbXwwNGE3ODZkNmRlMjdiYmU1YmNkOTA0MTVhMWVkM2EwNTcxYTQyN2FhYjY2ODFkYzkwYmU3YjlhMGIyZWEzY2I5#page=1
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Hisense device documentation
+    summary: Hisense lists Odin in the Australian U6SAU specification. Confirm the browser separately on other models.
+    channels:
+    - TV software
+    variants:
+    - platforms:
+      - VIDAA
+      engine: null
+      javascript: null
+    sources:
+    - https://dtc-aus-api.hisense.com/medias/100U6SAU-Spec.pdf?context=bWFzdGVyfG1hbnVhbHw2MDkyNHxhcHBsaWNhdGlvbi9wZGZ8YURWaUwyZzFOUzg0T1RBNE1qa3hOekF5T0RFMEx6RXdNRlUyVTBGVkxWTndaV011Y0dSbXwwNGE3ODZkNmRlMjdiYmU1YmNkOTA0MTVhMWVkM2EwNTcxYTQyN2FhYjY2ODFkYzkwYmU3YjlhMGIyZWEzY2I5#page=1
+    - https://www.vidaa.com/
+    deviceFamily: Hisense U6SAU
+    integration: Built-in
+    deviceMaker: Hisense
+    firmware: VIDAA U8.5

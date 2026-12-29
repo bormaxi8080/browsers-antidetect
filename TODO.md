@@ -2,6 +2,14 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## Embedded & Device Browsers
+
+- [x] Introduce the Smart TV category with Samsung, LG, Amazon and Hisense device evidence.
+- [ ] Check standalone LG and Odin launcher icons against official firmware artwork. Check the current Silk icon by region and generation.
+- [ ] Add Android TV apps and a version table for Tizen and webOS TV. Keep platform engines distinct from verified browser binaries.
+- [ ] Review automotive, consoles, VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
+
 ## In-App Browsers
 
 - [x] Third group, part one. Compare Google app search links and Gmail message links. Keep app identity separate from the browser provider.
@@ -229,6 +237,14 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Alipay In-App Browser](https://aipay.alipay.com/article/97406) — Which ordinary URLs open internally and which share state with payment pages?
 
 - [ ] [Taobao In-App Browser](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf) — Which current mobile versions still use WindVane and how do they open outside links?
+
+- [ ] [Samsung Browser for TV](https://www.samsung.com/us/tvs/smart-tv/samsung-tv-apps-detail/?appId=3202010022079) — Which TV models support clearing all site data?
+
+- [ ] [LG Web Browser](https://eguide.lgappstv.com/manual/w20_mr10/atsc/Contents/useful/webbrowser_k_u_b/enga/w50__useful__webbrowser_k_u_b__enga.html) — Which webOS versions retain cookies after history deletion?
+
+- [ ] [Amazon Silk for Fire TV](https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html) — What persists after closing a private TV session?
+
+- [ ] [Odin Browser](https://dtc-aus-api.hisense.com/medias/100U6SAU-Spec.pdf?context=bWFzdGVyfG1hbnVhbHw2MDkyNHxhcHBsaWNhdGlvbi9wZGZ8YURWaUwyZzFOUzg0T1RBNE1qa3hOekF5T0RFMEx6RXdNRlUyVTBGVkxWTndaV011Y0dSbXwwNGE3ODZkNmRlMjdiYmU1YmNkOTA0MTVhMWVkM2EwNTcxYTQyN2FhYjY2ODFkYzkwYmU3YjlhMGIyZWEzY2I5#page=1) — Which controls are available for clearing browsing data on U6SAU?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

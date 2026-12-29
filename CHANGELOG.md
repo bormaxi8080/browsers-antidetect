@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.27.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.27.0) · 2026-12-29
+
+- Introduce Smart TV profiles, device and integration filters, comparison and portable device metadata.
+
 ## [1.26.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.26.0) · 2026-12-29
 
 - Document Chinese web runtimes and separate Alipay merchant pages and Taobao H5 views from mini programs. Label provider artwork.

@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 259 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 263 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 48 |
+| Open question | 52 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -73,6 +73,10 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Taobao WindVane](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf#page=1) | Open question | Which cached resources survive a change of account? |
 | [Alipay In-App Browser](https://aipay.alipay.com/article/97406) | Open question | Which ordinary URLs open internally and which share state with payment pages? |
 | [Taobao In-App Browser](https://pic.huodongjia.com/ganhuodocs/2017-07-01/1498898953.05.pdf) | Open question | Which current mobile versions still use WindVane and how do they open outside links? |
+| [Samsung Browser for TV](https://www.samsung.com/us/tvs/smart-tv/samsung-tv-apps-detail/?appId=3202010022079) | Open question | Which TV models support clearing all site data? |
+| [LG Web Browser](https://eguide.lgappstv.com/manual/w20_mr10/atsc/Contents/useful/webbrowser_k_u_b/enga/w50__useful__webbrowser_k_u_b__enga.html) | Open question | Which webOS versions retain cookies after history deletion? |
+| [Amazon Silk for Fire TV](https://docs.aws.amazon.com/silk/latest/developerguide/what-is-silk.html) | Open question | What persists after closing a private TV session? |
+| [Odin Browser](https://dtc-aus-api.hisense.com/medias/100U6SAU-Spec.pdf?context=bWFzdGVyfG1hbnVhbHw2MDkyNHxhcHBsaWNhdGlvbi9wZGZ8YURWaUwyZzFOUzg0T1RBNE1qa3hOekF5T0RFMEx6RXdNRlUyVTBGVkxWTndaV011Y0dSbXwwNGE3ODZkNmRlMjdiYmU1YmNkOTA0MTVhMWVkM2EwNTcxYTQyN2FhYjY2ODFkYzkwYmU3YjlhMGIyZWEzY2I5#page=1) | Open question | Which controls are available for clearing browsing data on U6SAU? |
 | [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
 | [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |

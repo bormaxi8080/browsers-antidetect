@@ -20,6 +20,7 @@ INVENTORY = Path("drafts/2026-12-15/osintech-source-inventory.md")
 GROUPS = {
     "browsers": "Browsers",
     "antidetect": "Antidetect browsers and profile tools",
+    "device-browsers": "Embedded & Device Browsers",
     "in-app-browsers": "In-App Browsers",
     "cloud-browsers": "Remote and cloud browsers",
     "automation": "Automation and agents",
@@ -57,11 +58,22 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
-PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI"}
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine', 'cn': 'China'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
 IAB_FIELDS = {'hostApp': 'Host application', 'implementation': 'Browser implementation', 'userAgent': 'User-Agent evidence', 'isolation': 'Cookies and storage', 'injection': 'JavaScript injection', 'externalBrowser': 'External browser', 'linkHistory': 'Link history', 'telemetry': 'Tracking and telemetry', 'miniApps': 'Mini apps', 'verifiedVersion': 'Last verified app version'}
-DETAIL_KEYS = IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+DEVICE_FIELDS = {
+    "deviceFamily": "Device family",
+    "deviceMaker": "Device manufacturer",
+    "integration": "Integration type",
+    "firmware": "System or firmware",
+    "updateMethod": "Update method",
+    "inputMethods": "Input methods",
+    "hardwareRequirements": "Hardware requirements",
+    "scriptSupport": "JavaScript support",
+    "deviceUserAgent": "User-Agent evidence"
+}
+DETAIL_KEYS = DEVICE_FIELDS.keys() | IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -75,6 +87,10 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if DEVICE_FIELDS.keys() & info.keys():
+        require({"deviceFamily", "integration"} <= info.keys() and info.get("sources") and info.get("variants")
+                and info["integration"] in {"Built-in", "Platform app", "Installable", "Web runtime"}
+                and all(plain(info[k]) for k in DEVICE_FIELDS if k in info), f"{label} invalid device evidence")
     if IAB_FIELDS.keys() & info.keys():
         require({"hostApp", "implementation"} <= info.keys() and info.get("sources") and info.get("variants")
                 and all(plain(info[k]) for k in IAB_FIELDS if k in info), f"{label} invalid in-app evidence")
@@ -188,6 +204,8 @@ def load_catalog():
         require(isinstance(rows, list) and rows, f"Expected entries for {title}")
         for i, row in enumerate(rows, 1):
             check_record(row, f"{key}.yaml entry {i}")
+            require(("deviceFamily" in row.get("details", {})) == (key == "device-browsers"),
+                    f"Check device family for {row['id']}")
             require(("hostApp" in row.get("details", {})) == (key == "in-app-browsers"),
                     f"Check host application for {row['id']}")
             require(("citation" in row) == (key == "publications"), f"Check citation fields for {row['id']}")
@@ -276,9 +294,9 @@ def catalog_page(groups, total, labels):
              f"Browse {total} resources by subject. Each name opens the cited source. "
              "The guide column explains how to use or evaluate it. A repository may describe one component of a product.",
              "", "Review dates refer to the source material. Inclusion carries no performance or security rating.",
-             "", " · ".join(f"[{title}](#{title.lower().replace(' ', '-')})" for title in groups)]
+             "", " · ".join(f"[{title}](#{title.lower().replace('&', 'and').replace(' ', '-')})" for title in groups)]
     for title, rows in groups.items():
-        lines += ["", f"## {title}", "", "| Source | Role | Guide | Reviewed |", "| --- | --- | --- | --- |"]
+        lines += ["", f"## {title.replace('&', 'and')}", "", "| Source | Role | Guide | Reviewed |", "| --- | --- | --- | --- |"]
         for row in rows:
             source = f"[{row['name']}]({row['website']})"
             aliases = [name for name in row.get("aliases", []) if name not in row["name"]]

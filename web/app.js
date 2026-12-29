@@ -232,6 +232,17 @@ function related(r) {
       <small>${h(reasons.join(" / "))}</small></li>`).join("")}</ul>` : ""}`
 }
 
+const deviceFields = Object.entries({
+  "deviceFamily": "Device family",
+  "deviceMaker": "Device manufacturer",
+  "integration": "Integration type",
+  "firmware": "System or firmware",
+  "updateMethod": "Update method",
+  "inputMethods": "Input methods",
+  "hardwareRequirements": "Hardware requirements",
+  "scriptSupport": "JavaScript support",
+  "deviceUserAgent": "User-Agent evidence"
+})
 const inAppFields = Object.entries({
   "hostApp": "Host application",
   "implementation": "Browser implementation",
@@ -253,8 +264,11 @@ function detail(r) {
     ["Source model", d.model], ["Repository scope", d.repositoryScope],
     ["Repository license", r.license], ["License notes", d.licenseNote], ["Channels", d.channels?.join(", ")],
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
+  const deviceRows = deviceFields.filter(([key]) => d[key]).map(([key, label]) => [label, d[key]])
+  fields.push(...deviceRows)
   if (d.hostApp) fields.push(...inAppFields.map(([key, label]) => [label, d[key]]))
   const tech = fields.filter(([name,v]) => v && ["Engine notes","Source model","Repository scope","Repository license","License notes","Profile storage"].includes(name))
+  tech.push(...deviceRows)
   const relatedFields = keys => inAppFields.filter(([key]) => keys.includes(key)).map(([, label]) => label)
   const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
@@ -483,7 +497,7 @@ function comparePage() {
   const rows = selection()
   const fields = [
     ["Publisher", r => r.details.publisher], ["Description", r => r.details.summary],
-    ...inAppFields.filter(([key]) => rows.some(r => r.details[key]))
+    ...[...deviceFields, ...inAppFields].filter(([key]) => rows.some(r => r.details[key]))
       .map(([key,label]) => [label, r => r.details[key]]),
     ["Extension browsers", r => r.details.extensionHosts?.join(", ")],
     ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],

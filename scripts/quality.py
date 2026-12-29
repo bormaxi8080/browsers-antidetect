@@ -26,7 +26,7 @@ def assess(row):
     d = row["details"]
     group = row["group"]
     applicable = {"publisher", "website"}
-    if group == "in-app-browsers":
+    if group in {"in-app-browsers", "device-browsers"}:
         applicable.update(("engine", "variants", "channels"))
     if group in BROWSERS:
         applicable.update(("model", "engine", "variants", "storage"))

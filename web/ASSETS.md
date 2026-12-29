@@ -180,3 +180,12 @@ The China flag uses the same flag-icons release and license as the other flags. 
 - [Taobao WindVane](https://www.taobao.com/favicon.ico) · Mobile Taobao · Taobao site mark for the host application.
 - [Alipay In-App Browser](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/58/9e/3a589eaa-0b67-043c-2746-67ad634060f3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png) · Alipay (Hangzhou) Technology Co., Ltd. · Official Alipay app icon from the China App Store.
 - [Taobao In-App Browser](https://www.taobao.com/favicon.ico) · Zhejiang Taobao Network Co., Ltd. · Standard Taobao site icon in place of seasonal store artwork.
+
+## Smart TV artwork
+
+The platform symbols are local TV outlines with initials. The browser artwork identifies the documented app or, where labeled, its provider.
+
+- [Samsung Browser for TV](https://d1oxlq5h9kq8q5.cloudfront.net/tvstore/contents/3202010022079/icon_198x198_20260612095108666.png) · Samsung
+- [LG Web Browser](https://www.lg.com/favicon.ico) · LG Electronics · LG corporate favicon. The manual illustrates the browser window only.
+- [Amazon Silk for Fire TV](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/silk/silk_128x128.png) · Amazon · Amazon Internet app artwork from a pinned browser-logos revision. Current launcher artwork may vary.
+- [Odin Browser](https://www.vidaa.com/wp-content/uploads/2020/11/Vidaa_Symbol_OnWhite_RGB-300x300.png) · Hisense device documentation · Official VIDAA platform symbol. A separate Odin mark remains unverified.
