@@ -443,6 +443,8 @@
     - https://developers.line.biz/en/reference/liff/#is-in-client
     - https://developers.line.biz/en/docs/liff/overview/
     - https://apps.apple.com/us/app/id443904275
+    - https://developers.line.biz/en/docs/line-login/using-line-url-scheme/
+    externalBrowser: For ordinary links, openExternalBrowser=1 requests an external browser. On Android, openInAppBrowser=0 requests a Chrome Custom Tab. Neither parameter applies to LIFF apps.
     implementation: LINE distinguishes its general web browser from the dedicated LIFF browser. The engine for ordinary links remains unverified.
     miniApps: The LIFF SDK can report an external context inside this view. A direct endpoint URL does not guarantee a LIFF session.
 
@@ -622,3 +624,102 @@
     - https://apps.apple.com/us/app/id422689480
     implementation: The Android general settings cover message links. This preference alone does not identify the browser provider or cookie store.
     externalBrowser: Open web links in Gmail switches between internal viewing and a separate browser window on Android.
+- id: slack-in-app-browser
+  name: Slack In-App Browser
+  category: Workplace messaging
+  aliases:
+  - IAB
+  website: https://slack.com/release-notes/ios
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Slack Technologies, LLC
+    summary: Slack for iOS documented an optional in-app browser for links from file previews.
+    hostApp: Slack
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://slack.com/release-notes/ios
+    - https://slack.com/help/articles/360037780633-Require-a-mandatory-mobile-browser
+    - https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser
+    - https://apps.apple.com/us/app/id618783545
+    implementation: Slack 22.05.20 described a file preview fix in May 2022. A separate iOS observation on 16 August 2022 used the default browser. Neither establishes the current default.
+    externalBrowser: Enterprise policy can require a mobile browser on unmanaged devices. Check organization settings before comparing link destinations.
+
+- id: discord-in-app-browser
+  name: Discord In-App Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  website: https://discord.com/blog/discord-patch-notes-april-6-2026
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Discord Inc.
+    summary: Discord documents a browser preference for opening links inside its Android app.
+    hostApp: Discord
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://discord.com/blog/discord-patch-notes-april-6-2026
+    - https://play.google.com/store/apps/details?id=com.discord
+    - https://apps.apple.com/us/app/id985746746
+    implementation: On 6 April 2026 Discord reported a fix for Android links that ignored the In-App Browser setting. The release notes do not identify the engine.
+    externalBrowser: Before the documented fix, links could open externally despite the internal preference. Current defaults remain unverified.
+
+- id: bluesky-in-app-browser
+  name: Bluesky In-App Browser
+  category: Social network
+  aliases:
+  - IAB
+  website: https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts
+  github: https://github.com/bluesky-social/social-app
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Bluesky PBLLC
+    summary: Bluesky offers a choice between in-app viewing and the default browser.
+    hostApp: Bluesky
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts
+    - https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/components/dialogs/InAppBrowserConsent.tsx
+    - https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/package.json
+    - https://docs.expo.dev/versions/latest/sdk/webbrowser/
+    - https://apps.apple.com/us/app/id6444370199
+    implementation: Revision f48f479 calls Expo openBrowserAsync for internal viewing. Expo documents Custom Tabs on Android and SFSafariViewController on iOS. A signed release has yet to be matched to this code.
+    externalBrowser: The choice dialog offers the default browser. The link handler can also try an app handoff first or fall back to the system URL handler.

@@ -92,7 +92,7 @@ See [LINE’s routing examples](https://developers.line.biz/en/docs/liff/differe
 
 ## LINE In-App Browser
 
-LINE opens ordinary web links inside the messaging app. A direct endpoint URL can open here even for a site that also offers a LIFF app. LINE distinguishes its general web browser from the dedicated LIFF browser. The engine for ordinary links remains unverified.
+LINE opens ordinary web links inside the messaging app. A direct endpoint URL can open here even for a site that also offers a LIFF app. LINE distinguishes its general web browser from the dedicated LIFF browser. The engine for ordinary links remains unverified. For ordinary links, openExternalBrowser=1 requests an external browser. On Android, openInAppBrowser=0 requests a Chrome Custom Tab. Neither parameter applies to LIFF apps. [LINE URL scheme](https://developers.line.biz/en/docs/line-login/using-line-url-scheme/)
 
 [Primary evidence](https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/) · [Supporting evidence 1](https://developers.line.biz/en/reference/liff/#is-in-client) · [Supporting evidence 2](https://developers.line.biz/en/docs/liff/overview/) · [Host app](https://apps.apple.com/us/app/id443904275)
 
@@ -125,3 +125,21 @@ Search results can open within the Google app on Android and iOS. Google documen
 Gmail for Android offers a preference for opening web links from email inside the app. The Android general settings cover message links. This preference alone does not identify the browser provider or cookie store.
 
 [Primary evidence](https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en) · [Supporting evidence 1](https://play.google.com/store/apps/details?id=com.google.android.gm) · [Host app](https://apps.apple.com/us/app/id422689480)
+
+## Slack In-App Browser
+
+Slack for iOS documented an optional in-app browser for links from file previews. Slack 22.05.20 described a file preview fix in May 2022. A separate iOS observation on 16 August 2022 used the default browser. Neither establishes the current default.
+
+[Primary evidence](https://slack.com/release-notes/ios) · [Supporting evidence 1](https://slack.com/help/articles/360037780633-Require-a-mandatory-mobile-browser) · [Supporting evidence 2](https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser) · [Host app](https://apps.apple.com/us/app/id618783545)
+
+## Discord In-App Browser
+
+Discord documents a browser preference for opening links inside its Android app. On 6 April 2026 Discord reported a fix for Android links that ignored the In-App Browser setting. The release notes do not identify the engine.
+
+[Primary evidence](https://discord.com/blog/discord-patch-notes-april-6-2026) · [Supporting evidence 1](https://play.google.com/store/apps/details?id=com.discord) · [Host app](https://apps.apple.com/us/app/id985746746)
+
+## Bluesky In-App Browser
+
+Bluesky offers a choice between in-app viewing and the default browser. Revision f48f479 calls Expo openBrowserAsync for internal viewing. Expo documents Custom Tabs on Android and SFSafariViewController on iOS. A signed release has yet to be matched to this code.
+
+[Primary evidence](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts) · [Supporting evidence 1](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/components/dialogs/InAppBrowserConsent.tsx) · [Supporting evidence 2](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/package.json) · [Supporting evidence 3](https://docs.expo.dev/versions/latest/sdk/webbrowser/) · [Host app](https://apps.apple.com/us/app/id6444370199)

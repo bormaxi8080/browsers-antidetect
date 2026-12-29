@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 241 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 244 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 30 |
+| Open question | 33 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -55,6 +55,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Viber In-App Browser](https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings) | Open question | Which setting takes precedence when a bot requests a different browser? |
 | [Google app In-App Browser](https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DAndroid&hl=en) | Open question | Which site data follows a search result when reopened in an external browser? |
 | [Gmail In-App Browser](https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en) | Open question | How do account policy and browser choice affect Android links, and which iOS builds offer internal viewing? |
+| [Slack In-App Browser](https://slack.com/release-notes/ios) | Open question | Which current Slack builds offer internal links outside managed workspaces? |
+| [Discord In-App Browser](https://discord.com/blog/discord-patch-notes-april-6-2026) | Open question | Which iOS link routes support internal viewing and which Android builds contain the fix? |
+| [Bluesky In-App Browser](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts) | Open question | Which signed releases match the reviewed link handler and persist the browser choice? |
 | [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
 | [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |

@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.24.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.24.0) · 2026-12-29
+
+- Add Bluesky, Discord and Slack. Separate ordinary LINE link parameters from LIFF window controls.
+
 ## [1.23.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.23.0) · 2026-12-29
 
 - Document Google app search results and Gmail message links separately. Compare external browser settings across mobile platforms.

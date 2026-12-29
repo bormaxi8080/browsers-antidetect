@@ -61,3 +61,14 @@ class InAppTests(unittest.TestCase):
         self.assertIn("Open web links in Gmail", mail["externalBrowser"])
         self.assertNotEqual(search["hostApp"], mail["hostApp"])
         self.assertTrue(all(v["engine"] is None for d in (search, mail) for v in d["variants"]))
+
+    def test_third_group_evidence_scope(self):
+        discord, slack, bluesky = (self.apps[k]["details"] for k in ("discord", "slack", "bluesky"))
+        self.assertEqual([v["platforms"] for v in discord["variants"]], [["Android"]])
+        self.assertEqual([v["platforms"] for v in slack["variants"]], [["iOS"]])
+        self.assertIn("22.05.20", slack["implementation"])
+        self.assertIn("6 April 2026", discord["implementation"])
+        self.assertIn("openBrowserAsync", bluesky["implementation"])
+        self.assertRegex(bluesky["sources"][0], r"/blob/[0-9a-f]{40}/src/lib/hooks/useOpenLink.ts$")
+        self.assertIn("openInAppBrowser=0", self.apps["line"]["details"]["externalBrowser"])
+        self.assertNotIn("openInAppBrowser=0", self.apps["liff"]["details"]["externalBrowser"])

@@ -53,3 +53,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.21.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.21.0) | In-App Browsers | Add Messenger, LinkedIn, Reddit and Snapchat with dated platform observations and original host icons. |
 | [1.22.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.22.0) | In-App Browsers | Separate LINE web links from LIFF launches. Add KakaoTalk and Viber, host filtering tests and a direct LINE comparison. |
 | [1.23.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.23.0) | In-App Browsers | Document Google app search results and Gmail message links separately. Compare external browser settings across mobile platforms. |
+| [1.24.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.24.0) | In-App Browsers | Add Bluesky, Discord and Slack. Separate ordinary LINE link parameters from LIFF window controls. |

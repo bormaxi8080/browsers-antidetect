@@ -5,7 +5,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 ## In-App Browsers
 
 - [x] Third group, part one. Compare Google app search links and Gmail message links. Keep app identity separate from the browser provider.
-- [ ] Third group, part two. Check Slack, Discord and Bluesky mobile link routes against release notes and source revisions.
+- [x] Third group, part two. Check Slack, Discord and Bluesky mobile link routes against release notes and source revisions.
+- [x] Confirm ordinary LINE link handoff parameters and their LIFF exclusion. Keep the default engine open.
+- [ ] Seek current mobile evidence for Slack on Android and Discord on iOS. Check Bluesky release mapping before inferring browser state from Expo documentation.
 
 - [ ] Resolve Telegram’s no-history statement against the pinned Android non-bot WebView history writer. Map source to signed build before testing persistence, restart, cache clearing and private state in an isolated environment. Keep iOS separate.
 - [ ] Seek a VK publisher reference for ordinary outbound links, including iOS. Confirm the underlying engines of current Instagram and WeChat builds. Separate Mini Apps from regular navigation.
@@ -16,6 +18,16 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Review LINE and LIFF, KakaoTalk and Viber. Distinguish the two LINE contexts under a single host filter.
 - [ ] Verify the ordinary LINE browser engine independently of LIFF. Confirm Viber link settings per OS and build, and check KakaoTalk account-dependent behavior. Defer runtime experiments.
 - [ ] Verify current app versions, user agents, cookie boundaries, history, external handoff and script behavior per platform. Do not infer monitoring from the presence of a WebView.
+
+## Chinese browsers and embedded components
+
+- [ ] Check edition and distribution per region for [HUAWEI Browser](https://consumer.huawei.com/en/mobileservices/browser/) and [Mi Browser](https://trust.mi.com/docs/miui-privacy-white-paper-global/4/7/). The Xiaomi source covers MIUI 13. Verify current builds separately.
+- [ ] Review [Lenovo Browser](https://lestore.lenovo.com/detail/L80050) for Windows 10 and later. Do not apply the Chromium claim to mobile software.
+- [ ] Compare [Quark](https://www.quark.cn/documents/help/get-started) with the existing [UC Browser](https://www.ucweb.com/) entry. Check [Alibaba’s positioning](https://home.alibabagroup.com/en-US/document-1837325276262957056) and avoid sharing engine evidence between products.
+- [ ] Verify [QQ Browser](https://www.tencent.com/zh-cn/products/qq-browser/) by edition. Document [Tencent X5](https://x5.tencent.com/) and [Huawei Web components](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview) separately. An available SDK does not establish the runtime of a particular host.
+- [ ] Review [360 Secure Browser](https://browser.360.cn/) by desktop edition. Distinguish it from 360 Extreme Browser.
+- [ ] Follow [Alibaba Cloud’s UC to mPaaS migration notice](https://www.alibabacloud.com/help/en/mobile-platform-as-a-service/latest/uc-key-stop-service-and-mpaas-kernel-replacement-announcement) by SDK version before attributing a kernel to an application.
+- [ ] Separate [Alipay Mini-Program Engine](https://open.alipay.com/channel/ampe.htm) from ordinary web links in Alipay. Seek direct evidence for regular link handling in Alipay and Taobao before listing in-app profiles.
 
 ## Browser provenance follow-up
 
@@ -174,6 +186,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Google app In-App Browser](https://support.google.com/websearch/answer/7013866?co=GENIE.Platform%3DAndroid&hl=en) — Which site data follows a search result when reopened in an external browser?
 
 - [ ] [Gmail In-App Browser](https://support.google.com/mail/answer/6562?co=GENIE.Platform%3DAndroid&hl=en) — How do account policy and browser choice affect Android links, and which iOS builds offer internal viewing?
+
+- [ ] [Slack In-App Browser](https://slack.com/release-notes/ios) — Which current Slack builds offer internal links outside managed workspaces?
+
+- [ ] [Discord In-App Browser](https://discord.com/blog/discord-patch-notes-april-6-2026) — Which iOS link routes support internal viewing and which Android builds contain the fix?
+
+- [ ] [Bluesky In-App Browser](https://github.com/bluesky-social/social-app/blob/f48f479098a5b3d0c9d038343a30c838c7feedcd/src/lib/hooks/useOpenLink.ts) — Which signed releases match the reviewed link handler and persist the browser choice?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

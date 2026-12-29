@@ -155,5 +155,8 @@ Unmodified host icons from the linked store listings identify the apps that open
 - [Viber](https://apps.apple.com/us/app/id382617920) · Viber Media SARL
 - [Google app](https://apps.apple.com/us/app/id284815942) · Google LLC
 - [Gmail](https://apps.apple.com/us/app/id422689480) · Google LLC
+- [Slack](https://apps.apple.com/us/app/id618783545) · Slack Technologies, LLC
+- [Discord](https://apps.apple.com/us/app/id985746746) · Discord Inc.
+- [Bluesky](https://apps.apple.com/us/app/id6444370199) · Bluesky PBLLC
 
 The LINE and LIFF profiles share the same LINE host artwork and checksum. LIFF runs inside LINE. The registry retains separate catalog paths for the two contexts.

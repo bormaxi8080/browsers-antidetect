@@ -506,7 +506,7 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.23.0")
+  await expect(page.locator("main h2").first()).toContainText("1.24.0")
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -768,4 +768,11 @@ test("Google search and mail links have separate mobile coverage", async ({page}
   await expect(page.locator(".card")).toHaveCount(0)
   await page.goto(route.replace("iOS", "Android") + "Gmail")
   await expect(page.locator(".card")).toContainText("Gmail")
+})
+
+test("mobile browser comparison preserves version and source scope", async ({page}) => {
+  await page.goto("./#compare?ids=slack-in-app-browser,discord-in-app-browser,bluesky-in-app-browser")
+  for (const evidence of ["Slack 22.05.20", "6 April 2026", "openBrowserAsync"]) {
+    await expect(page.locator("table")).toContainText(evidence)
+  }
 })
