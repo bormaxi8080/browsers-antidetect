@@ -9,7 +9,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Add Android TV apps and a version table for Tizen and webOS TV. Keep platform engines distinct from verified browser binaries.
 - [x] Document Chrome and Vivaldi on Android Automotive OS with Polestar 2 as a common example.
 - [ ] Verify availability by country and software build for Polestar and Volvo. Check account removal and storage across vehicle profiles in a later device review.
-- [ ] Document manufacturer browsers separately from Play Store apps.
+- [x] Document Tesla Model 3, Mercedes-Benz EQB and the historical German BMW ConnectedDrive option separately from Play Store apps.
+- [ ] Locate model-specific launcher artwork for Tesla, MBUX and the 2008 BMW browser. Keep manufacturer marks labeled until then.
+- [ ] Check the exact Tesla browser restrictions by build, the platform and installation mode for Vivaldi in the Mercedes E-Class, and the end of the 2008 BMW internet option. Confirm engines and user agents independently. Keep parked-device and multi-profile tests for a later lab review.
 - [ ] Review consoles, VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -259,6 +261,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Chrome for cars](https://support.google.com/chrome/answer/14444697?hl=en) — What local browsing data survives a car profile reset?
 
 - [ ] [Vivaldi Automotive](https://help.vivaldi.com/android/android-install/vivaldi-in-android-automotive-os/) — Which data remains in each car profile after Vivaldi Sync is disconnected?
+
+- [ ] [Tesla Web Browser](https://www.tesla.com/ownersmanual/model3/en_us/GUID-94B0E05E-F642-4C8E-8FED-E5EB45FA27DA.html) — Which settings and site data remain after Clear Web Cache Data on each Model 3 build?
+
+- [ ] [Mercedes-Benz MBUX Browser](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=434) — Does deleting cookies, form data and cache also clear account sessions and history?
+
+- [ ] [BMW ConnectedDrive Internet (2008)](https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17) — What did the intermediary BMW service retain, and when did the original service end?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

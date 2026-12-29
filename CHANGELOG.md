@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.30.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.30.0) · 2026-12-29
+
+- Compare the Tesla Model 3 and Mercedes-Benz EQB built-in browsers. Archive BMW’s 2008 ConnectedDrive internet option with its original market scope.
+
 ## [1.29.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.29.0) · 2026-12-29
 
 - Add Chrome and Vivaldi on Android Automotive OS. Compare vehicle use restrictions and account settings for Polestar 2.

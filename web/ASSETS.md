@@ -199,3 +199,6 @@ Local car outlines identify platforms. Store icons identify the browser, without
 
 - [Chrome for cars](https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg=s256) · Google · Google Play Chrome product icon. The listing covers multiple device types.
 - [Vivaldi Automotive](https://play-lh.googleusercontent.com/Mqe42B_EQQyjjCgonEYQgcFfsIoNoh4Qab33lrqKtjmnOW9kphTwoFba1Cm9mMCj4xyC2DghYB6k3razq4Rt=s256) · Vivaldi Technologies · Vivaldi Browser on Automotive Google Play listing.
+- [Tesla Web Browser](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/f2/b9/c7f2b952-d7a8-3b98-e544-43d31a06304a/ProdAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.png) · Tesla · Tesla manufacturer artwork from the official mobile app. The car browser icon remains unverified.
+- [Mercedes-Benz MBUX Browser](https://assets.oneweb.mercedes-benz.com/global/1.22.0/favicon/apple-touch-icon.png) · Mercedes-Benz · Official Mercedes-Benz touch icon for the manufacturer. A separate EQB browser mark remains unverified.
+- [BMW ConnectedDrive Internet (2008)](https://www.bmw.com/favicon.ico) · BMW · BMW corporate favicon identifies the manufacturer. It does not reproduce the 2008 user interface.

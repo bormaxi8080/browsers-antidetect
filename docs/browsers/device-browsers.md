@@ -93,3 +93,39 @@ Vivaldi offers an in-car edition through Google Play. Polestar documents downloa
 Browsing is available only while parked. Vivaldi says audio may continue when driving starts.
 
 [Source 1](https://help.vivaldi.com/android/android-install/vivaldi-in-android-automotive-os/) · [Source 2](https://investors.polestar.com/news-releases/news-release-details/polestar-brings-vivaldi-web-browser-polestar-2) · [Source 3](https://play.google.com/store/apps/details?id=com.vivaldi.browser.automotive&hl=en)
+
+## Manufacturer browsers
+
+[Compare the three manufacturer profiles](https://browsers.osintech.dev/#compare?ids=tesla-model-3-browser,mbux-eqb-browser,bmw-connecteddrive-internet). The manuals describe available controls. They do not establish the result of a forensic examination after clearing data.
+
+The EQB manual documents a browser under Apps. Mercedes-Benz separately listed [Vivaldi for the E-Class All-Terrain](https://media.mercedes-benz.com/en/press-kit/0eb92a2b-c8bf-44c7-8297-6a5195a8f7ac/article/41ae02c9-5ed4-4990-a2e4-a0371f54434f). That announcement does not identify the EQB browser or its engine.
+
+## Tesla Web Browser
+
+The US Model 3 manual describes clearing browser data and controlling browser audio after minimizing the window.
+
+**Device family** · Tesla Model 3 · Built-in
+
+The manual describes background audio. Page access while moving remains unverified. Use only while parked.
+
+[Source 1](https://www.tesla.com/ownersmanual/model3/en_us/GUID-94B0E05E-F642-4C8E-8FED-E5EB45FA27DA.html) · [Source 2](https://www.tesla.com/ownersmanual/model3/en_us/GUID-7A85FB6B-9DF6-4C55-A2F9-793207E48E9D.html)
+
+## Mercedes-Benz MBUX Browser
+
+The Canadian EQB manual describes tabs, bookmarks and a reading mode. Availability varies by country.
+
+**Device family** · Mercedes-Benz EQB (X243) · Built-in
+
+The August 2023 EQB manual says web pages cannot be displayed while driving.
+
+[Source 1](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=434) · [Source 2](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=435)
+
+## BMW ConnectedDrive Internet (2008)
+
+BMW described web addresses and favorites on the central display for selected German 1, 3 and 7 Series cars in 2008.
+
+**Device family** · BMW 1, 3 and 7 Series (2008) · Built-in
+
+Historical evidence covers the center display. Check the specific vehicle manual for restrictions. Use only while parked.
+
+[Source 1](https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17) · [Source 2](https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=18)

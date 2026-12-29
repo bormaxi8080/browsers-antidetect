@@ -1781,3 +1781,30 @@ logos:
     sha256: 8f47fa7c64667b3bcf3a0d19aa08c8d262bda71d2d2bf0e61739c756d9236485
     usage: identification
     note: Vivaldi Browser on Automotive Google Play listing.
+
+  tesla-model-3-browser:
+    format: png
+    source: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/f2/b9/c7f2b952-d7a8-3b98-e544-43d31a06304a/ProdAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.png
+    reviewed: '2026-12-29'
+    sha256: c37c833058fc011fd18d0bfc16c56e233228ece619e88186ea4d43ecb4c6c93f
+    usage: identification
+    note: Tesla manufacturer artwork from the official mobile app. The car browser icon remains unverified.
+    artwork: provider
+
+  mbux-eqb-browser:
+    format: png
+    source: https://assets.oneweb.mercedes-benz.com/global/1.22.0/favicon/apple-touch-icon.png
+    reviewed: '2026-12-29'
+    sha256: 9ac6ca5906d726a9a5a62a732308cf243302f89e5ffdaf9778df55d27dc98bef
+    usage: identification
+    note: Official Mercedes-Benz touch icon for the manufacturer. A separate EQB browser mark remains unverified.
+    artwork: provider
+
+  bmw-connecteddrive-internet:
+    format: webp
+    source: https://www.bmw.com/favicon.ico
+    reviewed: '2026-12-29'
+    sha256: 88f13937b9fc54108edce2b90eff18d1157184b36dd99e0a6727339405f7eb75
+    usage: identification
+    note: BMW corporate favicon identifies the manufacturer. It does not reproduce the 2008 user interface.
+    artwork: provider

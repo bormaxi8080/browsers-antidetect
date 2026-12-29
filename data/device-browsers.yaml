@@ -285,3 +285,102 @@
   aliases:
   - Vivaldi Browser on Automotive
   - AAOS
+
+- id: tesla-model-3-browser
+  name: Tesla Web Browser
+  category: Automotive
+  website: https://www.tesla.com/ownersmanual/model3/en_us/GUID-94B0E05E-F642-4C8E-8FED-E5EB45FA27DA.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Tesla
+    summary: The US Model 3 manual describes clearing browser data and controlling browser audio after minimizing the window.
+    channels:
+    - Vehicle software
+    variants:
+    - platforms:
+      - Tesla infotainment
+      engine: null
+      javascript: null
+    sources:
+    - https://www.tesla.com/ownersmanual/model3/en_us/GUID-94B0E05E-F642-4C8E-8FED-E5EB45FA27DA.html
+    - https://www.tesla.com/ownersmanual/model3/en_us/GUID-7A85FB6B-9DF6-4C55-A2F9-793207E48E9D.html
+    deviceFamily: Tesla Model 3
+    integration: Built-in
+    vehicleUse: The manual describes background audio. Page access while moving remains unverified. Use only while parked.
+    deviceMaker: Tesla
+    storage:
+    - Controls, Service, Actions, Clear Web Cache Data. The manual mentions previous searches and settings.
+  aliases:
+  - Tesla Browser
+
+- id: mbux-eqb-browser
+  name: Mercedes-Benz MBUX Browser
+  category: Automotive
+  website: https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=434
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mercedes-Benz
+    summary: The Canadian EQB manual describes tabs, bookmarks and a reading mode. Availability varies by country.
+    channels:
+    - MBUX vehicle software
+    variants:
+    - platforms:
+      - MBUX
+      engine: null
+      javascript: null
+    sources:
+    - https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=434
+    - https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-eqb-suv-2023-august-x243-mbux-operators-manual-2.pdf#page=435
+    deviceFamily: Mercedes-Benz EQB (X243)
+    integration: Built-in
+    vehicleUse: The August 2023 EQB manual says web pages cannot be displayed while driving.
+    deviceMaker: Mercedes-Benz
+    scriptSupport: The browser menu includes a JavaScript control.
+    storage:
+    - Browser Data offers separate cache, cookies and form data deletion.
+
+- id: bmw-connecteddrive-internet
+  name: BMW ConnectedDrive Internet (2008)
+  category: Automotive
+  website: https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: BMW
+    summary: BMW described web addresses and favorites on the central display for selected German 1, 3 and 7 Series cars in 2008.
+    channels:
+    - Optional internet service in Germany (2008)
+    variants:
+    - platforms:
+      - BMW iDrive
+      engine: null
+      javascript: null
+    sources:
+    - https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17
+    - https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=18
+    deviceFamily: BMW 1, 3 and 7 Series (2008)
+    integration: Built-in
+    vehicleUse: Historical evidence covers the center display. Check the specific vehicle manual for restrictions. Use only while parked.
+    deviceMaker: BMW
+    inputMethods: iDrive controller for cursor movement, selection and scrolling
+    lifecycle:
+    - Historical
+    supportSource: https://www.press.bmwgroup.com/global/article/attachment/T0012238EN/29191#page=17
+    supportNote: This record covers the October 2008 internet option in Germany. Current ConnectedDrive features require separate evidence.

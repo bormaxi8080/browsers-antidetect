@@ -57,3 +57,15 @@ class DeviceBrowserTests(unittest.TestCase):
             self.assertEqual(exported[key]["deviceFamily"], "Polestar 2")
             self.assertEqual(self.rows[key]["details"]["variants"][0]["platforms"], ["Android Automotive OS"])
         self.assertNotIn("vehicleUse", self.rows["odin-vidaa"]["details"])
+
+    def test_manufacturer_profiles_are_model_scoped(self):
+        bmw = self.rows["bmw-connecteddrive-internet"]["details"]
+        self.assertEqual(bmw["lifecycle"], ["Historical"])
+        self.assertIn("2008", bmw["supportNote"])
+        self.assertIn("JavaScript", self.rows["mbux-eqb-browser"]["details"]["scriptSupport"])
+        self.assertIn("Clear Web Cache Data", self.rows["tesla-model-3-browser"]["details"]["storage"][0])
+        for key in ("bmw-connecteddrive-internet", "mbux-eqb-browser", "tesla-model-3-browser"):
+            row = self.rows[key]
+            self.assertEqual(row["icon"]["artwork"], "provider")
+            self.assertEqual(row["details"]["integration"], "Built-in")
+            self.assertIsNone(row["engine"])

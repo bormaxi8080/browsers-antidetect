@@ -28,4 +28,7 @@
 <symbol id="Android-TV" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M8 14l4-7 4 7m-6-2h4"/></symbol>
 <symbol id="Google-TV" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2 4h20v13H2zM8 20h8M15 7H9v7h6v-3h-3"/></symbol>
 <symbol id="Android-Automotive-OS" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 11l3-6h12l3 6v7H3zM3 11h18M5 14h3m8 0h3M5 18v3m14-3v3"/></symbol>
+<symbol id="Tesla-infotainment" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 11l3-6h12l3 6v7H3zM3 11h18M5 14h3m8 0h3M5 18v3m14-3v3"/></symbol>
+<symbol id="MBUX" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 11l3-6h12l3 6v7H3zM3 11h18M5 14h3m8 0h3M5 18v3m14-3v3"/></symbol>
+<symbol id="BMW-iDrive" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 11l3-6h12l3 6v7H3zM3 11h18M5 14h3m8 0h3M5 18v3m14-3v3"/></symbol>
 </svg>
