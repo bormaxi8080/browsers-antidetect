@@ -11,8 +11,6 @@ class PreviewServer(ThreadingHTTPServer):
 
 
 class Handler(SimpleHTTPRequestHandler):
-    protocol_version = "HTTP/1.1"
-
     def do_GET(self):
         if not self.path.startswith(PREFIX):
             self.send_error(404)

@@ -53,7 +53,7 @@ test("article search links to the matching section", async ({page}) => {
   await page.goto("./#library?q=Wilson")
   await page.locator(".item").filter({hasText:"observable"}).first().click()
   await expect(page).toHaveURL(/measurement\/#/)
-  expect(await page.evaluate(() => !!document.querySelector(":target"))).toBe(true)
+  await expect(page.locator(":target")).toHaveCount(1)
 })
 
 test("filters survive reload and comparison survives a shared URL", async ({page}) => {
@@ -101,6 +101,7 @@ import AxeBuilder from "@axe-core/playwright"
 
 test("keyboard access, themes, modal focus and WCAG checks", async ({page}) => {
   await page.goto("./")
+  await expect(page.getByRole("button",{name:"Filters"})).toBeVisible()
   await page.keyboard.press("Tab")
   await expect(page.locator(".skip")).toBeFocused()
   await page.keyboard.press("Enter")
@@ -375,7 +376,9 @@ test("project links stay clear of the floating guide controls", async ({page}) =
 test("toolkit groups 25 unique local profiles and links the guide", async ({page}) => {
   await page.goto("./#library")
   await page.getByRole("link", {name: "OSINT Research Toolkit"}).click()
-  const links = await page.locator('li a[href*="/resources/"]').evaluateAll(nodes => nodes.map(n => n.href))
+  const profiles = page.locator('li a[href*="/resources/"]')
+  await expect(profiles).toHaveCount(25)
+  const links = await profiles.evaluateAll(nodes => nodes.map(n => n.href))
   expect(new Set(links).size).toEqual(25)
   for (const url of links) {
     expect(new URL(url).origin).toEqual(new URL(page.url()).origin)
