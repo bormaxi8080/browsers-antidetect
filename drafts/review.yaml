@@ -17,3 +17,19 @@ excluded:
   E001: "The inventory excludes recursive reviews of other boards."
   E004: "Browser forensics is outside the scope of web capture."
   E006: "Collection of personal data is outside the guide."
+
+referenced:
+  B008: https://www.aol.com/products/browsers/desktop-gold/
+  B017: https://www.browsers.fyi/
+  B025: https://browsers.wiki/
+  B029: https://support.ccleaner.com/s/article/updating-ccleaner-browser?language=en_US
+  B032: https://forums.comodo.com/t/comodo-icedragon-v65-0-2-15-is-now-available-for-download/318001
+  B104: https://github.com/Jeomon/Web-Use
+  P001: https://ail-project.org/
+  P008: https://github.com/daijro/hrequests
+  P016: https://developers.oxylabs.io/help-center/data-for-llms/do-you-deliver-data-in-an-llm-optimized-format
+  P020: https://github.com/cporter202/scraping-apis-for-devs
+  P024: https://scrapfly.io/
+  P027: https://spidersuite.io/
+  P028: https://doc.thordata.com/doc/scraping/web-scraper-api/getting-started-guide
+  P033: https://docs.zennolab.com/en/zennoposter/Hello/what-is-zennoposter/

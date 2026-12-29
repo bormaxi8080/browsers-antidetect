@@ -187,7 +187,7 @@ def load_inventory():
 
 
 def align(entries, records, decisions):
-    require(isinstance(decisions, dict) and decisions.keys() == {"partial", "excluded"}
+    require(isinstance(decisions, dict) and {"partial", "excluded"} <= decisions.keys() <= {"partial", "excluded", "referenced"}
             and all(isinstance(v, dict) for v in decisions.values()), "Invalid drafts/review.yaml")
     assigned = {}
 
@@ -206,6 +206,12 @@ def align(entries, records, decisions):
         assign(code, "Partial", records[match["record"]], match["reason"])
     for code, reason in decisions["excluded"].items():
         assign(code, "Excluded", None, reason)
+    article = "docs/research/collections.md"
+    for code, url in decisions.get("referenced", {}).items():
+        require(source_url(url) and any(line.startswith(f"| {code} | [") and f"]({url}) |" in line
+                                        for line in (ROOT / article).read_text(encoding="utf-8").splitlines()),
+                f"Missing guide citation for {code}")
+        assign(code, "Referenced", None, url)
     for code, (_, note) in entries.items():
         assigned.setdefault(code, ("Pending", None, note))
     return assigned
@@ -270,14 +276,16 @@ def status_page(entries, assigned):
              f"The [original inventory]({INVENTORY.relative_to(STATUS.parent).as_posix()}) contains "
              f"{len(entries)} bookmark occurrences. Each has one status. Two bookmarks can point to the same "
              "resource, as B053 and P009 do for isbot.", "",
-             "A published entry has a direct reference in the guide. Partial coverage leaves a specific question open. "
+             "Published entries link to catalog records. Referenced entries have a guide citation only. Partial coverage leaves a specific question open. "
              "Pending entries retain the original review note. Excluded entries record the editorial reason.", "",
              "| Status | Bookmarks |", "| --- | ---: |"]
-    sections = {"Published": [], "Partial": [], "Pending": [], "Excluded": []}
+    sections = {"Published": [], "Referenced": [], "Partial": [], "Pending": [], "Excluded": []}
     for code in sorted(entries, key=lambda x: ("BPE".index(x[0]), x)):
         state, record, note = assigned[code]
         if state == "Published":
             note = link(record, STATUS, note)
+        elif state == "Referenced":
+            note = f"[Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source]({note})"
         elif state == "Partial":
             note = link(record, STATUS, record["name"]) + " · " + note
         sections[state].append(f"| {code} | {entries[code][0]} | {note} |")

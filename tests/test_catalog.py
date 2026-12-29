@@ -57,6 +57,16 @@ class GuideTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, message):
                 catalog.align(self.entries, self.records, {"partial": {}, "excluded": {code: "Example"}})
 
+    def test_guide_references_require_the_matching_source(self):
+        assigned = catalog.align(self.entries, self.records, self.decisions)
+        self.assertEqual(len(assigned), 153)
+        self.assertEqual(assigned["B032"][0], "Referenced")
+        self.assertEqual(assigned["B030"][0], "Partial")
+        self.assertEqual(assigned["E007"][0], "Pending")
+        wrong = self.decisions | {"referenced": {"B032": self.decisions["referenced"]["B017"]}}
+        with self.assertRaisesRegex(ValueError, "Missing guide citation"):
+            catalog.align(self.entries, self.records, wrong)
+
     def test_pending_and_partial_are_distinct(self):
         entries = {"B001": ("One", "Verify"), "B002": ("Two", "Check")}
         decisions = {"partial": {"B001": {"record": "related", "reason": "Context only"}}, "excluded": {}}

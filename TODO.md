@@ -170,7 +170,7 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [ ] Review AIL Project, SpiderSuite, hrequests, Oxylabs, Scrapfly, Thordata, Web-Use, ZennoLab, HeroBaza, Melissa, Monstro and the remaining leads in the tracker. Resolve the [four extension identities](#web-intelligence) and the [B030 package question](#managed-profiles).
 - [ ] Record a decision per occurrence. Published needs a cited guide link, merged needs a canonical ID, historical needs a dated record, excluded needs a reason and pending needs an open question. Keep partial coverage visible until the outstanding component is resolved. Preserve original IDs and validate totals without double counting.
 - [x] Confirm [Arc desktop retirement](docs/browsers/graveyard.md) from the farewell notice.
-- [ ] Investigate Bromite and Comodo IceDragon. Preserve announced dates and distinguish confirmed shutdowns from gaps in release history.
+- [ ] Investigate Bromite and verify the last Comodo IceDragon release beyond the dated announcement. Preserve announced dates and distinguish confirmed shutdowns from gaps in release history.
 
 ### 1.11.0 — Product Profiles
 
@@ -284,9 +284,10 @@ Track progress with each release. Keep [manual accessibility checks](#manual-acc
 
 The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pending occurrences and one partial review. The [live tracker](drafts/STATUS.md) is authoritative for later decisions.
 
-- [ ] **Browser sources (12 pending).** Confirm editions and maintenance for B001, B008, B029 and B032. Verify the source type or ownership of B012, B015, B017, B025, B027, B078, B102 and B104. Keep B027 distinct from B028 unless upstream evidence connects them.
-- [ ] **Extraction and services (12 pending).** Identify the publisher, purpose and output of P001, P004, P007, P008, P012, P013 and P027. Separate service terms, data handling and discovery lists for P016, P020, P024, P028 and P033.
-- [ ] **Extensions (4 pending).** Recover the exact store records as described in the web intelligence queue below.
+- [x] Identify [14 guide references](docs/research/collections.md#bookmark-source-review) without creating unsupported catalog profiles. The tracker now has 111 direct, 14 referenced, 14 pending, one partial and 13 excluded.
+- [ ] **Browser sources (6 pending).** Verify the distribution channel for [360 Extreme Browser](https://browser.360totalsecurity.com/) before inferring engine support. Check the original identity and scope of B012, B015, B027, B078 and B102. Keep B027 distinct from B028. Check whether IceDragon shipped after 65.0.2.15 before claiming a final release.
+- [ ] **Extraction and services (4 pending).** Recover exact upstream identities for P004, P007, P012 and P013. Check maintenance for hrequests and retention terms for hosted APIs before product comparisons.
+- [ ] **Extensions (4 pending).** Recover the original store IDs. Compare E007 with E010 before merging. [Ubikron Pro](https://chromewebstore.google.com/detail/ubikron-pro/edfkaefjonbohokoldemepfolefiplgd) and [Web Archive](https://chromewebstore.google.com/detail/web-archive/obffcbmimfeagglkonmdmnhcolhjcobf) are candidates for E009 and E011. Titles alone cannot confirm identity. E012 still needs the original publisher and listing.
 - [ ] **Partial coverage.** Resolve the package provenance question for B030. The [CloakBrowser Manager review](docs/antidetect/products/cloakbrowser.md) covers the manager and storage boundary.
 - [ ] Review [missing metadata](reports/0.12.0/missing-metadata.md) against named platform builds and repository revisions. Keep a null value where no defensible answer exists.
 

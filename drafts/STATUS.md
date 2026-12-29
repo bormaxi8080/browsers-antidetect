@@ -4,13 +4,14 @@
 
 The [original inventory](2026-12-15/osintech-source-inventory.md) contains 153 bookmark occurrences. Each has one status. Two bookmarks can point to the same resource, as B053 and P009 do for isbot.
 
-A published entry has a direct reference in the guide. Partial coverage leaves a specific question open. Pending entries retain the original review note. Excluded entries record the editorial reason.
+Published entries link to catalog records. Referenced entries have a guide citation only. Partial coverage leaves a specific question open. Pending entries retain the original review note. Excluded entries record the editorial reason.
 
 | Status | Bookmarks |
 | --- | ---: |
 | [Published](#published) | 111 |
+| [Referenced](#referenced) | 14 |
 | [Partial](#partial) | 1 |
-| [Pending](#pending) | 28 |
+| [Pending](#pending) | 14 |
 | [Excluded](#excluded) | 13 |
 
 ## Published
@@ -129,6 +130,25 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | E010 | Wayback Machine | [Wayback Machine](../docs/research/extensions.md) |
 | E013 | Zeeschuimer | [Zeeschuimer](../docs/research/extensions.md) |
 
+## Referenced
+
+| ID | Bookmark | Guide or decision |
+| --- | --- | --- |
+| B008 | AOL Desktop Gold | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://www.aol.com/products/browsers/desktop-gold/) |
+| B017 | browsers.fyi | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://www.browsers.fyi/) |
+| B025 | Browsers.wiki | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://browsers.wiki/) |
+| B029 | CCleaner Browser | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://support.ccleaner.com/s/article/updating-ccleaner-browser?language=en_US) |
+| B032 | Comodo IceDragon | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://forums.comodo.com/t/comodo-icedragon-v65-0-2-15-is-now-available-for-download/318001) |
+| B104 | Web-Use | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://github.com/Jeomon/Web-Use) |
+| P001 | AIL Project | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://ail-project.org/) |
+| P008 | hrequests | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://github.com/daijro/hrequests) |
+| P016 | Oxylabs.io | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://developers.oxylabs.io/help-center/data-for-llms/do-you-deliver-data-in-an-llm-optimized-format) |
+| P020 | Scraping APIs for Devs | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://github.com/cporter202/scraping-apis-for-devs) |
+| P024 | Scrapfly | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://scrapfly.io/) |
+| P027 | SpiderSuite | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://spidersuite.io/) |
+| P028 | Thordata | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://doc.thordata.com/doc/scraping/web-scraper-api/getting-started-guide) |
+| P033 | ZennoLab | [Guide citation](../docs/research/collections.md#bookmark-source-review) · [Source](https://docs.zennolab.com/en/zennoposter/Hello/what-is-zennoposter/) |
+
 ## Partial
 
 | ID | Bookmark | Guide or decision |
@@ -140,29 +160,15 @@ A published entry has a direct reference in the guide. Partial coverage leaves a
 | ID | Bookmark | Guide or decision |
 | --- | --- | --- |
 | B001 | 360 Extreme Browser | Check the exact edition and distribution channel before assigning an engine. |
-| B008 | AOL Desktop Gold | Decide whether integrated desktop suites belong in the browser matrix. |
 | B012 | BotBrowser | Record the publisher’s claims and the date. No effectiveness verdict. |
 | B015 | BrowserForge | Research context for synthetic data. Distinguish generated values from observations. |
-| B017 | browsers.fyi | Check whether listed browser names correspond to distinct engines. |
-| B025 | Browsers.wiki | Secondary directory. Trace each capability back to primary documentation. |
 | B027 | Camofox Browser | Preserve the distinction between this project and B028. |
-| B029 | CCleaner Browser | Verify the publisher’s update policy. Remove unsupported safety labels. |
-| B032 | Comodo IceDragon | Check the date of the last shipping build before treating IceDragon as current. |
 | B078 | Patchright | Review as a derivative project. Keep protocol comparisons on upstream documentation. |
 | B102 | Wannabrowser | Check what this diagnostic actually reports before citing it. |
-| B104 | Web-Use | Confirm the current repository and project scope before citing. |
-| P001 | AIL Project | Specialized analysis platform. Consider only if a later chapter covers downstream analysis. |
 | P004 | Fingerprint Suite | Research lead on synthetic data. Keep the provenance of generated samples explicit. |
 | P007 | HeroBaza | Verify the service’s purpose before assigning it to a parser category. |
-| P008 | hrequests | Verify the project’s maintenance status and scope before comparison. |
 | P012 | Melissa | Check the project spelling, authorship and intended dataset. |
 | P013 | Monstro | Keep the product listing distinct from its channel at P014. |
-| P016 | Oxylabs.io | Also listed under Proxies & VPN. Keep one service record. |
-| P020 | Scraping APIs for Devs | A list of APIs. Cite the service provider for product claims. |
-| P024 | Scrapfly | Compare data retention and response formats with self-hosted alternatives. |
-| P027 | SpiderSuite | Verify which outputs represent links, documents or extracted records. |
-| P028 | Thordata | Also under Proxies & VPN. Keep one service record. |
-| P033 | ZennoLab | Vendor example. Split orchestration claims from browser claims. |
 | E007 | Internet Archive | Check publisher and extension ID before merging with E010. |
 | E009 | Ubikron | Purpose needs independent verification before inclusion. |
 | E011 | Web Archive | Verify the developer and requested permissions before listing. |

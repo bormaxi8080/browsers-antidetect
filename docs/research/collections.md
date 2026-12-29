@@ -19,3 +19,24 @@ Start from the kind of claim. Follow a vendor announcement to the matching versi
 Reconstruct the denominator from the methodology. Determine whether the chart contains site visits, unique sites, users or runs. Check whether the source releases aggregate counts, raw observations or only a visualization. A public chart does not automatically authorize redistribution of underlying data.
 
 [Review method](methodology.md) · [Historical timeline](../browsers/timeline.md) · [Study interpretation](../fingerprinting/reading-a-study.md)
+
+## Bookmark source review
+
+Reviewed on 29 December 2026. These references answer limited questions about source type, publication history or documented functionality. They have no separate product card. The [bookmark tracker](https://github.com/bormaxi8080/browsers-antidetect/blob/main/drafts/STATUS.md) distinguishes these citations from full catalog records.
+
+| ID | Source | Scope |
+| --- | --- | --- |
+| B008 | [AOL Desktop Gold](https://www.aol.com/products/browsers/desktop-gold/) | A subscription desktop suite combines mail and browsing. Compare the suite separately from browser-only editions. |
+| B017 | [browsers.fyi](https://www.browsers.fyi/) | A version and release notes index with feed and API access. Count products independently of their shared engines. |
+| B025 | [browsers.wiki](https://browsers.wiki/) | A secondary tracker for stable and preview releases. Verify each date with the publisher before treating a release as shipped. |
+| B029 | [CCleaner Browser](https://support.ccleaner.com/s/article/updating-ccleaner-browser?language=en_US) | Support documents automatic updates and manual checks through About. The page gives no guarantee of patch latency. |
+| B032 | [Comodo IceDragon](https://forums.comodo.com/t/comodo-icedragon-v65-0-2-15-is-now-available-for-download/318001) | The 19 June 2019 announcement confirms version 65.0.2.15. It does not establish the final build or end of support. |
+| B104 | [Web-Use](https://github.com/Jeomon/Web-Use) | The original [CursorTouch link](https://github.com/CursorTouch/Web-Use) resolves to Jeomon. The project describes a browser agent using CDP. |
+| P001 | [AIL Project](https://ail-project.org/) | The framework processes unstructured data across sources. Treat analysis and web collection as distinct stages. |
+| P008 | [hrequests](https://github.com/daijro/hrequests) | The Python project describes an HTTP client. Library behavior and rendered browser output require separate evidence. |
+| P016 | [Oxylabs](https://developers.oxylabs.io/help-center/data-for-llms/do-you-deliver-data-in-an-llm-optimized-format) | The documentation describes formatted output from a service. Preserve the original response separately from any derived representation. |
+| P020 | [Scraping APIs for Devs](https://github.com/cporter202/scraping-apis-for-devs) | An API directory supports discovery. Check individual service contracts and terms before citing a capability. |
+| P024 | [Scrapfly](https://scrapfly.io/) | The vendor distinguishes scraping, cloud browsing and screenshots. Record the service used before comparing retention policies. |
+| P027 | [SpiderSuite](https://spidersuite.io/) | The graph represents relationships between resources. A graph edge does not establish the contents of the linked document. |
+| P028 | [Thordata](https://doc.thordata.com/doc/scraping/web-scraper-api/getting-started-guide) | The Web Scraper API is a hosted service. Track it separately from network infrastructure sold under the same brand. |
+| P033 | [ZennoPoster](https://docs.zennolab.com/en/zennoposter/Hello/what-is-zennoposter/) | ZennoLab documents workflow automation. Treat the workflow tool and its browser components as separate subjects. |
