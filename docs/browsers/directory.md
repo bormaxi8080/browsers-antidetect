@@ -117,6 +117,15 @@ Storage entries identify the data and mode covered by the source. A private wind
 | [Bromite preferences](https://github.com/bromite/bromite/wiki/New-preferences) | The historical setting lets users disable tab persistence. | Storage of cookies and other data independently of tabs. |
 | [Iron Portable](https://www.srware.net/forum/topic/52) | A 2008 SRWare administrator reply identifies a local Profile folder. A [2024 Windows discussion](https://www.srware.net/forum/topic/4658) also describes it. | Current Windows builds and Linux paths. |
 
+### GNU IceCat on Fedora 44
+
+The [reviewed x86_64 RPM](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/package-evidence.json) was `153.9.0-2.rh1.fc44`. Its application-level `omni.ja` includes two examples of local profile storage.
+
+- `ProfileAge.sys.mjs` uses the selected profile directory by default and writes timestamp metadata to `times.json`.
+- `PlacesBackups.sys.mjs` creates a `bookmarkbackups/` subdirectory for bookmark exports when backups are enabled. A zero backup limit disables that operation.
+
+The executable contains the identifier `mozilla/icecat`. The accompanying `application.ini` repeats it and explicitly warns that the application ignores that file by default. The identifier alone cannot establish an absolute path. This [static review](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/README.md#linux-package-evidence) involved no browser launch or profile creation.
+
 ## A practical example
 
 A report says “broken in DuckDuckGo.” Start with the operating system. DuckDuckGo’s [platform comparison](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) describes WebKit behavior on Mac and Android WebView behavior on Android. Record the app release and system version before comparing the result with another browser.

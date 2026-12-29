@@ -1178,13 +1178,14 @@
   inventory: ["B051"]
   details:
     publisher: "GNU Project"
+    storage: ["Local profile files (Fedora 44 RPM, static review)", "Profile timestamps and optional bookmark backups"]
     homepage: "https://www.gnu.org/software/gnuzilla/"
     model: "Open source"
     channels: ["Test builds", "Fedora stable", "Fedora testing"]
-    summary: "Fedora’s package of GNU IceCat combines a Firefox ESR base with extra extensions."
+    summary: "Fedora’s Firefox ESR derivative includes code to save profile timestamps and bookmark backups locally. The active folder depends on the selected profile."
     advisoryType: Scope limitation
     advisory: "Fedora 44’s IceCat recipe allows unsigned add-ons in application and system scopes. Its packaged preferences disable extension update checks."
-    sources: ["https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat.spec", "https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat-mozconfig-common", "https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-44-updates.html"]
+    sources: ["https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/package-evidence.json", "https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat.spec", "https://src.fedoraproject.org/rpms/icecat/raw/29c94f8a12e6d9375c062142bb16f437f569e14b/f/icecat-mozconfig-common", "https://packages.fedoraproject.org/pkgs/icecat/icecat/fedora-44-updates.html"]
 
 - id: bromite
   name: "Bromite"
@@ -1269,6 +1270,7 @@
   details:
     summary: "Restricted OSINT browser for Windows and macOS. A 2024 project partner described Standard and PRO editions. Current release channels and the rendering engine remain unverified."
     publisher: Truth Hounds Investigations Department
+    storage: ["Windows Standard (April 2024 partner report) — cookies and search history cleared on close. Current profile persistence unverified."]
     variants:
     - platforms:
       - Windows
@@ -1277,4 +1279,4 @@
       javascript: null
     advisoryType: Scope limitation
     advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
-    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/index.php/items/show/128", "https://www.youtube.com/watch?v=cZagDz_mSTg"]
+    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/items/show/128?lang=en", "https://www.youtube.com/watch?v=cZagDz_mSTg"]

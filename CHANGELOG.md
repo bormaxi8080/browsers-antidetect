@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Document Fedora IceCat profile files from a hash-matched RPM. Scope The Hound’s reported cookie and search history cleanup to the April 2024 Windows Standard description.
+
 - Add scoped release evidence for seven products and storage details for ten. Document the limits of private browsing, selected iCloud data and historical releases. Classify Opera GX Early Bird as a settings switch.
 
 - Document seven repository license checks at pinned revisions. Keep unresolved permissions visible in offline reports. Add the Truth Hounds presentation and clarify which Noi resources are public.

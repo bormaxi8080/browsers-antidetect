@@ -19,6 +19,24 @@
       "browser.search.suggest.enabled": false,
       "geo.enabled": false,
       "privacy.resistFingerprinting": true
+    },
+    "profile_storage": {
+      "reviewed": "2026-12-29",
+      "method": "Static RPM inspection without execution",
+      "directory": "usr/lib64/icecat",
+      "sha256": {
+        "application.ini": "4893e2ec69b3671345079029820b0d8b2b691158577f8fddf9b8e227d90bc51a",
+        "icecat-bin": "c02cb8d9c61f42e4089fc5ef971514bab77d5047fb8d675138eb0731a486310e",
+        "omni.ja": "ea51fc2a8ffb66b83d25dcc94ecd899d48da44e29135a37b00670d89c84ac784",
+        "omni.ja!/modules/ProfileAge.sys.mjs": "6dc9dcca05f14c946818f0c614252c44c678aef0fe914620bf26898d7cce4dfa",
+        "omni.ja!/modules/PlacesBackups.sys.mjs": "739abd3c9e15458e7785e6c7c0755ad721dce7db38ab5ab63e4e343d4f70fa81"
+      },
+      "profile_identifier": "mozilla/icecat",
+      "relative_paths": [
+        "times.json",
+        "bookmarkbackups/"
+      ],
+      "active_path": null
     }
   },
   "srware-iron": {

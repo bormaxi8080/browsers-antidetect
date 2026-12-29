@@ -75,6 +75,8 @@ To reproduce an observation, compare the download SHA-256 first. Read the indica
 
 For Fedora IceCat, open the RPM and then the **browser** omni.ja archive with a Mozilla-compatible ZIP reader. The exclamation mark separates the two paths. Compare the file hash before reading defaults. Record the last literal assignment per selected preference in defaults/preferences/icecat.js. This matters because the file sets extensions.update.enabled twice. These values do not include preferences from other layers or the user profile.
 
+For the IceCat storage check, use `usr/lib64/icecat/omni.ja` one level above the browser archive. Compare SHA-256 values under `profile_storage` against uncompressed files relative to the recorded directory. In `modules/ProfileAge.sys.mjs` follow the default `PathUtils.profileDir` and the `writeTimes` method. In `modules/PlacesBackups.sys.mjs` check `getBackupFolder`, `profileRelativeFolderPath` and the zero-backup branch in `create`. Compare the exact profile identifier in `icecat-bin` with `application.ini` and read that file’s opening comment. The active profile path requires a separate runtime observation.
+
 For Iron, check the version and architecture in the Debian control archive. Read the JSON template in the data archive and compare the selected fields. The vendor URL can serve a different build later. A homepage field alone does not establish an automatic request.
 
 ## Firefox extension packages

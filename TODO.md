@@ -13,7 +13,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify the 2026 fingerprinting [code and datasets](https://fingerprinting.study/download.html) separately. Only the extended paper has a confirmed CC BY 4.0 notice.
 - [ ] Verify a standalone license for vibetest and the scope of any licenses outside the three Kameleo SDK directories or W3C documents.
 - [x] Review the 20 channel and storage gaps across 17 resources. Record the scope of [release and storage evidence](docs/browsers/directory.md#release-channels-and-profile-storage) and distinguish Opera GX Early Bird from update channels.
-- [ ] Find Fedora-specific GNU IceCat profile storage documentation. The build configuration alone does not establish the active directory. Keep both release channels and profile persistence for The Hound open pending publisher evidence.
+- [x] Record [Fedora 44 IceCat profile files](docs/browsers/directory.md#gnu-icecat-on-fedora-44) from the pinned RPM and [historical Windows Standard cleanup](docs/browsers/products/the-hound.md#profile-retention-and-releases) from the April 2024 partner article.
+- [ ] Obtain current build numbers, release notes and update tracks for The Hound on Windows and macOS. Check profile location, sync and persistence with the publisher. Standard and PRO were edition names. Defer normal exit, restart and crash checks for cookies, search history and site data to authorized disposable environments.
 - [ ] Follow up on channels beyond public release records. Check Epic and UC desktop and Android tracks, SessionBox Workstation, post-sunset SigmaOS availability, Dolphin Anty and Incogniton desktop app versus browser component versions, and MoreLogin preview eligibility. Avoid inferring current support from past versions.
 - [ ] Confirm regular UC Browser profile persistence, current Iron locations by platform, released Nook behavior, Bromite cookie retention and Onion Browser cleanup timing. Check cookie sharing separately from iCloud items in iCab and Safari Technology Preview. Verify SigmaOS session sync availability before relying on its policy.
 - [ ] Defer disk, restart and crash tests for private modes in Blisk, Cromite, Nook, iCab and UC Browser, domain exceptions in Onion Browser and cross-device cookie checks to authorized disposable environments.
@@ -112,6 +113,7 @@ All previously pending resources now have scoped notices. The follow-up sections
 
 ## IceCat package follow-up
 
+- [ ] Defer checking the active IceCat directory to a disposable Fedora 44 environment. Compare fresh and existing profiles, custom paths, actual timestamp files and backup settings. Do not infer the home directory layout from the embedded identifier.
 - [ ] Confirm effective settings with a clean Fedora 44 profile and compare distribution overrides. Check loaded add-on versions against bundled files. Verify update behavior and outbound requests separately.
 - [ ] Match the pinned f44 packaging revision to the Koji build task and check package signatures against the distribution key before making an independent provenance claim.
 

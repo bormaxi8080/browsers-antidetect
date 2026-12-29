@@ -66,8 +66,30 @@ class DetailTests(unittest.TestCase):
             info = rows[key]["details"]
             self.assertIn(scope, " ".join(info["storage"]), key)
             self.assertTrue(info["sources"], key)
-        for key in ("gnu-icecat", "the-hound"):
-            self.assertNotIn("storage", rows[key]["details"])
+
+    def test_hound_cleanup_has_a_historical_scope(self):
+        _, rows = load_catalog()
+        info = rows["the-hound"]["details"]
+        note = " ".join(info["storage"])
+        for phrase in ("Windows Standard", "April 2024", "cookies and search history", "unverified"):
+            self.assertIn(phrase, note)
+        self.assertTrue(any(url.startswith("https://www.irf.ua/") for url in info["sources"]))
+        self.assertNotIn("channels", info)
+
+    def test_icecat_local_files_do_not_establish_active_path(self):
+        import json
+        from pathlib import Path
+        report = json.loads(Path("reports/package-evidence.json").read_text())["gnu-icecat"]
+        profile = report["profile_storage"]
+        self.assertIsNone(profile["active_path"])
+        self.assertEqual(profile["relative_paths"], ["times.json", "bookmarkbackups/"])
+        for filename in ("application.ini", "icecat-bin", "omni.ja", "omni.ja!/modules/ProfileAge.sys.mjs",
+                         "omni.ja!/modules/PlacesBackups.sys.mjs"):
+            self.assertRegex(profile["sha256"][filename], r"^[0-9a-f]{64}$")
+        info = load_catalog()[1]["gnu-icecat"]["details"]
+        self.assertTrue(any(url.endswith("/reports/package-evidence.json") for url in info["sources"]))
+        self.assertIn("Fedora 44 RPM, static review", " ".join(info["storage"]))
+        self.assertNotIn(profile["profile_identifier"], " ".join(info["storage"]))
 
     def test_unresolved_licenses_keep_revision_and_scope(self):
         _, rows = load_catalog()
