@@ -139,10 +139,13 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 
 - [ ] Define which fields apply to each resource type. Distinguish `Unknown`, `Not applicable` and `Not reviewed` while preserving the meaning of existing null values. Document the mapping in `DATA_DICTIONARY.md`.
 - [ ] Generate completeness reports by category and field, with applicable records as the denominator. Show coverage on each card. Add CI checks for invalid values, missing evidence and coverage regressions.
-- [ ] Verify platform, edition, publisher, rendering engine and JavaScript runtime against dated primary sources. Prioritize Firefox Focus on Android, Opera GX and MoreLogin on Windows, and Arc on macOS. Test search with and without platform filters. Keep engine and runtime matches within the same edition.
+- [x] Keep platform, engine and runtime in the same edition for strict filtering. Test Firefox Focus with and without a platform filter.
+- [ ] Verify platform, edition, publisher, rendering engine and JavaScript runtime against dated primary sources. Prioritize Firefox Focus on Android, Opera GX and MoreLogin on Windows, and Arc on macOS. Existing variants for Firefox Focus and Arc still need a dated source check. Opera GX and MoreLogin lack structured editions.
 - [ ] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
 - [ ] Publish **Data Quality & Freshness** with the last catalog update, per-record review dates, stale entries, unavailable sources, completeness, correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
 - [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.
+
+The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 43 have at least one platform variant. This measures presence only. See the [current group counts](reports/generated/research-coverage.md).
 
 Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json) at v1.8.1. These are counts of populated fields before applicability review.
 
@@ -178,8 +181,9 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 
 **High priority.** Generate static pages from the same records as the catalog.
 
-- [ ] Publish `/resource/<id>/` under the Pages project prefix. Give each product a unique title, description, canonical URL, Open Graph metadata and share preview for Telegram, LinkedIn and other clients. Generate a sitemap.
-- [ ] Render core details and sources without JavaScript. Preserve old `#resource/<id>` links, shared filters, comparison selections and back navigation. Test direct entry, reload, stale data and invalid IDs under the deployed prefix.
+- [x] Publish static [resource pages](https://browsers.osintech.dev/resources/arc/) at `/resources/<id>/` with titles, descriptions, canonical URLs, Open Graph metadata, core facts, sources and [sitemap entries](https://browsers.osintech.dev/sitemap.xml). Retain `#resource/<id>` for interactive views.
+- [ ] Evaluate compatibility aliases for singular `/resource/<id>/`. Verify per-product social images beyond the shared site preview and test Telegram and LinkedIn.
+- [ ] Verify shared filters, comparison selections and back navigation across static and interactive pages. Check reload, stale data and invalid IDs under the deployed prefix.
 - [ ] Add **What's New** from versioned data differences. Separate additions, edits, corrections, new publications and research, discontinuations and ownership changes. Link to the affected records and historical snapshots. Retain the project changelog.
 
 ### 1.13.0 — Browser Intelligence

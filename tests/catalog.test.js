@@ -115,3 +115,27 @@ test("Madify has a Windows browser card, original icon and scoped transfer notic
   assert.ok(app.details.sources.includes("https://getmadify.github.io/privacy.html"))
   assert.equal(select(hits, {platform:"macOS"}).length, 0)
 })
+
+test("Firefox Focus never mixes Android and iOS engines and runtimes", () => {
+  const focus = records.filter(r => r.name === "Firefox Focus")
+  assert.equal(focus.length, 1)
+  for (const platform of [undefined, "Android"]) {
+    assert.equal(select(focus, {platform, engine:"Gecko", runtime:"SpiderMonkey"}).length, 1)
+    assert.equal(select(focus, {platform, engine:"Gecko", runtime:"JavaScriptCore"}).length, 0)
+  }
+  assert.equal(select(focus, {platform:"iOS", engine:"Gecko"}).length, 0)
+})
+
+test("every static resource has its own canonical URL, social metadata and sitemap entry", () => {
+  const sitemap = readFileSync("dist/sitemap.xml", "utf8")
+  for (const {id} of records) {
+    const path = "resources/" + id + "/"
+    const url = "https://browsers.osintech.dev/" + path
+    const html = readFileSync("dist/" + path + "index.html", "utf8")
+    assert.ok(html.includes(`rel="canonical" href="${url}"`), id)
+    assert.ok(html.includes(`property="og:url" content="${url}"`), id)
+    assert.match(html, /property="og:description" content="[^"]+"/)
+    assert.ok(html.includes("#resource/" + id + '"'), id)
+    assert.ok(sitemap.includes(">" + url + "<"), id)
+  }
+})
