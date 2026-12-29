@@ -147,7 +147,8 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 - [x] Publish **Data Quality & Freshness** with the latest editorial review, per-record dates, stale entries, field coverage and a changelog link.
 - [ ] Add the last catalog change date, unavailable sources, per-record correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
 - [x] [Triage all 45 flagged URLs](reports/2026-12-29/source-recheck.md) from the 430-URL baseline and retain a dated [coverage snapshot](reports/2026-12-29/quality.json). CI checks documented counts by group.
-- [ ] Review the 29 redirect destinations, eight refusals and two rate-limited or deferred URLs before changing citations. Schedule an inventory-wide comparison separately.
+- [x] Record [redirect destinations and response changes](reports/2026-12-29/destinations.md) across the 45 flagged links.
+- [ ] Check remaining redirects for equivalent content, revisit refusals and compare the full inventory on the next scheduled source review.
 
 The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 44 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).
 
@@ -356,7 +357,7 @@ See [extension identity checks](#first-review-after-0120). Confirm the publisher
 ## Maintenance follow-up
 
 - [x] Recheck the [baseline exceptions](reports/2026-12-29/source-recheck.md). Keep outstanding source checks in [Data Quality](#190--data-quality).
-- [ ] Revisit the Chromium Blog redirect and Edge vertical tabs page. Prefer a stable publisher URL without marketing parameters. Keep persistent DOIs and moving release pointers intact.
+- [x] Verify the Chromium Blog redirect and Edge vertical tabs page. Prefer a stable publisher URL without marketing parameters. Keep persistent DOIs and moving release pointers intact.
 - [ ] Add structured release sources beyond Chrome for Testing and Firefox when the publisher offers a stable feed. Preserve the difference between an announced release, staged rollout and a user’s installed build.
 - [ ] Review the new report against the 0.12.0 baseline before committing any change in license, project ownership or archive status.
 

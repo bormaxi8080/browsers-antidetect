@@ -12,7 +12,7 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [Chromium](https://www.chromium.org/chromium-projects/) | Open-source browser project behind Chrome and several other distributions. | Identify what came from upstream and what the distributor added. |
 | [Mozilla Firefox](https://www.firefox.com/en-US/) | Reader View simplifies articles. Picture-in-Picture detaches video from a tab. | Compare extracted article text with the original page. |
 | [Apple Safari](https://www.apple.com/safari/) | Tab Groups organize pages. Profiles separate browsing contexts. | Test a named Apple OS and Safari release together. |
-| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Vertical tabs move tab management into a side pane. | Check how much horizontal space remains for a page. **[Historical privacy notice](../research/privacy-advisories.md#microsoft-edge)** |
+| [Microsoft Edge](https://explore.microsoft.com/en-us/edge/features/vertical-tabs) | Vertical tabs move tab management into a side pane. | Check how much horizontal space remains for a page. **[Historical privacy notice](../research/privacy-advisories.md#microsoft-edge)** |
 | [Opera](https://www.opera.com/features) | Tab Islands, workspaces and sidebar apps group related work. | Distinguish tab organization from storage separation. |
 | [Opera GX](https://www.opera.com/gx) | Offers CPU and memory limits alongside a customizable sidebar. | Record resource settings when comparing page performance. |
 | [Vivaldi](https://vivaldi.com/features/) | Workspaces, tab stacks and a feed reader support research across many sources. | Compare an article delivered by a feed with the web version. |

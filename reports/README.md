@@ -4,7 +4,7 @@ Use the [workflow history](https://github.com/bormaxi8080/browsers-antidetect/ac
 
 ## 29 December 2026
 
-The [coverage snapshot](2026-12-29/quality.json) records eight fields across 201 resources. The catalog grew from 182 resources in v1.8.1 to 201 at this checkpoint. The [source recheck](2026-12-29/source-recheck.md) revisits the 45 flagged URLs. Its results describe network responses only.
+The [coverage snapshot](2026-12-29/quality.json) records eight fields across 201 resources. The catalog grew from 182 resources in v1.8.1 to 201 at this checkpoint. The [source recheck](2026-12-29/source-recheck.md) revisits the 45 flagged URLs. Its results describe network responses only. See the [destination review](2026-12-29/destinations.md) for a separate follow-up.
 
 CI checks that documented field counts in each group stay at or above this snapshot. If a correction reduces coverage, retain the original snapshot, explain the change and review a newer baseline before changing the test.
 

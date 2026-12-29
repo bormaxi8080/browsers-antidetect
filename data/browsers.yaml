@@ -95,7 +95,7 @@
 - id: microsoft-edge
   name: "Microsoft Edge"
   category: "Everyday browser"
-  website: https://www.microsoft.com/en-us/edge/features/vertical-tabs
+  website: https://explore.microsoft.com/en-us/edge/features/vertical-tabs
   github: null
   engine: "Blink (desktop)"
   license: null

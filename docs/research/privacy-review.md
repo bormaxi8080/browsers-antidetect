@@ -65,7 +65,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Lynx](https://lynx.invisible-island.net/) | Access or retention | [Persistent cookies can be written to a file on exit and loaded on a later launch.](privacy-advisories.md#lynx) |
 | [Madify](https://getmadify.github.io/) | Data transfer | [Madify 1.2.3 shares cookies, localStorage, IndexedDB and Cache Storage across overlapping Ember tabs on the same origin. Page translation can include hidden text and later additions.](privacy-advisories.md#madify) |
 | [Maxthon](https://www.maxthon.com/) | Historical finding | [Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope.](privacy-advisories.md#maxthon) |
-| [Microsoft Edge](https://www.microsoft.com/en-us/edge/features/vertical-tabs) | Historical finding | [Historical privacy concern (2020). Researchers observed transmission of a device identifier.](privacy-advisories.md#microsoft-edge) |
+| [Microsoft Edge](https://explore.microsoft.com/en-us/edge/features/vertical-tabs) | Historical finding | [Historical privacy concern (2020). Researchers observed transmission of a device identifier.](privacy-advisories.md#microsoft-edge) |
 | [Min](https://minbrowser.org/) | Telemetry or logs | [Default usage reports include an installation ID and feature-use frequency.](privacy-advisories.md#min) |
 | [Mozilla Firefox](https://www.firefox.com/en-US/) | Telemetry or logs | [Firefox telemetry can send device details and feature interactions to Mozilla.](privacy-advisories.md#mozilla-firefox) |
 | [Mullvad Browser](https://mullvad.net/en/browser) | Scope limitation | [Mullvad Browser alone does not mask the client IP address.](privacy-advisories.md#mullvad-browser) |

@@ -6,7 +6,7 @@ Start from the kind of claim. Follow a vendor announcement to the matching versi
 | --- | --- | --- |
 | [Annotated papers](bibliography.md) and [BibTeX](references.bib) | Study design, findings and limitations | Edition, venue and stable citation key |
 | [USENIX Security presentation and proceedings](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) | Compare a conference explanation with the published paper | Slide or recording timestamp and paper page |
-| [Chromium Blog](https://blog.chromium.org/), [Mozilla history](https://www.mozilla.org/en-US/about/history/), [WebKit engineering blog](https://webkit.org/blog/) | Design decisions and historical announcements | Publication date, project and whether the feature shipped |
+| [Chromium Blog](https://blog.google/chromium/), [Mozilla history](https://www.mozilla.org/en-US/about/history/), [WebKit engineering blog](https://webkit.org/blog/) | Design decisions and historical announcements | Publication date, project and whether the feature shipped |
 | [Engine and standards manuals](../browsers/engine-documentation.md) and [protocol references](../fingerprinting/ja3-ja4.md) | Definitions, conformance requirements and terminology | Specification version and section |
 | [Web Platform Tests](https://github.com/web-platform-tests/wpt) and [results](https://wpt.fyi/results/) | Inspect the exact tests behind a compatibility statement | Revision, browser builds and expected failures |
 | [Mozilla aggregate data](https://fingerprinting.study/download.html) and [analysis code](https://github.com/tomrittervg/fingerprinting_paper_artifacts) | Examine the link between a paper and its derived tables | Dataset version, selected population and model assumptions |

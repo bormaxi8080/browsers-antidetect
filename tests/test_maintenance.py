@@ -22,6 +22,9 @@ class ReviewTests(TestCase):
         baseline = urls("0.12.0/broken-links.md")
         self.assertEqual(len(set(baseline)), 45)
         self.assertEqual(urls("2026-12-29/source-recheck.md"), baseline)
+        review_log = (reports / "2026-12-29/destinations.md").read_text()
+        self.assertEqual(sorted(line.split("|")[1].strip() for line in review_log.splitlines()
+                                if line.startswith("| https://")), baseline)
 
     def test_offline_by_default(self):
         with patch.object(review, "repository_reports", side_effect=AssertionError), \

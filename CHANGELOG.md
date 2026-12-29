@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Review source destinations and refresh links for Chromium, Edge and the Wayback Machine.
+
 - Retry a failed local product image once before showing its topic symbol.
 
 - Preserve a dated quality snapshot and record the outcomes for the 45 flagged source URLs. Check documented field counts in CI.
