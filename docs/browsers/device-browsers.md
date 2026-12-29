@@ -1,8 +1,8 @@
 # Embedded & Device Browsers
 
-[Browse Smart TV profiles](https://browsers.osintech.dev/#catalog?group=device-browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
-Record the model, region and software version before comparing behavior. A built-in browser appears in device documentation. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
+Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
 Use the device family, integration and platform filters together. An unverified field stays empty in exports. A platform engine table alone cannot identify the runtime inside a particular application.
 
@@ -67,3 +67,29 @@ Hisense lists HiBrowser for Android TV and Google TV. Its package name alone can
 **Device family** · Android TV and Google TV devices · Installable
 
 [Source 1](https://play.google.com/store/apps/details?id=com.hisense.odinbrowser&hl=en)
+
+## Automotive browsers
+
+[Compare Chrome and Vivaldi](https://browsers.osintech.dev/#compare?ids=chrome-automotive,vivaldi-automotive) on Polestar 2. These profiles cover apps installed on the car. Android Auto phone projection has a separate compatibility model. Check the model year, market, display and software version before relying on a feature. Use the browser only while safely parked.
+
+Google requires a car profile lock for sign-in, history sync and autofill. Polestar describes optional Vivaldi account sync and restrictions on downloads. Check both browser and vehicle profiles before returning a shared car. The sources do not establish complete erasure.
+
+## Chrome for cars
+
+Chrome runs on compatible cars with Google built-in. Polestar announced a Polestar 2 beta in 2024.
+
+**Device family** · Polestar 2 · Installable
+
+Polestar describes browsing while parked. The announcement covers the initial beta.
+
+[Source 1](https://support.google.com/chrome/answer/14444697?hl=en) · [Source 2](https://www.polestar.com/en-ca/news/what-polestar-did-at-ces-2024/) · [Source 3](https://blog.google/products-and-platforms/platforms/android/android-auto-new-features-ces24/) · [Source 4](https://developer.android.com/training/cars/parked)
+
+## Vivaldi Automotive
+
+Vivaldi offers an in-car edition through Google Play. Polestar documents download restrictions for Polestar 2.
+
+**Device family** · Polestar 2 · Installable
+
+Browsing is available only while parked. Vivaldi says audio may continue when driving starts.
+
+[Source 1](https://help.vivaldi.com/android/android-install/vivaldi-in-android-automotive-os/) · [Source 2](https://investors.polestar.com/news-releases/news-release-details/polestar-brings-vivaldi-web-browser-polestar-2) · [Source 3](https://play.google.com/store/apps/details?id=com.vivaldi.browser.automotive&hl=en)

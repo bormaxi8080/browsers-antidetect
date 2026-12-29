@@ -168,12 +168,14 @@
   "web/assets/marks/cloud-browsers/networkchuck-cloud-browser.ico": "866111e2f1e3c3e0f33a8bb129bac60dc06e01c21fe8c44a6ea51a3bd90510f6",
   "web/assets/marks/cloud-browsers/testmu-ai.png": "0004cf458fc44e2e33c889dc135c83a9409cfa25ddbda42ea89777d99ac6e9fb",
   "web/assets/marks/device-browsers/amazon-silk-tv.png": "ee0bfc5f433845c38ffe4c45b80cbcc586a5053f6a88da6eb1cd91917cd8caea",
+  "web/assets/marks/device-browsers/chrome-automotive.png": "e4f3a23bca201e513f335af30dc2b50178f385b2de2df6b362a770c59d15a1cc",
   "web/assets/marks/device-browsers/hibrowser-tv.png": "352e221e2878c8acfd4d813e800931a5d8c973a69fc88b3014dedd53f24c17df",
   "web/assets/marks/device-browsers/jiosphere-tv.webp": "ba456f8f5ff5c2f054ccc314f479b40c9c54cdb856a5e284a1c33a577cdfa387",
   "web/assets/marks/device-browsers/lg-web-browser.ico": "3b48781d908b4b8677015c44030ebc3381a80b0d3389fe511a1475a15f6bc874",
   "web/assets/marks/device-browsers/odin-vidaa.png": "66786e4a9153afc2a3686d6161314067198aee1c6730eedb4a76e893dd8244b2",
   "web/assets/marks/device-browsers/samsung-tv-browser.png": "5753491d978847fe2c4783144652d12ce80e9be8e8c1b982a6e6781c549b2d92",
   "web/assets/marks/device-browsers/tv-bro.png": "bc04bb71e7f659c5d507be269407ea62693626de36be556d9ba7db5bbb8d4453",
+  "web/assets/marks/device-browsers/vivaldi-automotive.png": "8f47fa7c64667b3bcf3a0d19aa08c8d262bda71d2d2bf0e61739c756d9236485",
   "web/assets/marks/extensions/adobe-flash-player.svg": "e39c524fe92f4359a8981923479db946202612cc23a17b01f4b2e282996d6e30",
   "web/assets/marks/extensions/chameleon.png": "d8c1c72dcb2130e2e65561bd8a48dd8e5cbc91a33e6c6166ad5bf20e58ec0035",
   "web/assets/marks/extensions/chrome-extension-source-viewer.png": "8fe7f050d0d9d81c422dd9cb46d166d1d53d8b76b28fdaf0dfe6136dd050bc3a",
@@ -271,7 +273,7 @@
   "web/assets/marks/scraping/trafilatura.png": "0fb40d18a517110d1e7c3c249a5d5574bb9c495f26cf4ffc605aa5fd286e95e2",
   "web/assets/marks/scraping/xberg.png": "d3fa54ee3e77b4befe93692ea75c5356de01cc29b71f1175feeebf92b1bdddc9",
   "web/assets/marks/scraping/zapier.ico": "733fdd5c9e5b3020cbae07b0f9f6b0e21653b4975b400f8fe230c2a4e10f931a",
-  "web/assets/platforms.svg": "2035a032bbe8b99c4a4c3b38b3264ca92334b965db56a06ccaf6e6e78147a39f",
+  "web/assets/platforms.svg": "acfd819fccf45c58b1c856411772a955ebe8efd3917cc056e7a78b5f88fc474d",
   "web/assets/rom-LICENSE.txt": "8a9bbceb93602dfb736d08c6a1a9133bf9304f132c9c3d4f393a189f58928ddb",
   "web/brand.svg": "58a87c8e5b197952de7a0b67feb8c51484172fc4f25266d59a53598ed4cdf177"
 }

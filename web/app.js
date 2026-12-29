@@ -234,6 +234,7 @@ function related(r) {
 
 const deviceFields = Object.entries({
   "deviceFamily": "Device family",
+  "vehicleUse": "Vehicle use",
   "deviceMaker": "Device manufacturer",
   "integration": "Integration type",
   "firmware": "System or firmware",

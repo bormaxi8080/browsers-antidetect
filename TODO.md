@@ -7,7 +7,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Introduce the Smart TV category with Samsung, LG, Amazon and Hisense device evidence.
 - [ ] Check standalone LG and Odin launcher icons against official firmware artwork. Check the current Silk icon by region and generation.
 - [x] Add Android TV apps and a version table for Tizen and webOS TV. Keep platform engines distinct from verified browser binaries.
-- [ ] Review automotive, consoles, VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [x] Document Chrome and Vivaldi on Android Automotive OS with Polestar 2 as a common example.
+- [ ] Verify availability by country and software build for Polestar and Volvo. Check account removal and storage across vehicle profiles in a later device review.
+- [ ] Document manufacturer browsers separately from Play Store apps.
+- [ ] Review consoles, VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -252,6 +255,10 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [JioSphere for TV](https://play.google.com/store/apps/details?id=com.jio.web.androidtv&hl=en) — Which regional builds support private sessions and how is data cleared?
 
 - [ ] [HiBrowser](https://play.google.com/store/apps/details?id=com.hisense.odinbrowser&hl=en) — How does the Android edition handle history and account data?
+
+- [ ] [Chrome for cars](https://support.google.com/chrome/answer/14444697?hl=en) — What local browsing data survives a car profile reset?
+
+- [ ] [Vivaldi Automotive](https://help.vivaldi.com/android/android-install/vivaldi-in-android-automotive-os/) — Which data remains in each car profile after Vivaldi Sync is disconnected?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

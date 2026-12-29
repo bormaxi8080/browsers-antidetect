@@ -192,3 +192,10 @@ The platform symbols are local TV outlines with initials. The browser artwork id
 - [TV Bro](https://play-lh.googleusercontent.com/g1ttfxvYNmgwEvWNPKdQc2ZarPMbroMBAN4g-8OMIyjoVEHQHKTM7Mhk8wh6DUHEh4IC8pegVofwAckjrgw1=s256) · Fedir Tsapana
 - [JioSphere for TV](https://play-lh.googleusercontent.com/xlKa8e2YinHfDebkweziKEjgbu8AscJ6hF48MHjdc9Bq7e6TQBsBPraaxgLpPjzLDR0B-5dNqpWgZeUJjUhJcTw=s256-rw) · Jio Platforms Limited
 - [HiBrowser](https://play-lh.googleusercontent.com/fxquzH94BIFwRCPTOJLhfBoUm3XbaL8S5JFkAO6YTK408DNZfgBeerAi1hnWuJthQAX506rh39ZwDyqUWLYSXKk=s256) · Hisense Group
+
+## Automotive artwork
+
+Local car outlines identify platforms. Store icons identify the browser, without asserting that every dashboard displays the same launcher artwork.
+
+- [Chrome for cars](https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg=s256) · Google · Google Play Chrome product icon. The listing covers multiple device types.
+- [Vivaldi Automotive](https://play-lh.googleusercontent.com/Mqe42B_EQQyjjCgonEYQgcFfsIoNoh4Qab33lrqKtjmnOW9kphTwoFba1Cm9mMCj4xyC2DghYB6k3razq4Rt=s256) · Vivaldi Technologies · Vivaldi Browser on Automotive Google Play listing.

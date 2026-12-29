@@ -211,3 +211,77 @@
     inputMethods: Remote, gamepad, keyboard or mouse
     hardwareRequirements: Android 7.0 or later according to Google Play
     updateMethod: Google Play
+
+- id: chrome-automotive
+  name: Chrome for cars
+  category: Automotive
+  website: https://support.google.com/chrome/answer/14444697?hl=en
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Chrome runs on compatible cars with Google built-in. Polestar announced a Polestar 2 beta in 2024.
+    channels:
+    - In-car Google Play
+    variants:
+    - platforms:
+      - Android Automotive OS
+      engine: null
+      javascript: null
+    sources:
+    - https://support.google.com/chrome/answer/14444697?hl=en
+    - https://www.polestar.com/en-ca/news/what-polestar-did-at-ces-2024/
+    - https://blog.google/products-and-platforms/platforms/android/android-auto-new-features-ces24/
+    - https://developer.android.com/training/cars/parked
+    deviceFamily: Polestar 2
+    integration: Installable
+    vehicleUse: Polestar describes browsing while parked. The announcement covers the initial beta.
+    deviceMaker: Polestar
+    storage:
+    - Google requires a profile lock for sign-in, tab and history sync, and autofill.
+    hardwareRequirements: A compatible vehicle with Google built-in and Play Store access
+  aliases:
+  - Google Chrome Automotive
+  - Google built-in
+  - AAOS
+
+- id: vivaldi-automotive
+  name: Vivaldi Automotive
+  category: Automotive
+  website: https://help.vivaldi.com/android/android-install/vivaldi-in-android-automotive-os/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Vivaldi Technologies
+    summary: Vivaldi offers an in-car edition through Google Play. Polestar documents download restrictions for Polestar 2.
+    channels:
+    - In-car Google Play
+    variants:
+    - platforms:
+      - Android Automotive OS
+      engine: null
+      javascript: null
+    sources:
+    - https://help.vivaldi.com/android/android-install/vivaldi-in-android-automotive-os/
+    - https://investors.polestar.com/news-releases/news-release-details/polestar-brings-vivaldi-web-browser-polestar-2
+    - https://play.google.com/store/apps/details?id=com.vivaldi.browser.automotive&hl=en
+    deviceFamily: Polestar 2
+    integration: Installable
+    vehicleUse: Browsing is available only while parked. Vivaldi says audio may continue when driving starts.
+    deviceMaker: Polestar
+    storage:
+    - Vivaldi Sync can share data with other signed-in devices.
+    inputMethods: Center display touchscreen
+  aliases:
+  - Vivaldi Browser on Automotive
+  - AAOS

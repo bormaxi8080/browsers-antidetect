@@ -46,3 +46,14 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(hi["details"]["integration"], "Installable")
         self.assertNotEqual(hi["icon"]["src"], self.rows["odin-vidaa"]["icon"]["src"])
         self.assertNotIn("firmware", hi["details"])
+
+    def test_vehicle_scope_and_export(self):
+        cars = [r for r in self.rows.values() if r["category"] == "Automotive"]
+        stream = io.StringIO()
+        portal.write_csv(cars, stream)
+        exported = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        for key in ("chrome-automotive", "vivaldi-automotive"):
+            self.assertIn("parked", exported[key]["vehicleUse"])
+            self.assertEqual(exported[key]["deviceFamily"], "Polestar 2")
+            self.assertEqual(self.rows[key]["details"]["variants"][0]["platforms"], ["Android Automotive OS"])
+        self.assertNotIn("vehicleUse", self.rows["odin-vidaa"]["details"])

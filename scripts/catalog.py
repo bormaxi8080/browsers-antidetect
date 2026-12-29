@@ -58,12 +58,13 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
-PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV"}
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV", "Android Automotive OS"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine', 'cn': 'China'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
 IAB_FIELDS = {'hostApp': 'Host application', 'implementation': 'Browser implementation', 'userAgent': 'User-Agent evidence', 'isolation': 'Cookies and storage', 'injection': 'JavaScript injection', 'externalBrowser': 'External browser', 'linkHistory': 'Link history', 'telemetry': 'Tracking and telemetry', 'miniApps': 'Mini apps', 'verifiedVersion': 'Last verified app version'}
 DEVICE_FIELDS = {
     "deviceFamily": "Device family",
+    "vehicleUse": "Vehicle use",
     "deviceMaker": "Device manufacturer",
     "integration": "Integration type",
     "firmware": "System or firmware",
@@ -206,6 +207,9 @@ def load_catalog():
             check_record(row, f"{key}.yaml entry {i}")
             require(("deviceFamily" in row.get("details", {})) == (key == "device-browsers"),
                     f"Check device family for {row['id']}")
+            require(("vehicleUse" in row.get("details", {})) ==
+                    (key == "device-browsers" and row["category"] == "Automotive"),
+                    f"Check vehicle use evidence for {row['id']}")
             require(("hostApp" in row.get("details", {})) == (key == "in-app-browsers"),
                     f"Check host application for {row['id']}")
             require(("citation" in row) == (key == "publications"), f"Check citation fields for {row['id']}")

@@ -114,7 +114,7 @@ INTRO = "Explore browser engines, profile management, automation, extensions and
 NOTES = {
     "browsers": "Compare engines, platform editions and release channels for desktop and mobile browsers.",
     "automation": "Browse automation libraries and agents by supported browsers and source model.",
-    "device-browsers": "Compare device browsers by TV platform, integration and model.",
+    "device-browsers": "Compare device browsers by platform, integration and model.",
     "in-app-browsers": "Explore how social and messaging apps open web links.",
     "cloud-browsers": "Explore hosted browsing environments and remote browser services.",
     "research-tools": "Find browser testing utilities, technical references and measurement projects.",

@@ -1765,3 +1765,19 @@ logos:
     reviewed: '2026-12-29'
     sha256: 352e221e2878c8acfd4d813e800931a5d8c973a69fc88b3014dedd53f24c17df
     usage: identification
+
+  chrome-automotive:
+    format: png
+    source: https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg=s256
+    reviewed: '2026-12-29'
+    sha256: e4f3a23bca201e513f335af30dc2b50178f385b2de2df6b362a770c59d15a1cc
+    usage: identification
+    note: Google Play Chrome product icon. The listing covers multiple device types.
+
+  vivaldi-automotive:
+    format: png
+    source: https://play-lh.googleusercontent.com/Mqe42B_EQQyjjCgonEYQgcFfsIoNoh4Qab33lrqKtjmnOW9kphTwoFba1Cm9mMCj4xyC2DghYB6k3razq4Rt=s256
+    reviewed: '2026-12-29'
+    sha256: 8f47fa7c64667b3bcf3a0d19aa08c8d262bda71d2d2bf0e61739c756d9236485
+    usage: identification
+    note: Vivaldi Browser on Automotive Google Play listing.
