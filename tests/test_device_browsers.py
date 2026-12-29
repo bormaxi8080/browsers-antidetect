@@ -191,3 +191,16 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertNotIn("consoleType", edge)
         with self.assertRaises(ValueError):
             catalog.check_details(dict(edge, handheldUse=""), "Handheld")
+
+    def test_handheld_application_types_and_export(self):
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        self.assertEqual(rows["ivanti-velocity-web"]["handheldType"], "Web client")
+        self.assertEqual(rows["ivanti-velocity-web"]["deviceMaker"], "")
+        self.assertIn("portal", rows["honeywell-enterprise-browser"]["handheldUse"])
+        self.assertEqual(rows["chrome-steam-deck"]["handheldType"], "Desktop browser")
+        self.assertEqual(rows["psp-browser"]["handheldType"], "")
+        self.assertIsNone(self.rows["datalogic-enterprise-browser"]["engine"])
+        with self.assertRaises(ValueError):
+            catalog.check_details(dict(self.rows["ivanti-velocity-web"]["details"], handheldType="Console"), "Client")

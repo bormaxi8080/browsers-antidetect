@@ -271,3 +271,7 @@ The handheld outline identifies a platform. Steam Deck profiles reuse local brow
 - [Firefox on Steam Deck](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox desktop mark.
 - [Google Chrome on Steam Deck](https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0) · Google · Chrome desktop mark.
 - [Microsoft Edge on Steam Deck](https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7) · Microsoft · Edge desktop mark.
+- [Zebra Enterprise Browser](https://play-lh.googleusercontent.com/hnsjqnsJRcJIhU6KeNSPc58RUDeojd8ZVJnjZzrJY-DSoBvLC-nw615AJwcwMa96kMiJLknEtm5FwnUzF-pY3w=s192) · Zebra Technologies · Google Play listing for com.zebra.mdna.enterprisebrowser.
+- [Datalogic Enterprise Browser](https://datalogic.github.io/img/homepage/home-browser.svg) · Datalogic · Official Enterprise Browser icon from the Datalogic technical documentation index.
+- [Honeywell Enterprise Browser](https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf) · Honeywell · Embedded Enterprise Browser icon from the Android user guide, printed page 8.
+- [Ivanti Velocity Web Client](https://play-lh.googleusercontent.com/jdmVm41_sQurZRREcNrv6yafRiFxiXl_FcOrVOklpthE7RmCZZAwAZWjYgdqCq9MlhoSMTeIsCrQGvDrO4xs1g=s192) · Ivanti · Velocity application icon from Google Play, package com.wavelink.velocity.

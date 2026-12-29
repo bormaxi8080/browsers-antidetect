@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.42.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.42.0) · 2026-12-29
+
+- Compare Zebra, Datalogic and Honeywell enterprise browsers with Ivanti Velocity web sessions on Android handhelds.
+
 ## [1.41.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.41.0) · 2026-12-29
 
 - Document Firefox, Chrome and Edge on Steam Deck with separate installation and support notes.

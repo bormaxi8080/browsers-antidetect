@@ -1623,6 +1623,7 @@
     - https://github.com/mozilla-firefox/firefox
     deviceFamily: Steam Deck
     integration: Installable
+    handheldType: Desktop browser
     handheldUse: In the August 2022 release, opening Firefox on the desktop for the first time prompted installation through Discover.
     deviceMaker: Valve
     firmware: SteamOS 3.3 release notes
@@ -1656,6 +1657,7 @@
     - https://store.steampowered.com/news/posts/?enddate=1659486521&feed=steam_community_announcements
     deviceFamily: Steam Deck
     integration: Installable
+    handheldType: Desktop browser
     handheldUse: The March notes describe installation from the non-Steam section of the Library. Check newer clients separately.
     deviceMaker: Valve
     firmware: March and August 2022 client notes
@@ -1686,7 +1688,134 @@
     - https://github.com/flathub/com.microsoft.Edge
     deviceFamily: Steam Deck
     integration: Installable
+    handheldType: Desktop browser
     handheldUse: Open Discover in Desktop Mode and select Edge under Web Browsers. A Steam shortcut can launch the installed package.
     deviceMaker: Valve
     repositoryScope: Community Flatpak packaging for the proprietary browser.
     model: Proprietary
+- id: zebra-enterprise-browser
+  name: Zebra Enterprise Browser
+  category: Handheld Device Browsers
+  website: https://techdocs.zebra.com/enterprise-browser/4-0/guide/about/
+  github: null
+  engine: Chromium-based Android WebView
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Zebra Technologies
+    summary: Zebra Enterprise Browser exposes scanners and printers to web applications. The 4.0 guide lists supported devices by Android release.
+    channels:
+    - Android APK
+    - Google Play
+    variants:
+    - platforms:
+      - Android
+      engine: Chromium-based Android WebView
+      javascript: null
+    sources:
+    - https://techdocs.zebra.com/enterprise-browser/4-0/guide/about/
+    - https://techdocs.zebra.com/enterprise-browser/4-0/guide/setup/
+    - https://techdocs.zebra.com/enterprise-browser/4-0/guide/compliance/
+    - https://play.google.com/store/apps/details?id=com.zebra.mdna.enterprisebrowser&hl=en_US&gl=US
+    deviceFamily: TC22, TC27, TC53 and TC58 (Android 14 examples)
+    integration: Installable
+    handheldUse: Launch a configured web app on the handheld. Its JavaScript can interact with the scanner through Zebra APIs.
+    deviceMaker: Zebra Technologies
+    handheldType: Enterprise browser
+    inputMethods: Touch and barcode scanner
+    firmware: Enterprise Browser 4.0 documentation
+- id: datalogic-enterprise-browser
+  name: Datalogic Enterprise Browser
+  category: Handheld Device Browsers
+  website: https://datalogic.github.io/browser/overview/
+  github: https://github.com/datalogic/browser-s2d
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Datalogic
+    summary: Datalogic restricts browsing to allowed sites. Its JavaScript interface gives web applications access to the barcode scanner.
+    channels:
+    - Android APK
+    - Google Play
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://datalogic.github.io/browser/overview/
+    - https://datalogic.github.io/
+    - https://github.com/datalogic/browser-s2d/releases
+    deviceFamily: Skorpio X5 and Memor 20 (Android 13 examples)
+    integration: Installable
+    handheldUse: The default Favorites screen lists sites for the operator. Check the device and firmware support table before deployment.
+    deviceMaker: Datalogic
+    repositoryScope: APK distribution and schema files. Browser source availability is unverified.
+    handheldType: Enterprise browser
+    inputMethods: Touch and barcode scanner
+- id: honeywell-enterprise-browser
+  name: Honeywell Enterprise Browser
+  category: Handheld Device Browsers
+  website: https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Honeywell
+    summary: Honeywell provides a managed web client for Android mobile computers. Its guide describes installation with Honeywell Launcher through Client Pack.
+    channels:
+    - Honeywell Client Pack
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf
+    - https://automation.honeywell.com/au/en/software/productivity-solutions/browsers-and-emulators/enterprise-browser
+    deviceFamily: CT60, CN80 and CT40 (Android guide examples)
+    integration: Installable
+    handheldUse: Open Enterprise Browser from All Apps. Use the action bar to choose a portal when multiple portals are enabled.
+    deviceMaker: Honeywell
+    handheldType: Enterprise browser
+    inputMethods: Touch and barcode scanner
+- id: ivanti-velocity-web
+  name: Ivanti Velocity Web Client
+  category: Handheld Device Browsers
+  website: https://play.google.com/store/apps/details?hl=en&id=com.wavelink.velocity
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Ivanti
+    summary: Velocity supports web applications and terminal sessions. This profile covers only its web host mode and barcode input.
+    channels:
+    - Google Play
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://play.google.com/store/apps/details?hl=en&id=com.wavelink.velocity
+    - https://help.ivanti.com/wl/help/en_US/Velocity/3.x/admin/whatsNew.htm
+    deviceFamily: Android industrial handhelds
+    integration: Installable
+    handheldUse: An operator works in a configured web session. Administrators can adapt the application layout and validate scanned data.
+    handheldType: Web client
+    inputMethods: Barcode scanner

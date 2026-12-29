@@ -1001,3 +1001,20 @@ test("Steam Deck filters and comparison keep package support separate", async ({
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("enterprise browser filters separate mixed clients and load handheld icons", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Handheld+Device+Browsers&platform=Android"
+  await page.goto(url)
+  const icons = page.locator(".card img.mark")
+  await expect(icons).toHaveCount(4)
+  await icons.evaluateAll(images => Promise.all(images.map(image => image.decode())))
+  await page.goto(url + "&handheldType=Enterprise+browser")
+  await expect(page.locator(".card")).toHaveCount(3)
+  await page.goto(url + "&handheldType=Web+client")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Ivanti Velocity")
+  await page.goto("./#compare?ids=zebra-enterprise-browser,datalogic-enterprise-browser,honeywell-enterprise-browser")
+  for (const value of ["Handheld application", "scanner", "Favorites", "portal"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

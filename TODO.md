@@ -36,7 +36,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify installed package versions and browser artwork on dated images. Check graphics acceleration, display sessions and profile persistence on hardware later. Review DietPi kiosk mode separately from desktop installation.
 - [x] Document three desktop browsers on Steam Deck. Keep handheld console records in Gaming Consoles.
 - [ ] Verify current SteamOS first-launch prompts, installed Flatpak revisions and per-user data retention on hardware. Check ROG Ally and Legion Go against vendor-specific guidance.
-- [ ] Cover handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [x] Distinguish Android enterprise browsers and Velocity web sessions from Steam Deck desktop packages.
+- [ ] Check current scanner SDKs, Android WebView versions and the reset of cookies and saved credentials between shifts on physical terminals. Confirm Honeywell and Datalogic rendering engines by package.
+- [ ] Review [Web Crawler for Flipper Zero](https://github.com/jblanked/WebCrawler-FlipperZero) as an HTTP client. Its documentation describes saving responses through external hardware. Establish interactive page navigation before classifying it as a browser. Review historical Palm and Pocket PC browsers separately.
+- [ ] Cover microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -315,6 +318,14 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Ivanti Velocity Web Client](https://play.google.com/store/apps/details?hl=en&id=com.wavelink.velocity) — Which web session data persists after operators switch host profiles?
+
+- [ ] [Honeywell Enterprise Browser](https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf) — Which cookies and cached pages are shared between portals on the same terminal?
+
+- [ ] [Datalogic Enterprise Browser](https://datalogic.github.io/browser/overview/) — Are site cookies removed when an administrator removes a URL from the allowed list?
+
+- [ ] [Zebra Enterprise Browser](https://techdocs.zebra.com/enterprise-browser/4-0/guide/about/) — Which site data survives returning to the start page when a shared TC22 changes hands?
 
 - [ ] [Microsoft Edge on Steam Deck](https://support.microsoft.com/en-us/edge/xbox-cloud-gaming-in-microsoft-edge-with-steam-deck) — Do a cloud gaming shortcut and normal browsing share the same Edge cookies?
 

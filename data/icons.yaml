@@ -2126,3 +2126,35 @@ logos:
     sha256: c1297d9d3b478a1f1a4015146a2d25a3ff260379963ca833cd4415f08471257b
     usage: identification
     note: Edge desktop mark.
+
+  zebra-enterprise-browser:
+    format: png
+    source: https://play-lh.googleusercontent.com/hnsjqnsJRcJIhU6KeNSPc58RUDeojd8ZVJnjZzrJY-DSoBvLC-nw615AJwcwMa96kMiJLknEtm5FwnUzF-pY3w=s192
+    reviewed: '2026-12-29'
+    sha256: 000a08e4ac74924a7837c2cd2dd90f7df5a02045efa6c72d09455374a16308b4
+    usage: identification
+    note: Google Play listing for com.zebra.mdna.enterprisebrowser.
+
+  datalogic-enterprise-browser:
+    format: svg
+    source: https://datalogic.github.io/img/homepage/home-browser.svg
+    reviewed: '2026-12-29'
+    sha256: 8ce485f16a71bf7744a5d2a1cfb552ed6b6cd530f040266b74ecdbac2d917f37
+    usage: identification
+    note: Official Enterprise Browser icon from the Datalogic technical documentation index.
+
+  honeywell-enterprise-browser:
+    format: png
+    source: https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf
+    reviewed: '2026-12-29'
+    sha256: 32c5fa8c4398cd0af4be4e432840c4f88b3b6a7da338fc26565ca00c9503b01c
+    usage: identification
+    note: Embedded Enterprise Browser icon from the Android user guide, printed page 8.
+
+  ivanti-velocity-web:
+    format: png
+    source: https://play-lh.googleusercontent.com/jdmVm41_sQurZRREcNrv6yafRiFxiXl_FcOrVOklpthE7RmCZZAwAZWjYgdqCq9MlhoSMTeIsCrQGvDrO4xs1g=s192
+    reviewed: '2026-12-29'
+    sha256: 80d9c94b9bd633d7370ed2b4791540bac82381d0e40a79b6a54a6b977fadd5a5
+    usage: identification
+    note: Velocity application icon from Google Play, package com.wavelink.velocity.

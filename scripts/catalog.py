@@ -71,6 +71,7 @@ DEVICE_FIELDS = {
     "displayAccess": "Web access on display",
     "boardSetup": "Browser installation",
     "handheldUse": "Handheld use",
+    "handheldType": "Handheld application",
     "deviceMaker": "Device manufacturer",
     "integration": "Integration type",
     "firmware": "System or firmware",
@@ -94,6 +95,9 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if "handheldUse" in info or "handheldType" in info:
+        require("handheldUse" in info and info.get("handheldType") in
+                ("Desktop browser", "Enterprise browser", "Web client"), f"{label} invalid handheld application")
     if "consoleType" in info:
         require(info["consoleType"] in ("Home console", "Handheld", "Hybrid"), f"{label} invalid console type")
     if DEVICE_FIELDS.keys() & info.keys():

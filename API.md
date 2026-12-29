@@ -64,4 +64,6 @@ Filter on `category=Single-Board Computer Browsers` and `platform=Raspberry Pi O
 
 Use `category=Handheld Device Browsers` and `platform=SteamOS` to find desktop packages for Steam Deck. The `handheldUse` field in details and CSV records device-specific launch or application behavior. Handheld consoles remain available under `category=Gaming Consoles` with `consoleType=Handheld`.
 
+For Android terminals, use `platform=Android` in the handheld category. Filter with `handheldType` (Desktop browser, Enterprise browser or Web client) to separate dedicated browsers from mixed-purpose clients.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

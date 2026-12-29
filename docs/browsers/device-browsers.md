@@ -450,6 +450,8 @@ Firefox is an optional DietPi desktop browser. DietPi lists ODROID-N2 among supp
 
 [Compare Steam Deck browsers](https://browsers.osintech.dev/#compare?ids=firefox-steam-deck,chrome-steam-deck,edge-steam-deck) · [Handheld consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles&consoleType=Handheld)
 
+[Compare Android enterprise browsers](https://browsers.osintech.dev/#compare?ids=zebra-enterprise-browser,datalogic-enterprise-browser,honeywell-enterprise-browser) · [Velocity web sessions](https://browsers.osintech.dev/#resource/ivanti-velocity-web)
+
 A Steam library shortcut can launch an independently installed package. Record the SteamOS and client versions, package source and launch mode separately. These profiles cover desktop browser packages. The Steam overlay and the integrated browsers on PSP, Vita and Nintendo handhelds have different scopes.
 
 ### Firefox on Steam Deck
@@ -469,3 +471,33 @@ Valve documented a Chrome installation fix in its March 2022 client update and a
 Microsoft describes a community-maintained Edge Flatpak. Microsoft does not officially support Edge on SteamOS. Open Discover in Desktop Mode and select Edge under Web Browsers. A Steam shortcut can launch the installed package.
 
 [Source 1](https://support.microsoft.com/en-us/edge/xbox-cloud-gaming-in-microsoft-edge-with-steam-deck) · [Source 2](https://github.com/flathub/com.microsoft.Edge)
+
+### Android terminals
+
+Start with the task the operator performs. Datalogic documents which sites an operator can visit. Honeywell can present a choice of application portals. Zebra exposes scanning and printing to web applications. Velocity can also open terminal sessions, so record the session type before comparing it with a browser.
+
+For a repeatable comparison record the device model, Android build, browser package, configured start page and scanner integration. An application returning to its start page does not establish that a previous user's cookies were cleared.
+
+### Zebra Enterprise Browser
+
+Zebra Enterprise Browser exposes scanners and printers to web applications. The 4.0 guide lists supported devices by Android release. Launch a configured web app on the handheld. Its JavaScript can interact with the scanner through Zebra APIs.
+
+[Source 1](https://techdocs.zebra.com/enterprise-browser/4-0/guide/about/) · [Source 2](https://techdocs.zebra.com/enterprise-browser/4-0/guide/setup/) · [Source 3](https://techdocs.zebra.com/enterprise-browser/4-0/guide/compliance/) · [Source 4](https://play.google.com/store/apps/details?id=com.zebra.mdna.enterprisebrowser&hl=en_US&gl=US)
+
+### Datalogic Enterprise Browser
+
+Datalogic restricts browsing to allowed sites. Its JavaScript interface gives web applications access to the barcode scanner. The default Favorites screen lists sites for the operator. Check the device and firmware support table before deployment.
+
+[Source 1](https://datalogic.github.io/browser/overview/) · [Source 2](https://datalogic.github.io/) · [Source 3](https://github.com/datalogic/browser-s2d/releases)
+
+### Honeywell Enterprise Browser
+
+Honeywell provides a managed web client for Android mobile computers. Its guide describes installation with Honeywell Launcher through Client Pack. Open Enterprise Browser from All Apps. Use the action bar to choose a portal when multiple portals are enabled.
+
+[Source 1](https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf) · [Source 2](https://automation.honeywell.com/au/en/software/productivity-solutions/browsers-and-emulators/enterprise-browser)
+
+### Ivanti Velocity Web Client
+
+Velocity supports web applications and terminal sessions. This profile covers only its web host mode and barcode input. An operator works in a configured web session. Administrators can adapt the application layout and validate scanned data.
+
+[Source 1](https://play.google.com/store/apps/details?hl=en&id=com.wavelink.velocity) · [Source 2](https://help.ivanti.com/wl/help/en_US/Velocity/3.x/admin/whatsNew.htm)
