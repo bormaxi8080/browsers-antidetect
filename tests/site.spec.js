@@ -1018,3 +1018,16 @@ test("enterprise browser filters separate mixed clients and load handheld icons"
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("local readers keep standalone and integrated Cardputer editions distinct", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Microcontroller+Browsers&deviceMaker=M5Stack&platform=ESP32-S3"
+  await page.goto(url + "&renderingMode=On+device")
+  await expect(page.locator(".card")).toHaveCount(2)
+  await page.goto(url + "&integration=Built-in")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("PaperOS Browser")
+  await page.goto("./#compare?ids=pip-arduino,paperweb,paperos-browser")
+  for (const value of ["Page processing", "joystick", "skips CSS", "redirect patterns"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

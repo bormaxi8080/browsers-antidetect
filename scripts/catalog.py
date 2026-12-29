@@ -58,7 +58,7 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
-PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV", "Android Automotive OS", "Tesla infotainment", "MBUX", "BMW iDrive", "PlayStation 3", "PlayStation 4", "PSP", "PS Vita", "Xbox", "Xbox 360", "Nintendo DS", "Nintendo DSi", "Nintendo 3DS", "New Nintendo 3DS", "Wii", "Meta Quest", "PICO", "Magic Leap 2", "Oculus Go", "Huawei VR Glass", "Huawei Vision Glass", "visionOS", "Windows Holographic", "Kindle Paperwhite", "Kobo eReader", "PocketBook Verse Pro", "Sony PRS-T2", "BOOX E Ink", "Echo Show", "Assistant display", "Family Hub", "LG StanbyME", "Station Duo Max", "Raspberry Pi OS", "Raspbian", "Armbian Debian", "Armbian Ubuntu", "DietPi", "SteamOS", "Wii U"}
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV", "Android Automotive OS", "Tesla infotainment", "MBUX", "BMW iDrive", "PlayStation 3", "PlayStation 4", "PSP", "PS Vita", "Xbox", "Xbox 360", "Nintendo DS", "Nintendo DSi", "Nintendo 3DS", "New Nintendo 3DS", "Wii", "Meta Quest", "PICO", "Magic Leap 2", "Oculus Go", "Huawei VR Glass", "Huawei Vision Glass", "visionOS", "Windows Holographic", "Kindle Paperwhite", "Kobo eReader", "PocketBook Verse Pro", "Sony PRS-T2", "BOOX E Ink", "Echo Show", "Assistant display", "Family Hub", "LG StanbyME", "Station Duo Max", "Raspberry Pi OS", "Raspbian", "Armbian Debian", "Armbian Ubuntu", "DietPi", "SteamOS", "ATmega328", "ESP32-S3", "Wii U"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine', 'cn': 'China'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
 IAB_FIELDS = {'hostApp': 'Host application', 'implementation': 'Browser implementation', 'userAgent': 'User-Agent evidence', 'isolation': 'Cookies and storage', 'injection': 'JavaScript injection', 'externalBrowser': 'External browser', 'linkHistory': 'Link history', 'telemetry': 'Tracking and telemetry', 'miniApps': 'Mini apps', 'verifiedVersion': 'Last verified app version'}
@@ -72,6 +72,8 @@ DEVICE_FIELDS = {
     "boardSetup": "Browser installation",
     "handheldUse": "Handheld use",
     "handheldType": "Handheld application",
+    "renderingMode": "Rendering mode",
+    "pageProcessing": "Page processing",
     "deviceMaker": "Device manufacturer",
     "integration": "Integration type",
     "firmware": "System or firmware",
@@ -95,6 +97,9 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if "renderingMode" in info or "pageProcessing" in info:
+        require("pageProcessing" in info and info.get("renderingMode") in
+                ("On device", "Gateway reader", "Remote display"), f"{label} invalid rendering mode")
     if "handheldUse" in info or "handheldType" in info:
         require("handheldUse" in info and info.get("handheldType") in
                 ("Desktop browser", "Enterprise browser", "Web client"), f"{label} invalid handheld application")
@@ -219,6 +224,9 @@ def load_catalog():
             check_record(row, f"{key}.yaml entry {i}")
             require(("deviceFamily" in row.get("details", {})) == (key == "device-browsers"),
                     f"Check device family for {row['id']}")
+            require(("renderingMode" in row.get("details", {})) ==
+                    (key == "device-browsers" and row["category"] == "Microcontroller Browsers"),
+                    f"Check rendering mode for {row['id']}")
             require(("handheldUse" in row.get("details", {})) ==
                     (key == "device-browsers" and row["category"] == "Handheld Device Browsers"),
                     f"Check handheld usage for {row['id']}")

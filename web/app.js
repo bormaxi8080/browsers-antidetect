@@ -242,6 +242,8 @@ const deviceFields = Object.entries({
   "boardSetup": "Browser installation",
   "handheldUse": "Handheld use",
   "handheldType": "Handheld application",
+  "renderingMode": "Rendering mode",
+  "pageProcessing": "Page processing",
   "deviceMaker": "Device manufacturer",
   "integration": "Integration type",
   "firmware": "System or firmware",

@@ -203,13 +203,13 @@ class IconTests(unittest.TestCase):
                 icons.check_svg(svg.encode(), "test")
 
     def test_readme_thumbnails_retain_provenance(self):
-        keys = {"browser-harness", "browser-harness-js", "browserbase-mcp-example"}
+        keys = {"browser-harness", "browser-harness-js", "browserbase-mcp-example", "paperweb"}
         rows = [r for r in self.rows if r["icon"].get("artwork") == "readme"]
         self.assertEqual({r["id"] for r in rows}, keys)
-        self.assertEqual(len({self.registry["logos"][k]["sha256"] for k in keys}), 3)
+        self.assertEqual(len({self.registry["logos"][k]["sha256"] for k in keys}), len(keys))
         for key in keys:
             meta = self.registry["logos"][key]
-            path = icons.MARKS / "automation" / (key + ".png")
+            path = icons.MARKS / next(r["group"] for r in rows if r["id"] == key) / (key + ".png")
             self.assertLess(path.stat().st_size, 100_000)
             for invalid in [{"artwork": "logo"}, {"note": ""}]:
                 with self.assertRaisesRegex(ValueError, "invalid artwork evidence"):

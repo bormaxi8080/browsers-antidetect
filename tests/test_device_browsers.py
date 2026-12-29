@@ -204,3 +204,14 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIsNone(self.rows["datalogic-enterprise-browser"]["engine"])
         with self.assertRaises(ValueError):
             catalog.check_details(dict(self.rows["ivanti-velocity-web"]["details"], handheldType="Console"), "Client")
+
+    def test_local_reader_editions(self):
+        standalone = self.rows["paperweb"]["details"]
+        integrated = self.rows["paperos-browser"]["details"]
+        self.assertEqual(standalone["renderingMode"], "On device")
+        self.assertEqual(integrated["integration"], "Built-in")
+        self.assertNotEqual(standalone["variants"], integrated["variants"])
+        self.assertEqual(self.rows["pip-arduino"]["icon"]["artwork"], "provider")
+        for field in ("pageProcessing", "renderingMode"):
+            with self.assertRaises(ValueError):
+                catalog.check_details({k: v for k, v in standalone.items() if k != field}, "Reader")

@@ -1819,3 +1819,110 @@
     handheldUse: An operator works in a configured web session. Administrators can adapt the application layout and validate scanned data.
     handheldType: Web client
     inputMethods: Barcode scanner
+- id: pip-arduino
+  name: PIP Micro Web Browser
+  category: Microcontroller Browsers
+  website: https://github.com/zigwart/PIP-Arduino-Web-Browser
+  github: https://github.com/zigwart/PIP-Arduino-Web-Browser
+  engine: PIP HTML renderer
+  license: CC-BY-4.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Chris Anderson
+    summary: PIP v0.7 is a 2014 Arduino browser with joystick navigation. It follows embedded links on a 320 × 240 display.
+    channels:
+    - Arduino sketch
+    variants:
+    - platforms:
+      - ATmega328
+      engine: PIP HTML renderer
+      javascript: null
+    sources:
+    - https://github.com/zigwart/PIP-Arduino-Web-Browser
+    - https://github.com/zigwart/PIP-Arduino-Web-Browser/blob/d3adb4a8ad370d61c0cf92bb86ef043876946d5c/README.md
+    deviceFamily: Arduino Uno
+    integration: Installable
+    renderingMode: On device
+    pageProcessing: The board renders plain HTML without images, CSS or JavaScript. A cache file resides on the SD card.
+    licenseNote: Attribution 4.0 as stated in the project README.
+    deviceMaker: Arduino
+    inputMethods: Analog joystick and button
+    hardwareRequirements: Wiz5100 Ethernet board, SD card and TFT display
+    scriptSupport: No JavaScript
+    lifecycle:
+    - Historical
+    supportSource: https://github.com/zigwart/PIP-Arduino-Web-Browser
+    supportNote: Historical v0.7 design from 2014. Current compatibility is unverified.
+- id: paperweb
+  name: PaperWeb
+  category: Microcontroller Browsers
+  website: https://github.com/Artem76228/PaperWeb
+  github: https://github.com/Artem76228/PaperWeb
+  engine: PaperWeb HTML reader
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Artem76228
+    summary: The final standalone version, 1.3.0, presents text and selectable links. The developer continued the browser in PaperOS.
+    channels:
+    - Firmware release
+    variants:
+    - platforms:
+      - ESP32-S3
+      engine: PaperWeb HTML reader
+      javascript: null
+    sources:
+    - https://github.com/Artem76228/PaperWeb
+    - https://github.com/Artem76228/PaperWeb/blob/94e4762fab9d795dbd0764144a47d0294e92e5db/README.md
+    deviceFamily: M5Stack Cardputer
+    integration: Installable
+    renderingMode: On device
+    pageProcessing: PaperWeb reads HTML as it arrives and skips CSS and JavaScript. Press D to save a text copy on SD.
+    deviceMaker: M5Stack
+    model: Open source
+    scriptSupport: No JavaScript
+    inputMethods: Cardputer keyboard
+    storage:
+    - Optional text copies on SD
+    releases: https://github.com/Artem76228/PaperWeb/releases
+- id: paperos-browser
+  name: PaperOS Browser
+  category: Microcontroller Browsers
+  website: https://github.com/Artem76228/PaperOS
+  github: https://github.com/Artem76228/PaperOS
+  engine: PaperOS HTML and CSS layout
+  license: GPL-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Artem76228
+    summary: The integrated PaperOS browser supports three tabs with separate navigation histories, bookmarks and find-in-page.
+    channels:
+    - PaperOS firmware
+    variants:
+    - platforms:
+      - ESP32-S3
+      engine: PaperOS HTML and CSS layout
+      javascript: null
+    sources:
+    - https://github.com/Artem76228/PaperOS
+    - https://github.com/Artem76228/PaperOS/blob/9f021cfb0bf45be5c5cafd9822a5675cbee443e9/README.md
+    - https://docs.m5stack.com/en/core/Cardputer
+    deviceFamily: M5Stack Cardputer
+    integration: Built-in
+    renderingMode: On device
+    pageProcessing: The layout engine handles selected CSS rules. It recognizes certain redirect patterns without running website JavaScript.
+    deviceMaker: M5Stack
+    model: Open source
+    inputMethods: Cardputer keyboard
+    storage:
+    - Saved pages and downloaded images on SD
+    scriptSupport: Redirect pattern matching only

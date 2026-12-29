@@ -66,4 +66,6 @@ Use `category=Handheld Device Browsers` and `platform=SteamOS` to find desktop p
 
 For Android terminals, use `platform=Android` in the handheld category. Filter with `handheldType` (Desktop browser, Enterprise browser or Web client) to separate dedicated browsers from mixed-purpose clients.
 
+Use `category=Microcontroller Browsers` with `renderingMode` (On device, Gateway reader or Remote display). Read `pageProcessing` for the division of work and any optional intermediaries. Both fields appear in record details and CSV. The platform identifies the microcontroller family.
+
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

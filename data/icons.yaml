@@ -2158,3 +2158,29 @@ logos:
     sha256: 80d9c94b9bd633d7370ed2b4791540bac82381d0e40a79b6a54a6b977fadd5a5
     usage: identification
     note: Velocity application icon from Google Play, package com.wavelink.velocity.
+
+  pip-arduino:
+    format: ico
+    source: https://cdn.arduino.cc/header-footer/prod/assets/favicon-arduino/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: bf4aa1b9351677d2e88dd5c074e64f85844607092d9c7a5ea1c2eaf805027b56
+    usage: identification
+    note: Arduino platform mark. A separate PIP logo is unverified.
+    artwork: provider
+
+  paperweb:
+    format: png
+    source: https://raw.githubusercontent.com/Artem76228/PaperWeb/94e4762fab9d795dbd0764144a47d0294e92e5db/paper_3526119.bmp
+    reviewed: '2026-12-30'
+    sha256: 8b19c2df7a6817a4f17d1fa5d337915d0d2d05597d649121c0024fbb1f491fa8
+    usage: identification
+    note: Standalone browser screenshot from the v1.3.0 README. Static BMP converted to PNG.
+    artwork: readme
+
+  paperos-browser:
+    format: png
+    source: https://raw.githubusercontent.com/Artem76228/PaperOS/9f021cfb0bf45be5c5cafd9822a5675cbee443e9/PaperOS_photos/20260723_124152.jpg
+    reviewed: '2026-12-30'
+    sha256: a422d36751586273ae70f39cb6f156a007bd7c379c0beb32a5080f2879ce96c5
+    usage: identification
+    note: PaperWeb launcher tile extracted from the official PaperOS desktop photo.

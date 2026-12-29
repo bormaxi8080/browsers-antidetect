@@ -205,6 +205,9 @@
   "web/assets/marks/device-browsers/nintendo-ds-browser.png": "2c26080da8d4a46850582db2cc03d77b9163e789430134939dd9b44aca1403a0",
   "web/assets/marks/device-browsers/nintendo-dsi-browser.png": "c96ac5f5f43d6107421a6f795f0f65ecad04278a55a58b9f1258a1ed0331f728",
   "web/assets/marks/device-browsers/odin-vidaa.png": "66786e4a9153afc2a3686d6161314067198aee1c6730eedb4a76e893dd8244b2",
+  "web/assets/marks/device-browsers/paperos-browser.png": "a422d36751586273ae70f39cb6f156a007bd7c379c0beb32a5080f2879ce96c5",
+  "web/assets/marks/device-browsers/paperweb.png": "8b19c2df7a6817a4f17d1fa5d337915d0d2d05597d649121c0024fbb1f491fa8",
+  "web/assets/marks/device-browsers/pip-arduino.ico": "bf4aa1b9351677d2e88dd5c074e64f85844607092d9c7a5ea1c2eaf805027b56",
   "web/assets/marks/device-browsers/pocketbook-browser.png": "433381f2a0f0bacc642eada43985657d4d337d6606853b72800fe2870255725e",
   "web/assets/marks/device-browsers/ps3-browser.png": "d4333694f718e0f16d0f9e2837bf373f25723e2882fe104e1372e753ca847728",
   "web/assets/marks/device-browsers/ps4-browser.png": "80a2dcdc89e4ab305097cc3906204f3a57831e2ef99c14c2aa8d1031c75548fd",
@@ -319,7 +322,7 @@
   "web/assets/marks/scraping/trafilatura.png": "0fb40d18a517110d1e7c3c249a5d5574bb9c495f26cf4ffc605aa5fd286e95e2",
   "web/assets/marks/scraping/xberg.png": "d3fa54ee3e77b4befe93692ea75c5356de01cc29b71f1175feeebf92b1bdddc9",
   "web/assets/marks/scraping/zapier.ico": "733fdd5c9e5b3020cbae07b0f9f6b0e21653b4975b400f8fe230c2a4e10f931a",
-  "web/assets/platforms.svg": "b4494a242be580c499d3c2dcfcf1169b4374f96af5e2c21e4c6a0e446e534c69",
+  "web/assets/platforms.svg": "67a04af454731d01fab69b01ef92b012101f339bf9c36d83a8cea4f20ff06b50",
   "web/assets/rom-LICENSE.txt": "8a9bbceb93602dfb736d08c6a1a9133bf9304f132c9c3d4f393a189f58928ddb",
   "web/brand.svg": "58a87c8e5b197952de7a0b67feb8c51484172fc4f25266d59a53598ed4cdf177"
 }

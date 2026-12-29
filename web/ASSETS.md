@@ -275,3 +275,11 @@ The handheld outline identifies a platform. Steam Deck profiles reuse local brow
 - [Datalogic Enterprise Browser](https://datalogic.github.io/img/homepage/home-browser.svg) · Datalogic · Official Enterprise Browser icon from the Datalogic technical documentation index.
 - [Honeywell Enterprise Browser](https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf) · Honeywell · Embedded Enterprise Browser icon from the Android user guide, printed page 8.
 - [Ivanti Velocity Web Client](https://play-lh.googleusercontent.com/jdmVm41_sQurZRREcNrv6yafRiFxiXl_FcOrVOklpthE7RmCZZAwAZWjYgdqCq9MlhoSMTeIsCrQGvDrO4xs1g=s192) · Ivanti · Velocity application icon from Google Play, package com.wavelink.velocity.
+
+## Microcontroller Browsers
+
+The chip outline represents the platform. The following notes distinguish launcher artwork, project screenshots and board branding.
+
+- [PIP Micro Web Browser](https://cdn.arduino.cc/header-footer/prod/assets/favicon-arduino/favicon.ico) · Chris Anderson · Arduino platform mark. A separate PIP logo is unverified.
+- [PaperWeb](https://raw.githubusercontent.com/Artem76228/PaperWeb/94e4762fab9d795dbd0764144a47d0294e92e5db/paper_3526119.bmp) · Artem76228 · Standalone browser screenshot from the v1.3.0 README. Static BMP converted to PNG.
+- [PaperOS Browser](https://raw.githubusercontent.com/Artem76228/PaperOS/9f021cfb0bf45be5c5cafd9822a5675cbee443e9/PaperOS_photos/20260723_124152.jpg) · Artem76228 · PaperWeb launcher tile extracted from the official PaperOS desktop photo.

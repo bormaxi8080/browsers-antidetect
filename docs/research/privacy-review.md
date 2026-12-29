@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 314 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 317 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 102 |
+| Open question | 105 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -97,6 +97,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) | Open question | Which items persist on the SD card after history deletion? |
 | [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) | Open question | Which browser preferences persist across console profiles? |
 | [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) | Open question | Which origin data is shared across Wii U users? |
+| [PaperOS Browser](https://github.com/Artem76228/PaperOS) | Open question | Which tab histories persist after a reboot and what remains on the SD card? |
+| [PaperWeb](https://github.com/Artem76228/PaperWeb) | Open question | Are saved text copies still readable after deleting bookmarks? |
+| [PIP Micro Web Browser](https://github.com/zigwart/PIP-Arduino-Web-Browser) | Open question | Which page contents remain in CACHE.HTM after power loss? |
 | [Ivanti Velocity Web Client](https://play.google.com/store/apps/details?hl=en&id=com.wavelink.velocity) | Open question | Which web session data persists after operators switch host profiles? |
 | [Honeywell Enterprise Browser](https://automation.honeywell.com/content/dam/honeywell-edam/sps/ppr/en-us/public/products/mobile-computers/common/documents2/sps-ppr-935-098.pdf) | Open question | Which cookies and cached pages are shared between portals on the same terminal? |
 | [Datalogic Enterprise Browser](https://datalogic.github.io/browser/overview/) | Open question | Are site cookies removed when an administrator removes a URL from the allowed list? |

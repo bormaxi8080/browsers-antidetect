@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Handheld Device Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Handheld+Device+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Handheld Device Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Handheld+Device+Browsers) · [Microcontroller Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Microcontroller+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -501,3 +501,29 @@ Honeywell provides a managed web client for Android mobile computers. Its guide 
 Velocity supports web applications and terminal sessions. This profile covers only its web host mode and barcode input. An operator works in a configured web session. Administrators can adapt the application layout and validate scanned data.
 
 [Source 1](https://play.google.com/store/apps/details?hl=en&id=com.wavelink.velocity) · [Source 2](https://help.ivanti.com/wl/help/en_US/Velocity/3.x/admin/whatsNew.htm)
+
+## Microcontroller Browsers
+
+[Compare local readers](https://browsers.osintech.dev/#compare?ids=pip-arduino,paperweb,paperos-browser)
+
+Follow a link and ask which machine reads the HTML. On a local reader the board turns the response into text or a layout. A gateway reader receives a document prepared elsewhere. A remote display receives pixels. The rendering mode alone cannot tell you which systems receive a URL.
+
+These profiles describe publisher documentation and static project files. They do not establish performance, current site compatibility or behavior on physical boards.
+
+### PIP Micro Web Browser
+
+PIP v0.7 is a 2014 Arduino browser with joystick navigation. It follows embedded links on a 320 × 240 display. The board renders plain HTML without images, CSS or JavaScript. A cache file resides on the SD card.
+
+[Source 1](https://github.com/zigwart/PIP-Arduino-Web-Browser) · [Source 2](https://github.com/zigwart/PIP-Arduino-Web-Browser/blob/d3adb4a8ad370d61c0cf92bb86ef043876946d5c/README.md)
+
+### PaperWeb
+
+The final standalone version, 1.3.0, presents text and selectable links. The developer continued the browser in PaperOS. PaperWeb reads HTML as it arrives and skips CSS and JavaScript. Press D to save a text copy on SD.
+
+[Source 1](https://github.com/Artem76228/PaperWeb) · [Source 2](https://github.com/Artem76228/PaperWeb/blob/94e4762fab9d795dbd0764144a47d0294e92e5db/README.md)
+
+### PaperOS Browser
+
+The integrated PaperOS browser supports three tabs with separate navigation histories, bookmarks and find-in-page. The layout engine handles selected CSS rules. It recognizes certain redirect patterns without running website JavaScript.
+
+[Source 1](https://github.com/Artem76228/PaperOS) · [Source 2](https://github.com/Artem76228/PaperOS/blob/9f021cfb0bf45be5c5cafd9822a5675cbee443e9/README.md) · [Source 3](https://docs.m5stack.com/en/core/Cardputer)
