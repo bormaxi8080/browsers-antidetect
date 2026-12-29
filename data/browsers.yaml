@@ -152,6 +152,7 @@
   article: docs/browsers/directory.md
   inventory: ["B075"]
   details:
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     releases: "https://get.geo.opera.com/pub/opera_gx/"
     channels: ["Desktop release"]
     storage: ["Optional sync"]
@@ -160,7 +161,7 @@
     summary: "Opera edition with controls for memory, processor use and visual customization. Early Bird is a settings switch for trying upcoming features within GX."
     advisoryType: Telemetry or logs
     advisory: "Ad personalization can use an installation ID and broad browsing interests with consent."
-    sources: ["https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/", "https://www.chromium.org/blink/", "https://www.opera.com/gx/features", "https://blogs.opera.com/news/2026/06/step-into-summer-with-a-massive-update-from-gx/"]
+    sources: ["https://www.opera.com/download", "https://www.opera.com/gx/compare/chrome", "https://www.chromium.org/developers/how-tos/getting-around-the-chrome-source-code/", "https://blogs.opera.com/news/2026/07/data-privacy-opera-gx/", "https://www.chromium.org/blink/", "https://www.opera.com/gx/features", "https://blogs.opera.com/news/2026/06/step-into-summer-with-a-massive-update-from-gx/"]
 
 - id: vivaldi
   name: Vivaldi
@@ -351,7 +352,7 @@
     summary: "Minimal mobile browser with a prominent control for clearing browsing data."
     advisoryType: Telemetry or logs
     advisory: "Firefox Focus reports a daily usage ping with limited technical and interaction data."
-    sources: ["https://www.mozilla.org/en-US/privacy/firefox-focus/", "https://github.com/mozilla-firefox/firefox/tree/main/mobile/android/focus-android", "https://github.com/mozilla-mobile/firefox-ios", "https://firefox-source-docs.mozilla.org/mobile/android/focus-android/"]
+    sources: ["https://hacks.mozilla.org/2018/09/focus-with-geckoview/", "https://www.mozilla.org/en-US/privacy/firefox-focus/", "https://github.com/mozilla-firefox/firefox/tree/main/mobile/android/focus-android", "https://github.com/mozilla-mobile/firefox-ios", "https://firefox-source-docs.mozilla.org/mobile/android/focus-android/"]
 
 - id: onion-browser
   name: "Onion Browser"
@@ -746,7 +747,7 @@
     summary: "Retired desktop workspace browser. The publisher directs users to Dia and provides data export guidance."
     advisoryType: Historical finding
     advisory: "Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users."
-    sources: ["https://arc.net/blog/investing-in-security", "https://www.chromium.org/blink/", "https://resources.arc.net/hc/en-us/articles/19434846038935-Privacy-Security"]
+    sources: ["https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes", "https://arc.net/blog/investing-in-security", "https://www.chromium.org/blink/", "https://resources.arc.net/hc/en-us/articles/19434846038935-Privacy-Security"]
 
 - id: qutebrowser
   name: qutebrowser

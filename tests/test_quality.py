@@ -15,7 +15,7 @@ class QualityTests(unittest.TestCase):
     def test_scope_and_review_differ(self):
         self.assertEqual(self.by_id["the-hound"]["quality"]["channels"], "Unknown")
         self.assertEqual(self.by_id["yandex-search"]["quality"]["storage"], "Not applicable")
-        self.assertEqual(self.by_id["morelogin"]["quality"]["variants"], "Not reviewed")
+        self.assertEqual(self.by_id["blisk"]["quality"]["variants"], "Not reviewed")
         self.assertEqual(self.by_id["arc"]["quality"]["channels"], "Not applicable")
         self.assertEqual(self.by_id["arc"]["quality"]["variants"], "Documented")
 

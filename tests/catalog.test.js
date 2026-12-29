@@ -139,3 +139,14 @@ test("every static resource has its own canonical URL, social metadata and sitem
     assert.ok(sitemap.includes(">" + url + "<"), id)
   }
 })
+
+test("download platforms stay distinct from profile choices", () => {
+  const gx = records.filter(r => r.id === "opera-gx")
+  const more = records.filter(r => r.id === "morelogin")
+  for (const platform of ["Windows", "macOS", "Linux"]) {
+    assert.equal(select(gx, {platform, engine:"Blink", runtime:"V8"}).length, 1)
+    assert.equal(select(more, {platform}).length, 1)
+    assert.equal(select(more, {platform, engine:"Blink"}).length, 0)
+  }
+  assert.equal(select(more, {platform:"Android"}).length, 0)
+})

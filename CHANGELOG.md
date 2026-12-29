@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Document desktop editions for Opera GX and MoreLogin. Link Firefox Focus engine history and reconcile the Arc retirement notice.
+
 - Add field coverage to cards, filters, comparisons and exports. Publish a quality page with review dates and group totals.
 
 - Link every topic icon to its source and distinguish intentional reference symbols from outstanding artwork requests.

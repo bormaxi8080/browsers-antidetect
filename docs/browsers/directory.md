@@ -131,3 +131,9 @@ The executable contains the identifier `mozilla/icecat`. The accompanying `appli
 A report says “broken in DuckDuckGo.” Start with the operating system. DuckDuckGo’s [platform comparison](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections) describes WebKit behavior on Mac and Android WebView behavior on Android. Record the app release and system version before comparing the result with another browser.
 
 [Family tree](family-tree.md) · [Engine matrix](engine-matrix.md) · [Look up a version](releases.md) · [Identify the engine](engines-and-products.md) · [Compare browser-visible signals](../fingerprinting/browser-signals.md)
+
+## Edition checks on 29 December 2026
+
+[Opera GX desktop downloads](https://www.opera.com/download) list Windows, macOS and Linux. Opera [identifies Chromium](https://www.opera.com/gx/compare/chrome) as the desktop base. Blink and V8 describe the [upstream architecture](https://www.chromium.org/developers/how-tos/getting-around-the-chrome-source-code/). No binary was inspected. Mobile builds are outside this mapping.
+
+Mozilla [documents the transition to GeckoView](https://hacks.mozilla.org/2018/09/focus-with-geckoview/) for Firefox Focus on Android. This is historical engine evidence. The [Android project](https://github.com/mozilla-firefox/firefox/tree/main/mobile/android/focus-android) and [iOS project](https://github.com/mozilla-mobile/firefox-ios) have separate release histories.

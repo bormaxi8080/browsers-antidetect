@@ -257,6 +257,7 @@
   article: docs/antidetect/directory.md
   inventory: []
   details:
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null, "javascript": null}]
     channels: ["Numbered releases (version log)"]
     releases: "https://support.morelogin.com/en/collections/10925292-version-log"
     publisher: "MoreLogin"
@@ -265,7 +266,7 @@
     summary: "Combines managed browser profiles, team permissions and hosted mobile devices."
     advisoryType: Access or retention
     advisory: "Cookie synchronization can save generated cookies when a profile closes."
-    sources: ["https://support.morelogin.com/en/articles/10198603-setting-center", "https://support.morelogin.com/en/articles/10137636-quick-create", "https://www.chromium.org/blink/", "https://support.morelogin.com/en/collections/10925292-version-log", "https://support.morelogin.com/en/articles/17763887-october-2026"]
+    sources: ["https://www.morelogin.com/download/", "https://support.morelogin.com/en/articles/10198603-setting-center", "https://support.morelogin.com/en/articles/10137636-quick-create", "https://www.chromium.org/blink/", "https://support.morelogin.com/en/collections/10925292-version-log", "https://support.morelogin.com/en/articles/17763887-october-2026"]
 
 - id: camoucat
   name: Camoucat

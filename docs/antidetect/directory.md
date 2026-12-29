@@ -46,3 +46,7 @@ Suppose a team wants a reviewer to reopen a synthetic research session on anothe
 For each product record the browser and manager versions, OS, storage mode, who can read and update the profile, what happens on closure, and the deletion or retention evidence. Label any missing answer *unknown*. Keep claims about isolation, compatibility and linkability in separate rows.
 
 [Compare four storage policies in depth](profile-boundaries.md) · [Read a fingerprinting study](../fingerprinting/reading-a-study.md) · [Browse general-purpose browsers](../browsers/directory.md)
+
+### MoreLogin platform scope
+
+On 29 December 2026 the [download page](https://www.morelogin.com/download/) listed Windows, macOS and Linux clients. [Profile settings](https://support.morelogin.com/en/articles/10137636-quick-create) describe browser choices and selectable operating systems. A profile setting does not establish which engine ships on a particular host. The catalog lists host platforms and leaves their engine and runtime fields open.

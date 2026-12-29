@@ -14,6 +14,6 @@ A support deadline, an obsolete engine generation and a quiet release feed are d
 
 **Bromite.** The project lists [108.0.5359.156](https://github.com/bromite/bromite/releases/tag/108.0.5359.156) dated 19 December 2022. Its [release history](https://github.com/bromite/bromite/releases) and repository archive flag were checked separately. GitHub did not mark the repository archived at review time. The reason for a release gap remains unknown. [Cromite](https://github.com/uazo/cromite) identifies itself as a fork. This alone cannot transfer maintenance guarantees between the projects.
 
-**Arc.** The [publisher's notice](https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect) schedules the macOS and Windows shutdown for 22 December 2026. Record that date as planned. Keep the [ownership change](ownership.md) separate and check for a subsequent notice before marking the transition complete.
+**Arc.** The [publisher's notice](https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect) schedules the macOS and Windows shutdown for 22 December 2026. On 29 December 2026 the [farewell page](https://arc.net/) confirmed retirement and directed users to Dia. The notice establishes the planned date only. See the [macOS Chromium release history](https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes) and the separate [ownership change](ownership.md).
 
 [Release timeline](timeline.md) · [Maintenance review](update-maintenance.md)

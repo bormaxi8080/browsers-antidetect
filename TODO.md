@@ -141,13 +141,14 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 - [x] Publish [field coverage by group](https://browsers.osintech.dev/#quality), show coverage on each card and export field states.
 - [ ] Refine the group rules for individual specialties. Track field evidence and review coverage regressions against dated snapshots in CI.
 - [x] Keep platform, engine and runtime in the same edition for strict filtering. Test Firefox Focus with and without a platform filter.
-- [ ] Verify platform, edition, publisher, rendering engine and JavaScript runtime against dated primary sources. Prioritize Firefox Focus on Android, Opera GX and MoreLogin on Windows, and Arc on macOS. Existing variants for Firefox Focus and Arc still need a dated source check. Opera GX and MoreLogin lack structured editions.
+- [x] Check Firefox Focus for Android, Arc for macOS and Opera GX desktop against publisher documentation. Record [MoreLogin host platforms](docs/antidetect/directory.md#morelogin-platform-scope) separately from selectable profile settings.
+- [ ] Seek an edition-specific MoreLogin host and kernel compatibility table. Leave engine and runtime pairs unassigned until then. Defer installation and binary checks for desktop and mobile variants.
 - [ ] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
 - [x] Publish **Data Quality & Freshness** with the latest editorial review, per-record dates, stale entries, field coverage and a changelog link.
 - [ ] Add the last catalog change date, unavailable sources, per-record correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
 - [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.
 
-The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 43 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).
+The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 44 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).
 
 Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json) at v1.8.1. These are counts of populated fields before applicability review.
 
@@ -168,7 +169,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [ ] Work through the [original ID batches](#first-review-after-0120). Cover 360 Extreme Browser, AOL Desktop Gold, CCleaner Browser, Comodo IceDragon, browsers.fyi, Browsers.wiki and Wannabrowser. Keep historical and current editions separate.
 - [ ] Review AIL Project, SpiderSuite, hrequests, Oxylabs, Scrapfly, Thordata, Web-Use, ZennoLab, HeroBaza, Melissa, Monstro and the remaining leads in the tracker. Resolve the [four extension identities](#web-intelligence) and the [B030 package question](#managed-profiles).
 - [ ] Record a decision per occurrence. Published needs a cited guide link, merged needs a canonical ID, historical needs a dated record, excluded needs a reason and pending needs an open question. Keep partial coverage visible until the outstanding component is resolved. Preserve original IDs and validate totals without double counting.
-- [ ] Recheck [Arc](docs/browsers/graveyard.md) after 22 December 2026 and investigate Bromite and Comodo IceDragon. Preserve announced dates and distinguish confirmed shutdowns from gaps in release history.
+- [x] Confirm [Arc desktop retirement](docs/browsers/graveyard.md) from the farewell notice.
+- [ ] Investigate Bromite and Comodo IceDragon. Preserve announced dates and distinguish confirmed shutdowns from gaps in release history.
 
 ### 1.11.0 — Product Profiles
 
