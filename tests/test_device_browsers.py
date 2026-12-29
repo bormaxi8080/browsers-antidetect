@@ -104,3 +104,12 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("Historical", self.rows["firefox-reality"]["details"]["lifecycle"])
         with self.assertRaises(ValueError):
             catalog.check_details(dict(wolvic, xrSupport=""), "XR")
+
+    def test_headset_evidence_survives_csv(self):
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        self.assertIn("immersive-vr", rows["safari-visionos"]["xrSupport"])
+        self.assertIn("discontinued", rows["edge-hololens"]["xrSupport"])
+        self.assertIn("OculusBrowser", rows["meta-quest-browser"]["deviceUserAgent"])
+        self.assertEqual(rows["ps4-browser"]["xrSupport"], "")

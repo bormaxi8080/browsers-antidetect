@@ -19,6 +19,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify remaining online compatibility, storage behavior and regional agent strings by firmware in a later lab review. [Nintendo Switch](https://www.nintendo.com/ph/support/qa/detail/34190) has no general browser according to Nintendo. Review restricted system views and Switch 2 separately.
 - [x] Document Firefox Reality and Wolvic with edition-specific XR evidence.
 - [ ] Check Lynx builds and regional stores separately. Verify headset permissions, passthrough and storage on hardware in a later review.
+- [x] Compare Meta Quest Browser, Safari on visionOS and Edge on HoloLens 2.
+- [ ] Check PICO Browser, Samsung Internet for Gear VR, Android XR Chrome and VIVE Browser against first-party package and retirement records. Seek higher-resolution headset-specific artwork and verify current immersive modes separately by build.
 - [ ] Review e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -298,6 +300,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Microsoft Edge for HoloLens 2](https://learn.microsoft.com/en-us/hololens/hololens-new-edge) — Which legacy site permissions survive the first-launch import?
+
+- [ ] [Safari for Apple Vision Pro](https://support.apple.com/guide/apple-vision-pro/browse-the-web-tan714802d1a/visionos) — Which site permissions persist after leaving an immersive session?
+
+- [ ] [Meta Quest Browser](https://www.meta.com/experiences/browser/1916519981771802/) — Which headset events remain after disabling Browser analytics?
 
 - [ ] [Wolvic](https://wolvic.com/en/) — Do the Gecko and Chromium packages share permissions or site data on Quest?
 

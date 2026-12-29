@@ -49,4 +49,6 @@
 <symbol id="Oculus-Go" viewBox="0 0 24 24"><path d="M5 6h14q3 0 3 4v5q0 3-3 3h-3l-4-4-4 4H5q-3 0-3-3v-5q0-4 3-4zM6 11h2m8 0h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
 <symbol id="Huawei-VR-Glass" viewBox="0 0 24 24"><path d="M5 6h14q3 0 3 4v5q0 3-3 3h-3l-4-4-4 4H5q-3 0-3-3v-5q0-4 3-4zM6 11h2m8 0h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
 <symbol id="Huawei-Vision-Glass" viewBox="0 0 24 24"><path d="M5 6h14q3 0 3 4v5q0 3-3 3h-3l-4-4-4 4H5q-3 0-3-3v-5q0-4 3-4zM6 11h2m8 0h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
+<symbol id="visionOS" viewBox="0 0 24 24"><path d="M5 6h14q3 0 3 4v5q0 3-3 3h-3l-4-4-4 4H5q-3 0-3-3v-5q0-4 3-4zM6 11h2m8 0h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
+<symbol id="Windows-Holographic" viewBox="0 0 24 24"><path d="M5 6h14q3 0 3 4v5q0 3-3 3h-3l-4-4-4 4H5q-3 0-3-3v-5q0-4 3-4zM6 11h2m8 0h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
 </svg>

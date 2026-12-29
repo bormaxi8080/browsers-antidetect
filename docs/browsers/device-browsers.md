@@ -255,6 +255,8 @@ The Wii U browser supports tabs and GamePad navigation. Nintendo documents parti
 
 [Compare Firefox Reality and Wolvic](https://browsers.osintech.dev/#compare?ids=firefox-reality,wolvic)
 
+[Compare Quest, Vision Pro and HoloLens 2](https://browsers.osintech.dev/#compare?ids=meta-quest-browser,safari-visionos,edge-hololens)
+
 Check the headset and package together. For example, the Wolvic download table lists both engines for Quest 3 and a Chromium package for Magic Leap 2. A working page in a floating window tells you little about immersive rendering, hand input or camera permissions.
 
 ### Firefox Reality
@@ -268,3 +270,23 @@ Mozilla published this VR browser for headsets including Oculus Go. Igalia conti
 Wolvic offers separate Gecko and Chromium packages. The download page excludes mainland China for the listed Huawei builds. Igalia documents AR support in the Chromium edition.
 
 [Source 1](https://wolvic.com/en/) · [Source 2](https://www.wolvic.com/dl/) · [Source 3](https://www.wolvic.com/en/faq/) · [Source 4](https://github.com/Igalia/wolvic)
+
+### Meta Quest Browser
+
+Open Browser from Apps in Navigator. Meta documents multiple windows, tabs and bookmarks. Check WebXR features at runtime before offering immersive sessions. The browser identifier alone cannot confirm support.
+
+[Source 1](https://www.meta.com/experiences/browser/1916519981771802/) · [Source 2](https://developers.meta.com/vr/documentation/web/browser-specs/) · [Source 3](https://developers.meta.com/vr/documentation/web/webxr-overview/) · [Source 4](https://www.meta.com/en-gb/help/quest/1095931284237787/)
+
+Meta’s [sharing settings](https://www.meta.com/en-gb/help/quest/1095931284237787/) describe usage statistics and crash reports as enabled by default. Turning off Analytics also affects apps using Browser. Device-level collection has separate controls.
+
+### Safari for Apple Vision Pro
+
+Safari 18 on visionOS 2 introduced immersive VR sessions in the browser. WebXR immersive-vr supports transient-pointer input. Look at a target and pinch to select it.
+
+[Source 1](https://support.apple.com/guide/apple-vision-pro/browse-the-web-tan714802d1a/visionos) · [Source 2](https://webkit.org/blog/15865/webkit-features-in-safari-18-0/)
+
+### Microsoft Edge for HoloLens 2
+
+Windows Holographic 21H1 introduced Chromium-based Edge on HoloLens 2. First launch imports legacy Edge settings and data. Microsoft documents the WebXR AR module from Edge 91 and hand input from Edge 93. Microsoft has discontinued WebXR support in Windows Mixed Reality.
+
+[Source 1](https://learn.microsoft.com/en-us/hololens/hololens-new-edge) · [Source 2](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/javascript/webxr-overview)

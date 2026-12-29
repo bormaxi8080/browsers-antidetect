@@ -895,3 +895,95 @@
     xrSupport: Igalia documents AR support in the Chromium edition.
     releases: https://www.wolvic.com/dl/
     model: Open source
+- id: meta-quest-browser
+  name: Meta Quest Browser
+  category: VR / AR Browsers
+  website: https://www.meta.com/experiences/browser/1916519981771802/
+  github: null
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Meta
+    summary: Open Browser from Apps in Navigator. Meta documents multiple windows, tabs and bookmarks.
+    channels:
+    - Meta Store
+    variants:
+    - platforms:
+      - Meta Quest
+      engine: Chromium
+      javascript: null
+    sources:
+    - https://www.meta.com/experiences/browser/1916519981771802/
+    - https://developers.meta.com/vr/documentation/web/browser-specs/
+    - https://developers.meta.com/vr/documentation/web/webxr-overview/
+    - https://www.meta.com/en-gb/help/quest/1095931284237787/
+    deviceFamily: Meta Quest (Quest 3 example)
+    integration: Platform app
+    xrSupport: Check WebXR features at runtime before offering immersive sessions. The browser identifier alone cannot confirm support.
+    deviceMaker: Meta
+    deviceUserAgent: Meta gives a Quest 3 example containing OculusBrowser. Version numbers vary.
+    inputMethods: Quest controller
+- id: safari-visionos
+  name: Safari for Apple Vision Pro
+  category: VR / AR Browsers
+  website: https://support.apple.com/guide/apple-vision-pro/browse-the-web-tan714802d1a/visionos
+  github: null
+  engine: WebKit
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Apple
+    summary: Safari 18 on visionOS 2 introduced immersive VR sessions in the browser.
+    channels:
+    - visionOS updates
+    variants:
+    - platforms:
+      - visionOS
+      engine: WebKit
+      javascript: null
+    sources:
+    - https://support.apple.com/guide/apple-vision-pro/browse-the-web-tan714802d1a/visionos
+    - https://webkit.org/blog/15865/webkit-features-in-safari-18-0/
+    deviceFamily: Apple Vision Pro
+    integration: Built-in
+    xrSupport: WebXR immersive-vr supports transient-pointer input. Look at a target and pinch to select it.
+    deviceMaker: Apple
+    firmware: visionOS 2 (Safari 18 evidence)
+    inputMethods: Look and pinch
+- id: edge-hololens
+  name: Microsoft Edge for HoloLens 2
+  category: VR / AR Browsers
+  website: https://learn.microsoft.com/en-us/hololens/hololens-new-edge
+  github: null
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: Windows Holographic 21H1 introduced Chromium-based Edge on HoloLens 2. First launch imports legacy Edge settings and data.
+    channels:
+    - Windows Holographic updates
+    variants:
+    - platforms:
+      - Windows Holographic
+      engine: Chromium
+      javascript: null
+    sources:
+    - https://learn.microsoft.com/en-us/hololens/hololens-new-edge
+    - https://learn.microsoft.com/en-us/windows/mixed-reality/develop/javascript/webxr-overview
+    deviceFamily: HoloLens 2
+    integration: Built-in
+    xrSupport: Microsoft documents the WebXR AR module from Edge 91 and hand input from Edge 93. Microsoft has discontinued WebXR support in Windows Mixed Reality.
+    deviceMaker: Microsoft
+    firmware: Windows Holographic 21H1 introduction
+    inputMethods: HoloLens gestures. The guide describes articulated hand joints as disabled by default.

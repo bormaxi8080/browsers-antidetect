@@ -1924,3 +1924,27 @@ logos:
     sha256: b679d167bca7817a3379c1ae25f59663259443d5e2eac44b2d839bbab4e98108
     usage: identification
     note: Original launcher PNG from Igalia’s repository.
+
+  meta-quest-browser:
+    format: png
+    source: https://www.meta.com/experiences/browser/1916519981771802/
+    reviewed: '2026-12-29'
+    sha256: 2d8db6fc77b7fe2a24c303813a3defa501b22ea280576451abd200055d93616c
+    usage: identification
+    note: Square crop of the browser mark in Meta Store product artwork.
+
+  safari-visionos:
+    format: png
+    source: https://ipcdn-web.apple.com/assets/v2/web/65bb36e6-cce0-4492-aeea-5fd1f4bafe8f
+    reviewed: '2026-12-29'
+    sha256: 83628736ae70c9ada07aa9fbe1e98c70c7f722e68747d9534d45ffe36f256579
+    usage: identification
+    note: Safari app icon from the Apple Vision Pro user guide.
+
+  edge-hololens:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7
+    reviewed: '2026-12-29'
+    sha256: c1297d9d3b478a1f1a4015146a2d25a3ff260379963ca833cd4415f08471257b
+    usage: identification
+    note: Higher-resolution Edge family mark matching the HoloLens guide.

@@ -513,7 +513,8 @@ test("quality links the release comparison and edition evidence", async ({page})
   await page.goto("./#quality")
   await page.getByText(/Last catalog snapshot/).click()
   await expect(page.locator("main h1")).toHaveText("What’s new")
-  await expect(page.locator("main h2").first()).toContainText("1.32.0")
+  const [latest] = await (await page.request.get("./downloads/changes.json")).json()
+  await expect(page.locator("main h2").first()).toHaveText(`${latest.base} → v${latest.version}`)
   await page.locator('main a[href="#resource/morelogin"]').first().click()
   await expect(page.locator('.panel a[href="https://www.morelogin.com/download/"]').first()).toBeVisible()
 })
@@ -892,4 +893,17 @@ test("XR packages preserve engine and headset scope", async ({page}) => {
   await page.goto("./#compare?ids=firefox-reality,wolvic")
   await expect(page.locator("table")).toContainText("XR support")
   await expect(page.locator("table")).toContainText("Oculus Go controller")
+})
+
+test("headset filters, profile and comparison keep XR evidence scoped", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=VR+%2F+AR+Browsers"
+  await page.goto(url + "&platform=Meta+Quest&integration=Platform+app")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Meta Quest Browser")
+  await page.goto("./#resource/safari-visionos")
+  await expect(page.locator("main")).toContainText("transient-pointer")
+  await page.goto("./#compare?ids=meta-quest-browser,safari-visionos,edge-hololens")
+  for (const evidence of ["OculusBrowser", "Look and pinch", "Edge 93"]) {
+    await expect(page.locator("table")).toContainText(evidence)
+  }
 })
