@@ -1268,7 +1268,7 @@
   article: docs/browsers/products/the-hound.md
   inventory: []
   details:
-    summary: "The March 2024 demonstration shows LibreWolf and a saved login. Truth Hounds lists Windows and macOS without specifying current build numbers or release channels."
+    summary: "Restricted OSINT browser with curated bookmarks and extensions. Truth Hounds lists Windows and macOS. Public build numbers and update channels remain unverified."
     publisher: Truth Hounds Investigations Department
     storage: ["Windows Standard (April 2024 partner report) — cookies and search history cleared on close. Current profile persistence unverified.", "March 2024 — local profile import on macOS described, manually added login entries shown. Persistence after restart was not tested."]
     variants:
@@ -1279,4 +1279,4 @@
       javascript: null
     advisoryType: Scope limitation
     advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
-    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/items/show/128?lang=en", "https://www.youtube.com/watch?v=cZagDz_mSTg", "https://librewolf.net/", "https://developer.mozilla.org/en-US/docs/Glossary/Gecko"]
+    sources: ["https://truth-hounds.org/the-hound/", "https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/items/show/128?lang=en", "https://www.youtube.com/watch?v=cZagDz_mSTg", "https://librewolf.net/", "https://developer.mozilla.org/en-US/docs/Glossary/Gecko"]

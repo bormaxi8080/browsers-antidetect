@@ -92,6 +92,14 @@ class DetailTests(unittest.TestCase):
                          {"Windows", "macOS"})
         self.assertTrue(all(v["engine"] is None for v in info["variants"]))
 
+    def test_hound_artwork_is_evidence_only(self):
+        _, rows = load_catalog()
+        row = rows["the-hound"]
+        self.assertIn("https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp", row["details"]["sources"])
+        self.assertNotIn("channels", row["details"])
+        self.assertNotIn("releases", row["details"])
+        self.assertIsNone(row["github"])
+
     def test_icecat_local_files_do_not_establish_active_path(self):
         import json
         from pathlib import Path

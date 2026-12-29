@@ -26,6 +26,19 @@ The review covered selected frames and audio excerpts. Playback gaps left parts 
 
 The [publisher’s product page](https://truth-hounds.org/the-hound/) reviewed on 29 December 2026 lists Windows and macOS. It gives no build numbers, release dates or update tracks for either platform. The change from the Windows-only page in the recording establishes a change in advertised support. It leaves open whether macOS now has a separate installer.
 
+### Platform checks on 29 December 2026
+
+| Platform | Public evidence checked | Remaining question |
+| --- | --- | --- |
+| Windows | No path matched The Hound or Truth Hounds in the [WinGet manifests under T](https://github.com/microsoft/winget-pkgs/tree/df2e95d2e96c4faa94bef34ce0bf1f32d1ec2d3f/manifests/t). | Which build and publisher signature identify the current Windows package? |
+| macOS | The [Homebrew Cask index](https://formulae.brew.sh/api/cask.json) contained 7,980 entries. Searching names, tokens and homepages for “hound” returned BloodHound and HistoryHound, both unrelated. | Does Truth Hounds distribute a standalone Mac application or a profile for an existing browser? |
+
+These checks cover specific indexes and names. Private distribution, other publisher names and direct downloads remain possible. The publisher’s download link has no visible version label. An upload directory date cannot establish a release date. No package was retrieved or run.
+
 The [LibreWolf project page](https://librewolf.net/) cannot date a downstream package. Keep the current platform engine fields empty until a versioned source identifies the shipped runtime. Confirm the build, update source, data retention and network intermediaries before sensitive use. The separate [tools directory](https://truth-hounds.org/compendium/) is a reading resource.
+
+## Product artwork
+
+The [publisher’s static mockup](https://truth-hounds.org/wp-content/uploads/2026/04/mockup-768x453.webp) shows a lime hand silhouette beside the product name on the start page. A small tab icon is also visible. Neither identifies the application icon installed by Windows or macOS. The [Browser Logos snapshot](https://github.com/alrra/browser-logos/tree/58881b84c4d73adc03c06fa2c275a7abee02d935) had no path containing “hound”. The catalog uses a globe until a standalone product icon can be verified.
 
 [Compare research environments](../../research/osint-browsers.md)
