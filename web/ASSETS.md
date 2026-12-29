@@ -6,6 +6,8 @@
 - The project mark and globe illustration are original SVGs. Topics use the local Lucide sprite.
 - The README, catalog and field guide use the local [OSINTech Yellow badge](assets/buy-me-a-coffee.svg) from OSINTech 1.17.0.
 
+Profile previews use the original globe and the same local DM Sans font. The npm preview step uses the existing Playwright dependency and adds no external packages.
+
 All assets are served locally. The catalog requires no external font provider or icon API.
 
 ## How to add a logo

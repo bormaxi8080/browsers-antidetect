@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Generate separate 1200 × 630 previews for static product pages before deployment.
+
 - Add focused profile sections, related resources and links to documented ecosystem relationships.
 
 - Verify the 360 Extreme Browser distribution page and Wannabrowser diagnostic against the original inventory domains.

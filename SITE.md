@@ -17,6 +17,10 @@ python -m http.server --bind 127.0.0.1 --directory dist 8000
 
 Zensical renders the guide. The portal build reads its section index, checks every navigation target and prepares a clean `dist/` directory. Serve only this directory. The guide lives at [guide/](http://127.0.0.1:8000/guide/). Links are project-relative so the same files work under a GitHub Pages repository path.
 
+## Share previews
+
+Share the static `resources/<id>/` URL. A URL fragment cannot supply product metadata to a crawler. The Python build supplies a shared fallback. After installing the locked Node dependencies and Chromium, run `node scripts/previews.mjs` to render a 1200 × 630 PNG per product. The browser test command runs this step automatically before the Pages artifact is uploaded. Rendering uses the local font and globe with network requests blocked.
+
 ## Public files
 
 | File in the built site | Contents |

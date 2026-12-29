@@ -420,7 +420,17 @@ test("social crawlers see the project globe without JavaScript", async ({browser
   const page = await browser.newPage({javaScriptEnabled: false})
   const image = "https://browsers.osintech.dev/assets/brand-preview.png"
   try {
-    for (const path of ["", "guide/", "resources/madify/"]) {
+    for (const id of ["madify","morelogin"]) {
+      const url = new URL("resources/"+id+"/", baseURL)
+      await page.goto(url.href)
+      for (const attr of ['property="og:image"','name="twitter:image"']) {
+        await expect(page.locator("head meta["+attr+"]")).toHaveAttribute("content",
+          "https://browsers.osintech.dev/resources/"+id+"/preview.png")
+      }
+      const png = await (await page.request.get(new URL("preview.png",url).href)).body()
+      expect([png.readUInt32BE(16),png.readUInt32BE(20)]).toEqual([1200,630])
+    }
+    for (const path of ["", "guide/"]) {
       await page.goto(new URL(path, baseURL).href)
       await expect(page.locator('head meta[property="og:image"]')).toHaveAttribute("content", image)
       await expect(page.locator('head meta[name="twitter:image"]')).toHaveAttribute("content", image)

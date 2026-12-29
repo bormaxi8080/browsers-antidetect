@@ -193,7 +193,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 **High priority.** Generate static pages from the same records as the catalog.
 
 - [x] Publish static [resource pages](https://browsers.osintech.dev/resources/arc/) at `/resources/<id>/` with titles, descriptions, canonical URLs, Open Graph metadata, core facts, sources and [sitemap entries](https://browsers.osintech.dev/sitemap.xml). Retain `#resource/<id>` for interactive views.
-- [ ] Evaluate compatibility aliases for singular `/resource/<id>/`. Verify per-product social images beyond the shared site preview and test Telegram and LinkedIn.
+- [ ] Evaluate compatibility aliases for singular `/resource/<id>/`. Test Telegram and LinkedIn caches separately.
+- [x] Render individual product images and check Open Graph and Twitter metadata without JavaScript.
 - [ ] Verify shared filters, comparison selections and back navigation across static and interactive pages. Check reload, stale data and invalid IDs under the deployed prefix.
 - [x] Compare catalog records by stable ID and link to the prior tag.
 - [ ] Separate new research, ownership changes and discontinuations in the release comparison.
