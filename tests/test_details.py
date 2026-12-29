@@ -25,6 +25,33 @@ class DetailTests(unittest.TestCase):
         self.assertIn("MIT", records["cloakbrowser-manager"]["details"]["licenseNote"])
         self.assertIsNone(records["yandex-browser"]["license"])
 
+    def test_engine_evidence_stays_with_its_edition(self):
+        _, rows = load_catalog()
+        luna = rows["lunascape"]
+        self.assertIn("1.0.1-beta.10", luna["engine"])
+        self.assertIn("Chromium 148", luna["engine"])
+        self.assertNotIn("variants", luna["details"])
+        self.assertIn("password manager", luna["details"]["summary"])
+        uc = rows["uc-browser"]["details"]
+        self.assertEqual(uc["variants"], [dict(platforms=["Android"], engine="U4", javascript=None)])
+        self.assertTrue(any("hl=en_IN" in url for url in uc["sources"]))
+        self.assertIsNone(rows["the-hound"]["engine"])
+        self.assertNotIn("channels", rows["the-hound"]["details"])
+        self.assertEqual(rows["truth-hounds-guide"]["website"], "https://truth-hounds.org/compendium/")
+
+    def test_repository_scope_and_profile_evidence(self):
+        _, rows = load_catalog()
+        sdk = rows["kameleo"]
+        self.assertIsNone(sdk["license"])
+        self.assertIn("MIT", sdk["details"]["licenseNote"])
+        self.assertEqual(sum(url.endswith("/LICENSE.txt") for url in sdk["details"]["sources"]), 3)
+        self.assertIn("README", rows["vibetest-mcp"]["details"]["licenseNote"])
+        self.assertIn("BSD 3-Clause", rows["web-platform-tests"]["details"]["licenseNote"])
+        for key in ("webdriver-bidi", "w3c-mitigating-browser-fingerprinting-in-web-specifications"):
+            self.assertIn("published document", rows[key]["details"]["licenseNote"])
+        self.assertIn("Optional sync", rows["dia"]["details"]["storage"])
+        self.assertIn("Nightly", rows["gnome-web-epiphany"]["details"]["channels"])
+
     def test_missing_evidence_can_remain_unknown(self):
         check_details({"variants": [{"platforms": ["macOS"], "engine": None, "javascript": None}]}, "item")
 

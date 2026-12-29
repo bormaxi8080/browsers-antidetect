@@ -49,6 +49,8 @@ def local_reports(groups, records, assignments, today):
     coverage += "\n" + table("Bookmark review", "Partial matches remain separate from direct matches.",
                              ["Decision", "Occurrences"], sorted(stats.items())).replace("# Bookmark", "## Bookmark")
     stale, gaps, archived = [], [], []
+    browsers = {row["id"] for row in groups.get(catalog.GROUPS["browsers"], [])}
+    profile_tools = {row["id"] for row in groups.get(catalog.GROUPS["antidetect"], [])}
     for key, record in sorted(records.items()):
         age = (today - date.fromisoformat(record["reviewed"])).days
         if age >= STALE_DAYS:
@@ -57,8 +59,14 @@ def local_reports(groups, records, assignments, today):
             archived.append((key, record["github"], record["reviewed"]))
         if record["github"] and not record["license"] and not record.get("details", {}).get("licenseNote"):
             gaps.append((key, "Check repository license files for the relevant revision."))
-        if record["article"] == "docs/browsers/directory.md" and not record["engine"]:
+        if key in browsers and not record["engine"]:
             gaps.append((key, "Seek platform-specific evidence for the rendering engine."))
+        if (key in browsers or key in profile_tools) and record["status"] not in {"retired", "archived"}:
+            details = record.get("details", {})
+            if not details.get("channels"):
+                gaps.append((key, "Check release channels separately from download locations."))
+            if not details.get("storage"):
+                gaps.append((key, "Check documented profile storage and persistence."))
     return {
         "research-coverage": coverage,
         "missing-metadata": table("Metadata review", "These are questions. A null value can be appropriate.",

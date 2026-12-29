@@ -19,6 +19,15 @@ class ReviewTests(TestCase):
             reports = review.generate("offline")
         self.assertEqual(set(reports), {"missing-metadata", "research-coverage", "archived-projects", "outdated-sources"})
 
+    def test_metadata_gaps_include_dedicated_pages_and_exclude_reference_entries(self):
+        report = review.generate("offline")["missing-metadata"]
+        self.assertIn("| the-hound | Seek platform-specific", report)
+        self.assertIn("| the-hound | Check release channels", report)
+        self.assertIn("| uc-browser | Check documented profile storage", report)
+        self.assertNotIn("| lunascape | Seek platform-specific", report)
+        self.assertNotIn("| web-platform-tests |", report)
+        self.assertNotIn("| yandex-search |", report)
+
     def test_monthly_reuses_metadata_without_public_link_requests(self):
         with patch.object(review, "repository_reports", return_value={"test": "ok"}), \
                 patch.object(review, "link_report", side_effect=AssertionError), \

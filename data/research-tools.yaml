@@ -542,6 +542,7 @@
   article: docs/browsers/engines-and-products.md
   inventory: []
   details:
+    licenseNote: "BSD 3-Clause in the repository root. Check separate notices for individual components."
     publisher: "web-platform-tests"
     homepage: "https://web-platform-tests.org/"
     model: "Open source"
@@ -550,7 +551,7 @@
     summary: "Cross-browser conformance tests and implementation results."
     advisoryType: Access or retention
     advisory: "Generated WPT reports can retain run metadata, test names and failure messages."
-    sources: ["https://github.com/web-platform-tests/wpt/blob/master/tools/wptrunner/wptrunner/formatters/wptreport.py"]
+    sources: ["https://github.com/web-platform-tests/wpt/blob/master/tools/wptrunner/wptrunner/formatters/wptreport.py", "https://github.com/web-platform-tests/wpt/blob/master/LICENSE.md"]
 
 - id: browsersl-ist
   name: Browsersl.ist
@@ -743,12 +744,12 @@
 - id: truth-hounds-guide
   name: Truth Hounds OSINT Tools Guide
   category: Research directory
-  website: https://truth-hounds.org/osint-tools/
+  website: https://truth-hounds.org/compendium/
   github: null
   engine: null
   license: null
   status: listed
-  reviewed: '2026-12-27'
+  reviewed: "2026-12-29"
   article: docs/research/osint-browsers.md
   inventory: []
   details:

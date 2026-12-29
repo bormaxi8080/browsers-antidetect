@@ -4,6 +4,9 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Scope Lunascape and UC Browser engine claims to the documented editions, update the Truth Hounds directory link and distinguish historical editions from update channels.
+- Add release and profile references, document repository and component licensing evidence, and include dedicated browser pages in the offline metadata review.
+
 - Expand metadata across all eight catalog groups, distinguish product pages from cited sources and label component repositories and license exceptions. Show documented facts on resource pages and preserve missing values in exports.
 - Flag Yandex Search for sensitive queries based on its documented use of search and click history. Keep the Android browser findings separate.
 

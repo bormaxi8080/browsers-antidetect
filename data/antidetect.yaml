@@ -3,14 +3,17 @@
   category: "Managed profiles"
   website: https://developer.kameleo.io/concepts/teamwork/
   github: https://github.com/kameleo-io/kameleo
-  engine: "Chromium and Firefox editions"
+  engine: "Chromium (Chroma) and Firefox (Junglefox)"
   license: null
   status: listed
   reviewed: "2026-12-29"
   article: docs/antidetect/products/kameleo.md
   inventory: ["B054"]
   details:
-    repositoryScope: "Integration examples"
+    licenseNote: "MIT for the C#, Python and TypeScript SDKs. This finding covers only those SDK directories."
+    releases: "https://kameleo.io/release-notes"
+    channels: ["App releases", "Browser kernel releases"]
+    repositoryScope: "Client SDKs and integration examples"
     homepage: "https://kameleo.io/"
     model: "Proprietary"
     summary: "Manage local and cloud browser profiles with team workspaces and group roles."
@@ -19,7 +22,7 @@
     storage: ["Local", "Cloud"]
     advisoryType: Data transfer
     advisory: "Cloud profiles reside on Kameleo servers. Local workspaces and exported profiles leave separate copies."
-    sources: ["https://kameleo.io/downloads", "https://developer.kameleo.io/getting-started/installation/", "https://help.kameleo.io/article/54-multikernel", "https://developer.kameleo.io/concepts/teamwork/", "https://kameleo.io/release-notes", "https://help.kameleo.io/article/77-what-traces-does-kameleo-leave-is-the-data-online-or-offline", "https://github.com/kameleo-io/kameleo"]
+    sources: ["https://kameleo.io/downloads", "https://developer.kameleo.io/getting-started/installation/", "https://help.kameleo.io/article/54-multikernel", "https://developer.kameleo.io/concepts/teamwork/", "https://kameleo.io/release-notes", "https://help.kameleo.io/article/77-what-traces-does-kameleo-leave-is-the-data-online-or-offline", "https://github.com/kameleo-io/kameleo", "https://github.com/kameleo-io/kameleo/blob/45748378cc23e0b51d57abc61bf03929695d7412/sdk/csharp/LICENSE.txt", "https://github.com/kameleo-io/kameleo/blob/45748378cc23e0b51d57abc61bf03929695d7412/sdk/python/LICENSE.txt", "https://github.com/kameleo-io/kameleo/blob/45748378cc23e0b51d57abc61bf03929695d7412/sdk/typescript/LICENSE.txt", "https://kameleo.io/browser-kernel-releases"]
 
 - id: cloakbrowser-manager
   name: "CloakBrowser Manager"
@@ -78,10 +81,12 @@
   engine: "Blink or Gecko (per browser family)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/antidetect/products/adspower.md
   inventory: ["B002"]
   details:
+    channels: ["Desktop release"]
+    releases: "https://www.adspower.com/download"
     repositoryScope: "Local API examples"
     homepage: "https://www.adspower.com/"
     model: "Proprietary"
@@ -101,10 +106,12 @@
   engine: "Blink (Orbita)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/antidetect/products/gologin.md
   inventory: ["B044"]
   details:
+    channels: ["Desktop app", "Android app"]
+    releases: "https://gologin.com/release-notes/"
     repositoryScope: "Python SDK"
     homepage: "https://gologin.com/"
     model: "Proprietary"
@@ -114,7 +121,7 @@
     storage: ["Cloud"]
     advisoryType: "Data transfer"
     advisory: "Sync can upload cookies and local storage. GoLogin retains deleted profiles for at least five days."
-    sources: ["https://support.gologin.com/en/articles/3452486-supported-platforms-installation", "https://support.gologin.com/en/articles/14853789-orbita-browser", "https://support.gologin.com/en/articles/14404855-profile-synchronization", "https://support.gologin.com/en/articles/15451176-gologin-app-and-orbita-browser-updates", "https://support.gologin.com/en/articles/14405342-restore-deleted-profiles", "https://github.com/gologinapp/pygologin"]
+    sources: ["https://support.gologin.com/en/articles/3452486-supported-platforms-installation", "https://support.gologin.com/en/articles/14853789-orbita-browser", "https://support.gologin.com/en/articles/14404855-profile-synchronization", "https://support.gologin.com/en/articles/15451176-gologin-app-and-orbita-browser-updates", "https://support.gologin.com/en/articles/14405342-restore-deleted-profiles", "https://github.com/gologinapp/pygologin", "https://github.com/gologinapp/pygologin/blob/9cad2940a59460e02671b688d243800581391e8a/LICENSE", "https://gologin.com/release-notes/android/"]
 
 - id: multilogin
   name: Multilogin
@@ -124,10 +131,12 @@
   engine: "Blink (Mimic), Gecko (legacy Stealthfox)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/antidetect/products/multilogin.md
   inventory: []
   details:
+    channels: ["Release"]
+    releases: "https://multilogin.com/release-notes/"
     homepage: "https://multilogin.com/"
     model: "Proprietary"
     summary: "Offers local and cloud storage options and separate browser core release histories."
@@ -150,6 +159,7 @@
   article: docs/antidetect/products/octo-browser.md
   inventory: ["B071"]
   details:
+    channels: ["Octium releases"]
     homepage: "https://octobrowser.net/"
     model: "Proprietary"
     storage: ["Cloud"]
@@ -159,7 +169,7 @@
     releases: "https://docs.octobrowser.net/en/changelog/octium-changelog/"
     advisoryType: "Data transfer"
     advisory: "Stopping a mobile cloud profile can sync its data. Octo documents a separate Trash limit of 72 hours."
-    sources: ["https://docs.octobrowser.net/en/start/system-requirements/", "https://docs.octobrowser.net/en/changelog/octium-changelog/", "https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/", "https://docs.octobrowser.net/en/mobile/install/", "https://docs.octobrowser.net/en/profiles/trash-bin/"]
+    sources: ["https://docs.octobrowser.net/en/start/system-requirements/", "https://docs.octobrowser.net/en/changelog/octium-changelog/", "https://docs.octobrowser.net/en/mobile/profiles/profiles-settings/", "https://docs.octobrowser.net/en/mobile/install/", "https://docs.octobrowser.net/en/profiles/trash-bin/", "https://octobrowser.net/download/"]
 
 - id: incogniton
   name: Incogniton
@@ -169,10 +179,11 @@
   engine: "Blink (Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/antidetect/products/incogniton.md
   inventory: []
   details:
+    releases: "https://incogniton.com/download/"
     homepage: "https://incogniton.com/"
     model: "Proprietary"
     summary: "Supports local profile storage and operator-managed backups."
@@ -195,6 +206,7 @@
   article: docs/antidetect/products/dolphin-anty.md
   inventory: []
   details:
+    releases: "https://dolphin-anty.com/download/"
     model: "Proprietary"
     storage: ["Local", "Cloud"]
     summary: "Team profile manager with separate sharing, transfer and launch permissions."
@@ -202,7 +214,7 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null,"javascript": null}]
     advisoryType: Data transfer
     advisory: "Cloud synchronization stores browser profile data on Dolphin servers."
-    sources: ["https://dolphin-anty.com/", "https://docs.dolphin-anty.com/en/getting-started/quick-start-in-dolphin-anty", "https://dolphin-anty.com/download/", "https://docs.dolphin-anty.com/en/working-with-profiles/profile-cloud-sync"]
+    sources: ["https://dolphin-anty.com/", "https://docs.dolphin-anty.com/en/getting-started/quick-start-in-dolphin-anty", "https://dolphin-anty.com/download/", "https://docs.dolphin-anty.com/en/working-with-profiles/profile-cloud-sync", "https://docs.dolphin-anty.com/en/faq/browser-version-update", "https://docs.dolphin-anty.com/en/faq/browser-version-update.md"]
 
 - id: donut-browser
   name: "Donut Browser"
@@ -239,6 +251,7 @@
   article: docs/antidetect/directory.md
   inventory: []
   details:
+    releases: "https://www.morelogin.com/download"
     publisher: "MoreLogin"
     model: "Proprietary"
     storage: ["Local", "Cloud"]
@@ -255,11 +268,12 @@
   engine: Gecko
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/antidetect/directory.md
   inventory: ["B028"]
   aliases: ["Camoufox"]
   details:
+    storage: ["Local (optional persistent context)"]
     publisher: "CamouBrowser"
     model: "Open source"
     channels: ["Beta"]
@@ -297,10 +311,12 @@
   engine: "Blink (desktop Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/antidetect/directory.md
   inventory: []
   details:
+    channels: ["Desktop release"]
+    releases: "https://ghostbrowser.com/download/"
     publisher: "Ghost Browser"
     model: "Proprietary"
     storage: ["Local"]
@@ -317,10 +333,11 @@
   engine: "Gecko (Firefox extension)"
   license: MPL-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/antidetect/directory.md
   inventory: []
   details:
+    storage: ["Optional sync of container settings and site assignments"]
     publisher: "Mozilla"
     homepage: "https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/"
     model: "Open source"
@@ -329,4 +346,4 @@
     summary: "Mozilla extension for isolating site state across color-coded Firefox tabs."
     advisoryType: Data transfer
     advisory: "Container names and site assignments can sync to other signed-in devices."
-    sources: ["https://support.mozilla.org/en-US/kb/containers"]
+    sources: ["https://support.mozilla.org/en-US/kb/containers", "https://blog.mozilla.org/security/2020/02/06/multi-account-containers-sync/"]

@@ -6,7 +6,7 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/research/reading-list.md
   inventory: []
   citation:
@@ -21,6 +21,8 @@
     code: null
     dataset: null
   details:
+    licenseNote: "W3C Software and Document License (2023) for the published document. Repository tooling is outside this statement."
+    sources: ["https://www.w3.org/copyright/software-license-2023/"]
     publisher: "W3C"
     repositoryScope: "Specification source"
     summary: "Describes how web features can increase recognition risk and suggests questions for specification authors."

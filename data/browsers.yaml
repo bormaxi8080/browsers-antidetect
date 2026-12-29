@@ -152,6 +152,8 @@
   article: docs/browsers/directory.md
   inventory: ["B075"]
   details:
+    releases: "https://get.geo.opera.com/pub/opera_gx/"
+    channels: ["Desktop release"]
     storage: ["Optional sync"]
     publisher: "Opera"
     model: "Proprietary"
@@ -340,6 +342,7 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    storage: ["On device until browser close (publisher policy)"]
     channels: ["Release (Android)", "Beta (Android)", "Nightly (Android)"]
     publisher: "Mozilla"
     repositoryScope: "iOS monorepo including Focus"
@@ -569,6 +572,8 @@
   article: docs/browsers/directory.md
   inventory: ["B076"]
   details:
+    channels: ["Release (macOS)", "Release candidate (macOS)"]
+    releases: "https://orionbrowser.com/updates/orion-release-notes"
     publisher: "Kagi"
     model: "Proprietary"
     storage: ["Local"]
@@ -576,7 +581,7 @@
     summary: "WebKit browser for Apple devices with support for multiple extension formats."
     advisoryType: Telemetry or logs
     advisory: "Voluntary crash reports can send diagnostic data to Kagi."
-    sources: ["https://browser.kagi.com/privacy.html", "https://help.kagi.com/orion/features/profiles.html", "https://help.kagi.com/orion/misc/technical.html"]
+    sources: ["https://browser.kagi.com/privacy.html", "https://help.kagi.com/orion/features/profiles.html", "https://help.kagi.com/orion/misc/technical.html", "https://orionbrowser.com/updates/orion-rc-release-notes"]
 
 - id: sigmaos
   name: SigmaOS
@@ -605,10 +610,11 @@
   engine: "Blink (desktop Chromium)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B033"]
   details:
+    storage: ["Local", "Optional sync"]
     releases: "https://www.diabrowser.com/changelog"
     channels: ["Release"]
     publisher: "The Browser Company"
@@ -655,6 +661,7 @@
   inventory: ["B043"]
   aliases: ["Epiphany"]
   details:
+    channels: ["Release", "Nightly"]
     releases: "https://download.gnome.org/sources/epiphany/"
     storage: ["Local"]
     publisher: "GNOME"
@@ -664,7 +671,7 @@
     summary: "GNOME’s WebKitGTK browser for the Linux desktop."
     advisoryType: Data transfer
     advisory: "Search suggestions can send address-bar text to a search provider while you type."
-    sources: ["https://github.com/GNOME/epiphany/blob/main/src/ephy-suggestion-model.c#L690-L716", "https://raw.githubusercontent.com/GNOME/epiphany/main/lib/ephy-file-helpers.c", "https://help.gnome.org/epiphany/pref-cookies.html"]
+    sources: ["https://github.com/GNOME/epiphany/blob/main/src/ephy-suggestion-model.c#L690-L716", "https://raw.githubusercontent.com/GNOME/epiphany/main/lib/ephy-file-helpers.c", "https://help.gnome.org/epiphany/pref-cookies.html", "https://nightly.gnome.org/", "https://flathub.org/apps/org.gnome.Epiphany"]
 
 - id: falkon
   name: Falkon
@@ -811,10 +818,12 @@
   engine: "NetSurf layout engine"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B066"]
   details:
+    storage: ["Local cookie file (GTK)"]
+    channels: ["Release", "Continuous builds"]
     releases: "https://www.netsurf-browser.org/downloads/"
     publisher: "NetSurf Project"
     model: "Open source"
@@ -822,7 +831,7 @@
     summary: "Compact cross-platform browser with its own layout engine."
     advisoryType: Access or retention
     advisory: "The GTK front end saves cookies to a file and reloads them on startup."
-    sources: ["https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c", "https://github.com/netsurf-browser/netsurf/blob/master/COPYING"]
+    sources: ["https://github.com/netsurf-browser/netsurf/blob/master/frontends/gtk/gui.c", "https://github.com/netsurf-browser/netsurf/blob/master/COPYING", "https://ci.netsurf-browser.org/builds/", "https://www.netsurf-browser.org/downloads/source/"]
 
 - id: pale-moon
   name: "Pale Moon"
@@ -883,6 +892,7 @@
   article: docs/browsers/directory.md
   inventory: ["B010"]
   details:
+    storage: ["Local (Windows and Linux)"]
     channels: ["Release"]
     publisher: "Basilisk Development Team"
     model: "Open source"
@@ -891,7 +901,7 @@
     summary: "Desktop browser built on the Unified XUL Platform with classic extension support."
     advisoryType: Data transfer
     advisory: "Location requests use the public IP address with IP-API."
-    sources: ["https://www.basilisk-browser.org/privacy.html", "https://www.basilisk-browser.org/download.shtml", "https://repo.palemoon.org/Basilisk-Dev/Basilisk"]
+    sources: ["https://www.basilisk-browser.org/privacy.html", "https://www.basilisk-browser.org/download.shtml", "https://repo.palemoon.org/Basilisk-Dev/Basilisk", "https://www.basilisk-browser.org/firstrun.html"]
 
 - id: ladybird
   name: Ladybird
@@ -1100,40 +1110,43 @@
   category: "Additional edition"
   website: https://www.lunascape.org/en/download
   github: https://github.com/lunascape/phoebe-installer
-  engine: null
+  engine: "Electron 42.5.2 with Chromium 148 (Phoebe desktop 1.0.1-beta.10)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B058"]
   details:
+    storage: ["Local (desktop)", "Private windows (desktop)"]
     releases: "https://github.com/lunascape/phoebe-installer/releases"
-    channels: ["Alpha (Phoebe)"]
+    channels: ["Desktop release", "Beta (Phoebe)", "Alpha (Phoebe)"]
     publisher: "Lunascape"
-    repositoryScope: "Phoebe installer"
-    summary: "Desktop and mobile browser editions with distinct distribution histories."
+    repositoryScope: "Phoebe desktop installers and release notes"
+    summary: "Desktop and mobile browser family. Desktop profiles separate cookies and history, but the built-in password manager shares saved passwords across profiles."
     advisoryType: Data transfer
     advisory: "The iOS and iPadOS App Store disclosure lists location as potentially used for tracking across other companies’ apps and sites."
-    sources: ["https://apps.apple.com/us/app/lunascape-browser/id380065805"]
+    sources: ["https://apps.apple.com/us/app/lunascape-browser/id380065805", "https://github.com/lunascape/phoebe-installer/blob/d564848353fa5e9ed24d0a6a49c8c22b0ecdc883/RELEASENOTES.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/profiles.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/private-window.md", "https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/getting-started/update.md", "https://releases.electronjs.org/release/v42.5.2", "https://github.com/lunascape/phoebe-installer/releases/tag/v0.50.1", "https://github.com/lunascape/phoebe-installer/releases/tag/v1.2.0-alpha.9", "https://play.google.com/store/apps/details?id=jp.co.lunascape.android.ilunascape&hl=en"]
 
 - id: uc-browser
   name: "UC Browser"
   category: "Additional edition"
   website: https://www.ucweb.com/
   github: null
-  engine: null
+  engine: "U4 (Android, UCWeb description on Google Play)"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/directory.md
   inventory: ["B098"]
   details:
+    variants: [{"platforms": ["Android"], "engine": "U4", "javascript": null}]
+    releases: "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en_IN"
     publisher: "UCWeb"
     model: "Proprietary"
-    summary: "Browser with separate desktop and mobile distribution channels."
+    summary: "UCWeb describes U4 for its Android app in the English (India) listing. Other editions and the underlying engine version remain unverified."
     advisoryType: Historical finding
     advisory: "Historical exposure (2016). Weak protection of personal data on Windows and Android. Updates followed."
-    sources: ["https://citizenlab.ca/research/a-tough-nut-to-crack-look-privacy-and-security-issues-with-uc-browser/"]
+    sources: ["https://citizenlab.ca/research/a-tough-nut-to-crack-look-privacy-and-security-issues-with-uc-browser/", "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en_IN", "https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en", "https://www.ucweb.com/feature/privacy-protection"]
 
 - id: gnu-icecat
   name: "GNU IceCat (Fedora package)"
@@ -1231,11 +1244,11 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/browsers/products/the-hound.md
   inventory: []
   details:
-    summary: Restricted desktop browser for authorized researchers with curated bookmarks and bundled extensions.
+    summary: "Restricted OSINT browser for Windows and macOS. A 2024 project partner described Standard and PRO editions. Current release channels and the rendering engine remain unverified."
     publisher: Truth Hounds
     variants:
     - platforms:
@@ -1245,4 +1258,4 @@
       javascript: null
     advisoryType: Scope limitation
     advisory: "The publisher describes an integrated proxy routing traffic through servers in Hungary."
-    sources: ["https://truth-hounds.org/the-hound/"]
+    sources: ["https://truth-hounds.org/the-hound/", "https://www.irf.ua/osint-brauzer-the-hound-shho-cze-take-i-yak-cze-dopomagatyme-rozsliduvannyu-mizhnarodnyh-zlochyniv-skoyenyh-v-ukrayini/", "https://warcrimes.legalaid.gov.ua/index.php/items/show/128"]

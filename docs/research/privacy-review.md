@@ -253,7 +253,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [SpiderMonkey](https://spidermonkey.dev/docs/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Startpage](https://www.startpage.com/) | Data transfer | [Startpage forwards queries anonymously to partners such as Google and Bing.](privacy-advisories.md#startpage) |
 | [Stillio](https://www.stillio.com/) | Access or retention | [A Stillio webpage link exposes all its screenshots. Optional Google Drive sync creates separate copies.](privacy-advisories.md#stillio) |
-| [Truth Hounds OSINT Tools Guide](https://truth-hounds.org/osint-tools/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
+| [Truth Hounds OSINT Tools Guide](https://truth-hounds.org/compendium/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [Tsurugi Linux](https://tsurugi-linux.org/tsurugi_linux.php) | Scope limitation | [The documented LAB live session lacks password protection for its default user.](privacy-advisories.md#tsurugi-linux) |
 | [V8](https://v8.dev/docs) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Visualping](https://visualping.io/) | Access or retention | [Visualping keeps notification history for three months by default. Business monitors can use 12 months.](privacy-advisories.md#visualping) |

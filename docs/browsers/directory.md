@@ -81,11 +81,19 @@ Each name links to a publisher or project source reviewed on 15 December 2026. T
 | [iCab for Mac](https://www.icab.de/) | The publisher documents kiosk mode. Keep the Mac edition separate from iCab Mobile. |
 | [Maxthon](https://www.maxthon.com/) | Offers cross-device synchronization. Record the account setting and platform of each copy. **[Historical privacy notice](../research/privacy-advisories.md#maxthon)** |
 | [SRWare Iron for Linux](https://www.srware.net/forum/topic/4816) | Check the Home button destination in the [Linux download](https://www.srware.net/iron/). See the [package review](../research/privacy-advisories.md#srware-iron). |
-| [Lunascape](https://www.lunascape.org/en/download) | The publisher separates desktop and mobile downloads. Identify the edition before citing historical features. [Privacy notice](../research/privacy-advisories.md#lunascape) |
-| [UC Browser](https://www.ucweb.com/) | The publisher offers desktop and mobile entry points. Record the store, region and edition with a feature claim. **[Historical privacy notice](../research/privacy-advisories.md#uc-browser)** |
+| [Lunascape](https://www.lunascape.org/en/download) | The [Phoebe release notes](https://github.com/lunascape/phoebe-installer/blob/d564848353fa5e9ed24d0a6a49c8c22b0ecdc883/RELEASENOTES.md) record Electron 42.5.2 for desktop 1.0.1-beta.10. Check the build before applying this finding. [Privacy notice](../research/privacy-advisories.md#lunascape) |
+| [UC Browser](https://www.ucweb.com/) | The [Android listing in Indian English](https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en_IN) names U4. The description does not identify the underlying engine revision. **[Historical privacy notice](../research/privacy-advisories.md#uc-browser)** |
 | [GNU IceCat (Fedora package)](https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html) | Fedora describes a Firefox ESR derivative with bundled extensions. See the [Fedora 44 build and add-on review](../research/privacy-advisories.md#gnu-icecat). |
 | [FREE Browser](https://github.com/woheller69/browser) | The project documents script support and cookie banner controls. Match the repository owner when comparing products with similar names. |
 | [Nook](https://github.com/nook-browser/Nook) | The publisher distinguishes Mac beta builds from releases. Record hardware requirements and the exact channel. |
+
+## Edition-specific evidence
+
+**Lunascape.** The desktop download page linked [0.50.1](https://github.com/lunascape/phoebe-installer/releases/tag/v0.50.1) on 29 December 2026. The installer repository also lists [1.2.0-alpha.9](https://github.com/lunascape/phoebe-installer/releases/tag/v1.2.0-alpha.9). The specific runtime identified for 1.0.1-beta.10 bundles [Chromium 148 and V8 14.8](https://releases.electronjs.org/release/v42.5.2). Neither the download version nor the latest alpha can be assigned that runtime from this evidence alone.
+
+The [desktop manual](https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/profiles.md) describes separate history, cookies, bookmarks and extension state for each profile. Its built-in password manager shares saved credentials across profiles. In [private windows](https://github.com/gu-corp/lunascape-user-guide/blob/d71f73a994725b754da3ae959fcf775439b1b217/desktop/features/windows/private-window.md), bookmarks and downloaded files can remain after closing. These are documented behaviors. No profile isolation or deletion tests were performed for this review.
+
+**UC Browser.** The [English listing](https://play.google.com/store/apps/details?id=com.UCMobile.intl&hl=en) and the Indian English listing describe the same Android package, `com.UCMobile.intl`. Only the latter named U4 during this review. The [private browsing page](https://www.ucweb.com/feature/privacy-protection) discusses recording visits. It does not identify a persistent profile directory or establish what remains after a crash.
 
 ## A practical example
 

@@ -50,15 +50,16 @@
   engine: "Hosted Chrome, Firefox, Edge and Safari"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/remote-browsers.md
   inventory: ["B021"]
   details:
+    storage: ["Temporary remote session (publisher policy)"]
     publisher: "Browserling"
     summary: "Interactive browser testing across remote browser and OS combinations."
     advisoryType: Access or retention
     advisory: "Users can save and share browser screenshots separately from the disposable session."
-    sources: ["https://www.browserling.com/"]
+    sources: ["https://www.browserling.com/", "https://www.browserling.com/about"]
 
 - id: hyperbrowser
   name: Hyperbrowser
@@ -90,10 +91,11 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/remote-browsers.md
   inventory: ["B065"]
   details:
+    storage: ["Fresh container by default", "Self-hosted profile volume (optional)"]
     publisher: "m1k1o"
     model: "Open source"
     releases: "https://github.com/m1k1o/neko/releases"
@@ -101,7 +103,7 @@
     summary: "Share a self-hosted browser view over WebRTC."
     advisoryType: Access or retention
     advisory: "Room participants can share control, and deployments can record session activity."
-    sources: ["https://neko.m1k1o.net/"]
+    sources: ["https://neko.m1k1o.net/", "https://neko.m1k1o.net/docs/v3/customization/browsers"]
 
 - id: networkchuck-cloud-browser
   name: "NetworkChuck Cloud Browser"
@@ -111,10 +113,12 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/remote-browsers.md
   inventory: ["B067"]
   details:
+    channels: ["Nightly remote images"]
+    storage: ["Temporary remote session (publisher policy)"]
     publisher: "NetworkChuck"
     summary: "Container-based remote browser workspaces."
     advisoryType: Telemetry or logs

@@ -156,10 +156,12 @@
   engine: null
   license: null
   status: listed
-  reviewed: "2026-12-15"
+  reviewed: "2026-12-29"
   article: docs/automation/protocols.md
   inventory: []
   details:
+    licenseNote: "W3C Software and Document License (2023) for the published document. Repository tooling is outside this statement."
+    sources: ["https://www.w3.org/copyright/software-license-2023/"]
     publisher: "W3C"
     repositoryScope: "Specification"
     model: "Source available"
@@ -482,16 +484,17 @@
   engine: "Chromium target"
   license: null
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-29"
   article: docs/automation/agents-and-mcp.md
   inventory: ["P031"]
   details:
+    licenseNote: "The project README declares MIT. The reviewed tree has no standalone license file."
     publisher: "Browser Use"
     model: "Source available"
     summary: "Exploratory testing project for turning interface observations into reviewable reports."
     advisoryType: Data transfer
     advisory: "The summarizer can send agent tasks and findings to Google Gemini."
-    sources: ["https://github.com/browser-use/vibetest-use/blob/main/vibetest/agents.py"]
+    sources: ["https://github.com/browser-use/vibetest-use/blob/main/vibetest/agents.py", "https://github.com/browser-use/vibetest-use/blob/26cec39e11c18b0005d4dcc3a1fdadb4165c8cd6/README.md#license"]
 
 - id: blood-browser
   name: "Blood Browser"
