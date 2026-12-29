@@ -53,4 +53,7 @@
 <symbol id="Windows-Holographic" viewBox="0 0 24 24"><path d="M5 6h14q3 0 3 4v5q0 3-3 3h-3l-4-4-4 4H5q-3 0-3-3v-5q0-4 3-4zM6 11h2m8 0h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
 <symbol id="Kindle-Paperwhite" viewBox="0 0 24 24"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2zM7 6h10M7 10h10M7 14h6M11 19h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
 <symbol id="Kobo-eReader" viewBox="0 0 24 24"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2zM7 6h10M7 10h10M7 14h6M11 19h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
+<symbol id="PocketBook-Verse-Pro" viewBox="0 0 24 24"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2zM7 6h10M7 10h10M7 14h6M11 19h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
+<symbol id="Sony-PRS-T2" viewBox="0 0 24 24"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2zM7 6h10M7 10h10M7 14h6M11 19h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
+<symbol id="BOOX-E-Ink" viewBox="0 0 24 24"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2zM7 6h10M7 10h10M7 14h6M11 19h2" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/></symbol>
 </svg>

@@ -918,3 +918,16 @@ test("reader platform filters and comparison distinguish beta and historical sco
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("e-reader marks and reading controls survive navigation", async ({page}) => {
+  await page.goto("./#catalog?group=device-browsers&category=E-Reader+Browsers")
+  const marks = page.locator(".card img.mark")
+  await expect(marks).toHaveCount(5)
+  await marks.evaluateAll(images => Promise.all(images.map(image => image.decode())))
+  await page.goto("./#resource/boox-neobrowser")
+  await expect(page.locator("main")).toContainText("Dictionary")
+  await page.goto("./#compare?ids=sony-reader-browser,pocketbook-browser,boox-neobrowser")
+  for (const value of ["Double-tap", "hardware buttons", "Dictionary"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

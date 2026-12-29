@@ -121,3 +121,14 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("Clara BW", self.rows["kobo-web-browser"]["details"]["deviceFamily"])
         with self.assertRaises(ValueError):
             catalog.check_details(dict(kindle, readerFeatures=""), "Reader")
+
+    def test_reader_export_keeps_controls_and_unknown_engines_separate(self):
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        self.assertIn("hardware buttons", rows["pocketbook-browser"]["readerFeatures"])
+        self.assertIn("Dictionary", rows["boox-neobrowser"]["readerFeatures"])
+        self.assertIn("enabled by default", rows["sony-reader-browser"]["scriptSupport"])
+        self.assertIn("hotspot", rows["kobo-web-browser"]["readerFeatures"])
+        self.assertEqual(rows["edge-hololens"]["readerFeatures"], "")
+        self.assertIsNone(self.rows["boox-neobrowser"]["details"]["variants"][0]["engine"])

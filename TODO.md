@@ -23,7 +23,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Check PICO Browser, Samsung Internet for Gear VR, Android XR Chrome and VIVE Browser against first-party package and retirement records. Seek higher-resolution headset-specific artwork and verify current immersive modes separately by build.
 - [x] Document Kindle and Kobo browser scope and reading features.
 - [ ] Check newer Kindle generations, Kobo firmware 6.x and exact rendering engines by model. Look for browser-specific artwork for Kindle and Kobo. Keep hardware checks separate.
-- [ ] Review e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [x] Document PocketBook Verse Pro, Sony PRS-T2 and BOOX NeoBrowser. Record Kobo’s hotspot instructions separately from browser availability.
+- [ ] Locate the NeoBrowser launcher icon and higher-resolution Sony and PocketBook marks. Confirm engine versions, current website compatibility and post-reset storage on specific firmware. Review NOOK and tolino by generation before adding them.
+- [ ] Review smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -302,6 +304,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [BOOX NeoBrowser](https://help.boox.com/653d4/914cc/5040c) — Which selected words are saved in the dictionary history after a lookup?
+
+- [ ] [PocketBook Browser (Verse Pro)](https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf) — Does clearing history remove the download list and leave saved files intact?
+
+- [ ] [Sony Reader Browser (PRS-T2)](https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/01/01.html) — Which downloaded files survive clearing browser data on the PRS-T2?
 
 - [ ] [Kobo Web Browser](https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features) — Which beta browser data survives a restart on Clara BW?
 

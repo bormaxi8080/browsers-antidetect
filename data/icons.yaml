@@ -1964,3 +1964,27 @@ logos:
     sha256: d62e3159c6b75376b8024792f5042aaae80fe10a6703b83c8d9107614f94236e
     usage: identification
     note: Kobo wordmark from the Rakuten Kobo help centre header. Identifies the device family.
+
+  sony-reader-browser:
+    format: png
+    source: https://helpguide.sony.net/gbmig/44458041/v1/eng/partimages/01_touch_a0080.png
+    reviewed: '2026-12-29'
+    sha256: 3800562a07a2a7edc5adb0a751f1b936b6b7e1c1df40da7f18fcb65a1ab3755d
+    usage: identification
+    note: Original Browser tile cropped from the PRS-T2 Applications screen.
+
+  pocketbook-browser:
+    format: png
+    source: https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf
+    reviewed: '2026-12-29'
+    sha256: 433381f2a0f0bacc642eada43985657d4d337d6606853b72800fe2870255725e
+    usage: identification
+    note: Browser globe extracted from the Verse Pro manual, page 31.
+
+  boox-neobrowser:
+    format: png
+    source: https://shop.boox.com/cdn/shop/files/20260914-111450_192x192.png?v=1789456560
+    reviewed: '2026-12-29'
+    sha256: 30efb1a97c59f4177f500a35fe019cbbf0d0e7b745a99ca9f5d70660d92dbb20
+    usage: identification
+    note: Official BOOX store mark. Device brand only.

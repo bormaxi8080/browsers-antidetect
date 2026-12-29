@@ -293,7 +293,7 @@ Windows Holographic 21H1 introduced Chromium-based Edge on HoloLens 2. First lau
 
 ## E-Reader Browsers
 
-[Compare Kindle and Kobo](https://browsers.osintech.dev/#compare?ids=kindle-paperwhite-browser,kobo-web-browser)
+[Compare Kindle and Kobo](https://browsers.osintech.dev/#compare?ids=kindle-paperwhite-browser,kobo-web-browser) · [Compare Sony, PocketBook and BOOX](https://browsers.osintech.dev/#compare?ids=sony-reader-browser,pocketbook-browser,boox-neobrowser)
 
 These profiles cover browsing websites on an e-reader. Kindle for Web runs in a separate browser on another device. A beta label alone tells you nothing about the rendering engine. Check the model and firmware before relying on a particular feature.
 
@@ -305,6 +305,24 @@ Open Experimental Browser from the Home menu. Amazon’s guide requires Wi-Fi fo
 
 ### Kobo Web Browser
 
-Kobo lists the web browser under Beta Features. Check the availability table for the exact reader model. Clara BW and Libra Colour include the browser even though Kobo lists no beta games on either model.
+Kobo lists the web browser under Beta Features. Check the availability table for the exact reader model. In Settings, open Beta Features and select Start under Web Browser. Kobo suggests this route to view Wi-Fi hotspot terms.
 
-[Source 1](https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features)
+[Model table](https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features) · [Hotspot instructions](https://help.kobo.com/hc/en-us/articles/360017637213-Add-a-captive-Wi-Fi-hotspot-network-to-your-Kobo-eReader)
+
+### Sony Reader Browser (PRS-T2)
+
+Open Browser from Applications to visit websites and download files or images. The guide lists Auto-fit Pages as enabled by default. Double-tap to fit a page to the window or pinch to adjust zoom.
+
+[Source 1](https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/01/01.html) · [Source 2](https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/02/02.html) · [Source 3](https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/07/07.html) · [Source 4](https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/02/01/01/01.html)
+
+### PocketBook Browser (Verse Pro)
+
+The Verse Pro manual describes favorites, downloads, browsing history and settings to clear cookies and history. Scroll vertically with the hardware buttons or a finger. Pinch to zoom and use the browser menu to rotate the screen.
+
+[Source 1](https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf)
+
+### BOOX NeoBrowser
+
+NeoBrowser provides full-screen reading and adjustable font size on BOOX E Ink displays. Long-press a word and select Dictionary to look it up in the built-in dictionary app.
+
+[Source 1](https://help.boox.com/653d4/914cc/5040c)

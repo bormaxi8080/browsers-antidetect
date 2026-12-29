@@ -65,3 +65,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.33.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.33.0) | Embedded & Device Browsers | Trace Firefox Reality to Wolvic and compare Gecko and Chromium headset packages. |
 | [1.34.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.34.0) | Embedded & Device Browsers | Compare headset browser input and WebXR evidence on Quest, Apple Vision Pro and HoloLens 2. |
 | [1.35.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.35.0) | Embedded & Device Browsers | Compare the Kindle Paperwhite experimental browser with Kobo’s model-specific beta feature. |
+| [1.36.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.36.0) | Embedded & Device Browsers | Compare PocketBook, Sony Reader and BOOX controls and document the Kobo browser launch path. |

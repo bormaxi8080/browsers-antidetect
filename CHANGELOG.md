@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.36.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.36.0) · 2026-12-29
+
+- Compare PocketBook, Sony Reader and BOOX controls and document the Kobo browser launch path.
+
 ## [1.35.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.35.0) · 2026-12-29
 
 - Compare the Kindle Paperwhite experimental browser with Kobo’s model-specific beta feature.

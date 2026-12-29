@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 290 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 293 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 12 |
-| Open question | 79 |
+| Open question | 82 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -97,6 +97,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) | Open question | Which items persist on the SD card after history deletion? |
 | [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) | Open question | Which browser preferences persist across console profiles? |
 | [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) | Open question | Which origin data is shared across Wii U users? |
+| [BOOX NeoBrowser](https://help.boox.com/653d4/914cc/5040c) | Open question | Which selected words are saved in the dictionary history after a lookup? |
+| [PocketBook Browser (Verse Pro)](https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf) | Open question | Does clearing history remove the download list and leave saved files intact? |
+| [Sony Reader Browser (PRS-T2)](https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/01/01.html) | Open question | Which downloaded files survive clearing browser data on the PRS-T2? |
 | [Kobo Web Browser](https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features) | Open question | Which beta browser data survives a restart on Clara BW? |
 | [Kindle Paperwhite Experimental Browser](https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf) | Open question | Does clearing history also remove the address field’s last URL? |
 | [Microsoft Edge for HoloLens 2](https://learn.microsoft.com/en-us/hololens/hololens-new-edge) | Open question | Which legacy site permissions survive the first-launch import? |

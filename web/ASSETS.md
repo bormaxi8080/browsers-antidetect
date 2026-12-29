@@ -236,3 +236,6 @@ The local reader outline represents the platform. Product-specific and family ar
 
 - [Kindle Paperwhite Experimental Browser](https://kindle.s3.amazonaws.com/UserGuide/Paperwhite/Kindle_Paperwhite_User_Guide_enUS.pdf) · Amazon · Kindle reading silhouette from the guide cover. Family artwork, not a browser launcher.
 - [Kobo Web Browser](https://help.kobo.com/hc/theming_assets/01M002V169X37H3Z0MMHDRD4ZG) · Rakuten Kobo · Kobo wordmark from the Rakuten Kobo help centre header. Identifies the device family.
+- [Sony Reader Browser (PRS-T2)](https://helpguide.sony.net/gbmig/44458041/v1/eng/partimages/01_touch_a0080.png) · Sony · Original Browser tile cropped from the PRS-T2 Applications screen.
+- [PocketBook Browser (Verse Pro)](https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf) · PocketBook · Browser globe extracted from the Verse Pro manual, page 31.
+- [BOOX NeoBrowser](https://shop.boox.com/cdn/shop/files/20260914-111450_192x192.png?v=1789456560) · BOOX · Official BOOX store mark. Device brand only.

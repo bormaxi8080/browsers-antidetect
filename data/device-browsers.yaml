@@ -1043,7 +1043,102 @@
       javascript: null
     sources:
     - https://help.kobo.com/hc/en-us/articles/360017763733-About-Beta-Features
+    - https://help.kobo.com/hc/en-us/articles/360017637213-Add-a-captive-Wi-Fi-hotspot-network-to-your-Kobo-eReader
     deviceFamily: Kobo Clara Colour, Clara BW, Libra Colour, Elipsa 2E, Clara 2E and Sage (examples)
     integration: Built-in
-    readerFeatures: Clara BW and Libra Colour include the browser even though Kobo lists no beta games on either model.
+    readerFeatures: In Settings, open Beta Features and select Start under Web Browser. Kobo suggests this route to view Wi-Fi hotspot terms.
     deviceMaker: Rakuten Kobo
+- id: sony-reader-browser
+  name: Sony Reader Browser (PRS-T2)
+  category: E-Reader Browsers
+  website: https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/01/01.html
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Sony
+    summary: Open Browser from Applications to visit websites and download files or images. The guide lists Auto-fit Pages as enabled by default.
+    channels:
+    - Reader system software
+    variants:
+    - platforms:
+      - Sony PRS-T2
+      engine: null
+      javascript: null
+    sources:
+    - https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/01/01.html
+    - https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/02/02.html
+    - https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/07/07.html
+    - https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/02/01/01/01.html
+    deviceFamily: Reader PRS-T2
+    integration: Built-in
+    readerFeatures: Double-tap to fit a page to the window or pinch to adjust zoom.
+    deviceMaker: Sony
+    inputMethods: Touch and pinch zoom
+    scriptSupport: JavaScript enabled by default in the PRS-T2 guide.
+    lifecycle:
+    - Historical
+    supportSource: https://helpguide.sony.net/gbmig/44458041/v1/eng/contents/07/02/01/01.html
+    supportNote: Historical PRS-T2 edition. Present-day site compatibility is unverified.
+- id: pocketbook-browser
+  name: PocketBook Browser (Verse Pro)
+  category: E-Reader Browsers
+  website: https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: PocketBook
+    summary: The Verse Pro manual describes favorites, downloads, browsing history and settings to clear cookies and history.
+    channels:
+    - Verse Pro system software
+    variants:
+    - platforms:
+      - PocketBook Verse Pro
+      engine: null
+      javascript: null
+    sources:
+    - https://support.pocketbook-int.com/fw/634/u/6.9.850/manual/User_Manual_Verse_Pro_EN.pdf
+    deviceFamily: Verse Pro (634)
+    integration: Built-in
+    readerFeatures: Scroll vertically with the hardware buttons or a finger. Pinch to zoom and use the browser menu to rotate the screen.
+    deviceMaker: PocketBook
+    inputMethods: Hardware buttons, touch and pinch zoom
+    scriptSupport: Settings include switches for JavaScript and images.
+    firmware: 6.9.850 manual, pages 31–32
+- id: boox-neobrowser
+  name: BOOX NeoBrowser
+  category: E-Reader Browsers
+  website: https://help.boox.com/653d4/914cc/5040c
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: BOOX
+    summary: NeoBrowser provides full-screen reading and adjustable font size on BOOX E Ink displays.
+    channels:
+    - BOOX system apps
+    variants:
+    - platforms:
+      - BOOX E Ink
+      engine: null
+      javascript: null
+    sources:
+    - https://help.boox.com/653d4/914cc/5040c
+    deviceFamily: BOOX E Ink tablets
+    integration: Platform app
+    readerFeatures: Long-press a word and select Dictionary to look it up in the built-in dictionary app.
+    deviceMaker: BOOX
+    inputMethods: Touch and long press
