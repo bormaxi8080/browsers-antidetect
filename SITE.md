@@ -29,6 +29,8 @@ For offline builds use the committed snapshot. To refresh locally, run `python -
 
 ## Public files
 
+The same build generates the [static JSON API](API.md) and [checksums](https://browsers.osintech.dev/api/v1/checksums.json).
+
 | File in the built site | Contents |
 | --- | --- |
 | `downloads/quality.json` | Field counts by group and latest editorial review. See the [field rules](DATA_DICTIONARY.md) and [quality page](https://browsers.osintech.dev/#quality). |

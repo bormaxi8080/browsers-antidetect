@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://browsers.osintech.dev/api/v1/schemas/product.json",
+  "title": "Browsers & Antidetect catalog record v1",
+  "type": "object",
+  "required": ["id", "name", "category", "group", "website", "profile", "guide", "status", "reviewed", "details", "quality", "fieldSources"],
+  "properties": {
+    "id": {"type":"string","pattern":"^[a-z0-9][a-z0-9-]*$"},
+    "name": {"type":"string","minLength":1},
+    "group": {"type":"string","minLength":1},
+    "category": {"type":"string","minLength":1},
+    "website": {"type":"string","format":"uri"},
+    "profile": {"type":"string","format":"uri"},
+    "guide": {"type":"string","format":"uri"},
+    "github": {"type":["string","null"],"format":"uri"},
+    "engine": {"type":["string","null"]},
+    "license": {"type":["string","null"]},
+    "reviewed": {"type":"string","format":"date"},
+    "status": {"type":"string"},
+    "details": {"type":"object","required":["summary","publisher"]},
+    "quality": {"type":"object","additionalProperties":{"enum":["Documented","Not reviewed","Unknown","Not applicable"]}},
+    "fieldSources": {"type":"object","additionalProperties":{"type":"string","format":"uri"}}
+  }
+}

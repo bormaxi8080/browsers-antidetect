@@ -246,9 +246,10 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 
 **Medium priority.** Publish static JSON from the same reviewed sources as the site.
 
-- [ ] Generate `/api/v1/` under the project prefix with `index.json`, `catalog.json`, `statistics.json`, `categories.json` and indexed directories for browsers, products, companies, engines, publications, releases and changes. Use canonical IDs for individual files such as `products/linked-helper.json`.
-- [ ] Publish JSON Schema in `schemas/`, version the data contract, document compatibility and migrations, and test stable IDs, cross-references and consistency with the existing downloads.
-- [ ] Provide developer documentation, request examples, checksums, historical snapshots and [reuse terms](RIGHTS.md). Keep draft records, private state and assets without redistribution permission out of exports.
+- [x] Generate `/api/v1/` under the project prefix with `index.json`, `catalog.json`, `statistics.json`, `categories.json` and indexed directories for browsers, products, companies, engines, publications, releases and changes. Use canonical IDs for individual files such as `products/linked-helper.json`.
+- [x] Publish the [product schema](schemas/product.json) and test manifest paths, digests, IDs and record consistency.
+- [ ] Extend schemas to every index and envelope. Preserve dated API bundles including channel data and publish migration examples for breaking changes.
+- [x] Provide developer documentation, request examples, checksums, historical snapshots and [reuse terms](RIGHTS.md). Keep draft records, private state and assets without redistribution permission out of exports.
 
 ### 1.19.0 — Privacy & Supply Chain
 

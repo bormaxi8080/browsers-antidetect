@@ -1,0 +1,25 @@
+# Static catalog API v1
+
+Start at the [index](https://browsers.osintech.dev/api/v1/index.json). All paths in the manifests are relative to that API root. HTTPS GET returns UTF-8 JSON. No account is required. The site does not process query filters. Filter downloaded data locally and cache responses.
+
+```sh
+curl --fail --silent --show-error https://browsers.osintech.dev/api/v1/products/linked-helper.json
+```
+
+| Path | Contents |
+| --- | --- |
+| catalog.json | All public catalog records with stable IDs, absolute profile and guide links and the catalog version |
+| categories.json, statistics.json | Group labels and totals |
+| products/index.json | All resources, including publications |
+| browsers/index.json, publications/index.json | Subsets by group |
+| engines/index.json | Resources classified as engine documentation |
+| companies/index.json | Selected organizations and labeled edges from the ownership guide. A collaboration does not establish ownership. |
+| releases/index.json | Channel observations and last successful UTC check dates |
+| changes/index.json | Historical field differences by release. Changes can refer to retired IDs. |
+| ecosystem.json | Timeline, directed relationship triples and release observations |
+| schemas/product.json | [Product schema](schemas/product.json) under JSON Schema 2020-12 |
+| checksums.json | SHA-256 of each JSON file except the manifest itself, computed over the exact bytes including the final newline |
+
+The contract version is independent of the catalog release. Accept new optional keys and preserve nulls. A breaking change requires a new API prefix and migration instructions. [Field definitions](DATA_DICTIONARY.md) explain scope. The API excludes draft inventory IDs, local artwork and pending license research. Use [tagged sources](https://github.com/bormaxi8080/browsers-antidetect/tags) for historical editorial records. Daily channel observations can change between releases. Record the date and checksum for reproducible use.
+
+Credit the project and preserve the [reuse terms](RIGHTS.md). External sources and linked software retain their own terms.

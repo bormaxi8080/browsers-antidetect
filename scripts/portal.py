@@ -9,7 +9,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import catalog, icons, quality
+from scripts import catalog, icons, quality, public_api
 from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
@@ -207,6 +207,7 @@ def assemble(out):
     network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
     write_json(downloads / "releases.json", network["releases"])
     write_json(out / "ecosystem.json", network)
+    public_api.publish(out, data, network, statistics(data))
     for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")
