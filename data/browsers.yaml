@@ -1383,3 +1383,121 @@
       javascript: V8
     licenseNote: Top-level license for Kiwi changes. Chromium and other dependencies retain their own notices.
     releases: https://github.com/kiwibrowser/src.next/releases
+
+- id: lightning-browser
+  name: Lightning Browser
+  category: Alternative interface or engine
+  website: https://github.com/anthonycr/Lightning-Browser
+  github: https://github.com/anthonycr/Lightning-Browser
+  engine: Android WebView (2021 reference)
+  license: MPL-2.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Anthony Restaino
+    model: Open source
+    summary: Android browser with a side or bottom drawer for tabs. The 2021 developer overview documents WebView for this branch.
+    sources:
+    - https://slions.net/threads/open-source-web-browsers-for-android.76/
+    - https://github.com/anthonycr/Lightning-Browser#readme
+    - https://f-droid.org/en/packages/acr.browser.lightning/
+    - https://raw.githubusercontent.com/anthonycr/Lightning-Browser/HEAD/LICENSE
+    variants:
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    releases: https://f-droid.org/en/packages/acr.browser.lightning/
+    channels:
+    - F-Droid
+
+- id: fulguris
+  name: Fulguris
+  category: Alternative interface or engine
+  website: https://github.com/Slion/Fulguris
+  github: https://github.com/Slion/Fulguris
+  engine: Android WebView (Android)
+  license: CPAL-1.0 and MPL-2.0 by file
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Stéphane Lenclud
+    model: Open source
+    summary: Android browser with named tab sessions. The project distributes separate Google Play, direct download and F-Droid variants.
+    sources:
+    - https://slions.net/threads/fulguris-done-for.125/
+    - https://github.com/Slion/Fulguris#readme
+    - https://f-droid.org/en/packages/net.slions.fulguris.full.fdroid/
+    - https://raw.githubusercontent.com/Slion/Fulguris/HEAD/LICENSE
+    - https://slions.net/threads/open-source-web-browsers-for-android.76/
+    variants:
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    releases: https://f-droid.org/en/packages/net.slions.fulguris.full.fdroid/
+    channels:
+    - Google Play
+    - Direct download
+    - F-Droid
+    licenseNote: After 53528d0, CPAL-1.0 applies to files solely copyrighted by Lenclud and to new files by default. Other files default to MPL-2.0. Check file notices.
+
+- id: smartcookieweb
+  name: SmartCookieWeb
+  category: Alternative interface or engine
+  website: https://github.com/CookieJarApps/SmartCookieWeb
+  github: https://github.com/CookieJarApps/SmartCookieWeb
+  engine: Android WebView (Android)
+  license: MPL-2.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: CookieJarApps
+    model: Open source
+    summary: Lightning fork with an adjustable toolbar and content controls. Rendering uses the Android WebView provider.
+    sources:
+    - https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136
+    - https://github.com/CookieJarApps/SmartCookieWeb#readme
+    variants:
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    releases: https://github.com/CookieJarApps/SmartCookieWeb/releases
+    channels:
+    - GitHub releases
+    - F-Droid
+    homepage: https://smartcookieweb.com/docs/intro
+
+- id: smartcookieweb-preview
+  name: SmartCookieWeb Preview
+  category: Alternative interface or engine
+  website: https://github.com/CookieJarApps/SmartCookieWeb-Preview
+  github: https://github.com/CookieJarApps/SmartCookieWeb-Preview
+  engine: GeckoView (Android)
+  license: MPL-2.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: CookieJarApps
+    model: Open source
+    summary: Android browser with built-in GeckoView and content blocking. Engine updates depend on the packaged library.
+    sources:
+    - https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136
+    - https://github.com/CookieJarApps/SmartCookieWeb-Preview#readme
+    variants:
+    - platforms:
+      - Android
+      engine: Gecko
+      javascript: null
+    releases: https://github.com/CookieJarApps/SmartCookieWeb-Preview/releases
+    channels:
+    - GitHub releases

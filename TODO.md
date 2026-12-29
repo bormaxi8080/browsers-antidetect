@@ -4,6 +4,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Catalog metadata follow-up
 
+- [ ] Recheck current Lightning packages against the 2021 engine reference. Confirm Fulguris license exceptions by file and distinguish its three distribution icons. Verify Iceraven artwork and package provenance before listing. Keep Android profile paths, data removal and runtime comparisons for a separate device study.
+
 - [ ] Check release and storage documentation for Angelfish, Konqueror and Otter Browser. Review Konqueror file-level licenses and package-specific Qt backends. Retain historical scope for Kiwi Browser.
 
 - [x] Check [Lunascape desktop and UC Browser for Android](docs/browsers/directory.md#edition-specific-evidence) by edition and identify the [current directory](https://truth-hounds.org/compendium/) separately from [The Hound](docs/browsers/products/the-hound.md).
@@ -97,6 +99,10 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 
+- [ ] [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) — Which WebView data does the clear-on-exit setting remove?
+- [ ] [Fulguris](https://github.com/Slion/Fulguris) — Which diagnostics are enabled by default in each distribution?
+- [ ] [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) — Does clearing history also clear site storage held by WebView?
+- [ ] [SmartCookieWeb Preview](https://github.com/CookieJarApps/SmartCookieWeb-Preview) — Which GeckoView profile data survives closing a private session?
 - [ ] [Angelfish](https://apps.kde.org/angelfish/) — Which local site data survives clearing a Plasma session?
 - [ ] [Kiwi Browser](https://github.com/kiwibrowser/src.next) — Which historical builds and extension settings are covered by archived privacy notices?
 - [ ] [Konqueror](https://apps.kde.org/konqueror/) — Which data stores are shared by embedded web views and the file manager?

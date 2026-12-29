@@ -11,6 +11,17 @@ class IconTests(unittest.TestCase):
         cls.rows = portal.dataset()["records"]
         cls.registry = catalog.read_yaml("data/icons.yaml")
 
+    def test_android_branches(self):
+        records = {r["id"]: r for r in self.rows}
+        for key in ("lightning-browser", "fulguris", "smartcookieweb", "smartcookieweb-preview"):
+            row = records[key]
+            self.assertEqual(row["icon"]["src"], f"assets/marks/browsers/{key}.png")
+            self.assertEqual(row["details"]["variants"][0]["engine"],
+                             "Gecko" if key == "smartcookieweb-preview" else "Android WebView")
+        children = {e["child"] for e in portal.ecosystem(self.rows)["dna"]
+                    if e["parent"] == "lightning-browser" and e["kind"] == "fork"}
+        self.assertEqual(children, {"fulguris", "smartcookieweb"})
+
     def test_consistent_paths_and_symbols(self):
         for row in self.rows:
             icon = row["icon"]

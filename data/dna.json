@@ -70,5 +70,21 @@
     "scope": "Firefox ESR in Fedora",
     "source": "https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html",
     "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "lightning-browser",
+    "child": "fulguris",
+    "kind": "fork",
+    "scope": "Android project lineage",
+    "source": "https://slions.net/threads/open-source-web-browsers-for-android.76/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "lightning-browser",
+    "child": "smartcookieweb",
+    "kind": "fork",
+    "scope": "Android project lineage",
+    "source": "https://github.com/CookieJarApps/SmartCookieWeb#readme",
+    "reviewed": "2026-12-29"
   }
 ]

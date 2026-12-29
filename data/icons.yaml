@@ -1205,3 +1205,39 @@ logos:
     usage: identification
     plate: light
     note: "Unmodified Kiwi Browser mark from the publisher site or upstream source tree."
+
+  lightning-browser:
+    format: png
+    source: "https://raw.githubusercontent.com/anthonycr/Lightning-Browser/HEAD/launcher_icon_small.png"
+    reviewed: "2026-12-29"
+    sha256: f11a526a9f4fceeeb552cfaeb5acdfefff44eac6e30467f2a6dfc987f3636338
+    usage: identification
+    plate: light
+    note: "Unmodified Lightning Browser mark from the project README or distribution listing."
+
+  fulguris:
+    format: png
+    source: "https://f-droid.org/repo/net.slions.fulguris.full.fdroid/en-US/icon_nTuj_79FXyGONUTqzF7wlZzLyKHJ7Qky6RJty9lpq_g=.png"
+    reviewed: "2026-12-29"
+    sha256: 9d3ba3ffbf455f218e3544eacc5ef0959ccbc8a1c9ed0932e9126dcbd969abf8
+    usage: identification
+    plate: light
+    note: "Unmodified Fulguris mark from the project README or distribution listing."
+
+  smartcookieweb:
+    format: png
+    source: "https://user-images.githubusercontent.com/44752343/112613474-0c339b00-8e18-11eb-8106-202c0c132715.png"
+    reviewed: "2026-12-29"
+    sha256: f8c3acd20d37c6aec5091fa64a5042c614d93e798a8e2ff35e2ce83c328bead1
+    usage: identification
+    plate: light
+    note: "Unmodified SmartCookieWeb mark from the project README or distribution listing."
+
+  smartcookieweb-preview:
+    format: png
+    source: "https://user-images.githubusercontent.com/44752343/112723990-1d100980-8f09-11eb-94d3-a77cfdb00cd3.png"
+    reviewed: "2026-12-29"
+    sha256: bc9990f83f3af19f48ef4be4f9adfe074964767f7b5e95037129e6f5abd249f5
+    usage: identification
+    plate: light
+    note: "Unmodified SmartCookieWeb Preview mark from the project README or distribution listing."

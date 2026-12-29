@@ -35,3 +35,7 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.7.0) | Project support | Support OSINTech from GitHub or the catalog using locally hosted artwork. |
 | [1.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.0) | LinkedIn automation | Find Linked Helper by product name or desktop platform and review its export features. |
 | [1.8.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.1) | Shared links | Open newly added resources even when a tab has an older catalog. |
+| [1.8.2](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8.2) | Support badge | Find the same support link across the catalog, guide and README. |
+| [1.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.9.0) | Field history | Inspect catalog changes and follow sources for individual fields. |
+| [1.10.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.10.0) | Public API | Download static product data, checksums and dated channel observations. |
+| [1.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.11.0) | Browser DNA and release history | Trace documented forks and editions, compare four Android browsers and follow 16 channels via RSS or Atom. |

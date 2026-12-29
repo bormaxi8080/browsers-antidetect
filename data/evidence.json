@@ -14,6 +14,9 @@
   "firefox-multi-account-containers": {
     "storage": "https://blog.mozilla.org/security/2020/02/06/multi-account-containers-sync/"
   },
+  "fulguris": {
+    "engine": "https://slions.net/threads/fulguris-done-for.125/"
+  },
   "ghost-browser": {
     "storage": "https://support.ghostbrowser.com/article/320-identities"
   },
@@ -22,6 +25,9 @@
   },
   "konqueror": {
     "engine": "https://github.com/KDE/konqueror/blob/master/CMakeLists.txt"
+  },
+  "lightning-browser": {
+    "engine": "https://slions.net/threads/open-source-web-browsers-for-android.76/"
   },
   "morelogin": {
     "variants": "https://www.morelogin.com/download/"
@@ -32,5 +38,11 @@
   },
   "otter-browser": {
     "engine": "https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt"
+  },
+  "smartcookieweb": {
+    "engine": "https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136"
+  },
+  "smartcookieweb-preview": {
+    "engine": "https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136"
   }
 }

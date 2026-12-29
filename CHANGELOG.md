@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.11.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.11.0) · 2026-12-29
+
+- Add Lightning Browser, Fulguris, SmartCookieWeb and SmartCookieWeb Preview with original artwork and Android engine evidence.
+
 - Add Browser DNA for every browser with source-linked forks, editions and upstream projects.
 
 - Expand release tracking to 16 channels. Add rolling history and RSS and Atom exports.

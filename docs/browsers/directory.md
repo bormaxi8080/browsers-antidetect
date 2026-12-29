@@ -146,3 +146,14 @@ Mozilla [documents the transition to GeckoView](https://hacks.mozilla.org/2018/0
 | [Konqueror](https://apps.kde.org/konqueror/) | KDE documents web browsing alongside file management. The [current source](https://invent.kde.org/network/konqueror) includes a Qt WebEngine component. Do not extrapolate this to early KHTML editions. |
 | [Otter Browser](https://github.com/OtterBrowser/otter-browser) | A configurable interface inspired by classic Opera. [Build options](https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt) expose QtWebKit and QtWebEngine separately. The available backend depends on the package. |
 | [Kiwi Browser](https://github.com/kiwibrowser/src.next) | The Android browser’s maintainers announced the end of maintenance after January 2025. Use this entry for historical comparisons. The source repository’s availability does not indicate ongoing browser updates. |
+
+## Android browser branches
+
+[Stéphane Lenclud’s overview](https://slions.net/threads/open-source-web-browsers-for-android.76/) documents two Lightning forks. The [SmartCookieWeb discussion](https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136) explains why Preview needs a separate engine record.
+
+| Browser | Evidence and limits |
+| --- | --- |
+| [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Android browser with a side or bottom drawer for tabs. The 2021 developer overview documents WebView for this branch. [Distribution](https://f-droid.org/en/packages/acr.browser.lightning/) |
+| [Fulguris](https://github.com/Slion/Fulguris) | Android browser with named tab sessions. The project distributes separate Google Play, direct download and F-Droid variants. [Distribution](https://f-droid.org/en/packages/net.slions.fulguris.full.fdroid/) |
+| [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Lightning fork with an adjustable toolbar and content controls. Rendering uses the Android WebView provider. [Distribution](https://github.com/CookieJarApps/SmartCookieWeb/releases) |
+| [SmartCookieWeb Preview](https://github.com/CookieJarApps/SmartCookieWeb-Preview) | Android browser with built-in GeckoView and content blocking. Engine updates depend on the packaged library. [Distribution](https://github.com/CookieJarApps/SmartCookieWeb-Preview/releases) |

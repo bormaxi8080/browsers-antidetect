@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 205 records on 29 December 2026. The four latest additions await privacy review. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 209 records on 29 December 2026. The eight latest additions await privacy review. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 2 |
-| Open question | 4 |
+| Open question | 8 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -38,6 +38,10 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Open question | Which WebView data does the clear-on-exit setting remove? |
+| [Fulguris](https://github.com/Slion/Fulguris) | Open question | Which diagnostics are enabled by default in each distribution? |
+| [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Open question | Does clearing history also clear site storage held by WebView? |
+| [SmartCookieWeb Preview](https://github.com/CookieJarApps/SmartCookieWeb-Preview) | Open question | Which GeckoView profile data survives closing a private session? |
 | [Angelfish](https://apps.kde.org/angelfish/) | Open question | Which local site data survives clearing a Plasma session? |
 | [Apple Safari](https://www.apple.com/safari/) | Data transfer | [Search suggestions on Mac can disclose text to the search provider before you submit it.](privacy-advisories.md#apple-safari) |
 | [Arc](https://arc.net/) | Historical finding | [Historical Boosts vulnerability fixed in August 2024. The publisher reported no affected users.](privacy-advisories.md#arc) |
