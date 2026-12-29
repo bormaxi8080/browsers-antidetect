@@ -1,0 +1,269 @@
+{
+  "fields": {
+    "publisher": "Publisher or project",
+    "website": "Primary source",
+    "model": "Source model",
+    "engine": "Engine notes",
+    "variants": "Editions",
+    "channels": "Release channels",
+    "storage": "Profile storage",
+    "license": "Repository license"
+  },
+  "groups": {
+    "browsers": {
+      "publisher": {
+        "Documented": 55
+      },
+      "website": {
+        "Documented": 55
+      },
+      "model": {
+        "Documented": 52,
+        "Not reviewed": 3
+      },
+      "engine": {
+        "Documented": 55
+      },
+      "variants": {
+        "Documented": 44,
+        "Not reviewed": 11
+      },
+      "channels": {
+        "Documented": 53,
+        "Not applicable": 1,
+        "Unknown": 1
+      },
+      "storage": {
+        "Documented": 55
+      },
+      "license": {
+        "Not applicable": 27,
+        "Documented": 19,
+        "Unknown": 9
+      }
+    },
+    "antidetect": {
+      "publisher": {
+        "Documented": 15
+      },
+      "website": {
+        "Documented": 15
+      },
+      "model": {
+        "Documented": 15
+      },
+      "engine": {
+        "Documented": 13,
+        "Not reviewed": 2
+      },
+      "variants": {
+        "Documented": 11,
+        "Not reviewed": 4
+      },
+      "channels": {
+        "Documented": 15
+      },
+      "storage": {
+        "Documented": 15
+      },
+      "license": {
+        "Unknown": 4,
+        "Documented": 4,
+        "Not applicable": 7
+      }
+    },
+    "cloud-browsers": {
+      "publisher": {
+        "Documented": 7
+      },
+      "website": {
+        "Documented": 7
+      },
+      "model": {
+        "Not reviewed": 4,
+        "Documented": 3
+      },
+      "engine": {
+        "Documented": 4,
+        "Not reviewed": 3
+      },
+      "variants": {
+        "Not reviewed": 7
+      },
+      "channels": {
+        "Not reviewed": 4,
+        "Documented": 3
+      },
+      "storage": {
+        "Documented": 6,
+        "Not reviewed": 1
+      },
+      "license": {
+        "Not applicable": 4,
+        "Unknown": 1,
+        "Documented": 2
+      }
+    },
+    "automation": {
+      "publisher": {
+        "Documented": 34
+      },
+      "website": {
+        "Documented": 34
+      },
+      "model": {
+        "Documented": 33,
+        "Not reviewed": 1
+      },
+      "engine": {
+        "Not applicable": 11,
+        "Documented": 22,
+        "Not reviewed": 1
+      },
+      "variants": {
+        "Not applicable": 25,
+        "Documented": 4,
+        "Not reviewed": 5
+      },
+      "channels": {
+        "Documented": 19,
+        "Not reviewed": 8,
+        "Not applicable": 7
+      },
+      "storage": {
+        "Not applicable": 24,
+        "Not reviewed": 7,
+        "Documented": 3
+      },
+      "license": {
+        "Documented": 24,
+        "Not applicable": 3,
+        "Unknown": 7
+      }
+    },
+    "scraping": {
+      "publisher": {
+        "Documented": 21
+      },
+      "website": {
+        "Documented": 21
+      },
+      "model": {
+        "Documented": 18,
+        "Not reviewed": 3
+      },
+      "engine": {
+        "Not applicable": 18,
+        "Documented": 3
+      },
+      "variants": {
+        "Not applicable": 21
+      },
+      "channels": {
+        "Not reviewed": 8,
+        "Documented": 13
+      },
+      "storage": {
+        "Not applicable": 21
+      },
+      "license": {
+        "Documented": 17,
+        "Not applicable": 4
+      }
+    },
+    "extensions": {
+      "publisher": {
+        "Documented": 12
+      },
+      "website": {
+        "Documented": 12
+      },
+      "model": {
+        "Documented": 11,
+        "Not reviewed": 1
+      },
+      "engine": {
+        "Not applicable": 6,
+        "Documented": 6
+      },
+      "variants": {
+        "Not applicable": 12
+      },
+      "channels": {
+        "Not applicable": 1,
+        "Documented": 5,
+        "Not reviewed": 6
+      },
+      "storage": {
+        "Not applicable": 12
+      },
+      "license": {
+        "Documented": 8,
+        "Not applicable": 3,
+        "Unknown": 1
+      }
+    },
+    "research-tools": {
+      "publisher": {
+        "Documented": 49
+      },
+      "website": {
+        "Documented": 49
+      },
+      "model": {
+        "Documented": 27,
+        "Not reviewed": 11,
+        "Not applicable": 11
+      },
+      "engine": {
+        "Not applicable": 39,
+        "Documented": 10
+      },
+      "variants": {
+        "Not applicable": 47,
+        "Documented": 2
+      },
+      "channels": {
+        "Not applicable": 37,
+        "Documented": 12
+      },
+      "storage": {
+        "Not applicable": 47,
+        "Documented": 2
+      },
+      "license": {
+        "Documented": 16,
+        "Not applicable": 23,
+        "Unknown": 10
+      }
+    },
+    "publications": {
+      "publisher": {
+        "Documented": 8
+      },
+      "website": {
+        "Documented": 8
+      },
+      "model": {
+        "Not applicable": 8
+      },
+      "engine": {
+        "Not applicable": 8
+      },
+      "variants": {
+        "Not applicable": 8
+      },
+      "channels": {
+        "Not applicable": 8
+      },
+      "storage": {
+        "Not applicable": 8
+      },
+      "license": {
+        "Not applicable": 6,
+        "Unknown": 2
+      }
+    }
+  },
+  "latestReview": "2026-12-29"
+}

@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Preserve a dated quality snapshot and record the outcomes for the 45 flagged source URLs. Check documented field counts in CI.
+
 - Offer labeled partial edition matches as an opt-in filter. Preserve evidence and query context in shared links and filtered exports.
 
 - Link all fifteen profile tools to individual reviews covering storage, access and recovery boundaries.

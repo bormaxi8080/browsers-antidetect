@@ -328,7 +328,11 @@ function qualityPage() {
     Unknown means the review was inconclusive. Not reviewed means no field review is recorded.
     Not applicable fields are excluded. A license note alone does not establish a license.</p>
     <p><a href="#catalog?coverage=Has+gaps">Browse gaps</a> · <a href="downloads/quality.json">Download totals</a> ·
-    ${ext(repo+"/blob/main/DATA_DICTIONARY.md","Field rules")} · ${ext(repo+"/blob/main/CHANGELOG.md","Change history")}</p>
+    ${ext(repo+"/blob/main/DATA_DICTIONARY.md","Field rules")} · ${ext(repo+"/blob/main/CHANGELOG.md","Change history")} ·
+    ${ext(repo+"/blob/main/reports/2026-12-29/source-recheck.md","Source recheck")}</p>
+    <p>29 December 2026 snapshot · 201 records, up from 182 at v1.8.1.
+    Of 45 flagged URLs, 6 responded directly, 29 redirected and 10 were blocked, limited or deferred.
+    These automated results do not change editorial review dates.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Coverage by group"><table>
     <thead><tr><th scope="col">Group</th>${Object.values(fields).map(label => `<th scope="col">${label}</th>`).join("")}</tr></thead>
     <tbody>${Object.keys(db.groups).map(group => {

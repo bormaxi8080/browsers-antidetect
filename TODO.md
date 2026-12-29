@@ -139,14 +139,15 @@ The milestones below are proposed work, starting from [v1.8.1](https://github.co
 
 - [x] Define which fields apply to each resource type. Distinguish `Unknown`, `Not applicable` and `Not reviewed` while preserving the meaning of existing null values. Document the mapping in `DATA_DICTIONARY.md`.
 - [x] Publish [field coverage by group](https://browsers.osintech.dev/#quality), show coverage on each card and export field states.
-- [ ] Refine the group rules for individual specialties. Track field evidence and review coverage regressions against dated snapshots in CI.
+- [ ] Refine the group rules for individual specialties. Track evidence per field and detect losses on individual records even when group totals increase.
 - [x] Keep platform, engine and runtime in the same edition for strict filtering. Test Firefox Focus with and without a platform filter.
 - [x] Check Firefox Focus for Android, Arc for macOS and Opera GX desktop against publisher documentation. Record [MoreLogin host platforms](docs/antidetect/directory.md#morelogin-platform-scope) separately from selectable profile settings.
 - [ ] Seek an edition-specific MoreLogin host and kernel compatibility table. Leave engine and runtime pairs unassigned until then. Defer installation and binary checks for desktop and mobile variants.
 - [x] Let readers opt into separately labeled unconfirmed results. Keep strict matches as the default and preserve the option in shared links and filtered exports.
 - [x] Publish **Data Quality & Freshness** with the latest editorial review, per-record dates, stale entries, field coverage and a changelog link.
 - [ ] Add the last catalog change date, unavailable sources, per-record correction history and catalog growth. Preserve dated summaries beyond the lifetime of Actions artifacts.
-- [ ] Compare the next source review with the [430-URL baseline](reports/0.12.0/broken-links.md). Triage the 45 flagged URLs by outcome. Keep automated checks separate from editorial review dates.
+- [x] [Triage all 45 flagged URLs](reports/2026-12-29/source-recheck.md) from the 430-URL baseline and retain a dated [coverage snapshot](reports/2026-12-29/quality.json). CI checks documented counts by group.
+- [ ] Review the 29 redirect destinations, eight refusals and two rate-limited or deferred URLs before changing citations. Schedule an inventory-wide comparison separately.
 
 The 29 December 2026 working catalog contains 201 resources, including 55 browsers, 34 automation entries, 12 extensions and 49 research tools. All 201 identify a publisher or project. Of 55 browsers, 44 have at least one platform variant. This measures presence only. See the [current group counts](https://browsers.osintech.dev/downloads/statistics.json).
 

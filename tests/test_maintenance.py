@@ -13,6 +13,16 @@ def record():
 
 
 class ReviewTests(TestCase):
+    def test_source_recheck_covers_baseline_once(self):
+        reports = review.ROOT / "reports"
+        def urls(path):
+            text = (reports / path).read_text()
+            return sorted(cell.strip() for line in text.splitlines() if line.startswith("| ")
+                          for cell in line.split("|") if cell.strip().startswith("https://"))
+        baseline = urls("0.12.0/broken-links.md")
+        self.assertEqual(len(set(baseline)), 45)
+        self.assertEqual(urls("2026-12-29/source-recheck.md"), baseline)
+
     def test_offline_by_default(self):
         with patch.object(review, "repository_reports", side_effect=AssertionError), \
                 patch.object(review, "link_report", side_effect=AssertionError):

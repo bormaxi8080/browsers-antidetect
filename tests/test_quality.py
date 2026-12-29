@@ -12,6 +12,15 @@ class QualityTests(unittest.TestCase):
         cls.rows = portal.dataset()["records"]
         cls.by_id = {r["id"]: r for r in cls.rows}
 
+    def test_documented_counts_against_snapshot(self):
+        snapshot = portal.ROOT / "reports/2026-12-29/quality.json"
+        previous = json.loads(snapshot.read_text())["groups"]
+        current = quality.summary(self.rows)["groups"]
+        for group, fields in previous.items():
+            for key, counts in fields.items():
+                with self.subTest(group=group, field=key):
+                    self.assertGreaterEqual(current[group][key]["Documented"], counts.get("Documented", 0))
+
     def test_scope_and_review_differ(self):
         self.assertEqual(self.by_id["the-hound"]["quality"]["channels"], "Unknown")
         self.assertEqual(self.by_id["yandex-search"]["quality"]["storage"], "Not applicable")
