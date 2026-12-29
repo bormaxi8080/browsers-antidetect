@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Add focused profile sections, related resources and links to documented ecosystem relationships.
+
 - Verify the 360 Extreme Browser distribution page and Wannabrowser diagnostic against the original inventory domains.
 
 ## [1.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.9.0) · 2026-12-29

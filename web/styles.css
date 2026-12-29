@@ -306,3 +306,8 @@ main.directory dd {margin:0;font-weight:600}
 .advisory:is([data-kind="Data transfer"],[data-kind="Telemetry or logs"],[data-kind="Access or retention"]){background:var(--soft);color:var(--ink);border-color:var(--dim)}
 .advisory[data-kind="Sensitive use warning"]{background:#ffebe9;color:#801d18;border-color:#b7231e}
 [data-theme=dark] .advisory[data-kind="Sensitive use warning"]{background:#461f20;color:#ffdad7;border-color:#ff8f89}
+
+.profile-sections{margin-block:22px 14px;border-bottom:1px solid var(--line);gap:8px 20px}
+.profile-sections a{padding-block:10px}
+.profile-sections [aria-current]{border-bottom:3px solid var(--green)}
+.panel li small{display:block;margin:3px 0 10px}

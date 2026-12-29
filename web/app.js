@@ -1,4 +1,4 @@
-import {ecosystem} from "./ecosystem.js"
+import {ecosystem, relations} from "./ecosystem.js"
 import {labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
@@ -28,7 +28,7 @@ let dark = read("dark", matchMedia("(prefers-color-scheme: dark)").matches) === 
 document.documentElement.dataset.theme = dark ? "dark" : "light"
 const pageSize = 12
 const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
-const back = () => `<a class="back" href="${h(link("catalog", params))}">${icon("arrow-left")} Back to catalog</a>`
+const back = () => `<a class="back" href="${h(link("catalog", {...params,section:""}))}">${icon("arrow-left")} Back to catalog</a>`
 const groupLabel = group => Object.hasOwn(labels,group) ? labels[group][0] : "All resources"
 const count = text => `<span class="count">${text}</span>`
 
@@ -170,6 +170,24 @@ function editionNotice(r) {
     ? "<strong>Unconfirmed edition match</strong><br>" : ""
 }
 
+function related(r) {
+  const direct = relations(r.id,connections)
+  const engines = new Set((r.details.variants || []).map(v => v.engine).filter(Boolean))
+  const candidates = db.records.filter(x => x.id !== r.id && x.group === r.group).map(x => {
+    const reasons = []
+    if (x.details.publisher && x.details.publisher === r.details.publisher) reasons.push("Publisher · "+x.details.publisher)
+    const engine = x.details.variants?.find(v => engines.has(v.engine))?.engine
+    if (engine) reasons.push("Engine · "+engine)
+    if (x.category === r.category) reasons.push("Category · "+x.category)
+    return {x,reasons}
+  }).filter(c => c.reasons.length).sort((a,b) => b.reasons.length - a.reasons.length).slice(0,4)
+  return `${direct.length ? `<h2>Browser DNA</h2><ul>${direct.map(rel =>
+    `<li><a href="${h(link("ecosystem",{view:rel.view,node:rel.node}))}">${h(rel.text)}</a></li>`).join("")}</ul>` : ""}
+    ${candidates.length ? `<h2>Related resources</h2><ul>${candidates.map(({x,reasons}) =>
+      `<li><a href="${h(link("resource/"+x.id,{...params,section:""}))}">${h(x.name)}</a>
+      <small>${h(reasons.join(" / "))}</small></li>`).join("")}</ul>` : ""}`
+}
+
 function detail(r) {
   if (!r) return empty("Unknown resource")
   const d = r.details
@@ -178,6 +196,14 @@ function detail(r) {
     ["Source model", d.model], ["Repository scope", d.repositoryScope],
     ["Repository license", r.license], ["License notes", d.licenseNote], ["Channels", d.channels?.join(", ")],
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
+  const tech = fields.filter(([name,v]) => v && ["Engine notes","Source model","Repository scope","Repository license","License notes","Profile storage"].includes(name))
+  const sections = {overview:true,technical:tech.length || d.variants,privacy:d.advisory || d.storage,
+    releases:d.releases || d.channels,research:r.citation,sources:true}
+  const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
+  const show = name => current === "overview" || current === name
+  const visible = current === "overview" ? fields : current === "technical" ? tech :
+    fields.filter(([name]) => current === "privacy" ? name === "Profile storage" :
+      current === "releases" && ["Status","Channels","Reviewed"].includes(name))
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
     <p>${editionNotice(r)}${h(d.summary)}</p>
@@ -188,14 +214,19 @@ function detail(r) {
     ${r.github && r.github !== r.website ? ext(r.github,"GitHub") : ""}
     ${d.releases && d.releases !== r.website ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
     <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
-    <dl>${fields.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
-    ${d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
+    <nav class="links profile-sections" aria-label="Profile sections">${Object.keys(sections).filter(k => sections[k]).map(k =>
+      `<a href="${h(link("resource/"+r.id,{...params,section:k === "overview" ? "" : k}))}"
+      ${current === k ? 'aria-current="page"' : ""}>${k[0].toUpperCase()+k.slice(1)}</a>`).join("")}</nav>
+    ${current === "sources" ? "<h2>Sources and evidence</h2>" : ""}
+    <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+    ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h([v.platforms.join(", "), v.engine, v.javascript].filter(Boolean).join(" · "))}</p>`).join("")}` : ""}
-    ${r.citation ? `<h2>${h(r.citation.venue)} · ${r.citation.year}</h2><p>${h(r.citation.authors.join(", "))}</p>
+    ${show("research") && r.citation ? `<h2>${h(r.citation.venue)} · ${r.citation.year}</h2><p>${h(r.citation.authors.join(", "))}</p>
       <p>${h(r.citation.finding)}</p><p>${h(r.citation.limitation)}</p>` : ""}
-    ${supporting.length ? `<h2>Supporting sources</h2><ol>${supporting.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
-    ${Object.keys(r.fieldSources || {}).length > 1 ? `<h2>Field sources</h2>
+    ${show("sources") && supporting.length ? `<h2>Supporting sources</h2><ol>${supporting.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
+    ${show("sources") && Object.keys(r.fieldSources || {}).length > 1 ? `<h2>Field sources</h2>
       <ul>${Object.entries(r.fieldSources).map(([k,u]) => `<li>${ext(u,k)}</li>`).join("")}</ul>` : ""}
+    ${current === "overview" ? related(r) : ""}
     ${(db.changes || []).filter(s => s.changes[r.id]).map(s => `<p><a href="#changes">v${h(s.version)}</a> · ${changeLine(s.changes[r.id])}</p>`).join("")}
     <p>Only documented fields are shown. Repository licenses apply to the linked code. Inclusion does not imply endorsement.</p>
     </article></div>`

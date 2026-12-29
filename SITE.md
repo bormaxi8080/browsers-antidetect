@@ -41,6 +41,10 @@ Use Node.js 22 and run `npm test` after building the portal. These tests exercis
 
 For browser tests, run `npm ci`, `npx playwright install chromium` and `npm run test:browser`. Set `CHROME_CHANNEL=chrome` to use an installed Chrome. Tests start a loopback server on port 4173 under the Pages project path. Set `CAPTURE=1` to keep screenshots in the ignored screenshots directory.
 
+## Product profiles
+
+The Overview retains all documented facts. Use the section links to focus on technology, privacy, releases, research or sources. Links preserve the current catalog filters. A shared edition engine or publisher indicates a similarity only. Browser DNA links use the named relationships in the guide diagrams.
+
 ## Filtering, comparison and export
 
 Filters intersect. Platform, engine and JavaScript runtime must belong to one variant. By default a blank field does not match a selected value. **Edition evidence → Include unconfirmed editions** adds a labeled result only if one selected criterion matches and a requested engine or runtime is missing in that same edition. A conflicting field excludes that edition. A documented match takes precedence. The URL retains `evidence=include`. Filtered JSON and CSV include `editionMatch` and `editionFilter` without filling gaps in the source data. A record can list several storage modes or channels across its product family. The release link is the publisher's source. Review dates are editorial dates.

@@ -182,8 +182,10 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 
 - [x] Add [individual documentation reviews](docs/antidetect/comparison.md) for Camoucat, Firefox Multi-Account Containers, Ghost Browser, MoreLogin and SessionBox. Identify the product type, data boundaries and recovery limitations.
 - [ ] Defer controlled recovery checks for Camoucat interrupted writes, Firefox assignment deletion, Ghost Browser reset residue, MoreLogin upload interruption and SessionBox device revocation. Use synthetic profiles in an isolated environment.
-- [ ] Show applicable tabs only. Use Overview, Technical, Privacy, Releases, Research and Sources. Include the developer, ownership, platforms, license, release information, official links, documentation, repository, last review and evidence coverage.
-- [ ] Generate **Related Products** links by developer, parent company, engine, category, fork and successor. Explain each link and connect relevant research and documentation. Extend relationships as 1.13.0 adds verified entities.
+- [x] Provide applicable profile sections and keep advisories visible throughout.
+- [ ] Expand evidence for developer, ownership and platform fields. Use Overview, Technical, Privacy, Releases, Research and Sources. Include the developer, ownership, platforms, license, release information, official links, documentation, repository, last review and evidence coverage.
+- [x] Link related resources by shared publisher, edition engine and category. Show documented family and ownership edges on the profile.
+- [ ] Extend relationships to verified parent companies, forks and successors.
 - [ ] Refine Automation & AI into Browser Testing Frameworks, Browser Control Protocols, Headless Browsers, AI Browser Agents, Computer Use, MCP Integrations, Desktop Automation, Workflow Automation, CRM & Productivity Automation, and Research & Benchmarking. Preserve stable IDs, existing filters and specialties such as Linked Helper's LinkedIn automation.
 
 ### 1.12.0 — Permanent Links

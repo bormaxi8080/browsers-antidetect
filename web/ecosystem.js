@@ -4,13 +4,25 @@ const tabs = {family:"Family tree",ownership:"Ownership map",timeline:"Timeline"
 const product = {Firefox:"mozilla-firefox", Chrome:"google-chrome", Edge:"microsoft-edge",
   IceCat:"gnu-icecat", Safari:"apple-safari", "Mullvad Browser":"mullvad-browser"}
 
+function recordId(name) {
+  return product[name] || name.toLowerCase().replaceAll(" ", "-")
+}
+
+export function relations(id, data) {
+  return ["family", "ownership"].flatMap(view => data[view].flatMap(([a, verb, b]) => {
+    if (![a,b].some(name => recordId(name) === id)) return []
+    const node = recordId(a) === id ? a : b
+    return [{view, node, text:[a,verb,b].join(" → "), other:recordId(node === a ? b : a)}]
+  }))
+}
+
 function graph(view, edges, params, records) {
   const nodes = [...new Set(edges.flatMap(([a,,b]) => [a,b]))].sort()
   const selected = nodes.includes(params.node) && params.node
   const filtered = edges.filter(([a,,b]) => !selected || [a,b].includes(selected))
   const target = node => h(link("ecosystem", {view, node: node === selected ? "" : node}))
   const nodeLink = name => `<a class="vertex" href="${target(name)}" aria-current="${name === selected}">${h(name)}</a>`
-  const id = selected && (product[selected] || selected.toLowerCase())
+  const id = selected && recordId(selected)
   const detail = records.some(r => r.id === id) ? `<a class="more" href="#resource/${id}">View ${h(selected)} record →</a>` : ""
   return `<p>${view === "family" ? "Follow code lineage, rendering engines and embedding relationships." : "Distinguish corporate ownership, product development and collaboration."}
     Select a name to see its connections.</p>
