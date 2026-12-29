@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 302 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 307 records on 29 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 90 |
+| Open question | 95 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -97,6 +97,11 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) | Open question | Which items persist on the SD card after history deletion? |
 | [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) | Open question | Which browser preferences persist across console profiles? |
 | [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) | Open question | Which origin data is shared across Wii U users? |
+| [Firefox on DietPi](https://dietpi.com/docs/software/desktop/#firefox) | Open question | Which Firefox profile files persist across reboots on a standard DietPi desktop? |
+| [Chromium on DietPi](https://dietpi.com/docs/software/desktop/#chromium) | Open question | Where does the desktop Chromium profile persist when DietPi log storage is changed? |
+| [GNOME Web on Armbian Ubuntu](https://packages.ubuntu.com/resolute/epiphany-browser) | Open question | Which search suggestion settings are active on the Ubuntu desktop package? |
+| [Firefox ESR on Armbian Debian](https://packages.debian.org/trixie/firefox-esr) | Open question | Which Firefox ESR policies apply after installing a desktop over a minimal image? |
+| [Chromium on Armbian Debian](https://packages.debian.org/trixie/chromium) | Open question | Which Chromium preferences does the Armbian desktop installer set for new accounts? |
 | [Epiphany on Raspbian](https://www.raspberrypi.com/news/web-browser-released/) | Open question | Which files held cookies in the original Raspbian build? |
 | [Firefox on Raspberry Pi OS](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/) | Open question | Which Firefox preferences are set by the distribution on first launch? |
 | [Chromium on Raspberry Pi OS](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/) | Open question | Which Chromium profile settings survive an OS upgrade on a shared Pi? |

@@ -2062,3 +2062,43 @@ logos:
     sha256: b3afe3c49e9c3f7ee3b990749e59e551905debcd43c15a92351c02b5daba8666
     usage: identification
     note: GNOME Web family mark for the historical port.
+
+  chromium-armbian:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1
+    reviewed: '2026-12-29'
+    sha256: a06cbb809932623cbc31af5533d37c2027de852dbe8b50596179eb9def21733b
+    usage: identification
+    note: Chromium project mark.
+
+  firefox-esr-armbian:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10
+    reviewed: '2026-12-29'
+    sha256: 5fe5bb1300688feba171bb269db6411ee92923d454f0e30f605e245aef81f8c4
+    usage: identification
+    note: Firefox family mark for the ESR package.
+
+  epiphany-armbian:
+    format: png
+    source: https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/web/web_128x128.png
+    reviewed: '2026-12-29'
+    sha256: b3afe3c49e9c3f7ee3b990749e59e551905debcd43c15a92351c02b5daba8666
+    usage: identification
+    note: GNOME Web product mark.
+
+  chromium-dietpi:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1
+    reviewed: '2026-12-29'
+    sha256: a06cbb809932623cbc31af5533d37c2027de852dbe8b50596179eb9def21733b
+    usage: identification
+    note: Chromium project mark.
+
+  firefox-dietpi:
+    format: png
+    source: https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10
+    reviewed: '2026-12-29'
+    sha256: 5fe5bb1300688feba171bb269db6411ee92923d454f0e30f605e245aef81f8c4
+    usage: identification
+    note: Firefox product mark. Exact package channel remains unverified.

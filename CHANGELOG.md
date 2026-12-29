@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.40.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.40.0) · 2026-12-29
+
+- Compare Armbian desktop package selection on ARM and RISC-V with optional DietPi browsers.
+
 ## [1.39.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.39.0) · 2026-12-29
 
 - Compare Raspberry Pi OS browser choices and trace the historical Epiphany edition on Raspbian.

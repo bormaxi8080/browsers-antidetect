@@ -1430,3 +1430,170 @@
     deviceMaker: Raspberry Pi
     model: Open source
     repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+- id: chromium-armbian
+  name: Chromium on Armbian Debian
+  category: Single-Board Computer Browsers
+  website: https://packages.debian.org/trixie/chromium
+  github: https://github.com/chromium/chromium
+  engine: Blink
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Chromium Project
+    summary: Armbian selects Chromium on Debian ARM desktops at the Mid and Full tiers. ROCK 5B is one example of a supported board.
+    channels:
+    - Armbian desktop installer
+    variants:
+    - platforms:
+      - Armbian Debian
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://packages.debian.org/trixie/chromium
+    - https://docs.armbian.com/config/desktops/
+    - https://armbian.com/boards/rock-5b
+    - https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction
+    - https://github.com/chromium/chromium
+    deviceFamily: Radxa ROCK 5B (ARM example)
+    integration: Installable
+    boardSetup: Select Mid or Full to include chromium. Minimal omits the browser. Debian riscv64 has a different selection.
+    hardwareRequirements: Debian on ARM, Mid or Full desktop
+    deviceMaker: Radxa
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+- id: firefox-esr-armbian
+  name: Firefox ESR on Armbian Debian
+  category: Single-Board Computer Browsers
+  website: https://packages.debian.org/trixie/firefox-esr
+  github: https://github.com/mozilla-firefox/firefox
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: Armbian selects Firefox ESR for Debian riscv64 desktops. The VisionFive 2 page lists a minimal command-line image.
+    channels:
+    - Armbian desktop installer
+    variants:
+    - platforms:
+      - Armbian Debian
+      engine: Gecko
+      javascript: SpiderMonkey
+    sources:
+    - https://packages.debian.org/trixie/firefox-esr
+    - https://docs.armbian.com/config/desktops/
+    - https://armbian.com/boards/visionfive2
+    - https://www.starfivetech.com/en/index.php?c=show&id=14&s=hardware
+    - https://github.com/mozilla-firefox/firefox
+    deviceFamily: StarFive VisionFive 2 (RISC-V example)
+    integration: Installable
+    boardSetup: The desktop installer selects firefox-esr at Mid and Full on riscv64. The minimal board image does not include a desktop.
+    hardwareRequirements: Debian riscv64, Mid or Full desktop
+    deviceMaker: StarFive
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+    licenseNote: Multiple licenses. See the in-tree license notices.
+- id: epiphany-armbian
+  name: GNOME Web on Armbian Ubuntu
+  category: Single-Board Computer Browsers
+  website: https://packages.ubuntu.com/resolute/epiphany-browser
+  github: https://github.com/GNOME/epiphany
+  engine: WebKitGTK
+  license: GPL-3.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: GNOME
+    summary: Armbian uses GNOME Web (Epiphany) for its Ubuntu desktop installer. Check the base OS when choosing an Orange Pi 5 image.
+    channels:
+    - Armbian desktop installer
+    variants:
+    - platforms:
+      - Armbian Ubuntu
+      engine: WebKitGTK
+      javascript: JavaScriptCore
+    sources:
+    - https://packages.ubuntu.com/resolute/epiphany-browser
+    - https://docs.armbian.com/config/desktops/
+    - https://armbian.com/boards/orangepi5
+    - https://github.com/GNOME/epiphany
+    deviceFamily: Orange Pi 5 (Ubuntu example)
+    integration: Installable
+    boardSetup: The Mid and Full desktop tiers install epiphany-browser. The Minimal desktop omits it.
+    hardwareRequirements: Ubuntu base, Mid or Full desktop
+    deviceMaker: Orange Pi
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+- id: chromium-dietpi
+  name: Chromium on DietPi
+  category: Single-Board Computer Browsers
+  website: https://dietpi.com/docs/software/desktop/#chromium
+  github: https://github.com/chromium/chromium
+  engine: Blink
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Chromium Project
+    summary: DietPi offers Chromium separately from desktop installation. A dedicated kiosk startup is an additional configuration choice.
+    channels:
+    - DietPi software installer
+    variants:
+    - platforms:
+      - DietPi
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://dietpi.com/docs/software/desktop/#chromium
+    - https://dietpi.com/docs/hardware/
+    - https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram/
+    - https://github.com/chromium/chromium
+    deviceFamily: ODROID-N2 (DietPi example)
+    integration: Installable
+    boardSetup: Select Chromium in DietPi software options. Desktop installation also allows Firefox or no browser.
+    deviceMaker: Hardkernel
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+- id: firefox-dietpi
+  name: Firefox on DietPi
+  category: Single-Board Computer Browsers
+  website: https://dietpi.com/docs/software/desktop/#firefox
+  github: https://github.com/mozilla-firefox/firefox
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: Firefox is an optional DietPi desktop browser. DietPi lists ODROID-N2 among supported boards.
+    channels:
+    - DietPi software installer
+    variants:
+    - platforms:
+      - DietPi
+      engine: Gecko
+      javascript: SpiderMonkey
+    sources:
+    - https://dietpi.com/docs/software/desktop/#firefox
+    - https://dietpi.com/docs/hardware/
+    - https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram/
+    - https://github.com/mozilla-firefox/firefox
+    deviceFamily: ODROID-N2 (DietPi example)
+    integration: Installable
+    boardSetup: Choose Firefox during desktop installation. A desktop alone does not imply that Firefox is present.
+    deviceMaker: Hardkernel
+    model: Open source
+    repositoryScope: Upstream browser source. Distribution patches and builds may differ.
+    licenseNote: Multiple licenses. See the in-tree license notices.

@@ -971,3 +971,20 @@ test("Pi desktop choices stay separate from historical Raspbian", async ({page})
     await expect(page.locator("table")).toContainText(value)
   }
 })
+
+test("SBC profiles distinguish installer packages and decode local marks", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Single-Board+Computer+Browsers"
+  await page.goto(url)
+  const marks = page.locator(".card img.mark")
+  await expect(marks).toHaveCount(8)
+  await marks.evaluateAll(images => Promise.all(images.map(image => image.decode())))
+  await page.goto(url + "&platform=Armbian+Debian&engine=Gecko")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Firefox ESR")
+  await page.goto(url + "&platform=DietPi")
+  await expect(page.locator(".card")).toHaveCount(2)
+  await page.goto("./#compare?ids=chromium-armbian,firefox-esr-armbian,epiphany-armbian")
+  for (const value of ["ROCK 5B", "riscv64", "epiphany-browser"]) {
+    await expect(page.locator("table")).toContainText(value)
+  }
+})

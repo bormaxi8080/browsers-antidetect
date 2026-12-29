@@ -32,7 +32,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Confirm Family Hub 8.5 availability by region and browser engines by firmware. Test shared history, profile changes and deletion on physical displays later, including local query history on Duo Max.
 - [x] Document Chromium and Firefox selection on Raspberry Pi OS and the historical Raspbian Epiphany package.
 - [ ] Verify exact browser packages by dated Full image and architecture. Compare the OS edition table with the release announcement before inferring preinstallation. Check current Vivaldi ARM64 support on Pi separately from its older ARMhf guide. Confirm NetSurf in specific RISC OS Pi images.
-- [ ] Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
+- [x] Compare Armbian desktop tiers and DietPi browser choices. Record ROCK 5B, Orange Pi 5, VisionFive 2 and ODROID-N2 as hardware examples.
+- [ ] Verify installed package versions and browser artwork on dated images. Check graphics acceleration, display sessions and profile persistence on hardware later. Review DietPi kiosk mode separately from desktop installation.
+- [ ] Cover handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
@@ -311,6 +313,16 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+
+- [ ] [Firefox on DietPi](https://dietpi.com/docs/software/desktop/#firefox) — Which Firefox profile files persist across reboots on a standard DietPi desktop?
+
+- [ ] [Chromium on DietPi](https://dietpi.com/docs/software/desktop/#chromium) — Where does the desktop Chromium profile persist when DietPi log storage is changed?
+
+- [ ] [GNOME Web on Armbian Ubuntu](https://packages.ubuntu.com/resolute/epiphany-browser) — Which search suggestion settings are active on the Ubuntu desktop package?
+
+- [ ] [Firefox ESR on Armbian Debian](https://packages.debian.org/trixie/firefox-esr) — Which Firefox ESR policies apply after installing a desktop over a minimal image?
+
+- [ ] [Chromium on Armbian Debian](https://packages.debian.org/trixie/chromium) — Which Chromium preferences does the Armbian desktop installer set for new accounts?
 
 - [ ] [Epiphany on Raspbian](https://www.raspberrypi.com/news/web-browser-released/) — Which files held cookies in the original Raspbian build?
 

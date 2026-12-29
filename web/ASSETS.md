@@ -258,3 +258,8 @@ The board outline identifies an OS environment. These entries reuse the verified
 - [Chromium on Raspberry Pi OS](https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1) · Chromium Project · Chromium project mark.
 - [Firefox on Raspberry Pi OS](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Mozilla Firefox product mark.
 - [Epiphany on Raspbian](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/web/web_128x128.png) · GNOME · GNOME Web family mark for the historical port.
+- [Chromium on Armbian Debian](https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1) · Chromium Project · Chromium project mark.
+- [Firefox ESR on Armbian Debian](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox family mark for the ESR package.
+- [GNOME Web on Armbian Ubuntu](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/web/web_128x128.png) · GNOME · GNOME Web product mark.
+- [Chromium on DietPi](https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1) · Chromium Project · Chromium project mark.
+- [Firefox on DietPi](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox product mark. Exact package channel remains unverified.

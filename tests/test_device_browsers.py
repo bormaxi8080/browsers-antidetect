@@ -169,3 +169,15 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(old["variants"][0]["platforms"], ["Raspbian"])
         with self.assertRaises(ValueError):
             catalog.check_details(dict(chromium, boardSetup=""), "Board")
+
+    def test_board_package_rules_and_csv(self):
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        for key, package in (("chromium-armbian", "chromium"), ("firefox-esr-armbian", "firefox-esr"),
+                             ("epiphany-armbian", "epiphany-browser")):
+            self.assertIn(package, rows[key]["boardSetup"])
+            self.assertEqual(rows[key]["integration"], "Installable")
+        self.assertIn("riscv64", rows["firefox-esr-armbian"]["hardwareRequirements"])
+        self.assertIn("no browser", rows["chromium-dietpi"]["boardSetup"])
+        self.assertEqual(rows["amazon-silk-echo-show"]["boardSetup"], "")

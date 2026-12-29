@@ -377,6 +377,8 @@ The built-in Yandex Browser accepts a URL, site name or search query. Save frequ
 
 [Compare Raspberry Pi browsers](https://browsers.osintech.dev/#compare?ids=chromium-raspberry-pi,firefox-raspberry-pi,epiphany-raspbian)
 
+[Compare Armbian packages](https://browsers.osintech.dev/#compare?ids=chromium-armbian,firefox-esr-armbian,epiphany-armbian) · [Compare DietPi options](https://browsers.osintech.dev/#compare?ids=chromium-dietpi,firefox-dietpi)
+
 On a freshly installed board, record the image date and edition before checking the browser version. The [OS edition table](https://www.raspberrypi.com/documentation/computers/os.html) lists both browsers for Full. Lite has no graphical desktop. The [release announcement](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/) describes downloading a selected browser during setup or when first opening a URL. Check the actual image before assuming both browsers are present.
 
 Engine, runtime, repository and license describe the upstream project. A distribution can patch the browser or use different release settings.
@@ -398,3 +400,48 @@ The Bookworm release introduced an officially supported Firefox build optimized 
 Collabora adapted GNOME Web for Raspberry Pi. The 2014 release replaced Midori as the planned default. Raspbian offered epiphany-browser via APT. The 2016 PIXEL image retained it alongside Chromium.
 
 [Source 1](https://www.raspberrypi.com/news/web-browser-released/) · [Source 2](https://www.raspberrypi.com/news/introducing-pixel/)
+
+### Which browser should I expect?
+
+The [Armbian desktop installer](https://docs.armbian.com/config/desktops/) chooses the browser by base system and architecture. Its Minimal desktop omits the browser. [DietPi](https://dietpi.com/docs/software/desktop/) gives the user a separate choice. These are installer rules. Board pages establish hardware examples only. We have not inspected the packages on individual devices.
+
+| Setup | Browser selection | Example board |
+| --- | --- | --- |
+| Armbian Debian on ARM, Mid or Full | `chromium` | Radxa ROCK 5B |
+| Armbian Debian on riscv64, Mid or Full | `firefox-esr` | StarFive VisionFive 2 |
+| Armbian Ubuntu, Mid or Full | `epiphany-browser` | Orange Pi 5 |
+| DietPi desktop | Chromium, Firefox or neither | ODROID-N2 |
+
+Hardkernel marks the [4 GB ODROID-N2](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram/) as discontinued. [DietPi still lists an image](https://dietpi.com/docs/hardware/) for the N2 family. Hardware sales and software availability have separate lifecycles.
+
+A board can run more than one OS. For instance, the [Orange Pi 5 downloads](https://armbian.com/boards/orangepi5) include both Ubuntu and Debian options. Record the base distribution before attributing a browser to this board.
+
+### Chromium on Armbian Debian
+
+Armbian selects Chromium on Debian ARM desktops at the Mid and Full tiers. ROCK 5B is one example of a supported board. Select Mid or Full to include chromium. Minimal omits the browser. Debian riscv64 has a different selection.
+
+[Package](https://packages.debian.org/trixie/chromium) · [Installer rules](https://docs.armbian.com/config/desktops/) · [Source 2](https://armbian.com/boards/rock-5b) · [Source 3](https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction)
+
+### Firefox ESR on Armbian Debian
+
+Armbian selects Firefox ESR for Debian riscv64 desktops. The VisionFive 2 page lists a minimal command-line image. The desktop installer selects firefox-esr at Mid and Full on riscv64. The minimal board image does not include a desktop.
+
+[Package](https://packages.debian.org/trixie/firefox-esr) · [Installer rules](https://docs.armbian.com/config/desktops/) · [Source 2](https://armbian.com/boards/visionfive2) · [Source 3](https://www.starfivetech.com/en/index.php?c=show&id=14&s=hardware)
+
+### GNOME Web on Armbian Ubuntu
+
+Armbian uses GNOME Web (Epiphany) for its Ubuntu desktop installer. Check the base OS when choosing an Orange Pi 5 image. The Mid and Full desktop tiers install epiphany-browser. The Minimal desktop omits it.
+
+[Package](https://packages.ubuntu.com/resolute/epiphany-browser) · [Installer rules](https://docs.armbian.com/config/desktops/) · [Source 2](https://armbian.com/boards/orangepi5)
+
+### Chromium on DietPi
+
+DietPi offers Chromium separately from desktop installation. A dedicated kiosk startup is an additional configuration choice. Select Chromium in DietPi software options. Desktop installation also allows Firefox or no browser.
+
+[Source 1](https://dietpi.com/docs/software/desktop/#chromium) · [Source 2](https://dietpi.com/docs/hardware/) · [Source 3](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram/)
+
+### Firefox on DietPi
+
+Firefox is an optional DietPi desktop browser. DietPi lists ODROID-N2 among supported boards. Choose Firefox during desktop installation. A desktop alone does not imply that Firefox is present.
+
+[Source 1](https://dietpi.com/docs/software/desktop/#firefox) · [Source 2](https://dietpi.com/docs/hardware/) · [Source 3](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram/)
