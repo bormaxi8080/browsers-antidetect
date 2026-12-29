@@ -205,7 +205,7 @@ Local car outlines identify platforms. Store icons identify the browser, without
 
 ## Console browsers
 
-Local controller and handheld outlines indicate the console type. Sony manual artwork retains its source dimensions. GIFs are stored as static PNGs. Xbox records reuse the existing Microsoft browser family marks.
+Local controller and handheld outlines indicate the console type. Sony manual artwork retains its source dimensions. GIFs are stored as static PNGs. Xbox records reuse the existing Microsoft browser family marks. Nintendo DS uses official package artwork. DSi and Wii use the original Japanese wordmarks. The two 3DS entries share Nintendo’s family icon.
 
 - [PlayStation 4 Internet Browser](https://manuals.playstation.net/document/imgps4/icon_browser.png) · Sony Interactive Entertainment · PS4 Internet Browser icon from the official guide.
 - [PlayStation 3 Internet Browser](https://manuals.playstation.net/document/en/ps3/current/imgs/cat_0051.gif) · Sony Interactive Entertainment · Internet Browser heading icon from the PS3 Network guide. Static PNG conversion.
@@ -213,3 +213,9 @@ Local controller and handheld outlines indicate the console type. Sony manual ar
 - [PlayStation Vita Browser](https://manuals.playstation.net/document/imgpsvita/icon_menu_browser.png) · Sony Interactive Entertainment · Browser application icon from the Vita guide.
 - [Microsoft Edge for Xbox](https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7) · Microsoft · Microsoft Edge family mark. Exact console tile unverified.
 - [Internet Explorer for Xbox 360](https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive/internet-explorer_9-11/internet-explorer_9-11_128x128.png) · Microsoft · Internet Explorer family mark. It does not identify the console engine version.
+- [Nintendo DS Browser](https://www.nintendo.com/eu/media/images/migration/games_7/packshot/nintendods_1/other_11/nintendo_ds_browser.png) · Nintendo · Nintendo UK product pack artwork. A separate launcher icon remains unverified.
+- [Nintendo DSi Browser](https://www.nintendo.co.jp/ds/dsiware/hngj/img/mainvisual_logo_browser.gif) · Nintendo · Nintendo DSi Browser Japanese product logo. Static PNG conversion.
+- [Wii Internet Channel](https://www.nintendo.co.jp/wii/features/internet/img/title.gif) · Nintendo · Japanese Internet Channel title from Nintendo. Static PNG conversion.
+- [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/common/img/icon_browser.png) · Nintendo · Official 3DS family browser icon from Nintendo.
+- [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/common/img/icon_browser.png) · Nintendo · Nintendo uses one icon on the shared 3DS family browser page.
+- [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/common/img/icon_internetbrowser.png) · Nintendo · Nintendo Wii U browser menu icon from the Japanese hardware guide.

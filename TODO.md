@@ -14,7 +14,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Check the exact Tesla browser restrictions by build, the platform and installation mode for Vivaldi in the Mercedes E-Class, and the end of the 2008 BMW internet option. Confirm engines and user agents independently. Keep parked-device and multi-profile tests for a later lab review.
 - [x] Add Sony and Microsoft console browsers. Separate Xbox 360 Internet Explorer from Edge.
 - [ ] Check PS5 web views separately. The [launch FAQ](https://blog.playstation.com/2020/11/09/ps5-the-ultimate-faq/) describes no dedicated app. Verify current firmware and check for higher-resolution Sony artwork and Xbox-specific tiles.
-- [ ] Review Nintendo home and handheld editions. Check storefront history independently of offline access.
+- [x] Separate six Nintendo editions, their historical distribution channels and the original and New 3DS specifications.
+- [ ] Find square launcher marks for DS, DSi and Wii. Check for a distinct New 3DS icon. Preserve original product art until confirmed.
+- [ ] Verify remaining online compatibility, storage behavior and regional agent strings by firmware in a later lab review. [Nintendo Switch](https://www.nintendo.com/ph/support/qa/detail/34190) has no general browser according to Nintendo. Review restricted system views and Switch 2 separately.
 - [ ] Review VR, e-readers and smart displays next. Cover single-board computers, handhelds, microcontrollers, kiosks and embedded runtimes separately.
 - [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
@@ -282,6 +284,18 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Microsoft Edge for Xbox](https://news.xbox.com/en-us/2021/09/23/september-2021-xbox-update/) — Which browser data is removed when an Xbox profile is deleted?
 
 - [ ] [Internet Explorer for Xbox 360](https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/) — Which local records survive removal of a dashboard pin?
+
+- [ ] [Nintendo DS Browser](https://www.nintendo.com/en-gb/Games/Nintendo-DS/Nintendo-DS-Browser-272068.html) — Which settings persist on the cartridge after power-off?
+
+- [ ] [Nintendo DSi Browser](https://www.nintendo.co.jp/ds/dsiware/hngj/index.html) — Which site data persists when the browser is removed?
+
+- [ ] [Wii Internet Channel](https://www.nintendo.co.jp/wii/features/internet/spec.html) — What data survives channel deletion?
+
+- [ ] [Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) — Which items persist on the SD card after history deletion?
+
+- [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
+
+- [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 

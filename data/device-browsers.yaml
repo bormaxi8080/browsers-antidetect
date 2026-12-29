@@ -596,3 +596,225 @@
     supportNote: The 2012 Xbox generation predates the Edge rollout. No current service claim.
   aliases:
   - Xbox IE
+
+- id: nintendo-ds-browser
+  name: Nintendo DS Browser
+  category: Gaming Consoles
+  website: https://www.nintendo.com/en-gb/Games/Nintendo-DS/Nintendo-DS-Browser-272068.html
+  github: null
+  engine: Opera 8.5 in the Japanese specification.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Nintendo
+    summary: DS and DS Lite use a browser cartridge and a matching Memory Expansion Pak in the Game Boy Advance slot.
+    channels:
+    - Retail cartridge
+    variants:
+    - platforms:
+      - Nintendo DS
+      engine: Opera
+      javascript: null
+    sources:
+    - https://www.nintendo.com/en-gb/Games/Nintendo-DS/Nintendo-DS-Browser-272068.html
+    - https://www.nintendo.co.jp/ds/browser/spec/index.html
+    deviceFamily: Nintendo DS and DS Lite
+    deviceMaker: Nintendo
+    consoleType: Handheld
+    integration: Physical media
+    scriptSupport: Nintendo lists ECMAScript support. Coverage varies by feature.
+    hardwareRequirements: Memory Expansion Pak matched to the DS or DS Lite housing
+    lifecycle:
+    - Historical
+    supportSource: https://www.nintendo.com/en-gb/Games/Nintendo-DS/Nintendo-DS-Browser-272068.html
+    supportNote: Historical Nintendo DS edition. Current website compatibility has not been tested.
+
+- id: nintendo-dsi-browser
+  name: Nintendo DSi Browser
+  category: Gaming Consoles
+  website: https://www.nintendo.co.jp/ds/dsiware/hngj/index.html
+  github: null
+  engine: Opera 9.5 in the Japanese specification.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Nintendo
+    summary: The dual-screen DSi browser shipped on some units and was offered through the DSi Shop. New downloads ended in 2017.
+    channels:
+    - Preloaded on some units or historical DSi Shop download
+    variants:
+    - platforms:
+      - Nintendo DSi
+      engine: Opera
+      javascript: null
+    sources:
+    - https://www.nintendo.co.jp/ds/dsiware/hngj/index.html
+    - https://www.nintendo.co.jp/ds/dsiware/hngj/spec.html
+    - https://www.nintendo.com/en-gb/Games/Nintendo-DSiWare/Nintendo-DSi-Browser-264501.html
+    - https://www.nintendo.com/en-gb/News/2017/March/Reminder-regarding-the-Nintendo-DSi-Shop-closure-1209171.html
+    deviceFamily: Nintendo DSi
+    deviceMaker: Nintendo
+    consoleType: Handheld
+    integration: Platform app
+    scriptSupport: Nintendo lists ECMAScript support. Coverage varies by feature.
+    inputMethods: Touch screen
+    deviceUserAgent: The Japanese example contains Opera/9.50 and Nintendo DSi.
+    lifecycle:
+    - Historical
+    supportSource: https://www.nintendo.co.jp/ds/dsiware/hngj/index.html
+    supportNote: Historical Nintendo DSi edition. Current website compatibility has not been tested.
+
+- id: wii-internet-channel
+  name: Wii Internet Channel
+  category: Gaming Consoles
+  website: https://www.nintendo.co.jp/wii/features/internet/spec.html
+  github: null
+  engine: Opera 9.3 in the Japanese specification.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Nintendo
+    summary: The Internet Channel brought Opera to Wii. Nintendo says the channel can no longer be downloaded from the Wii Shop.
+    channels:
+    - Historical Wii Shop Channel download
+    variants:
+    - platforms:
+      - Wii
+      engine: Opera
+      javascript: null
+    sources:
+    - https://www.nintendo.co.jp/wii/features/internet/spec.html
+    - https://www.nintendo.com/en-gb/Wii/Wii-Channels/Internet-Channel/Internet-Channel-631781.html
+    - https://en-americas-support.nintendo.com/app/answers/detail/a_id/2669/p/50/c/950
+    - https://en-americas-support.nintendo.com/app/answers/detail/a_id/27560
+    deviceFamily: Wii
+    deviceMaker: Nintendo
+    consoleType: Home console
+    integration: Installable
+    scriptSupport: Nintendo lists ECMAScript support. Coverage varies by feature.
+    storage:
+    - Nintendo documents cookies on the console.
+    deviceUserAgent: The Japanese example identifies Opera/9.30 and Nintendo Wii.
+    inputMethods: Wii Remote
+    lifecycle:
+    - Historical
+    supportSource: https://www.nintendo.co.jp/wii/features/internet/spec.html
+    supportNote: Historical Wii edition. Current website compatibility has not been tested.
+
+- id: nintendo-3ds-browser
+  name: Nintendo 3DS Internet Browser
+  category: Gaming Consoles
+  website: https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html
+  github: null
+  engine: NetFront Browser in the Japanese specification.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Nintendo
+    summary: The original 3DS and 2DS family uses NetFront Browser. Nintendo documents stylus navigation and image handling.
+    channels:
+    - System software
+    variants:
+    - platforms:
+      - Nintendo 3DS
+      engine: NetFront Browser
+      javascript: null
+    sources:
+    - https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html
+    - https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/index.html
+    - https://en-americas-support.nintendo.com/app/answers/detail/a_id/503
+    deviceFamily: Nintendo 3DS, 3DS LL and 2DS
+    deviceMaker: Nintendo
+    consoleType: Handheld
+    integration: Built-in
+    scriptSupport: Nintendo lists ECMAScript support. Coverage varies by feature.
+    inputMethods: Touch screen and stylus
+    deviceUserAgent: The Japanese example contains Nintendo 3DS and a version field.
+    lifecycle:
+    - Historical
+    supportSource: https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html
+    supportNote: Historical Nintendo 3DS edition. Current website compatibility has not been tested.
+
+- id: new-nintendo-3ds-browser
+  name: New Nintendo 3DS Internet Browser
+  category: Gaming Consoles
+  website: https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html
+  github: null
+  engine: NetFront Browser NX v3.0 in the Japanese specification.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Nintendo
+    summary: Nintendo documents a separate NX browser for New 3DS hardware. Requesting the mobile site changes the user-agent string.
+    channels:
+    - System software
+    variants:
+    - platforms:
+      - New Nintendo 3DS
+      engine: NetFront Browser NX
+      javascript: null
+    sources:
+    - https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html
+    - https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/index.html
+    deviceFamily: New Nintendo 3DS, New 3DS LL and New 2DS LL
+    deviceMaker: Nintendo
+    consoleType: Handheld
+    integration: Built-in
+    scriptSupport: Nintendo lists ECMAScript support. Coverage varies by feature.
+    deviceUserAgent: The Japanese example contains New Nintendo 3DS like iPhone and AppleWebKit/536.30.
+    lifecycle:
+    - Historical
+    supportSource: https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html
+    supportNote: Historical New Nintendo 3DS edition. Current website compatibility has not been tested.
+
+- id: wii-u-browser
+  name: Wii U Internet Browser
+  category: Gaming Consoles
+  website: https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html
+  github: null
+  engine: NetFront Browser NX v3.0 in the Japanese specification.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Nintendo
+    summary: The Wii U browser supports tabs and GamePad navigation. Nintendo documents partial Web Storage support.
+    channels:
+    - System software
+    variants:
+    - platforms:
+      - Wii U
+      engine: NetFront Browser NX
+      javascript: null
+    sources:
+    - https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html
+    - https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/index.html
+    - https://en-americas-support.nintendo.com/app/answers/detail/a_id/1484
+    deviceFamily: Wii U
+    deviceMaker: Nintendo
+    consoleType: Home console
+    integration: Built-in
+    scriptSupport: Nintendo lists ECMAScript support. Coverage varies by feature.
+    inputMethods: Wii U GamePad, Wii Remote or Wii U Pro Controller
+    deviceUserAgent: The Japanese example contains Nintendo Wii U and AppleWebKit/536.28.
+    lifecycle:
+    - Historical
+    supportSource: https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html
+    supportNote: Historical Wii U edition. Current website compatibility has not been tested.

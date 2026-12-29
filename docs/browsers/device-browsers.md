@@ -185,3 +185,68 @@ Xbox Wire described pinning web pages to the dashboard or web hub in the 2012 re
 **Device family** · Xbox 360 · Home console
 
 [Source 1](https://news.xbox.com/en-us/2012/10/22/new-xbox-entertainment-experiences-launching-this-week-across-your-favorite-devices/) · [Source 2](https://news.microsoft.com/en-hk/2012/06/05/20120605/)
+
+## Nintendo browser generations
+
+[Compare handheld editions](https://browsers.osintech.dev/#compare?ids=nintendo-ds-browser,nintendo-dsi-browser,nintendo-3ds-browser,new-nintendo-3ds-browser) · [Compare Wii and Wii U](https://browsers.osintech.dev/#compare?ids=wii-internet-channel,wii-u-browser)
+
+The DS cartridge requires a matching memory expansion. DSi has a separate browser. Nintendo published different specifications for the original 3DS and New 3DS families, even though they share a browser icon. The version and user-agent notes below describe Japanese documentation. They are not measurements of current devices.
+
+| Hardware | Documented browser technology | Important distinction |
+| --- | --- | --- |
+| [DS and DS Lite](https://www.nintendo.co.jp/ds/browser/spec/index.html) | Opera 8.5 | Cartridge and model-specific expansion |
+| [DSi](https://www.nintendo.co.jp/ds/dsiware/hngj/spec.html) | Opera 9.5 | DSi software |
+| [Wii](https://www.nintendo.co.jp/wii/features/internet/spec.html) | Opera 9.3 | Internet Channel |
+| [3DS family](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) | NetFront Browser | Original 3DS and 2DS |
+| [New 3DS family](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) | NetFront Browser NX v3.0 | Separate browser specification |
+| [Wii U](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) | NetFront Browser NX v3.0 | GamePad and TV |
+
+[Nintendo's Switch support page](https://www.nintendo.com/ph/support/qa/detail/34190) rules out a general Internet browser on Switch. This guide does not count network login screens as browsers.
+
+## Nintendo DS Browser
+
+DS and DS Lite use a browser cartridge and a matching Memory Expansion Pak in the Game Boy Advance slot.
+
+**Device family** · Nintendo DS and DS Lite · Handheld
+
+[Source 1](https://www.nintendo.com/en-gb/Games/Nintendo-DS/Nintendo-DS-Browser-272068.html) · [Source 2](https://www.nintendo.co.jp/ds/browser/spec/index.html)
+
+## Nintendo DSi Browser
+
+The dual-screen DSi browser shipped on some units and was offered through the DSi Shop. New downloads ended in 2017.
+
+**Device family** · Nintendo DSi · Handheld
+
+[Source 1](https://www.nintendo.co.jp/ds/dsiware/hngj/index.html) · [Source 2](https://www.nintendo.co.jp/ds/dsiware/hngj/spec.html) · [Source 3](https://www.nintendo.com/en-gb/Games/Nintendo-DSiWare/Nintendo-DSi-Browser-264501.html) · [Source 4](https://www.nintendo.com/en-gb/News/2017/March/Reminder-regarding-the-Nintendo-DSi-Shop-closure-1209171.html)
+
+## Wii Internet Channel
+
+The Internet Channel brought Opera to Wii. Nintendo says the channel can no longer be downloaded from the Wii Shop.
+
+**Device family** · Wii · Home console
+
+[Source 1](https://www.nintendo.co.jp/wii/features/internet/spec.html) · [Source 2](https://www.nintendo.com/en-gb/Wii/Wii-Channels/Internet-Channel/Internet-Channel-631781.html) · [Source 3](https://en-americas-support.nintendo.com/app/answers/detail/a_id/2669/p/50/c/950) · [Source 4](https://en-americas-support.nintendo.com/app/answers/detail/a_id/27560)
+
+## Nintendo 3DS Internet Browser
+
+The original 3DS and 2DS family uses NetFront Browser. Nintendo documents stylus navigation and image handling.
+
+**Device family** · Nintendo 3DS, 3DS LL and 2DS · Handheld
+
+[Source 1](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/browser.html) · [Source 2](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/index.html) · [Source 3](https://en-americas-support.nintendo.com/app/answers/detail/a_id/503)
+
+## New Nintendo 3DS Internet Browser
+
+Nintendo documents a separate NX browser for New 3DS hardware. Requesting the mobile site changes the user-agent string.
+
+**Device family** · New Nintendo 3DS, New 3DS LL and New 2DS LL · Handheld
+
+[Source 1](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) · [Source 2](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/index.html)
+
+## Wii U Internet Browser
+
+The Wii U browser supports tabs and GamePad navigation. Nintendo documents partial Web Storage support.
+
+**Device family** · Wii U · Home console
+
+[Source 1](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) · [Source 2](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/index.html) · [Source 3](https://en-americas-support.nintendo.com/app/answers/detail/a_id/1484)

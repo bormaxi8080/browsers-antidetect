@@ -82,3 +82,16 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIsNone(self.rows["ie-xbox-360"]["engine"])
         with self.assertRaises(ValueError):
             catalog.check_details(dict(self.rows["ps4-browser"]["details"], consoleType="TV"), "PS4")
+
+    def test_nintendo_hardware_boundaries(self):
+        def engine(key):
+            return self.rows[key]["details"]["variants"][0]["engine"]
+
+        self.assertEqual(engine("nintendo-3ds-browser"), "NetFront Browser")
+        self.assertEqual(engine("new-nintendo-3ds-browser"), "NetFront Browser NX")
+        self.assertEqual(engine("wii-u-browser"), "NetFront Browser NX")
+        self.assertIn("8.5", self.rows["nintendo-ds-browser"]["engine"])
+        self.assertIn("9.5", self.rows["nintendo-dsi-browser"]["engine"])
+        self.assertIn("9.3", self.rows["wii-internet-channel"]["engine"])
+        self.assertIn("Expansion Pak", self.rows["nintendo-ds-browser"]["details"]["hardwareRequirements"])
+        self.assertNotIn("hardwareRequirements", self.rows["nintendo-dsi-browser"]["details"])

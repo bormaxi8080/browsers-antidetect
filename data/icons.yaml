@@ -1858,3 +1858,53 @@ logos:
     sha256: 6ba5e8d5628117a322279536d4659b6aa08fe9833915fe40710298af42135709
     usage: identification
     note: Internet Explorer family mark. It does not identify the console engine version.
+
+  nintendo-ds-browser:
+    format: png
+    source: https://www.nintendo.com/eu/media/images/migration/games_7/packshot/nintendods_1/other_11/nintendo_ds_browser.png
+    reviewed: '2026-12-29'
+    sha256: 2c26080da8d4a46850582db2cc03d77b9163e789430134939dd9b44aca1403a0
+    usage: identification
+    note: Nintendo UK product pack artwork. A separate launcher icon remains unverified.
+
+  nintendo-dsi-browser:
+    format: png
+    source: https://www.nintendo.co.jp/ds/dsiware/hngj/img/mainvisual_logo_browser.gif
+    reviewed: '2026-12-29'
+    sha256: c96ac5f5f43d6107421a6f795f0f65ecad04278a55a58b9f1258a1ed0331f728
+    usage: identification
+    note: Nintendo DSi Browser Japanese product logo. Static PNG conversion.
+    plate: light
+
+  wii-internet-channel:
+    format: png
+    source: https://www.nintendo.co.jp/wii/features/internet/img/title.gif
+    reviewed: '2026-12-29'
+    sha256: b7f023bb401ba60bac2ad89592ea9e639dba3e8e3b3944f4b46d008fbae15694
+    usage: identification
+    note: Japanese Internet Channel title from Nintendo. Static PNG conversion.
+    plate: light
+
+  nintendo-3ds-browser:
+    format: png
+    source: https://www.nintendo.co.jp/hardware/3dsseries/common/img/icon_browser.png
+    reviewed: '2026-12-29'
+    sha256: 2777b99855a415f235270a59eb16219c377ef5ce6140952bfa059895f54dd52e
+    usage: identification
+    note: Official 3DS family browser icon from Nintendo.
+
+  new-nintendo-3ds-browser:
+    format: png
+    source: https://www.nintendo.co.jp/hardware/3dsseries/common/img/icon_browser.png
+    reviewed: '2026-12-29'
+    sha256: 2777b99855a415f235270a59eb16219c377ef5ce6140952bfa059895f54dd52e
+    usage: identification
+    note: Nintendo uses one icon on the shared 3DS family browser page.
+
+  wii-u-browser:
+    format: png
+    source: https://www.nintendo.co.jp/hardware/wiiu/common/img/icon_internetbrowser.png
+    reviewed: '2026-12-29'
+    sha256: ea5e597ee88a5a9d26e12f065198cc6c686e27fe161af3892db6c834ca6519f1
+    usage: identification
+    note: Nintendo Wii U browser menu icon from the Japanese hardware guide.

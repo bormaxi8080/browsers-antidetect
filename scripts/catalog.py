@@ -58,7 +58,7 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
-PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV", "Android Automotive OS", "Tesla infotainment", "MBUX", "BMW iDrive", "PlayStation 3", "PlayStation 4", "PSP", "PS Vita", "Xbox", "Xbox 360"}
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS", "HarmonyOS", "EMUI", "Tizen", "webOS TV", "Fire TV", "VIDAA", "Android TV", "Google TV", "Android Automotive OS", "Tesla infotainment", "MBUX", "BMW iDrive", "PlayStation 3", "PlayStation 4", "PSP", "PS Vita", "Xbox", "Xbox 360", "Nintendo DS", "Nintendo DSi", "Nintendo 3DS", "New Nintendo 3DS", "Wii", "Wii U"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine', 'cn': 'China'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
 IAB_FIELDS = {'hostApp': 'Host application', 'implementation': 'Browser implementation', 'userAgent': 'User-Agent evidence', 'isolation': 'Cookies and storage', 'injection': 'JavaScript injection', 'externalBrowser': 'External browser', 'linkHistory': 'Link history', 'telemetry': 'Tracking and telemetry', 'miniApps': 'Mini apps', 'verifiedVersion': 'Last verified app version'}
@@ -93,7 +93,7 @@ def check_details(info, label):
         require(info["consoleType"] in ("Home console", "Handheld", "Hybrid"), f"{label} invalid console type")
     if DEVICE_FIELDS.keys() & info.keys():
         require({"deviceFamily", "integration"} <= info.keys() and info.get("sources") and info.get("variants")
-                and info["integration"] in {"Built-in", "Platform app", "Installable", "Web runtime"}
+                and info["integration"] in {"Built-in", "Platform app", "Installable", "Physical media", "Web runtime"}
                 and all(plain(info[k]) for k in DEVICE_FIELDS if k in info), f"{label} invalid device evidence")
     if IAB_FIELDS.keys() & info.keys():
         require({"hostApp", "implementation"} <= info.keys() and info.get("sources") and info.get("variants")
