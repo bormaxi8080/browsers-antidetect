@@ -213,11 +213,28 @@ test("reviewed project marks survive comparison and detail navigation", async ({
 })
 
 test("a missing image degrades to a local category symbol", async ({page}) => {
-  await page.route("**/marks/browsers/brave.png", route => route.abort())
+  let attempts = 0
+  await page.route("**/marks/browsers/brave.png", route => {
+    attempts++
+    return route.abort()
+  })
   await page.goto("./#resource/brave")
   const glyph = page.locator(".panel .topic use")
   await expect(glyph).toHaveAttribute("href", "assets/icons.svg#globe")
   await expect(page.locator(".panel .initials, .panel img.mark")).toHaveCount(0)
+  expect(attempts).toBe(2)
+})
+
+test("a single failed icon request recovers without changing the product mark", async ({page}) => {
+  let attempts = 0
+  await page.route("**/marks/browsers/arc.svg", route =>
+    ++attempts === 1 ? route.abort() : route.continue())
+  await page.goto("./#resource/arc")
+  const mark = page.locator('.panel img[data-mark="arc"]')
+  await expect(mark).toHaveAttribute("data-retried", "true")
+  await mark.evaluate(image => image.decode())
+  expect(attempts).toBe(2)
+  await expect(page.locator(".panel .topic")).toHaveCount(0)
 })
 
 test("all registered local images decode under the project prefix", async ({page}) => {
@@ -268,6 +285,7 @@ test("a publication uses the same visible topic in the catalog and its detail", 
 for (const colorScheme of ["light","dark"]) {
   test("every card has visible local artwork in " + colorScheme + " mode", async ({page}) => {
     test.setTimeout(60000)
+    page.on("requestfailed", request => console.warn(request.url(), request.failure()?.errorText))
     await page.emulateMedia({colorScheme})
     const data = await (await page.request.get("downloads/catalog.json")).json()
     const seen = new Set()

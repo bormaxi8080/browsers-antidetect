@@ -48,7 +48,14 @@ document.addEventListener("error", event => {
   const image = event.target
   if (!image.matches?.("img[data-mark]")) return
   const record = index.get(image.dataset.mark)
-  if (record) image.outerHTML = topicMark(record)
+  if (!record || !image.isConnected) return
+  // A transient transport error should not permanently replace a valid local logo.
+  if (!image.dataset.retried && record.icon.src) {
+    image.dataset.retried = "true"
+    image.src = record.icon.src
+    return
+  }
+  image.outerHTML = topicMark(record)
 }, true)
 
 const coffeeLink = $("#header .os-coffee").outerHTML
