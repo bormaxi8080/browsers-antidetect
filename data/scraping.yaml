@@ -52,6 +52,7 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P025"]
   details:
+    variants: [{"platforms": ["Linux", "macOS", "Windows"], "engine": null, "javascript": null}]
     publisher: "Scrapy"
     homepage: "https://scrapy.org/"
     model: "Open source"
@@ -60,7 +61,7 @@
     summary: "Python crawling framework for structured data collection and processing."
     advisoryType: Historical finding
     advisory: "Scrapy before 2.11.2 could expose local file data through unsafe redirect handling."
-    sources: ["https://github.com/scrapy/scrapy/security/advisories/GHSA-23j4-mw76-5v7h"]
+    sources: ["https://github.com/scrapy/scrapy/security/advisories/GHSA-23j4-mw76-5v7h", "https://docs.scrapy.org/en/latest/intro/install.html"]
 
 - id: colly
   name: Colly
@@ -96,6 +97,7 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P003"]
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     country: Czechia
     countryCode: cz
     countryBasis: Registration
@@ -110,7 +112,7 @@
     summary: "Crawler framework with HTTP and browser-backed processing options."
     advisoryType: Access or retention
     advisory: "Local Crawlee runs can persist extracted data in the working directory."
-    sources: ["https://crawlee.dev/js/docs/introduction/saving-data"]
+    sources: ["https://crawlee.dev/js/docs/introduction/saving-data", "https://crawlee.dev/js/docs/guides/docker-images"]
 
 - id: apify
   name: Apify
@@ -124,6 +126,7 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P002"]
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: Czechia
     countryCode: cz
     countryBasis: Registration
@@ -137,7 +140,7 @@
     summary: "Hosted platform for scheduling, storing and reviewing collection runs."
     advisoryType: Access or retention
     advisory: "Anyone with a resource ID may read data when the corresponding sharing mode is enabled."
-    sources: ["https://docs.apify.com/account/collaboration/general-resource-access", "https://github.com/apify/apify-sdk-js"]
+    sources: ["https://docs.apify.com/account/collaboration/general-resource-access", "https://github.com/apify/apify-sdk-js", "https://docs.apify.com/account/console"]
 
 - id: rsshub
   name: RSSHub
@@ -151,6 +154,7 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P019"]
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     publisher: "DIYgod"
     model: "Open source"
     releases: "https://github.com/DIYgod/RSSHub/releases"
@@ -158,7 +162,7 @@
     summary: "Feed generator for turning published material into subscribable updates."
     advisoryType: Access or retention
     advisory: "RSSHub defaults to an in-memory cache with separate route and content expiration settings."
-    sources: ["https://github.com/DIYgod/RSSHub/blob/master/lib/config.ts"]
+    sources: ["https://github.com/DIYgod/RSSHub/blob/master/lib/config.ts", "https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml"]
 
 - id: readability
   name: Readability
@@ -227,6 +231,7 @@
   article: docs/extraction/ecosystem.md
   inventory: []
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     publisher: "Firecrawl"
     homepage: "https://www.firecrawl.dev/"
     model: "Open source"
@@ -235,7 +240,7 @@
     summary: "Web content conversion for structured and model-ready output."
     advisoryType: Data transfer
     advisory: "Hosted scraping can involve third-party data providers. Check routing and zero retention settings."
-    sources: ["https://docs.firecrawl.dev/features/scrape"]
+    sources: ["https://docs.firecrawl.dev/features/scrape", "https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md"]
 
 - id: firecrawl-simple
   name: "Firecrawl Simple"
@@ -348,6 +353,7 @@
   article: docs/extraction/parsers.md
   inventory: []
   details:
+    variants: [{"platforms": ["Linux", "macOS", "Windows"], "engine": null, "javascript": null}]
     publisher: "lxml project"
     homepage: "https://lxml.de/"
     model: "Open source"
@@ -356,7 +362,7 @@
     summary: "Python toolkit for processing XML and HTML with XPath support."
     advisoryType: Historical finding
     advisory: "Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066)."
-    sources: ["https://github.com/advisories/GHSA-vfmq-68hx-4jfw"]
+    sources: ["https://github.com/advisories/GHSA-vfmq-68hx-4jfw", "https://lxml.de/installation.html"]
 
 - id: cheerio
   name: "Cheerio"
@@ -408,12 +414,13 @@
   article: docs/extraction/source-types.md
   inventory: ["P029"]
   details:
+    extensionHosts: ["Chrome"]
     publisher: "Thunderbit"
     homepage: "https://thunderbit.com/"
     summary: "Browser and cloud workflows for selecting and exporting page fields."
     advisoryType: Data transfer
     advisory: "Thunderbit says extraction sends target page HTML to Google Gemini for processing."
-    sources: ["https://thunderbit.com/privacy-policy"]
+    sources: ["https://thunderbit.com/privacy-policy", "https://thunderbit.com/blog/how-to-create-a-web-scraper"]
 
 - id: zapier
   name: "Zapier"
@@ -427,6 +434,7 @@
   article: docs/extraction/source-types.md
   inventory: ["P032"]
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Publisher address
@@ -438,4 +446,4 @@
     summary: "Connect triggers, processing steps and downstream actions in a workflow."
     advisoryType: Access or retention
     advisory: "Zap history retains automation run data. The retention period depends on plan and settings."
-    sources: ["https://help.zapier.com/hc/en-us/articles/8496327478413-Customize-data-retention-in-Zapier"]
+    sources: ["https://help.zapier.com/hc/en-us/articles/8496327478413-Customize-data-retention-in-Zapier", "https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide"]

@@ -39,7 +39,7 @@ export function sectionsFor(sections, query) {
 }
 
 export const facets = {
-  country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
+  host:"Extension browser", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
   publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
   license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"
 }
@@ -50,6 +50,7 @@ function values(r, key) {
     const states = Object.values(r.quality || {})
     return states.length ? [states.some(v => v === "Unknown" || v === "Not reviewed") ? "Has gaps" : "Complete"] : []
   }
+  if (key === "host") return d.extensionHosts || []
   if (key === "lifecycle") return d.lifecycle || []
   if (key === "github") return [r.github ? "Linked" : "No link"]
   if (key === "channel") return d.channels || []

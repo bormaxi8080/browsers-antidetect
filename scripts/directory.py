@@ -93,7 +93,7 @@ def publish_directory(out, data):
             if related[rid]:
                 details += "<h2>Comparisons</h2>" + " · ".join(related[rid])
             entries.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
-                           f'<p>{esc(summary)}</p>{country(row, True)}{platforms(row, True)}{lifecycle(row)}{advisory(row)}</article>')
+                           f'<p>{esc(summary)}</p>{country(row, True)}{platforms(row, True)}{extension_hosts(data, row, True)}{lifecycle(row)}{advisory(row)}</article>')
             page(f"resources/{rid}/", row["name"], summary, details, (label, path), True)
         page(path, label, f"{len(rows)} entries. {about}",
              link("../../" + interactive, "Filter in the interactive catalog →") +
@@ -138,6 +138,22 @@ def country(row, compact=False):
         return flag
     return (f'<p class="country-note">{flag} {label} · ' + link(d["countrySource"], "Source")
             + f' · Reviewed {esc(d["countryReviewed"])}</p>')
+
+
+def extension_hosts(data, row, compact=False):
+    hosts = row["details"].get("extensionHosts", [])
+    if not hosts:
+        return ""
+    ids = {"Chrome": "google-chrome", "Firefox": "mozilla-firefox"}
+    marks = {r["id"]: r["icon"].get("src") for r in data[ROWS]}
+    title = "" if compact else "<strong>Extension browsers</strong>"
+    parts = []
+    for name in hosts:
+        src = marks.get(ids[name])
+        alt = name + " extension" if compact else ""
+        icon = f'<img width="17" height="17" alt="{alt}" src="../../{esc(src)}">' if src else ""
+        parts.append(f'<span title="{name} extension">{icon}{"" if compact and icon else name}</span>')
+    return f'<div class="platforms hosts" role="group" aria-label="Extension browsers">{title}{"".join(parts)}</div>'
 
 
 def platforms(row, compact=False):
@@ -196,7 +212,7 @@ def profile(data, row):
         for edition in d["variants"]:
             body += facts([("Platforms", edition["platforms"]), ("Engine", edition.get("engine")),
                            ("Runtime", edition.get("javascript"))])
-    return d["summary"], country(row) + platforms(row) + lifecycle(row) + advisory(row) + body
+    return d["summary"], country(row) + platforms(row) + extension_hosts(data, row) + lifecycle(row) + advisory(row) + body
 
 
 def comparisons(page, data):

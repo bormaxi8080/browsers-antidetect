@@ -43,3 +43,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.13.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.13.0) | Lifecycle and channel evidence | Filter historical and unsupported editions and check Chromium, Safari, WebKitGTK and Vivaldi Stable observations. |
 | [1.14.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.14.0) | Platform icons | Identify documented operating systems and environments in compact cards and full profiles. |
 | [1.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.15.0) | Country evidence | Filter products by the documented country and the basis for attribution. |
+| [1.16.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.16.0) | Publisher and platform coverage | Check the publisher evidence and distinguish extension hosts, operating systems and remote services. |

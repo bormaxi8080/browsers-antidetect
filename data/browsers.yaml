@@ -20,12 +20,12 @@
     summary: "Google’s Chromium-based browser with built-in developer tools and cross-device sync."
     publisher: "Google"
     model: "Proprietary"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["iOS", "iPadOS"], "engine": null, "javascript": null}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://chromereleases.googleblog.com/"
     advisoryType: Data transfer
     advisory: "Enhanced Safe Browsing sends visited URLs and samples of page content to Google."
-    sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/", "https://support.google.com/chrome/answer/13844634?hl=en", "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md"]
+    sources: ["https://support.google.com/chrome/a/answer/7100626", "https://www.chromium.org/getting-involved/dev-channel/", "https://www.google.com/chrome/terms/", "https://support.google.com/chrome/answer/13844634?hl=en", "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md", "https://support.google.com/chrome/answer/95346?co=GENIE.Platform%3DiOS&lev=index"]
 
 - id: chromium
   name: Chromium
@@ -74,12 +74,12 @@
     summary: "Mozilla’s independent browser with tracking protection and customizable privacy controls."
     publisher: "Mozilla"
     model: "Open source"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["iOS", "iPadOS"], "engine": null, "javascript": null}]
     channels: ["Stable", "Beta", "Nightly", "ESR"]
     releases: "https://www.firefox.com/en-US/releases/"
     advisoryType: Telemetry or logs
     advisory: "Firefox telemetry can send device details and feature interactions to Mozilla."
-    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/", "https://support.mozilla.org/en-US/kb/technical-and-interaction-data", "https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data", "https://github.com/mozilla-firefox/firefox/blob/main/LICENSE"]
+    sources: ["https://www.firefox.com/en-US/channel/desktop/", "https://www.mozilla.org/en-US/firefox/enterprise/", "https://source.firefox.dev/docs/overview/gecko.html", "https://mozilla.github.io/geckoview/", "https://support.mozilla.org/en-US/kb/technical-and-interaction-data", "https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data", "https://github.com/mozilla-firefox/firefox/blob/main/LICENSE", "https://www.firefox.com/en-US/mobile/"]
 
 - id: apple-safari
   name: "Apple Safari"
@@ -133,12 +133,12 @@
     summary: "Microsoft’s Chromium-based browser with vertical tabs and workspace features."
     publisher: "Microsoft"
     model: "Proprietary"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android", "iOS", "iPadOS"], "engine": null, "javascript": null}]
     channels: ["Stable", "Beta", "Dev", "Canary"]
     releases: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
     advisoryType: Historical finding
     advisory: "Historical privacy concern (2020). Researchers observed transmission of a device identifier."
-    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/userdatadir"]
+    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/userdatadir", "https://explore.microsoft.com/en-us/edge/mobile"]
 
 - id: opera
   name: Opera
@@ -165,7 +165,7 @@
     summary: "Organize related tabs into islands and keep common tools in a sidebar."
     publisher: "Opera"
     model: "Proprietary"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android", "iOS"], "engine": null, "javascript": null}]
     advisoryType: Data transfer
     advisory: "Opera’s optional sync retains synchronized data until account deletion, according to its privacy statement."
     sources: ["https://www.opera.com/download", "https://www.opera.com/legal/privacy", "https://www.opera.com/opera/developer", "https://help.opera.com/en/latest/crashes-and-issues/"]
@@ -188,7 +188,7 @@
     countryEntity: Opera Norway AS
     countrySource: https://www.opera.com/nb/contact
     countryReviewed: '2026-12-29'
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android", "iOS"], "engine": null, "javascript": null}]
     releases: "https://get.geo.opera.com/pub/opera_gx/"
     channels: ["Desktop release"]
     storage: ["Optional sync"]
@@ -223,11 +223,11 @@
     summary: "Arrange research in tab stacks, split views, workspaces and a built-in feed reader."
     publisher: "Vivaldi Technologies"
     model: "Mixed"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android", "iOS", "iPadOS"], "engine": null, "javascript": null}]
     channels: ["Stable", "Snapshot"]
     advisoryType: "Telemetry or logs"
     advisory: "Vivaldi retained the installation profile ID used in daily check-ins."
-    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/", "https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/", "https://help.vivaldi.com/desktop/install-update/about-page/", "https://vivaldi.com/blog/desktop/snapshots/"]
+    sources: ["https://vivaldi.com/download/", "https://vivaldi.com/blog/technology/why-isnt-vivaldi-browser-open-source/", "https://vivaldi.com/privacy/browser/", "https://help.vivaldi.com/desktop/privacy/how-we-count-our-users/", "https://help.vivaldi.com/desktop/install-update/about-page/", "https://vivaldi.com/blog/desktop/snapshots/", "https://vivaldi.com/android/", "https://vivaldi.com/iOS/"]
 
 - id: samsung-browser
   name: "Samsung Browser"
@@ -253,11 +253,11 @@
     model: "Proprietary"
     channels: ["Stable", "Beta"]
     releases: "https://developer.samsung.com/browser/release-note/android-release-note.html"
-    variants: [{"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Android"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Windows"], "engine": null, "javascript": null}]
     summary: "Samsung’s browser with Secret Mode and content blocking on supported devices."
     advisoryType: Data transfer
     advisory: "Samsung’s optional Customization Service may analyze browsing history, search terms and bookmarks."
-    sources: ["https://www.samsung.com/us/account/customization-service/", "https://developer.samsung.com/browser/release-note/android-release-note.html", "https://developer.samsung.com/browser/release-note.html", "https://developer.samsung.com/browser/blog/en/2021/07/20/introducing-samsung-internet-150-beta", "https://www.chromium.org/blink/"]
+    sources: ["https://www.samsung.com/us/account/customization-service/", "https://developer.samsung.com/browser/release-note/android-release-note.html", "https://developer.samsung.com/browser/release-note.html", "https://developer.samsung.com/browser/blog/en/2021/07/20/introducing-samsung-internet-150-beta", "https://www.chromium.org/blink/", "https://news.samsung.com/us/samsung-takes-browser-beyond-mobile-extending-agentic-ai-devices/"]
 
 - id: yandex-browser
   name: "Yandex Browser"
@@ -282,11 +282,11 @@
     storage: ["Local", "Optional sync"]
     channels: ["Stable", "Beta"]
     releases: "https://browser.yandex.com/beta"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android", "iOS", "iPadOS"], "engine": null, "javascript": null}]
     summary: "Chromium-based desktop browser with separate local profiles, optional synchronization and built-in phishing checks."
     advisoryType: Sensitive use warning
     advisory: "Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified."
-    sources: ["https://localmess.github.io/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://yandex.com/support/browser/en/personalization/profile", "https://browser.yandex.com/beta", "https://yandex.com/legal/browser_agreement/", "https://www.chromium.org/blink/", "https://yandex.com/support/browser/en/about/install"]
+    sources: ["https://localmess.github.io/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://yandex.com/support/browser/en/personalization/profile", "https://browser.yandex.com/beta", "https://yandex.com/legal/browser_agreement/", "https://www.chromium.org/blink/", "https://yandex.com/support/browser/en/about/install", "https://www.yandex.com/support/browser-mobile-android-phone/en/install/install", "https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?platform=ipad"]
 
 - id: duckduckgo
   name: DuckDuckGo
@@ -313,11 +313,11 @@
     model: "Mixed"
     summary: "Privacy browser with tracker blocking and a different web component on each platform."
     publisher: "DuckDuckGo"
-    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"], "engine": "Android WebView", "javascript": null}]
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["Android"], "engine": "Android WebView", "javascript": null}, {"platforms": ["Windows", "iOS"], "engine": null, "javascript": null}]
     releases: "https://github.com/duckduckgo/apple-browsers/releases"
     advisoryType: "Scope limitation"
     advisory: "After a DuckDuckGo ad click, the advertiser’s site can send conversion requests to bat.bing.com."
-    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/", "https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections", "https://github.com/duckduckgo/Android", "https://github.com/duckduckgo/apple-browsers", "https://duckduckgo.com/duckduckgo-help-pages/sync-and-backup"]
+    sources: ["https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/does-duckduckgo-make-a-browser", "https://github.com/duckduckgo/Android/releases", "https://usc.spreadprivacy.com/more-privacy-and-transparency/", "https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections", "https://github.com/duckduckgo/Android", "https://github.com/duckduckgo/apple-browsers", "https://duckduckgo.com/duckduckgo-help-pages/sync-and-backup", "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/get-duckduckgo-browser-on-windows"]
 
 - id: brave
   name: Brave
@@ -342,12 +342,12 @@
     summary: "Chromium-based browser with built-in ad blocking and fingerprinting protections."
     publisher: "Brave Software"
     model: "Open source"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android", "iOS", "iPadOS"], "engine": null, "javascript": null}]
     channels: ["Stable", "Beta", "Nightly"]
     releases: "https://brave.com/latest/"
     advisoryType: "Historical finding"
     advisory: "Brave fixed a regular-window onion DNS leak in 1.20.110. Its desktop Tor windows have separate limits."
-    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974", "https://support.brave.app/hc/en-us/articles/360018121491-What-is-a-Private-Window-with-Tor-Connectivity", "https://support.brave.app/hc/en-us/articles/4413256282765-How-do-I-delete-my-data-in-Brave"]
+    sources: ["https://brave.com/download/", "https://brave.com/linux/", "https://brave.com/download-beta/", "https://community.brave.app/t/release-channel-1-20-110/209974", "https://support.brave.app/hc/en-us/articles/360018121491-What-is-a-Private-Window-with-Tor-Connectivity", "https://support.brave.app/hc/en-us/articles/4413256282765-How-do-I-delete-my-data-in-Brave", "https://brave.com/en/", "https://apps.apple.com/us/app/brave-browser-search-engine/id1052879175?platform=ipad"]
 
 - id: tor-browser
   name: "Tor Browser"
@@ -504,7 +504,7 @@
     channels: ["Release"]
     summary: "Customizable browser with ad blocking and DNS privacy options."
     publisher: "Waterfox"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Gecko", "javascript": "SpiderMonkey"}, {"platforms": ["Android"], "engine": null, "javascript": null}]
     advisoryType: Data transfer
     advisory: "New profiles use a split DNS service involving Fastly and Cloudflare by default."
     sources: ["https://www.waterfox.net/download/", "https://www.waterfox.com/docs/policies/privacy/", "https://www.waterfox.com/download/", "https://github.com/BrowserWorks/waterfox/blob/current/LICENSE", "https://www.waterfox.com/support/profile-management/"]
@@ -527,7 +527,7 @@
     countryEntity: Hidden Reflex
     countrySource: https://epicbrowser.com/contact-us
     countryReviewed: '2026-12-29'
-    variants: [{"platforms": ["Windows", "macOS"], "engine": "Blink", "javascript": null}, {"platforms": ["iOS", "iPadOS"], "engine": null, "javascript": null}]
+    variants: [{"platforms": ["Windows", "macOS"], "engine": "Blink", "javascript": null}, {"platforms": ["iOS", "iPadOS"], "engine": null, "javascript": null}, {"platforms": ["Android"], "engine": null, "javascript": null}]
     releases: "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"
     channels: ["iOS release (historical, 2020)"]
     storage: ["Private sessions"]
@@ -536,7 +536,7 @@
     summary: "Chromium-based distribution with ad and tracker blocking."
     advisoryType: Scope limitation
     advisory: "Activating Epic’s encrypted proxy routes browser traffic through Epic servers."
-    sources: ["https://epicbrowser.com/encrypted_proxy/", "https://epicbrowser.com/privacy-policy.html", "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"]
+    sources: ["https://epicbrowser.com/encrypted_proxy/", "https://epicbrowser.com/privacy-policy.html", "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811", "https://play.google.com/store/apps/details?gl=US&id=com.epic.browser"]
 
 - id: helium
   name: Helium
@@ -685,11 +685,11 @@
     publisher: "Kagi"
     model: "Proprietary"
     storage: ["Local"]
-    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}]
+    variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": "JavaScriptCore"}, {"platforms": ["iOS", "iPadOS"], "engine": null, "javascript": null}]
     summary: "WebKit browser for Apple devices with support for multiple extension formats."
     advisoryType: Telemetry or logs
     advisory: "Voluntary crash reports can send diagnostic data to Kagi."
-    sources: ["https://browser.kagi.com/privacy.html", "https://help.kagi.com/orion/features/profiles.html", "https://help.kagi.com/orion/misc/technical.html", "https://orionbrowser.com/updates/orion-rc-release-notes"]
+    sources: ["https://browser.kagi.com/privacy.html", "https://help.kagi.com/orion/features/profiles.html", "https://help.kagi.com/orion/misc/technical.html", "https://orionbrowser.com/updates/orion-rc-release-notes", "https://help.kagi.com/orion/getting-started/installing-orion.html"]
 
 - id: sigmaos
   name: SigmaOS
@@ -893,11 +893,11 @@
     storage: ["Local"]
     releases: "https://github.com/qutebrowser/qutebrowser/releases"
     channels: ["Release"]
-    variants: [{"platforms": ["Linux"], "engine": "Qt WebEngine", "javascript": "V8"}]
+    variants: [{"platforms": ["Linux"], "engine": "Qt WebEngine", "javascript": "V8"}, {"platforms": ["Windows", "macOS"], "engine": null, "javascript": null}]
     summary: "Keyboard-driven browser with a minimal interface and configurable commands."
     advisoryType: Access or retention
     advisory: "Excluding URLs from completion leaves them in browsing history."
-    sources: ["https://qutebrowser.org/doc/help/settings.html", "https://qutebrowser.org/doc/changelog.html", "https://www.chromium.org/blink/"]
+    sources: ["https://qutebrowser.org/doc/help/settings.html", "https://qutebrowser.org/doc/changelog.html", "https://www.chromium.org/blink/", "https://qutebrowser.org/INSTALL.html"]
 
 - id: nyxt
   name: Nyxt
@@ -942,7 +942,7 @@
     countryEntity: University of Kansas
     countrySource: https://lynx.invisible-island.net/lynx2.8.3/breakout/lynx_help/about_lynx.html
     countryReviewed: '2026-12-29'
-    variants: [{"platforms": ["Windows"], "engine": "Text-mode HTML renderer", "javascript": null}]
+    variants: [{"platforms": ["Windows"], "engine": "Text-mode HTML renderer", "javascript": null}, {"platforms": ["Linux"], "engine": null, "javascript": null}]
     storage: ["Local"]
     publisher: "Lynx Developers"
     model: "Open source"
@@ -951,7 +951,7 @@
     summary: "Text browser for checking whether content remains useful without visual layout."
     advisoryType: Access or retention
     advisory: "Persistent cookies can be written to a file on exit and loaded on a later launch."
-    sources: ["https://lynx.invisible-island.net/lynx_help/body.html", "https://lynx.invisible-island.net/lynx_help/Lynx_users_guide.html", "https://lynx.invisible-island.net/lynx2.9.1/index.html"]
+    sources: ["https://lynx.invisible-island.net/lynx_help/body.html", "https://lynx.invisible-island.net/lynx_help/Lynx_users_guide.html", "https://lynx.invisible-island.net/lynx2.9.1/index.html", "https://packages.debian.org/stable/lynx"]
 
 - id: netsurf
   name: NetSurf
@@ -1261,11 +1261,11 @@
     model: "Proprietary"
     channels: ["Final", "Beta"]
     releases: "https://github.com/maxthon/Maxthon/releases"
-    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android"], "engine": null, "javascript": null}]
     summary: "Cross-device browser with optional synchronization across operating systems."
     advisoryType: Historical finding
     advisory: "Historical privacy concern (2016). Researchers reported data transmission despite opting out. The vendor disputed the scope."
-    sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml", "https://www.chromium.org/blink/", "https://www.maxthon.com/beta/", "https://www.maxthon.com/en/docs/eula/", "https://github.com/maxthon/Maxthon/tree/dc613655f7fcd3cf5254cbb25c7a19be1640eceb"]
+    sources: ["https://exatel.pl/app/uploads/2016/07/exatel-report-maxthon-EN.pdf", "https://news.softpedia.com/news/maxthon-browser-collects-sensitive-data-even-if-users-opt-out-506327.shtml", "https://www.chromium.org/blink/", "https://www.maxthon.com/beta/", "https://www.maxthon.com/en/docs/eula/", "https://github.com/maxthon/Maxthon/tree/dc613655f7fcd3cf5254cbb25c7a19be1640eceb", "https://www.maxthon.com/download/"]
 
 - id: srware-iron
   name: "SRWare Iron for Linux"

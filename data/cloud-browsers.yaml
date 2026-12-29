@@ -10,6 +10,7 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B019"]
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     repositoryScope: "Self-hosted browser service"
     publisher: "Browserless"
     homepage: "https://www.browserless.io/"
@@ -21,7 +22,7 @@
     summary: "Hosted or self-managed browser sessions for software clients."
     advisoryType: "Access or retention"
     advisory: "BrowserQL replays can expose page text and unrecognized inputs. Hosted retention ranges from 1 to 90 days by plan."
-    sources: ["https://docs.browserless.io/browserql/session-management/session-replay", "https://docs.browserless.io/enterprise/user-data-directory", "https://docs.browserless.io/baas/session-management/persisting-state", "https://github.com/browserless/browserless/blob/main/LICENSE", "https://docs.browserless.io/cli/llms.txt"]
+    sources: ["https://docs.browserless.io/browserql/session-management/session-replay", "https://docs.browserless.io/enterprise/user-data-directory", "https://docs.browserless.io/baas/session-management/persisting-state", "https://github.com/browserless/browserless/blob/main/LICENSE", "https://docs.browserless.io/cli/llms.txt", "https://docs.browserless.io/overview/intro"]
 
 - id: browser-lol
   name: Browser.lol
@@ -35,12 +36,13 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B020"]
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Browser.lol"
     storage: ["Temporary remote session", "Cloud"]
     summary: "Access a remotely hosted browsing session from an existing browser."
     advisoryType: Telemetry or logs
     advisory: "The remote browser service processes client IP addresses, device attributes and session identifiers."
-    sources: ["https://browser.lol/en/legal/privacy?lang=en", "https://browser.lol/en/pricing"]
+    sources: ["https://browser.lol/en/legal/privacy?lang=en", "https://browser.lol/en/pricing", "https://browser.lol/en"]
 
 - id: browserling
   name: Browserling
@@ -54,6 +56,7 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B021"]
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Developer base
@@ -101,6 +104,7 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B065"]
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     storage: ["Fresh container by default", "Self-hosted profile volume (optional)"]
     publisher: "m1k1o"
     model: "Open source"
@@ -109,7 +113,7 @@
     summary: "Share a self-hosted browser view over WebRTC."
     advisoryType: Access or retention
     advisory: "Room participants can share control, and deployments can record session activity."
-    sources: ["https://neko.m1k1o.net/", "https://neko.m1k1o.net/docs/v3/customization/browsers"]
+    sources: ["https://neko.m1k1o.net/", "https://neko.m1k1o.net/docs/v3/customization/browsers", "https://neko.m1k1o.net/docs/v3/installation"]
 
 - id: networkchuck-cloud-browser
   name: "NetworkChuck Cloud Browser"
@@ -143,8 +147,9 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B095"]
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "TestMu AI"
     summary: "Cross-browser testing across hosted devices and operating systems."
     advisoryType: "Access or retention"
     advisory: "TestMu AI enables Selenium video by default. Web Automation normally keeps videos, logs and screenshots for 30 days."
-    sources: ["https://www.testmuai.com/support/docs/selenium-automation-capabilities/", "https://www.testmuai.com/support/docs/data-retention-policy/"]
+    sources: ["https://www.testmuai.com/support/docs/selenium-automation-capabilities/", "https://www.testmuai.com/support/docs/data-retention-policy/", "https://www.testmuai.com/cross-browser-testing/"]

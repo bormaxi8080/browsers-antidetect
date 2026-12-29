@@ -31,3 +31,7 @@ For a lookup-only tool, document how it identifies an existing archive entry. Av
 *Listings reviewed 15 December 2026. No extensions were installed or audited.* [Verify a capture](../preservation/verify-a-capture.md) · [Collection tools](../extraction/ecosystem.md)
 
 [Match an extension to a historical listing](extension-review.md)
+
+## Read the host icons
+
+[Chrome](https://browsers.osintech.dev/#catalog?host=Chrome) and [Firefox](https://browsers.osintech.dev/#catalog?host=Firefox) icons identify extension hosts documented in a store, package review or upstream instructions. Check the linked store for current availability. A shared engine does not establish support for another browser. [Hunchly installers](https://support.hunch.ly/article/131-alternate-links-to-hunchly-installers) describe a desktop companion. Its extension has separate browser requirements.

@@ -1,18 +1,84 @@
 {
+  "adobe-flash-player": {
+    "variants": "https://helpx.adobe.com/ca/security/products/flash-player/apsb20-06.html"
+  },
+  "amiunique": {
+    "variants": "https://amiunique.org/"
+  },
   "angelfish": {
     "engine": "https://github.com/KDE/angelfish/blob/master/CMakeLists.txt"
+  },
+  "apify": {
+    "variants": "https://docs.apify.com/account/console"
   },
   "arc": {
     "engine": "https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes"
   },
+  "archivebox": {
+    "variants": "https://archivebox.io/install/docker/"
+  },
+  "bing": {
+    "variants": "https://www.bing.com/"
+  },
+  "blacklight": {
+    "variants": "https://themarkup.org/blacklight"
+  },
   "blisk": {
     "variants": "https://blisk.io/product"
+  },
+  "brave": {
+    "variants": "https://brave.com/en/"
+  },
+  "brave-search": {
+    "variants": "https://search.brave.com/"
+  },
+  "browser-lol": {
+    "variants": "https://browser.lol/en"
+  },
+  "browser-release-calendar": {
+    "variants": "https://browsercalendar.com/"
+  },
+  "browser-versions": {
+    "variants": "https://patrickbrosset.com/lab/browser-versions/"
+  },
+  "browserless": {
+    "variants": "https://docs.browserless.io/overview/intro"
+  },
+  "browserling": {
+    "variants": "https://www.browserling.com/"
+  },
+  "browsersl-ist": {
+    "variants": "https://browsersl.ist/"
+  },
+  "browsertrix-crawler": {
+    "variants": "https://crawler.docs.browsertrix.com/"
   },
   "camoucat": {
     "storage": "https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"
   },
+  "chromium-dash": {
+    "variants": "https://chromiumdash.appspot.com/releases"
+  },
+  "comet": {
+    "variants": "https://www.perplexity.ai/en-GB/comet"
+  },
+  "crawlee": {
+    "variants": "https://crawlee.dev/js/docs/guides/docker-images"
+  },
+  "creepjs": {
+    "variants": "https://abrahamjuliot.github.io/creepjs/"
+  },
+  "duckduckgo": {
+    "variants": "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/get-duckduckgo-browser-on-windows"
+  },
+  "eff-cover-your-tracks": {
+    "variants": "https://coveryourtracks.eff.org/"
+  },
   "epic-privacy-browser": {
     "variants": "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"
+  },
+  "firecrawl": {
+    "variants": "https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md"
   },
   "firefox-focus": {
     "engine": "https://hacks.mozilla.org/2018/09/focus-with-geckoview/"
@@ -24,16 +90,32 @@
     "engine": "https://slions.net/threads/fulguris-done-for.125/"
   },
   "ghost-browser": {
-    "storage": "https://support.ghostbrowser.com/article/320-identities"
+    "storage": "https://support.ghostbrowser.com/article/320-identities",
+    "variants": "https://support.ghostbrowser.com/article/316-downloading-and-installing-the-browser"
   },
   "gnu-icecat": {
     "variants": "https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html"
+  },
+  "google-chrome": {
+    "variants": "https://support.google.com/chrome/answer/95346?co=GENIE.Platform%3DiOS&lev=index"
+  },
+  "google-search": {
+    "variants": "https://www.google.com/"
+  },
+  "huginn": {
+    "variants": "https://github.com/huginn/huginn/blob/master/README.md"
+  },
+  "hunchly": {
+    "variants": "https://support.hunch.ly/article/131-alternate-links-to-hunchly-installers"
   },
   "icab": {
     "variants": "https://icab.de/news.html"
   },
   "iceraven": {
     "engine": "https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md"
+  },
+  "internet-archive-wayback-machine": {
+    "variants": "https://web.archive.org/"
   },
   "internet-explorer-11": {
     "variants": "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support"
@@ -50,17 +132,44 @@
   "lightning-browser": {
     "engine": "https://github.com/anthonycr/Lightning-Browser/blob/v5.1.0/app/src/main/java/acr/browser/lightning/view/LightningView.kt"
   },
+  "lightpanda": {
+    "variants": "https://github.com/lightpanda-io/browser"
+  },
   "lunascape": {
     "variants": "https://www.lunascape.org/en/download"
+  },
+  "lxml": {
+    "variants": "https://lxml.de/installation.html"
   },
   "lynx": {
     "variants": "https://lynx.invisible-island.net/lynx2.9.1/index.html"
   },
+  "marginalia": {
+    "variants": "https://marginalia-search.com/"
+  },
+  "maxthon": {
+    "variants": "https://www.maxthon.com/download/"
+  },
+  "microsoft-edge": {
+    "variants": "https://explore.microsoft.com/en-us/edge/mobile"
+  },
   "microsoft-edge-legacy": {
     "variants": "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/"
   },
+  "microsoft-playwright-mcp": {
+    "variants": "https://github.com/microsoft/playwright-mcp"
+  },
+  "mojeek": {
+    "variants": "https://www.mojeek.com/"
+  },
   "morelogin": {
     "variants": "https://www.morelogin.com/download/"
+  },
+  "mozilla-firefox": {
+    "variants": "https://www.firefox.com/en-US/mobile/"
+  },
+  "n-eko": {
+    "variants": "https://neko.m1k1o.net/docs/v3/installation"
   },
   "netscape-navigator-9": {
     "variants": "https://www-archive.mozilla.org/university/hof"
@@ -68,19 +177,58 @@
   "netsurf": {
     "variants": "https://www.netsurf-browser.org/downloads/"
   },
+  "noi": {
+    "variants": "https://github.com/lencx/noi/releases"
+  },
   "nyxt": {
     "variants": "https://nyxt.atlas.engineer/download"
+  },
+  "opera": {
+    "variants": "https://www.opera.com/download"
   },
   "opera-gx": {
     "engine": "https://www.opera.com/gx/compare/chrome",
     "variants": "https://www.opera.com/download"
   },
+  "orion": {
+    "variants": "https://help.kagi.com/orion/getting-started/installing-orion.html"
+  },
   "otter-browser": {
     "engine": "https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt",
     "variants": "https://otter-browser.org/"
   },
+  "perma-cc": {
+    "variants": "https://perma.cc/about"
+  },
+  "privacytests": {
+    "variants": "https://privacytests.org/"
+  },
+  "puppeteer": {
+    "variants": "https://pptr.dev/guides/docker"
+  },
+  "qutebrowser": {
+    "variants": "https://qutebrowser.org/INSTALL.html"
+  },
+  "rsshub": {
+    "variants": "https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml"
+  },
+  "samsung-browser": {
+    "variants": "https://news.samsung.com/us/samsung-takes-browser-beyond-mobile-extending-agentic-ai-devices/"
+  },
+  "scrapy": {
+    "variants": "https://docs.scrapy.org/en/latest/intro/install.html"
+  },
+  "seleniumbase": {
+    "variants": "https://seleniumbase.io/"
+  },
+  "sessionbox": {
+    "variants": "https://sessionbox.io/download"
+  },
   "sigmaos": {
     "variants": "https://sigmaos.com/"
+  },
+  "skyvern": {
+    "variants": "https://github.com/Skyvern-AI/skyvern/blob/main/docs/developers/self-hosted/overview.mdx"
   },
   "smartcookieweb": {
     "engine": "https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136"
@@ -90,5 +238,32 @@
   },
   "srware-iron": {
     "variants": "https://www.srware.net/iron/"
+  },
+  "startpage": {
+    "variants": "https://www.startpage.com/"
+  },
+  "stillio": {
+    "variants": "https://www.stillio.com/"
+  },
+  "testmu-ai": {
+    "variants": "https://www.testmuai.com/cross-browser-testing/"
+  },
+  "visualping": {
+    "variants": "https://visualping.io/"
+  },
+  "vivaldi": {
+    "variants": "https://vivaldi.com/android/"
+  },
+  "waterfox": {
+    "variants": "https://www.waterfox.com/download/"
+  },
+  "yandex-browser": {
+    "variants": "https://www.yandex.com/support/browser-mobile-android-phone/en/install/install"
+  },
+  "yandex-search": {
+    "variants": "https://yandex.com/"
+  },
+  "zapier": {
+    "variants": "https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide"
   }
 }

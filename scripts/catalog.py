@@ -59,7 +59,7 @@ def plain(value):
 PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
-DETAIL_KEYS = COUNTRY_FIELDS | {"lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+DETAIL_KEYS = COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -73,6 +73,10 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if "extensionHosts" in info:
+        hosts = info["extensionHosts"]
+        require(isinstance(hosts, list) and hosts and all(h in ("Chrome", "Firefox") for h in hosts)
+                and len(set(hosts)) == len(hosts) and info.get("sources"), f"{label} invalid extension hosts")
     if COUNTRY_FIELDS & info.keys():
         require(COUNTRY_FIELDS <= info.keys() and info["countryCode"] in COUNTRIES
                 and info["country"] == COUNTRIES[info["countryCode"]]

@@ -12,7 +12,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 ## Platform icons
 
 - [x] Show local accessible platform symbols on compact and expanded cards. Use reviewed editions for both badges and filters.
-- [ ] Review remaining mobile editions and platform evidence for tools and extensions. Separate host OS, emulated targets and remote services. Revisit historical platform lists without assuming current support.
+- [x] Expand documented editions for 16 browsers and add host browser labels for 16 extensions and integrations. Separate web interfaces, containers and host operating systems.
+- [ ] Verify UC Browser iOS publisher continuity, Maxthon TestFlight scope, Chromium Android distribution, alternative extension stores and current SessionBox variants. Confirm native Camoucat hosts independently of emulated identities. Keep archived installers and device testing separate from documentation review.
+- [ ] Review unassigned libraries by named runtime and distributor. Do not infer OS support from a programming language or the OS offered inside a hosted session.
 
 ## Lifecycle labels
 

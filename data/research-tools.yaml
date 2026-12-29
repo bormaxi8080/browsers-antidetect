@@ -10,6 +10,7 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "The Markup"
     repositoryScope: "Collector component"
     model: "Open source"
@@ -32,13 +33,14 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Abraham Juliot"
     homepage: "https://abrahamjuliot.github.io/creepjs/"
     model: "Open source"
     summary: "Study browser-exposed characteristics and the limits of a diagnostic reading."
     advisoryType: Scope limitation
     advisory: "The fingerprint report displays a fingerprint ID and a similarity value that can link shared results."
-    sources: ["https://github.com/abrahamjuliot/creepjs/blob/master/docs/creep.js"]
+    sources: ["https://github.com/abrahamjuliot/creepjs/blob/master/docs/creep.js", "https://abrahamjuliot.github.io/creepjs/"]
 
 - id: eff-cover-your-tracks
   name: "EFF Cover Your Tracks"
@@ -52,6 +54,7 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Publisher address
@@ -64,7 +67,7 @@
     summary: "Compare observations with a volunteer sample using EFF’s published methodology."
     advisoryType: Telemetry or logs
     advisory: "The fingerprint test collects browser attributes and a hashed IP value for research."
-    sources: ["https://coveryourtracks.eff.org/privacy"]
+    sources: ["https://coveryourtracks.eff.org/privacy", "https://coveryourtracks.eff.org/"]
 
 - id: amiunique
   name: AmIUnique
@@ -78,6 +81,7 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: France
     countryCode: fr
     countryBasis: Publisher address
@@ -89,7 +93,7 @@
     summary: "Research project studying the diversity of browser characteristics."
     advisoryType: "Telemetry or logs"
     advisory: "AmIUnique uses a four-month cookie to link visits and a five-minute cookie to avoid repeat measurements."
-    sources: ["https://amiunique.org/privacy-policy"]
+    sources: ["https://amiunique.org/privacy-policy", "https://amiunique.org/"]
 
 - id: privacytests
   name: PrivacyTests
@@ -103,12 +107,13 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "PrivacyTests.org"
     model: "Open source"
     summary: "Open test suite for comparing specific browser privacy mechanisms."
     advisoryType: Scope limitation
     advisory: "The local Mac test runner may require Full Disk Access for Terminal. Reading published results requires no such permission."
-    sources: ["https://github.com/privacytests/privacytests/blob/master/scripts/README.md"]
+    sources: ["https://github.com/privacytests/privacytests/blob/master/scripts/README.md", "https://privacytests.org/"]
 
 - id: openwpm
   name: OpenWPM
@@ -204,11 +209,12 @@
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Internet Archive"
     summary: "Search preserved pages by address and snapshot date."
     advisoryType: Historical finding
     advisory: "In 2024 an Internet Archive breach exposed email addresses, screen names and password hashes."
-    sources: ["https://haveibeenpwned.com/breach/internetarchive"]
+    sources: ["https://haveibeenpwned.com/breach/internetarchive", "https://web.archive.org/"]
 
 - id: perma-cc
   name: Perma.cc
@@ -222,13 +228,14 @@
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Harvard Library Innovation Lab"
     model: "Source available"
     licenseNote: "Dual MIT and GPL terms in the README"
     summary: "Preserve and cite a specific copy of an online source."
     advisoryType: Access or retention
     advisory: "Perma records are generally public by default to anyone with the link."
-    sources: ["https://perma.cc/docs/perma-link-creation", "https://github.com/harvard-lil/perma"]
+    sources: ["https://perma.cc/docs/perma-link-creation", "https://github.com/harvard-lil/perma", "https://perma.cc/about"]
 
 - id: archivebox
   name: ArchiveBox
@@ -242,6 +249,7 @@
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     publisher: "ArchiveBox"
     model: "Open source"
     releases: "https://github.com/ArchiveBox/ArchiveBox/releases"
@@ -249,7 +257,7 @@
     summary: "Self-hosted collection manager supporting multiple capture formats."
     advisoryType: Access or retention
     advisory: "Authenticated captures and browser profile material can expose private account data."
-    sources: ["https://docs.archivebox.io/dev/Security-Overview.html"]
+    sources: ["https://docs.archivebox.io/dev/Security-Overview.html", "https://archivebox.io/install/docker/"]
 
 - id: browsertrix-crawler
   name: "Browsertrix Crawler"
@@ -263,6 +271,7 @@
   article: docs/preservation/archiving.md
   inventory: []
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     publisher: "Webrecorder"
     homepage: "https://crawler.docs.browsertrix.com/"
     model: "Open source"
@@ -272,7 +281,7 @@
     summary: "Browser-based crawler with tools for comparing capture and replay."
     advisoryType: "Access or retention"
     advisory: "Browsertrix profiles may contain session cookies. Check collection visibility separately before sharing captures."
-    sources: ["https://crawler.docs.browsertrix.com/user-guide/browser-profiles/", "https://docs.browsertrix.com/user-guide/presentation-sharing/"]
+    sources: ["https://crawler.docs.browsertrix.com/user-guide/browser-profiles/", "https://docs.browsertrix.com/user-guide/presentation-sharing/", "https://crawler.docs.browsertrix.com/"]
 
 - id: visualping
   name: Visualping
@@ -286,6 +295,7 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: Canada
     countryCode: ca
     countryBasis: Registration
@@ -296,7 +306,7 @@
     summary: "Compare a selected region of a rendered page over time."
     advisoryType: "Access or retention"
     advisory: "Visualping keeps notification history for three months by default. Business monitors can use 12 months."
-    sources: ["https://help.visualping.io/en/articles/14476033", "https://help.visualping.io/en/articles/4439297", "https://help.visualping.io/en/articles/4441857"]
+    sources: ["https://help.visualping.io/en/articles/14476033", "https://help.visualping.io/en/articles/4439297", "https://help.visualping.io/en/articles/4441857", "https://visualping.io/"]
 
 - id: page-deltas
   name: "Page Deltas"
@@ -328,6 +338,7 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: Netherlands
     countryCode: nl
     countryBasis: Publisher address
@@ -338,7 +349,7 @@
     summary: "Schedule screenshots to retain a visual history of a page."
     advisoryType: "Access or retention"
     advisory: "A Stillio webpage link exposes all its screenshots. Optional Google Drive sync creates separate copies."
-    sources: ["https://support.stillio.com/article/30-share-urls-screenshots", "https://support.stillio.com/article/23-delete-your-account", "https://support.stillio.com/article/31-sync-to-google-drive"]
+    sources: ["https://support.stillio.com/article/30-share-urls-screenshots", "https://support.stillio.com/article/23-delete-your-account", "https://support.stillio.com/article/31-sync-to-google-drive", "https://www.stillio.com/"]
 
 - id: huginn
   name: Huginn
@@ -352,6 +363,7 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     publisher: "Huginn"
     model: "Open source"
     releases: "https://github.com/huginn/huginn/releases"
@@ -359,7 +371,7 @@
     summary: "Build event-driven workflows for monitoring and comparing source changes."
     advisoryType: Access or retention
     advisory: "Self-hosted agents can persist event data according to their retention schedule."
-    sources: ["https://github.com/huginn/huginn/blob/master/app/models/agent.rb"]
+    sources: ["https://github.com/huginn/huginn/blob/master/app/models/agent.rb", "https://github.com/huginn/huginn/blob/master/README.md"]
 
 - id: chromium-dash
   name: "Chromium Dash"
@@ -373,6 +385,8 @@
   article: docs/browsers/releases.md
   inventory: ["B052"]
   details:
+    sources: ["https://chromiumdash.appspot.com/releases"]
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Chromium Project"
     summary: "Lookup for Chromium release milestones, branches and schedules."
 
@@ -541,6 +555,8 @@
   article: docs/browsers/releases.md
   inventory: ["B022"]
   details:
+    sources: ["https://browsercalendar.com/"]
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "BrowserCalendar.com"
     summary: "Independent calendar for comparing browser release schedules."
 
@@ -556,6 +572,8 @@
   article: docs/browsers/releases.md
   inventory: ["B024"]
   details:
+    sources: ["https://patrickbrosset.com/lab/browser-versions/"]
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Patrick Brosset"
     summary: "Historical version lookup across browser families."
 
@@ -631,6 +649,8 @@
   article: docs/index.md
   inventory: ["B018"]
   details:
+    sources: ["https://browsersl.ist/"]
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Browserslist"
     model: "Open source"
     summary: "Interactive tool for inspecting the browsers matched by a target query."
@@ -855,6 +875,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Headquarters
@@ -865,7 +886,7 @@
     summary: Brave Search is a web search service. Compare coverage outside the largest indexes.
     advisoryType: Data transfer
     advisory: "Optional local results use your IP address to estimate location."
-    sources: ["https://search.brave.com/help/anonymous-local-results"]
+    sources: ["https://search.brave.com/help/anonymous-local-results", "https://search.brave.com/"]
 
 - id: mojeek
   name: Mojeek
@@ -879,6 +900,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: United Kingdom
     countryCode: gb
     countryBasis: Developer base
@@ -889,7 +911,7 @@
     summary: Mojeek is a web search service. Check whether smaller sites appear.
     advisoryType: "Telemetry or logs"
     advisory: "Mojeek website logs include search terms for 90 days. API customers can choose zero query retention."
-    sources: ["https://www.mojeek.com/about/privacy/"]
+    sources: ["https://www.mojeek.com/about/privacy/", "https://www.mojeek.com/"]
 
 - id: marginalia
   name: Marginalia Search
@@ -903,13 +925,14 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     publisher: "Marginalia Search"
     model: "Source available"
     licenseNote: "AGPL-3.0-or-later with component exceptions"
     summary: Marginalia Search is a web search service. Look for personal and text-heavy pages.
     advisoryType: Telemetry or logs
     advisory: "Marginalia documents retaining access logs containing IP addresses for up to 24 hours."
-    sources: ["https://about.marginalia-search.com/article/privacy/", "https://github.com/MarginaliaSearch/MarginaliaSearch/blob/master/LICENSE.md"]
+    sources: ["https://about.marginalia-search.com/article/privacy/", "https://github.com/MarginaliaSearch/MarginaliaSearch/blob/master/LICENSE.md", "https://marginalia-search.com/"]
 
 - id: startpage
   name: Startpage
@@ -923,6 +946,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: Netherlands
     countryCode: nl
     countryBasis: Project origin
@@ -933,7 +957,7 @@
     summary: Startpage is a web search service. Check provider overlap before counting corroboration.
     advisoryType: Data transfer
     advisory: "Startpage forwards queries anonymously to partners such as Google and Bing."
-    sources: ["https://support.startpage.com/hc/en-us/articles/4522435533844-What-is-the-relationship-between-Startpage-and-your-search-partners-like-Google-and-Microsoft-Bing"]
+    sources: ["https://support.startpage.com/hc/en-us/articles/4522435533844-What-is-the-relationship-between-Startpage-and-your-search-partners-like-Google-and-Microsoft-Bing", "https://www.startpage.com/"]
 
 - id: google-search
   name: Google Search
@@ -947,6 +971,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Registration
@@ -957,7 +982,7 @@
     summary: Google Search is a web search service. Compare localized web and image results.
     advisoryType: Access or retention
     advisory: "Account activity controls can retain searches and related location information."
-    sources: ["https://support.google.com/accounts/answer/6139018?hl=en"]
+    sources: ["https://support.google.com/accounts/answer/6139018?hl=en", "https://www.google.com/"]
 
 - id: bing
   name: Bing
@@ -971,6 +996,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Headquarters
@@ -981,7 +1007,7 @@
     summary: Bing is a web search service. Compare web and image rankings with Google.
     advisoryType: Access or retention
     advisory: "Bing search history can include queries, dates and sites visited from results."
-    sources: ["https://support.microsoft.com/en-us/bing/turn-search-history-off-or-on"]
+    sources: ["https://support.microsoft.com/en-us/bing/turn-search-history-off-or-on", "https://www.bing.com/"]
 
 - id: yandex-search
   name: Yandex Search
@@ -995,6 +1021,7 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    variants: [{"platforms": ["Web"], "engine": null, "javascript": null}]
     country: Russia
     countryCode: ru
     countryBasis: Headquarters
@@ -1006,4 +1033,4 @@
     summary: Yandex Search is a web search service. Compare regional results using public, non-sensitive material.
     advisoryType: "Sensitive use warning"
     advisory: "Potentially unsafe for sensitive searches. Yandex uses previous queries and result clicks for personalization. Keep confidential terms out of searches."
-    sources: ["https://yandex.com/support/search/en/search-results/settings", "https://yandex.com/support/search/en/troubleshooting/searchsettings/personal"]
+    sources: ["https://yandex.com/support/search/en/search-results/settings", "https://yandex.com/support/search/en/troubleshooting/searchsettings/personal", "https://yandex.com/"]

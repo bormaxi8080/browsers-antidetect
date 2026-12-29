@@ -1,0 +1,2259 @@
+{
+  "base": "v1.15.0",
+  "date": "2026-12-29",
+  "version": "1.16.0",
+  "before": 214,
+  "after": 214,
+  "changes": {
+    "adobe-flash-player": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "amiunique": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource",
+        "sources",
+        "variants"
+      ]
+    },
+    "apify": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "arc": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "archivebox": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "bing": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "blacklight": {
+      "kind": "updated",
+      "fields": [
+        "variants"
+      ]
+    },
+    "brave": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "brave-search": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "browser-lol": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "browser-release-calendar": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "browser-versions": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "browserless": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "browserling": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource",
+        "variants"
+      ]
+    },
+    "browsersl-ist": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "browsertrix-crawler": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "chameleon": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "chrome-extension-source-viewer": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "chromium-dash": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "clearurls": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "comet": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "crawlee": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "creepjs": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "dia": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "dnslytics": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource",
+        "extensionHosts"
+      ]
+    },
+    "duckduckgo": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "eff-cover-your-tracks": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource",
+        "sources",
+        "variants"
+      ]
+    },
+    "epic-privacy-browser": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource",
+        "sources",
+        "variants"
+      ]
+    },
+    "firecrawl": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "firefox-multi-account-containers": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "floorp": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "ghost-browser": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "google-chrome": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "google-search": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "huginn": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "hunchly": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts",
+        "sources",
+        "variants"
+      ]
+    },
+    "internet-archive-wayback-machine": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "lightpanda": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "localcdn": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "lxml": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "lynx": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "marginalia": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "maxthon": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "microsoft-edge": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "microsoft-playwright-mcp": {
+      "kind": "updated",
+      "fields": [
+        "variants"
+      ]
+    },
+    "mojeek": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource",
+        "sources",
+        "variants"
+      ]
+    },
+    "mozilla-firefox": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "n-eko": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "nanobrowser": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts",
+        "sources"
+      ]
+    },
+    "netscape-navigator-9": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "noi": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "noscript": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "opentabs": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "opera": {
+      "kind": "updated",
+      "fields": [
+        "variants"
+      ]
+    },
+    "opera-gx": {
+      "kind": "updated",
+      "fields": [
+        "variants"
+      ]
+    },
+    "orion": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "perma-cc": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "polypane": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "privacytests": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "puppeteer": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "qutebrowser": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "resurrect-pages": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "rsshub": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "samsung-browser": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "scrapy": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "selenium-webdriver": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "seleniumbase": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "sessionbox": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts",
+        "variants"
+      ]
+    },
+    "sigmaos": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "skyvern": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "startpage": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "stillio": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "tampermonkey": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "testmu-ai": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "the-hound": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "thunderbit": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts",
+        "sources"
+      ]
+    },
+    "tor-browser": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "truth-hounds-guide": {
+      "kind": "updated",
+      "fields": [
+        "country",
+        "countryBasis",
+        "countryCode",
+        "countryEntity",
+        "countryReviewed",
+        "countrySource"
+      ]
+    },
+    "visualping": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "vivaldi": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "waterfox": {
+      "kind": "updated",
+      "fields": [
+        "variants"
+      ]
+    },
+    "wayback-machine": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    },
+    "yandex-browser": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "yandex-search": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "zapier": {
+      "kind": "updated",
+      "fields": [
+        "sources",
+        "variants"
+      ]
+    },
+    "zeeschuimer": {
+      "kind": "updated",
+      "fields": [
+        "extensionHosts"
+      ]
+    }
+  },
+  "documented": {
+    "adobe-flash-player": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "adspower": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "aliasmode": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "alibaba-page-agent": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "amiunique": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "angelfish": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "apify": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "apple-safari": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "arc": [
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "archivebox": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "assessing-web-fingerprinting-risk-www-2024": [
+      "publisher",
+      "website"
+    ],
+    "awesome-browser-extensions-for-osint": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "basilisk": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "beautiful-soup": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "beyond-the-crawl-www-2025": [
+      "publisher",
+      "website"
+    ],
+    "bing": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "blacklight": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "blink": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "blisk": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "blood-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "brave": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "brave-search": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "bromite": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browser-harness": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browser-harness-js": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browser-lol": [
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browser-release-calendar": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "browser-versions": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "browserbase-mcp-example": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browserless": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browserling": [
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browsersl-ist": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "browserslist": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browsertrix-crawler": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "camoucat": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "chameleon": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chatgpt-atlas": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "cheerio": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-devtools-protocol": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-extension-source-viewer": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-for-testing": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "chrome-for-testing-data": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-releases": [
+      "publisher",
+      "website"
+    ],
+    "chrome-versionhistory-api": [
+      "publisher",
+      "website"
+    ],
+    "chromium": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "chromium-dash": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "clearurls": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "cloakbrowser-manager": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "colly": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "comet": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "crawlee": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "creepjs": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "cromite": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "cuawright": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "dia": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "dnslytics": [
+      "publisher",
+      "website"
+    ],
+    "dolphin-anty": [
+      "channels",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "donut-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "duckduckgo": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "eff-cover-your-tracks": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ego-lite": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "epic-privacy-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "executeautomation-playwright-mcp": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "falkon": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "firecrawl": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firecrawl-simple": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "firefox-developer-edition": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "firefox-focus": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "firefox-multi-account-containers": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "firefox-release-archive": [
+      "publisher",
+      "website"
+    ],
+    "firefox-release-calendar": [
+      "channels",
+      "publisher",
+      "website"
+    ],
+    "floorp": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "fp-scanner-usenix-security-2018": [
+      "publisher",
+      "website"
+    ],
+    "fp-stalker-2018": [
+      "publisher",
+      "website"
+    ],
+    "free-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "fulguris": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "gecko": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "ghost-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "gnome-web-epiphany": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "gnu-icecat": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "gologin": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "google-chrome": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "google-search": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "hackers-arise-osint": [
+      "publisher",
+      "website"
+    ],
+    "helium": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "huginn": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "hunchly": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "hyperagent": [
+      "channels",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "hyperbrowser": [
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "icab": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "iceraven": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "incogniton": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "internet-archive-wayback-machine": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "internet-explorer-11": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "isbot": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "ja3": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "ja4-plus": [
+      "channels",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "javascriptcore": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "kameleo": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "kiwi-browser": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "konqueror": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ladybird": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "librewolf": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "lightning-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "lightpanda": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "linked-helper": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "localcdn": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "lunascape": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "lxml": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "lynx": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "madify": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "marginalia": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "maxthon": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mdn-browser-compatibility-data": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "microsoft-edge": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "microsoft-edge-legacy": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "microsoft-edge-stable-channel-notes": [
+      "channels",
+      "publisher",
+      "website"
+    ],
+    "microsoft-playwright-mcp": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "min": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mini-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "model-context-protocol": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "mojeek": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "morelogin": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mozilla-fingerprinting-in-the-wild-2026": [
+      "publisher",
+      "website"
+    ],
+    "mozilla-firefox": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mullvad-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "multilogin": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "n-eko": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "nanobrowser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "netscape-navigator-9": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "netsurf": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "networkchuck-cloud-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "noi": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "nook-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "noscript": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "nyxt": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "octo-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "onion-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "opentabs": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "openwpm": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "opera": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "opera-gx": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "orion": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "otter-browser": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "page-deltas": [
+      "publisher",
+      "website"
+    ],
+    "pale-moon": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "peekvoya": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "perma-cc": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "pipet": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "playwright": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "playwright-computer-use": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "polypane": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "privacytests": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "public-api-lists": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "puppeteer": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "puppeteer-examples": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "pydoll": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "qutebrowser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "readability": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "requests": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "resurrect-pages": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "rom": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "rsshub": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "safari-release-notes": [
+      "publisher",
+      "website"
+    ],
+    "safari-technology-preview": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "samsung-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "scrapegraphai": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "scrapeserv": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "scrapy": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "seamonkey": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "searchapi": [
+      "publisher",
+      "website"
+    ],
+    "selenium-webdriver": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "selenium-wire": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "seleniumbase": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "sessionbox": [
+      "channels",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "sigmaos": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "skyvern": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "smartcookieweb": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "smartcookieweb-preview": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "spidermonkey": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "srware-iron": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "startpage": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "state-of-the-krawlers-usenix-security-2024": [
+      "publisher",
+      "website"
+    ],
+    "stillio": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "taming-the-shape-shifter-2020": [
+      "publisher",
+      "website"
+    ],
+    "tampermonkey": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "tandem-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "testmu-ai": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "the-hound": [
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "thunderbit": [
+      "publisher",
+      "website"
+    ],
+    "tor-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "trafilatura": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "truth-hounds-guide": [
+      "publisher",
+      "website"
+    ],
+    "tsurugi-linux": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "uc-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "ungoogled-chromium": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "v8": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "vibetest-mcp": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "visualping": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "vivaldi": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "w3c-mitigating-browser-fingerprinting-in-web-specifications": [
+      "publisher",
+      "website"
+    ],
+    "waterfox": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "wayback-machine": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "web-platform-tests": [
+      "channels",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webdriver-bidi": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webdriver-classic": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webkit": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webmainbench": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "xberg": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "yandex-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "yandex-search": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "zapier": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "zeeschuimer": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "zen": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ]
+  }
+}

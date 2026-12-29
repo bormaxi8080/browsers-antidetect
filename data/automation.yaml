@@ -40,6 +40,7 @@
   article: docs/automation/frameworks.md
   inventory: ["B081"]
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     publisher: "Puppeteer"
     homepage: "https://pptr.dev/"
     model: "Open source"
@@ -49,7 +50,7 @@
     summary: "JavaScript library for controlling Chrome and Firefox in automated tests."
     advisoryType: Access or retention
     advisory: "Optional protocol debugging logs can include sensitive browser information."
-    sources: ["https://pptr.dev/guides/debugging", "https://pptr.dev/api/puppeteer.launchoptions"]
+    sources: ["https://pptr.dev/guides/debugging", "https://pptr.dev/api/puppeteer.launchoptions", "https://pptr.dev/guides/docker"]
 
 - id: selenium-webdriver
   name: "Selenium WebDriver"
@@ -91,6 +92,7 @@
   article: docs/automation/frameworks.md
   inventory: ["B088"]
   details:
+    variants: [{"platforms": ["Linux", "macOS", "Windows"], "engine": null, "javascript": null}]
     publisher: "SeleniumBase"
     model: "Open source"
     releases: "https://github.com/seleniumbase/SeleniumBase/releases"
@@ -98,7 +100,7 @@
     summary: "Python testing framework with high-level assertions and browser fixtures."
     advisoryType: Access or retention
     advisory: "Test failures can save screenshots and logs in the local latest_logs directory."
-    sources: ["https://seleniumbase.io/examples/example_logs/ReadMe/"]
+    sources: ["https://seleniumbase.io/examples/example_logs/ReadMe/", "https://seleniumbase.io/"]
 
 - id: pydoll
   name: Pydoll
@@ -260,6 +262,7 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B031"]
   details:
+    variants: [{"platforms": ["Windows", "macOS", "Android", "iOS"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Publisher address
@@ -271,7 +274,7 @@
     summary: "Browser assistant for tasks that span the current browsing context."
     advisoryType: "Historical finding"
     advisory: "Brave reported a fix for a 2025 assistant disclosure. Comet also offers site-specific task restrictions."
-    sources: ["https://brave.com/blog/comet-prompt-injection/", "https://www.perplexity.ai/en-GB/hub/blog/introducing-privacy-snapshot", "https://www.perplexity.ai/en-GB/hub/blog/comet-browser-vs-chrome", "https://www.chromium.org/blink/"]
+    sources: ["https://brave.com/blog/comet-prompt-injection/", "https://www.perplexity.ai/en-GB/hub/blog/introducing-privacy-snapshot", "https://www.perplexity.ai/en-GB/hub/blog/comet-browser-vs-chrome", "https://www.chromium.org/blink/", "https://www.perplexity.ai/en-GB/comet"]
 
 - id: ego-lite
   name: "ego(lite)"
@@ -328,6 +331,7 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["P015"]
   details:
+    extensionHosts: ["Chrome"]
     publisher: "Nanobrowser"
     homepage: "https://nanobrowser.ai/"
     model: "Open source"
@@ -336,7 +340,7 @@
     summary: "Browser extension for model-assisted workflows and page interaction."
     advisoryType: Data transfer
     advisory: "AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled."
-    sources: ["https://github.com/nanobrowser/nanobrowser/blob/master/PRIVACY.md"]
+    sources: ["https://github.com/nanobrowser/nanobrowser/blob/master/PRIVACY.md", "https://github.com/nanobrowser/"]
 
 - id: hyperagent
   name: HyperAgent
@@ -373,6 +377,7 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["P026"]
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     publisher: "Skyvern"
     homepage: "https://www.skyvern.com/"
     model: "Open source"
@@ -381,7 +386,7 @@
     summary: "Model-assisted workflow tool for browser-based processes."
     advisoryType: Telemetry or logs
     advisory: "Skyvern documents usage telemetry with an opt-out for self-hosted instances."
-    sources: ["https://github.com/skyvern-ai/skyvern"]
+    sources: ["https://github.com/skyvern-ai/skyvern", "https://github.com/Skyvern-AI/skyvern/blob/main/docs/developers/self-hosted/overview.mdx"]
 
 - id: opentabs
   name: OpenTabs
@@ -395,6 +400,7 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B073"]
   details:
+    extensionHosts: ["Chrome"]
     publisher: "OpenTabs"
     homepage: "https://opentabs.dev/"
     model: "Open source"
@@ -460,6 +466,7 @@
   article: docs/automation/agents-and-mcp.md
   inventory: []
   details:
+    variants: [{"platforms": ["Docker"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Headquarters
@@ -580,6 +587,7 @@
   article: docs/browsers/engines-and-products.md
   inventory: ["B057"]
   details:
+    variants: [{"platforms": ["Linux", "macOS"], "engine": null, "javascript": null}]
     country: France
     countryCode: fr
     countryBasis: Publisher address
@@ -594,7 +602,7 @@
     summary: "Independent headless browser for workloads that need a programmatic web runtime."
     advisoryType: Telemetry or logs
     advisory: "Lightpanda discloses open-source browser usage telemetry and crash reports."
-    sources: ["https://lightpanda.io/privacy-policy"]
+    sources: ["https://lightpanda.io/privacy-policy", "https://github.com/lightpanda-io/browser"]
 
 - id: rom
   name: ROM
@@ -727,6 +735,7 @@
   article: docs/automation/agent-review.md
   inventory: ["B068"]
   details:
+    variants: [{"platforms": ["Windows", "macOS"], "engine": null, "javascript": null}]
     repositoryScope: "Extensions, configuration, prompts and website resources"
     storage: ["Local history, prompts and settings"]
     licenseNote: "The reviewed public tree includes extensions, prompts and configuration files without a repository license. The website copyright notice does not specify desktop app terms."
@@ -738,7 +747,7 @@
     summary: "AI workspace with an upstream project and a separately tracked fork."
     advisoryType: Access or retention
     advisory: "Noi documents local retention of history, prompts and settings."
-    sources: ["https://github.com/lencx/Noi/blob/main/README.md", "https://github.com/lencx/Noi/issues/402", "https://noib.app/", "https://github.com/lencx/Noi/tree/8187ea35a56379b40541147efcfa3e60a5a0864e"]
+    sources: ["https://github.com/lencx/Noi/blob/main/README.md", "https://github.com/lencx/Noi/issues/402", "https://noib.app/", "https://github.com/lencx/Noi/tree/8187ea35a56379b40541147efcfa3e60a5a0864e", "https://github.com/lencx/noi/releases"]
 
 - id: tandem-browser
   name: "Tandem Browser"

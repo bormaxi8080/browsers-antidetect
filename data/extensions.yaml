@@ -10,6 +10,7 @@
   article: docs/research/extensions.md
   inventory: ["E003"]
   details:
+    extensionHosts: ["Chrome", "Firefox"]
     publisher: "Rob Wu"
     model: "Open source"
     summary: "Inspect extension source files, package identity and declared permissions."
@@ -29,6 +30,8 @@
   article: docs/research/extensions.md
   inventory: ["E005"]
   details:
+    extensionHosts: ["Chrome"]
+    variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": null, "javascript": null}]
     country: Germany
     countryCode: de
     countryBasis: Publisher address
@@ -40,7 +43,7 @@
     summary: "Organize captured web research alongside a browsing session."
     advisoryType: "Access or retention"
     advisory: "Hunchly 2.7.1 for Chrome requests page capture, cookies and native messaging. Active capture can preserve sensitive page content."
-    sources: ["https://hunch.ly/", "https://chromewebstore.google.com/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf", "https://support.hunch.ly/article/39-7-does-hunchly-work-on-chromium", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json"]
+    sources: ["https://hunch.ly/", "https://chromewebstore.google.com/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf", "https://support.hunch.ly/article/39-7-does-hunchly-work-on-chromium", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json", "https://support.hunch.ly/article/131-alternate-links-to-hunchly-installers"]
 
 - id: zeeschuimer
   name: Zeeschuimer
@@ -54,6 +57,7 @@
   article: docs/research/extensions.md
   inventory: ["E013"]
   details:
+    extensionHosts: ["Firefox"]
     publisher: "Digital Methods Initiative"
     model: "Open source"
     licenseNote: "MPL-2.0 except bundled third-party libraries"
@@ -76,6 +80,7 @@
   article: docs/research/extensions.md
   inventory: ["E010"]
   details:
+    extensionHosts: ["Chrome", "Firefox"]
     publisher: "Internet Archive"
     model: "Open source"
     releases: "https://github.com/internetarchive/wayback-machine-webextension/releases"
@@ -97,6 +102,7 @@
   article: docs/research/extensions.md
   inventory: ["E008"]
   details:
+    extensionHosts: ["Firefox"]
     publisher: "arantius"
     model: "Open source"
     summary: "Find alternate archived copies when a page is unavailable."
@@ -132,6 +138,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    extensionHosts: ["Chrome", "Firefox"]
     homepage: "https://www.tampermonkey.net/"
     model: "Proprietary"
     repositoryScope: "Historical source through version 2.9 only"
@@ -153,6 +160,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    extensionHosts: ["Chrome", "Firefox"]
     country: Netherlands
     countryCode: nl
     countryBasis: Publisher address
@@ -178,6 +186,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    extensionHosts: ["Chrome", "Firefox"]
     homepage: "https://noscript.net/"
     model: "Open source"
     releases: "https://github.com/hackademix/noscript/releases"
@@ -200,6 +209,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    extensionHosts: ["Firefox"]
     homepage: "https://sereneblue.github.io/chameleon/"
     model: "Open source"
     releases: "https://github.com/sereneblue/chameleon/releases"
@@ -222,6 +232,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    extensionHosts: ["Chrome", "Firefox"]
     homepage: "https://www.localcdn.org/"
     model: "Open source"
     summary: Serves local copies of common web libraries. Check for differences from the published page.
@@ -242,6 +253,7 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    extensionHosts: ["Firefox"]
     homepage: "https://docs.clearurls.xyz/"
     model: "Open source"
     releases: "https://github.com/ClearURLs/Addon/releases"
@@ -267,6 +279,7 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    variants: [{"platforms": ["Windows", "macOS", "Linux", "ChromeOS"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Publisher address
@@ -275,8 +288,7 @@
     countryReviewed: '2026-12-29'
     publisher: Adobe
     model: Proprietary
-    sources:
-    - https://www.adobe.com/products/flashplayer/end-of-life.html
+    sources: ["https://www.adobe.com/products/flashplayer/end-of-life.html", "https://helpx.adobe.com/ca/security/products/flash-player/apsb20-06.html"]
     summary: Legacy browser plug-in for interactive content and animation. Retained for interpreting historical site requirements.
     lifecycle:
     - Historical

@@ -42,6 +42,23 @@ class IconTests(unittest.TestCase):
         self.assertEqual(records["floorp"]["countryBasis"], "Developer base")
         self.assertEqual(records["the-hound"]["countryCode"], "ua")
 
+    def test_host_and_os_are_independent(self):
+        import json
+        records = {r["id"]: r["details"] for r in self.rows}
+        evidence = json.loads((catalog.ROOT / "reports/extension-comparison.json").read_text())
+        for key in evidence["packages"]:
+            self.assertEqual(records[key]["extensionHosts"], ["Chrome", "Firefox"])
+        self.assertEqual(records["hunchly"]["extensionHosts"], ["Chrome"])
+        self.assertNotIn("variants", records["chameleon"])
+        self.assertEqual(records["browserling"]["variants"][0]["platforms"], ["Web"])
+        for key in ("google-chrome", "mozilla-firefox", "brave", "opera", "microsoft-edge"):
+            editions = records[key]["variants"]
+            self.assertTrue(any("iOS" in v["platforms"] for v in editions))
+            self.assertTrue(all(v["engine"] is None for v in editions if "iOS" in v["platforms"]))
+        for hosts in (["Windows"], ["Chrome", "Chrome"], []):
+            with self.assertRaises(ValueError):
+                catalog.check_details(dict(records["hunchly"], extensionHosts=hosts), "bad host")
+
     def test_local_platform_symbols(self):
         from xml.etree import ElementTree as ET
         root = ET.parse(catalog.ROOT / "web/assets/platforms.svg")

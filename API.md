@@ -37,3 +37,9 @@ Optional product details include `lifecycle` (an array of Historical and/or Outd
 ## Country attribution
 
 The optional details fields `country`, `countryCode` (lowercase ISO alpha-2), `countryEntity`, `countryBasis`, `countrySource` and `countryReviewed` travel together. Filter by country and basis together when comparing like evidence. Project origin, developer base, a registered entity, a publisher address and headquarters are distinct observations. An absent flag is an open question or an inapplicable attribution.
+
+## Extension hosts and environments
+
+The optional `details.extensionHosts` array lists documented extension builds for Chrome or Firefox. It is also exported as `extensionHosts` in CSV. The [Chrome filter](https://browsers.osintech.dev/#catalog?host=Chrome) and [Firefox filter](https://browsers.osintech.dev/#catalog?host=Firefox) are independent of the platform filter. Combining them finds records with both kinds of evidence. It does not verify that an extension runs on a particular OS. See the individual store entries for version limits.
+
+A Web platform denotes the service interface. Docker denotes a documented container deployment. Neither identifies the operating system of a remote browser. A missing engine on a mobile edition cannot inherit a desktop engine from the same product.

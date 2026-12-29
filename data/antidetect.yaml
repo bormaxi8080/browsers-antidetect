@@ -315,6 +315,8 @@
   article: docs/antidetect/products/sessionbox.md
   inventory: []
   details:
+    extensionHosts: ["Chrome"]
+    variants: [{"platforms": ["Windows", "macOS"], "engine": null, "javascript": null}]
     releases: "https://chromewebstore.google.com/detail/sessionbox-one-multi-logi/gmechnknnhcmhlciielglhgodjlcbien?hl=en"
     channels: ["SessionBox One extension release (Chrome)"]
     publisher: "SessionBox"
@@ -337,6 +339,7 @@
   article: docs/antidetect/products/ghost-browser.md
   inventory: []
   details:
+    variants: [{"platforms": ["Windows", "macOS"], "engine": null, "javascript": null}]
     country: United States
     countryCode: us
     countryBasis: Publisher address
@@ -351,7 +354,7 @@
     summary: "View different application roles side by side during authorized QA work."
     advisoryType: Scope limitation
     advisory: "The same permanent Identity can carry its cookies across different Workspaces."
-    sources: ["https://support.ghostbrowser.com/article/320-identities", "https://support.ghostbrowser.com/article/334-autofill-and-saved-passwords", "https://www.chromium.org/blink/"]
+    sources: ["https://support.ghostbrowser.com/article/320-identities", "https://support.ghostbrowser.com/article/334-autofill-and-saved-passwords", "https://www.chromium.org/blink/", "https://support.ghostbrowser.com/article/316-downloading-and-installing-the-browser"]
 
 - id: firefox-multi-account-containers
   name: "Firefox Multi-Account Containers"
@@ -365,6 +368,7 @@
   article: docs/antidetect/products/firefox-multi-account-containers.md
   inventory: []
   details:
+    extensionHosts: ["Firefox"]
     country: United States
     countryCode: us
     countryBasis: Publisher address

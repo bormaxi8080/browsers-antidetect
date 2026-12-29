@@ -124,6 +124,19 @@ function country(r, expanded = false) {
     · ${ext(d.countrySource,"Source")} · Reviewed ${h(d.countryReviewed)}</p>`
 }
 
+function extensionHosts(r, expanded = false) {
+  const hosts = r.details.extensionHosts || []
+  if (!hosts.length) return ""
+  const ids = {Chrome:"google-chrome", Firefox:"mozilla-firefox"}
+  return `<div class="platforms hosts" role="group" aria-label="Extension browsers">
+    ${expanded ? "<strong>Extension browsers</strong>" : ""}
+    ${hosts.map(name => {
+      const src = index.get(ids[name])?.icon.src
+      const img = src ? `<img width="17" height="17" src="${h(src)}" alt="${expanded ? "" : h(name)+" extension"}">` : ""
+      return `<span title="${h(name)} extension">${img}${expanded || !src ? h(name) : ""}</span>`
+    }).join("")}</div>`
+}
+
 function platforms(r, expanded = false) {
   const names = [...new Set((r.details.variants || []).flatMap(v => v.platforms))]
   if (!names.length) return ""
@@ -145,7 +158,7 @@ function card(r) {
   const engine = r.details.variants?.find(v => v.engine)?.engine || r.engine?.split(" (")[0]
   return `<article class="card">
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
-      <small>${country(r)}${h(groupLabel(r.group))}</small>${platforms(r)}${lifecycle(r)}</div>${save(r)}</div>
+      <small>${country(r)}${h(groupLabel(r.group))}</small>${platforms(r)}${extensionHosts(r)}${lifecycle(r)}</div>${save(r)}</div>
     <p>${editionNotice(r)}${h(r.details.summary)}</p>${advisory(r)}
     <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
@@ -234,7 +247,7 @@ function detail(r) {
       current === "releases" && ["Status","Channels","Reviewed"].includes(name))
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
-    ${country(r,true)}${platforms(r,true)}${lifecycle(r,true)}
+    ${country(r,true)}${platforms(r,true)}${extensionHosts(r,true)}${lifecycle(r,true)}
     <p>${editionNotice(r)}${h(d.summary)}</p>
     <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
@@ -347,6 +360,7 @@ function filterPanel() {
     <div class="toolbar"><h2 id="filters-heading">Filters</h2><button type="button" aria-label="Close" data-act="close">${icon("x")}</button></div>
     <p>Country refers to the documented publisher or project origin. Select the evidence type to narrow the results.</p>
     <p>Historical marks past generations. Outdated marks editions with documented end of support or maintenance. Unmarked entries may still need review.</p>
+    <p>Extension browser identifies a documented host. Web indicates a browser interface and Docker a container deployment.</p>
     <p>Platform, engine and runtime must match a single documented edition. Strict matching excludes missing values. Include unconfirmed editions to see partial matches with a missing engine or runtime. Conflicting values are always excluded.</p>
     <div class="filter-grid">${Object.entries(facets).map(([key, label]) =>
       `<label>${label}<select name="${key}"><option value="">Any</option>${options(db.records,key).map(v =>
@@ -447,6 +461,7 @@ function comparePage() {
   const rows = selection()
   const fields = [
     ["Publisher", r => r.details.publisher], ["Description", r => r.details.summary],
+    ["Extension browsers", r => r.details.extensionHosts?.join(", ")],
     ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],
     ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["Repository scope", r => r.details.repositoryScope],
     ["License", r => [r.license, r.details.licenseNote].filter(Boolean).join(" · ")],

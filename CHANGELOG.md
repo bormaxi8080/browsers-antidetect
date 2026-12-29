@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.16.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.16.0) · 2026-12-29
+
+- Expand platform coverage to 130 records. Add independent Chrome and Firefox host filters and local icons for 16 extensions and integrations.
+
 - Add 16 sourced country attributions including historical publisher records, project origins and developer bases.
 
 ## [1.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.15.0) · 2026-12-29
