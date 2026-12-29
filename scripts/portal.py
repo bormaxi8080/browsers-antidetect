@@ -138,11 +138,31 @@ def events(markdown):
     return items
 
 
-def ecosystem():
+def validate_dna(edges, records):
+    from datetime import date
+    from urllib.parse import urlsplit
+
+    browsers = {r["id"] for r in records if r["group"] == "browsers"}
+    seen = set()
+    for edge in edges:
+        pair = edge["parent"], edge["child"]
+        url = urlsplit(edge["source"])
+        catalog.require(len(set(pair)) == 2 and set(pair) <= browsers and pair not in seen,
+                        f"Invalid browser relationship {pair}")
+        catalog.require(edge["kind"] in {"base", "fork", "edition"} and edge["scope"].strip()
+                        and url.scheme == "https" and url.hostname, f"Invalid evidence for {pair}")
+        date.fromisoformat(edge["reviewed"])
+        seen.add(pair)
+    return edges
+
+
+def ecosystem(records=None):
     def article(slug):
         return (ROOT / "docs/browsers" / (slug + ".md")).read_text(encoding="utf-8")
 
-    return {"family": graph(article("family-tree")), "ownership": graph(article("ownership")),
+    edges = json.loads((ROOT / "data/dna.json").read_text(encoding="utf-8"))
+    return {"dna": validate_dna(edges, dataset()["records"] if records is None else records),
+            "family": graph(article("family-tree")), "ownership": graph(article("ownership")),
             "timeline": events(article("timeline"))}
 
 
@@ -204,7 +224,7 @@ def assemble(out):
         path, _, fragment = section["href"].partition("#")
         catalog.require(not fragment or unquote(fragment) in anchors[path], f"Missing anchor {section['href']}")
     write_json(out / "sections.json", sections)
-    network = ecosystem()
+    network = ecosystem(data["records"])
     network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
     write_json(downloads / "releases.json", network["releases"])
     channels.syndicate(network["releases"], downloads)

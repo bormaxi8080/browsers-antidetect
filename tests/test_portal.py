@@ -55,6 +55,16 @@ class PortalTests(unittest.TestCase):
         for event in data["timeline"]:
             self.assertTrue(event["url"].startswith(("https://", "guide/")))
 
+    def test_dna_evidence(self):
+        records = portal.dataset()["records"]
+        edges = portal.ecosystem(records)["dna"]
+        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition"})
+        edge = edges[0]
+        for patch in ({}, {"parent": "missing"}, {"child": edge["parent"]},
+                      {"source": "http://example.org"}, {"kind": "owns"}, {"reviewed": "unknown"}):
+            with self.assertRaises(ValueError):
+                portal.validate_dna([edge, dict(edge, **patch)] if not patch else [dict(edge, **patch)], records)
+
     def test_reject_unparsed_new_relationships(self):
         with self.assertRaises(ValueError):
             portal.graph("```mermaid\nflowchart LR\n  A --- B\n```")

@@ -210,7 +210,8 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 
 **High priority.** Extend the [ecosystem](https://browsers.osintech.dev/#ecosystem) with dated relationships.
 
-- [ ] Build **Browser DNA** with parent projects, upstream repositories, rendering and JavaScript engines, first releases, forks, developers, owners, engine transitions, end of support and successors. Distinguish forks, engine use, editions and corporate relationships.
+- [x] Link all browser profiles to Browser DNA with platform runtimes, dated upstream evidence and bidirectional navigation.
+- [ ] Extend **Browser DNA** with parent projects, upstream repositories, rendering and JavaScript engines, first releases, forks, developers, owners, engine transitions, end of support and successors. Distinguish forks, engine use, editions and corporate relationships.
 - [x] Add graph text scaling, exact timeline year filtering and product links.
 - [ ] Add dated historical graph views and expand the text equivalents.
 - [ ] Build **Browser Ownership Intelligence** with company pages, developer, legal entity, parent, jurisdiction, founding year, acquisitions, related products, privacy policy, terms and dated sources. Preserve conflicting evidence and historical ownership.

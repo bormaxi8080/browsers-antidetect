@@ -1,6 +1,6 @@
 import {escapeHtml as h, link, labels} from "./catalog.js"
 
-const tabs = {family:"Family tree",ownership:"Ownership map",timeline:"Timeline",releases:"Release tracker",statistics:"Statistics"}
+const tabs = {family:"Family tree",dna:"Browser DNA",ownership:"Ownership map",timeline:"Timeline",releases:"Release tracker",statistics:"Statistics"}
 const product = {Firefox:"mozilla-firefox", Chrome:"google-chrome", Edge:"microsoft-edge",
   IceCat:"gnu-icecat", Safari:"apple-safari", "Mullvad Browser":"mullvad-browser"}
 
@@ -94,9 +94,36 @@ function statistics(db) {
     <a class="more" href="downloads/statistics.json" download>Download statistics ↓</a>`
 }
 
+function dna(records, edges, params) {
+  const browsers = records.filter(r => r.group === "browsers")
+  const byId = new Map(browsers.map(r => [r.id,r]))
+  const r = byId.get(params.browser) || byId.get("mozilla-firefox") || browsers[0]
+  const profile = id => `<a href="${h(link("ecosystem",{view:"dna",browser:id}))}">${h(byId.get(id).name)}</a>`
+  const verbs = {base:"is based on", fork:"is a fork of", edition:"is an edition of"}
+  const section = (field,title) => {
+    const matches = edges.filter(e => e[field] === r.id)
+    return matches.length ? `<h3>${title}</h3><ul>${matches.map(e =>
+      `<li>${profile(e.child)} ${verbs[e.kind]} ${profile(e.parent)} · ${h(e.scope)}
+        · <a href="${h(e.source)}">Source</a> · Reviewed ${h(e.reviewed)}</li>`).join("")}</ul>` : ""
+  }
+  const lineage = section("child","Upstream") + section("parent","Downstream")
+  const variants = r.details.variants || []
+  return `<label>Browser <select class="box" id="dna-browser">${browsers.map(b =>
+    `<option value="${h(b.id)}" ${b === r ? "selected" : ""}>${h(b.name)}</option>`).join("")}</select></label>
+    <section class="panel"><h2>${h(r.name)}</h2>
+    <p>${h(r.details.publisher || "Publisher unverified")} · ${h(r.status)} · Reviewed ${h(r.reviewed)}</p>
+    <div class="links"><a href="#resource/${h(r.id)}">Product profile</a>
+    ${r.github ? `<a href="${h(r.github)}">GitHub</a>` : ""}
+    <a href="${h(r.guide)}">Field guide</a></div>
+    <h3>Rendering and JavaScript</h3>
+    ${variants.length ? `<ul>${variants.map(v => `<li>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unverified")} · ${h(v.javascript || "JavaScript runtime unverified")}</li>`).join("")}</ul>` : h(r.engine || "No reviewed platform data.")}
+    ${lineage || "<p>No reviewed upstream or downstream links yet.</p>"}
+    <p>Shared engines alone do not establish a fork or common ownership.</p></section>`
+}
+
 export function ecosystem(db, data, params) {
   const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
-  const content = view === "statistics" ? statistics(db) :
+  const content = view === "dna" ? dna(db.records,data.dna,params) : view === "statistics" ? statistics(db) :
     view === "releases" ? releases(db,data) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
   return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
     <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>

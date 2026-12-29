@@ -313,3 +313,5 @@ main.directory dd {margin:0;font-weight:600}
 .panel li small{display:block;margin:3px 0 10px}
 
 .graph .edge{font-size:.86em}.graph .vertex,.graph .edge{overflow-wrap:anywhere}
+
+#dna-browser {max-width:100%;margin-bottom:1rem}

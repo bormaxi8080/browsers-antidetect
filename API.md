@@ -23,3 +23,7 @@ curl --fail --silent --show-error https://browsers.osintech.dev/api/v1/products/
 The contract version is independent of the catalog release. Accept new optional keys and preserve nulls. A breaking change requires a new API prefix and migration instructions. [Field definitions](DATA_DICTIONARY.md) explain scope. The API excludes draft inventory IDs, local artwork and pending license research. Use [tagged sources](https://github.com/bormaxi8080/browsers-antidetect/tags) for historical editorial records. Daily channel observations can change between releases. Record the date and checksum for reproducible use.
 
 Credit the project and preserve the [reuse terms](RIGHTS.md). External sources and linked software retain their own terms.
+
+## Browser DNA
+
+[Browser DNA](https://browsers.osintech.dev/#ecosystem?view=dna) reads the same `dna` array as `api/v1/ecosystem.json`. Join `parent` and `child` to catalog IDs. Read `kind` from child to parent. A `base` denotes an upstream codebase, a `fork` records explicit fork attribution and an `edition` identifies a product variant. Check `scope` and `source` before applying the relationship to another platform. The `reviewed` date records an evidence check, not the start of the relationship. Missing edges are unresolved.

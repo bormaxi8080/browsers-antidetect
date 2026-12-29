@@ -1,0 +1,74 @@
+[
+  {
+    "parent": "chromium",
+    "child": "microsoft-edge",
+    "kind": "base",
+    "scope": "Current desktop line",
+    "source": "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "chromium",
+    "child": "ungoogled-chromium",
+    "kind": "base",
+    "scope": "Desktop builds",
+    "source": "https://github.com/ungoogled-software/ungoogled-chromium",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "chromium",
+    "child": "brave",
+    "kind": "base",
+    "scope": "Desktop browser",
+    "source": "https://github.com/brave/brave-browser",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "bromite",
+    "child": "cromite",
+    "kind": "fork",
+    "scope": "Project lineage",
+    "source": "https://github.com/uazo/cromite",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "google-chrome",
+    "child": "chrome-for-testing",
+    "kind": "edition",
+    "scope": "Automation builds",
+    "source": "https://developer.chrome.com/blog/chrome-for-testing",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "apple-safari",
+    "child": "safari-technology-preview",
+    "kind": "edition",
+    "scope": "macOS preview",
+    "source": "https://developer.apple.com/safari/technology-preview/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "firefox-developer-edition",
+    "kind": "edition",
+    "scope": "Desktop developer builds",
+    "source": "https://www.firefox.com/en-US/channel/desktop/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "librewolf",
+    "kind": "base",
+    "scope": "Desktop browser",
+    "source": "https://librewolf.net/docs/faq/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "gnu-icecat",
+    "kind": "base",
+    "scope": "Firefox ESR in Fedora",
+    "source": "https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html",
+    "reviewed": "2026-12-29"
+  }
+]

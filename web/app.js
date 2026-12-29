@@ -181,7 +181,8 @@ function related(r) {
     if (x.category === r.category) reasons.push("Category · "+x.category)
     return {x,reasons}
   }).filter(c => c.reasons.length).sort((a,b) => b.reasons.length - a.reasons.length).slice(0,4)
-  return `${direct.length ? `<h2>Browser DNA</h2><ul>${direct.map(rel =>
+  return `${r.group === "browsers" ? `<h2><a href="${h(link("ecosystem",{view:"dna",browser:r.id}))}">Browser DNA</a></h2>` : ""}
+    ${direct.length ? `<ul>${direct.map(rel =>
     `<li><a href="${h(link("ecosystem",{view:rel.view,node:rel.node}))}">${h(rel.text)}</a></li>`).join("")}</ul>` : ""}
     ${candidates.length ? `<h2>Related resources</h2><ul>${candidates.map(({x,reasons}) =>
       `<li><a href="${h(link("resource/"+x.id,{...params,section:""}))}">${h(x.name)}</a>
@@ -458,6 +459,7 @@ function setup() {
   document.addEventListener("change", e => {
     if (e.target.id === "group") location.hash = go({group:e.target.value})
     if (e.target.id === "timeline-year") location.hash = go({year:e.target.value, decade:""})
+    if (e.target.id === "dna-browser") location.hash = go({browser:e.target.value})
     if (e.target.id === "node") location.hash = go({node:e.target.value})
     if (e.target.id === "sort") {
       updateQuery({sort:e.target.value})

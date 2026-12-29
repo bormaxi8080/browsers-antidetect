@@ -125,7 +125,7 @@ test("keyboard access, themes, modal focus and WCAG checks", async ({page}) => {
 test("all major routes fit a narrow phone", async ({page}) => {
   await page.setViewportSize({width:360,height:800})
   for (const path of ["catalog","catalog?view=list","resource/kameleo","compare?ids=brave,chromium,apple-safari",
-    "library","downloads","quality","changes","ecosystem?view=family","ecosystem?view=ownership","ecosystem?view=timeline","ecosystem?view=statistics"]) {
+    "library","downloads","quality","changes","ecosystem?view=family","ecosystem?view=ownership","ecosystem?view=timeline","ecosystem?view=dna&browser=firefox-developer-edition","ecosystem?view=statistics"]) {
     await page.goto("./#"+path)
     await page.waitForFunction(() => !!document.querySelector("main h1"))
     await page.evaluate(() => document.fonts.ready)
@@ -541,4 +541,18 @@ test("ecosystem controls persist and releases reflect the download", async ({pag
     await expect(card).toContainText(r.version || "No observation")
     await expect(card.locator("a")).toHaveAttribute("href", r.source)
   }
+})
+
+test("Browser DNA separates editions from forks and supports direct links", async ({page}) => {
+  await page.goto("./#resource/cromite")
+  await page.getByRole("link",{name:"Browser DNA"}).click()
+  await expect(page.locator("#dna-browser")).toHaveValue("cromite")
+  await expect(page.locator(".panel")).toContainText("is a fork of")
+  await page.locator(".panel").getByRole("link",{name:"Bromite",exact:true}).click()
+  await expect(page.locator(".panel")).toContainText("Downstream")
+  await page.selectOption("#dna-browser","firefox-developer-edition")
+  await expect(page).toHaveURL(/browser=firefox-developer-edition/)
+  await page.reload()
+  await expect(page.locator(".panel")).toContainText("is an edition of")
+  await expect(page.locator(".panel")).toContainText("SpiderMonkey")
 })
