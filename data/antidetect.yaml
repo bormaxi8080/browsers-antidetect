@@ -10,6 +10,12 @@
   article: docs/antidetect/products/kameleo.md
   inventory: ["B054"]
   details:
+    country: Hungary
+    countryCode: hu
+    countryBasis: Project origin
+    countryEntity: Kameleo
+    countrySource: https://kameleo.io/about-us
+    countryReviewed: '2026-12-29'
     licenseNote: "MIT for the C#, Python and TypeScript SDKs. This finding covers only those SDK directories."
     releases: "https://kameleo.io/release-notes"
     channels: ["App releases", "Browser kernel releases"]
@@ -187,6 +193,12 @@
   article: docs/antidetect/products/incogniton.md
   inventory: []
   details:
+    country: Netherlands
+    countryCode: nl
+    countryBasis: Developer base
+    countryEntity: Incogniton
+    countrySource: https://incogniton.com/about-us/
+    countryReviewed: '2026-12-29'
     channels: ["Desktop browser release (documented for v125)"]
     releases: "https://incogniton.com/download/"
     homepage: "https://incogniton.com/"
@@ -325,6 +337,12 @@
   article: docs/antidetect/products/ghost-browser.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Webatix, Inc.
+    countrySource: https://ghostbrowser.com/terms/
+    countryReviewed: '2026-12-29'
     channels: ["Desktop release"]
     releases: "https://ghostbrowser.com/download/"
     publisher: "Ghost Browser"
@@ -347,6 +365,12 @@
   article: docs/antidetect/products/firefox-multi-account-containers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Mozilla Corporation
+    countrySource: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    countryReviewed: '2026-12-29'
     storage: ["Optional sync of container settings and site assignments"]
     publisher: "Mozilla"
     homepage: "https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/"

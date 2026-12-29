@@ -23,3 +23,9 @@ flowchart LR
 For an acquisition, keep the legal names of both entities, announcement and closing dates, source passage and the affected product line. If a privacy notice identifies another data controller, record that separately with its effective date.
 
 [Timeline](timeline.md) · [Supply chain](supply-chain.md)
+
+## What the catalog flags mean
+
+Open a profile to see the named organization, evidence type, source and review date. The [country filter](https://browsers.osintech.dev/#catalog?country=Norway) can be combined with the evidence type. [Vivaldi](https://vivaldi.com/contact/) identifies an Oslo headquarters. [Kameleo](https://kameleo.io/about-us) describes its founding in Budapest. [Waterfox](https://www.waterfox.com/docs/policies/company-information/) identifies its developer’s registered office.
+
+An address does not establish where contributors live, where data is processed, which entity contracts with a particular customer or whether a product is safe. Retired products may show a publisher’s present address. Leave conflicting or multinational attributions open unless the relevant entity and role are clear.

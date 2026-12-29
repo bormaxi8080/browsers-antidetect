@@ -96,6 +96,12 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P003"]
   details:
+    country: Czechia
+    countryCode: cz
+    countryBasis: Registration
+    countryEntity: Apify Technologies s.r.o.
+    countrySource: https://apify.com/contact
+    countryReviewed: '2026-12-29'
     publisher: "Apify"
     homepage: "https://crawlee.dev/"
     model: "Open source"
@@ -118,6 +124,12 @@
   article: docs/extraction/ecosystem.md
   inventory: ["P002"]
   details:
+    country: Czechia
+    countryCode: cz
+    countryBasis: Registration
+    countryEntity: Apify Technologies s.r.o.
+    countrySource: https://apify.com/contact
+    countryReviewed: '2026-12-29'
     publisher: "Apify"
     repositoryScope: "JavaScript SDK"
     homepage: "https://apify.com/"
@@ -415,6 +427,12 @@
   article: docs/extraction/source-types.md
   inventory: ["P032"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Zapier
+    countrySource: https://help.zapier.com/hc/en-us/articles/8496229312013-Zapier-s-vendor-information
+    countryReviewed: '2026-12-29'
     publisher: "Zapier"
     homepage: "https://zapier.com/"
     summary: "Connect triggers, processing steps and downstream actions in a workflow."

@@ -274,6 +274,12 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    country: Canada
+    countryCode: ca
+    countryBasis: Registration
+    countryEntity: Visualping
+    countrySource: https://visualping.io/terms
+    countryReviewed: '2026-12-29'
     publisher: "Visualping"
     summary: "Compare a selected region of a rendered page over time."
     advisoryType: "Access or retention"
@@ -310,6 +316,12 @@
   article: docs/preservation/monitoring.md
   inventory: []
   details:
+    country: Netherlands
+    countryCode: nl
+    countryBasis: Publisher address
+    countryEntity: Stillio B.V.
+    countrySource: https://www.stillio.com/contact
+    countryReviewed: '2026-12-29'
     publisher: "Stillio"
     summary: "Schedule screenshots to retain a visual history of a page."
     advisoryType: "Access or retention"
@@ -364,6 +376,12 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms
+    countryReviewed: '2026-12-29'
     publisher: "Google"
     summary: "Official Chrome release announcements by platform and channel."
 
@@ -379,6 +397,12 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms
+    countryReviewed: '2026-12-29'
     publisher: "Google"
     summary: "Reference for querying Chrome versions and rollout history."
 
@@ -394,6 +418,12 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms
+    countryReviewed: '2026-12-29'
     channels: ["Stable", "Beta", "Dev", "Canary"]
     publisher: "Google"
     repositoryScope: "Download data and tooling"
@@ -413,6 +443,12 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Mozilla Corporation
+    countrySource: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    countryReviewed: '2026-12-29'
     publisher: "Mozilla"
     summary: "Release and maintenance notes for desktop Firefox and ESR."
 
@@ -428,6 +464,12 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Mozilla Corporation
+    countrySource: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    countryReviewed: '2026-12-29'
     channels: ["Release", "Beta", "Nightly", "ESR"]
     publisher: "Mozilla"
     summary: "Mozilla’s calendar for upcoming release milestones."
@@ -444,6 +486,12 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Apple Inc.
+    countrySource: https://www.apple.com/contact/
+    countryReviewed: '2026-12-29'
     publisher: "Apple"
     summary: "Apple’s release notes for Safari and its web platform changes."
 
@@ -459,6 +507,12 @@
   article: docs/browsers/releases.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-29'
     channels: ["Stable"]
     publisher: "Microsoft"
     summary: "Microsoft’s history of published stable Edge builds."
@@ -783,6 +837,12 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Brave Software
+    countrySource: https://brave.com/about/
+    countryReviewed: '2026-12-29'
     publisher: "Brave Software"
     summary: Brave Search is a web search service. Compare coverage outside the largest indexes.
     advisoryType: Data transfer
@@ -839,6 +899,12 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    country: Netherlands
+    countryCode: nl
+    countryBasis: Project origin
+    countryEntity: Startpage
+    countrySource: https://support.startpage.com/hc/en-us/articles/4455217128212-What-is-Startpage
+    countryReviewed: '2026-12-29'
     publisher: "Startpage"
     summary: Startpage is a web search service. Check provider overlap before counting corroboration.
     advisoryType: Data transfer
@@ -857,6 +923,12 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms
+    countryReviewed: '2026-12-29'
     publisher: "Google"
     summary: Google Search is a web search service. Compare localized web and image results.
     advisoryType: Access or retention
@@ -875,6 +947,12 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-29'
     publisher: "Microsoft"
     summary: Bing is a web search service. Compare web and image rankings with Google.
     advisoryType: Access or retention
@@ -893,6 +971,12 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    country: Russia
+    countryCode: ru
+    countryBasis: Headquarters
+    countryEntity: Yandex LLC
+    countrySource: https://nic.yandex.com/contact/
+    countryReviewed: '2026-12-29'
     publisher: "Yandex"
     model: "Proprietary"
     summary: Yandex Search is a web search service. Compare regional results using public, non-sensitive material.

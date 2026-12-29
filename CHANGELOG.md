@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.15.0) · 2026-12-29
+
+- Add country flags, source attribution and filters for 53 records across 12 countries. Distinguish project origin from publisher location.
+
 ## [1.14.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.14.0) · 2026-12-29
 
 - Display local platform icons in cards and named platforms in profiles. Document editions for the remaining 15 browsers without inferring missing engines.

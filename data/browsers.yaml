@@ -10,6 +10,12 @@
   article: docs/browsers/directory.md
   inventory: ["B045"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms
+    countryReviewed: '2026-12-29'
     storage: ["Local"]
     summary: "Google’s Chromium-based browser with built-in developer tools and cross-device sync."
     publisher: "Google"
@@ -57,6 +63,12 @@
   article: docs/browsers/directory.md
   inventory: ["B040"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Mozilla Corporation
+    countrySource: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    countryReviewed: '2026-12-29'
     licenseNote: "Multiple licenses. See the in-tree license notices."
     storage: ["Local"]
     summary: "Mozilla’s independent browser with tracking protection and customizable privacy controls."
@@ -81,6 +93,12 @@
   article: docs/browsers/directory.md
   inventory: ["B087"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Apple Inc.
+    countrySource: https://www.apple.com/contact/
+    countryReviewed: '2026-12-29'
     storage: ["Local", "iCloud sync"]
     summary: "Apple’s WebKit browser with tab groups, profiles and integrated privacy reporting."
     publisher: "Apple"
@@ -104,6 +122,12 @@
   article: docs/browsers/directory.md
   inventory: ["B037"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-29'
     homepage: "https://www.microsoft.com/edge/"
     storage: ["Local"]
     summary: "Microsoft’s Chromium-based browser with vertical tabs and workspace features."
@@ -128,6 +152,12 @@
   article: docs/browsers/directory.md
   inventory: ["B074"]
   details:
+    country: Norway
+    countryCode: 'no'
+    countryBasis: Headquarters
+    countryEntity: Opera Norway AS
+    countrySource: https://www.opera.com/nb/contact
+    countryReviewed: '2026-12-29'
     homepage: "https://www.opera.com/"
     storage: ["Local"]
     channels: ["Stable", "Developer"]
@@ -152,6 +182,12 @@
   article: docs/browsers/directory.md
   inventory: ["B075"]
   details:
+    country: Norway
+    countryCode: 'no'
+    countryBasis: Headquarters
+    countryEntity: Opera Norway AS
+    countrySource: https://www.opera.com/nb/contact
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}]
     releases: "https://get.geo.opera.com/pub/opera_gx/"
     channels: ["Desktop release"]
@@ -175,6 +211,12 @@
   article: docs/browsers/directory.md
   inventory: ["B101"]
   details:
+    country: Norway
+    countryCode: 'no'
+    countryBasis: Headquarters
+    countryEntity: Vivaldi Technologies AS
+    countrySource: https://vivaldi.com/contact/
+    countryReviewed: '2026-12-29'
     homepage: "https://vivaldi.com/"
     storage: ["Local"]
     releases: "https://vivaldi.com/blog/desktop/snapshots/"
@@ -200,6 +242,12 @@
   inventory: []
   aliases: ["Samsung Internet"]
   details:
+    country: South Korea
+    countryCode: kr
+    countryBasis: Headquarters
+    countryEntity: Samsung Electronics
+    countrySource: https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf#page=4
+    countryReviewed: '2026-12-29'
     storage: ["Optional sync"]
     publisher: "Samsung"
     model: "Proprietary"
@@ -223,6 +271,12 @@
   article: docs/browsers/directory.md
   inventory: ["B106"]
   details:
+    country: Russia
+    countryCode: ru
+    countryBasis: Headquarters
+    countryEntity: Yandex LLC
+    countrySource: https://nic.yandex.com/contact/
+    countryReviewed: '2026-12-29'
     publisher: "Yandex"
     model: "Proprietary"
     storage: ["Local", "Optional sync"]
@@ -246,6 +300,12 @@
   article: docs/browsers/directory.md
   inventory: ["B036"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Duck Duck Go, Inc.
+    countrySource: https://duckduckgo.com/duckduckgo-help-pages/company/contact-us
+    countryReviewed: '2026-12-29'
     channels: ["Release (Apple)", "Pre-release (Apple)"]
     storage: ["Optional sync"]
     repositoryScope: "macOS and iOS apps"
@@ -271,6 +331,12 @@
   article: docs/browsers/directory.md
   inventory: ["B013"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Brave Software
+    countrySource: https://brave.com/about/
+    countryReviewed: '2026-12-29'
     homepage: "https://brave.com/"
     storage: ["Local"]
     summary: "Chromium-based browser with built-in ad blocking and fingerprinting protections."
@@ -343,6 +409,12 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Mozilla Corporation
+    countrySource: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    countryReviewed: '2026-12-29'
     storage: ["On device until browser close (publisher policy)"]
     channels: ["Release (Android)", "Beta (Android)", "Nightly (Android)"]
     publisher: "Mozilla"
@@ -413,6 +485,12 @@
   article: docs/browsers/directory.md
   inventory: ["B103"]
   details:
+    country: United Kingdom
+    countryCode: gb
+    countryBasis: Registration
+    countryEntity: BrowserWorks Ltd
+    countrySource: https://www.waterfox.com/docs/policies/company-information/
+    countryReviewed: '2026-12-29'
     model: "Open source"
     licenseNote: "Multiple licenses. See the in-tree license notices."
     storage: ["Local"]
@@ -578,6 +656,12 @@
   article: docs/browsers/directory.md
   inventory: ["B076"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Kagi Inc.
+    countrySource: https://help.kagi.com/kagi/company/index.html
+    countryReviewed: '2026-12-29'
     channels: ["Release (macOS)", "Release candidate (macOS)"]
     releases: "https://orionbrowser.com/updates/orion-release-notes"
     publisher: "Kagi"
@@ -816,6 +900,12 @@
   article: docs/browsers/directory.md
   inventory: ["B059"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Project origin
+    countryEntity: University of Kansas
+    countrySource: https://lynx.invisible-island.net/lynx2.8.3/breakout/lynx_help/about_lynx.html
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["Windows"], "engine": "Text-mode HTML renderer", "javascript": null}]
     storage: ["Local"]
     publisher: "Lynx Developers"
@@ -933,6 +1023,12 @@
   article: docs/browsers/directory.md
   inventory: ["B055"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Ladybird Browser Initiative
+    countrySource: https://ladybird.org/organization/
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["macOS", "Linux"], "engine": "LibWeb", "javascript": null}]
     storage: ["Local", "Temporary"]
     publisher: "Ladybird Browser Initiative"
@@ -956,6 +1052,12 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Mozilla Corporation
+    countrySource: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    countryReviewed: '2026-12-29'
     repositoryScope: "Shared Firefox source tree"
     licenseNote: "Multiple licenses. See the in-tree license notices."
     storage: ["Local"]
@@ -980,6 +1082,12 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms
+    countryReviewed: '2026-12-29'
     repositoryScope: "Build and download tooling"
     model: "Proprietary"
     storage: ["Local"]
@@ -1004,6 +1112,12 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Apple Inc.
+    countrySource: https://www.apple.com/contact/
+    countryReviewed: '2026-12-29'
     storage: ["iCloud access to Safari favorites, bookmarks and Reading List"]
     releases: "https://developer.apple.com/documentation/safari-technology-preview-release-notes"
     model: "Proprietary"
@@ -1145,6 +1259,12 @@
   article: docs/browsers/directory.md
   inventory: ["B058"]
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Headquarters
+    countryEntity: G.U.Group Inc.
+    countrySource: https://www.gu-group.com/news/lunascape-mobile-v15?hsLang=en
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["Windows", "macOS", "iOS", "iPadOS", "Android"], "engine": null, "javascript": null}]
     licenseNote: "G.U.Group names Lunascape in section 1.1, but section 2.2 defines the software around its wallet extension. Phoebe installer terms remain unclear."
     licenseFollowUp: "Check for an edition-specific Phoebe installer agreement."
@@ -1574,6 +1694,12 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["Windows"], "engine": "MSHTML", "javascript": null}]
     publisher: Microsoft
     model: Proprietary
@@ -1602,6 +1728,12 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["Windows"], "engine": "EdgeHTML", "javascript": null}]
     publisher: Microsoft
     model: Proprietary

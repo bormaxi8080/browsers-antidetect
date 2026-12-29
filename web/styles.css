@@ -326,3 +326,7 @@ main.directory dd {margin:0;font-weight:600}
 .platforms svg{display:block;width:18px;height:18px;fill:currentColor}
 .card .platforms,.directory article .platforms{margin:6px 0 0;gap:8px}
 .card .platforms svg{width:16px;height:16px}
+
+.country-flag{display:inline-block;width:20px;height:15px;vertical-align:-2px;border-radius:3px;box-shadow:0 0 0 1px #80808050;margin-inline-end:6px}
+.country-note{font-size:14px;color:var(--dim);overflow-wrap:anywhere}
+.country-note strong{color:var(--ink)}

@@ -95,3 +95,5 @@ Iceraven uses the unchanged [release launcher icon](https://raw.githubuserconten
 Internet Explorer 11, Microsoft Edge Legacy and Netscape Navigator 9 use unchanged 128 px PNGs from [Browser Logos](https://github.com/alrra/browser-logos/tree/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive). The original brand owners retain their rights.
 
 The local [platform sprite](assets/platforms.svg) contains monochrome pictograms drawn for this catalog. They identify documented operating systems and environments. They are not vendor certification marks. Compact labels expose names to assistive technology and expanded profiles display them in text.
+
+Country symbols use unchanged 4:3 SVGs from [flag-icons v7.3.2](https://github.com/lipis/flag-icons/tree/v7.3.2/flags/4x3), copyright Panayiotis Lipiridis, distributed under the [MIT license](assets/flags/LICENSE.txt). The site uses only local files.

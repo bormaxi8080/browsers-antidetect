@@ -11,6 +11,25 @@ class IconTests(unittest.TestCase):
         cls.rows = portal.dataset()["records"]
         cls.registry = catalog.read_yaml("data/icons.yaml")
 
+    def test_country_evidence_and_assets(self):
+        from xml.etree import ElementTree as ET
+        from pathlib import Path
+        directory = Path("web/assets/flags")
+        self.assertEqual({p.stem for p in directory.glob("*.svg")}, set(catalog.COUNTRIES))
+        for path in directory.glob("*.svg"):
+            root = ET.parse(path)
+            for node in root.iter():
+                self.assertNotIn(node.tag.split("}")[-1], ("script", "foreignObject", "image"))
+                self.assertFalse(any(key.startswith("on") or key.endswith("href") and not value.startswith("#")
+                                     for key, value in node.attrib.items()))
+        records = {r["id"]: r["details"] for r in self.rows}
+        self.assertNotIn("country", records["chromium"])
+        self.assertEqual(records["vivaldi"]["countryCode"], "no")
+        self.assertEqual(records["kameleo"]["countryBasis"], "Project origin")
+        for patch in ({"countrySource": "http://example.org"}, {"country": "Sweden"}, {"countryCode": "../us"}):
+            with self.assertRaises(ValueError):
+                catalog.check_details(dict(records["vivaldi"], **patch), "bad country")
+
     def test_local_platform_symbols(self):
         from xml.etree import ElementTree as ET
         root = ET.parse(catalog.ROOT / "web/assets/platforms.svg")

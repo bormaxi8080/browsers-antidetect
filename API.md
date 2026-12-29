@@ -33,3 +33,7 @@ The `engine` relationship links a WebKit consumer to the WebKit engine record. T
 ## Lifecycle evidence
 
 Optional product details include `lifecycle` (an array of Historical and/or Outdated), `supportNote` (edition scope) and `supportSource` (HTTPS evidence). Missing annotations imply no support verdict. The `successor` DNA edge records migration from parent to child without implying shared code. The interactive [historical filter](https://browsers.osintech.dev/#catalog?lifecycle=Historical) and [outdated filter](https://browsers.osintech.dev/#catalog?lifecycle=Outdated) select independent sets.
+
+## Country attribution
+
+The optional details fields `country`, `countryCode` (lowercase ISO alpha-2), `countryEntity`, `countryBasis`, `countrySource` and `countryReviewed` travel together. Filter by country and basis together when comparing like evidence. Project origin, developer base, a registered entity, a publisher address and headquarters are distinct observations. An absent flag is an open question or an inapplicable attribution.

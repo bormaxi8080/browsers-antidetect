@@ -93,7 +93,7 @@ def publish_directory(out, data):
             if related[rid]:
                 details += "<h2>Comparisons</h2>" + " · ".join(related[rid])
             entries.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
-                           f'<p>{esc(summary)}</p>{platforms(row, True)}{lifecycle(row)}{advisory(row)}</article>')
+                           f'<p>{esc(summary)}</p>{country(row, True)}{platforms(row, True)}{lifecycle(row)}{advisory(row)}</article>')
             page(f"resources/{rid}/", row["name"], summary, details, (label, path), True)
         page(path, label, f"{len(rows)} entries. {about}",
              link("../../" + interactive, "Filter in the interactive catalog →") +
@@ -124,6 +124,20 @@ NOTES = {
 
 def category_info(data, key):
     return data["groups"][key], key, NOTES[key], "#catalog?group=" + key
+
+
+def country(row, compact=False):
+    d = row["details"]
+    if not d.get("countryCode"):
+        return ""
+    label = esc(" · ".join([d["countryBasis"], d["countryEntity"], d["country"]]))
+    alt = label if compact else ""
+    flag = (f'<img class="country-flag" src="../../assets/flags/{esc(d["countryCode"])}.svg" '
+            f'width="20" height="15" title="{label}" alt="{alt}">')
+    if compact:
+        return flag
+    return (f'<p class="country-note">{flag} {label} · ' + link(d["countrySource"], "Source")
+            + f' · Reviewed {esc(d["countryReviewed"])}</p>')
 
 
 def platforms(row, compact=False):
@@ -182,7 +196,7 @@ def profile(data, row):
         for edition in d["variants"]:
             body += facts([("Platforms", edition["platforms"]), ("Engine", edition.get("engine")),
                            ("Runtime", edition.get("javascript"))])
-    return d["summary"], platforms(row) + lifecycle(row) + advisory(row) + body
+    return d["summary"], country(row) + platforms(row) + lifecycle(row) + advisory(row) + body
 
 
 def comparisons(page, data):

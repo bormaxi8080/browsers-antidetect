@@ -4,7 +4,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Publisher countries
 
-- [ ] Add source-backed publisher country flags to compact cards and full profiles. Show the organization and evidence, preserve ambiguity for international projects and distinguish publisher location from ownership, user jurisdiction and hosting.
+- [x] Add source-backed publisher country flags to compact cards and full profiles. Show the organization and evidence, preserve ambiguity for international projects and distinguish publisher location from ownership, user jurisdiction and hosting.
+
+- [ ] Extend publisher evidence for unmarked products. Review The Browser Company after acquisition, historical AOL and Netscape entities, regional providers, and multi-party projects such as Chromium, KDE and Mullvad Browser. Never assign a flag from the domain suffix, interface language or hosting IP alone.
 
 ## Platform icons
 

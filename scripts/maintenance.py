@@ -94,7 +94,8 @@ def citations():
         path = f"data/{key}.yaml"
         for record in catalog.read_yaml(path):
             details = record.get("details", {})
-            for url in [*details.get("sources", []), details.get("releases"), details.get("homepage")]:
+            for url in [*details.get("sources", []), details.get("releases"), details.get("homepage"),
+                        details.get("countrySource"), details.get("supportSource")]:
                 if url:
                     sources[urldefrag(url).url].add(path)
     return sources

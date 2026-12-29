@@ -113,6 +113,17 @@ function advisory(r) {
     <a href="guide/research/privacy-advisories/#${h(r.id)}">Evidence and scope</a></div>`
 }
 
+function country(r, expanded = false) {
+  const d = r.details
+  if (!d.countryCode) return ""
+  const label = h([d.countryBasis,d.countryEntity,d.country].join(" · "))
+  const flag = `<img class="country-flag" width="20" height="15" src="assets/flags/${h(d.countryCode)}.svg"
+    title="${label}" alt="${expanded ? "" : label}">`
+  if (!expanded) return flag
+  return `<p class="country-note">${flag} <strong>${h(d.country)}</strong> · ${h(d.countryBasis)} · ${h(d.countryEntity)}
+    · ${ext(d.countrySource,"Source")} · Reviewed ${h(d.countryReviewed)}</p>`
+}
+
 function platforms(r, expanded = false) {
   const names = [...new Set((r.details.variants || []).flatMap(v => v.platforms))]
   if (!names.length) return ""
@@ -134,7 +145,7 @@ function card(r) {
   const engine = r.details.variants?.find(v => v.engine)?.engine || r.engine?.split(" (")[0]
   return `<article class="card">
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
-      <small>${h(groupLabel(r.group))}</small>${platforms(r)}${lifecycle(r)}</div>${save(r)}</div>
+      <small>${country(r)}${h(groupLabel(r.group))}</small>${platforms(r)}${lifecycle(r)}</div>${save(r)}</div>
     <p>${editionNotice(r)}${h(r.details.summary)}</p>${advisory(r)}
     <div class="tags">${[engine || r.category, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
@@ -223,7 +234,7 @@ function detail(r) {
       current === "releases" && ["Status","Channels","Reviewed"].includes(name))
   return `<div class="wrap inner">${back()}<article class="panel">
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
-    ${platforms(r,true)}${lifecycle(r,true)}
+    ${country(r,true)}${platforms(r,true)}${lifecycle(r,true)}
     <p>${editionNotice(r)}${h(d.summary)}</p>
     <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
@@ -334,6 +345,7 @@ function compareButton(r) {
 function filterPanel() {
   return `<dialog aria-labelledby="filters-heading" id="filters"><form id="facets">
     <div class="toolbar"><h2 id="filters-heading">Filters</h2><button type="button" aria-label="Close" data-act="close">${icon("x")}</button></div>
+    <p>Country refers to the documented publisher or project origin. Select the evidence type to narrow the results.</p>
     <p>Historical marks past generations. Outdated marks editions with documented end of support or maintenance. Unmarked entries may still need review.</p>
     <p>Platform, engine and runtime must match a single documented edition. Strict matching excludes missing values. Include unconfirmed editions to see partial matches with a missing engine or runtime. Conflicting values are always excluded.</p>
     <div class="filter-grid">${Object.entries(facets).map(([key, label]) =>
@@ -439,7 +451,7 @@ function comparePage() {
     ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["Repository scope", r => r.details.repositoryScope],
     ["License", r => [r.license, r.details.licenseNote].filter(Boolean).join(" · ")],
     ["Release channels", r => r.details.channels?.join(", ")], ["Profile storage", r => r.details.storage?.join(", ")],
-    ["Lifecycle", r => r.details.lifecycle?.join(", ")], ["Status", r => r.status], ["Reviewed", r => r.reviewed]
+    ["Publisher or origin", r => r.details.country && [r.details.country,r.details.countryBasis,r.details.countryEntity].join(" · ")], ["Lifecycle", r => r.details.lifecycle?.join(", ")], ["Status", r => r.status], ["Reviewed", r => r.reviewed]
   ]
   return `<div class="wrap compare-view">${back()}<div class="toolbar"><h1>Compare resources</h1>
     <div class="tools">${rows.length ? `<button class="box" data-act="share">${icon("link")}Copy link</button>${exportMenu()}` : ""}</div></div>

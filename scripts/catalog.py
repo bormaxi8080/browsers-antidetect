@@ -57,7 +57,9 @@ def plain(value):
 
 
 PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
-DETAIL_KEYS = {"lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia'}
+COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
+DETAIL_KEYS = COUNTRY_FIELDS | {"lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -71,6 +73,14 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if COUNTRY_FIELDS & info.keys():
+        require(COUNTRY_FIELDS <= info.keys() and info["countryCode"] in COUNTRIES
+                and info["country"] == COUNTRIES[info["countryCode"]]
+                and info["countryBasis"] in ("Headquarters", "Registration", "Publisher address",
+                                             "Project origin", "Developer base")
+                and plain(info["countryEntity"]) and source_url(info["countrySource"])
+                and dt.date.fromisoformat(info["countryReviewed"]) <= dt.datetime.now(ZoneInfo("Asia/Almaty")).date(),
+                f"{label} invalid country evidence")
     if {"lifecycle", "supportNote", "supportSource"} & info.keys():
         tags = info.get("lifecycle")
         require(isinstance(tags, list) and tags and all(t in ("Historical", "Outdated") for t in tags)

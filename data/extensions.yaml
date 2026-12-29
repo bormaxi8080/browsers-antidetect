@@ -29,6 +29,12 @@
   article: docs/research/extensions.md
   inventory: ["E005"]
   details:
+    country: Germany
+    countryCode: de
+    countryBasis: Publisher address
+    countryEntity: Maltego Technologies GmbH
+    countrySource: https://hunch.ly/legal-notice
+    countryReviewed: '2026-12-29'
     publisher: "Hunchly"
     model: "Proprietary"
     summary: "Organize captured web research alongside a browsing session."
@@ -255,6 +261,12 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Adobe
+    countrySource: https://www.adobe.com/about-adobe/contact.html
+    countryReviewed: '2026-12-29'
     publisher: Adobe
     model: Proprietary
     sources:
