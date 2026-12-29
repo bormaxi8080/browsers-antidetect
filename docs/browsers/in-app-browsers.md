@@ -77,3 +77,39 @@ Reddit has offered both app-controlled and system-provided ways to open links. T
 Snap documents web page attachments for ads, including control over preloading. An August 2022 iOS review observed an in-app browser. Snap’s WEB_VIEW ad attachment describes a placement, not an engine.
 
 [Primary evidence](https://developers.snap.com/marketing-api/Ads-API/creatives) · [Supporting evidence 1](https://krausefx.com/blog/announcing-inappbrowsercom-see-what-javascript-commands-get-executed-in-an-in-app-browser) · [Supporting evidence 2](https://www.snapchat.com/) · [Host app](https://apps.apple.com/us/app/id447188370)
+
+## Choosing between the two LINE profiles
+
+[Compare LINE and LIFF](https://browsers.osintech.dev/#compare?ids=line-in-app-browser,liff-in-app-browser) or [filter by LINE](https://browsers.osintech.dev/#catalog?group=in-app-browsers&hostApp=LINE). Both use the LINE icon because they run inside the same host.
+
+| Entry point | Expected context | Evidence to record |
+| --- | --- | --- |
+| Website endpoint tapped in a chat | Ordinary in-app browser | URL type and external handoff |
+| LIFF URL tapped in a chat | LIFF browser | SDK context, OS and LINE version |
+| LIFF URL opened outside LINE | Depends on app linking and settings | Actual destination after handoff |
+
+See [LINE’s routing examples](https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/). Avoid inferring a shared cookie store from a shared app icon.
+
+## LINE In-App Browser
+
+LINE opens ordinary web links inside the messaging app. A direct endpoint URL can open here even for a site that also offers a LIFF app. LINE distinguishes its general web browser from the dedicated LIFF browser. The engine for ordinary links remains unverified.
+
+[Primary evidence](https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/) · [Supporting evidence 1](https://developers.line.biz/en/reference/liff/#is-in-client) · [Supporting evidence 2](https://developers.line.biz/en/docs/liff/overview/) · [Host app](https://apps.apple.com/us/app/id443904275)
+
+## LIFF Browser
+
+The LINE Front-end Framework opens web apps inside LINE. A LIFF URL and a direct website link can enter different browser contexts. LINE documents Android WebView on Android and WKWebView on iOS for the LIFF browser.
+
+[Primary evidence](https://developers.line.biz/en/docs/liff/overview/) · [Supporting evidence 1](https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/) · [Supporting evidence 2](https://developers.line.biz/en/reference/liff/#open-window) · [Host app](https://apps.apple.com/us/app/id443904275)
+
+## KakaoTalk In-App Browser
+
+Kakao Login can return eligible users to a signed-in service page inside KakaoTalk. Kakao documents an embedded browser on Android and iOS. Automatic login depends on the service integration and account state.
+
+[Primary evidence](https://developers.kakao.com/docs/en/kakaologin/utilize) · [Supporting evidence 1](https://developers.kakao.com/docs/en/kakaosync/how-to-use) · [Host app](https://apps.apple.com/us/app/id362057947)
+
+## Viber In-App Browser
+
+Rakuten Viber documents an Open links internally preference for web links. The settings guide covers Android and iOS. The availability of individual controls may vary by platform and release.
+
+[Primary evidence](https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings) · [Supporting evidence 1](https://developers.viber.com/docs/tools/keyboards/) · [Host app](https://apps.apple.com/us/app/id382617920)

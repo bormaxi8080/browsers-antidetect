@@ -1508,3 +1508,39 @@ logos:
     usage: identification
     artwork: host
     note: "Snapchat host application icon from the Snapchat site. Identifies the host only."
+
+  line-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/ba/d6/05bad62f-35d7-1f7b-d03c-16caa11b98ea/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 8aa1f3d3d6455d579edba7288175c5d65e697b8f2163b18879b93334dcf49e80
+    usage: identification
+    artwork: host
+    note: "LINE host application icon from the US App Store. Identifies the host only."
+
+  liff-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/ba/d6/05bad62f-35d7-1f7b-d03c-16caa11b98ea/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 8aa1f3d3d6455d579edba7288175c5d65e697b8f2163b18879b93334dcf49e80
+    usage: identification
+    artwork: host
+    note: "LINE host application icon from the US App Store. Identifies the host only."
+
+  kakaotalk-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/56/81/8d568198-b050-2823-858c-545dae999047/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: e380496bc3afba2304592cc2ac4e18dc54c59c10ea6d3693f5dbefc506456fc0
+    usage: identification
+    artwork: host
+    note: "KakaoTalk host application icon from the US App Store. Identifies the host only."
+
+  viber-in-app-browser:
+    format: png
+    source: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/d2/4a/63d24a8d-983f-bb33-701d-442049839155/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/256x256bb.png"
+    reviewed: "2026-12-29"
+    sha256: 340fc1389117ac4d2f713f1f5b06d13b71cb7c9836b4a541d3dc72c52b7aa3e5
+    usage: identification
+    artwork: host
+    note: "Viber host application icon from the US App Store. Identifies the host only."

@@ -409,3 +409,150 @@
     - https://apps.apple.com/us/app/id447188370
     implementation: An August 2022 iOS review observed an in-app browser. Snap’s WEB_VIEW ad attachment describes a placement, not an engine.
     externalBrowser: The iOS study reported an option to open the page externally. Current availability needs confirmation.
+
+- id: line-in-app-browser
+  name: LINE In-App Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  website: https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: LY Corporation
+    summary: LINE opens ordinary web links inside the messaging app. A direct endpoint URL can open here even for a site that also offers a LIFF app.
+    hostApp: LINE
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/
+    - https://developers.line.biz/en/reference/liff/#is-in-client
+    - https://developers.line.biz/en/docs/liff/overview/
+    - https://apps.apple.com/us/app/id443904275
+    implementation: LINE distinguishes its general web browser from the dedicated LIFF browser. The engine for ordinary links remains unverified.
+    miniApps: The LIFF SDK can report an external context inside this view. A direct endpoint URL does not guarantee a LIFF session.
+
+- id: liff-in-app-browser
+  name: LIFF Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  - LINE Front-end Framework
+  website: https://developers.line.biz/en/docs/liff/overview/
+  github: null
+  engine: Android WebView and iOS WebKit via WKWebView for LIFF only.
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: LY Corporation
+    summary: The LINE Front-end Framework opens web apps inside LINE. A LIFF URL and a direct website link can enter different browser contexts.
+    hostApp: LINE
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    - platforms:
+      - iOS
+      engine: WebKit
+      javascript: null
+    sources:
+    - https://developers.line.biz/en/docs/liff/overview/
+    - https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/
+    - https://developers.line.biz/en/reference/liff/#open-window
+    - https://apps.apple.com/us/app/id443904275
+    implementation: LINE documents Android WebView on Android and WKWebView on iOS for the LIFF browser.
+    miniApps: Use the LIFF URL to launch the intended app. The SDK method liff.isInClient() checks for a LIFF browser session.
+    isolation: HTTP cache headers can affect cached content. The LIFF documentation describes no explicit cache deletion method. Cookie sharing remains unverified.
+    externalBrowser: liff.openWindow can request an external browser. Universal Link and App Link behavior depends on the OS and LINE version.
+
+- id: kakaotalk-in-app-browser
+  name: KakaoTalk In-App Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  - Kakao Talk
+  website: https://developers.kakao.com/docs/en/kakaologin/utilize
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Kakao Corp.
+    summary: Kakao Login can return eligible users to a signed-in service page inside KakaoTalk.
+    hostApp: KakaoTalk
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://developers.kakao.com/docs/en/kakaologin/utilize
+    - https://developers.kakao.com/docs/en/kakaosync/how-to-use
+    - https://apps.apple.com/us/app/id362057947
+    implementation: Kakao documents an embedded browser on Android and iOS. Automatic login depends on the service integration and account state.
+    userAgent: Kakao shows the KAKAOTALK token in Android and iOS examples. The token identifies a possible context, not an authenticated session or a specific engine.
+
+- id: viber-in-app-browser
+  name: Viber In-App Browser
+  category: Messaging app
+  aliases:
+  - IAB
+  - Rakuten Viber
+  website: https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/in-app-browsers.md
+  inventory: []
+  details:
+    publisher: Viber Media SARL
+    summary: Rakuten Viber documents an Open links internally preference for web links.
+    hostApp: Viber
+    channels:
+    - Host application updates
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      engine: null
+      javascript: null
+    sources:
+    - https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings
+    - https://developers.viber.com/docs/tools/keyboards/
+    - https://apps.apple.com/us/app/id382617920
+    implementation: The settings guide covers Android and iOS. The availability of individual controls may vary by platform and release.
+    externalBrowser: The app preference controls internal opening. Bot keyboard buttons can separately request an internal or external browser with OpenURLType.

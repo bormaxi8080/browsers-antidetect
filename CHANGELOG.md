@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.22.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.22.0) · 2026-12-29
+
+- Separate LINE web links from LIFF launches. Add KakaoTalk and Viber, host filtering tests and a direct LINE comparison.
+
 ## [1.21.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.21.0) · 2026-12-29
 
 - Add Messenger, LinkedIn, Reddit and Snapchat with dated platform observations and original host icons.

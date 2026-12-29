@@ -150,3 +150,8 @@ Unmodified host icons from the linked store listings identify the apps that open
 - [LinkedIn](https://apps.apple.com/us/app/id288429040) · LinkedIn Corporation
 - [Reddit](https://apps.apple.com/us/app/id1064216828) · Reddit, Inc.
 - [Snapchat](https://www.snapchat.com/) · Snap Inc. The site’s standard touch icon avoids the seasonal store variant.
+- [LINE](https://apps.apple.com/us/app/id443904275) · LY Corporation
+- [KakaoTalk](https://apps.apple.com/us/app/id362057947) · Kakao Corp.
+- [Viber](https://apps.apple.com/us/app/id382617920) · Viber Media SARL
+
+The LINE and LIFF profiles share the same LINE host artwork and checksum. LIFF runs inside LINE. The registry retains separate catalog paths for the two contexts.

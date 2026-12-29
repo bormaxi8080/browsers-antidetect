@@ -10,7 +10,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Complete the first group with TikTok, Telegram, WeChat and VK. Check mobile implementations separately.
 - [x] Review Messenger, LinkedIn, Reddit and Snapchat. Retain the date and platform for each implementation claim.
 - [ ] Confirm Snapchat Android link handling outside ads and recheck current versions of Messenger, LinkedIn and Reddit before updating historical observations.
-- [ ] Review LINE and LIFF, KakaoTalk and Viber next. Confirm host versions and platform behavior before adding other candidates. Keep runtime experiments for a later pass.
+- [x] Review LINE and LIFF, KakaoTalk and Viber. Distinguish the two LINE contexts under a single host filter.
+- [ ] Verify the ordinary LINE browser engine independently of LIFF. Confirm Viber link settings per OS and build, and check KakaoTalk account-dependent behavior. Defer runtime experiments.
 - [ ] Verify current app versions, user agents, cookie boundaries, history, external handoff and script behavior per platform. Do not infer monitoring from the presence of a WebView.
 
 ## Browser provenance follow-up
@@ -158,6 +159,14 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Reddit In-App Browser](https://dbgao.github.io/raid-21.pdf#page=7) — Which current link types allow a browser handoff on Android and iOS?
 
 - [ ] [Snapchat In-App Browser](https://developers.snap.com/marketing-api/Ads-API/creatives) — How do ordinary links differ from ad attachments on Android and iOS?
+
+- [ ] [LINE In-App Browser](https://developers.line.biz/en/docs/liff/differences-between-liff-browser-and-line-in-app-browser/) — Do ordinary pages and LIFF sessions share cookies on either platform?
+
+- [ ] [LIFF Browser](https://developers.line.biz/en/docs/liff/overview/) — What cached content remains after the LIFF window closes on each OS?
+
+- [ ] [KakaoTalk In-App Browser](https://developers.kakao.com/docs/en/kakaologin/utilize) — When does a linked service session persist across browser restarts?
+
+- [ ] [Viber In-App Browser](https://help.viber.com/hc/en-us/articles/9732679198493-Rakuten-Viber-settings) — Which setting takes precedence when a bot requests a different browser?
 
 The 27 December review covered the earlier queue. New records need separate documentation checks. Leave installation and runtime work for later.
 
