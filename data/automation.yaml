@@ -122,6 +122,10 @@
   article: docs/automation/frameworks.md
   inventory: ["B090"]
   details:
+    lifecycle:
+    - Outdated
+    supportNote: The maintainer ended work on Selenium Wire. This does not describe Selenium itself.
+    supportSource: https://github.com/wkeeling/selenium-wire
     publisher: "wkeeling"
     model: "Open source"
     summary: "Archived Selenium integration for working with HTTP traffic in test sessions."
@@ -219,6 +223,11 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B009"]
   details:
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: The retirement notice applies to the Atlas browser only.
+    supportSource: https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement
     publisher: "OpenAI"
     model: "Proprietary"
     variants: [{"platforms": ["macOS"], "engine": "Blink", "javascript": "V8"}]
@@ -467,6 +476,10 @@
   article: docs/automation/agents-and-mcp.md
   inventory: ["B064"]
   details:
+    lifecycle:
+    - Historical
+    supportNote: This archived example documents an earlier integration. The hosted service has its own lifecycle.
+    supportSource: https://github.com/browserbase/mcp-server-browserbase
     publisher: "Browserbase"
     model: "Open source"
     releases: "https://github.com/browserbase/mcp-server-browserbase/releases"

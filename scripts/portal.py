@@ -16,7 +16,7 @@ ROOT = catalog.ROOT
 SITE = ROOT / "site"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality".split()
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource".split()
 
 
 def route(article):
@@ -153,7 +153,7 @@ def validate_dna(edges, records):
                              or (edge["kind"] != "engine" and edge["parent"] in browsers))
                         and pair not in seen,
                         f"Invalid browser relationship {pair}")
-        catalog.require(edge["kind"] in {"base", "fork", "edition", "engine"} and edge["scope"].strip()
+        catalog.require(edge["kind"] in {"base", "fork", "edition", "engine", "successor"} and edge["scope"].strip()
                         and url.scheme == "https" and url.hostname, f"Invalid evidence for {pair}")
         date.fromisoformat(edge["reviewed"])
         seen.add(pair)

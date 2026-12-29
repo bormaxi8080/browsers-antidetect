@@ -315,3 +315,8 @@ main.directory dd {margin:0;font-weight:600}
 .graph .edge{font-size:.86em}.graph .vertex,.graph .edge{overflow-wrap:anywhere}
 
 #dna-browser {max-width:100%;margin-bottom:1rem}
+
+.life{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.life-label{display:inline-block;padding:3px 8px;border-radius:6px;font-size:12px;font-weight:700;background:#e9e6fc;color:#47357f}
+.life-label[data-life="Outdated"]{color:#863604;background:#ffebcb}
+.life-note{border-inline-start:3px solid #c17624;padding-inline-start:12px}

@@ -29,3 +29,7 @@ Credit the project and preserve the [reuse terms](RIGHTS.md). External sources a
 [Browser DNA](https://browsers.osintech.dev/#ecosystem?view=dna) reads the same `dna` array as `api/v1/ecosystem.json`. Join `parent` and `child` to catalog IDs. Read `kind` from child to parent. A `base` denotes an upstream codebase, a `fork` records explicit fork attribution and an `edition` identifies a product variant. Check `scope` and `source` before applying the relationship to another platform. The `reviewed` date records an evidence check, not the start of the relationship. Missing edges are unresolved.
 
 The `engine` relationship links a WebKit consumer to the WebKit engine record. This parent is in research tools. It does not imply a fork. For release data, Chromium snapshot versions are revision numbers and Safari Technology Preview uses release numbers. Vivaldi Debian rows separate the upstream version from `packageRevision`.
+
+## Lifecycle evidence
+
+Optional product details include `lifecycle` (an array of Historical and/or Outdated), `supportNote` (edition scope) and `supportSource` (HTTPS evidence). Missing annotations imply no support verdict. The `successor` DNA edge records migration from parent to child without implying shared code. The interactive [historical filter](https://browsers.osintech.dev/#catalog?lifecycle=Historical) and [outdated filter](https://browsers.osintech.dev/#catalog?lifecycle=Outdated) select independent sets.

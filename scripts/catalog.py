@@ -57,7 +57,7 @@ def plain(value):
 
 
 PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
-DETAIL_KEYS = {"homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+DETAIL_KEYS = {"lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -71,6 +71,11 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if {"lifecycle", "supportNote", "supportSource"} & info.keys():
+        tags = info.get("lifecycle")
+        require(isinstance(tags, list) and tags and all(t in ("Historical", "Outdated") for t in tags)
+                and len(set(tags)) == len(tags) and plain(info.get("supportNote"))
+                and source_url(info.get("supportSource")), f"{label} invalid lifecycle evidence")
     if "advisory" in info:
         require(info["advisoryType"] in ("Sensitive use warning", "Historical finding", "Scope limitation",
                                          "Data transfer", "Telemetry or logs", "Access or retention"),
@@ -118,6 +123,9 @@ def check_record(row, label):
             f"{label} has missing or unknown fields")
     if "details" in row:
         check_details(row["details"], label)
+        if "lifecycle" in row["details"]:
+            require(row["details"]["supportSource"] in [row["website"], *row["details"].get("sources", [])],
+                    f"{label} unlisted lifecycle source")
         if "licenseFollowUp" in row["details"]:
             require(row["license"] is None, f"{label} pending repository license already set")
         if {"repositoryScope", "licenseNote"} & row["details"].keys():

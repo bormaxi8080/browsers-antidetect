@@ -91,3 +91,5 @@ The local PNG is the unchanged [Madify application icon](https://raw.githubuserc
 Lightning Browser, SmartCookieWeb and SmartCookieWeb Preview use PNGs linked from their respective project READMEs. Fulguris uses the [F-Droid variant](https://f-droid.org/en/packages/net.slions.fulguris.full.fdroid/). Other Fulguris channels have different icons. Each image is stored unchanged for identification.
 
 Iceraven uses the unchanged [release launcher icon](https://raw.githubusercontent.com/fork-maintainers/iceraven-browser/iceraven-2.55.0/app/src/forkRelease/res/mipmap-xxxhdpi/ic_launcher.png) from the 2.55.0 Android project. The [source notice](https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md#license) identifies MPL-2.0.
+
+Internet Explorer 11, Microsoft Edge Legacy and Netscape Navigator 9 use unchanged 128 px PNGs from [Browser Logos](https://github.com/alrra/browser-logos/tree/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive). The original brand owners retain their rights.

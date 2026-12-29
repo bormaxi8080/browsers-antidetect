@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.13.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.13.0) · 2026-12-29
+
+- Add historical and outdated lifecycle filters and scoped notices for retired software. Document IE 11, Edge Legacy, Navigator 9 and Flash Player and add three historical relationships.
+
 - Track 35 channels and add seven relationships, including WebKit engine use distinct from forks.
 
 ## [1.12.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.12.0) · 2026-12-29

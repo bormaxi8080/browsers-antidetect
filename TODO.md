@@ -4,7 +4,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## Lifecycle labels
 
-- [ ] Add historical products and separate evidence-backed Historical and Outdated filters and badges for cards and details. Keep platform exceptions visible.
+- [x] Add historical products and separate evidence-backed Historical and Outdated filters and badges for cards and details. Keep platform exceptions visible.
+
+- [ ] Verify generation-specific Flash Player artwork before replacing the plug-in symbol. Check the status of Bromite and Lightning with maintainers before applying Outdated. Keep future shutdown announcements separate.
+- [ ] Review historical mobile browser editions and earlier Netscape generations with dated evidence.
 
 ## Catalog metadata follow-up
 
@@ -110,6 +113,10 @@ The 27 December review covered the earlier queue. New records need separate docu
 - [ ] [SmartCookieWeb Preview](https://github.com/CookieJarApps/SmartCookieWeb-Preview) — Which GeckoView profile data survives closing a private session?
 - [ ] [Angelfish](https://apps.kde.org/angelfish/) — Which local site data survives clearing a Plasma session?
 - [ ] [Iceraven](https://github.com/fork-maintainers/iceraven-browser) — Which optional upstream services and extension catalog requests are enabled by default?
+- [ ] [Internet Explorer 11](https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support) — Which Windows editions and MSHTML settings do archived notices cover?
+- [ ] [Microsoft Edge Legacy](https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/) — Which legacy sync settings were specific to EdgeHTML?
+- [ ] [Netscape Navigator 9](https://arstechnica.com/uncategorized/2008/02/aol-ending-all-support-for-netscape-on-march-1/) — Which archived policies distinguish Navigator 9 from earlier suites?
+- [ ] [Adobe Flash Player](https://www.adobe.com/products/flashplayer/end-of-life.html) — Which editions retained local shared objects independently of browser cookies?
 - [ ] [Kiwi Browser](https://github.com/kiwibrowser/src.next) — Which historical builds and extension settings are covered by archived privacy notices?
 - [ ] [Konqueror](https://apps.kde.org/konqueror/) — Which data stores are shared by embedded web views and the file manager?
 - [ ] [Otter Browser](https://github.com/OtterBrowser/otter-browser) — Which profile and cache paths apply to each rendering backend?

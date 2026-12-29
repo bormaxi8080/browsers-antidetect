@@ -160,3 +160,14 @@ test("partial edition results require positive evidence and reject conflicts", (
   const gx = records.filter(r => r.id === "opera-gx")
   assert.equal(select(gx,{...p,runtime:"SpiderMonkey"}).length, 0)
 })
+
+test("historical and outdated labels have independent evidence", () => {
+  const ids = lifecycle => select(records,{lifecycle}).map(r => r.id)
+  const past = ids("Historical"), unsupported = ids("Outdated")
+  assert.ok(past.includes("browserbase-mcp-example") && !unsupported.includes("browserbase-mcp-example"))
+  assert.ok(!past.includes("selenium-wire") && unsupported.includes("selenium-wire"))
+  for (const id of ["internet-explorer-11","netscape-navigator-9","microsoft-edge-legacy","adobe-flash-player"])
+    assert.ok(past.includes(id) && unsupported.includes(id))
+  for (const id of ["microsoft-edge","lightning-browser","bromite","sigmaos"])
+    assert.ok(!unsupported.includes(id))
+})

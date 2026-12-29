@@ -9,6 +9,7 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
+  adobe-flash-player: plug
   hackers-arise-osint: book-open
   truth-hounds-guide: book-open
   browser-harness: panels-top-left
@@ -1250,3 +1251,30 @@ logos:
     usage: identification
     plate: light
     note: "Original Iceraven 2.55.0 launcher PNG from the forkRelease source set."
+
+  internet-explorer-11:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive/internet-explorer_9-11/internet-explorer_9-11_128x128.png"
+    reviewed: "2026-12-29"
+    sha256: 6ba5e8d5628117a322279536d4659b6aa08fe9833915fe40710298af42135709
+    usage: identification
+    plate: light
+    note: "Unmodified historical generation mark from the Browser Logos archive."
+
+  microsoft-edge-legacy:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive/edge_12-18/edge_12-18_128x128.png"
+    reviewed: "2026-12-29"
+    sha256: 4b51cf12b2926bb49b92d2ebf31098efadb0860032d85d507593b4e1a1aa1229
+    usage: identification
+    plate: light
+    note: "Unmodified historical generation mark from the Browser Logos archive."
+
+  netscape-navigator-9:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive/netscape_9/netscape_9_128x128.png"
+    reviewed: "2026-12-29"
+    sha256: 44d46d1d887f2074fe79b5e1dff3525d22276f0445510ce3d3c2fa20cafff34c
+    usage: identification
+    plate: light
+    note: "Unmodified historical generation mark from the Browser Logos archive."

@@ -106,7 +106,7 @@ function dna(records, edges, params, releases = []) {
   const byId = new Map(browsers.map(r => [r.id,r]))
   const r = byId.get(params.browser) || byId.get("mozilla-firefox") || browsers[0]
   const profile = id => `<a href="${h(link("ecosystem",{view:"dna",browser:id}))}">${h(byId.get(id).name)}</a>`
-  const verbs = {engine:"uses the engine", base:"is based on", fork:"is a fork of", edition:"is an edition of"}
+  const verbs = {successor:"succeeds", engine:"uses the engine", base:"is based on", fork:"is a fork of", edition:"is an edition of"}
   const section = (field,title) => {
     const matches = edges.filter(e => e[field] === r.id)
     return matches.length ? `<h3>${title}</h3><ul>${matches.map(e =>
@@ -114,7 +114,7 @@ function dna(records, edges, params, releases = []) {
         · <a href="${h(e.source)}">Source</a> · Reviewed ${h(e.reviewed)}</li>`).join("")}</ul>` : ""
   }
   const tracked = releases.filter(row => row.product === r.id)
-  const lineage = section("child","Upstream") + section("parent","Downstream")
+  const lineage = section("child","Upstream and predecessors") + section("parent","Downstream and successors")
   const variants = r.details.variants || []
   return `<label>Browser or engine <select class="box" id="dna-browser">${browsers.map(b =>
     `<option value="${h(b.id)}" ${b === r ? "selected" : ""}>${h(b.name)}</option>`).join("")}</select></label>

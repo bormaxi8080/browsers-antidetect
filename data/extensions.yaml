@@ -239,3 +239,29 @@
     advisoryType: "Telemetry or logs"
     advisory: "ClearURLs 1.28.0 for Firefox tried rules2.clearurls.xyz after installation and restart. URL logging defaults to off."
     sources: ["https://github.com/ClearURLs/Addon/blob/master/core_js/tools.js#L237-L260", "https://addons.mozilla.org/api/v5/addons/addon/clearurls/versions/6742574/", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md", "https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-network.md#restart-tests"]
+
+- id: adobe-flash-player
+  name: Adobe Flash Player
+  aliases:
+  - Flash
+  - Shockwave Flash
+  category: Historical browser plug-in
+  website: https://www.adobe.com/products/flashplayer/end-of-life.html
+  github: null
+  engine: Flash runtime
+  license: null
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/graveyard.md
+  inventory: []
+  details:
+    publisher: Adobe
+    model: Proprietary
+    sources:
+    - https://www.adobe.com/products/flashplayer/end-of-life.html
+    summary: Legacy browser plug-in for interactive content and animation. Retained for interpreting historical site requirements.
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: Adobe ended Flash Player support on 31 December 2020 and began blocking Flash content on 12 January 2021.
+    supportSource: https://www.adobe.com/products/flashplayer/end-of-life.html
