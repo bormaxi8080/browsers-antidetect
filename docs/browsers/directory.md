@@ -153,7 +153,15 @@ Mozilla [documents the transition to GeckoView](https://hacks.mozilla.org/2018/0
 
 | Browser | Evidence and limits |
 | --- | --- |
-| [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Android browser with a side or bottom drawer for tabs. The 2021 developer overview documents WebView for this branch. [Distribution](https://f-droid.org/en/packages/acr.browser.lightning/) |
+| [Lightning Browser](https://github.com/anthonycr/Lightning-Browser) | Android browser with a side or bottom drawer for tabs. The 5.1.0 source uses Android WebView. [Distribution](https://f-droid.org/en/packages/acr.browser.lightning/) |
 | [Fulguris](https://github.com/Slion/Fulguris) | Android browser with named tab sessions. The project distributes separate Google Play, direct download and F-Droid variants. [Distribution](https://f-droid.org/en/packages/net.slions.fulguris.full.fdroid/) |
 | [SmartCookieWeb](https://github.com/CookieJarApps/SmartCookieWeb) | Lightning fork with an adjustable toolbar and content controls. Rendering uses the Android WebView provider. [Distribution](https://github.com/CookieJarApps/SmartCookieWeb/releases) |
 | [SmartCookieWeb Preview](https://github.com/CookieJarApps/SmartCookieWeb-Preview) | Android browser with built-in GeckoView and content blocking. Engine updates depend on the packaged library. [Distribution](https://github.com/CookieJarApps/SmartCookieWeb-Preview/releases) |
+| [Iceraven](https://github.com/fork-maintainers/iceraven-browser) | The [tagged README](https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md) describes a Firefox for Android fork using GeckoView. [Release 2.55.0](https://github.com/fork-maintainers/iceraven-browser/releases/tag/iceraven-2.55.0) lists Fenix 162.0 and three APK architectures (arm64-v8a, armeabi-v7a and x86_64). |
+
+### Android release identity on 29 December 2026
+
+- **Lightning Browser**. [F-Droid metadata](https://gitlab.com/fdroid/fdroiddata/-/raw/master/metadata/acr.browser.lightning.yml) maps 5.1.0 (101) to the lightningPlus flavor of [v5.1.0](https://github.com/anthonycr/Lightning-Browser/releases/tag/v5.1.0). GitHub published the tag release on 1 October 2019 with source archives. F-Droid added its build on 2 November 2019. The [build file](https://github.com/anthonycr/Lightning-Browser/blob/v5.1.0/app/build.gradle) identifies acr.browser.lightning (101) and acr.browser.barebones (102) as different flavors. [LightningView](https://github.com/anthonycr/Lightning-Browser/blob/v5.1.0/app/src/main/java/acr/browser/lightning/view/LightningView.kt) constructs WebView tabs. These records establish no Google Play version.
+- **Iceraven**. The [build configuration](https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/app/build.gradle) combines io.github.forkmaintainers with the .iceraven suffix for the release build. The upstream Fenix version is separate from the Iceraven package version. The [maintainers](https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md) give no guarantee of update frequency or stability.
+
+These checks cover published metadata and source only. They do not verify APK signatures or runtime behavior.

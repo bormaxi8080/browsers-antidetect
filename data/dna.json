@@ -86,5 +86,45 @@
     "scope": "Android project lineage",
     "source": "https://github.com/CookieJarApps/SmartCookieWeb#readme",
     "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "iceraven",
+    "kind": "fork",
+    "scope": "Android · Iceraven 2.55.0 uses Fenix 162.0",
+    "source": "https://github.com/fork-maintainers/iceraven-browser/releases/tag/iceraven-2.55.0",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "tor-browser",
+    "kind": "base",
+    "scope": "Tor Browser 16.0 · Firefox ESR 153",
+    "source": "https://blog.torproject.org/new-release-tor-browser-160/",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "zen",
+    "kind": "base",
+    "scope": "Desktop extension platform",
+    "source": "https://docs.zen-browser.app/user-manual/extensions",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "waterfox",
+    "kind": "base",
+    "scope": "Desktop Mozilla platform",
+    "source": "https://github.com/BrowserWorks/Waterfox/blob/current/README.md",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "ungoogled-chromium",
+    "child": "helium",
+    "kind": "fork",
+    "scope": "Original branch point",
+    "source": "https://github.com/imputnet/helium#ungoogled-chromium",
+    "reviewed": "2026-12-29"
   }
 ]

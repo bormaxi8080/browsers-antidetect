@@ -1241,3 +1241,12 @@ logos:
     usage: identification
     plate: light
     note: "Unmodified SmartCookieWeb Preview mark from the project README or distribution listing."
+
+  iceraven:
+    format: png
+    source: "https://raw.githubusercontent.com/fork-maintainers/iceraven-browser/iceraven-2.55.0/app/src/forkRelease/res/mipmap-xxxhdpi/ic_launcher.png"
+    reviewed: "2026-12-29"
+    sha256: 11b4f2be194dbf27c1ce381937216e1baab771dde37a48ad655ce2f639b124d7
+    usage: identification
+    plate: light
+    note: "Original Iceraven 2.55.0 launcher PNG from the forkRelease source set."

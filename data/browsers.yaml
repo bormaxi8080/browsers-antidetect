@@ -1389,7 +1389,7 @@
   category: Alternative interface or engine
   website: https://github.com/anthonycr/Lightning-Browser
   github: https://github.com/anthonycr/Lightning-Browser
-  engine: Android WebView (2021 reference)
+  engine: Android WebView (5.1.0)
   license: MPL-2.0
   status: listed
   reviewed: '2026-12-29'
@@ -1398,10 +1398,14 @@
   details:
     publisher: Anthony Restaino
     model: Open source
-    summary: Android browser with a side or bottom drawer for tabs. The 2021 developer overview documents WebView for this branch.
+    summary: Android browser with a side or bottom drawer for tabs. F-Droid lists 5.1.0 (101) from 2019. Its source creates Android WebView tabs.
     sources:
     - https://slions.net/threads/open-source-web-browsers-for-android.76/
     - https://github.com/anthonycr/Lightning-Browser#readme
+    - https://github.com/anthonycr/Lightning-Browser/blob/v5.1.0/app/src/main/java/acr/browser/lightning/view/LightningView.kt
+    - https://github.com/anthonycr/Lightning-Browser/blob/v5.1.0/app/build.gradle
+    - https://gitlab.com/fdroid/fdroiddata/-/raw/master/metadata/acr.browser.lightning.yml
+    - https://github.com/anthonycr/Lightning-Browser/releases/tag/v5.1.0
     - https://f-droid.org/en/packages/acr.browser.lightning/
     - https://raw.githubusercontent.com/anthonycr/Lightning-Browser/HEAD/LICENSE
     variants:
@@ -1501,3 +1505,32 @@
     releases: https://github.com/CookieJarApps/SmartCookieWeb-Preview/releases
     channels:
     - GitHub releases
+
+- id: iceraven
+  name: Iceraven
+  category: Alternative interface or engine
+  website: https://github.com/fork-maintainers/iceraven-browser
+  github: https://github.com/fork-maintainers/iceraven-browser
+  engine: GeckoView (Android)
+  license: MPL-2.0
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: fork-maintainers
+    model: Open source
+    summary: Firefox for Android fork with additional extension options. Release 2.55.0 identifies Fenix 162.0 as its baseline.
+    sources:
+    - https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md
+    - https://github.com/fork-maintainers/iceraven-browser/releases/tag/iceraven-2.55.0
+    - https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/app/build.gradle
+    variants:
+    - platforms:
+      - Android
+      engine: Gecko
+      javascript: SpiderMonkey
+    channels:
+    - GitHub releases
+    releases: https://github.com/fork-maintainers/iceraven-browser/releases
+    licenseNote: MPL-2.0 per the tagged README. Bundled dependencies retain their own notices.

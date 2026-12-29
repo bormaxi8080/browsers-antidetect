@@ -11,6 +11,14 @@ class IconTests(unittest.TestCase):
         cls.rows = portal.dataset()["records"]
         cls.registry = catalog.read_yaml("data/icons.yaml")
 
+    def test_android_release_identity(self):
+        records = {r["id"]: r for r in self.rows}
+        self.assertIn("forkRelease/", self.registry["logos"]["iceraven"]["source"])
+        self.assertIn("v5.1.0/", records["lightning-browser"]["fieldSources"]["engine"])
+        edges = portal.ecosystem(self.rows)["dna"]
+        self.assertTrue(any(e["parent"] == "mozilla-firefox" and e["child"] == "iceraven"
+                            and e["kind"] == "fork" and "Fenix 162.0" in e["scope"] for e in edges))
+
     def test_android_branches(self):
         records = {r["id"]: r for r in self.rows}
         for key in ("lightning-browser", "fulguris", "smartcookieweb", "smartcookieweb-preview"):

@@ -20,6 +20,9 @@
   "ghost-browser": {
     "storage": "https://support.ghostbrowser.com/article/320-identities"
   },
+  "iceraven": {
+    "engine": "https://github.com/fork-maintainers/iceraven-browser/blob/iceraven-2.55.0/README.md"
+  },
   "kiwi-browser": {
     "engine": "https://github.com/kiwibrowser/src.next/blob/kiwi/README.md"
   },
@@ -27,7 +30,7 @@
     "engine": "https://github.com/KDE/konqueror/blob/master/CMakeLists.txt"
   },
   "lightning-browser": {
-    "engine": "https://slions.net/threads/open-source-web-browsers-for-android.76/"
+    "engine": "https://github.com/anthonycr/Lightning-Browser/blob/v5.1.0/app/src/main/java/acr/browser/lightning/view/LightningView.kt"
   },
   "morelogin": {
     "variants": "https://www.morelogin.com/download/"

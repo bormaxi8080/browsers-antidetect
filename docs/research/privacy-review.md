@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 209 records on 29 December 2026. The eight latest additions await privacy review. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 210 records on 29 December 2026. The nine latest additions await privacy review. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 13 |
 | Historical finding | 12 |
 | Sensitive use warning | 2 |
-| Open question | 8 |
+| Open question | 9 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -65,6 +65,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Google Chrome](https://www.google.com/chrome/) | Data transfer | [Enhanced Safe Browsing sends visited URLs and samples of page content to Google.](privacy-advisories.md#google-chrome) |
 | [Helium](https://helium.computer/) | Telemetry or logs | [Optional crash reports can contain sensitive memory fragments. Helium says it keeps reports and metadata for up to 30 days.](privacy-advisories.md#helium) |
 | [iCab for Mac](https://www.icab.de/) | Data transfer | [iCab for Mac can synchronize tabs, bookmarks and reading lists through iCloud.](privacy-advisories.md#icab) |
+| [Iceraven](https://github.com/fork-maintainers/iceraven-browser) | Open question | Which optional upstream services and extension catalog requests are enabled by default? |
 | [Kiwi Browser](https://github.com/kiwibrowser/src.next) | Open question | Which historical builds and extension settings are covered by archived privacy notices? |
 | [Konqueror](https://apps.kde.org/konqueror/) | Open question | Which data stores are shared by embedded web views and the file manager? |
 | [Ladybird](https://ladybird.org/) | Scope limitation | [The Ladybird alpha announcement explicitly gives no security assurance for that build.](privacy-advisories.md#ladybird) |
