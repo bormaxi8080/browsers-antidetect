@@ -361,6 +361,12 @@
   article: docs/browsers/directory.md
   inventory: ["B097"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: The Tor Project, Inc. (mailing address)
+    countrySource: https://blog.torproject.org/strength-numbers-double-your-donation-mozillas-match/
+    countryReviewed: '2026-12-29'
     homepage: "https://download.torproject.org/tor-browser-for-desktop/"
     storage: ["Local"]
     summary: "Privacy browser that routes traffic through Tor and reduces differences between users."
@@ -515,6 +521,12 @@
   article: docs/browsers/directory.md
   inventory: ["B039"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Hidden Reflex
+    countrySource: https://epicbrowser.com/contact-us
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["Windows", "macOS"], "engine": "Blink", "javascript": null}, {"platforms": ["iOS", "iPadOS"], "engine": null, "javascript": null}]
     releases: "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"
     channels: ["iOS release (historical, 2020)"]
@@ -610,6 +622,12 @@
   article: docs/browsers/directory.md
   inventory: ["B041"]
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Developer base
+    countryEntity: Ablaze community
+    countrySource: https://docs.floorp.app/docs/other/faq/
+    countryReviewed: '2026-12-29'
     storage: ["Local"]
     channels: ["Release", "Daylight"]
     releases: "https://github.com/Floorp-Projects/Floorp/releases"
@@ -685,6 +703,12 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    country: United Kingdom
+    countryCode: gb
+    countryBasis: Registration
+    countryEntity: SigmaOS (company 13201691)
+    countrySource: https://docs.sigmaos.com/terms-conditions
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["macOS"], "engine": "WebKit", "javascript": null}]
     releases: "https://sigmaos.com/updates/1-16-6"
     storage: ["Local session data", "Optional cloud sync including history and cookies (off by default)"]
@@ -708,6 +732,12 @@
   article: docs/browsers/directory.md
   inventory: ["B033"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: The Browser Company of New York Inc. (Dia terms)
+    countrySource: https://www.diabrowser.com/termsofuse
+    countryReviewed: '2026-12-29'
     storage: ["Local", "Optional sync"]
     releases: "https://www.diabrowser.com/changelog"
     channels: ["Release"]
@@ -826,6 +856,12 @@
   article: docs/browsers/directory.md
   inventory: ["B007"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: The Browser Company of New York Inc. (Arc terms)
+    countrySource: https://start.arc.net/terms-of-use
+    countryReviewed: '2026-12-29'
     lifecycle:
     - Historical
     - Outdated
@@ -1142,6 +1178,12 @@
   article: docs/browsers/directory.md
   inventory: []
   details:
+    country: Netherlands
+    countryCode: nl
+    countryBasis: Registration
+    countryEntity: Firstversionist B.V.
+    countrySource: https://polypane.app/docs/data-processing-agreement/
+    countryReviewed: '2026-12-29'
     releases: "https://polypane.app/docs/changelog/"
     storage: ["Local session data"]
     channels: ["Release"]
@@ -1405,6 +1447,12 @@
   article: docs/browsers/products/the-hound.md
   inventory: []
   details:
+    country: Ukraine
+    countryCode: ua
+    countryBasis: Headquarters
+    countryEntity: Truth Hounds (documented project period)
+    countrySource: https://truth-hounds.org/wp-content/uploads/2019/06/Report-Religious-harassment-project-vol.8_AV.pdf#page=3
+    countryReviewed: '2026-12-29'
     summary: "Restricted OSINT browser with curated bookmarks and extensions. Truth Hounds lists Windows and macOS. Public build numbers and update channels remain unverified."
     publisher: Truth Hounds Investigations Department
     storage: ["Windows Standard (April 2024 partner report) — cookies and search history cleared on close. Current profile persistence unverified.", "March 2024 — local profile import on macOS described, manually added login entries shown. Persistence after restart was not tested."]
@@ -1762,6 +1810,12 @@
   article: docs/browsers/graveyard.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: AOL (2007 headquarters transition)
+    countrySource: https://www.washingtonpost.com/archive/national/2007/09/18/aol-moving-executives-headquarters-to-new-york/696dd05d-3b93-4e3c-b6a9-0a256d47d573/
+    countryReviewed: '2026-12-29'
     variants: [{"platforms": ["Windows"], "engine": "Gecko", "javascript": null}]
     publisher: AOL / Netscape
     sources:

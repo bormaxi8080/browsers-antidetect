@@ -54,6 +54,12 @@
   article: docs/automation/remote-browsers.md
   inventory: ["B021"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Developer base
+    countryEntity: Browserling Inc.
+    countrySource: https://www.browserling.com/about
+    countryReviewed: '2026-12-29'
     storage: ["Temporary remote session (publisher policy)"]
     publisher: "Browserling"
     summary: "Interactive browser testing across remote browser and OS combinations."

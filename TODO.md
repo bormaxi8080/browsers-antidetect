@@ -6,7 +6,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 - [x] Add source-backed publisher country flags to compact cards and full profiles. Show the organization and evidence, preserve ambiguity for international projects and distinguish publisher location from ownership, user jurisdiction and hosting.
 
-- [ ] Extend publisher evidence for unmarked products. Review The Browser Company after acquisition, historical AOL and Netscape entities, regional providers, and multi-party projects such as Chromium, KDE and Mullvad Browser. Never assign a flag from the domain suffix, interface language or hosting IP alone.
+- [x] Check the Brooklyn addresses in the Arc and Dia agreements separately from the Atlassian acquisition. Record AOL's historical headquarters for Navigator 9 and the documented bases of 13 other products.
+- [ ] Check for superseding regional agreements. Keep Chromium, KDE applications, GNOME Web and Mullvad Browser unassigned. A foundation address or the location of one partner does not locate the development team. Resolve Maxthon’s two offices and UCWeb’s historical operating entity before choosing a country. Never assign a flag from the domain suffix, interface language or hosting IP alone.
 
 ## Platform icons
 

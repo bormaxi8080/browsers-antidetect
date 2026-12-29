@@ -153,6 +153,12 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    country: Netherlands
+    countryCode: nl
+    countryBasis: Publisher address
+    countryEntity: DNSlytics
+    countrySource: https://dnslytics.com/about-us/
+    countryReviewed: '2026-12-29'
     homepage: "https://dnslytics.com/"
     summary: Displays DNSlytics domain and IP metadata. Check which hosts are shared with the provider.
     publisher: webdev7

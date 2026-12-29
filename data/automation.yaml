@@ -63,6 +63,12 @@
   article: docs/automation/frameworks.md
   inventory: ["B089"]
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Project origin
+    countryEntity: Selenium (original project at ThoughtWorks, Chicago)
+    countrySource: https://www.selenium.dev/about/
+    countryReviewed: '2026-12-29'
     publisher: "Selenium Project"
     homepage: "https://www.selenium.dev/"
     model: "Open source"

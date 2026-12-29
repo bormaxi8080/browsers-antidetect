@@ -52,6 +52,12 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Electronic Frontier Foundation
+    countrySource: https://coveryourtracks.eff.org/privacy
+    countryReviewed: '2026-12-29'
     publisher: "Electronic Frontier Foundation"
     homepage: "https://coveryourtracks.eff.org/"
     model: "Open source"
@@ -72,6 +78,12 @@
   article: docs/fingerprinting/research-tools.md
   inventory: []
   details:
+    country: France
+    countryCode: fr
+    countryBasis: Publisher address
+    countryEntity: AmIUnique research team
+    countrySource: https://www.amiunique.org/fr/about
+    countryReviewed: '2026-12-29'
     publisher: "AmIUnique"
     model: "Open source"
     summary: "Research project studying the diversity of browser characteristics."
@@ -807,6 +819,12 @@
   article: docs/research/osint-browsers.md
   inventory: []
   details:
+    country: Ukraine
+    countryCode: ua
+    countryBasis: Headquarters
+    countryEntity: Truth Hounds (documented project period)
+    countrySource: https://truth-hounds.org/wp-content/uploads/2019/06/Report-Religious-harassment-project-vol.8_AV.pdf#page=3
+    countryReviewed: '2026-12-29'
     summary: Ukrainian-language directory of research tools. Check access and data provenance for each service.
     publisher: Truth Hounds
 
@@ -861,6 +879,12 @@
   article: docs/research/search-engines-and-indexes.md
   inventory: []
   details:
+    country: United Kingdom
+    countryCode: gb
+    countryBasis: Developer base
+    countryEntity: Mojeek
+    countrySource: https://www.mojeek.com/about/technology.html
+    countryReviewed: '2026-12-29'
     publisher: "Mojeek"
     summary: Mojeek is a web search service. Check whether smaller sites appear.
     advisoryType: "Telemetry or logs"

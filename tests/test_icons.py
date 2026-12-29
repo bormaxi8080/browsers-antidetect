@@ -30,6 +30,18 @@ class IconTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 catalog.check_details(dict(records["vivaldi"], **patch), "bad country")
 
+    def test_attribution_preserves_scope(self):
+        records = {r["id"]: r["details"] for r in self.rows}
+        for key in ("angelfish", "mullvad-browser", "maxthon", "chromium"):
+            self.assertNotIn("country", records[key])
+        for key in ("arc", "dia"):
+            self.assertEqual(records[key]["countryBasis"], "Publisher address")
+            self.assertIn("Browser Company", records[key]["countryEntity"])
+        self.assertNotEqual(records["arc"]["countrySource"], records["dia"]["countrySource"])
+        self.assertIn("2007", records["netscape-navigator-9"]["countryEntity"])
+        self.assertEqual(records["floorp"]["countryBasis"], "Developer base")
+        self.assertEqual(records["the-hound"]["countryCode"], "ua")
+
     def test_local_platform_symbols(self):
         from xml.etree import ElementTree as ET
         root = ET.parse(catalog.ROOT / "web/assets/platforms.svg")

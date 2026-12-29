@@ -4,6 +4,8 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+- Add 16 sourced country attributions including historical publisher records, project origins and developer bases.
+
 ## [1.15.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.15.0) · 2026-12-29
 
 - Add country flags, source attribution and filters for 53 records across 12 countries. Distinguish project origin from publisher location.
