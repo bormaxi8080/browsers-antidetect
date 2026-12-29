@@ -11,6 +11,20 @@ class IconTests(unittest.TestCase):
         cls.rows = portal.dataset()["records"]
         cls.registry = catalog.read_yaml("data/icons.yaml")
 
+    def test_russian_browser_precautions(self):
+        rows = {r["id"]: r["details"] for r in self.rows if r["group"] == "browsers"}
+        for key in ("yandex-browser", "yandex-browser-lite", "aurora-browser", "loona-browser",
+                    "orbitum", "rambler-nichrome", "sputnik-browser", "amigo", "atom-browser",
+                    "uran", "chromium-gost"):
+            with self.subTest(key=key):
+                d = rows[key]
+                self.assertEqual(d["countryCode"], "ru")
+                self.assertEqual(d["advisoryType"], "Sensitive use warning")
+                self.assertIn("unsafe for sensitive research", d["advisory"].lower())
+                self.assertTrue(d["countrySource"].startswith("https://"))
+        self.assertEqual(rows["chromium-gost"]["countryBasis"], "Contributor address")
+        self.assertNotEqual(rows["lunascape"].get("countryCode"), "ru")
+
     def test_country_evidence_and_assets(self):
         from xml.etree import ElementTree as ET
         from pathlib import Path
@@ -63,7 +77,7 @@ class IconTests(unittest.TestCase):
         from xml.etree import ElementTree as ET
         root = ET.parse(catalog.ROOT / "web/assets/platforms.svg")
         ids = [s.get("id") for s in root.findall("{*}symbol") if len(s)]
-        self.assertCountEqual(ids, catalog.PLATFORMS)
+        self.assertCountEqual(ids, [s.replace(" ", "-") for s in catalog.PLATFORMS])
         for row in self.rows:
             if row["group"] == "browsers":
                 self.assertTrue(row["details"].get("variants"), row["id"])
@@ -137,8 +151,15 @@ class IconTests(unittest.TestCase):
             icons.assign(self.rows, registry)
 
     def test_browser_groups_have_product_artwork(self):
+        pending = {"aurora-browser", "loona-browser", "orbitum", "rambler-nichrome",
+                   "sputnik-browser", "atom-browser", "uran", "chromium-gost"}
+        review = catalog.read_yaml("reports/artwork-review.yaml")
         for row in self.rows:
             if row["group"] in {"browsers", "antidetect", "cloud-browsers"}:
+                if row["id"] in pending and "src" not in row["icon"]:
+                    self.assertTrue(review[row["id"]].startswith("Pending"))
+                    self.assertIn(row["icon"]["symbol"], {"history", "globe"})
+                    continue
                 self.assertIn("src", row["icon"], row["id"])
 
     def test_hound_uses_the_publisher_mockup(self):

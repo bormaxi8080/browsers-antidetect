@@ -285,7 +285,7 @@
     variants: [{"platforms": ["Windows", "macOS", "Linux"], "engine": "Blink", "javascript": "V8"}, {"platforms": ["Android", "iOS", "iPadOS"], "engine": null, "javascript": null}]
     summary: "Chromium-based desktop browser with separate local profiles, optional synchronization and built-in phishing checks."
     advisoryType: Sensitive use warning
-    advisory: "Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified."
+    advisory: "Russian origin. Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified."
     sources: ["https://localmess.github.io/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://yandex.com/support/browser/en/personalization/profile", "https://browser.yandex.com/beta", "https://yandex.com/legal/browser_agreement/", "https://www.chromium.org/blink/", "https://yandex.com/support/browser/en/about/install", "https://www.yandex.com/support/browser-mobile-android-phone/en/install/install", "https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?platform=ipad"]
 
 - id: duckduckgo
@@ -1827,3 +1827,369 @@
     - Outdated
     supportNote: AOL ended browser support on 1 March 2008. This entry covers Navigator 9.
     supportSource: https://arstechnica.com/uncategorized/2008/02/aol-ending-all-support-for-netscape-on-march-1/
+
+- id: yandex-browser-lite
+  name: Yandex Browser Lite
+  category: Additional edition
+  website: https://yandex.ru/support/browser-mobile-lite/ru/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Yandex LLC
+    summary: Lightweight Android edition. The standard Android browser and Lite have separate package identities.
+    country: Russia
+    countryCode: ru
+    countryBasis: Headquarters
+    countryEntity: Yandex LLC
+    countrySource: https://nic.yandex.com/contact/
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research under a jurisdiction-sensitive policy. Lite has not been tested here.
+    sources:
+    - https://yandex.ru/support/browser-mobile-lite/ru/
+    - https://nic.yandex.com/contact/
+
+- id: aurora-browser
+  name: Aurora Browser
+  category: Additional edition
+  website: https://auroraos.ru/applications/aurora_browser
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Open Mobile Platform
+    summary: Mobile browser for Aurora OS. The 2.2.0 release notes identify the target operating system.
+    country: Russia
+    countryCode: ru
+    countryBasis: Developer base
+    countryEntity: Open Mobile Platform
+    countrySource: https://auroraos.ru/about
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Aurora OS
+      engine: null
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.
+    sources:
+    - https://auroraos.ru/applications/aurora_browser
+    - https://developer.auroraos.ru/release_notes/browser_2.2.0
+    - https://auroraos.ru/about
+  aliases:
+  - Avrora Browser
+
+- id: loona-browser
+  name: Loona Browser
+  category: Additional edition
+  website: https://loonabrowser.ru/
+  github: null
+  engine: null
+  license: null
+  status: retirement-announced
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Innovative Development LLC
+    summary: Mobile browser also known as Luna. Its publisher posted a December 12 shutdown notice without a year.
+    country: Russia
+    countryCode: ru
+    countryBasis: Publisher address
+    countryEntity: Innovative Development LLC (OGRN 1227700160104)
+    countrySource: https://www.loonabrowser.ru/legal/agreement
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - iOS
+      - Android
+      engine: null
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.
+    sources:
+    - https://loonabrowser.ru/
+    - https://texterra.ru/blog/luna-brauzer-gde-skachat.html
+    - https://www.loonabrowser.ru/legal/agreement
+  aliases:
+  - Luna Browser
+
+- id: orbitum
+  name: Orbitum
+  category: Additional edition
+  website: https://www.orbitum.com/ru/about/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Orbitum
+    summary: Desktop browser with integrated social network features. Historical system requirements include Windows.
+    country: Russia
+    countryCode: ru
+    countryBasis: Developer base
+    countryEntity: Orbitum
+    countrySource: https://spark.ru/startup/orbitum
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Windows
+      engine: null
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.
+    sources:
+    - https://www.orbitum.com/ru/about/
+    - https://www.orbitum.com/ru/rf/
+    - https://spark.ru/startup/orbitum
+
+- id: rambler-nichrome
+  name: Rambler Nichrome
+  category: Historical distribution
+  website: https://www.cnews.ru/news/line/rambler_vypustil_svoj_brauzer_na_osnove
+  github: null
+  engine: Chromium
+  license: null
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Rambler
+    summary: Rambler browser generation launched in 2011 and subsequently known as Rambler Browser.
+    country: Russia
+    countryCode: ru
+    countryBasis: Project origin
+    countryEntity: Rambler
+    countrySource: https://3dnews.ru/966085/svoyo-rodnoe-sravnitelniy-obzor-chetiryoh-rossiyskih-brauzerov
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.
+    sources:
+    - https://www.cnews.ru/news/line/rambler_vypustil_svoj_brauzer_na_osnove
+    - https://3dnews.ru/966085/svoyo-rodnoe-sravnitelniy-obzor-chetiryoh-rossiyskih-brauzerov
+    lifecycle:
+    - Historical
+    supportNote: The historical review covers Chromium 30 on Windows. It gives no current support guarantee.
+    supportSource: https://3dnews.ru/966085/svoyo-rodnoe-sravnitelniy-obzor-chetiryoh-rossiyskih-brauzerov
+  aliases:
+  - Rambler Browser
+  - Nikhrom
+
+- id: sputnik-browser
+  name: Sputnik Browser
+  category: Historical distribution
+  website: https://www.company.rt.ru/press/news/d434438/
+  github: null
+  engine: null
+  license: null
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Sputnik (Rostelecom group)
+    summary: Former Rostelecom group browser. The original update domain changed hands. Use historical references only.
+    country: Russia
+    countryCode: ru
+    countryBasis: Project origin
+    countryEntity: Sputnik (Rostelecom group)
+    countrySource: https://www.cnews.ru/news/top/2024-08-02_fsb_rekomendovala_prekratit
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Windows
+      - Linux
+      - Android
+      - iOS
+      engine: null
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research. The former update domain changed hands.
+    sources:
+    - https://www.company.rt.ru/press/news/d434438/
+    - https://www.cnews.ru/news/top/2024-08-02_fsb_rekomendovala_prekratit
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: A 2024 report describes a warning from the Russian incident coordination center concerning the former update domain. Do not use the old updater.
+    supportSource: https://www.cnews.ru/news/top/2024-08-02_fsb_rekomendovala_prekratit
+
+- id: amigo
+  name: Amigo
+  category: Historical distribution
+  website: https://hi-tech.mail.ru/news/38926-amigo-vse/
+  github: null
+  engine: Chromium
+  license: null
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Mail.ru Group
+    summary: Social browser from Mail.ru Group. Historical reporting connects the earlier Internet@Mail.ru name with this line.
+    country: Russia
+    countryCode: ru
+    countryBasis: Project origin
+    countryEntity: Mail.ru Group
+    countrySource: https://hi-tech.mail.ru/news/38926-amigo-vse/
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.
+    sources:
+    - https://hi-tech.mail.ru/news/38926-amigo-vse/
+    - https://www.vedomosti.ru/technology/articles/2012/09/28/brauzer_s_vidom_na_socialnuyu_set
+    - https://www.dp.ru/api/amp/a/2019/02/05/Mail_ru_Group_zapustila
+    - https://udger.com/resources/ua-list/browser-detail?browser=Amigo
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: The publisher announced the end of development in 2018. Treat historical installation reports separately from other Mail.ru products.
+    supportSource: https://hi-tech.mail.ru/news/38926-amigo-vse/
+  aliases:
+  - Internet@Mail.ru
+  - Internet Mail.ru
+
+- id: atom-browser
+  name: Atom Browser
+  category: Historical distribution
+  website: https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po
+  github: null
+  engine: Chromium
+  license: null
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Mail.ru Group / VK
+    summary: Desktop browser from Mail.ru Group, later VK. The Windows beta was announced in 2019.
+    country: Russia
+    countryCode: ru
+    countryBasis: Project origin
+    countryEntity: Mail.ru Group / VK
+    countrySource: https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.
+    sources:
+    - https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po
+    - https://vc.ru/services/57559-mailru-group-vypustila-bezopasnyi-brauzer-atom-za-naidennuyu-v-nem-uyazvimost-obeshayut-1-mln-rublei
+    - https://platforms.su/platform/18508/news
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: The registry record identifies the publisher. A secondary source reports support ended in 2024. The exact date needs primary confirmation.
+    supportSource: https://platforms.su/platform/18508/news
+  aliases:
+  - VK Atom
+  - Mail.ru Atom
+
+- id: uran
+  name: URAN
+  category: Historical distribution
+  website: https://forum.ucoz.ru/forum/41-67178-5
+  github: null
+  engine: Chromium
+  license: null
+  status: retired
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: uCoz
+    summary: Browser associated with the uCoz site builder. The uCoz team confirmed that support had ended by June 2021.
+    country: Russia
+    countryCode: ru
+    countryBasis: Publisher address
+    countryEntity: uCoz Media
+    countrySource: https://www.ucoz.ru/details
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.
+    sources:
+    - https://forum.ucoz.ru/forum/41-67178-5
+    - https://www.softportal.com/software-42198-uran-browser.html
+    - https://www.ucoz.ru/details
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: The uCoz support notice covers URAN. It does not apply to the website builder.
+    supportSource: https://forum.ucoz.ru/forum/41-67178-5
+
+- id: chromium-gost
+  name: Chromium-Gost
+  category: Additional edition
+  website: https://github.com/deemru/chromium-gost
+  github: https://github.com/deemru/chromium-gost
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-29'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Chromium-Gost community
+    summary: Community Chromium derivative with contributions from CryptoPro specialists. CryptoPro disclaims ownership.
+    country: Russia
+    countryCode: ru
+    countryBasis: Contributor address
+    countryEntity: CryptoPro (contributor)
+    countrySource: https://cryptopro.ru/contacts
+    countryReviewed: '2026-12-29'
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Chromium
+      javascript: null
+    advisoryType: Sensitive use warning
+    advisory: Potentially unsafe for sensitive research where Russian contributor ties matter. Community project. CryptoPro is a contributor, not the owner.
+    sources:
+    - https://github.com/deemru/chromium-gost
+    - https://cryptopro.ru/products/chromium-GOST
+    - https://cryptopro.ru/contacts
+    model: Open source
+    releases: https://github.com/deemru/chromium-gost/releases
+    channels:
+    - GitHub releases
+    licenseNote: Confirm file scope and downstream license notices before assigning a single license.

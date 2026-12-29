@@ -166,7 +166,7 @@ def platforms(row, compact=False):
         label = esc(name)
         attrs = f'role="img" aria-label="{label}"' if compact else ""
         icons.append(f'<span title="{label}" {attrs}><svg aria-hidden="true">'
-                     f'<use href="../../assets/platforms.svg#{label}"></use></svg>'
+                     f'<use href="../../assets/platforms.svg#{label.replace(" ", "-")}"></use></svg>'
                      f'{" " if compact else label}</span>')
     return f'<div class="platforms" role="group" aria-label="Documented platforms">{title}{"".join(icons)}</div>'
 

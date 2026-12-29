@@ -9,6 +9,14 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
+  chromium-gost: globe
+  uran: history
+  atom-browser: history
+  sputnik-browser: history
+  rambler-nichrome: history
+  orbitum: globe
+  loona-browser: globe
+  aurora-browser: globe
   adobe-flash-player: plug
   hackers-arise-osint: book-open
   truth-hounds-guide: book-open
@@ -1278,3 +1286,21 @@ logos:
     usage: identification
     plate: light
     note: "Unmodified historical generation mark from the Browser Logos archive."
+
+  yandex-browser-lite:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/yandex-lite/yandex-lite_128x128.png"
+    reviewed: "2026-12-29"
+    sha256: 7fa5f6162d180d3ab0a3e7f18d126a5b34eada05fcd8d9c88f0d36967cbc1da6
+    usage: identification
+    plate: light
+    note: "Unmodified edition-specific PNG from Browser Logos."
+
+  amigo:
+    format: png
+    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/archive/amigo/amigo_128x128.png"
+    reviewed: "2026-12-29"
+    sha256: dfca25053de7f65a4d8d6fcc161261120858a5a8edc832de66a50f989729a0d8
+    usage: identification
+    plate: light
+    note: "Unmodified edition-specific PNG from Browser Logos."

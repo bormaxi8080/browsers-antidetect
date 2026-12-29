@@ -8,6 +8,10 @@ Reviewed 27 December 2026. These are editorial recommendations based on publishe
 
 A vendor disclosure documents a feature or data flow. A measured finding concerns a particular build. A historical incident may already be fixed. Only the explicitly labeled editorial recommendation expresses a suitability judgment. No notice alone is a malware verdict. Follow the source for scope before changing protections.
 
+## Russian project scope
+
+Reviewed 29 December 2026. For sensitive investigations that require independence from Russian publishers, contributors or distribution infrastructure, the catalog recommends reviewing these dependencies before using a listed build. This is an editorial precaution. A country label alone establishes neither surveillance nor malicious behavior. Separate the publisher, package, update channel and deployment context. No new network or binary tests were performed for these notices.
+
 ## Yandex Browser
 
 **Unsafe for sensitive research.** Our precaution reflects concerns about spyware-like tracking. We have no evidence here establishing that current releases are spyware.
@@ -724,3 +728,63 @@ For capture tools such as Hunchly and Zeeschuimer, first check what the operator
 ## Extension revocation checks
 
 On 27 December 2026, the nine Firefox versions in the [audit snapshot](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/extension-status.json) had no matches in Mozilla’s hard or soft blocklists or their incremental updates. The inspected certificates did not match OneCRL. No OCSP or CRL distribution endpoints were present in the packaged chains. Google still served the six reviewed CRX files byte for byte. In a separate signed-out Chrome 159 profile, [Safety Check](https://developer.chrome.com/blog/extension-safety-hub) displayed no current recommendations. No review warning was visible for the [six matching IDs and versions](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/chrome-safety-check.json). Five were enabled from the store. Hunchly was disabled and marked as added by external software. Chrome showed no per-item pass verdict or scan completion time. See [scope and sources](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/README.md#extension-revocation-and-blocking) before interpreting these results.
+
+## Yandex Browser Lite
+
+The 2025 Android finding for the standard browser cannot be attributed to Lite without package-specific evidence.
+
+[Source 1](https://yandex.ru/support/browser-mobile-lite/ru/) · [Source 2](https://nic.yandex.com/contact/)
+
+## Aurora Browser
+
+Check the OS release and browser package separately. This entry covers the Aurora OS application, not Firefox Aurora.
+
+[Source 1](https://auroraos.ru/applications/aurora_browser) · [Source 2](https://developer.auroraos.ru/release_notes/browser_2.2.0) · [Source 3](https://auroraos.ru/about)
+
+## Loona Browser
+
+The shutdown date needs independent confirmation. This product is unrelated to Lunascape.
+
+[Source 1](https://loonabrowser.ru/) · [Source 2](https://texterra.ru/blog/luna-brauzer-gde-skachat.html) · [Source 3](https://www.loonabrowser.ru/legal/agreement)
+
+## Orbitum
+
+The project profile lists Saint Petersburg. Current distribution and maintenance remain unverified.
+
+[Source 1](https://www.orbitum.com/ru/about/) · [Source 2](https://www.orbitum.com/ru/rf/) · [Source 3](https://spark.ru/startup/orbitum)
+
+## Rambler Nichrome
+
+The historical review covers Chromium 30 on Windows. It gives no current support guarantee.
+
+[Source 1](https://www.cnews.ru/news/line/rambler_vypustil_svoj_brauzer_na_osnove) · [Source 2](https://3dnews.ru/966085/svoyo-rodnoe-sravnitelniy-obzor-chetiryoh-rossiyskih-brauzerov)
+
+## Sputnik Browser
+
+A 2024 report describes a warning from the Russian incident coordination center concerning the former update domain. Do not use the old updater.
+
+[Source 1](https://www.company.rt.ru/press/news/d434438/) · [Source 2](https://www.cnews.ru/news/top/2024-08-02_fsb_rekomendovala_prekratit)
+
+## Amigo
+
+The publisher announced the end of development in 2018. Treat historical installation reports separately from other Mail.ru products.
+
+[Source 1](https://hi-tech.mail.ru/news/38926-amigo-vse/) · [Source 2](https://www.vedomosti.ru/technology/articles/2012/09/28/brauzer_s_vidom_na_socialnuyu_set) · [Source 3](https://www.dp.ru/api/amp/a/2019/02/05/Mail_ru_Group_zapustila) · [Source 4](https://udger.com/resources/ua-list/browser-detail?browser=Amigo)
+
+## Atom Browser
+
+The registry record identifies the publisher. A secondary source reports support ended in 2024. The exact date needs primary confirmation.
+
+[Source 1](https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po) · [Source 2](https://vc.ru/services/57559-mailru-group-vypustila-bezopasnyi-brauzer-atom-za-naidennuyu-v-nem-uyazvimost-obeshayut-1-mln-rublei) · [Source 3](https://platforms.su/platform/18508/news)
+
+## URAN
+
+The uCoz support notice covers URAN. It does not apply to the website builder.
+
+[Source 1](https://forum.ucoz.ru/forum/41-67178-5) · [Source 2](https://www.softportal.com/software-42198-uran-browser.html) · [Source 3](https://www.ucoz.ru/details)
+
+## Chromium-Gost
+
+The Russia flag identifies the address of a documented contributor, CryptoPro. It does not establish sole ownership, a single country of development or a technical compromise.
+
+[Source 1](https://github.com/deemru/chromium-gost) · [Source 2](https://cryptopro.ru/products/chromium-GOST) · [Source 3](https://cryptopro.ru/contacts)

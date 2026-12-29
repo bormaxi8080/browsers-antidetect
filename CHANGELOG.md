@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.17.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.17.0) · 2026-12-29
+
+- Add ten browser editions and document the basis for sensitive-use warnings across eleven profiles. Distinguish the Chromium-Gost contributor address from ownership.
+- Add an Aurora OS platform symbol and archived Amigo and Yandex Browser Lite marks.
+
 ## [1.16.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.16.0) · 2026-12-29
 
 - Expand platform coverage to 130 records. Add independent Chrome and Firefox host filters and local icons for 16 extensions and integrations.

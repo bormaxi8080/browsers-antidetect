@@ -36,7 +36,7 @@ Optional product details include `lifecycle` (an array of Historical and/or Outd
 
 ## Country attribution
 
-The optional details fields `country`, `countryCode` (lowercase ISO alpha-2), `countryEntity`, `countryBasis`, `countrySource` and `countryReviewed` travel together. Filter by country and basis together when comparing like evidence. Project origin, developer base, a registered entity, a publisher address and headquarters are distinct observations. An absent flag is an open question or an inapplicable attribution.
+The optional details fields `country`, `countryCode` (lowercase ISO alpha-2), `countryEntity`, `countryBasis`, `countrySource` and `countryReviewed` travel together. Filter by country and basis together when comparing like evidence. Project origin, developer base, a registered entity, a publisher address and headquarters are distinct observations. The Contributor address basis identifies a documented contributor only. It makes no claim about ownership or the origin of every build. An absent flag is an open question or an inapplicable attribution.
 
 ## Extension hosts and environments
 

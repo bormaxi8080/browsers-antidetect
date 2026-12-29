@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 214 records on 29 December 2026. Thirteen additions await privacy review. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 224 records on 29 December 2026. Thirteen additions await privacy review. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -27,7 +27,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Scope limitation | 24 |
 | Component | 13 |
 | Historical finding | 12 |
-| Sensitive use warning | 2 |
+| Sensitive use warning | 12 |
 | Open question | 13 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
@@ -103,7 +103,17 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Scope limitation | [The project cannot guarantee authenticity for all community-submitted binaries.](privacy-advisories.md#ungoogled-chromium) |
 | [Vivaldi](https://vivaldi.com/features/) | Telemetry or logs | [Vivaldi retained the installation profile ID used in daily check-ins.](privacy-advisories.md#vivaldi) |
 | [Waterfox](https://www.waterfox.com/) | Data transfer | [New profiles use a split DNS service involving Fastly and Cloudflare by default.](privacy-advisories.md#waterfox) |
-| [Yandex Browser](https://browser.yandex.com/) | Sensitive use warning | [Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified.](privacy-advisories.md#yandex-browser) |
+| [Yandex Browser Lite](https://yandex.ru/support/browser-mobile-lite/ru/) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research under a jurisdiction-sensitive policy. Lite has not been tested here.](privacy-advisories.md#yandex-browser-lite) |
+| [Aurora Browser](https://auroraos.ru/applications/aurora_browser) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.](privacy-advisories.md#aurora-browser) |
+| [Loona Browser](https://loonabrowser.ru/) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.](privacy-advisories.md#loona-browser) |
+| [Orbitum](https://www.orbitum.com/ru/about/) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.](privacy-advisories.md#orbitum) |
+| [Rambler Nichrome](https://www.cnews.ru/news/line/rambler_vypustil_svoj_brauzer_na_osnove) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.](privacy-advisories.md#rambler-nichrome) |
+| [Sputnik Browser](https://www.company.rt.ru/press/news/d434438/) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research. The former update domain changed hands.](privacy-advisories.md#sputnik-browser) |
+| [Amigo](https://hi-tech.mail.ru/news/38926-amigo-vse/) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.](privacy-advisories.md#amigo) |
+| [Atom Browser](https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.](privacy-advisories.md#atom-browser) |
+| [URAN](https://forum.ucoz.ru/forum/41-67178-5) | Sensitive use warning | [Russian origin. Potentially unsafe for sensitive research where publisher jurisdiction matters. Editorial precaution.](privacy-advisories.md#uran) |
+| [Chromium-Gost](https://github.com/deemru/chromium-gost) | Sensitive use warning | [Potentially unsafe for sensitive research where Russian contributor ties matter. Community project. CryptoPro is a contributor, not the owner.](privacy-advisories.md#chromium-gost) |
+| [Yandex Browser](https://browser.yandex.com/) | Sensitive use warning | [Russian origin. Unsafe for sensitive research. Suspected spyware-like tracking on Android in 2025. Researchers report it stopped. Current builds unverified.](privacy-advisories.md#yandex-browser) |
 | [Zen](https://zen-browser.app/) | Data transfer | [Zen may contact external services at startup for updates, connectivity and browser services.](privacy-advisories.md#zen) |
 
 ## Antidetect browsers and profile tools

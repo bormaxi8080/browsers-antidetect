@@ -171,3 +171,20 @@ These checks cover published metadata and source only. They do not verify APK si
 Icons show the union of documented editions. Open the product profile for individual platform and runtime pairings. For historical releases, the icons describe past availability. For development builds, check the release channel before assuming general availability. Missing icons indicate insufficient edition data or an inapplicable field.
 
 For example, [Blisk](https://blisk.io/product) emulates mobile layouts on desktop hosts. [Lunascape](https://www.lunascape.org/en/download) lists both desktop and mobile apps. Its desktop beta engine evidence does not establish the engine used on mobile. For [Nyxt](https://nyxt.atlas.engineer/download), the catalog distinguishes GNU/Linux packages from ports under development.
+
+## Russian browser projects and editions
+
+[Filter by recorded country](https://browsers.osintech.dev/#catalog?group=browsers&country=Russia). The profile specifies whether the flag identifies an origin, publisher, team or contributor. The warnings below reflect a precaution for sensitive work where these ties matter. No new binaries were tested. The historical references document earlier editions and are not download recommendations.
+
+| Browser | Edition and provenance |
+| --- | --- |
+| [Yandex Browser Lite](https://yandex.ru/support/browser-mobile-lite/ru/) | Lightweight Android edition. The standard Android browser and Lite have separate package identities. [Country evidence](https://nic.yandex.com/contact/) |
+| [Aurora Browser](https://auroraos.ru/applications/aurora_browser) | Mobile browser for Aurora OS. The 2.2.0 release notes identify the target operating system. [Country evidence](https://auroraos.ru/about) |
+| [Loona Browser](https://loonabrowser.ru/) | Mobile browser also known as Luna. Its publisher posted a December 12 shutdown notice without a year. [Country evidence](https://www.loonabrowser.ru/legal/agreement) |
+| [Orbitum](https://www.orbitum.com/ru/about/) | Desktop browser with integrated social network features. Historical system requirements include Windows. [Country evidence](https://spark.ru/startup/orbitum) |
+| [Rambler Nichrome](https://www.cnews.ru/news/line/rambler_vypustil_svoj_brauzer_na_osnove) | Rambler browser generation launched in 2011 and subsequently known as Rambler Browser. [Country evidence](https://3dnews.ru/966085/svoyo-rodnoe-sravnitelniy-obzor-chetiryoh-rossiyskih-brauzerov) |
+| [Sputnik Browser](https://www.company.rt.ru/press/news/d434438/) | Former Rostelecom group browser. The original update domain changed hands. Use historical references only. [Country evidence](https://www.cnews.ru/news/top/2024-08-02_fsb_rekomendovala_prekratit) |
+| [Amigo](https://hi-tech.mail.ru/news/38926-amigo-vse/) | Social browser from Mail.ru Group. Historical reporting connects the earlier Internet@Mail.ru name with this line. [Country evidence](https://hi-tech.mail.ru/news/38926-amigo-vse/) |
+| [Atom Browser](https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po) | Desktop browser from Mail.ru Group, later VK. The Windows beta was announced in 2019. [Country evidence](https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po) |
+| [URAN](https://forum.ucoz.ru/forum/41-67178-5) | Browser associated with the uCoz site builder. The uCoz team confirmed that support had ended by June 2021. [Country evidence](https://www.ucoz.ru/details) |
+| [Chromium-Gost](https://github.com/deemru/chromium-gost) | Community Chromium derivative with contributions from CryptoPro specialists. CryptoPro disclaims ownership. [Country evidence](https://cryptopro.ru/contacts) |

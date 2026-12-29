@@ -69,6 +69,7 @@
   "web/assets/marks/automation/seleniumbase.png": "b83e7f64c3893ff4c8474c8457ba8433d07d618756bb920f20419c5389e43ddc",
   "web/assets/marks/automation/skyvern.png": "d0534cc9066ff205cbe31af1b07f8948c9e3a3138e2232f68d16857092dd8359",
   "web/assets/marks/automation/tandem-browser.png": "849d939c5c757f5710ab1064083310ee0216b41e5a54011d29dbbea751b599f2",
+  "web/assets/marks/browsers/amigo.png": "dfca25053de7f65a4d8d6fcc161261120858a5a8edc832de66a50f989729a0d8",
   "web/assets/marks/browsers/angelfish.svg": "fe56f87acc5b74f2a466ab5b14e63baea1533c87b5d40580638f76472c0c0559",
   "web/assets/marks/browsers/apple-safari.png": "789814c1e170886665f8c712a23ceb581fd57035e429b9eef02c28ab100f7325",
   "web/assets/marks/browsers/arc.svg": "7a5da10a38ffcaf16b8e8a4c9fcaecd7ea46b73ec30012b1f2031d427e765ff3",
@@ -134,6 +135,7 @@
   "web/assets/marks/browsers/ungoogled-chromium.png": "2ceae9280d2af883683e1969b31cec3c8af57c77a34959c4fad99cdb7ccfdfbb",
   "web/assets/marks/browsers/vivaldi.png": "d0bb7ef3165d4b0736da3314d25e41f78ce431ce3badd8654483b55628cdbf4f",
   "web/assets/marks/browsers/waterfox.png": "d2f442b5a2e984e795efecf6714ab828e42785ff10652336fd3cf31914658cdf",
+  "web/assets/marks/browsers/yandex-browser-lite.png": "7fa5f6162d180d3ab0a3e7f18d126a5b34eada05fcd8d9c88f0d36967cbc1da6",
   "web/assets/marks/browsers/yandex-browser.png": "72a169236b68d9b42493f14c1f1f42fd4f71bd0efde6ca24c6cdeb2c57f7ed74",
   "web/assets/marks/browsers/zen.svg": "090a9ce0283dc66359be584bd1db9227faf4f15fc666f261759852e2519c7c68",
   "web/assets/marks/cloud-browsers/browser-lol.png": "04c27f11b1de534af27591106ac814324763104ac63c2cf77dbb4cb654919a89",
@@ -210,7 +212,7 @@
   "web/assets/marks/scraping/trafilatura.png": "0fb40d18a517110d1e7c3c249a5d5574bb9c495f26cf4ffc605aa5fd286e95e2",
   "web/assets/marks/scraping/xberg.png": "d3fa54ee3e77b4befe93692ea75c5356de01cc29b71f1175feeebf92b1bdddc9",
   "web/assets/marks/scraping/zapier.ico": "733fdd5c9e5b3020cbae07b0f9f6b0e21653b4975b400f8fe230c2a4e10f931a",
-  "web/assets/platforms.svg": "a3f03ec18dbc5f65054386e063b860a1c089b40b31e4763c045da20893eb0495",
+  "web/assets/platforms.svg": "7966047372d54c22ccf2600dcf85102d8e1466357de18ad60c87be806d6a2a3f",
   "web/assets/rom-LICENSE.txt": "8a9bbceb93602dfb736d08c6a1a9133bf9304f132c9c3d4f393a189f58928ddb",
   "web/brand.svg": "58a87c8e5b197952de7a0b67feb8c51484172fc4f25266d59a53598ed4cdf177"
 }

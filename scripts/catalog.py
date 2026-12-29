@@ -56,7 +56,7 @@ def plain(value):
             and not re.search(r"[\r\n|\[\]<>]", value))
 
 
-PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS"}
+PLATFORMS = {"Windows", "macOS", "Linux", "Android", "iOS", "iPadOS", "Docker", "Web", "ChromeOS", "Aurora OS"}
 COUNTRIES = {'us': 'United States', 'gb': 'United Kingdom', 'jp': 'Japan', 'de': 'Germany', 'ru': 'Russia', 'fr': 'France', 'ca': 'Canada', 'nl': 'Netherlands', 'no': 'Norway', 'hu': 'Hungary', 'kr': 'South Korea', 'cz': 'Czechia', 'ua': 'Ukraine'}
 COUNTRY_FIELDS = {"country", "countryCode", "countryBasis", "countryEntity", "countrySource", "countryReviewed"}
 DETAIL_KEYS = COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
@@ -81,7 +81,7 @@ def check_details(info, label):
         require(COUNTRY_FIELDS <= info.keys() and info["countryCode"] in COUNTRIES
                 and info["country"] == COUNTRIES[info["countryCode"]]
                 and info["countryBasis"] in ("Headquarters", "Registration", "Publisher address",
-                                             "Project origin", "Developer base")
+                                             "Project origin", "Developer base", "Contributor address")
                 and plain(info["countryEntity"]) and source_url(info["countrySource"])
                 and dt.date.fromisoformat(info["countryReviewed"]) <= dt.datetime.now(ZoneInfo("Asia/Almaty")).date(),
                 f"{label} invalid country evidence")

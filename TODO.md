@@ -2,6 +2,12 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## Browser provenance follow-up
+
+- [ ] Confirm the Loona shutdown year, Orbitum maintenance status, the last Rambler build and the Atom end date from publisher archives. Check whether Internet@Mail.ru warrants a separate edition record.
+- [ ] Check upstream licenses and current distribution for Aurora Browser and Chromium-Gost. Seek independent project-origin evidence before broadening the latter’s contributor attribution. Keep binary and network testing separate from these editorial precautions.
+- [ ] Verify remaining product marks in the artwork review queue.
+
 ## Publisher countries
 
 - [x] Add source-backed publisher country flags to compact cards and full profiles. Show the organization and evidence, preserve ambiguity for international projects and distinguish publisher location from ownership, user jurisdiction and hosting.

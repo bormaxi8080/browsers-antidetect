@@ -143,7 +143,7 @@ function platforms(r, expanded = false) {
   return `<div class="platforms" role="group" aria-label="Documented platforms">
     ${expanded ? "<strong>Documented platforms</strong>" : ""}
     ${names.map(name => `<span title="${h(name)}" ${expanded ? "" : `role="img" aria-label="${h(name)}"`}>
-      <svg aria-hidden="true"><use href="assets/platforms.svg#${h(name)}"></use></svg>${expanded ? h(name) : ""}</span>`).join("")}</div>`
+      <svg aria-hidden="true"><use href="assets/platforms.svg#${h(name.replaceAll(" ", "-"))}"></use></svg>${expanded ? h(name) : ""}</span>`).join("")}</div>`
 }
 
 function lifecycle(r, expanded = false) {
