@@ -121,13 +121,13 @@ logos:
     sha256: d0bb7ef3165d4b0736da3314d25e41f78ce431ce3badd8654483b55628cdbf4f
     usage: identification
   arc:
-    format: png
-    source: "https://arc.net/favicon.png"
-    reviewed: "2026-12-16"
-    sha256: 2e6881ee4ea7b22e3bdd97f2432b7ce5bb3e3d5bbbdb5457a4a4f8b69a43e7bd
+    format: svg
+    source: "https://arc.net/farewell/assets/arc-logo/line.svg"
+    reviewed: "2026-12-29"
+    sha256: 7a5da10a38ffcaf16b8e8a4c9fcaecd7ea46b73ec30012b1f2031d427e765ff3
     usage: identification
-    plate: light
-    note: "Original Arc publisher favicon from the farewell site. Do not substitute Dia."
+    plate: dark
+    note: "Arc outline from the publisher farewell page on a dark plate."
   basilisk:
     format: png
     source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/basilisk/basilisk_128x128.png"
@@ -485,12 +485,12 @@ logos:
     plate: light
   morelogin:
     format: png
-    source: "https://www.morelogin.com/favicon.png"
-    reviewed: "2026-12-16"
-    sha256: 801dce2e2004684e651bccce4d515d70b2ba37bc066b1b033e8dae9f018b62b4
+    source: "https://www.morelogin.com/blog/images/app/vs/logo/morelogin.png"
+    reviewed: "2026-12-29"
+    sha256: 36797581fbe9f6c8461c3f45179e742156920d5482b6eae6a0ab7be13d8e5d16
     usage: identification
     plate: light
-    note: "Small publisher favicon. Retain until a higher resolution symbol is verified."
+    note: "Standalone product mark from the MoreLogin comparison pages."
   multilogin:
     format: png
     source: "https://multilogin.com/apple-touch-icon.png"
@@ -899,13 +899,13 @@ logos:
     usage: identification
     plate: dark
   lxml:
-    format: ico
-    source: "https://lxml.de/favicon.ico"
-    reviewed: "2026-12-16"
-    sha256: e5aa148a57698c6cb60b0512951782c3e37bcb07126d414db18f6b33127d58f0
+    format: png
+    source: "https://lxml.de/python-xml-title.png"
+    reviewed: "2026-12-29"
+    sha256: d933ecda7d4e4bc54f363e8ee6b45c82d1a55daaec75fac823ba201f15bf03f6
     usage: identification
     plate: light
-    note: "Small publisher favicon. Prefer a larger upstream version if available."
+    note: "Python and XML artwork from the project home page."
   cuawright:
     format: svg
     source: "https://raw.githubusercontent.com/microsoft/CUAWright/35dbcf389ce2d9a77eb22f539c79a1274ea53559/assets/cuawright_logo.svg"
@@ -1003,11 +1003,11 @@ logos:
     note: "Chrome product mark for the official release blog, matching its small Chrome favicon."
   chrome-versionhistory-api:
     format: png
-    source: "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/chrome/images/favicon.png"
-    reviewed: "2026-12-27"
-    sha256: c6e9fee6fd1bc692a208ebc30f93eb9aa5fc2e91133e7d15ebfad9cc27400a24
+    source: "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/chrome/images/touchicon-180.png"
+    reviewed: "2026-12-29"
+    sha256: 9eea8621e2dc7aa1985ad9124b3f16d301d2e891e3c849166a3119c8ef30a64c
     usage: identification
-    note: "Chrome for Developers favicon on the VersionHistory API reference, shared across Chrome developer documentation."
+    note: "Chrome for Developers touch icon shared across developer documentation."
   chromium-dash:
     format: png
     source: "https://www.gstatic.com/images/branding/product/2x/chrome_chromium_96dp.png"
@@ -1090,13 +1090,13 @@ logos:
     note: "Official site icon for Startpage."
 
   google-search:
-    format: ico
-    source: "https://www.google.com/favicon.ico"
-    reviewed: "2026-12-27"
-    sha256: 6da5620880159634213e197fafca1dde0272153be3e4590818533fab8d040770
+    format: png
+    source: "https://www.google.com/images/branding/googleg/1x/googleg_standard_color_128dp.png"
+    reviewed: "2026-12-29"
+    sha256: 5b95eed86b7603081f22edd5da01de4c028b118b20885793b9b3ad5f6cbe1e71
     usage: identification
     plate: light
-    note: "Official site icon for Google Search."
+    note: "Google G from the official branding assets for Google Search."
 
   bing:
     format: png

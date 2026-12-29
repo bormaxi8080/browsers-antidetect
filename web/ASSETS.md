@@ -47,10 +47,14 @@ On 27 December we reviewed the 44 entries with topic symbols in [the previous re
 | Chromium Dash | Google's [application manifest](https://chromiumdash.appspot.com/static/manifest.json) supplies the 192 px Chromium icon. |
 | Firefox Release Calendar | [What Train Is It Now](https://whattrainisitnow.com/calendar/) publishes its own train icon. |
 | Firefox release archive | [Mozilla's release archive](https://www.firefox.com/en-US/releases/) declares the Firefox product icon. |
-| Chrome VersionHistory API | The [API reference](https://developer.chrome.com/docs/web-platform/versionhistory/reference) uses the Chrome for Developers favicon. |
+| Chrome VersionHistory API | The [API reference](https://developer.chrome.com/docs/web-platform/versionhistory/reference) uses the Chrome for Developers touch icon. |
 | Chrome for Testing data files | The [project repository](https://github.com/GoogleChromeLabs/chrome-for-testing) displays the Test badge. Reuse the catalog's static PNG for that product. |
 | Chrome Releases | The [release blog](https://chromereleases.googleblog.com/) uses a 16 px Chrome favicon. Use the existing higher-resolution Google Chrome mark. |
 | Microsoft Edge and Safari release notes | Use each browser's existing mark to identify the product covered by the publisher's release notes. |
+
+## Small image review
+
+Use the white Arc outline on a dark plate in both themes. MoreLogin (203 × 200), Google Search (128 × 128) and Chrome developer documentation (180 × 180) use publisher PNGs. The lxml project illustration (128 × 76) keeps its original aspect ratio. The [registry](../data/icons.yaml) records the exact source files and hashes. No raster file was upscaled.
 
 ## 29 December 2026 follow-up
 

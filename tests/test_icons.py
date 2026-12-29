@@ -20,6 +20,19 @@ class IconTests(unittest.TestCase):
             else:
                 self.assertNotIn("src", icon)
 
+    def test_small_icon_upgrades(self):
+        logos = self.registry["logos"]
+        self.assertEqual((logos["arc"]["format"], logos["arc"]["plate"]), ("svg", "dark"))
+        for key in ("morelogin", "lxml", "google-search", "chrome-versionhistory-api"):
+            with self.subTest(key=key):
+                self.assertEqual(logos[key]["format"], "png")
+                path, = icons.MARKS.glob(f"*/{key}.png")
+                header = path.read_bytes()
+                width = int.from_bytes(header[16:20], "big")
+                height = int.from_bytes(header[20:24], "big")
+                self.assertGreaterEqual(max(width, height), 88)
+                self.assertGreaterEqual(min(width, height), 44)
+
     def test_invalid_registrations(self):
         for data in [{"format": "../png"}, {"source": "javascript:void(0)"},
                      {"sha256": "0" * 64}, {"plate": "red"}]:
