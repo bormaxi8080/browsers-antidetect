@@ -10,7 +10,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import database, privacy, release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
+from scripts import backlog, database, privacy, release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
 from scripts.discovery import directories
 from scripts.directory import publish_directory, social_preview
 
@@ -115,16 +115,19 @@ def dataset():
         if refs:
             row["conflictSources"] = refs
     baseline = None
+    trend = []
     changes = []
     for path in sorted((ROOT / "reports").glob("*/catalog-*.json"), reverse=True):
         snapshot = json.loads(path.read_text())
         if snapshot["version"] == history[1]["version"]:
             baseline = snapshot.copy()
-        snapshot.pop("documented")
+        trend.append(dict(version=snapshot["version"], date=snapshot["date"],
+                          resources=snapshot["after"], documented=sum(map(len, snapshot.pop("documented").values()))))
         changes.append(snapshot)
     changes.sort(key=lambda item: tuple(map(int, item["version"].split("."))), reverse=True)
     catalog.require(baseline is not None, "Missing previous release coverage snapshot")
-    return {"audit": quality.audit(records, baseline, version, as_of), "changes": changes, "schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
+    return {"backlog": backlog.compile_register(records, version, as_of, trend),
+            "audit": quality.audit(records, baseline, version, as_of), "changes": changes, "schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
             "columns": FIELDS, "records": records, "directories": directories.load({r["id"]: r for r in records})}
 
 
@@ -356,6 +359,7 @@ def assemble(out):
     downloads = out / "downloads"
     downloads.mkdir()
     write_json(downloads / "catalog.json", data)
+    write_json(downloads / "backlog.json", data["backlog"])
     write_json(downloads / "privacy.json", privacy.export(data["records"]))
     write_json(downloads / "directories.json", data["directories"])
     write_json(downloads / "changes.json", data["changes"])
