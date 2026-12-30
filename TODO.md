@@ -312,7 +312,9 @@ Proposed milestones. Verify each product against primary sources, check reposito
 - [x] 1.85.0 — Evaluate scheduled GitHub Actions after checking permissions. Consider daily update checks, weekly sitemap and changed-page discovery, monthly full comparisons and link checks. Add caching, retry windows, snapshot diffs and review gates. Never publish candidates automatically.
 - [ ] Review the first scheduled weekly and monthly reports for cache misses, archive rotation, rate limits and sitemap coverage. Verify changed dates and source ownership manually. Revisit text-only changes and new feed formats before expanding the metadata comparison. Keep the 36 remaining release leads in the [review queue](reports/discovery/updates.md).
 - [ ] Investigate the eight proxy entries separately for provenance, jurisdiction and privacy evidence before considering inclusion.
-- [ ] Review related directories independently, starting with [Best Antidetect Browser](https://bestantidetectbrowser.com/), then [CloudPhoneNav](https://cloudphonenav.com/), [Useful MCP Hub](https://usefulmcphub.com/), [ProxyVendors](https://proxyvendors.com/), [SocialKit](https://socialkitlist.com/) and [SEO GEO Nav](https://seogeonav.com/).
+- [ ] Verify AntiDetect Rank ownership and any permission for broader reuse before considering automation. Recheck terms for each directory independently.
+- [ ] Confirm FlashID publisher and edition, DuoPlus browser scope, CloakBrowser vs Manager, current Browserbase MCP upstream and Screaming Frog free limits. Keep cloud phones separate from desktop products. Check hosted Nu availability and higher-resolution artwork. Seek dedicated marks for MarkItDown MCP and Rich Results Test.
+- [x] [Review related directories independently](reports/discovery/directories.md), starting with [Best Antidetect Browser](https://bestantidetectbrowser.com/), then [CloudPhoneNav](https://cloudphonenav.com/), [Useful MCP Hub](https://usefulmcphub.com/), [ProxyVendors](https://proxyvendors.com/), [SocialKit](https://socialkitlist.com/) and [SEO GEO Nav](https://seogeonav.com/).
 
 ### Other source reviews
 
@@ -656,6 +658,13 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Cloudflare Browser Run](https://developers.cloudflare.com/browser-rendering/) — How long are rendered results and request logs retained?
 - [ ] [Selenium Grid](https://www.selenium.dev/documentation/grid/) — How are node profiles cleaned between sessions?
 - [ ] [Moon](https://aerokube.com/moon/latest/) — Which artifacts remain on persistent cluster volumes?
+- [ ] [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) — Which audit artifacts retain the tested URL or page content?
+- [ ] [PageSpeed Insights](https://pagespeed.web.dev/) — How long are submitted URLs and reports available?
+- [ ] [Rich Results Test](https://search.google.com/test/rich-results) — How long does Google retain submitted code samples?
+- [ ] [Schema Markup Validator](https://validator.schema.org/) — How are pasted samples retained by the hosted validator?
+- [ ] [Nu Html Checker](https://validator.github.io/validator/) — Which local reports include source fragments?
+- [ ] [lychee](https://lychee.cli.rs/) — Which destination URLs appear in shared build logs?
+- [ ] [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) — Which converted file contents reach the configured model provider?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

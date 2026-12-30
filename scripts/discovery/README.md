@@ -45,3 +45,7 @@ Check the original source and the publisher before proposing edits. Repeat the m
 The cache holds IDs, fingerprints and a retry timestamp. A cold cache repeats all detail requests on the next survey. An HTTP error stops collection and preserves the previous snapshot. Wait at least one hour or the longer Retry-After interval. Check the last failure before a manual retry if the cache was evicted. A deferred run has no report. Failures, malformed pages and robots exclusions require inspection.
 
 For a local read-only comparison run `python -m scripts.discovery.watch daily --cache reports/generated/watch --report reports/generated/discovery.json` after creating the reports/generated directory. Replace daily with weekly or monthly to expand the scope. Review access rules first.
+
+## External directories
+
+Edit selected decisions in `data/discovery/directories.json` after reading each directory's current terms, attribution, operator and commercial disclosures. Use the direct upstream site for product facts. Compare publisher, repository and edition before assigning an existing ID. Keep unsupported leads in TODO. Run `python -m scripts.discovery.directories --write` to refresh the report and omit the flag to verify it. This offline process has no feed, paid API or scheduled requests.

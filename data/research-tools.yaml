@@ -1413,3 +1413,121 @@
     captureSchedule: Built-in (eligible plans)
     changeDetection: Unverified
     captureNotes: Full-page PDF produces one tall page. A job completion email alone does not establish change detection.
+
+- id: lighthouse
+  name: Lighthouse
+  category: Page audit
+  website: https://developer.chrome.com/docs/lighthouse/overview
+  github: https://github.com/GoogleChrome/lighthouse
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Run page audits in Chrome DevTools or from the command line to identify performance and accessibility issues.
+    sources:
+    - https://developer.chrome.com/docs/lighthouse/overview
+    - https://github.com/GoogleChrome/lighthouse
+    model: Open source
+    repositoryScope: Project repository
+    releases: https://github.com/GoogleChrome/lighthouse/releases
+
+- id: pagespeed-insights
+  name: PageSpeed Insights
+  category: Page audit
+  website: https://pagespeed.web.dev/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Compare a Lighthouse lab run with available field data for a page or origin.
+    sources:
+    - https://pagespeed.web.dev/
+    - https://developers.google.com/speed/docs/insights/v5/about
+
+- id: rich-results-test
+  name: Rich Results Test
+  category: Markup validation
+  website: https://search.google.com/test/rich-results
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Check a URL or code sample for structured data eligible for Google rich results.
+    sources:
+    - https://search.google.com/test/rich-results
+    - https://developers.google.com/search/docs/appearance/structured-data
+
+- id: schema-validator
+  name: Schema Markup Validator
+  category: Markup validation
+  website: https://validator.schema.org/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: Schema.org
+    summary: Check Schema.org structured data independently of search engine eligibility rules.
+    sources:
+    - https://validator.schema.org/
+    - https://schema.org/docs/validator.html
+
+- id: vnu
+  name: Nu Html Checker
+  category: Markup validation
+  website: https://validator.github.io/validator/
+  github: https://github.com/validator/validator
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: Validator project
+    summary: Check HTML, CSS and SVG locally using the command-line checker.
+    sources:
+    - https://validator.github.io/validator/
+    - https://github.com/validator/validator
+    model: Open source
+    repositoryScope: Project repository
+    releases: https://github.com/validator/validator/releases
+
+- id: lychee
+  name: lychee
+  category: Link checking
+  website: https://lychee.cli.rs/
+  github: https://github.com/lycheeverse/lychee
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: lycheeverse
+    summary: Check links in Markdown and HTML from the command line or in continuous integration.
+    sources:
+    - https://lychee.cli.rs/
+    - https://github.com/lycheeverse/lychee
+    - https://lychee.cli.rs/guides/cli/
+    model: Open source
+    repositoryScope: Project repository
+    releases: https://github.com/lycheeverse/lychee/releases

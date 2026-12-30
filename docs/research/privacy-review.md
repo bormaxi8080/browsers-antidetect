@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 537 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 544 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 260 |
+| Open question | 267 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -110,6 +110,13 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Cloudflare Browser Run](https://developers.cloudflare.com/browser-rendering/) | Open question | How long are rendered results and request logs retained? |
 | [Selenium Grid](https://www.selenium.dev/documentation/grid/) | Open question | How are node profiles cleaned between sessions? |
 | [Moon](https://aerokube.com/moon/latest/) | Open question | Which artifacts remain on persistent cluster volumes? |
+| [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) | Open question | Which audit artifacts retain the tested URL or page content? |
+| [PageSpeed Insights](https://pagespeed.web.dev/) | Open question | How long are submitted URLs and reports available? |
+| [Rich Results Test](https://search.google.com/test/rich-results) | Open question | How long does Google retain submitted code samples? |
+| [Schema Markup Validator](https://validator.schema.org/) | Open question | How are pasted samples retained by the hosted validator? |
+| [Nu Html Checker](https://validator.github.io/validator/) | Open question | Which local reports include source fragments? |
+| [lychee](https://lychee.cli.rs/) | Open question | Which destination URLs appear in shared build logs? |
+| [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) | Open question | Which converted file contents reach the configured model provider? |
 | [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) | Open question | Which current builds share storage with the system browser? |
 | [Instagram In-App Browser](https://help.instagram.com/1076828371437103/) | Open question | Do current iOS and Android builds handle external links and cookies differently? |
 | [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) | Open question | Which implementation handles links on each current platform? |

@@ -1406,3 +1406,24 @@
     releases: https://github.com/vitest-dev/vitest/releases
     repositoryScope: Vitest repository including Browser Mode
     homepage: https://vitest.dev/
+
+- id: markitdown-mcp
+  name: MarkItDown MCP
+  category: MCP server
+  website: https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp
+  github: https://github.com/microsoft/markitdown
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: Connect a trusted local MCP client to MarkItDown to convert supported documents to Markdown.
+    sources:
+    - https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp
+    - https://github.com/microsoft/markitdown
+    model: Open source
+    repositoryScope: MarkItDown repository including the MCP package
+    releases: https://github.com/microsoft/markitdown/releases

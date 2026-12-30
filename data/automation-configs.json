@@ -1005,5 +1005,16 @@
       "source": "https://aerokube.com/moon/latest/",
       "reviewed": "2026-12-30"
     }
+  ],
+  "markitdown-mcp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "MCP"
+      ],
+      "compatibility": "Trusted local clients and supported document formats",
+      "source": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+      "reviewed": "2026-12-30"
+    }
   ]
 }

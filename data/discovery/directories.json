@@ -1,0 +1,376 @@
+[
+  {
+    "name": "AntiDetect Rank",
+    "url": "https://bestantidetectbrowser.com/",
+    "reviewed": "2026-12-30",
+    "operator": "Unconfirmed",
+    "scope": "Browser profiles and desktop editions. Best Antidetect Browser is the domain name.",
+    "bias": "Vendor descriptions and selected placements precede alphabetical listings. No independent fingerprint benchmark. Referral commissions disclosed.",
+    "terms": "Disclosure explains paid links. Avoid outbound redirects.",
+    "policies": [
+      "https://bestantidetectbrowser.com/about/",
+      "https://bestantidetectbrowser.com/disclosure/"
+    ],
+    "logo": {
+      "path": "assets/discovery/bestantidetectbrowser.png",
+      "source": "https://bestantidetectbrowser.com/apple-touch-icon.png?v=7d84aa50b478",
+      "sha256": "36c58635cd29cfd9bc4b9d0c59209aadc3172b6d1222c93e56cf6563e5dbf599"
+    },
+    "decisions": [
+      {
+        "label": "AdsPower",
+        "path": "/browsers/adspower/",
+        "status": "existing",
+        "target": "adspower",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "AliasMode",
+        "path": "/browsers/aliasmode/",
+        "status": "existing",
+        "target": "aliasmode",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "Camoucat",
+        "path": "/browsers/camoucat/",
+        "status": "existing",
+        "target": "camoucat",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "Dolphin Anty",
+        "path": "/browsers/dolphin-anty/",
+        "status": "existing",
+        "target": "dolphin-anty",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "Donut Browser",
+        "path": "/browsers/donut-browser/",
+        "status": "existing",
+        "target": "donut-browser",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "GoLogin",
+        "path": "/browsers/gologin/",
+        "status": "existing",
+        "target": "gologin",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "Incogniton",
+        "path": "/browsers/incogniton/",
+        "status": "existing",
+        "target": "incogniton",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "Kameleo",
+        "path": "/browsers/kameleo/",
+        "status": "existing",
+        "target": "kameleo",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "MoreLogin",
+        "path": "/browsers/morelogin/",
+        "status": "existing",
+        "target": "morelogin",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "Multilogin",
+        "path": "/browsers/multilogin/",
+        "status": "existing",
+        "target": "multilogin",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "SessionBox",
+        "path": "/browsers/sessionbox/",
+        "status": "existing",
+        "target": "sessionbox",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "Octo Browser",
+        "path": "/browsers/octobrowser/",
+        "status": "existing",
+        "target": "octo-browser",
+        "reason": "Same browser product."
+      },
+      {
+        "label": "CloakBrowser",
+        "path": "/browsers/cloakbrowser/",
+        "status": "related",
+        "target": "cloakbrowser-manager",
+        "reason": "Manager identity requires separate evidence."
+      },
+      {
+        "label": "FlashID",
+        "path": "/browsers/flashid/",
+        "status": "held",
+        "target": null,
+        "reason": "Confirm edition and publisher."
+      }
+    ]
+  },
+  {
+    "name": "CloudPhoneNav",
+    "url": "https://cloudphonenav.com/",
+    "reviewed": "2026-12-30",
+    "operator": "Northleaf Studio",
+    "scope": "Remote Android phones and device labs.",
+    "bias": "Fixed editorial order and referral commissions. Link checks can be newer than product research.",
+    "terms": "Disclosure covers referrals. Check product scope with the provider.",
+    "policies": [
+      "https://cloudphonenav.com/about/",
+      "https://cloudphonenav.com/disclosure/"
+    ],
+    "logo": {
+      "path": "assets/discovery/cloudphonenav.png",
+      "source": "https://cloudphonenav.com/apple-touch-icon.png",
+      "sha256": "94b333193324023a09c388311ebe8bf2ae9ca7cc1e284ab518115b121538c778"
+    },
+    "decisions": [
+      {
+        "label": "MoreLogin cloud phone",
+        "path": "/products/morelogin/",
+        "status": "related",
+        "target": "morelogin",
+        "reason": "A cloud phone differs from the desktop browser."
+      },
+      {
+        "label": "GoLogin cloud phone",
+        "path": "/products/gologin/",
+        "status": "related",
+        "target": "gologin",
+        "reason": "A cloud phone differs from the desktop browser."
+      },
+      {
+        "label": "Multilogin cloud phone",
+        "path": "/products/multilogin/",
+        "status": "related",
+        "target": "multilogin",
+        "reason": "A cloud phone differs from the desktop browser."
+      },
+      {
+        "label": "BrowserStack App Live",
+        "path": "/products/browserstack/",
+        "status": "related",
+        "target": "browserstack",
+        "reason": "Mobile testing differs from Automate."
+      },
+      {
+        "label": "DuoPlus",
+        "path": "/products/duoplus/",
+        "status": "held",
+        "target": null,
+        "reason": "Identify a distinct browser edition."
+      }
+    ]
+  },
+  {
+    "name": "Useful MCP Hub",
+    "url": "https://usefulmcphub.com/",
+    "reviewed": "2026-12-30",
+    "operator": "Northleaf Studio",
+    "scope": "MCP servers and hosted integrations.",
+    "bias": "A connector listing does not establish who maintains its implementation.",
+    "terms": "Service terms address account authorization. No connections or account access used.",
+    "policies": [
+      "https://usefulmcphub.com/about",
+      "https://usefulmcphub.com/terms"
+    ],
+    "logo": {
+      "path": "assets/discovery/usefulmcphub.png",
+      "source": "https://usefulmcphub.com/logo192.png?v=2",
+      "sha256": "cfc7db1b2ffaf4b38a55cca7a35227cfb12bc924bf4ad00a44744f330710da0e"
+    },
+    "decisions": [
+      {
+        "label": "Microsoft Playwright MCP",
+        "path": "/mcp/playwright/",
+        "status": "existing",
+        "target": "microsoft-playwright-mcp",
+        "reason": "Microsoft repository, distinct from ExecuteAutomation."
+      },
+      {
+        "label": "Chrome DevTools MCP",
+        "path": "/mcp/chrome-devtools-mcp/",
+        "status": "existing",
+        "target": "chrome-devtools-mcp",
+        "reason": "Matches the upstream MCP server."
+      },
+      {
+        "label": "Browserbase MCP",
+        "path": "/mcp/browserbase/",
+        "status": "held",
+        "target": null,
+        "reason": "Check current implementation against the archived example."
+      },
+      {
+        "label": "Firecrawl MCP",
+        "path": "/mcp/firecrawl/",
+        "status": "related",
+        "target": "firecrawl",
+        "reason": "Connector and underlying service have different scopes."
+      },
+      {
+        "label": "MarkItDown MCP",
+        "path": "/mcp/markitdown-mcp/",
+        "status": "added",
+        "target": "markitdown-mcp",
+        "reason": "Microsoft documents a separate MCP package."
+      }
+    ]
+  },
+  {
+    "name": "ProxyVendors",
+    "url": "https://proxyvendors.com/",
+    "reviewed": "2026-12-30",
+    "operator": "Northleaf Studio",
+    "scope": "Provider billing models and adjacent browser listings.",
+    "bias": "Referral and sponsored placements. Published comparisons do not measure performance under controlled conditions.",
+    "terms": "Read methodology and disclosure. Skip API and random routes.",
+    "policies": [
+      "https://proxyvendors.com/about",
+      "https://proxyvendors.com/disclosure",
+      "https://proxyvendors.com/methodology"
+    ],
+    "logo": {
+      "path": "assets/discovery/proxyvendors.png",
+      "source": "https://proxyvendors.com/assets/vca73b63c329a/brand/apple-touch-icon.png",
+      "sha256": "ebd6e88a3c82854b35deda43e7c2d5ba0f890c48db4b0203bbfc259e22e1d7e0"
+    },
+    "decisions": [
+      {
+        "label": "AdsPower",
+        "path": "/browsers",
+        "status": "existing",
+        "target": "adspower",
+        "reason": "Already listed under the same browser brand."
+      },
+      {
+        "label": "GoLogin",
+        "path": "/browsers",
+        "status": "existing",
+        "target": "gologin",
+        "reason": "Already listed under the same browser brand."
+      },
+      {
+        "label": "Multilogin",
+        "path": "/browsers",
+        "status": "existing",
+        "target": "multilogin",
+        "reason": "Already listed under the same browser brand."
+      }
+    ]
+  },
+  {
+    "name": "SocialKit",
+    "url": "https://socialkitlist.com/",
+    "reviewed": "2026-12-30",
+    "operator": "Northleaf Studio",
+    "scope": "Scheduling and social publishing tools.",
+    "bias": "Editorial picks, estimated traffic and affiliate links. Translations may be machine assisted.",
+    "terms": "Affiliate disclosure covers commercial relationships. Use original language pages.",
+    "policies": [
+      "https://socialkitlist.com/about/",
+      "https://socialkitlist.com/affiliate-disclosure/"
+    ],
+    "logo": {
+      "path": "assets/discovery/socialkitlist.svg",
+      "source": "https://socialkitlist.com/favicon.svg",
+      "sha256": "535b1ed5a46c2a0fbde528ad93c7fcc4d2c90a3fff40ae3d8da127afc2e183cd"
+    },
+    "decisions": [
+      {
+        "label": "Buffer",
+        "path": "/tools/buffer/",
+        "status": "excluded",
+        "target": null,
+        "reason": "Social scheduling falls outside browser research."
+      }
+    ]
+  },
+  {
+    "name": "SEO GEO Nav",
+    "url": "https://seogeonav.com/",
+    "reviewed": "2026-12-30",
+    "operator": "Northleaf Studio",
+    "scope": "Search visibility, page audits and validation.",
+    "bias": "Commissions and tracked redirects. Translations can introduce naming differences.",
+    "terms": "Affiliate notice covers referral tracking. Use direct publisher links.",
+    "policies": [
+      "https://seogeonav.com/about/",
+      "https://seogeonav.com/affiliate/",
+      "https://seogeonav.com/contact/"
+    ],
+    "logo": {
+      "path": "assets/discovery/seogeonav.svg",
+      "source": "https://seogeonav.com/favicon.svg",
+      "sha256": "dc7c29e040e355e6b601dd5fc102a3359b4c68fc7b0dcca875f335fe684874f2"
+    },
+    "decisions": [
+      {
+        "label": "Nightwatch",
+        "path": "/tools/nightwatch/",
+        "status": "excluded",
+        "target": null,
+        "reason": "Search rank tracking differs from Nightwatch.js browser tests."
+      },
+      {
+        "label": "Screaming Frog SEO Spider",
+        "path": "/tools/screaming-frog/",
+        "status": "held",
+        "target": null,
+        "reason": "Confirm feature limits of the free edition."
+      },
+      {
+        "label": "Lighthouse",
+        "path": "/tools/lighthouse/",
+        "status": "added",
+        "target": "lighthouse",
+        "reason": "Run page audits in Chrome DevTools or from the command line to identify performance and accessibility issues."
+      },
+      {
+        "label": "PageSpeed Insights",
+        "path": "/tools/pagespeed-insights/",
+        "status": "added",
+        "target": "pagespeed-insights",
+        "reason": "Compare a Lighthouse lab run with available field data for a page or origin."
+      },
+      {
+        "label": "Rich Results Test",
+        "path": "/tools/rich-results-test/",
+        "status": "added",
+        "target": "rich-results-test",
+        "reason": "Check a URL or code sample for structured data eligible for Google rich results."
+      },
+      {
+        "label": "Schema Markup Validator",
+        "path": "/tools/schema-validator/",
+        "status": "added",
+        "target": "schema-validator",
+        "reason": "Check Schema.org structured data independently of search engine eligibility rules."
+      },
+      {
+        "label": "Nu Html Checker",
+        "path": "/tools/vnu/",
+        "status": "added",
+        "target": "vnu",
+        "reason": "Check HTML, CSS and SVG locally using the command-line checker."
+      },
+      {
+        "label": "lychee",
+        "path": "/tools/lychee/",
+        "status": "added",
+        "target": "lychee",
+        "reason": "Check links in Markdown and HTML from the command line or in continuous integration."
+      }
+    ]
+  }
+]

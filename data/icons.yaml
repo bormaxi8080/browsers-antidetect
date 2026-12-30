@@ -3747,3 +3747,68 @@ logos:
     plate: light
     note: Google mark for the Google Research publication page, independent of the conference.
   beyond-the-crawl-www-2025: *research-google
+
+  lighthouse:
+    format: png
+    source: https://raw.githubusercontent.com/GoogleChrome/lighthouse/bae573ffaf7a096377d67e3d21f8cdaaf165a51d/assets/lighthouse-logo_128px.png
+    reviewed: '2026-12-30'
+    sha256: 9e9a625bf75aef77ee2f56481cbdeed6e85e0129d308618003b409a64deec155
+    usage: identification
+    plate: light
+    note: Original project site or project account mark.
+
+  pagespeed-insights:
+    format: png
+    source: https://www.gstatic.com/pagespeed/insights/ui/logo/favicon_48.png
+    reviewed: '2026-12-30'
+    sha256: f13baae8eacef452bdcf35fb54adca039f1352bb8da6b4b713fc886aec36f858
+    usage: identification
+    plate: light
+    note: Original project site or project account mark.
+
+  rich-results-test:
+    format: png
+    source: https://www.gstatic.com/search-console/scfe/favicon_128-285675eb17c90afa0fe2fbe32dd956bf.png
+    reviewed: '2026-12-30'
+    sha256: 108194e6ede9d87cd4264423dd2b9d9ee95fe7889c20cc33142aec2cc31e63a4
+    usage: identification
+    plate: light
+    note: Official parent or provider mark for Rich Results Test.
+    artwork: provider
+
+  schema-validator:
+    format: png
+    source: https://validator.schema.org/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 70d7f60914bd51273c34d0da576f9f588beb89766b54bb0a3bf9229825f3a1b6
+    usage: identification
+    plate: light
+    note: Original project site or project account mark.
+
+  vnu:
+    format: png
+    source: https://raw.githubusercontent.com/validator/validator/f695b15e900fe523120c068d5d1a1ad039d156a1/site/icon.png
+    reviewed: '2026-12-30'
+    sha256: 662b9a630e7350dd2daff3ee0b746668c9891ec28b8588f5f62e6770fba3aed5
+    usage: identification
+    plate: light
+    note: Original project site or project account mark.
+
+  lychee:
+    format: png
+    source: https://avatars.githubusercontent.com/u/74027027?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: 958012ad9335ab376985ffa599b0be794b15e3621c8c01f85dc172fc8a0c78f5
+    usage: identification
+    plate: light
+    note: Original project site or project account mark.
+
+  markitdown-mcp:
+    format: png
+    source: https://avatars.githubusercontent.com/u/6154722?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: d6d73954218d322c053140d71e1b16756e20da988663094d2485aea7f3c750b4
+    usage: identification
+    plate: light
+    note: Official parent or provider mark for MarkItDown MCP.
+    artwork: provider

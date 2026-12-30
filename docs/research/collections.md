@@ -59,3 +59,15 @@ Reviewed on 29 December 2026. These references answer limited questions about so
 | P033 | [ZennoPoster](https://docs.zennolab.com/en/zennoposter/Hello/what-is-zennoposter/) | ZennoLab documents workflow automation. Treat the workflow tool and its browser components as separate subjects. |
 | B001 | [360 Extreme Browser](https://browser.360totalsecurity.com/) | The publisher page linked a Windows installer numbered 22.3.5116.64 on 29 December 2026. The filename alone cannot establish its rendering engine, signature or update policy. |
 | B102 | [Wannabrowser](https://www.wannabrowser.net/) | The diagnostic displays response headers, body and links. Its browser labels refer to user agent strings. An HTML response cannot establish rendering compatibility. No query was submitted. |
+
+## Page checks and document conversion
+
+Use public examples or synthetic input when testing hosted validators. A successful markup check cannot predict search placement. For the selection process see the [directory review](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/discovery/directories.md).
+
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) — Run page audits in Chrome DevTools or from the command line to identify performance and accessibility issues.
+- [PageSpeed Insights](https://pagespeed.web.dev/) — Compare a Lighthouse lab run with available field data for a page or origin.
+- [Rich Results Test](https://search.google.com/test/rich-results) — Check a URL or code sample for structured data eligible for Google rich results.
+- [Schema Markup Validator](https://validator.schema.org/) — Check Schema.org structured data independently of search engine eligibility rules.
+- [Nu Html Checker](https://validator.github.io/validator/) — Check HTML, CSS and SVG locally using the command-line checker.
+- [lychee](https://lychee.cli.rs/) — Check links in Markdown and HTML from the command line or in continuous integration.
+- [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) — Connect a trusted local MCP client to MarkItDown to convert supported documents to Markdown.

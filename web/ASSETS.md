@@ -435,3 +435,5 @@ The Robot Framework Browser SVG has trailing spaces removed. Its shapes and colo
 Publication marks identify a venue or source. Papers from the same venue share one file. The PET Symposium avatar comes from the [official account](https://infosec.exchange/@PET_Symposium) linked from the [proceedings](https://petsymposium.org/popets/2026/). W3C, USENIX, RFC Editor and the NIST index use their original site icons. The NIST mark identifies the hosting index only.
 
 Google Research source pages use the official 128 px Google mark already reviewed for the catalog. The mark identifies the index, not the paper authors or conference.
+
+The six directory marks in `assets/discovery/` identify sources. Their original URLs and SHA-256 digests are recorded in `data/discovery/directories.json`. Product artwork uses the separate icon registry. Rich Results Test uses the Search Console mark and MarkItDown MCP uses Microsoft's account image.
