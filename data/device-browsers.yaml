@@ -2890,10 +2890,13 @@
     - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26351
     - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25910
     - https://www.sitekiosk.com/eu/software-downloads/
+    - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=24020
+    - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25784
     deviceFamily: Standalone kiosk terminals
     integration: Installable
     kioskType: Dedicated app
-    sessionControl: For the Windows Chrome skin, support documents logout through the logout button or screensaver activation. Closing a window alone may leave session data.
+    sessionControl: Classic Windows 9.8 guidance lists logout by button or screensaver for Chrome. Only IE offered logout on last window close. HTML5 storage cleanup uses temporary file deletion in Chrome and a separate DOM
+      storage option with restart in IE from 9.7.
     releases: https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/
 - id: kioware-classic
   name: KioWare Classic for Windows

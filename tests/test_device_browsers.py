@@ -378,3 +378,11 @@ class DeviceBrowserTests(unittest.TestCase):
         guide = (catalog.ROOT / "docs/browsers/device-browsers.md").read_text()
         self.assertIn("| Minimum / target API | 21 / 36 | 21 / 36 |", guide)
         self.assertIn("| Version code | 4000 | Unverified |", guide)
+
+    def test_sitekiosk_classic_cleanup_is_windows_specific(self):
+        details = self.rows["sitekiosk-classic"]["details"]
+        for article in ("24020", "25910", "25784"):
+            self.assertTrue(any(url.endswith("ArticleID=" + article) for url in details["sources"]))
+        for phrase in ("Windows 9.8", "Only IE", "temporary file deletion in Chrome", "restart in IE from 9.7"):
+            self.assertIn(phrase, details["sessionControl"])
+            self.assertNotIn(phrase, self.rows["sitekiosk-online"]["details"]["sessionControl"])

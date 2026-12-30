@@ -1248,3 +1248,12 @@ test("SureFox separates Play release notes from direct APK evidence", async ({pa
   await expect(page.locator("main")).toContainText("Google Play lists cache clearing after Android reboot")
   await expect(page.locator("main")).toContainText("Binary equivalence is unverified")
 })
+
+test("SiteKiosk Classic explains when the Windows skins clear storage", async ({page}) => {
+  await page.goto("./#resource/sitekiosk-classic")
+  const main = page.locator("main")
+  await expect(main).toContainText("Only IE offered logout on last window close")
+  await expect(main).toContainText("separate DOM storage option with restart")
+  await page.goto("./#resource/sitekiosk-online")
+  await expect(main).not.toContainText("Only IE offered logout on last window close")
+})

@@ -58,7 +58,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Compare an authorized Play installation of SureFox 16.00000 (base and any splits) with direct build 4000. Verify version code, signer lineage, WebView usage and cache behavior after reboot on each channel.
 - [x] Compare SureFox 3.25.1 metadata in the US, Germany and Japan against Apple’s regional engine rules.
 - [ ] Obtain a version-specific 42Gears statement or authorized build evidence for iPhone and iPad separately. Check the view class, engine and any regional entitlement for 3.25.1 or a named successor. Keep platform policy out of confirmed engine filters.
-- [ ] Check whether the selected SiteKiosk engine changes cleanup.
+- [x] Compare the documented logout triggers and HTML5 storage controls of the SiteKiosk Classic Windows Chrome and IE skins.
+- [ ] Test a named Classic Windows build per supported skin with synthetic data. Compare last-window close, logout, screensaver and restart. Record cookie, cache and DOM storage settings, then check cookies, HTTP cache, localStorage, IndexedDB and service worker caches where supported. Check Android separately.
 - [x] Trace the SiteKiosk Classic icon to the Android launcher resource in build 8554.
 - [x] Separate SiteKiosk Classic and KioWare Classic from the current product profiles.
 - [ ] Check SiteKiosk Classic Android maintenance separately from its sales cutoff. Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.

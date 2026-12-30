@@ -689,9 +689,22 @@ The storefront responses do not expose signed entitlements. Regional eligibility
 
 The catalog uses the Android 2.11 build 8554 launcher icon. The Windows installer has separate setup artwork.
 
-The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android uses the system WebView. New Android sales ended on September 15, 2026. Windows support ends on December 31, 2030. For the Windows Chrome skin, support documents logout through the logout button or screensaver activation. Closing a window alone may leave session data.
+The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android uses the system WebView. New Android sales ended on September 15, 2026. Windows support ends on December 31, 2030. Classic Windows 9.8 guidance lists logout by button or screensaver for Chrome. Only IE offered logout on last window close. HTML5 storage cleanup uses temporary file deletion in Chrome and a separate DOM storage option with restart in IE from 9.7.
 
 [Source 1](https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/) · [Source 2](https://www.sitekiosk.com/eu/sitekiosk-classic-android-version-history/) · [Source 3](https://www.sitekiosk.com/eu/news/sitekiosk-classic-pricing-portfolio-adjustments-2026/) · [Source 4](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26351) · [Source 5](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25910) · [Source 6](https://www.sitekiosk.com/eu/software-downloads/)
+
+#### Windows session cleanup by browser skin
+
+The [support response for 9.8 build 5779](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25910) distinguishes closing a window from ending a session. The [storage FAQ](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=24020) describes the settings that apply once logout runs.
+
+| Windows skin | How logout starts | How to configure HTML5 storage removal |
+| --- | --- | --- |
+| Chrome (Chromium) | Use the logout button or activate the screensaver. Closing the last window alone can leave the session open. | Keep **Delete Temporary Internet Files** enabled under Logout. The FAQ describes this as the default for new configurations. |
+| Internet Explorer, including Metro IE | The last window closing can trigger logout if configured. | From 9.7, enable the additional IE DOM storage deletion option under Logout. It requires a SiteKiosk restart. Earlier IE skins lack that switch. |
+
+[Support also documents cookie and temporary file deletion](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25784) by default on logout and screensaver activation. Cookie deletion can be disabled across sites. Check the saved configuration before relying on those defaults.
+
+These Windows instructions do not establish what survives on disk, whether IndexedDB or service worker caches are cleared, or whether server sessions are revoked. They do not cover Android WebView or SiteKiosk Online.
 
 ### KioWare Classic for Windows
 
