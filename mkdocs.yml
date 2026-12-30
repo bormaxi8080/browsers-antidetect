@@ -75,6 +75,7 @@ nav:
       - Scraping ecosystem: extraction/ecosystem.md
       - Research extensions: research/extensions.md
       - Web archiving: preservation/archiving.md
+      - Screenshots and rendering: preservation/screenshots.md
       - Change monitoring: preservation/monitoring.md
       - Content extraction: extraction/content.md
       - Research data formats: preservation/formats.md

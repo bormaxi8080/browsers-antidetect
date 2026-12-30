@@ -9,6 +9,8 @@ A researcher citing a paragraph needs a stable reference. A researcher investiga
 | Maintain a collection under your control | [ArchiveBox](https://archivebox.io/) and its [repository](https://github.com/ArchiveBox/ArchiveBox) | Check which outputs succeeded for each URL and who can access them. |
 | Evaluate a browser capture | [Browsertrix Crawler](https://crawler.docs.browsertrix.com/user-guide/qa/) | Compare text and screenshots on replay. Check the specific state behind the research claim. |
 
+[Compare screenshot APIs and PDF output](screenshots.md) before choosing a capture method.
+
 ## A two-part acceptance test
 
 Use the [bookmark exercise](../examples/bookmarks.html) locally. Keep the original file. Expand the first list, record its last link and save an image of the count. Reopen the file. The preview returns because the opening state is part of the program.

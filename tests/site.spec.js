@@ -1439,3 +1439,14 @@ test("crawler and parser profiles use local marks and link to the correct chapte
     }
   }
 })
+
+test("local capture control distinguishes viewport, document and expanded content", async ({page}) => {
+  await page.setViewportSize({width:800, height:480})
+  await page.goto("./guide/preservation/screenshots/")
+  await page.locator('article a[href$="examples/bookmarks.html"]').first().click()
+  const height = async fullPage => (await page.screenshot({fullPage, scale:"css"})).readUInt32BE(20)
+  expect(await height(false)).toBe(480)
+  const collapsed = await height(true)
+  await page.getByRole("button", {name:"Show 97 more"}).click()
+  expect(await height(true)).toBeGreaterThan(Math.max(480, collapsed))
+})

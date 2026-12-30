@@ -2,6 +2,8 @@
 
 A monitor reports a difference between two observations. A changed cookie prompt, a narrower window or an expanded list can explain that difference even when the publisher changed nothing.
 
+[Compare screenshot APIs and PDF output](screenshots.md) before choosing a capture method.
+
 ## Choose the comparison
 
 | Focus | Example | Evidence to retain |
