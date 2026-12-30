@@ -11,6 +11,8 @@ A protocol names a boundary between components. A report that says “tested thr
 
 References reviewed 15 December 2026. Specifications and implementation support can evolve at different rates.
 
+[CDP](../research/glossary.md#cdp) · [BiDi](../research/glossary.md#bidi) · [Browser context](../research/glossary.md#browser-context)
+
 ## Trace a single observation
 
 Consider a hypothetical assistant reading a list through an MCP server.

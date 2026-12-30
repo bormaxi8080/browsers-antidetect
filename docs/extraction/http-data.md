@@ -2,6 +2,8 @@
 
 Start with a known URL and a question about its response. Record the status, final URL, media type and time before interpreting the body. Preserve a copy of the response separately from the fields you derive.
 
+See [HTTP requests and responses](../research/glossary.md#http-requests-and-responses) and [idempotency](../research/glossary.md#idempotency) before deciding when to retry.
+
 ## Choose a tool
 
 | Tool | Input and result | Decision to record |

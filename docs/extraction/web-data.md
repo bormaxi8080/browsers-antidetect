@@ -2,6 +2,8 @@
 
 Choose a workflow by deciding what one output row represents. A visual task can repeat clicks across a list. An extraction endpoint can return fields for a known URL. Search introduces a separate decision about which pages to include.
 
+[Web crawling](../research/glossary.md#web-crawling) and [structured extraction](../research/glossary.md#structured-extraction) answer different questions about coverage.
+
 ## Choose the input first
 
 | Starting point | Example workflow | Check before reuse |
