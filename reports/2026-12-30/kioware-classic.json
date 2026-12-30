@@ -1,0 +1,52 @@
+[
+  {
+    "source": "https://www.kioware.com/versionhistory.aspx?pid=2",
+    "captured": "2020-01-23T09:45:45Z",
+    "record": "<urn:uuid:12df9341-e66c-4643-afb8-33843302b31e>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-05/segments/1579250609478.50/warc/CC-MAIN-20200123071220-20200123100220-00184.warc.gz",
+    "offset": 939823155,
+    "length": 17290,
+    "recordSha256": "8bfee9c32214c67a3f0fe9069346a4240c9ec3681508ed0a752260bc378e8c15"
+  },
+  {
+    "source": "https://www.kioware.com/versionhistory.aspx?pid=3",
+    "captured": "2020-01-21T15:28:34Z",
+    "record": "<urn:uuid:9df99f16-ba06-4926-93b2-05cf1e4917bb>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-05/segments/1579250604397.40/warc/CC-MAIN-20200121132900-20200121161900-00185.warc.gz",
+    "offset": 941843894,
+    "length": 20575,
+    "recordSha256": "14c3442510225a094127d9b3e08e9822006527db2327ac5e6ce123f338d9a18e"
+  },
+  {
+    "source": "https://www.kioware.com/versionhistory.aspx?pid=4",
+    "captured": "2020-01-21T15:28:17Z",
+    "record": "<urn:uuid:4bde0baa-c917-4abe-a159-0bac2780da44>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-05/segments/1579250604397.40/warc/CC-MAIN-20200121132900-20200121161900-00186.warc.gz",
+    "offset": 963723839,
+    "length": 24558,
+    "recordSha256": "8768df2fbe77099d3e87b774abec436d30b0de49333d0189c5fdd598a9b79185"
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2020-01-21T15:37:53Z",
+    "record": "<urn:uuid:85b6d003-28ab-41e9-b13b-85965f3af23b>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-05/segments/1579250604397.40/warc/CC-MAIN-20200121132900-20200121161900-00389.warc.gz",
+    "offset": 944604687,
+    "length": 8081,
+    "recordSha256": "a9edcf87ab04874bc3ce66a6ad44f1b189ed0a2b01a82de61090d9deeeabecae"
+  },
+  {
+    "source": "https://m.kioware.com/classic-windows/version_history",
+    "captured": "2019-08-18T15:37:40Z",
+    "record": "<urn:uuid:2d37f8e6-8e97-4dd3-b8e7-e0ed70943bf1>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-35/segments/1566027313936.42/warc/CC-MAIN-20190818145013-20190818171013-00535.warc.gz",
+    "offset": 546058799,
+    "length": 20253,
+    "recordSha256": "a19a37cba7e39851d9dd23f4b524d1a84230c4626181d11f8bd8747e54e642aa"
+  }
+]

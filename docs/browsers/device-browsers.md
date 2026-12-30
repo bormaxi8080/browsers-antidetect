@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-An archived 2021 KioWare order form lists Classic Lite, Basic and Full without build numbers. The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client. Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported a session time limit.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The Windows trial page lists 7.7.0 for Lite and Basic/Full. Final builds are unconfirmed. Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported a session time limit.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -726,9 +726,20 @@ An archived 2021 KioWare order form lists Classic Lite, Basic and Full without b
 | [October 2016](https://www.kioware.com/kioware_classic_for_windows_update/) | Lite, Basic, Full | Version 7.5.0 introduced tabbed browsing options. |
 | [December 2017](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) | Basic, Full | The 7.6.0 announcement names these editions. It does not settle the Lite version. |
 
-**Did Lite receive 7.6.0?** The [joint announcement](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) lists Lite for Android 3.14. Its Windows 7.6.0 paragraph explicitly names Basic and Full. The [trade publication](https://kioskindustry.org/kiosk-software-new-release-kioware-android-kioware-classic-windows/) reproduces the announcement, so it supplies no independent build evidence. The presence of a feature without an edition label cannot establish a Windows Lite release. The search remains open.
+#### Common Crawl release evidence
 
-The [current version history](https://www.kioware.com/support/kioware-version-history/) does not establish a final installer build for any Classic edition. These are the latest edition-specific notices found in this review. A later maintenance build could exist.
+KioWare’s separate Lite, Basic and Full histories in CC-MAIN-2020-05 resolve an ambiguity in the joint announcement. Its Lite reference concerns Android 3.14, but the Windows Lite history independently lists 7.6.0.
+
+| Version | Release month | Windows evidence |
+| --- | --- | --- |
+| 7.2.1 | May 2014 | All three histories list the version. The vendor says the local statistics fix did not affect Lite or Basic. A distinct Lite installer remains unverified. |
+| 7.5.1 | March 2017 | All three histories list this maintenance release after 7.5.0. |
+| 7.6.0 | December 2017 | The Lite history includes the browser scripting and popup fixes. The [earlier combined history](https://index.commoncrawl.org/CC-MAIN-2019-35-index?url=m.kioware.com%2Fclassic-windows%2Fversion_history&output=json) also marks scripting for Lite. |
+| 7.7.0 | December 2018 | All three histories report fixes. The ChipDNA change applies to Basic and Full. The Windows trial page lists Lite (11.8 MB) and a shared Basic/Full package (14.1 MB). |
+
+The [capture manifest](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) identifies the original vendor URLs, timestamps and compressed byte ranges. For each record, request bytes from `offset` through `offset + length - 1` inclusive from the archive URL. Decompress that gzip member and compare the entire uncompressed WARC record against `recordSha256`. The hashes identify archived pages, not installers.
+
+The latest entry in the reviewed histories is 7.7.0. Neither the last entry nor the trial sizes establish a final build number or a support deadline.
 
 The [July 2015 policy](https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/) linked Classic maintenance to Internet Explorer support. [KioWare’s IE guidance](https://www.kioware.com/news_about_internet_explorer_end_of_support/) identifies 7.1.0 as the first Classic release supporting IE11. [Microsoft’s June 15, 2022 deadline](https://learn.microsoft.com/en-us/lifecycle/announcements/internet-explorer-11-end-of-support) concerned the IE11 desktop app on certain Windows versions. It cannot establish a single end date for KioWare Classic or an individual support agreement.
 
@@ -741,7 +752,7 @@ The [July 2015 policy](https://www.kioware.com/original_kioware_for_windows_now_
 | [May 1, 2022 · mobile site index](https://arquivo.pt/wayback/cdx?url=m.kioware.com&matchType=host&output=json) | At 19:49:11 the **mobile** host returned HTTP 404 for the KWClassic path. At 19:49:39 its Classic history redirected to `/windows/Version_History` (HTTP 301). | The mobile 404 says nothing about the original **www** link. Neither response establishes a retirement date. |
 | [May 1, 2022 · Windows history](https://arquivo.pt/noFrame/replay/20220501194935id_/https://m.kioware.com/Windows/Version_History) | The destination describes importing Classic XML settings into the newer Windows client. | The importer entry supplies no Classic installer version or factory settings. |
 
-The archive links identify historical documents. No executable was recovered or run.
+Common Crawl captured the original www trial listing separately from the mobile responses above. The download buttons submitted a form. No executable was recovered or run.
 
 #### Finding the original Lite manual
 

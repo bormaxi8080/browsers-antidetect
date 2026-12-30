@@ -397,7 +397,7 @@ class DeviceBrowserTests(unittest.TestCase):
 
     def test_kioware_classic_notices_do_not_imply_final_builds(self):
         details = self.rows["kioware-classic"]["details"]
-        for text in ("7.5.0 for Classic Lite", "7.6.0 for Basic and Full", "Final builds are unconfirmed"):
+        for text in ("7.6.0 (December 2017)", "7.7.0 (December 2018)", "Final builds are unconfirmed"):
             self.assertIn(text, details["summary"])
         self.assertIn(details["supportSource"], details["sources"])
         self.assertIn("2015", details["supportNote"])
@@ -407,7 +407,7 @@ class DeviceBrowserTests(unittest.TestCase):
 
     def test_kioware_annual_coverage_is_not_retirement(self):
         details = self.rows["kioware-classic"]["details"]
-        self.assertIn("Android 3.14", details["summary"])
+        self.assertIn("7.7.0 for Lite and Basic/Full", details["summary"])
         self.assertEqual(details["variants"][0]["platforms"], ["Windows"])
         self.assertIn("first purchase anniversary", details["supportNote"])
         self.assertIn("https://www.kioware.com/renew-kioware-support/", details["sources"])
@@ -427,18 +427,27 @@ class DeviceBrowserTests(unittest.TestCase):
             self.assertIn(url, details["sources"])
             self.assertIn(url, section)
 
-    def test_kioware_archived_order_form_cannot_identify_a_build(self):
+    def test_kioware_capture_manifest_distinguishes_sources(self):
         details = self.rows["kioware-classic"]["details"]
-        self.assertIn("without build numbers", details["summary"])
+        import json
+        captures = json.loads((catalog.ROOT / "reports/2026-12-30/kioware-classic.json").read_text())
+        sources = {item["source"] for item in captures if item["status"] == 200}
+        for pid in (2, 3, 4):
+            self.assertIn(f"https://www.kioware.com/versionhistory.aspx?pid={pid}", sources)
+        self.assertIn("https://www.kioware.com/download.aspx?m=Download&cat=KWClassic", sources)
+        for item in captures:
+            self.assertRegex(item["recordSha256"], r"^[a-f0-9]{64}$")
+            self.assertGreater(item["length"], 0)
+            self.assertTrue(item["archive"].startswith("https://data.commoncrawl.org/crawl-data/"))
         self.assertIn("Final builds are unconfirmed", details["summary"])
         for capture in ("20200416221355", "20210101092636", "20220501194935"):
             self.assertTrue(any(f"replay/{capture}id_/" in url for url in details["sources"]))
 
-    def test_kioware_archive_leads_stay_out_of_release_data(self):
+    def test_kioware_history_corroborates_ifv_versions(self):
         row = self.rows["kioware-classic"]
         todo = (catalog.ROOT / "TODO.md").read_text()
         for version, page in (("7.2.1", 27), ("7.7.0", 21)):
-            self.assertNotIn(version, str(row))
+            self.assertIn(version, row["details"]["summary"])
             self.assertIn(f"#page={page}) lists Lite {version}", todo)
         guide = (catalog.ROOT / "docs/browsers/device-browsers.md").read_text()
         self.assertIn("ConfigBrowserTab.html--browserEmulationMode", guide)

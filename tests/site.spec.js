@@ -1271,7 +1271,7 @@ test("Classic version notices and cleanup limits stay visible", async ({page}) =
   await page.goto("./#resource/kioware-classic")
   await expect(page.locator("main")).toContainText("Classic 7.x defaults remain unverified")
   await page.goto("./#compare?ids=kioware-classic,kioware")
-  for (const label of ["7.5.0 for Classic Lite", "7.6.0 for Basic and Full", "Final builds are unconfirmed"]) {
+  for (const label of ["7.6.0 (December 2017)", "7.7.0 (December 2018)", "Final builds are unconfirmed"]) {
     await expect(page.locator("table")).toContainText(label)
   }
 })
@@ -1284,7 +1284,7 @@ test("The joint KioWare release notice does not add Classic to Android", async (
   await page.goto(route + "Android")
   await expect(classic).toHaveCount(0)
   await page.goto("./#resource/kioware-classic")
-  await expect(page.locator("main")).toContainText("concerns Android 3.14")
+  await expect(page.locator("main")).toContainText("7.6.0 (December 2017)")
 })
 
 test("KioWare historical options are separate from Classic factory values", async ({page}) => {
@@ -1297,16 +1297,16 @@ test("KioWare historical options are separate from Classic factory values", asyn
   await expect(main).not.toContainText("Historical Lite 6.3.0")
 })
 
-test("Classic order form does not establish the Lite build", async ({page}) => {
+test("Classic trial listing identifies editions without claiming a final build", async ({page}) => {
   await page.goto("./#resource/kioware-classic")
-  await expect(page.locator("main")).toContainText("without build numbers")
+  await expect(page.locator("main")).toContainText("7.7.0 for Lite and Basic/Full")
   await expect(page.locator("main")).toContainText("Final builds are unconfirmed")
 })
 
-test("Classic comparison excludes unconfirmed exam requirements", async ({page}) => {
+test("Classic comparison qualifies the scope of the 7.2.1 fix", async ({page}) => {
   await page.goto("./#compare?ids=kioware-classic,kioware")
   const table = page.locator("table")
-  await expect(table).toContainText("7.5.0 for Classic Lite")
-  await expect(table).not.toContainText("7.7.0")
-  await expect(table).not.toContainText("7.2.1")
+  await expect(table).toContainText("7.2.1 fix did not affect Lite or Basic")
+  await expect(table).toContainText("7.7.0")
+  await expect(table).toContainText("7.2.1")
 })
