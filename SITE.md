@@ -184,3 +184,9 @@ Each refresh retains up to 30 observations per target. At a release review, veri
 [Browse 100 profiles](https://browsers.osintech.dev/#catalog?group=browsers) in 1.94.0. This total includes historical editions. Check lifecycle notices before choosing a browser. A platform badge identifies a documented target and does not guarantee current packages for every OS release.
 
 Use the [BSD filter](https://browsers.osintech.dev/#catalog?group=browsers&platform=BSD) to compare Dillo and Luakit. Open [Camino](https://browsers.osintech.dev/#resource/camino) to follow its retirement notice into the graveyard. The standalone group excludes embedded views, extensions and hosted browser infrastructure.
+
+## Extensions Intelligence
+
+[Browse extensions](https://browsers.osintech.dev/#catalog?group=extensions) or [filter Firefox MV3](https://browsers.osintech.dev/#catalog?group=extensions&host=Firefox&manifest=MV3). Search by Chrome ID, Firefox GUID or listing slug. Compare up to four products. For a single product, open the technical section to see its editions side by side.
+
+[SingleFile](https://browsers.osintech.dev/#resource/single-file?section=technical) shows why package version alone is ambiguous. Both reviewed builds are 1.52.0. Chrome MV3 declares identity as optional while Firefox MV2 declares it as required. See the [extension review method](docs/research/extensions.md#reading-package-evidence).

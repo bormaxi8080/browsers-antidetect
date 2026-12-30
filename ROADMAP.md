@@ -125,3 +125,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.92.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.92.0) | Browser History & Graveyard | Explore dated competition, control and engine changes alongside support boundaries and cited version evidence. |
 | [1.93.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.93.0) | Release Tracker 2.0 | Filter 47 targets and browse dated channel archives, daily agendas and calendar exports. |
 | [1.94.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.94.0) | Browser Catalog Expansion | Explore 100 browser profiles, including terminal, BSD, enterprise and historical editions. |
+| [1.95.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.95.0) | Extensions Intelligence | Compare extension manifests, IDs, publishers, permission sets and privacy links across 63 packages. |

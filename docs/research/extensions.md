@@ -72,3 +72,12 @@ The catalog records the editions reviewed on 30 December 2026. A missing store m
 | Research | [Search by Image](https://addons.mozilla.org/en-US/firefox/addon/search_by_image/) · [Chrome](https://chromewebstore.google.com/detail/cnojnbdhbhnkbcieeekonklommdnndci) · [GitHub](https://github.com/dessant/search-by-image) | Routes a selected image to reverse image search providers. |
 | Monitoring | [Update Scanner](https://addons.mozilla.org/en-US/firefox/addon/update-scanner/) · [GitHub](https://github.com/sneakypete81/updatescanner) | Checks selected pages for changes and highlights updates. |
 | Monitoring | [PageProbe](https://addons.mozilla.org/en-US/firefox/addon/pageprobe/) | Watches selected page content for changes and sends notifications. |
+
+## Reading package evidence
+
+The [package snapshot](https://github.com/bormaxi8080/browsers-antidetect/blob/main/data/extension-packages.json) covers 23 Chrome and 40 Firefox packages. The publisher in the main profile identifies the project or listing author. The comparison shows store-specific names when available. Developer contacts alone do not establish legal ownership.
+
+1. Check the listing title, ID and project links. For Firefox use the [Mozilla Add-ons API](https://addons.mozilla.org/api/v5/addons/addon/single-file/) to match the slug to the GUID and verify the published file hash. Zeeschuimer uses a project release on GitHub.
+2. Read only the package manifest without installing the extension. Chrome packages were requested for browser version 145.0.0.0. Record the returned version and SHA-256. The store may serve different builds by client or date. A digest identifies the reviewed bytes and does not verify a signature.
+3. Separate API names from match patterns in required and optional arrays. Merge host patterns with the corresponding host permission arrays. See [Chrome permissions](https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions) and [Firefox permissions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/permissions).
+4. Check content scripts, browser grants and actual traffic separately. A policy link records a disclosure. Missing evidence for another edition or policy remains open. Earlier network observations apply only to the versions named in those reports.

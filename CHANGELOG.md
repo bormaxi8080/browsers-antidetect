@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.95.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.95.0) · 2026-12-30
+
+- Add 30 [extensions](docs/research/extensions.md) and original icons across ten tasks. The 464 records include 41 extensions with package evidence, a discovery directory and a historical plug-in.
+- Compare 63 builds, including 22 Chrome and Firefox pairs. Search IDs, combine host and manifest filters, and inspect required and optional access in profiles, comparisons and downloads.
+
 ## [1.94.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.94.0) · 2026-12-30
 
 - Expand the [browser directory](docs/browsers/directory.md) from 84 to 100 standalone profiles, including discontinued editions. The catalog now covers 434 resources with 401 project images.
