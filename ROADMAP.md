@@ -122,3 +122,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.89.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.89.0) | Artwork & Platform Coverage | Review source artwork, document publisher and platform evidence and filter by badge. |
 | [1.90.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.90.0) | Browser Ownership Intelligence | Trace product roles, corporate control and dated changes through linked organization profiles. |
 | [1.91.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.91.0) | Browser DNA 2.0 | Filter component, lineage and developer evidence, then explore dated corporate and product milestones. |
+| [1.92.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.92.0) | Browser History & Graveyard | Explore dated competition, control and engine changes alongside support boundaries and cited version evidence. |

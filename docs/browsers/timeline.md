@@ -16,3 +16,9 @@ A project can start long before its first public release. The dates below preser
 The [transition register](graveyard.md) covers the separate 2021 and 2022 Microsoft support deadlines. The [ownership guide](ownership.md) explains the October 2025 acquisition of The Browser Company. The [interactive timeline](https://browsers.osintech.dev/#ecosystem?view=timeline) combines these dates with the milestones above, browser competition and engine changes.
 
 To extend the timeline, record event type, product, platform, date precision, primary source and the scope of the claim. Keep announced future dates in the [transition register](graveyard.md) until confirmed.
+
+## Browser wars and corporate history
+
+The [competition timeline](https://browsers.osintech.dev/#ecosystem?view=timeline&topic=Browser+wars) separates product announcements, legal allegations and regulatory commitments. Microsoft [promoted cross-platform distribution](https://news.microsoft.com/source/1996/04/30/microsoft-internet-explorer-web-browser-available-on-all-major-platforms-offers-broadest-international-support/) in 1996. The [US complaint](https://www.justice.gov/archive/atr/public/press_releases/1998/1764.htm) in May 1998 records allegations. The [European Commission](https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941) accepted browser choice commitments in December 2009.
+
+The [AOL and Netscape merger](https://www.washingtonpost.com/archive/business/1999/03/18/aol-netscape-merger-official/1443fa83-6b64-43d9-9c6a-d88e5961e6b9/) was completed in March 1999. Netscape browser support continued until 2008. For a later example, [Arc's timeline](https://browsers.osintech.dev/#ecosystem?view=timeline&entry=arc) separates the agreement, acquisition and desktop retirement. Their order alone cannot establish a cause.

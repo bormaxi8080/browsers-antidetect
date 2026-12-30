@@ -41,3 +41,11 @@ class HistoryTests(unittest.TestCase):
         data["events"][0]["entry"] = "unknown"
         with self.assertRaises(ValueError):
             history.compile_history(data,self.rows,[],self.org)
+
+    def test_catalog_history_excludes_archive_only_records(self):
+        from scripts.release_diff import attach_history
+        rows = {r["id"]: {} for r in self.rows}
+        attach_history(rows, self.data)
+        self.assertNotIn(None, rows)
+        self.assertFalse(rows["dia"])
+        self.assertIn("graveyard.opera-presto", rows["opera"])

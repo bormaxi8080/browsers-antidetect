@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.92.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.92.0) · 2026-12-30
+
+- Add eight [transition records](https://browsers.osintech.dev/#ecosystem?view=graveyard) including Camino and Mozilla Suite. Filter by historical engine and type of transition.
+- Connect the [27-event timeline](https://browsers.osintech.dev/#ecosystem?view=timeline) to product profiles, Browser DNA, competition history and ownership events. Export history as JSON and track linked transitions in catalog comparisons.
+
 ## [1.91.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.91.0) · 2026-12-30
 
 - Publish [Browser DNA 2.0](https://browsers.osintech.dev/#ecosystem?view=dna) with 102 profiles, 54 sourced connections and 21 dated milestones. Link developers and corporate control separately from components and lineage.

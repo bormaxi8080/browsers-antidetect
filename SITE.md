@@ -168,3 +168,7 @@ Open [Ownership map](https://browsers.osintech.dev/#ecosystem?view=ownership) un
 Open [Browser DNA](https://browsers.osintech.dev/#ecosystem?view=dna) and expand Filter DNA. Set the rendering engine, JavaScript runtime, publisher or origin country, developer, publisher, event period, status and relationship as needed. Apply filters and choose a profile or switch to [Event history](https://browsers.osintech.dev/#ecosystem?view=dna&mode=history). Bookmark the URL to repeat the selection.
 
 The period is a year or decade containing a recorded event. A timeline can include the developer's corporate history. Product characteristics reflect the catalog snapshot. A filtered view cannot establish which builds existed or which engine shipped in a given year. Relationship filters select either endpoint. The event list includes all matching products' milestones with related products shown for context.
+
+## Browser History & Graveyard
+
+Open [Graveyard](https://browsers.osintech.dev/#ecosystem?view=graveyard) under Ecosystem. Filter by historical engine and transition type. Select a heading for a permanent link or use Related events to open its timeline. Year, decade and topic selections are shareable. The timeline includes broader product-family history, including events that predate a particular edition. Archive-only entries can exist without an active catalog listing.

@@ -17,7 +17,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 
 - [x] **1.90.0 — Browser Ownership Intelligence.** Create linked company profiles with legal names, headquarters, jurisdiction, founding date, parents, subsidiaries, acquisitions, products, official sites, GitHub organizations and evidence. Map ownership changes over time.
 - [x] **1.91.0 — Browser DNA 2.0.** Distinguish forks, upstream bases, engines, runtimes, development, ownership, acquisitions, succession and replacement. Add historical views, accessible text and filters for engine, country, developer, period and status.
-- [ ] **1.92.0 — Browser History & Graveyard.** Connect the timeline, browser wars, historical engines, acquisitions, mergers and discontinued products. Document shutdown reasons, final versions, successors and archived sources.
+- [x] **1.92.0 — Browser History & Graveyard.** Connect the timeline, browser wars, historical engines, acquisitions, mergers and discontinued products. Document shutdown reasons, final versions, successors and archived sources.
 - [ ] **1.93.0 — Release Tracker 2.0.** Revisit the [39 held events](reports/discovery/updates.md). Expand official monitoring, dated archives, platform histories, latest confirmed updates and Stable, Beta, Dev, Canary, Nightly and ESR channels. Add a calendar and ICS. Retain the existing RSS and Atom feeds. Never infer abandonment from release age alone.
 
 ### Phase III — Catalog expansion
@@ -745,6 +745,7 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [x] Classify the first 14 guide-only citations with [source links and scope](docs/research/collections.md#bookmark-source-review).
 Track [outstanding bookmark decisions](#first-review-after-0120) there. Keep historical and current editions separate.
 - [x] Validate assignment totals and reject duplicate decisions, unknown IDs and unmatched guide citations. Direct links use canonical record IDs. Keep partial matches visible.
+- [ ] Extend the [transition register](docs/browsers/graveyard.md). Seek archived vendor notices for Netscape 9.0.0.6 and final builds by platform for Presto Opera, Edge Legacy, IE11, Kiwi and Arc. Verify the reasons for stopping Kiwi and Arc development separately from migration advice or ownership changes. Check primary evidence for Amigo, Atom, Sputnik, URAN and Nichrome before adding dated transitions. Research early browser competition outside the US and Europe. Keep Bromite's release gap unclassified. Do not infer retirement from inactivity.
 - [x] Confirm [Arc desktop retirement](docs/browsers/graveyard.md) from the farewell notice.
 - [ ] Verify the final Comodo IceDragon release beyond the 2019 announcement. See [Browser ecosystem](#browser-ecosystem) for Bromite.
 

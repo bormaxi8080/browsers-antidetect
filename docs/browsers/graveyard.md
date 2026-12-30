@@ -1,12 +1,19 @@
 # Browser graveyard and transition register
 
-A support deadline, an obsolete engine generation and a quiet release feed are different observations. This register separates them as of 29 December 2026.
+A support deadline, an obsolete engine generation and a quiet release feed are different observations. This register separates them as of 30 December 2026. Open the [interactive graveyard](https://browsers.osintech.dev/#ecosystem?view=graveyard) or [download the history](https://browsers.osintech.dev/downloads/history.json). Use archives for historical evidence. The recommendations below describe the original notices.
+
+## Archived release evidence
+
+- **Mozilla Suite 1.7.x** reached the end of its branch with [Mozilla 1.7.13](https://www-archive.mozilla.org/releases/mozilla1.7.13/). The [release archive](https://www-archive.mozilla.org/releases/) dates it to 21 April 2006. Mozilla recommended Firefox and Thunderbird at the time. [SeaMonkey](https://www.seamonkey-project.org/about) continues the suite tradition as a community project.
+- **Netscape Navigator 9** received a [9.0.0.6 update](https://tweakers.net/downloads/17172/netscape-navigator-9006.html). [Contemporary reporting](https://www.latimes.com/archives/la-xpm-2007-dec-29-fi-netscape29-story.html) connects AOL's decision to its advertising strategy and competition with Internet Explorer. [Mozilla](https://blog.mozilla.org/community/2013/07/08/milestone-aol-announces-end-of-netscape-releases-and-recommends-firefox/) records the Firefox recommendation. The update alone cannot establish the last build for every platform.
+- **Camino** used [Gecko](https://caminobrowser.org/features/). The [release list](https://caminobrowser.org/download/) identifies 2.1.2 as the latest stable release. On [30 May 2013](https://caminobrowser.org/blog/2013/) the project described compatibility and security update concerns when announcing the end of development.
+- **Kiwi Browser** stopped maintenance after January 2025. The [archived project notice](https://github.com/kiwibrowser/src.next) describes a migration option for Android extension users. A migration recommendation alone does not establish a successor codebase.
 
 ## Documented transitions
 
 | Product or generation | What ended and why | Successor or remaining scope |
 | --- | --- | --- |
-| [Presto-era Opera](https://blogs.opera.com/security/2017/01/legacy-opera-presto-source-code-appearance-online-sharing-sites/) | Opera describes use of Presto until 2013. Its [Opera 15 design note](https://blogs.opera.com/security/2017/01/legacy-opera-presto-source-code-appearance-online-sharing-sites/) describes the product redesign. | Retain the old engine for historical records. Later Chromium-based builds need a new baseline. |
+| [Presto-era Opera](https://blogs.opera.com/security/2017/01/legacy-opera-presto-source-code-appearance-online-sharing-sites/) | Opera describes use of Presto until 2013. Its [Opera 15 design note](https://blogs.opera.com/desktop/2013/07/the-vision-behind-opera-15-and-beyond/) describes the product redesign. | Retain the old engine for historical records. Later Chromium-based builds need a new baseline. |
 | [Microsoft Edge Legacy](https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/) | Desktop support ended on 9 March 2021 during the move to Chromium-based Edge. | The successor retained the Edge name. Record which generation a report used. |
 | [Internet Explorer 11](https://blogs.windows.com/windowsexperience/2022/06/15/internet-explorer-11-has-retired-and-is-officially-out-of-support-what-you-need-to-know/) | Microsoft retired the desktop application on specified Windows 10 editions on 15 June 2022 as it moved users to Edge. | The announcement excludes some LTSC and Server editions and distinguishes the underlying MSHTML component. |
 

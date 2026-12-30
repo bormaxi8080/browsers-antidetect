@@ -44,6 +44,12 @@ def attach_dna(rows, edges, events):
                 row[key].sort(key=lambda item: json.dumps(item, sort_keys=True))
 
 
+def attach_history(rows, archive):
+    for item in archive["entries"]:
+        if item["product"]:
+            rows[item["product"]]["graveyard." + item["id"]] = item
+
+
 def snapshot(tag, day):
     previous, current, documented = {}, {}, {}
     old_paths = set(subprocess.check_output(
@@ -87,6 +93,9 @@ def snapshot(tag, day):
 
     attach_dna(previous, prior("data/dna.json"), prior("data/dna-history.json"))
     attach_dna(current, catalog.read_yaml("data/dna.json"), catalog.read_yaml("data/dna-history.json"))
+    if "data/history.json" in old_paths:
+        attach_history(previous, prior("data/history.json"))
+    attach_history(current, catalog.read_yaml("data/history.json"))
     ownership_path = "data/ownership.json"
     if ownership_path in old_paths:
         attach_ownership(previous, json.loads(subprocess.check_output(

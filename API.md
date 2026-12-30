@@ -133,3 +133,7 @@ The optional `access` array in [product JSON](https://browsers.osintech.dev/api/
 ## Ownership evidence
 
 [Download ownership.json](https://browsers.osintech.dev/downloads/ownership.json) or read the organizations member of [ecosystem.json](https://browsers.osintech.dev/api/v1/ecosystem.json). The snapshot review date covers all entries. Entities are keyed by stable slug. Facts and product roles pair a value with an evidence URL. Product keys are catalog IDs. Relationships connect a group parent to a child. Each event stores its ISO date, stage, description and source in order. Empty events indicate an undated relationship. Missing links imply no conclusion. The legacy ownership diagram remains available separately.
+
+## Browser history
+
+[Download history.json](https://browsers.osintech.dev/downloads/history.json) or use the timeline, graveyard and historyReviewed fields in ecosystem.json. The timeline keeps its display dates, with topic and optional entry, related archive IDs or company slug. Graveyard dates retain day or month precision. Each record has a stable id, a nullable catalog product ID, the historical engine, event kind, note and source. Optional version and reason pairs contain scoped text and a URL. The next tuple contains the target catalog ID, the migration scope and the source. An engine transition can point to the same product. A missing value makes no claim.
