@@ -17,7 +17,7 @@ ROOT = catalog.ROOT
 SITE = ROOT / "site"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS) + list(catalog.EXTRACTION_FIELDS) + list(catalog.HTTP_FIELDS)
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS) + list(catalog.EXTRACTION_FIELDS) + list(catalog.HTTP_FIELDS) + ['fieldStatus']
 
 
 def route(article):
@@ -48,13 +48,25 @@ def dataset():
                re.findall(r"^## \[([\d.]+)\]\((https://[^)]+)\) · ([\d-]+)", log, re.M)]
     version = (ROOT / "VERSION").read_text().strip()
     catalog.require(history and history[0]["version"] == version, "Missing release history")
+    as_of = date.fromisoformat(history[0]["date"])
+    conflicts = json.loads((ROOT / "data/field-conflicts.json").read_text())
+    catalog.require(conflicts.keys() <= {r["id"] for r in records}, "Unknown conflict ID")
+    for row in records:
+        refs = conflicts.get(row["id"], {})
+        row["fieldStatus"] = quality.field_status(row, as_of, refs)
+        if refs:
+            row["conflictSources"] = refs
+    baseline = None
     changes = []
     for path in sorted((ROOT / "reports").glob("*/catalog-*.json"), reverse=True):
         snapshot = json.loads(path.read_text())
+        if snapshot["version"] == history[1]["version"]:
+            baseline = snapshot.copy()
         snapshot.pop("documented")
         changes.append(snapshot)
     changes.sort(key=lambda item: tuple(map(int, item["version"].split("."))), reverse=True)
-    return {"changes": changes, "schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
+    catalog.require(baseline is not None, "Missing previous release coverage snapshot")
+    return {"audit": quality.audit(records, baseline, version, as_of), "changes": changes, "schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
             "columns": FIELDS, "records": records}
 
 
@@ -248,7 +260,7 @@ def assemble(out):
     downloads.mkdir()
     write_json(downloads / "catalog.json", data)
     write_json(downloads / "changes.json", data["changes"])
-    write_json(downloads / "quality.json", quality.summary(data["records"]))
+    write_json(downloads / "quality.json", quality.summary(data["records"]) | {"audit": data["audit"]})
     write_json(downloads / "statistics.json", statistics(data))
     write_json(downloads / "icon-coverage.json", icons.coverage(data))
     with (downloads / "catalog.csv").open("w", newline="", encoding="utf-8-sig") as stream:

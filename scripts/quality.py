@@ -1,5 +1,6 @@
 """Presence of catalog evidence, independent of product quality and safety."""
 from collections import Counter
+from datetime import date
 
 FIELDS = {
     "publisher": "Publisher or project", "website": "Primary source",
@@ -65,3 +66,64 @@ def summary(rows):
         for key, state in row["quality"].items():
             counts[key][state] += 1
     return {"fields": FIELDS, "groups": groups, "latestReview": max(r["reviewed"] for r in rows)}
+
+
+STATES = ("Verified", "Unknown", "Not applicable", "Unverified", "Conflicting", "Outdated")
+
+
+def field_status(row, as_of, conflicts):
+    """Evidence is independent of presence. Freeze review age on the release date."""
+    age = (as_of - date.fromisoformat(row["reviewed"])).days
+    if age < 0:
+        raise ValueError(f"Future review for {row['id']}")
+    for field, refs in conflicts.items():
+        if (row["quality"].get(field) in (None, "Not applicable")
+                or not isinstance(refs, list) or len(set(refs)) < 2
+                or not set(refs) <= {row["website"], *row["details"].get("sources", [])}):
+            raise ValueError(f"Check conflict evidence for {row['id']} {field}")
+    result = {}
+    for field, presence in row["quality"].items():
+        if field in conflicts:
+            state = "Conflicting"
+        elif presence == "Not applicable":
+            state = presence
+        elif presence in ("Unknown", "Not reviewed"):
+            state = "Unknown"
+        elif age >= 180:
+            state = "Outdated"
+        elif field in row["fieldSources"]:
+            state = "Verified"
+        else:
+            state = "Unverified"
+        result[field] = state
+    return result
+
+
+def audit(rows, baseline, version, as_of):
+    """Report the denominator explicitly and keep record churn separate from edits."""
+    groups, categories = {}, {}
+    totals = Counter(dict.fromkeys(STATES, 0))
+    previous = baseline["documented"]
+    ids = {r["id"] for r in rows}
+    changes = {}
+    for row in rows:
+        counts = Counter(row["fieldStatus"].values())
+        totals.update(counts)
+        present = {k for k, v in row["quality"].items() if v == "Documented"}
+        for buckets, name in ((groups, row["group"]), (categories, row["category"])):
+            bucket = buckets.setdefault(name, dict(records=0, applicable=0, documented=0, verified=0))
+            bucket["records"] += 1
+            bucket["applicable"] += len(FIELDS) - counts["Not applicable"]
+            bucket["documented"] += len(present)
+            bucket["verified"] += counts["Verified"]
+        key = row["id"]
+        if key in previous:
+            before = set(previous[key])
+            if before != present:
+                changes[key] = dict(gained=sorted(present - before), lost=sorted(before - present))
+    return dict(version=version, asOf=as_of.isoformat(), states=totals,
+                byGroup=groups, byCategory=categories,
+                comparison=dict(base=baseline["version"], added=sorted(ids - previous.keys()),
+                                removed=sorted(previous.keys() - ids), fields=changes,
+                                before=sum(map(len, previous.values())),
+                                after=sum(v["documented"] for v in groups.values())))

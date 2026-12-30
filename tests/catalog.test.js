@@ -192,3 +192,13 @@ test("use cases are distinct, overlap and compose with reviewed filters", () => 
   for (const key of ["docs","notice","hosting","releaseLink","api"]) assert.ok(options(records,key).length)
   assert.equal(documentation({website:"https://example.org/?next=/docs/",details:{}}),undefined)
 })
+
+test("evidence and field filters match the same field and allow explicit exclusions", () => {
+  const rows = [{...records[0],fieldStatus:{website:"Verified",license:"Unknown",engine:"Not applicable"}}]
+  assert.equal(select(rows,{qualityField:"license",fieldStatus:"Verified"}).length,0)
+  assert.equal(select(rows,{qualityField:"license",fieldStatus:"Unknown"}).length,1)
+  assert.equal(select(rows,{qualityField:"engine"}).length,0)
+  assert.equal(select(rows,{qualityField:"engine",fieldStatus:"Not applicable"}).length,1)
+  assert.equal(select(rows,{fieldStatus:"Unknown"}).length,1)
+  assert.equal(select(rows,{qualityField:"website",fieldStatus:"Verified",q:"impossibleQuery"}).length,0)
+})

@@ -4,12 +4,25 @@ The [quality page](https://browsers.osintech.dev/#quality) measures field presen
 
 ## Export contract
 
-Schema 1 retains existing fields, nulls and CSV column order. The additional final column `quality` is a JSON object in CSV and an object in JSON. Each key maps to one of four states. [Group totals](https://browsers.osintech.dev/downloads/quality.json) omit zero counts. Divide Documented by the sum of Documented, Unknown and Not reviewed. A zero denominator displays a dash.
+Schema 1 retains existing fields, nulls and CSV column order. The column `quality` is a JSON object in CSV and an object in JSON. Each key maps to one of four states. [Group totals](https://browsers.osintech.dev/downloads/quality.json) omit zero counts. Divide Documented by the sum of Documented, Unknown and Not reviewed. A zero denominator displays a dash.
 
 - **Documented** means the field has a recorded value. Notes on engines can be historical. Editions count once regardless of how many platforms are documented.
 - **Unknown** means a recorded review did not establish a value. This includes a missing license identifier with a license note or open follow-up and unresolved channels for The Hound.
 - **Not reviewed** means the field is in scope and no value or explicit decision is recorded.
 - **Not applicable** puts the field outside the current reporting scope. This does not claim a feature is absent.
+
+## Evidence status
+
+The additive `fieldStatus` object in catalog JSON and the appended JSON-valued CSV column classify the same eight fields. Keep `quality` for presence and API v1 compatibility. The classification is frozen at the release date in `audit.asOf`. The live reminder for reviews due today can differ.
+
+- **Conflicting** requires an editorial entry in [field conflicts](data/field-conflicts.json) keyed by record ID and field, citing at least two distinct sources already attached to the record. These URLs appear in `conflictSources`. Do not infer disagreement from missing data.
+- **Not applicable** follows the scope rules below.
+- **Unknown** covers both inconclusive and unreviewed missing values. The original presence field distinguishes them.
+- **Outdated** marks populated fields when the record review is at least 180 days old. It says nothing about product support.
+- **Verified** means a populated field has an explicit source mapping in the current review window. For the primary URL this checks the recorded citation itself. It does not establish current reachability or independently validate a vendor claim.
+- **Unverified** means a value is present without a dedicated field citation.
+
+Rules apply in the order above. The [audit download](https://browsers.osintech.dev/downloads/quality.json) includes state totals, group and specialty counts and changes from the previous release. Compare documented fields by stable record ID. Added and removed records are separate from gained and lost fields. Value edits without a change in presence appear in the regular change log. In the catalog, selecting a field alone finds applicable records. Combining it with a status tests the same field, including explicit exclusions.
 
 ## Applicability
 

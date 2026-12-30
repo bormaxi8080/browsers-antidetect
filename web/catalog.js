@@ -75,6 +75,7 @@ export function documentation(r) {
 }
 
 export const facets = {
+  qualityField:"Catalog field", fieldStatus:"Evidence status",
   useCase:"Use case", hosting:"Hosting evidence", api:"API evidence", docs:"Documentation link", releaseLink:"Release link", notice:"Catalog notice",
   getRedirects:"GET redirects",
   extractionWorkflow:"Extraction workflow", resultType:"Example result",
@@ -89,6 +90,8 @@ export const facets = {
 
 function values(r, key) {
   const d = r.details
+  if (key === "qualityField") return Object.keys(r.fieldStatus || {}).filter(k => r.fieldStatus[k] !== "Not applicable")
+  if (key === "fieldStatus") return Object.values(r.fieldStatus || {})
   if (key === "useCase") return useCases.filter(c => c.matches(r)).map(c => c.id)
   if (key === "hosting") {
     const tags = []
@@ -135,11 +138,12 @@ export function editionMatch(r, p) {
 }
 
 function accepts(r, p) {
+  if (p.qualityField && p.fieldStatus && r.fieldStatus?.[p.qualityField] !== p.fieldStatus) return false
   if (p.since && r.reviewed < p.since) return false
   const match = editionMatch(r, p)
   if (!match || (match === "Unconfirmed" && p.evidence !== "include")) return false
   return Object.keys(facets).every(k =>
-    ["platform","engine","runtime"].includes(k) || !p[k] || values(r,k).includes(p[k]))
+    (k === "qualityField" && p.fieldStatus) || ["platform","engine","runtime"].includes(k) || !p[k] || values(r,k).includes(p[k]))
 }
 
 export function comparison(input, index) {
