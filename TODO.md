@@ -195,7 +195,27 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## OSINT source review
 
-- [ ] Review [CrawlRoute](https://crawlroute.com/) and its public content for catalog and field guide additions. Compare coverage with existing records and recommend what to link, summarize or extract. Include sample URLs, candidate fields, source attribution, duplicate handling and update frequency. Check available feeds or APIs, terms of use, licensing, robots.txt and rate limits before proposing automated collection.
+- [x] Review [CrawlRoute](https://crawlroute.com/) in 1.75.0. See the [comparison report](reports/discovery/crawlroute.md) and [manual refresh procedure](scripts/discovery/README.md). No documented public feed, public API, bulk reuse license or numerical rate limit was identified. Recheck before scheduling collection.
+
+### CrawlRoute follow-up plan
+
+Proposed milestones. Verify each product against primary sources, check repository and licensing, obtain original icons with attribution, and refresh discovery decisions. Include English documentation, offline and browser tests, release notes, staged commits, tags and deployed site verification. Keep unresolved items here.
+
+- [ ] 1.76.0 — Cloud browsers and infrastructure. Review Browserbase, Anchor Browser, BrowserCloud, Steel, Kernel, AdsCrawl, Remote Browser, Lexmount Browser, HeadlessBrowserAPI, StealthBrowser, Surfsky and Scrapeless. Resolve the Selenium and Readability matches before extending existing records.
+- [ ] 1.77.0 — AI agents and Browser DNA. Review Browser Use, Browser Use Cloud, Stagehand, Notte and ClawEngine.ai. Source the links to Browser Harness, Browserbase MCP and related platforms.
+- [ ] 1.78.0 — Crawling and parsing. Review Crawl4AI, Scrapling, Crawlee Python, DrissionPage, feapder, scrapy-redis, selectolax, jsoup, Nokogiri, goquery and Parsel. Compare language, selectors, recovery, encoding and licenses using the malformed HTML exercise.
+- [ ] 1.79.0 — Web capture and preservation. Compare ApiFlash, Screenshot Machine, ScreenshotAPI, Screenshotlayer, ScreenshotOne and ScreenshotAPI.net. Distinguish full-page capture, PDF rendering, scheduled capture, change monitoring and archives.
+- [ ] 1.80.0 — Visual extraction and web data APIs. Triage the platform and API rows, including Browse AI, Axiom.ai, Octoparse, ParseHub, Zyte, Jina Reader, Context.dev, Diffbot and Tavily. Verify the Blood Browser relationship and distinguish ScrapeGraphAI hosted service from library.
+- [ ] 1.81.0 — HTTP and data processing. Evaluate HTTPX, aiohttp, curl and jq. Route tutorials and standards to the field guide.
+- [ ] 1.82.0 — Compare all 25 [glossary topics](https://crawlroute.com/glossary/) with the browser glossary. Write original definitions, examples, ambiguities, standards references and product links. Add search and alphabetical navigation.
+- [ ] 1.83.0 — Extend Release Tracker. Review [updates](https://crawlroute.com/updates/) against official feeds. Separate publication, discovery and verification dates, archived additions, versions, security and engine changes, features, API changes, retirement, repository moves, license changes and acquisitions.
+- [ ] 1.84.0 — Browse by use case. Link filters for browser choice, privacy, engines, automation, AI agents, extraction, capture, monitoring, cloud and historical browsers. Evaluate hosting, source, cost, account, API, GitHub, documentation and maintenance filters. Add use cases, limitations, related tools, sources, updates and verification dates to profiles.
+- [ ] 1.85.0 — Evaluate scheduled GitHub Actions after checking permissions. Consider daily update checks, weekly sitemap and changed-page discovery, monthly full comparisons and link checks. Add caching, retry windows, snapshot diffs and review gates. Never publish candidates automatically.
+- [ ] Investigate the eight proxy entries separately for provenance, jurisdiction and privacy evidence before considering inclusion.
+- [ ] Review related directories independently, starting with [Best Antidetect Browser](https://bestantidetectbrowser.com/), then [CloudPhoneNav](https://cloudphonenav.com/), [Useful MCP Hub](https://usefulmcphub.com/), [ProxyVendors](https://proxyvendors.com/), [SocialKit](https://socialkitlist.com/) and [SEO GEO Nav](https://seogeonav.com/).
+
+### Other source reviews
+
 - [x] Review the [2024 presentation transcript](docs/browsers/products/the-hound.md#engine-evidence) for browser lineage, profile retention and distribution. The demonstration used LibreWolf. The Gecko attribution is inferred from upstream documentation.
 - [x] Compare [selected original audio and frames](docs/browsers/products/the-hound.md#engine-evidence) with the presentation transcript. Confirm LibreWolf branding, a saved entry in the open session and the historical Windows-only page.
 - [ ] Resolve the gaps in the account of persistence after reopening and the exact macOS import process with written publisher documentation. Verify whether current macOS support means a standalone installer or a profile. Seek dated build evidence for each platform. Defer checking runtime versions, manually saved login retention and profile migration to authorized disposable Windows and macOS environments. Keep updates to the curated links separate from software releases.

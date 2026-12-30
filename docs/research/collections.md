@@ -14,6 +14,21 @@ Start from the kind of claim. Follow a vendor announcement to the matching versi
 | [WebMainBench](https://github.com/opendatalab/WebMainBench) | Compare main-content extraction metrics | Label definitions, language and document mix |
 | [OpenWPM](https://github.com/openwpm/OpenWPM) and [PrivacyTests](https://github.com/privacytests/privacytests) | Review measurement implementations | Commit, configuration, test cases and exclusions |
 
+## CrawlRoute discovery
+
+On December 30, 2026 we compared 102 [CrawlRoute](https://crawlroute.com/) entries with the 347 resources in catalog 1.75.0. Only 29 had dedicated English pages in the [sitemap](https://crawlroute.com/sitemap.xml). Those pages supplied 149 distinct external references for follow-up.
+
+| Decision | Entries | Next check |
+| --- | ---: | --- |
+| Likely duplicates | 17 | Verify the product and edition before enriching an existing record. |
+| Ambiguous matches | 2 | Compare Selenium with WebDriver and Mozilla Readability with the linked repository. |
+| Related resources | 7 | Distinguish a hosted service from its library or a platform from its integration. |
+| Unmatched candidates | 76 | Verify relevance, publisher and official sources before listing. |
+
+[Browse the 102 decisions](https://github.com/bormaxi8080/browsers-antidetect/blob/v1.75.0/reports/discovery/crawlroute.md) · [Source metadata](https://github.com/bormaxi8080/browsers-antidetect/blob/v1.75.0/data/discovery/crawlroute.json) · [Review method](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.75.0/scripts/discovery)
+
+For example, [Browserbase](https://crawlroute.com/tools/browserbase/) describes a platform. The catalog already covers a Browserbase MCP example. Those entries deserve separate reviews. The directory [discloses](https://crawlroute.com/disclosure/) that its operator also runs AdsCrawl and places it first. We ignore rank and treat open-source labels as claims until the license is verified. This review added no products to the catalog.
+
 ## Before reusing a chart
 
 Reconstruct the denominator from the methodology. Determine whether the chart contains site visits, unique sites, users or runs. Check whether the source releases aggregate counts, raw observations or only a visualization. A public chart does not automatically authorize redistribution of underlying data.

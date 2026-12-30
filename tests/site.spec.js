@@ -1357,3 +1357,11 @@ test("Classic scopes remote monitoring to the chart and keeps model rights open"
   await expect(main).toContainText("2019 chart marks remote monitoring for Full only")
   await expect(main).toContainText("separate Remote Monitoring model remain unverified")
 })
+
+test("CrawlRoute review links to the versioned queue outside the catalog", async ({page}) => {
+  await page.goto("./guide/research/collections/#crawlroute-discovery")
+  await expect(page.locator("#crawlroute-discovery")).toBeVisible()
+  await expect(page.getByRole("link", {name: "Browse the 102 decisions"}))
+    .toHaveAttribute("href", /v1\.75\.0\/reports\/discovery\/crawlroute\.md$/)
+  await expect(page.locator("body")).toContainText("Unmatched candidates")
+})

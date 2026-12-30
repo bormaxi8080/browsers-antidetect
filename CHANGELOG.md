@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.75.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.75.0) · 2026-12-30
+
+- Compare 102 CrawlRoute entries with the catalog and publish the evidence and review queue separately.
+
 ## [1.74.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.74.0) · 2026-12-30
 
 - Distinguish Classic Remote Monitoring licensing from the Full feature and document printer output, monitoring and retraction.
