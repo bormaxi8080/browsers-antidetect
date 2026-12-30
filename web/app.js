@@ -662,6 +662,12 @@ function qualityPage() {
   return `<section class="wrap inner">${back()}<h1>Data Quality &amp; Freshness</h1>
     <p>${rows.length} resources · Latest editorial review ${h(rows.at(-1).reviewed)} · ${stale.length} reviewed at least 180 days ago</p>
     ${auditOverview(db.audit)}
+    <h2>Artwork &amp; platform coverage</h2>
+    <nav class="audit-states" aria-label="Artwork and badges">${["artwork","badge"].flatMap(key =>
+      options(rows,key).map(value => `<a href="${h(link("catalog",{[key]:value}))}">${h(value)} ${count(select(rows,{[key]:value}).length)}</a>`)).join("")}</nav>
+    <p>Project images include host application icons and project illustrations. Topic symbols also identify references.
+    Badges can overlap. A missing badge means the evidence is incomplete or the field does not apply.
+    <a href="downloads/icon-coverage.json">Download coverage by group</a></p>
     <h2>Coverage by group</h2>
     <p>Counts show documented fields out of applicable fields. They measure catalog coverage only.
     Unknown means the review was inconclusive. Not reviewed means no field review is recorded.

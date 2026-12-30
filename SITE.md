@@ -152,3 +152,9 @@ Playwright decodes the local files, simulates a missing image and examines every
 Edit [the glossary](docs/research/glossary.md) in English. Keep level-two headings for letters and level-three headings for terms. The first paragraph contains the definition, example and interpretation limits. Put links in the next paragraph. Maintain the alphabet links and [review map](reports/discovery/glossary.md).
 
 The portal loads glossary assets only on this page. Search matches exact titles first, otherwise each query word must match a word prefix in the title or definition. Related links stay outside this local search. A [saved query](https://browsers.osintech.dev/guide/research/glossary/?q=browser+context) can be shared. Escape clears it. Markdown links and anchors also work without JavaScript. The library searches all indexed guide sections.
+
+## Artwork and platform coverage
+
+Open [Data Quality](https://browsers.osintech.dev/#quality) to filter by project image, topic symbol, country flag, platform or extension host. Combine a badge with any existing catalog filter. The badges in downloads/icon-coverage.json count records once per badge type within each group. They overlap. References can intentionally have no platform.
+
+A country flag identifies the entity and basis shown on the profile. For example, Google's registration uses US terms. Regional operators and storefronts may differ. Docker on Steel and Crawl4AI refers to self-hosting. Web on Browse AI refers to its dashboard. The curl download directory includes third-party builds. A platform badge alone implies no upstream support guarantee.

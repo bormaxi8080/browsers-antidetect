@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.89.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.89.0) · 2026-12-30
+
+- Add artwork and badge filters to [Data Quality](https://browsers.osintech.dev/#quality) and the catalog. Export badge counts by group.
+- Document 30 publisher flags and six platform records. Upgrade the Bing and Mojeek marks and [review all 33 symbols](reports/2026-12-30/artwork-1.89.0.md).
+
 ## [1.88.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.88.0) · 2026-12-30
 
 - Publish [Pricing & access](https://browsers.osintech.dev/#pricing) with 44 dated offers across 31 products. Match filters within one offer. Include terms in comparisons, profiles, catalog exports and API v1.

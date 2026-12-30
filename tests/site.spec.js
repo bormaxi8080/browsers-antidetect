@@ -1816,3 +1816,28 @@ test("access terms on permanent pages keep account citations and price scope", a
   await page.goto("./resources/browserless/")
   await expect(page.locator("main")).toContainText("USD 25 / month billed annually")
 })
+
+for (const colorScheme of ["light","dark"]) {
+  test("mobile artwork and badge navigation in " + colorScheme, async ({page}) => {
+    await page.setViewportSize({width:320,height:720})
+    await page.emulateMedia({colorScheme})
+    await page.goto("./#quality")
+    const nav = page.getByRole("navigation",{name:"Artwork and badges"})
+    await expect(nav.locator("a")).toHaveCount(5)
+    await nav.getByText("Topic symbol").click()
+    await expect(page.locator(".card .topic").first()).toBeVisible()
+    await expect(page.locator(".card img.mark")).toHaveCount(0)
+    for (const [key,width] of [["bing",144],["mojeek",156],["wii-u-browser",0],["steel",0]]) {
+      await page.goto("./#resource/"+key)
+      const panel = page.locator(".panel")
+      await expect(panel.locator("img.mark")).toHaveAttribute("src",new RegExp("/"+key+"[.]"))
+      if (width) expect(await panel.locator("img.mark").evaluate(async img => {
+        await img.decode()
+        return img.naturalWidth
+      })).toBe(width)
+      if (key === "wii-u-browser") await expect(panel.locator(".country-note")).toContainText("Japan")
+      if (key === "steel") await expect(panel.locator(".platforms").first()).toContainText("Docker")
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+    }
+  })
+}

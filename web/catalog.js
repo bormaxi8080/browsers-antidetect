@@ -94,6 +94,7 @@ export const facets = {
   runtimeType:"Runtime type",
   kioskType:"Kiosk deployment",
   renderingMode:"Rendering mode", handheldType:"Handheld application", consoleType:"Console type", deviceMaker:"Device manufacturer", deviceFamily:"Device family", integration:"Integration type",
+  artwork:"Card artwork", badge:"Documented badge",
   hostApp:"Host application", host:"Extension browser", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
   publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
   license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"
@@ -101,6 +102,9 @@ export const facets = {
 
 function values(r, key) {
   const d = r.details
+  if (key === "artwork") return [r.icon?.src ? "Project image" : "Topic symbol"]
+  if (key === "badge") return [d.countryCode && "Country flag", d.variants?.length && "Platform",
+    d.extensionHosts?.length && "Extension host"].filter(Boolean)
   if (accessKeys.includes(key)) return (r.access || []).map(plan => accessValue(plan,key))
   if (key === "qualityField") return Object.keys(r.fieldStatus || {}).filter(k => r.fieldStatus[k] !== "Not applicable")
   if (key === "fieldStatus") return Object.values(r.fieldStatus || {})

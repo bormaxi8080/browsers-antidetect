@@ -11,7 +11,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 - [x] **1.86.0 — Catalog Data Quality 2.0.** Audit all 418 profiles, reconcile duplicate and completed tasks, and report coverage by category. Distinguish Verified, Unknown, Not applicable, Unverified, Conflicting and Outdated. Filter by field and state together and compare coverage across releases.
 - [x] **1.87.0 — Product Profiles 2.0.** Connect official sites, developers, legal entities, owners, parents, origin, jurisdiction, launch and retirement years, repositories, licenses, documentation, distribution channels, platforms and alternatives. Show field sources, verification dates and profile history.
 - [x] **1.88.0 — Pricing & Access.** Separate free, freemium, trials, paid, subscriptions and pay-as-you-go from open-source licensing and self-hosting. Verify optional or required registration and payment cards. Record edition, price, currency, date and pricing URL.
-- [ ] **1.89.0 — Artwork & Platform Coverage.** Revisit 33 topic symbols, historical logos, rights and image quality. Verify flags, platform badges and regional differences. Test small screens and dark mode. Retain unresolved artwork questions.
+- [x] **1.89.0 — Artwork & Platform Coverage.** Revisit 33 topic symbols, historical logos, rights and image quality. Verify flags, platform badges and regional differences. Test small screens and dark mode. Retain unresolved artwork questions.
 
 ### Phase II — Browser intelligence
 
@@ -229,6 +229,8 @@ These are targets, not release gates. Count unique records and prioritize docume
 
 - [x] Show local accessible platform symbols on compact and expanded cards. Use reviewed editions for both badges and filters.
 - [x] Expand documented editions for 16 browsers and add host browser labels for 16 extensions and integrations. Separate web interfaces, containers and host operating systems.
+- [x] [1.89.0 artwork review](reports/2026-12-30/artwork-1.89.0.md) and [badge totals](reports/icon-coverage.md#badge-coverage). The 20 pending marks remain open in the [review queue](reports/artwork-review.yaml).
+- [ ] Recheck regional storefronts for the legal provider of each edition. The Google US terms identify Google LLC only. Keep Nintendo corporate and regional publishing entities distinct. Do not infer firmware availability from a flag.
 - [ ] Verify UC Browser iOS publisher continuity, Maxthon TestFlight scope, Chromium Android distribution, alternative extension stores and current SessionBox variants. Confirm native Camoucat hosts independently of emulated identities. Keep archived installers and device testing separate from documentation review.
 - [ ] Review unassigned libraries by named runtime and distributor. Do not infer OS support from a programming language or the OS offered inside a hosted session.
 
@@ -918,7 +920,7 @@ The release [coverage report](reports/0.12.0/research-coverage.md) records 28 pe
 - [ ] Recheck [remaining topic symbols](reports/icon-coverage.md#records-using-symbols) when maintainers publish dedicated artwork. Prioritize mini-browser, Playwright MCP and Computer Use, Puppeteer examples, Selenium Wire, vibetest-mcp, Beautiful Soup, Firecrawl Simple, Readability, ScrapeServ, WebMainBench, OpenWPM, JA3 and Browser Versions. Keep unrelated publisher, dependency and sponsor marks out of product cards.
 
 - [x] Upgrade Arc, MoreLogin, lxml, Google Search and Chrome VersionHistory with [publisher artwork](web/ASSETS.md#small-image-review).
-- [ ] Find larger originals for Bing, Marginalia, Mojeek, Tsurugi Linux and the Wayback Machine. Check for higher resolution replacement symbols for isbot, CreepJS and Resurrect Pages. The isbot banner includes animated HTML and cannot be embedded as a static logo. Prefer standalone artwork over wide wordmarks for Blacklight, CUAWright and Trafilatura when a publisher supplies it.
+- [ ] Find larger originals for Marginalia, Tsurugi Linux and the Wayback Machine. Check for higher resolution replacement symbols for isbot, CreepJS and Resurrect Pages. The isbot banner includes animated HTML and cannot be embedded as a static logo. Prefer standalone artwork over wide wordmarks for Blacklight, CUAWright and Trafilatura when a publisher supplies it.
 - [ ] Review the desktop Comet artwork and AmIUnique website symbol separately from the App Store and Mozilla Add-ons sources. Maintain their scope notes until the publisher confirms a shared identity.
 
 - [ ] Check for SigmaOS artwork larger than the 36 px farewell favicon.

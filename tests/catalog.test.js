@@ -223,3 +223,12 @@ test("eligibility, price and deployment must belong to one offer", () => {
   assert.equal(select([{...firefox,access:[]}],{pricing:"Free"}).length,0)
   assert.equal(select(records,{pricing:"Free trial",card:"Not required"}).some(r=>r.id==="stillio"),true)
 })
+
+test("artwork partitions records and badge filters compose with platforms", () => {
+  assert.equal(select(records,{artwork:"Topic symbol"}).length, records.filter(r => !r.icon.src).length)
+  assert.equal(select(records,{artwork:"Project image"}).length, records.filter(r => r.icon.src).length)
+  for (const [badge,key] of [["Country flag","countryCode"],["Extension host","extensionHosts"],["Platform","variants"]]) {
+    assert.equal(select(records,{badge}).length, records.filter(r => r.details[key]?.length).length)
+  }
+  assert.ok(select(records,{badge:"Platform",platform:"Docker",artwork:"Project image"}).some(r => r.id === "steel"))
+})
