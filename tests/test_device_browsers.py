@@ -313,8 +313,10 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(engines("kioware", "Windows"), {"Chromium Embedded Framework"})
         for key in ("sitekiosk-online", "kioware"):
             self.assertEqual(engines(key, "Android"), {"Android WebView"})
-        for platform in ("Android", "iOS", "iPadOS"):
-            self.assertEqual(engines("surefox", platform), {None})
+        self.assertEqual(engines("surefox", "Android"), {"Android WebView (provider unverified)"})
+        self.assertEqual(engines("surefox", "iOS"), {"WKWebView (iOS app 2.19)"})
+        self.assertEqual(engines("surefox", "iPadOS"), {None})
+        self.assertTrue(all(v["javascript"] is None for v in self.rows["surefox"]["details"]["variants"]))
 
     def test_classic_editions_keep_support_and_engine_evidence_separate(self):
         site = self.rows["sitekiosk-classic"]
@@ -326,3 +328,11 @@ class DeviceBrowserTests(unittest.TestCase):
         for current in ("sitekiosk-online", "kioware"):
             self.assertEqual(self.rows[current]["status"], "listed")
             self.assertNotIn("lifecycle", self.rows[current]["details"])
+
+    def test_kioware_os_profile(self):
+        os = self.rows["kioware-os"]["details"]
+        self.assertEqual(os["integration"], "Kiosk OS")
+        self.assertEqual(os["variants"][0]["platforms"], ["Linux"])
+        self.assertIn("print queue", os["sessionControl"])
+        self.assertEqual(len({self.rows[k]["icon"]["src"] for k in
+                              ("kioware-classic", "kioware", "kioware-os")}), 3)

@@ -552,6 +552,8 @@ Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser r
 
 ## Kiosk Browsers
 
+[Compare three KioWare deployments](https://browsers.osintech.dev/#compare?ids=kioware-classic,kioware,kioware-os) · [Compare Linux kiosk systems](https://browsers.osintech.dev/#compare?ids=porteus-kiosk,kioware-os)
+
 [Compare current and Classic clients](https://browsers.osintech.dev/#compare?ids=sitekiosk-classic,sitekiosk-online,kioware-classic,kioware)
 
 Check the edition before applying a vendor notice. SiteKiosk lists separate dates for Android sales and Windows support. KioWare renamed its Internet Explorer line Classic when it introduced a separate Windows product based on Chromium.
@@ -632,9 +634,9 @@ KioWare restricts access to the desktop and browser. The vendor identifies Chrom
 
 ### SureFox Kiosk Browser
 
-SureFox limits browsing to approved websites on Android, iPhone and iPad. Operators can restrict navigation and control how a visitor session ends. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
+SureFox limits browsing to approved websites on Android, iPhone and iPad. In October 2026, 42Gears documented WebView cache clearing on Android. The iOS 2.19 release notes mention WKWebView. Current Apple builds remain unverified. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
 
-[Source 1](https://docs.42gears.com/v2/surefox-android/introduction/) · [Source 2](https://play.google.com/store/apps/details?id=com.gears42.surefox) · [Source 3](https://docs.42gears.com/v2/surefox-android/configure-surefox-settings/configure-browser-preferences/idle-timeout) · [Source 4](https://docs.42gears.com/v2/surefox-ios/introduction) · [Source 5](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) · [Source 6](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828)
+[Source 1](https://docs.42gears.com/v2/surefox-android/introduction/) · [Source 2](https://play.google.com/store/apps/details?id=com.gears42.surefox) · [Source 3](https://docs.42gears.com/v2/surefox-android/configure-surefox-settings/configure-browser-preferences/idle-timeout) · [Source 4](https://docs.42gears.com/v2/surefox-ios/introduction) · [Source 5](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) · [Source 6](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828) · [Android release note](https://www.42gears.com/blog/feature-roundup-android-october-2026/)
 
 ### SiteKiosk Classic
 
@@ -647,6 +649,12 @@ The Windows Chrome skin uses Chromium. Older Windows releases also documented In
 The original Internet Explorer editions became KioWare Classic. The vendor documented version 7.6.0 for Basic and Full in 2017. KioWare for Windows 8.0 introduced a separate Chromium line. Check the installed Classic configuration for timeout and site data removal. The newer Windows client and the Android app use different browser components.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
+
+### KioWare OS for Linux
+
+KioWare OS combines a Debian-based system with a Chromium browser. The vendor describes x86-64 systems and selected single-board computers, including Raspberry Pi. The configuration tool can clear the clipboard and print queue or navigate to a specified URL at session end. Verify cookie and site storage removal separately.
+
+[Source 1](https://account.kioware.com/news.aspx?nid=254) · [Source 2](https://sales.kioware.com/docs.aspx?p=4&t=6&u=introduction.html&v=1.0) · [Source 3](https://sales.kioware.com/docs.aspx?p=4&t=6&u=installation.html&v=1.0)
 
 ## Embedded Runtimes
 

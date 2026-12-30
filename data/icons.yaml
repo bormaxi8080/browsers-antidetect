@@ -2428,3 +2428,11 @@ logos:
     sha256: 5b04bf30445d20614cbe80948fb448e33fbd23e026650a8dae821d689bf3b30c
     usage: identification
     note: Original Classic 7.6.0 release badge from the vendor announcement. The version identifies the artwork.
+
+  kioware-os:
+    format: png
+    source: https://www.kioware.com/kwwmedia/email/KioWareOS_170px.png
+    reviewed: '2026-12-30'
+    sha256: 41a81c94af2506c59cc245e15ab79cef5a5801cd79899323f127c9e68386ca44
+    usage: identification
+    note: Original KioWare OS badge from the Linux release announcement.

@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.54.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.54.0) · 2026-12-30
+
+- Document the Debian-based KioWare OS for Linux and distinguish dated SureFox WebView evidence by platform.
+
 ## [1.53.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.53.0) · 2026-12-30
 
 - Separate the Classic editions of SiteKiosk and KioWare from their successors. Record platform-specific sales and support dates.

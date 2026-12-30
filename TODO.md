@@ -50,10 +50,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Compare Porteus Kiosk with iCab kiosk mode on macOS. Record the two Porteus browser choices separately.
 - [ ] Verify persistence after timeout and restart on physical kiosks. Check iCab 6 tab controls and session cleanup with a fresh Mac profile.
 - [x] Compare SiteKiosk Online, KioWare for Windows and Android, and SureFox for Android and Apple mobile devices.
-- [ ] Verify SureFox engines per release. Check whether the selected SiteKiosk engine changes cleanup.
+- [x] Record the October 2026 SureFox Android WebView cache note and WKWebView support in iOS 2.19.
+- [ ] Verify the active Android provider and current iPhone and iPad engines per SureFox build. Check whether the selected SiteKiosk engine changes cleanup.
 - [x] Separate SiteKiosk Classic and KioWare Classic from the current product profiles.
 - [ ] Check SiteKiosk Classic Android maintenance separately from its sales cutoff. Find edition-specific SiteKiosk Classic artwork. Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.
-- [ ] Confirm the browser and reset behavior of KioWare OS for Linux and clarify ChromeOS packaging before adding deployment profiles. Check current KioWare client engines against the vendor example.
+- [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
+- [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.
 - [x] Compare Chromium embedding in CEF, Electron and Qt WebEngine with the WPE port of WebKit for embedded Linux.
 - [ ] Check vendor backports and downstream WPE builds on specific devices. Verify the distribution of Qt WebEngine modules and licenses per build. Look for a dedicated module mark.
@@ -347,6 +349,7 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [SureFox Kiosk Browser](https://docs.42gears.com/v2/surefox-android/introduction/) — What data survives each idle action and the optional cookie and cache cleanup on return home?
 - [ ] [SiteKiosk Classic](https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/) — Which site data remains after logout in each Windows skin and on existing Android installations?
 - [ ] [KioWare Classic for Windows](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) — Which cookies and cached pages survive a Classic session reset?
+- [ ] [KioWare OS for Linux](https://account.kioware.com/news.aspx?nid=254) — Which site data survives a timeout, forced restart or power loss on each Linux image?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

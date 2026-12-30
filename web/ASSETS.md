@@ -310,6 +310,8 @@ The chip outline represents the platform. The following notes distinguish launch
 
 - [KioWare Classic for Windows](https://www.kioware.com/kwwmedia/newsmedia/CLASSIC_7.6.0_200px.png) · Analytical Design Solutions, Inc. · Original Classic 7.6.0 release badge from the vendor announcement. The version identifies the artwork.
 
+- [KioWare OS for Linux](https://www.kioware.com/kwwmedia/email/KioWareOS_170px.png) · KioWare · Original KioWare OS badge from the Linux release announcement.
+
 ## Embedded Runtimes
 
 - [Android System WebView](https://play-lh.googleusercontent.com/VEAUJxC9ppzMhFqoGgJo7sxl47lg4V2wK6oqbkbJ6f60M6gW0cvqGmWsG5hqWQhTLBruCOFgcGTh9RdXIcsW=s192) · Google · Google Play icon for com.google.android.webview.

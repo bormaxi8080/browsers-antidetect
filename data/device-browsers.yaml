@@ -2802,7 +2802,7 @@
   category: Kiosk Browsers
   website: https://docs.42gears.com/v2/surefox-android/introduction/
   github: null
-  engine: null
+  engine: Android WebView (provider unverified) and historical WKWebView support on iOS
   license: null
   status: listed
   reviewed: '2026-12-30'
@@ -2810,17 +2810,21 @@
   inventory: []
   details:
     publisher: 42Gears Mobility Systems
-    summary: SureFox limits browsing to approved websites on Android, iPhone and iPad. Operators can restrict navigation and control how a visitor session ends.
+    summary: SureFox limits browsing to approved websites on Android, iPhone and iPad. In October 2026, 42Gears documented WebView cache clearing on Android. The iOS 2.19 release notes mention WKWebView. Current Apple builds
+      remain unverified.
     channels:
     - Google Play
     - App Store
     variants:
     - platforms:
       - Android
-      engine: null
+      engine: Android WebView (provider unverified)
       javascript: null
     - platforms:
       - iOS
+      engine: WKWebView (iOS app 2.19)
+      javascript: null
+    - platforms:
       - iPadOS
       engine: null
       javascript: null
@@ -2831,6 +2835,7 @@
     - https://docs.42gears.com/v2/surefox-ios/introduction
     - https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer
     - https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828
+    - https://www.42gears.com/blog/feature-roundup-android-october-2026/
     deviceFamily: Mobile kiosks
     integration: Installable
     kioskType: Dedicated app
@@ -2913,3 +2918,34 @@
     - Historical
     supportSource: https://www.kioware.com/new_releases_of_kioware_for_android__classic/
     supportNote: This profile covers the historical Internet Explorer product line. The final support date is unconfirmed.
+- id: kioware-os
+  name: KioWare OS for Linux
+  category: Kiosk Browsers
+  website: https://account.kioware.com/news.aspx?nid=254
+  github: null
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: KioWare
+    summary: KioWare OS combines a Debian-based system with a Chromium browser. The vendor describes x86-64 systems and selected single-board computers, including Raspberry Pi.
+    channels:
+    - Linux system image
+    variants:
+    - platforms:
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://account.kioware.com/news.aspx?nid=254
+    - https://sales.kioware.com/docs.aspx?p=4&t=6&u=introduction.html&v=1.0
+    - https://sales.kioware.com/docs.aspx?p=4&t=6&u=installation.html&v=1.0
+    deviceFamily: Linux kiosk appliances
+    integration: Kiosk OS
+    kioskType: Kiosk OS
+    sessionControl: The configuration tool can clear the clipboard and print queue or navigate to a specified URL at session end. Verify cookie and site storage removal separately.
+    firmware: Debian-based Linux
+    hardwareRequirements: Match the installation image to the target architecture.

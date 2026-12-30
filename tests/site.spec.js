@@ -1155,8 +1155,9 @@ test("Porteus browser selection and iCab mode retain their scope", async ({page}
   const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers&kioskType=Kiosk+OS"
   for (const engine of ["Blink", "Gecko"]) {
     await page.goto(url + "&engine=" + engine)
-    await expect(page.locator(".card")).toHaveCount(1)
-    await expect(page.locator(".card")).toContainText("Porteus Kiosk")
+    await expect(page.locator(".card")).toHaveCount(engine === "Blink" ? 2 : 1)
+    await expect(page.locator('.card [data-mark="porteus-kiosk"]')).toHaveCount(1)
+    await expect(page.locator('.card [data-mark="kioware-os"]')).toHaveCount(engine === "Blink" ? 1 : 0)
   }
   await page.goto("./#resource/icab")
   await page.locator('main a[href="#resource/icab-kiosk"]').click()
@@ -1187,4 +1188,24 @@ test("Classic kiosk evidence stays with its edition", async ({page}) => {
   await page.goto("./#resource/kioware-classic")
   await expect(page.locator("main")).toContainText("Historical")
   await expect(page.locator("main")).toContainText("7.6.0")
+})
+
+test("kiosk artwork spans both pages and SureFox evidence stays dated", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers"
+  const ids = new Set()
+  for (const [number, count] of [[1, 12], [2, 2]]) {
+    await page.goto(url + "&page=" + number)
+    const marks = page.locator(".card img.mark")
+    await expect(marks).toHaveCount(count)
+    const keys = await marks.evaluateAll(items => Promise.all(items.map(async i => {
+      await i.decode()
+      return i.dataset.mark
+    })))
+    keys.forEach(key => ids.add(key))
+  }
+  expect(ids.size).toBe(14)
+  await page.goto("./#compare?ids=kioware-os,surefox")
+  for (const label of ["Debian", "Chromium", "provider unverified", "WKWebView (iOS app 2.19)"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
 })
