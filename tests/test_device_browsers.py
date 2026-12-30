@@ -360,3 +360,12 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertTrue(any(url.endswith("/webview-providers.md") for url in row["details"]["sources"]))
         android = [v for v in row["details"]["variants"] if "Android" in v["platforms"]]
         self.assertEqual([v["engine"] for v in android], ["Android WebView"])
+
+    def test_surefox_storefronts_are_context_only(self):
+        row = self.rows["surefox"]
+        sources = row["details"]["sources"]
+        for country in ("us", "de", "jp"):
+            self.assertIn(f"https://itunes.apple.com/lookup?id=672615828&country={country}", sources)
+        self.assertIn("https://developer.apple.com/support/alternative-browser-engines/", sources)
+        self.assertIn("https://developer.apple.com/support/alternative-browser-engines-jp/", sources)
+        self.assertIn("3.25.1 remains unconfirmed", row["engine"])

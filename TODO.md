@@ -54,7 +54,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Confirm the platform WebView subclass in the official SureFox 16.00000 Android package. Check the universal iPhone and iPad listing for release 3.25.1.
 - [x] Map Android WebView defaults for Google Mobile Services and stock AOSP, including the older Chrome fallback rules.
 - [ ] Record the current WebView package and version per Android build and verify the loaded provider inside SureFox. Check the Play build separately from the direct APK.
-- [ ] Confirm the actual browser class and rendering path for iPhone and iPad in 3.25.1 or a later identified build.
+- [x] Compare SureFox 3.25.1 metadata in the US, Germany and Japan against Apple’s regional engine rules.
+- [ ] Obtain a version-specific 42Gears statement or authorized build evidence for iPhone and iPad separately. Check the view class, engine and any regional entitlement for 3.25.1 or a named successor. Keep platform policy out of confirmed engine filters.
 - [ ] Check whether the selected SiteKiosk engine changes cleanup.
 - [x] Trace the SiteKiosk Classic icon to the Android launcher resource in build 8554.
 - [x] Separate SiteKiosk Classic and KioWare Classic from the current product profiles.

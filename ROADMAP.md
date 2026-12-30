@@ -87,3 +87,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.55.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.55.0) | Embedded & Device Browsers | Replace the SiteKiosk family mark with the original Classic Android launcher icon from build 8554. |
 | [1.56.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.56.0) | Embedded & Device Browsers | Verify Android WebView in the SureFox 16.00000 APK and separate current Apple metadata from historical WKWebView evidence. |
 | [1.57.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.57.0) | Embedded & Device Browsers | Document SureFox WebView provider defaults on Android and distinguish them from the package selected on a device. |
+| [1.58.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.58.0) | Embedded & Device Browsers | Cross-check SureFox for iPhone and iPad in three storefronts and separate Apple’s WebKit policy from verified engine data. |

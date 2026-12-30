@@ -1229,3 +1229,16 @@ test("SureFox exposes Android WebView without matching it on Apple devices", asy
   }
   await expect(page.locator("main")).toContainText("3.25.1 remains unconfirmed")
 })
+
+test("SureFox policy notes do not count as verified WebKit support", async ({page}) => {
+  for (const platform of ["iOS", "iPadOS"]) {
+    const route = "./#catalog?group=device-browsers&q=SureFox&platform=" + platform
+    await page.goto(route)
+    const card = page.locator('.card [data-mark="surefox"]')
+    await expect(card).toHaveCount(1)
+    await page.goto(route + "&engine=WebKit")
+    await expect(card).toHaveCount(0)
+  }
+  await page.goto("./#resource/surefox?section=technical")
+  await expect(page.locator("main")).toContainText("Apple generally requires WebKit")
+})

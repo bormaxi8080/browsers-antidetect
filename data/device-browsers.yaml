@@ -2803,7 +2803,7 @@
   website: https://docs.42gears.com/v2/surefox-android/introduction/
   github: null
   engine: Android app 16.00000 uses android.webkit.WebView (active provider unverified). Android 10+ defaults to Google Android System WebView with Google Mobile Services or AOSP WebView on stock AOSP. The iOS 2.19 notes mention
-    WKWebView. The engine in 3.25.1 remains unconfirmed on both iOS and iPadOS.
+    WKWebView. Apple generally requires WebKit on iOS and iPadOS. The rendering path in 3.25.1 remains unconfirmed on both platforms.
   license: null
   status: listed
   reviewed: '2026-12-30'
@@ -2842,6 +2842,11 @@
     - https://itunes.apple.com/lookup?id=672615828&country=us
     - https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/webview-providers.md
     - https://techblogs.42gears.com/webkit-provider-changes-in-various-android-versions/
+    - https://itunes.apple.com/lookup?id=672615828&country=de
+    - https://itunes.apple.com/lookup?id=672615828&country=jp
+    - https://developer.apple.com/app-store/review/guidelines/#software-requirements
+    - https://developer.apple.com/support/alternative-browser-engines/
+    - https://developer.apple.com/support/alternative-browser-engines-jp/
     deviceFamily: Mobile kiosks
     integration: Installable
     kioskType: Dedicated app

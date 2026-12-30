@@ -662,6 +662,17 @@ On a device under review, read **Current WebView package** in `adb shell dumpsys
 
 **Apple devices.** [Apple’s public lookup](https://itunes.apple.com/lookup?id=672615828&country=us) identifies the universal app `com.gears42.SureFox` and release 3.25.1 dated 1 October 2026. [Browser preferences](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) describe WebView scrolling behavior without naming the class. The [release history](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828) does not confirm which engine 3.25.1 uses. The catalog keeps both current engine fields open so a historical reference cannot match a current engine filter.
 
+**What can we infer for iPhone and iPad?** The [US](https://itunes.apple.com/lookup?id=672615828&country=us), [German](https://itunes.apple.com/lookup?id=672615828&country=de) and [Japanese](https://itunes.apple.com/lookup?id=672615828&country=jp) storefronts all returned app ID `672615828`, the same bundle ID, version and release date, the `iosUniversal` flag and a minimum OS version of 13.0. All three list both iPhone and iPad models. The release notes for 3.25.1 describe maintenance only. Matching metadata cannot establish that the binaries or browsing paths are identical.
+
+[App Review Guideline 2.5.6](https://developer.apple.com/app-store/review/guidelines/#software-requirements) makes WebKit the expected engine for ordinary App Store web browsing. WKWebView is a specific WebKit view class. The rule alone cannot identify that class in SureFox.
+
+| Platform | Where Apple documents alternative engines with special entitlements | SureFox 3.25.1 |
+| --- | --- | --- |
+| iPhone | [EU](https://developer.apple.com/support/alternative-browser-engines/) from iOS 17.4 and [Japan](https://developer.apple.com/support/alternative-browser-engines-jp/) from iOS 26.2 | No build-specific confirmation of the engine or view class. |
+| iPad | [EU](https://developer.apple.com/support/alternative-browser-engines/) from iPadOS 18. The Japanese provision cited here covers iOS. | No independent confirmation of the iPad rendering path. |
+
+The storefront responses do not expose signed entitlements. Regional eligibility alone says nothing about whether 42Gears uses an alternative engine.
+
 ### SiteKiosk Classic
 
 The catalog uses the Android 2.11 build 8554 launcher icon. The Windows installer has separate setup artwork.

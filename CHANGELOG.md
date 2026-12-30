@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.58.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.58.0) · 2026-12-30
+
+- Cross-check SureFox for iPhone and iPad in three storefronts and separate Apple’s WebKit policy from verified engine data.
+
 ## [1.57.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.57.0) · 2026-12-30
 
 - Document SureFox WebView provider defaults on Android and distinguish them from the package selected on a device.
