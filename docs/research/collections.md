@@ -71,3 +71,11 @@ Use public examples or synthetic input when testing hosted validators. A success
 - [Nu Html Checker](https://validator.github.io/validator/) — Check HTML, CSS and SVG locally using the command-line checker.
 - [lychee](https://lychee.cli.rs/) — Check links in Markdown and HTML from the command line or in continuous integration.
 - [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) — Connect a trusted local MCP client to MarkItDown to convert supported documents to Markdown.
+
+## Checking browser downloads
+
+Start with the publisher's release channel and the exact file digest. A signature can bind a file to an identity. Provenance can describe the build process and inputs. Neither establishes how a program handles browsing data. Follow the publisher's documented format and verification policy.
+
+- [Sigstore Cosign](https://docs.sigstore.dev/cosign/verifying/verify/) — Check signed blobs and bundles against an expected issuer and identity when the publisher provides compatible evidence.
+
+- [SLSA](https://slsa.dev/spec/v1.2/provenance) — Distinguish evidence about a source revision from evidence about how a particular artifact was built.

@@ -1531,3 +1531,45 @@
     model: Open source
     repositoryScope: Project repository
     releases: https://github.com/lycheeverse/lychee/releases
+
+- id: cosign
+  name: Sigstore Cosign
+  category: Supply chain
+  website: https://docs.sigstore.dev/cosign/verifying/verify/
+  github: https://github.com/sigstore/cosign
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: Sigstore
+    summary: Check signed blobs and bundles against an expected issuer and identity when the publisher provides compatible evidence.
+    sources:
+    - https://docs.sigstore.dev/cosign/verifying/verify/
+    - https://github.com/sigstore/cosign
+    repositoryScope: Cosign CLI
+    model: Open source
+    releases: https://github.com/sigstore/cosign/releases
+
+- id: slsa
+  name: SLSA
+  category: Supply chain
+  website: https://slsa.dev/spec/v1.2/provenance
+  github: https://github.com/slsa-framework/slsa
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/collections.md
+  inventory: []
+  details:
+    publisher: SLSA Working Group
+    summary: Distinguish evidence about a source revision from evidence about how a particular artifact was built.
+    sources:
+    - https://slsa.dev/spec/v1.2/provenance
+    - https://github.com/slsa-framework/slsa
+    - https://github.com/slsa-framework/slsa/blob/main/LICENSE.md
+    repositoryScope: Specification
+    licenseNote: Community Specification License 1.0 applies to the specification. Check code separately.

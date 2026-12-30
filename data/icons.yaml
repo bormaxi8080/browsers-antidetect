@@ -3812,3 +3812,22 @@ logos:
     plate: light
     note: Official parent or provider mark for MarkItDown MCP.
     artwork: provider
+
+  cosign:
+    format: png
+    source: https://avatars.githubusercontent.com/u/71096353?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: a3d0f4086a70d02b04b55317e0d3d3d438d5a82870162fa06552534eaf7fcd27
+    usage: identification
+    plate: light
+    note: Sigstore organization mark for Cosign.
+    artwork: provider
+
+  slsa:
+    format: png
+    source: https://avatars.githubusercontent.com/u/80431187?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: 54f5356cb5f4c006f5062817d461df52eefa851ab66c33ef0eef39f1ffbb4507
+    usage: identification
+    plate: light
+    note: Official project account mark.

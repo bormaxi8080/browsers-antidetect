@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 544 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 546 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -22,13 +22,13 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | --- | ---: |
 | Access or retention | 53 |
 | Data transfer | 44 |
-| Reference | 74 |
+| Reference | 75 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 267 |
+| Open question | 268 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -117,6 +117,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Nu Html Checker](https://validator.github.io/validator/) | Open question | Which local reports include source fragments? |
 | [lychee](https://lychee.cli.rs/) | Open question | Which destination URLs appear in shared build logs? |
 | [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) | Open question | Which converted file contents reach the configured model provider? |
+| [Sigstore Cosign](https://docs.sigstore.dev/cosign/verifying/verify/) | Open question | Which verification modes contact remote services and what metadata do they send? |
 | [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) | Open question | Which current builds share storage with the system browser? |
 | [Instagram In-App Browser](https://help.instagram.com/1076828371437103/) | Open question | Do current iOS and Android builds handle external links and cookies differently? |
 | [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) | Open question | Which implementation handles links on each current platform? |
@@ -375,6 +376,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Linked Helper](https://www.linkedhelper.com/) | Access or retention | [Standalone Linked Helper stores collected account data in a local database.](privacy-advisories.md#linked-helper) |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Access or retention | [The default persistent profile can retain signed-in sessions between tasks.](privacy-advisories.md#microsoft-playwright-mcp) |
 | [Mini-browser](https://github.com/runablehq/mini-browser) | Access or retention | [The screenshot command defaults to shot.png in the working directory. Recordings also produce files.](privacy-advisories.md#mini-browser) |
+| [SLSA](https://slsa.dev/spec/v1.2/provenance) | Reference | Assess implementations and artifact hosts separately. |
 | [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |
 | [NanoBrowser](https://github.com/nanobrowser/nanobrowser) | Data transfer | [AI tasks send screenshots and HTML to the chosen model provider. Analytics starts enabled.](privacy-advisories.md#nanobrowser) |
 | [Noi](https://github.com/lencx/Noi) | Access or retention | [Noi documents local retention of history, prompts and settings.](privacy-advisories.md#noi) |

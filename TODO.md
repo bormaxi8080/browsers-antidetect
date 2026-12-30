@@ -665,6 +665,7 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Nu Html Checker](https://validator.github.io/validator/) — Which local reports include source fragments?
 - [ ] [lychee](https://lychee.cli.rs/) — Which destination URLs appear in shared build logs?
 - [ ] [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) — Which converted file contents reach the configured model provider?
+- [ ] [Sigstore Cosign](https://docs.sigstore.dev/cosign/verifying/verify/) — Which verification modes contact remote services and what metadata do they send?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

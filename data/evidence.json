@@ -137,6 +137,11 @@
   "copyfish": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/"
   },
+  "cosign": {
+    "license": "https://github.com/sigstore/cosign",
+    "model": "https://github.com/sigstore/cosign",
+    "publisher": "https://docs.sigstore.dev/cosign/verifying/verify/"
+  },
   "crawl4ai": {
     "variants": "https://docs.crawl4ai.com/core/self-hosting/"
   },
@@ -516,6 +521,9 @@
   },
   "skyvern": {
     "variants": "https://github.com/Skyvern-AI/skyvern/blob/main/docs/developers/self-hosted/overview.mdx"
+  },
+  "slsa": {
+    "publisher": "https://slsa.dev/spec/v1.2/provenance"
   },
   "smartcookieweb": {
     "engine": "https://github.com/CookieJarApps/SmartCookieWeb-Preview/discussions/136"

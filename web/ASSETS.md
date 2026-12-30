@@ -437,3 +437,5 @@ Publication marks identify a venue or source. Papers from the same venue share o
 Google Research source pages use the official 128 px Google mark already reviewed for the catalog. The mark identifies the index, not the paper authors or conference.
 
 The six directory marks in `assets/discovery/` identify sources. Their original URLs and SHA-256 digests are recorded in `data/discovery/directories.json`. Product artwork uses the separate icon registry. Rich Results Test uses the Search Console mark and MarkItDown MCP uses Microsoft's account image.
+
+SLSA and Sigstore use the official project account images. The Sigstore mark identifies the parent project of Cosign. See the icon registry for source URLs and digests.
