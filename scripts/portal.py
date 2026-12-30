@@ -25,12 +25,45 @@ def route(article):
     return "guide/" if stem == "index" else f"guide/{stem}/"
 
 
+def attach_packages(records, packages):
+    """Bind dated package declarations only to their documented host."""
+    rows = {r["id"]: r for r in records if r["group"] == "extensions"}
+    seen = set()
+    for key, editions in packages.items():
+        catalog.require(key in rows and editions, f"Unknown or empty extension {key}")
+        for host, entry in editions.items():
+            tag = f"{key} {host}"
+            catalog.require(host in rows[key]["details"]["extensionHosts"], tag)
+            identity = entry["identifier"]
+            catalog.require(identity and (host, identity) not in seen, tag)
+            seen.add((host, identity))
+            if host == "Chrome":
+                catalog.require(re.fullmatch("[a-p]{32}", identity) and
+                                entry["listing"] == "https://chromewebstore.google.com/detail/" + identity, tag)
+            elif entry["distribution"] == "GitHub":
+                catalog.require(entry["listing"].startswith(rows[key]["github"] + "/releases/tag/"), tag)
+            else:
+                catalog.require(entry["listing"] == "https://addons.mozilla.org/en-US/firefox/addon/" +
+                                entry["slug"] + "/", tag)
+            catalog.require(entry["policy"] is None or catalog.source_url(entry["policy"]), tag)
+            catalog.require(entry["version"] and entry["manifest"] in (2, 3) and
+                            re.fullmatch("[0-9a-f]{64}", entry["sha256"]) and
+                            date.fromisoformat(entry["reviewed"]), tag)
+            for field in ("required", "optional", "requiredHosts", "optionalHosts"):
+                values = entry[field]
+                catalog.require(isinstance(values, list) and all(isinstance(v, str) and v and
+                                field.endswith("Hosts") == ("://" in v or v == "<all_urls>")
+                                for v in values), tag)
+        rows[key]["extensionPackages"] = editions
+
+
 def dataset():
     groups, _ = catalog.load_catalog()
     records = []
     for slug, label in catalog.GROUPS.items():
         for row in groups[label]:
             records.append(dict(row, group=slug, guide=route(row["article"])))
+    attach_packages(records, json.loads((ROOT / "data/extension-packages.json").read_text()))
     icons.assign(records)
     for record in records:
         record["quality"] = quality.assess(record)

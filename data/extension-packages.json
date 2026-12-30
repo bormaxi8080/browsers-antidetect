@@ -1,0 +1,1789 @@
+{
+  "single-file": {
+    "Chrome": {
+      "version": "1.52.0",
+      "manifest": 3,
+      "sha256": "e5bafcf80538f1e6934f8f8ee2625e27249e801b012efd1270a7ec05866095df",
+      "reviewed": "2026-12-30",
+      "required": [
+        "contextMenus",
+        "downloads",
+        "storage",
+        "tabs",
+        "activeTab",
+        "scripting",
+        "offscreen",
+        "sidePanel",
+        "declarativeNetRequest"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "identity",
+        "clipboardWrite",
+        "nativeMessaging",
+        "bookmarks",
+        "tabGroups"
+      ],
+      "optionalHosts": [],
+      "identifier": "mpiodijhokgodhhofbcjdecpffjipkle",
+      "listing": "https://chromewebstore.google.com/detail/mpiodijhokgodhhofbcjdecpffjipkle",
+      "publisher": null,
+      "policy": "https://github.com/gildas-lormeau/SingleFile/blob/master/privacy.md",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "1.52.0",
+      "manifest": 2,
+      "sha256": "1087a0dd3acf26650ccd1c66ec96625afa9843f76fb9e669690e745af3d1bfdb",
+      "reviewed": "2026-12-30",
+      "required": [
+        "identity",
+        "menus",
+        "downloads",
+        "storage",
+        "tabs"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "clipboardWrite",
+        "nativeMessaging",
+        "bookmarks",
+        "webRequest",
+        "webRequestBlocking",
+        "tabGroups"
+      ],
+      "optionalHosts": [],
+      "identifier": "{531906d3-e22f-4a6c-a102-8057b88a1a63}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/single-file/",
+      "publisher": "gildas",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/single-file/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "single-file"
+    }
+  },
+  "save-page-we": {
+    "Chrome": {
+      "version": "33.9",
+      "manifest": 3,
+      "sha256": "9b9eeadceb4399c4f84b9bc9d295d4bd8b2995d29284ed6ed692b70b852cbb17",
+      "reviewed": "2026-12-30",
+      "required": [
+        "tabs",
+        "webNavigation",
+        "downloads",
+        "contextMenus",
+        "scripting",
+        "notifications",
+        "storage"
+      ],
+      "requiredHosts": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "dhhpefjklgkmgeafimnjhojgjamoafof",
+      "listing": "https://chromewebstore.google.com/detail/dhhpefjklgkmgeafimnjhojgjamoafof",
+      "publisher": null,
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "28.11",
+      "manifest": 2,
+      "sha256": "26f9504711fa44014f8cb57053d0900153b446e62308ccf1f3d989c287771cfd",
+      "reviewed": "2026-12-30",
+      "required": [
+        "tabs",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking",
+        "downloads",
+        "contextMenus",
+        "notifications",
+        "storage"
+      ],
+      "requiredHosts": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "savepage-we@DW-dev",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/save-page-we/",
+      "publisher": "DW-dev",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/save-page-we/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "save-page-we"
+    }
+  },
+  "webscrapbook": {
+    "Firefox": {
+      "version": "2.28.1",
+      "manifest": 2,
+      "sha256": "0ab4c2c5709f4e3381fdd556ee3ef1a5c819dcd555840f2d092338631ffb5ed0",
+      "reviewed": "2026-12-30",
+      "required": [
+        "contextMenus",
+        "downloads",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking",
+        "contextualIdentities",
+        "cookies"
+      ],
+      "requiredHosts": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "optional": [
+        "geolocation"
+      ],
+      "optionalHosts": [],
+      "identifier": "webscrapbook@danny0838.addons.mozilla.org",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/webscrapbook/",
+      "publisher": "Danny Lin",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "webscrapbook"
+    }
+  },
+  "copyfish": {
+    "Firefox": {
+      "version": "7.0.17",
+      "manifest": 3,
+      "sha256": "e31378705612dd7da2cbff309f8b1ddb0feb8dbbdd223fca864782c687c6d35c",
+      "reviewed": "2026-12-30",
+      "required": [
+        "contextMenus",
+        "activeTab",
+        "scripting",
+        "storage",
+        "notifications",
+        "nativeMessaging",
+        "clipboardRead",
+        "clipboardWrite",
+        "offscreen"
+      ],
+      "requiredHosts": [],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "copyfish@a9t9.com",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/",
+      "publisher": "Ocr.Space (Free OCR API)",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "copyfish-ocr-software"
+    }
+  },
+  "fireshot": {
+    "Chrome": {
+      "version": "2.1.4.26",
+      "manifest": 3,
+      "sha256": "8e45bcfb62ef300f430aa0519d3502ddbf0cc36233ffa16978deaffdfc9f751c",
+      "reviewed": "2026-12-30",
+      "required": [
+        "storage",
+        "alarms",
+        "scripting",
+        "activeTab",
+        "nativeMessaging",
+        "contextMenus"
+      ],
+      "requiredHosts": [],
+      "optional": [
+        "tabs",
+        "downloads"
+      ],
+      "optionalHosts": [
+        "https://mail.google.com/*",
+        "<all_urls>"
+      ],
+      "identifier": "mcbpblocgmgfnpjjppndjkmgjaogfceg",
+      "listing": "https://chromewebstore.google.com/detail/mcbpblocgmgfnpjjppndjkmgjaogfceg",
+      "publisher": null,
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "1.12.18",
+      "manifest": 2,
+      "sha256": "60084bb77156d35f6b012a74c2579e81774d5dfa021f2cd777a25cac18da7f23",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "contextMenus",
+        "nativeMessaging",
+        "downloads",
+        "storage"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "tabs",
+        "clipboardWrite"
+      ],
+      "optionalHosts": [],
+      "identifier": "{0b457cAA-602d-484a-8fe7-c1d894a011ba}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/fireshot/",
+      "publisher": "TruePage Solutions",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/fireshot/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "fireshot"
+    }
+  },
+  "exif-viewer": {
+    "Firefox": {
+      "version": "3.7.6resigned1",
+      "manifest": 2,
+      "sha256": "f8db746e641fbb016c79b543088d174da44c462ede5a360ef039a026fb8434c9",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "contextMenus",
+        "storage"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "exif_viewer@mozilla.doslash.org",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/exif-viewer/",
+      "publisher": "Alan Raskin",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "exif-viewer"
+    }
+  },
+  "flagfox": {
+    "Firefox": {
+      "version": "7.0.3",
+      "manifest": 2,
+      "sha256": "ed27d9829402db5b0c664669b2522eac0143ff0dfd560e55d26d23854fffe76f",
+      "reviewed": "2026-12-30",
+      "required": [
+        "storage",
+        "clipboardRead",
+        "clipboardWrite",
+        "menus",
+        "contextMenus",
+        "notifications",
+        "tabs",
+        "webRequest",
+        "dns",
+        "cookies"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{1018e4d6-728f-4b20-ad56-37578a4de76b}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/flagfox/",
+      "publisher": "Dave G",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/flagfox/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "flagfox"
+    }
+  },
+  "privacy-badger": {
+    "Chrome": {
+      "version": "2026.9.15.2",
+      "manifest": 3,
+      "sha256": "8b9903bc23c13b7861590116390142a0cd09b2a32fcf7364ab4c9500241669a7",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "declarativeNetRequest",
+        "privacy",
+        "scripting",
+        "storage",
+        "tabs",
+        "webNavigation",
+        "webRequest"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "pkehgijcmpdhfbdbbnkijodmdjhbjlgp",
+      "listing": "https://chromewebstore.google.com/detail/pkehgijcmpdhfbdbbnkijodmdjhbjlgp",
+      "publisher": "Electronic Frontier Foundation",
+      "policy": "https://www.eff.org/code/privacy/policy",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "2026.9.15",
+      "manifest": 2,
+      "sha256": "97cd8911e3486da34a532a7c7f2806cd6d0cfa117a1fbe5e8747042a94442d62",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "privacy",
+        "scripting",
+        "storage",
+        "tabs",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "jid1-MnnxcxisBPnSXQ@jetpack",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/",
+      "publisher": "EFF Technologists",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "privacy-badger17"
+    }
+  },
+  "decentraleyes": {
+    "Chrome": {
+      "version": "3.0.3",
+      "manifest": 3,
+      "sha256": "169984b0e81a5d6643dfc0f617a09af9ac47d71085ca899af4220d9cea8cd74f",
+      "reviewed": "2026-12-30",
+      "required": [
+        "privacy",
+        "webNavigation",
+        "declarativeNetRequestWithHostAccess",
+        "webRequest",
+        "unlimitedStorage",
+        "storage"
+      ],
+      "requiredHosts": [
+        "*://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "ldpochfccmkkmhdbclfhpagapcfdljkj",
+      "listing": "https://chromewebstore.google.com/detail/ldpochfccmkkmhdbclfhpagapcfdljkj",
+      "publisher": null,
+      "policy": "https://decentraleyes.org/privacy-policy/",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "3.0.3",
+      "manifest": 3,
+      "sha256": "08e61692f6efa3cbaa786c87f47e3c0633ccc68b8bc36999ae2dc77545bacca0",
+      "reviewed": "2026-12-30",
+      "required": [
+        "privacy",
+        "webNavigation",
+        "webRequestBlocking",
+        "webRequest",
+        "unlimitedStorage",
+        "storage",
+        "tabs"
+      ],
+      "requiredHosts": [
+        "*://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "jid1-BoFifL9Vbdl2zQ@jetpack",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/",
+      "publisher": "Thomas Rientjes",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "decentraleyes"
+    }
+  },
+  "ublock-origin": {
+    "Firefox": {
+      "version": "1.78.2",
+      "manifest": 2,
+      "sha256": "8e2ab7a53250b3543318fe5bf98c5017333296b5d24d6070add67142818d10fe",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "dns",
+        "menus",
+        "privacy",
+        "publicSuffix",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "uBlock0@raymondhill.net",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/",
+      "publisher": "Raymond Hill",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "ublock-origin"
+    }
+  },
+  "multi-account-containers": {
+    "Firefox": {
+      "version": "8.4.1",
+      "manifest": 2,
+      "sha256": "095d9d470158c2c09638b460dee0fca4489b9e47f512ea168d9498f964c79b64",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "cookies",
+        "contextMenus",
+        "contextualIdentities",
+        "history",
+        "idle",
+        "management",
+        "storage",
+        "unlimitedStorage",
+        "tabs",
+        "webRequestBlocking",
+        "webRequest"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "bookmarks",
+        "browsingData",
+        "nativeMessaging",
+        "proxy"
+      ],
+      "optionalHosts": [],
+      "identifier": "@testpilot-containers",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/",
+      "publisher": "Firefox",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "multi-account-containers"
+    }
+  },
+  "facebook-container": {
+    "Firefox": {
+      "version": "2.3.12",
+      "manifest": 2,
+      "sha256": "3369bd865877860e6d7d38399d5902b300d3d5737acb2d1342ff5beb1d3780c1",
+      "reviewed": "2026-12-30",
+      "required": [
+        "browsingData",
+        "contextualIdentities",
+        "cookies",
+        "management",
+        "storage",
+        "tabs",
+        "webRequestBlocking",
+        "webRequest"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "@contain-facebook",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/facebook-container/",
+      "publisher": "Firefox",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "facebook-container"
+    }
+  },
+  "darkreader": {
+    "Chrome": {
+      "version": "4.9.138",
+      "manifest": 3,
+      "sha256": "7fd7c9bd78d7a4bff7880758a1179761b854c6d8bb052c4c7a633e31836e4770",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "fontSettings",
+        "scripting",
+        "storage"
+      ],
+      "requiredHosts": [
+        "*://*/*"
+      ],
+      "optional": [
+        "contextMenus"
+      ],
+      "optionalHosts": [],
+      "identifier": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+      "listing": "https://chromewebstore.google.com/detail/eimadpbcbfnmbkopoojfekhnkhdbieeh",
+      "publisher": "Dark Reader Ltd",
+      "policy": "https://darkreader.org/privacy/",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "4.9.138",
+      "manifest": 2,
+      "sha256": "a0dc9c656e3de2bdc1a99353bf7c0c4108b4d1ad2bee63d82b3af801e8c24394",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "contextMenus",
+        "storage",
+        "tabs",
+        "theme"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "addon@darkreader.org",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/darkreader/",
+      "publisher": "Dark Reader Ltd",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/darkreader/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "darkreader"
+    }
+  },
+  "wave-evaluation-tool": {
+    "Chrome": {
+      "version": "3.3.4.0",
+      "manifest": 3,
+      "sha256": "9095bc16e94617409675a97f78bd41bada89b9e942083702d7afbcf983bee530",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "contextMenus",
+        "scripting",
+        "webNavigation"
+      ],
+      "requiredHosts": [
+        "file:///*",
+        "http://*/*",
+        "https://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "jbbplnpkjmmeebjpijfedlgcdilocofh",
+      "listing": "https://chromewebstore.google.com/detail/jbbplnpkjmmeebjpijfedlgcdilocofh",
+      "publisher": "Utah State University",
+      "policy": "https://wave.webaim.org/terms",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "3.3.4.0",
+      "manifest": 3,
+      "sha256": "9901701cf919fa34228cbce32ef390e806d577f3524ee10ec7e636a1b232a894",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "contextMenus",
+        "scripting",
+        "webNavigation"
+      ],
+      "requiredHosts": [
+        "file:///*",
+        "http://*/*",
+        "https://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{9bbf6724-d709-492e-a313-bfed0415a224}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/",
+      "publisher": "WebAIM",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "wave-accessibility-tool"
+    }
+  },
+  "read-aloud": {
+    "Chrome": {
+      "version": "2.30.0",
+      "manifest": 3,
+      "sha256": "98b3db56a2c2943d2801da46c0bd479e12ae68c57a2a91228cb5481bcc000538",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "contextMenus",
+        "identity",
+        "offscreen",
+        "scripting",
+        "storage",
+        "tts",
+        "ttsEngine"
+      ],
+      "requiredHosts": [
+        "https://translate.google.com/"
+      ],
+      "optional": [
+        "webRequest",
+        "webNavigation"
+      ],
+      "optionalHosts": [
+        "http://*/",
+        "https://*/",
+        "file://*/*"
+      ],
+      "identifier": "hdhinadidafjejdhmfkjgnolgimiaplp",
+      "listing": "https://chromewebstore.google.com/detail/hdhinadidafjejdhmfkjgnolgimiaplp",
+      "publisher": null,
+      "policy": "https://readaloud.app/privacy.html",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "1.86.1",
+      "manifest": 2,
+      "sha256": "1883c74d2b34b78164417835f7ec3fd243e0f0a4f1ce2cbf22a503d6f7581eb8",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "menus",
+        "identity",
+        "storage"
+      ],
+      "requiredHosts": [
+        "https://translate.google.com/",
+        "https://*.ttstool.com/*"
+      ],
+      "optional": [
+        "webRequest",
+        "webRequestBlocking",
+        "webNavigation"
+      ],
+      "optionalHosts": [
+        "http://*/",
+        "https://*/",
+        "file://*/*"
+      ],
+      "identifier": "{ddc62400-f22d-4dd3-8b4a-05837de53c2e}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/read-aloud/",
+      "publisher": "LSD Software",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/read-aloud/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "read-aloud"
+    }
+  },
+  "web-developer": {
+    "Chrome": {
+      "version": "3.0.1",
+      "manifest": 3,
+      "sha256": "15c464158e8bc176ef659af07592abfc46a75b24f3f706a105f0d1ba4ccaa1ed",
+      "reviewed": "2026-12-30",
+      "required": [
+        "browsingData",
+        "contentSettings",
+        "cookies",
+        "history",
+        "scripting",
+        "storage",
+        "tabs"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "bfbameneiokkgbdmiekhjnmfkcnldhhm",
+      "listing": "https://chromewebstore.google.com/detail/bfbameneiokkgbdmiekhjnmfkcnldhhm",
+      "publisher": null,
+      "policy": "https://chrispederick.com/work/web-developer/help/",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "3.0.1",
+      "manifest": 3,
+      "sha256": "4d2ce2773186faa385bd95cfff10e244e37a288800497b750bab665d7be21a3d",
+      "reviewed": "2026-12-30",
+      "required": [
+        "browsingData",
+        "cookies",
+        "history",
+        "scripting",
+        "storage",
+        "tabs"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{c45c406e-ab73-11d8-be73-000a95be3b12}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/web-developer/",
+      "publisher": "chrispederick",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "web-developer"
+    }
+  },
+  "react-devtools": {
+    "Chrome": {
+      "version": "8.0.1",
+      "manifest": 3,
+      "sha256": "ac9eb0bbedd0679f4578a196d69c982dd1e0ac90fd6399701465e597fc71e00f",
+      "reviewed": "2026-12-30",
+      "required": [
+        "scripting",
+        "storage",
+        "tabs"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "clipboardWrite"
+      ],
+      "optionalHosts": [],
+      "identifier": "fmkadmapgofadopljbjfkapdkoienihi",
+      "listing": "https://chromewebstore.google.com/detail/fmkadmapgofadopljbjfkapdkoienihi",
+      "publisher": "LF Open Source, LLC",
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "8.0.1",
+      "manifest": 3,
+      "sha256": "f4253a29d41b48cd840dbe97a65f27ac96f228ff0be91d923419f3c7a301e52d",
+      "reviewed": "2026-12-30",
+      "required": [
+        "scripting",
+        "storage",
+        "tabs",
+        "clipboardWrite"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "@react-devtools",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/react-devtools/",
+      "publisher": "React, Linux Foundation Open Source",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "react-devtools"
+    }
+  },
+  "vue-js-devtools": {
+    "Chrome": {
+      "version": "8.2.1",
+      "manifest": 3,
+      "sha256": "f872ae6ebcb521a9a57be69909c68ccc6ea58091b0008590a57fec14967cd69f",
+      "reviewed": "2026-12-30",
+      "required": [
+        "scripting"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "nhdogjmejiglipccpnnnanhbledajbpd",
+      "listing": "https://chromewebstore.google.com/detail/nhdogjmejiglipccpnnnanhbledajbpd",
+      "publisher": null,
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "7.7.7",
+      "manifest": 2,
+      "sha256": "5672cd0d3298fa57f2f51e4644011e4152e6e291f6f338601495dd8037331169",
+      "reviewed": "2026-12-30",
+      "required": [],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{5caff8cc-3d2e-4110-a88a-003cc85b3858}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/",
+      "publisher": "Vue.js, Akryum, arlo",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "vue-js-devtools"
+    }
+  },
+  "reduxdevtools": {
+    "Chrome": {
+      "version": "3.2.13",
+      "manifest": 3,
+      "sha256": "97fb0408bd4d8bc59f4d497b6d305052b06de1d9427673c5e3fc856ec68f3a9e",
+      "reviewed": "2026-12-30",
+      "required": [
+        "notifications",
+        "contextMenus",
+        "storage"
+      ],
+      "requiredHosts": [
+        "file:///*",
+        "http://*/*",
+        "https://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "lmhkpmbekcpmknklioeibfkpmmfibljd",
+      "listing": "https://chromewebstore.google.com/detail/lmhkpmbekcpmknklioeibfkpmmfibljd",
+      "publisher": null,
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "3.2.13",
+      "manifest": 3,
+      "sha256": "6cffff505cab41cae045eac8cf0ad1a37314d85fb49290f9e8ca1975ec67f5de",
+      "reviewed": "2026-12-30",
+      "required": [
+        "notifications",
+        "contextMenus",
+        "tabs",
+        "storage"
+      ],
+      "requiredHosts": [
+        "file:///*",
+        "http://*/*",
+        "https://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "extension@redux.devtools",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/",
+      "publisher": "timdorr, Methuselah96",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "reduxdevtools"
+    }
+  },
+  "stylus": {
+    "Chrome": {
+      "version": "2.4.18",
+      "manifest": 3,
+      "sha256": "a41690b6c565e01bb2fa040c60d54cb576313fe9e459c4d38e41e74709ce8dea",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "contextMenus",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking",
+        "declarativeNetRequestWithHostAccess",
+        "identity",
+        "idle",
+        "offscreen",
+        "scripting",
+        "sidePanel"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "clngdbkpkpeebahjckkjfobafhncgmne",
+      "listing": "https://chromewebstore.google.com/detail/clngdbkpkpeebahjckkjfobafhncgmne",
+      "publisher": null,
+      "policy": "https://github.com/openstyles/stylus/blob/master/privacy-policy.md",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "2.4.21",
+      "manifest": 2,
+      "sha256": "3458096a17a446ef9772efc165ee1a3ea6b25f7fedee0105ba9bbfa9d4aaddd4",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "contextMenus",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/styl-us/",
+      "publisher": "Stylus Team, Jeremy Schomery, tophf",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "styl-us"
+    }
+  },
+  "simple-translate": {
+    "Chrome": {
+      "version": "3.1.0",
+      "manifest": 3,
+      "sha256": "702e4575e111a6b05cff34fae85b659135b9d7f02c43e81746d8b1a1bc362168",
+      "reviewed": "2026-12-30",
+      "required": [
+        "storage",
+        "contextMenus"
+      ],
+      "requiredHosts": [],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "ibplnjkanclpjokhdolnendpplpjiace",
+      "listing": "https://chromewebstore.google.com/detail/ibplnjkanclpjokhdolnendpplpjiace",
+      "publisher": null,
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "3.1.0",
+      "manifest": 3,
+      "sha256": "c27591eae7363fb0635f21277ac4e0bc5709e6cff299d33bec4de8106c298951",
+      "reviewed": "2026-12-30",
+      "required": [
+        "storage",
+        "contextMenus"
+      ],
+      "requiredHosts": [],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "simple-translate@sienori",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/simple-translate/",
+      "publisher": "sienori",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/simple-translate/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "simple-translate"
+    }
+  },
+  "to-google-translate": {
+    "Firefox": {
+      "version": "4.3.1",
+      "manifest": 2,
+      "sha256": "fa52fbf9cc36bd5c458ee5bdf0a3121c6291d2e0b06008944233e9e9a78348b8",
+      "reviewed": "2026-12-30",
+      "required": [
+        "contextMenus",
+        "storage",
+        "webRequest",
+        "webRequestBlocking",
+        "tabs"
+      ],
+      "requiredHosts": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "jid1-93WyvpgvxzGATw@jetpack",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/to-google-translate/",
+      "publisher": "Juan Escobar",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/to-google-translate/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "to-google-translate"
+    }
+  },
+  "tab-session-manager": {
+    "Chrome": {
+      "version": "7.4.0",
+      "manifest": 3,
+      "sha256": "f6bf654474c9f3f8ed99efc795c3a754f524b96db26dac649feec97b2da26d24",
+      "reviewed": "2026-12-30",
+      "required": [
+        "storage",
+        "unlimitedStorage",
+        "tabs",
+        "downloads",
+        "identity",
+        "alarms",
+        "offscreen"
+      ],
+      "requiredHosts": [],
+      "optional": [
+        "tabGroups"
+      ],
+      "optionalHosts": [
+        "https://www.googleapis.com/*"
+      ],
+      "identifier": "iaiomicjabeggjcfkbimgmglanimpnae",
+      "listing": "https://chromewebstore.google.com/detail/iaiomicjabeggjcfkbimgmglanimpnae",
+      "publisher": null,
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "7.4.0",
+      "manifest": 3,
+      "sha256": "10ddc3bc27179cb32962fa8629e87d9d2c3897a604ba347666ebe16a1488751b",
+      "reviewed": "2026-12-30",
+      "required": [
+        "storage",
+        "unlimitedStorage",
+        "tabs",
+        "tabGroups",
+        "cookies",
+        "downloads",
+        "identity",
+        "alarms"
+      ],
+      "requiredHosts": [],
+      "optional": [],
+      "optionalHosts": [
+        "https://www.googleapis.com/*"
+      ],
+      "identifier": "Tab-Session-Manager@sienori",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/",
+      "publisher": "sienori",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "tab-session-manager"
+    }
+  },
+  "onetab": {
+    "Chrome": {
+      "version": "2.24",
+      "manifest": 3,
+      "sha256": "7bdb60b8b795ca35c1020645143aeb8db08b75a0156b958ecf00c35dfb4e5551",
+      "reviewed": "2026-12-30",
+      "required": [
+        "favicon",
+        "unlimitedStorage",
+        "storage",
+        "tabs",
+        "activeTab",
+        "scripting",
+        "contextMenus"
+      ],
+      "requiredHosts": [],
+      "optional": [
+        "readingList",
+        "tabGroups",
+        "bookmarks"
+      ],
+      "optionalHosts": [
+        "https://www.one-tab.com/*"
+      ],
+      "identifier": "chphlpgkkbolifaimnlloiipkdnihall",
+      "listing": "https://chromewebstore.google.com/detail/chphlpgkkbolifaimnlloiipkdnihall",
+      "publisher": "OneTab Ltd",
+      "policy": "https://www.one-tab.com/privacy",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "2.25",
+      "manifest": 3,
+      "sha256": "1cadebada498b074452e78e16f7964e7d4e4a01ce10721215a48fbd31df0d677",
+      "reviewed": "2026-12-30",
+      "required": [
+        "unlimitedStorage",
+        "storage",
+        "tabs",
+        "scripting",
+        "contextMenus"
+      ],
+      "requiredHosts": [],
+      "optional": [
+        "tabGroups",
+        "bookmarks"
+      ],
+      "optionalHosts": [
+        "https://www.one-tab.com/*"
+      ],
+      "identifier": "extension@one-tab.com",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/onetab/",
+      "publisher": "OneTab Team",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/onetab/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "onetab"
+    }
+  },
+  "tree-style-tab": {
+    "Firefox": {
+      "version": "4.5.3",
+      "manifest": 2,
+      "sha256": "4cda37c964d1df15f2483406efb03877992166737380001f8eaf9efaa9e5dbf8",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "contextualIdentities",
+        "cookies",
+        "menus",
+        "menus.overrideContext",
+        "notifications",
+        "search",
+        "sessions",
+        "storage",
+        "tabGroups",
+        "tabs",
+        "theme"
+      ],
+      "requiredHosts": [],
+      "optional": [
+        "bookmarks",
+        "browserSettings",
+        "clipboardRead"
+      ],
+      "optionalHosts": [
+        "<all_urls>"
+      ],
+      "identifier": "treestyletab@piro.sakura.ne.jp",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/",
+      "publisher": "Piro (piro_or)",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "tree-style-tab"
+    }
+  },
+  "sidebery": {
+    "Firefox": {
+      "version": "5.7.0",
+      "manifest": 2,
+      "sha256": "a06f234d80eb7fde584b148ae084f8aea84f1655d46cbba34271c13f10f44fa5",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "tabs",
+        "publicSuffix",
+        "contextualIdentities",
+        "cookies",
+        "storage",
+        "unlimitedStorage",
+        "sessions",
+        "menus",
+        "menus.overrideContext",
+        "search",
+        "theme",
+        "identity"
+      ],
+      "requiredHosts": [],
+      "optional": [
+        "proxy",
+        "webRequest",
+        "webRequestBlocking",
+        "bookmarks",
+        "tabHide",
+        "clipboardWrite",
+        "clipboardRead",
+        "history",
+        "downloads"
+      ],
+      "optionalHosts": [
+        "<all_urls>"
+      ],
+      "identifier": "{3c078156-979c-498b-8990-85f7987dd929}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/sidebery/",
+      "publisher": "mbnuqw",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "sidebery"
+    }
+  },
+  "link-gopher": {
+    "Firefox": {
+      "version": "2.7.1",
+      "manifest": 3,
+      "sha256": "ff395fc702eaebf465ef21f9e95e1092f6454ac5b7e42fab04daa7d5f288b060",
+      "reviewed": "2026-12-30",
+      "required": [
+        "scripting"
+      ],
+      "requiredHosts": [
+        "*://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "linkgopher@oooninja.com",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/link-gopher/",
+      "publisher": "Andrew Ziem",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "link-gopher"
+    }
+  },
+  "search-by-image": {
+    "Chrome": {
+      "version": "8.5.4",
+      "manifest": 3,
+      "sha256": "ce9ef1ac4010e78e0e655f7c74ffda03186c05002c2caa9f140ab39fd3514126",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "contextMenus",
+        "storage",
+        "unlimitedStorage",
+        "tabs",
+        "activeTab",
+        "notifications",
+        "webRequest",
+        "declarativeNetRequest",
+        "scripting"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "clipboardRead"
+      ],
+      "optionalHosts": [],
+      "identifier": "cnojnbdhbhnkbcieeekonklommdnndci",
+      "listing": "https://chromewebstore.google.com/detail/cnojnbdhbhnkbcieeekonklommdnndci",
+      "publisher": null,
+      "policy": "https://github.com/dessant/search-by-image/wiki/Privacy-policy",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "8.5.3",
+      "manifest": 2,
+      "sha256": "ba604478b50f5c46e13011ea7e3e2906abc7b1b72cb7e87b02c4fbdefa64ae37",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "contextMenus",
+        "storage",
+        "unlimitedStorage",
+        "tabs",
+        "activeTab",
+        "notifications",
+        "webRequest",
+        "webRequestBlocking",
+        "scripting"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "clipboardRead"
+      ],
+      "optionalHosts": [],
+      "identifier": "{2e5ff8c8-32fe-46d0-9fc8-6b8986621f3c}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/search_by_image/",
+      "publisher": "Armin Sebastian",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/search_by_image/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "search_by_image"
+    }
+  },
+  "update-scanner": {
+    "Firefox": {
+      "version": "4.4.0",
+      "manifest": 2,
+      "sha256": "8412b8fee046dba9ce63797210f1a466dad02e906879989ef681ce0ab63309f1",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "notifications",
+        "storage",
+        "tabs",
+        "unlimitedStorage"
+      ],
+      "requiredHosts": [
+        "<all_urls>",
+        "*://twitter.com/*",
+        "*://www.facebook.com/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{c07d1a49-9894-49ff-a594-38960ede8fb9}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/update-scanner/",
+      "publisher": "sneakypete81",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "update-scanner"
+    }
+  },
+  "pageprobe": {
+    "Firefox": {
+      "version": "1.38.1",
+      "manifest": 2,
+      "sha256": "95c9b9c97abcdc366132aff5ab732d7697509311873fb6b88df61aa758f115b2",
+      "reviewed": "2026-12-30",
+      "required": [
+        "tabs",
+        "storage",
+        "unlimitedStorage",
+        "contextMenus",
+        "notifications"
+      ],
+      "requiredHosts": [
+        "http://*/",
+        "https://*/"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{9c267187-2207-4f94-8b7d-aa2fd06b8587}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/pageprobe/",
+      "publisher": "Nodetics",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/pageprobe/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "pageprobe"
+    }
+  },
+  "chrome-extension-source-viewer": {
+    "Chrome": {
+      "version": "1.7.1",
+      "manifest": 3,
+      "sha256": "14f5863e621ad862c49c95aa84e0891999f3526c146a65e51c3e1df104fc258c",
+      "reviewed": "2026-12-30",
+      "required": [
+        "tabs",
+        "storage",
+        "contextMenus",
+        "downloads",
+        "declarativeContent"
+      ],
+      "requiredHosts": [
+        "*://clients2.google.com/service/update2/crx*",
+        "*://clients2.googleusercontent.com/crx/download/*"
+      ],
+      "optional": [],
+      "optionalHosts": [
+        "*://*/*"
+      ],
+      "identifier": "jifpbeccnghkjeaalbbjmodiffmgedin",
+      "listing": "https://chromewebstore.google.com/detail/jifpbeccnghkjeaalbbjmodiffmgedin",
+      "publisher": null,
+      "policy": "https://robwu.nl/privacy/cws/",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "1.7.1",
+      "manifest": 2,
+      "sha256": "9e09ae5a01e7165288678553cb4b1252ebd1f9ecd25a0784ad2e7b14aa7a7a78",
+      "reviewed": "2026-12-30",
+      "required": [
+        "tabs",
+        "storage",
+        "contextMenus",
+        "downloads",
+        "alarms",
+        "cookies",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "requiredHosts": [
+        "*://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "crxviewer-firefox@robwu.nl",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/crxviewer/",
+      "publisher": "Rob W",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "crxviewer"
+    }
+  },
+  "hunchly": {
+    "Chrome": {
+      "version": "2.7.1",
+      "manifest": 3,
+      "sha256": "49752c40d5976f47a8c92447ae5bfbc9a9239419f7ab0cd8fd6b6311e7133bb1",
+      "reviewed": "2026-12-30",
+      "required": [
+        "contextMenus",
+        "activeTab",
+        "pageCapture",
+        "tabs",
+        "storage",
+        "unlimitedStorage",
+        "alarms",
+        "downloads",
+        "nativeMessaging",
+        "webRequest",
+        "cookies",
+        "scripting"
+      ],
+      "requiredHosts": [
+        "<all_urls>",
+        "https://*/*",
+        "http://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "amfnegileeghgikpggcebehdepknalbf",
+      "listing": "https://chromewebstore.google.com/detail/amfnegileeghgikpggcebehdepknalbf",
+      "publisher": "Dark River Systems Inc",
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    }
+  },
+  "zeeschuimer": {
+    "Firefox": {
+      "version": "1.14.6",
+      "manifest": 2,
+      "sha256": "273edf0aad253ed254fd35c6e9c0fa4dafde0d8aa237b441252360cd26785358",
+      "reviewed": "2026-12-30",
+      "required": [
+        "webRequest",
+        "webRequestBlocking",
+        "webNavigation",
+        "storage",
+        "downloads",
+        "activeTab",
+        "tabs",
+        "unlimitedStorage"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{677bb78c-7168-4aa5-8e9b-32e9f26c6157}",
+      "listing": "https://github.com/digitalmethodsinitiative/zeeschuimer/releases/tag/v1.14.6",
+      "publisher": "Digital Methods Initiative",
+      "policy": null,
+      "distribution": "GitHub"
+    }
+  },
+  "wayback-machine": {
+    "Chrome": {
+      "version": "3.4.9",
+      "manifest": 3,
+      "sha256": "1ac222c5b7c4274a8795a696f3e06d3f053c77abdb57fa064f87db31df1305a1",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "cookies",
+        "contextMenus",
+        "notifications",
+        "storage",
+        "scripting",
+        "webRequest"
+      ],
+      "requiredHosts": [
+        "https://archive.org/*",
+        "https://*.archive.org/*",
+        "https://hypothes.is/*",
+        "<all_urls>"
+      ],
+      "optional": [
+        "bookmarks"
+      ],
+      "optionalHosts": [],
+      "identifier": "fpnmgdkabkmnadcjpehmlllkndpkmiak",
+      "listing": "https://chromewebstore.google.com/detail/fpnmgdkabkmnadcjpehmlllkndpkmiak",
+      "publisher": "Internet Archive",
+      "policy": "https://internetarchive.github.io/wayback-machine-webextension/privacy-policy",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "3.2",
+      "manifest": 2,
+      "sha256": "75da413fee7c28e22ed61380f959888ec80c14e2a38f7b6f9d622f8a4ea853e4",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab",
+        "cookies",
+        "contextMenus",
+        "notifications",
+        "storage",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "requiredHosts": [
+        "https://archive.org/*",
+        "https://*.archive.org/*",
+        "https://hypothes.is/*",
+        "<all_urls>"
+      ],
+      "optional": [
+        "bookmarks"
+      ],
+      "optionalHosts": [],
+      "identifier": "wayback_machine@mozilla.org",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/",
+      "publisher": "Internet Archive",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "wayback-machine_new"
+    }
+  },
+  "resurrect-pages": {
+    "Firefox": {
+      "version": "10",
+      "manifest": 2,
+      "sha256": "9c3f037e30233bfdc10fec2f47c6107729b6b00d3fb22d67dc165a9e265bccf1",
+      "reviewed": "2026-12-30",
+      "required": [
+        "storage",
+        "contextMenus",
+        "tabs",
+        "activeTab"
+      ],
+      "requiredHosts": [],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{0c8fbd76-bdeb-4c52-9b24-d587ce7b9dc3}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/resurrect-pages/",
+      "publisher": "Anthony Lieuallen",
+      "policy": null,
+      "distribution": "Firefox Add-ons",
+      "slug": "resurrect-pages"
+    }
+  },
+  "tampermonkey": {
+    "Chrome": {
+      "version": "5.5.1",
+      "manifest": 3,
+      "sha256": "b5167937817e636adeba462ed9bf9b32ff01c2888f78a9afc6aa4f8e655fe872",
+      "reviewed": "2026-12-30",
+      "required": [
+        "notifications",
+        "unlimitedStorage",
+        "tabs",
+        "idle",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking",
+        "storage",
+        "contextMenus",
+        "clipboardWrite",
+        "cookies",
+        "alarms",
+        "declarativeNetRequestWithHostAccess",
+        "scripting",
+        "userScripts",
+        "offscreen"
+      ],
+      "requiredHosts": [
+        "chrome://favicon/",
+        "<all_urls>"
+      ],
+      "optional": [
+        "downloads"
+      ],
+      "optionalHosts": [],
+      "identifier": "dhdgffkkebhmkfjojejmpbldmpobfkfo",
+      "listing": "https://chromewebstore.google.com/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo",
+      "publisher": null,
+      "policy": null,
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "5.5.1",
+      "manifest": 2,
+      "sha256": "c0be9dbd0c5f46efdd39581bd0773a6c2f875a65ae806167fc2ed0107c89583f",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "notifications",
+        "tabs",
+        "idle",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking",
+        "unlimitedStorage",
+        "storage",
+        "contextMenus",
+        "clipboardWrite",
+        "cookies",
+        "downloads"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "proxy"
+      ],
+      "optionalHosts": [],
+      "identifier": "firefox@tampermonkey.net",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/",
+      "publisher": "Jan Biniok",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "tampermonkey"
+    }
+  },
+  "dnslytics": {
+    "Chrome": {
+      "version": "4.0.6.7",
+      "manifest": 3,
+      "sha256": "959acac5ef343dbe15a9457d947e80bb50d3a9e49afa9244149cc8e457e0244c",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab"
+      ],
+      "requiredHosts": [
+        "https://*.dnslytics.uk/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "lhgkegeccnckoiliokondpaaalbhafoa",
+      "listing": "https://chromewebstore.google.com/detail/lhgkegeccnckoiliokondpaaalbhafoa",
+      "publisher": null,
+      "policy": "https://dnslytics.com/privacy-policy",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "4.0.6.6",
+      "manifest": 3,
+      "sha256": "d863ea3e4eb8a76d872d65142f99535b76c9f3f92c5b7aec180675220b7cdd66",
+      "reviewed": "2026-12-30",
+      "required": [
+        "activeTab"
+      ],
+      "requiredHosts": [
+        "https://*.dnslytics.uk/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "jid0-jJRRRBMgoShUhb07IvnxTBAl29w@jetpack",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/",
+      "publisher": "webdev7",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/ip-address-and-domain-info/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "ip-address-and-domain-info"
+    }
+  },
+  "noscript": {
+    "Chrome": {
+      "version": "13.6.38",
+      "manifest": 3,
+      "sha256": "5508cae10e867731b650f0e8034bac91734e34e298f9bb7e38115a8cb56a476d",
+      "reviewed": "2026-12-30",
+      "required": [
+        "contextMenus",
+        "debugger",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "scripting",
+        "declarativeNetRequest",
+        "webNavigation",
+        "webRequest",
+        "dns"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "doojmbjmlfjjnbmnoijecmcbfeoakpjm",
+      "listing": "https://chromewebstore.google.com/detail/doojmbjmlfjjnbmnoijecmcbfeoakpjm",
+      "publisher": null,
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/",
+      "distribution": "Chrome Web Store"
+    },
+    "Firefox": {
+      "version": "13.6.40",
+      "manifest": 2,
+      "sha256": "3ec7ccb031f06dff971b34814dfe3a658faecc0ad3a8964cdb6dd10195f65b35",
+      "reviewed": "2026-12-30",
+      "required": [
+        "contextMenus",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "scripting",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking",
+        "webRequestFilterResponse",
+        "webRequestFilterResponse.serviceWorkerScript",
+        "dns"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "privacy"
+      ],
+      "optionalHosts": [],
+      "identifier": "{73a6fe31-595d-460b-a920-fcc0f8843232}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/noscript/",
+      "publisher": "Giorgio Maone",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "noscript"
+    }
+  },
+  "chameleon": {
+    "Firefox": {
+      "version": "0.22.89.1",
+      "manifest": 2,
+      "sha256": "baf353ab6a07c2624740520a4fa538087a2ba5788b82f19018e3a2589671eaaa",
+      "reviewed": "2026-12-30",
+      "required": [
+        "alarms",
+        "contextMenus",
+        "notifications",
+        "storage",
+        "tabs",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [
+        "privacy"
+      ],
+      "optionalHosts": [],
+      "identifier": "{3579f63b-d8ee-424f-bbb6-6d0ce3285e6a}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/",
+      "publisher": "sereneblue",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "chameleon-ext"
+    }
+  },
+  "localcdn": {
+    "Firefox": {
+      "version": "2.6.87",
+      "manifest": 2,
+      "sha256": "e5a1dd02166c487f0409cd09df8dddb04ab0e4aeb432eeae5330501c615e2dc8",
+      "reviewed": "2026-12-30",
+      "required": [
+        "privacy",
+        "storage",
+        "webNavigation",
+        "webRequest",
+        "webRequestBlocking"
+      ],
+      "requiredHosts": [
+        "*://*/*"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{b86e4813-687a-43e6-ab65-0bde4ab75758}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/",
+      "publisher": "nobody",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "localcdn-fork-of-decentraleyes"
+    }
+  },
+  "clearurls": {
+    "Firefox": {
+      "version": "1.28.0",
+      "manifest": 2,
+      "sha256": "693601ba1f21c6940374f76acc2dd4bd3201869b0fe10ab1b927b593ee2508d1",
+      "reviewed": "2026-12-30",
+      "required": [
+        "webRequest",
+        "webRequestBlocking",
+        "storage",
+        "unlimitedStorage",
+        "contextMenus",
+        "webNavigation",
+        "tabs",
+        "downloads"
+      ],
+      "requiredHosts": [
+        "<all_urls>"
+      ],
+      "optional": [],
+      "optionalHosts": [],
+      "identifier": "{74145f27-f039-47ce-a470-a662b129930a}",
+      "listing": "https://addons.mozilla.org/en-US/firefox/addon/clearurls/",
+      "publisher": "Kevin",
+      "policy": "https://addons.mozilla.org/en-US/firefox/addon/clearurls/privacy/",
+      "distribution": "Firefox Add-ons",
+      "slug": "clearurls"
+    }
+  }
+}

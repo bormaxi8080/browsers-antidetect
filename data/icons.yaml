@@ -3134,3 +3134,273 @@ logos:
     usage: identification
     plate: light
     note: Puffin touch icon from the official Puffin website.
+
+  single-file:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/985/985621-128.png?modified=76aa1d23
+    reviewed: '2026-12-30'
+    sha256: 447ff73d7997f4c3d375dbd6dc2cd2c524c230314e7e88a191de3aff584c44a3
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  save-page-we:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/724/724283-128.png?modified=f79057df
+    reviewed: '2026-12-30'
+    sha256: c97b379adc09f8f1f24ed02f494c504cb831a61c6c55d633aebeff51bcaa0f58
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  webscrapbook:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/866/866013-128.png?modified=1798297818
+    reviewed: '2026-12-30'
+    sha256: 0521301fa7b9db28c8a8da9dc0f49d0744accea8d306a90b52992d9b5e6a692d
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  copyfish:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/817/817995-128.png?modified=0240ee87
+    reviewed: '2026-12-30'
+    sha256: e58a3335d1308dce6faf53c0e792271ed1844407d67d7bac25592111c3e96951
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  fireshot:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/5/5648-128.png?modified=1795223609
+    reviewed: '2026-12-30'
+    sha256: 1519f8b471c8d9d3fd870a4a66098a87a778c1d6f8c6797ce77a7c359aa24eae
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  exif-viewer:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/3/3905-128.png?modified=06451804
+    reviewed: '2026-12-30'
+    sha256: 443623256b933acfc8b4387add79962b4251d564e80906bdf7b406b317346d7a
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  flagfox:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/5/5791-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: 0e78b1ce3f22cf0e53e464c1bd6c782942087d42035c631343c602e9c3920094
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  privacy-badger:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/506/506646-128.png?modified=6ad2a4a9
+    reviewed: '2026-12-30'
+    sha256: 13416118e4d9b75f34ec6b1c3da86bc9f19ef3ff3a95e79ebea4a3467b281151
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  decentraleyes:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/521/521554-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: e4cc6b73d455518ba307168cc36c6fbb21a3cf2be67fd154abd74f38c3ecb408
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  ublock-origin:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/607/607454-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: 72b2b849b2d80e53cfb6d3d5e77972fe3e4ebbb58d0a4635bdcd4592ccc5a7d0
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  multi-account-containers:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/782/782160-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: e983e8e228fe549ffb7a23df22ec8939abea090661c36e7edb9411a84c5cb748
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  facebook-container:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/954/954390-128.png?modified=97d4c956
+    reviewed: '2026-12-30'
+    sha256: 68fb55fab3910a2fe4015e8b344c86f7191312a48771af688668e96049891320
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  darkreader:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/855/855413-128.png?modified=3f34e276
+    reviewed: '2026-12-30'
+    sha256: a9bf5bd9edcd11a27ae14260755337cd61f9f6de891c387219a05edcbff3adbf
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  wave-evaluation-tool:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/770/770180-128.png?modified=1638beb4
+    reviewed: '2026-12-30'
+    sha256: 22d51c2ab591b8812bd52b37d8055d0249aa71e45a4b8f6bf1367f84711dd930
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  read-aloud:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/952/952959-128.png?modified=cccc5f2c
+    reviewed: '2026-12-30'
+    sha256: ed32346cd26d453b17dd23da79e5173e4cd485cf34cda8fb9628c4bf750aaa74
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  web-developer:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/0/60-128.png?modified=66d5838c
+    reviewed: '2026-12-30'
+    sha256: 89cb6b73d5327081e9567c77255a913227948ae77ecf46d9d97d3e5fc4074a92
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  react-devtools:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/649/649896-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: e8b68b9e808c4584498506dbce82a8719fdd5d1015e58043ab38c4bff1ac0cef
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  vue-js-devtools:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/823/823463-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: 873529a7e637cf44d56b72d5a653dcfcaed66d9415c92a8aa13e31624565218a
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  reduxdevtools:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/715/715938-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: 7fe7ce861ab224d9f2246bbc838b5ca9bb729d14846d836dc8519674858ec88d
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  stylus:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/814/814814-128.png?modified=1768574075
+    reviewed: '2026-12-30'
+    sha256: 0ab259807f1b67fd6c0b38f66933c4744dd2a03a5d0929b2afcc652f83d926cf
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  simple-translate:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/857/857110-128.png?modified=260ce8c8
+    reviewed: '2026-12-30'
+    sha256: 69d82be5608377a0149ec6117448f171c10891d71ec09bfd5ae8e8dec9a9d3c0
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  to-google-translate:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/445/445852-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: de751d1c110b12b67d93184cef3f82748e20b4434b67b0ee8b1361fa59110126
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  tab-session-manager:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/859/859942-128.png?modified=67bc175d
+    reviewed: '2026-12-30'
+    sha256: 0ad3574aaf9191c754cab0f1f889cc96aa0f68c2564a26b9c78760ab78d746ce
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  onetab:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/525/525044-128.png?modified=mcrushed
+    reviewed: '2026-12-30'
+    sha256: e6374b3ae171f41abc8b8ba4c052d6596a2cc9b3ef37f925cbc01270c88c6558
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  tree-style-tab:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/5/5890-128.png?modified=8e6d26d4
+    reviewed: '2026-12-30'
+    sha256: 27ccaf0484e38ebc3739aae7a76398e013654ea9d2bb2357f46fb9b632255780
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  sidebery:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/999/999984-128.png?modified=524534e3
+    reviewed: '2026-12-30'
+    sha256: c5519b016541fa26d5074318e4cb04a4a6b620e35625c2e729cbcefd5bf5b276
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  link-gopher:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/7/7312-128.png?modified=eccba60b
+    reviewed: '2026-12-30'
+    sha256: 9f36baeadd2ea79746338caf66105715853f1588829f35f4febacb7f598f1a87
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  search-by-image:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/824/824288-128.png?modified=39d0cb7b
+    reviewed: '2026-12-30'
+    sha256: 2f418606251511221cdcfaf3551b8fa122fd46548c6141138ec5b6696afc0188
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  update-scanner:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/3/3362-128.png?modified=1686082205
+    reviewed: '2026-12-30'
+    sha256: 19fef812e4780c16d7997c5f73bd7005c5a8e17a8048c2714d5f894c9d71164e
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.
+
+  pageprobe:
+    format: png
+    source: https://addons.mozilla.org/user-media/addon_icons/2286/2286907-128.png?modified=e92ed95a
+    reviewed: '2026-12-30'
+    sha256: 580ecc9df8f28b500a413d2c383e3f52f774e7d75d72be5f3b17764744f3175c
+    usage: identification
+    plate: light
+    note: Original extension icon from Firefox Add-ons.

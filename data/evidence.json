@@ -87,6 +87,9 @@
   "comet": {
     "variants": "https://www.perplexity.ai/en-GB/comet"
   },
+  "copyfish": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/"
+  },
   "crawl4ai": {
     "variants": "https://docs.crawl4ai.com/core/self-hosting/"
   },
@@ -98,6 +101,12 @@
   },
   "curl": {
     "variants": "https://curl.se/download.html"
+  },
+  "darkreader": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/darkreader/"
+  },
+  "decentraleyes": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/"
   },
   "dillo": {
     "channels": "https://dillo-browser.github.io/",
@@ -121,6 +130,12 @@
   "epic-privacy-browser": {
     "variants": "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811"
   },
+  "exif-viewer": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/exif-viewer/"
+  },
+  "facebook-container": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/facebook-container/"
+  },
   "firecrawl": {
     "variants": "https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md"
   },
@@ -129,6 +144,12 @@
   },
   "firefox-multi-account-containers": {
     "storage": "https://blog.mozilla.org/security/2020/02/06/multi-account-containers-sync/"
+  },
+  "fireshot": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/fireshot/"
+  },
+  "flagfox": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/flagfox/"
   },
   "fulguris": {
     "engine": "https://slions.net/threads/fulguris-done-for.125/"
@@ -201,6 +222,9 @@
   "lightpanda": {
     "variants": "https://github.com/lightpanda-io/browser"
   },
+  "link-gopher": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/link-gopher/"
+  },
   "luakit": {
     "channels": "https://luakit.github.io/",
     "engine": "https://luakit.github.io/",
@@ -244,6 +268,9 @@
     "storage": "https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data",
     "variants": "https://www.firefox.com/en-US/mobile/"
   },
+  "multi-account-containers": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/"
+  },
   "n-eko": {
     "variants": "https://neko.m1k1o.net/docs/v3/installation"
   },
@@ -267,6 +294,9 @@
   "octoparse": {
     "variants": "https://www.octoparse.com/download"
   },
+  "onetab": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/onetab/"
+  },
   "opera": {
     "variants": "https://www.opera.com/download"
   },
@@ -286,8 +316,14 @@
     "engine": "https://github.com/OtterBrowser/otter-browser/blob/dbeb8e9d558830ed994bf5e70fb6bb0ca478cd02/CMakeLists.txt",
     "variants": "https://otter-browser.org/"
   },
+  "pageprobe": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/pageprobe/"
+  },
   "perma-cc": {
     "variants": "https://perma.cc/about"
+  },
+  "privacy-badger": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/"
   },
   "privacytests": {
     "variants": "https://privacytests.org/"
@@ -303,6 +339,15 @@
   "qutebrowser": {
     "variants": "https://qutebrowser.org/INSTALL.html"
   },
+  "react-devtools": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/react-devtools/"
+  },
+  "read-aloud": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/read-aloud/"
+  },
+  "reduxdevtools": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/"
+  },
   "responsively": {
     "channels": "https://github.com/responsively-org/responsively-app/releases",
     "engine": "https://github.com/responsively-org/responsively-app",
@@ -317,8 +362,14 @@
   "samsung-browser": {
     "variants": "https://news.samsung.com/us/samsung-takes-browser-beyond-mobile-extending-agentic-ai-devices/"
   },
+  "save-page-we": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/save-page-we/"
+  },
   "scrapy": {
     "variants": "https://docs.scrapy.org/en/latest/intro/install.html"
+  },
+  "search-by-image": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/search_by_image/"
   },
   "seleniumbase": {
     "variants": "https://seleniumbase.io/"
@@ -326,8 +377,17 @@
   "sessionbox": {
     "variants": "https://sessionbox.io/download"
   },
+  "sidebery": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/sidebery/"
+  },
   "sigmaos": {
     "variants": "https://sigmaos.com/"
+  },
+  "simple-translate": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/simple-translate/"
+  },
+  "single-file": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/single-file/"
   },
   "skyvern": {
     "variants": "https://github.com/Skyvern-AI/skyvern/blob/main/docs/developers/self-hosted/overview.mdx"
@@ -350,6 +410,12 @@
   "stillio": {
     "variants": "https://www.stillio.com/"
   },
+  "stylus": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/styl-us/"
+  },
+  "tab-session-manager": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/"
+  },
   "testmu-ai": {
     "variants": "https://www.testmuai.com/cross-browser-testing/"
   },
@@ -360,6 +426,18 @@
     "model": "https://github.com/Alex313031/thorium",
     "publisher": "https://github.com/Alex313031/thorium",
     "variants": "https://github.com/Alex313031/thorium"
+  },
+  "to-google-translate": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/to-google-translate/"
+  },
+  "tree-style-tab": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/"
+  },
+  "ublock-origin": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/"
+  },
+  "update-scanner": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/update-scanner/"
   },
   "vieb": {
     "channels": "https://github.com/Jelmerro/Vieb/releases",
@@ -375,14 +453,26 @@
   "vivaldi": {
     "variants": "https://vivaldi.com/android/"
   },
+  "vue-js-devtools": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/"
+  },
   "waterfox": {
     "variants": "https://www.waterfox.com/download/"
+  },
+  "wave-evaluation-tool": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/"
   },
   "wavebox": {
     "channels": "https://wavebox.io/download",
     "engine": "https://wavebox.io/platform",
     "publisher": "https://wavebox.io/platform",
     "variants": "https://wavebox.io/download"
+  },
+  "web-developer": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/web-developer/"
+  },
+  "webscrapbook": {
+    "publisher": "https://addons.mozilla.org/en-US/firefox/addon/webscrapbook/"
   },
   "yandex-browser": {
     "variants": "https://www.yandex.com/support/browser-mobile-android-phone/en/install/install"

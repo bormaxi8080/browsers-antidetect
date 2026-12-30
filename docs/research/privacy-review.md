@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 434 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 464 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 204 |
+| Open question | 234 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -54,6 +54,36 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Opera Mini](https://www.opera.com/browsers/opera-mini) | Open question | Which page content is processed remotely under each data-saving mode? |
 | [Dolphin Browser](https://dolphin.com/) | Open question | What data does the gesture feature retain on the device? |
 | [Puffin Cloud Browser](https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser) | Open question | Which navigation and session records are retained by the remote renderer? |
+| [SingleFile](https://addons.mozilla.org/en-US/firefox/addon/single-file/) | Open question | Which embedded account details survive export? |
+| [Save Page WE](https://addons.mozilla.org/en-US/firefox/addon/save-page-we/) | Open question | Which embedded resources remain remote after saving? |
+| [WebScrapBook](https://addons.mozilla.org/en-US/firefox/addon/webscrapbook/) | Open question | What credentials and metadata accompany a server upload? |
+| [Copyfish](https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/) | Open question | Where is each OCR request processed? |
+| [FireShot](https://addons.mozilla.org/en-US/firefox/addon/fireshot/) | Open question | Which export options send captures off the device? |
+| [Exif Viewer](https://addons.mozilla.org/en-US/firefox/addon/exif-viewer/) | Open question | Does inspecting a remote image trigger a second download? |
+| [Flagfox](https://addons.mozilla.org/en-US/firefox/addon/flagfox/) | Open question | Which lookups disclose the visited hostname? |
+| [Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/) | Open question | What site exceptions persist after browser cleanup? |
+| [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/) | Open question | Which missing libraries cause remote fallback? |
+| [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | Open question | What data accompanies filter list updates? |
+| [Firefox Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) | Open question | Which container settings sync between devices? |
+| [Facebook Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/) | Open question | What happens when account links cross container boundaries? |
+| [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/) | Open question | How are per-site settings synchronized? |
+| [WAVE Evaluation Tool](https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/) | Open question | Which evaluation modes transmit page URLs? |
+| [Read Aloud](https://addons.mozilla.org/en-US/firefox/addon/read-aloud/) | Open question | Which voices process text remotely? |
+| [Web Developer](https://addons.mozilla.org/en-US/firefox/addon/web-developer/) | Open question | Which tools submit page data to validators? |
+| [React Developer Tools](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/) | Open question | What component data appears in saved profiles? |
+| [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/) | Open question | What state is included in exported debugging sessions? |
+| [Redux DevTools](https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/) | Open question | Are action payloads redacted from exports? |
+| [Stylus](https://addons.mozilla.org/en-US/firefox/addon/styl-us/) | Open question | Which update checks reveal installed styles? |
+| [Simple Translate](https://addons.mozilla.org/en-US/firefox/addon/simple-translate/) | Open question | Which service receives each text selection? |
+| [To Google Translate](https://addons.mozilla.org/en-US/firefox/addon/to-google-translate/) | Open question | What page context accompanies the selected text? |
+| [Tab Session Manager](https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/) | Open question | Which session details are included in cloud backups? |
+| [OneTab](https://addons.mozilla.org/en-US/firefox/addon/onetab/) | Open question | How long do shared tab lists remain accessible? |
+| [Tree Style Tab](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/) | Open question | Which tree relationships persist after session cleanup? |
+| [Sidebery](https://addons.mozilla.org/en-US/firefox/addon/sidebery/) | Open question | What remains in automatic snapshots after deleting a panel? |
+| [Link Gopher](https://addons.mozilla.org/en-US/firefox/addon/link-gopher/) | Open question | Are private URL parameters preserved in the results? |
+| [Search by Image](https://addons.mozilla.org/en-US/firefox/addon/search_by_image/) | Open question | Which providers receive a URL or the image itself? |
+| [Update Scanner](https://addons.mozilla.org/en-US/firefox/addon/update-scanner/) | Open question | How long are prior page snapshots retained? |
+| [PageProbe](https://addons.mozilla.org/en-US/firefox/addon/pageprobe/) | Open question | What content is included in external alerts? |
 | [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) | Open question | Which current builds share storage with the system browser? |
 | [Instagram In-App Browser](https://help.instagram.com/1076828371437103/) | Open question | Do current iOS and Android builds handle external links and cookies differently? |
 | [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) | Open question | Which implementation handles links on each current platform? |

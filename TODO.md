@@ -590,6 +590,36 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Opera Mini](https://www.opera.com/browsers/opera-mini) — Which page content is processed remotely under each data-saving mode?
 - [ ] [Dolphin Browser](https://dolphin.com/) — What data does the gesture feature retain on the device?
 - [ ] [Puffin Cloud Browser](https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser) — Which navigation and session records are retained by the remote renderer?
+- [ ] [SingleFile](https://addons.mozilla.org/en-US/firefox/addon/single-file/) — Which embedded account details survive export?
+- [ ] [Save Page WE](https://addons.mozilla.org/en-US/firefox/addon/save-page-we/) — Which embedded resources remain remote after saving?
+- [ ] [WebScrapBook](https://addons.mozilla.org/en-US/firefox/addon/webscrapbook/) — What credentials and metadata accompany a server upload?
+- [ ] [Copyfish](https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/) — Where is each OCR request processed?
+- [ ] [FireShot](https://addons.mozilla.org/en-US/firefox/addon/fireshot/) — Which export options send captures off the device?
+- [ ] [Exif Viewer](https://addons.mozilla.org/en-US/firefox/addon/exif-viewer/) — Does inspecting a remote image trigger a second download?
+- [ ] [Flagfox](https://addons.mozilla.org/en-US/firefox/addon/flagfox/) — Which lookups disclose the visited hostname?
+- [ ] [Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/) — What site exceptions persist after browser cleanup?
+- [ ] [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/) — Which missing libraries cause remote fallback?
+- [ ] [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) — What data accompanies filter list updates?
+- [ ] [Firefox Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) — Which container settings sync between devices?
+- [ ] [Facebook Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/) — What happens when account links cross container boundaries?
+- [ ] [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/) — How are per-site settings synchronized?
+- [ ] [WAVE Evaluation Tool](https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/) — Which evaluation modes transmit page URLs?
+- [ ] [Read Aloud](https://addons.mozilla.org/en-US/firefox/addon/read-aloud/) — Which voices process text remotely?
+- [ ] [Web Developer](https://addons.mozilla.org/en-US/firefox/addon/web-developer/) — Which tools submit page data to validators?
+- [ ] [React Developer Tools](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/) — What component data appears in saved profiles?
+- [ ] [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/) — What state is included in exported debugging sessions?
+- [ ] [Redux DevTools](https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/) — Are action payloads redacted from exports?
+- [ ] [Stylus](https://addons.mozilla.org/en-US/firefox/addon/styl-us/) — Which update checks reveal installed styles?
+- [ ] [Simple Translate](https://addons.mozilla.org/en-US/firefox/addon/simple-translate/) — Which service receives each text selection?
+- [ ] [To Google Translate](https://addons.mozilla.org/en-US/firefox/addon/to-google-translate/) — What page context accompanies the selected text?
+- [ ] [Tab Session Manager](https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/) — Which session details are included in cloud backups?
+- [ ] [OneTab](https://addons.mozilla.org/en-US/firefox/addon/onetab/) — How long do shared tab lists remain accessible?
+- [ ] [Tree Style Tab](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/) — Which tree relationships persist after session cleanup?
+- [ ] [Sidebery](https://addons.mozilla.org/en-US/firefox/addon/sidebery/) — What remains in automatic snapshots after deleting a panel?
+- [ ] [Link Gopher](https://addons.mozilla.org/en-US/firefox/addon/link-gopher/) — Are private URL parameters preserved in the results?
+- [ ] [Search by Image](https://addons.mozilla.org/en-US/firefox/addon/search_by_image/) — Which providers receive a URL or the image itself?
+- [ ] [Update Scanner](https://addons.mozilla.org/en-US/firefox/addon/update-scanner/) — How long are prior page snapshots retained?
+- [ ] [PageProbe](https://addons.mozilla.org/en-US/firefox/addon/pageprobe/) — What content is included in external alerts?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

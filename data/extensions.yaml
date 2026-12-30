@@ -295,3 +295,629 @@
     - Outdated
     supportNote: Adobe ended Flash Player support on 31 December 2020 and began blocking Flash content on 12 January 2021.
     supportSource: https://www.adobe.com/products/flashplayer/end-of-life.html
+
+- id: single-file
+  name: SingleFile
+  category: Archiving
+  website: https://addons.mozilla.org/en-US/firefox/addon/single-file/
+  github: https://github.com/gildas-lormeau/SingleFile
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: gildas
+    summary: Saves a page, its images and styles in one HTML file.
+    sources:
+    - https://chromewebstore.google.com/detail/mpiodijhokgodhhofbcjdecpffjipkle
+    - https://addons.mozilla.org/en-US/firefox/addon/single-file/
+    - https://github.com/gildas-lormeau/SingleFile
+
+- id: save-page-we
+  name: Save Page WE
+  category: Archiving
+  website: https://addons.mozilla.org/en-US/firefox/addon/save-page-we/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: DW-dev
+    summary: Packages the displayed page as an HTML document for offline review.
+    sources:
+    - https://chromewebstore.google.com/detail/dhhpefjklgkmgeafimnjhojgjamoafof
+    - https://addons.mozilla.org/en-US/firefox/addon/save-page-we/
+
+- id: webscrapbook
+  name: WebScrapBook
+  category: Archiving
+  website: https://addons.mozilla.org/en-US/firefox/addon/webscrapbook/
+  github: https://github.com/danny0838/webscrapbook
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Danny Lin
+    summary: Captures pages to local storage or a configured archive server.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/webscrapbook/
+    - https://github.com/danny0838/webscrapbook
+
+- id: copyfish
+  name: Copyfish
+  category: Evidence capture
+  website: https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Ocr.Space (Free OCR API)
+    summary: Recognizes text inside a selected image or PDF region.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/
+
+- id: fireshot
+  name: FireShot
+  category: Evidence capture
+  website: https://addons.mozilla.org/en-US/firefox/addon/fireshot/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: TruePage Solutions
+    summary: Captures a scrolling page as an image or PDF.
+    sources:
+    - https://chromewebstore.google.com/detail/mcbpblocgmgfnpjjppndjkmgjaogfceg
+    - https://addons.mozilla.org/en-US/firefox/addon/fireshot/
+
+- id: exif-viewer
+  name: Exif Viewer
+  category: Metadata
+  website: https://addons.mozilla.org/en-US/firefox/addon/exif-viewer/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Alan Raskin
+    summary: Displays EXIF and IPTC fields in local or remote JPEG files.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/exif-viewer/
+
+- id: flagfox
+  name: Flagfox
+  category: Metadata
+  website: https://addons.mozilla.org/en-US/firefox/addon/flagfox/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Dave G
+    summary: Shows a flag based on server location. A CDN can obscure the origin server.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/flagfox/
+
+- id: privacy-badger
+  name: Privacy Badger
+  category: Privacy
+  website: https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/
+  github: https://github.com/EFForg/privacybadger
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: EFF Technologists
+    summary: Blocks third-party tracking and provides controls for individual domains.
+    sources:
+    - https://chromewebstore.google.com/detail/pkehgijcmpdhfbdbbnkijodmdjhbjlgp
+    - https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/
+    - https://github.com/EFForg/privacybadger
+
+- id: decentraleyes
+  name: Decentraleyes
+  category: Privacy
+  website: https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: Thomas Rientjes
+    summary: Serves bundled copies of selected libraries in place of network requests.
+    sources:
+    - https://chromewebstore.google.com/detail/ldpochfccmkkmhdbclfhpagapcfdljkj
+    - https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/
+
+- id: ublock-origin
+  name: uBlock Origin
+  category: Privacy
+  website: https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/
+  github: https://github.com/gorhill/uBlock
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Raymond Hill
+    summary: Filters requests using rules and lists. This entry covers the full Firefox extension.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/
+    - https://github.com/gorhill/uBlock
+
+- id: multi-account-containers
+  name: Firefox Multi-Account Containers
+  category: Privacy
+  website: https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/
+  github: https://github.com/mozilla/multi-account-containers
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Firefox
+    summary: Separates site sessions into named Firefox containers.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/
+    - https://github.com/mozilla/multi-account-containers
+
+- id: facebook-container
+  name: Facebook Container
+  category: Privacy
+  website: https://addons.mozilla.org/en-US/firefox/addon/facebook-container/
+  github: https://github.com/mozilla/contain-facebook
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Firefox
+    summary: Opens Facebook in a dedicated Firefox container.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/facebook-container/
+    - https://github.com/mozilla/contain-facebook
+
+- id: darkreader
+  name: Dark Reader
+  category: Accessibility
+  website: https://addons.mozilla.org/en-US/firefox/addon/darkreader/
+  github: https://github.com/darkreader/darkreader
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: Dark Reader Ltd
+    summary: Adjusts colors and contrast to produce darker page themes.
+    sources:
+    - https://chromewebstore.google.com/detail/eimadpbcbfnmbkopoojfekhnkhdbieeh
+    - https://addons.mozilla.org/en-US/firefox/addon/darkreader/
+    - https://github.com/darkreader/darkreader
+
+- id: wave-evaluation-tool
+  name: WAVE Evaluation Tool
+  category: Accessibility
+  website: https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: WebAIM
+    summary: Annotates page elements to support manual accessibility checks.
+    sources:
+    - https://chromewebstore.google.com/detail/jbbplnpkjmmeebjpijfedlgcdilocofh
+    - https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/
+
+- id: read-aloud
+  name: Read Aloud
+  category: Accessibility
+  website: https://addons.mozilla.org/en-US/firefox/addon/read-aloud/
+  github: https://github.com/Read-Aloud/read-aloud
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: LSD Software
+    summary: Reads page text using a selected speech voice.
+    sources:
+    - https://chromewebstore.google.com/detail/hdhinadidafjejdhmfkjgnolgimiaplp
+    - https://addons.mozilla.org/en-US/firefox/addon/read-aloud/
+    - https://github.com/Read-Aloud/read-aloud
+
+- id: web-developer
+  name: Web Developer
+  category: Developer tools
+  website: https://addons.mozilla.org/en-US/firefox/addon/web-developer/
+  github: https://github.com/chrispederick/web-developer
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: chrispederick
+    summary: Adds controls for inspecting styles, forms and other page features.
+    sources:
+    - https://chromewebstore.google.com/detail/bfbameneiokkgbdmiekhjnmfkcnldhhm
+    - https://addons.mozilla.org/en-US/firefox/addon/web-developer/
+    - https://github.com/chrispederick/web-developer
+
+- id: react-devtools
+  name: React Developer Tools
+  category: Developer tools
+  website: https://addons.mozilla.org/en-US/firefox/addon/react-devtools/
+  github: https://github.com/facebook/react
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: React, Linux Foundation Open Source
+    summary: Inspects React components and profiles updates in developer tools.
+    sources:
+    - https://chromewebstore.google.com/detail/fmkadmapgofadopljbjfkapdkoienihi
+    - https://addons.mozilla.org/en-US/firefox/addon/react-devtools/
+    - https://github.com/facebook/react
+    repositoryScope: React monorepo, including developer tools
+
+- id: vue-js-devtools
+  name: Vue.js devtools
+  category: Developer tools
+  website: https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/
+  github: https://github.com/vuejs/devtools
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: Vue.js, Akryum, arlo
+    summary: Explores Vue application state and components in the browser.
+    sources:
+    - https://chromewebstore.google.com/detail/nhdogjmejiglipccpnnnanhbledajbpd
+    - https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/
+    - https://github.com/vuejs/devtools
+
+- id: reduxdevtools
+  name: Redux DevTools
+  category: Developer tools
+  website: https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/
+  github: https://github.com/reduxjs/redux-devtools
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: timdorr, Methuselah96
+    summary: Records Redux actions for state inspection and replay.
+    sources:
+    - https://chromewebstore.google.com/detail/lmhkpmbekcpmknklioeibfkpmmfibljd
+    - https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/
+    - https://github.com/reduxjs/redux-devtools
+
+- id: stylus
+  name: Stylus
+  category: Developer tools
+  website: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
+  github: https://github.com/openstyles/stylus
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: Stylus Team, Jeremy Schomery, tophf
+    summary: Applies user styles to selected sites.
+    sources:
+    - https://chromewebstore.google.com/detail/clngdbkpkpeebahjckkjfobafhncgmne
+    - https://addons.mozilla.org/en-US/firefox/addon/styl-us/
+    - https://github.com/openstyles/stylus
+
+- id: simple-translate
+  name: Simple Translate
+  category: Translation
+  website: https://addons.mozilla.org/en-US/firefox/addon/simple-translate/
+  github: https://github.com/sienori/simple-translate
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: sienori
+    summary: Translates selected or typed text in a browser popup.
+    sources:
+    - https://chromewebstore.google.com/detail/ibplnjkanclpjokhdolnendpplpjiace
+    - https://addons.mozilla.org/en-US/firefox/addon/simple-translate/
+    - https://github.com/sienori/simple-translate
+
+- id: to-google-translate
+  name: To Google Translate
+  category: Translation
+  website: https://addons.mozilla.org/en-US/firefox/addon/to-google-translate/
+  github: https://github.com/itsecurityco/to-google-translate
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Juan Escobar
+    summary: Sends a selection to Google Translate from the context menu.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/to-google-translate/
+    - https://github.com/itsecurityco/to-google-translate
+
+- id: tab-session-manager
+  name: Tab Session Manager
+  category: Tab management
+  website: https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/
+  github: https://github.com/sienori/Tab-Session-Manager
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: sienori
+    summary: Saves sets of windows and tabs for later restoration.
+    sources:
+    - https://chromewebstore.google.com/detail/iaiomicjabeggjcfkbimgmglanimpnae
+    - https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/
+    - https://github.com/sienori/Tab-Session-Manager
+
+- id: onetab
+  name: OneTab
+  category: Tab management
+  website: https://addons.mozilla.org/en-US/firefox/addon/onetab/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: OneTab Team
+    summary: Converts open tabs into a list that can be restored later.
+    sources:
+    - https://chromewebstore.google.com/detail/chphlpgkkbolifaimnlloiipkdnihall
+    - https://addons.mozilla.org/en-US/firefox/addon/onetab/
+
+- id: tree-style-tab
+  name: Tree Style Tab
+  category: Tab management
+  website: https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/
+  github: https://github.com/piroor/treestyletab
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Piro (piro_or)
+    summary: Organizes related tabs as a tree in the Firefox sidebar.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/
+    - https://github.com/piroor/treestyletab
+
+- id: sidebery
+  name: Sidebery
+  category: Tab management
+  website: https://addons.mozilla.org/en-US/firefox/addon/sidebery/
+  github: https://github.com/mbnuqw/sidebery
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: mbnuqw
+    summary: Combines vertical tab trees, panels and bookmarks in the sidebar.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/sidebery/
+    - https://github.com/mbnuqw/sidebery
+
+- id: link-gopher
+  name: Link Gopher
+  category: Research
+  website: https://addons.mozilla.org/en-US/firefox/addon/link-gopher/
+  github: https://github.com/az0/linkgopher
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Andrew Ziem
+    summary: Collects and deduplicates links from the current page.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/link-gopher/
+    - https://github.com/az0/linkgopher
+
+- id: search-by-image
+  name: Search by Image
+  category: Research
+  website: https://addons.mozilla.org/en-US/firefox/addon/search_by_image/
+  github: https://github.com/dessant/search-by-image
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Chrome
+    - Firefox
+    publisher: Armin Sebastian
+    summary: Routes a selected image to reverse image search providers.
+    sources:
+    - https://chromewebstore.google.com/detail/cnojnbdhbhnkbcieeekonklommdnndci
+    - https://addons.mozilla.org/en-US/firefox/addon/search_by_image/
+    - https://github.com/dessant/search-by-image
+
+- id: update-scanner
+  name: Update Scanner
+  category: Monitoring
+  website: https://addons.mozilla.org/en-US/firefox/addon/update-scanner/
+  github: https://github.com/sneakypete81/updatescanner
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: sneakypete81
+    summary: Checks selected pages for changes and highlights updates.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/update-scanner/
+    - https://github.com/sneakypete81/updatescanner
+
+- id: pageprobe
+  name: PageProbe
+  category: Monitoring
+  website: https://addons.mozilla.org/en-US/firefox/addon/pageprobe/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/research/extensions.md
+  inventory: []
+  details:
+    extensionHosts:
+    - Firefox
+    publisher: Nodetics
+    summary: Watches selected page content for changes and sends notifications.
+    sources:
+    - https://addons.mozilla.org/en-US/firefox/addon/pageprobe/
