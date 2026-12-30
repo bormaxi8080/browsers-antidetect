@@ -369,3 +369,12 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("https://developer.apple.com/support/alternative-browser-engines/", sources)
         self.assertIn("https://developer.apple.com/support/alternative-browser-engines-jp/", sources)
         self.assertIn("3.25.1 remains unconfirmed", row["engine"])
+
+    def test_surefox_play_listing_is_not_an_apk_observation(self):
+        details = self.rows["surefox"]["details"]
+        self.assertIn("Google Play lists cache clearing after Android reboot", details["sessionControl"])
+        self.assertIn("Binary equivalence is unverified", details["sessionControl"])
+        self.assertIn("https://play.google.com/store/apps/details?id=com.gears42.surefox", details["sources"])
+        guide = (catalog.ROOT / "docs/browsers/device-browsers.md").read_text()
+        self.assertIn("| Minimum / target API | 21 / 36 | 21 / 36 |", guide)
+        self.assertIn("| Version code | 4000 | Unverified |", guide)

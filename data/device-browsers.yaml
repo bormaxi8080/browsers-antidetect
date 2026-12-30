@@ -2850,7 +2850,8 @@
     deviceFamily: Mobile kiosks
     integration: Installable
     kioskType: Dedicated app
-    sessionControl: Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
+    sessionControl: Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home. Google Play lists cache clearing after
+      Android reboot for 16.00000. The direct APK matches the listing on package ID, version name and SDK levels. Binary equivalence is unverified.
 - id: sitekiosk-classic
   name: SiteKiosk Classic
   category: Kiosk Browsers

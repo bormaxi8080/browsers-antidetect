@@ -1242,3 +1242,9 @@ test("SureFox policy notes do not count as verified WebKit support", async ({pag
   await page.goto("./#resource/surefox?section=technical")
   await expect(page.locator("main")).toContainText("Apple generally requires WebKit")
 })
+
+test("SureFox separates Play release notes from direct APK evidence", async ({page}) => {
+  await page.goto("./#resource/surefox")
+  await expect(page.locator("main")).toContainText("Google Play lists cache clearing after Android reboot")
+  await expect(page.locator("main")).toContainText("Binary equivalence is unverified")
+})

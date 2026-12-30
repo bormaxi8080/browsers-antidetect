@@ -634,7 +634,7 @@ KioWare restricts access to the desktop and browser. The vendor identifies Chrom
 
 ### SureFox Kiosk Browser
 
-SureFox restricts browsing to approved sites. SureFox 16.00000 for Android uses the platform WebView API. The iPhone and iPad listing covers one universal app, version 3.25.1. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
+SureFox restricts browsing to approved sites. SureFox 16.00000 for Android uses the platform WebView API. The iPhone and iPad listing covers one universal app, version 3.25.1. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home. Google Play lists cache clearing after Android reboot for 16.00000. The direct APK matches the listing on package ID, version name and SDK levels. Binary equivalence is unverified.
 
 [Source 1](https://docs.42gears.com/v2/surefox-android/introduction/) · [Source 2](https://play.google.com/store/apps/details?id=com.gears42.surefox) · [Source 3](https://docs.42gears.com/v2/surefox-android/configure-surefox-settings/configure-browser-preferences/idle-timeout) · [Source 4](https://docs.42gears.com/v2/surefox-ios/introduction) · [Source 5](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) · [Source 6](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828) · [Android release note](https://www.42gears.com/blog/feature-roundup-android-october-2026/)
 
@@ -649,6 +649,18 @@ SureFox restricts browsing to approved sites. SureFox 16.00000 for Android uses 
 **Android.** The [42Gears installation page](https://docs.42gears.com/v2/surefox-android/getting-started/get-started) linked to `https://mars.astrouploads.com/support/inout/surefox.apk`. The manifest identifies `com.gears42.surefox`. The reviewed package has SHA-256 `feb69c44be8e84661482594128edd8142c2ce569215420aee266942786c32650`.
 
 In `classes.dex`, the superclass of `com.gears42.surefox.l2` is `android.webkit.WebView`. Its method references include `loadUrl` and `clearCache`. The app also defines a WebViewClient subclass. This static check identifies the API in this package. It cannot establish which provider runs on a given device, when the cache is cleared or whether every page uses this path. The [Android package API](https://developer.android.com/reference/android/webkit/WebView#getCurrentWebViewPackage()) explains how the active provider is identified. The Google Play binary was not tested.
+
+**Android distribution comparison.** [42Gears](https://docs.42gears.com/v2/surefox-android/getting-started/get-started) links to both distribution channels. The [US Google Play listing](https://play.google.com/store/apps/details?id=com.gears42.surefox&hl=en_US&gl=US) showed an update dated 30 July 2026. The direct download returned the same SHA-256 as the APK identified above.
+
+| Evidence | Direct APK manifest | Google Play listing |
+| --- | --- | --- |
+| Package | `com.gears42.surefox` | `com.gears42.surefox` |
+| Version name | 16.00000 | 16.00000 |
+| Version code | 4000 | Unverified |
+| Minimum / target API | 21 / 36 | 21 / 36 |
+| Cache after reboot | No runtime test | Release notes describe automatic clearing of the SureFox cache. |
+
+The SHA-256 fingerprint of the certificate in the direct APK’s `META-INF/CERT.RSA` is `fb58cc47ae958b2a87c33a80d3c712e4af32bdc8dde55e528046a556b8899453`. This identifies the embedded certificate only. The Play package, signing certificate and any device-specific splits were unavailable for comparison. Matching metadata cannot establish code identity. The reboot note does not establish cookie or site storage removal on logout.
 
 **Which package supplies WebView?** [Chromium’s provider table](https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/webview-providers.md) distinguishes two common Android 10+ configurations. [42Gears describes the older Chrome arrangement](https://techblogs.42gears.com/webkit-provider-changes-in-various-android-versions/) for Android 7–9.
 

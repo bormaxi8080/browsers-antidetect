@@ -53,7 +53,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Record the October 2026 SureFox Android WebView cache note and WKWebView support in iOS 2.19.
 - [x] Confirm the platform WebView subclass in the official SureFox 16.00000 Android package. Check the universal iPhone and iPad listing for release 3.25.1.
 - [x] Map Android WebView defaults for Google Mobile Services and stock AOSP, including the older Chrome fallback rules.
-- [ ] Record the current WebView package and version per Android build and verify the loaded provider inside SureFox. Check the Play build separately from the direct APK.
+- [ ] Record the current WebView package and version per Android build and verify the loaded provider inside SureFox.
+- [x] Compare the 42Gears Android manifest against the US Play listing and record the direct APK certificate fingerprint.
+- [ ] Compare an authorized Play installation of SureFox 16.00000 (base and any splits) with direct build 4000. Verify version code, signer lineage, WebView usage and cache behavior after reboot on each channel.
 - [x] Compare SureFox 3.25.1 metadata in the US, Germany and Japan against Apple’s regional engine rules.
 - [ ] Obtain a version-specific 42Gears statement or authorized build evidence for iPhone and iPad separately. Check the view class, engine and any regional entitlement for 3.25.1 or a named successor. Keep platform policy out of confirmed engine filters.
 - [ ] Check whether the selected SiteKiosk engine changes cleanup.
