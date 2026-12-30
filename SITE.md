@@ -19,6 +19,10 @@ Open **Browse by use case** above the results. Counts reflect your current searc
 
 Scenarios overlap. The privacy view includes resources with advisories. Check the profile for sources, review date, related resources and available release events. Hosting uses explicit hosted channels and self-hosted channel or storage labels. API evidence requires the Hosted API channel. Documentation links use doc or docs subdomains and doc, docs or documentation paths in catalog sources. Release links record available references only. Missing evidence does not rule out a feature or establish support status.
 
+## Catalog Data Quality 2.0
+
+The [quality report](https://browsers.osintech.dev/#quality) compares field presence with the previous release and breaks it down by group and specialty. Select a status to open matching profiles. Use Filters to select a field such as License. Open Field evidence in a profile for individual sources. [Evidence rules](DATA_DICTIONARY.md#evidence-status) explain the distinction between missing data and uncited values.
+
 ## Scheduled checks
 
 [Downloads](https://browsers.osintech.dev/#downloads) links to [discovery reports](scripts/discovery/README.md#scheduled-review) and [source maintenance](reports/README.md). These jobs use standard public Ubuntu runners and read-only repository permissions. They require no paid service or API key. Review jobs have no deployment permission. The separate Pages build continues refreshing existing browser channels.

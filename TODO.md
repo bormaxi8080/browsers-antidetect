@@ -8,7 +8,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 
 ### Phase I — Catalog quality
 
-- [ ] **1.86.0 — Catalog Data Quality 2.0.** Audit all 418 profiles, reconcile duplicate and completed tasks, and report coverage by category. Distinguish Verified, Unknown, Not applicable, Unverified, Conflicting and Outdated. Filter by field and state together and compare coverage across releases.
+- [x] **1.86.0 — Catalog Data Quality 2.0.** Audit all 418 profiles, reconcile duplicate and completed tasks, and report coverage by category. Distinguish Verified, Unknown, Not applicable, Unverified, Conflicting and Outdated. Filter by field and state together and compare coverage across releases.
 - [ ] **1.87.0 — Product Profiles 2.0.** Connect official sites, developers, legal entities, owners, parents, origin, jurisdiction, launch and retirement years, repositories, licenses, documentation, distribution channels, platforms and alternatives. Show field sources, verification dates and profile history.
 - [ ] **1.88.0 — Pricing & Access.** Separate free, freemium, trials, paid, subscriptions and pay-as-you-go from open-source licensing and self-hosting. Verify optional or required registration and payment cards. Record edition, price, currency, date and pricing URL.
 - [ ] **1.89.0 — Artwork & Platform Coverage.** Revisit 33 topic symbols, historical logos, rights and image quality. Verify flags, platform badges and regional differences. Test small screens and dark mode. Retain unresolved artwork questions.
@@ -18,7 +18,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 - [ ] **1.90.0 — Browser Ownership Intelligence.** Create linked company profiles with legal names, headquarters, jurisdiction, founding date, parents, subsidiaries, acquisitions, products, official sites, GitHub organizations and evidence. Map ownership changes over time.
 - [ ] **1.91.0 — Browser DNA 2.0.** Distinguish forks, upstream bases, engines, runtimes, development, ownership, acquisitions, succession and replacement. Add historical views, accessible text and filters for engine, country, developer, period and status.
 - [ ] **1.92.0 — Browser History & Graveyard.** Connect the timeline, browser wars, historical engines, acquisitions, mergers and discontinued products. Document shutdown reasons, final versions, successors and archived sources.
-- [ ] **1.93.0 — Release Tracker 2.0.** Revisit the [39 held events](reports/discovery/updates.md). Expand official monitoring, dated archives, platform histories, latest confirmed updates and Stable, Beta, Dev, Canary, Nightly and ESR channels. Add calendar, ICS and RSS or Atom feeds. Never infer abandonment from release age alone.
+- [ ] **1.93.0 — Release Tracker 2.0.** Revisit the [39 held events](reports/discovery/updates.md). Expand official monitoring, dated archives, platform histories, latest confirmed updates and Stable, Beta, Dev, Canary, Nightly and ESR channels. Add a calendar and ICS. Retain the existing RSS and Atom feeds. Never infer abandonment from release age alone.
 
 ### Phase III — Catalog expansion
 
@@ -302,7 +302,7 @@ Proposed milestones. Verify each product against primary sources, check reposito
 
 - [x] Review the [2024 presentation transcript](docs/browsers/products/the-hound.md#engine-evidence) for browser lineage, profile retention and distribution. The demonstration used LibreWolf. The Gecko attribution is inferred from upstream documentation.
 - [x] Compare [selected original audio and frames](docs/browsers/products/the-hound.md#engine-evidence) with the presentation transcript. Confirm LibreWolf branding, a saved entry in the open session and the historical Windows-only page.
-- [ ] Resolve the gaps in the account of persistence after reopening and the exact macOS import process with written publisher documentation. Verify whether current macOS support means a standalone installer or a profile. Seek dated build evidence for each platform. Defer checking runtime versions, manually saved login retention and profile migration to authorized disposable Windows and macOS environments. Keep updates to the curated links separate from software releases.
+- [ ] Resolve the gaps in the account of persistence after reopening and the exact macOS import process with written publisher documentation. Verify whether current macOS support means a standalone installer or a profile. Track build evidence under [catalog metadata](#catalog-metadata-follow-up). Defer checking runtime versions, manually saved login retention and profile migration to authorized disposable Windows and macOS environments. Keep updates to the curated links separate from software releases.
 - [x] Check [the publisher’s static artwork and public package indexes](docs/browsers/products/the-hound.md#platform-checks-on-29-december-2026). Neither the image date nor the download URL establishes a build version.
 - [x] Replace the globe with a [catalog adaptation](docs/browsers/products/the-hound.md#product-artwork) of the hand from the publisher’s static mockup.
 - [ ] Check any future standalone Windows and macOS icons and reuse terms against the publisher’s release materials.
@@ -708,7 +708,8 @@ These historical milestones retain detailed requirements. Use the [current plan]
 - [x] Define which fields apply to each resource type. Distinguish `Unknown`, `Not applicable` and `Not reviewed` while preserving the meaning of existing null values. Document the mapping in `DATA_DICTIONARY.md`.
 - [x] Publish [field coverage by group](https://browsers.osintech.dev/#quality), show coverage on each card and export field states.
 - [x] Refine specialty rules, validate selected field citations and flag lost fields by ID against [v1.9.0](reports/2026-12-29/catalog-1.9.0.json).
-- [ ] Extend explicit field evidence across remaining platform and license claims.
+- [x] Compare [v1.86.0 coverage](reports/2026-12-30/catalog-1.86.0.json) with v1.85.0 across 418 IDs. The 2,142 populated fields include 509 source mappings, of which 418 identify primary URLs. The remaining 1,633 values lack field citations. Of 371 missing values, 50 have an inconclusive review and 321 lack a field decision.
+- [ ] Review the [uncited values](https://browsers.osintech.dev/#catalog?fieldStatus=Unverified) against primary sources, starting with platform and license claims. Resolve unknown fields separately. Register conflicting sources only when they concern the same edition, field and period.
 - [x] Keep platform, engine and runtime in the same edition for strict filtering. Test Firefox Focus with and without a platform filter.
 - [x] Check Firefox Focus for Android, Arc for macOS and Opera GX desktop against publisher documentation. Record [MoreLogin host platforms](docs/antidetect/directory.md#morelogin-platform-scope) separately from selectable profile settings.
 - [ ] Seek an edition-specific MoreLogin host and kernel compatibility table. Leave engine and runtime pairs unassigned until then. Defer installation and binary checks for desktop and mobile variants.
@@ -739,7 +740,7 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 **High priority.** The [live tracker](drafts/STATUS.md) assigns all 153 occurrences. Keep the [remaining questions](#first-review-after-0120) in one queue.
 
 - [x] Classify the first 14 guide-only citations with [source links and scope](docs/research/collections.md#bookmark-source-review).
-- [ ] Resolve the [outstanding bookmark decisions](#first-review-after-0120). Keep historical and current editions separate.
+Track [outstanding bookmark decisions](#first-review-after-0120) there. Keep historical and current editions separate.
 - [x] Validate assignment totals and reject duplicate decisions, unknown IDs and unmatched guide citations. Direct links use canonical record IDs. Keep partial matches visible.
 - [x] Confirm [Arc desktop retirement](docs/browsers/graveyard.md) from the farewell notice.
 - [ ] Verify the final Comodo IceDragon release beyond the 2019 announcement. See [Browser ecosystem](#browser-ecosystem) for Bromite.
@@ -753,7 +754,7 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [x] Provide applicable profile sections and keep advisories visible throughout.
 - [ ] Expand evidence for developer, ownership and platform fields. Use Overview, Technical, Privacy, Releases, Research and Sources. Include the developer, ownership, platforms, license, release information, official links, documentation, repository, last review and evidence coverage.
 - [x] Link related resources by shared publisher, edition engine and category. Show documented family and ownership edges on the profile.
-- [ ] Extend relationships to verified parent companies, forks and successors.
+Track verified parent companies, forks and successors in [Browser Intelligence](#1130--browser-intelligence).
 - [ ] Refine Automation & AI into Browser Testing Frameworks, Browser Control Protocols, Headless Browsers, AI Browser Agents, Computer Use, MCP Integrations, Desktop Automation, Workflow Automation, CRM & Productivity Automation, and Research & Benchmarking. Preserve stable IDs, existing filters and specialties such as Linked Helper's LinkedIn automation.
 
 ### 1.12.0 — Permanent Links
@@ -854,7 +855,7 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 
 **Strategic milestone.** Integrate the research database and updated interface. Reserve a major release for a documented breaking change to public paths, stable identifiers or data semantics. Continue compatible work in 1.x otherwise.
 
-- [ ] Publish a migration guide, field and ID mappings, compatibility tests and historical snapshots before any breaking change.
+The [2.0 delivery milestone](#phase-v--publication-and-migration) owns the migration checklist.
 
 ### Coverage targets
 
@@ -958,7 +959,7 @@ See [extension identity checks](#first-review-after-0120). Confirm the publisher
 
 - [x] Recheck the [baseline exceptions](reports/2026-12-29/source-recheck.md). Keep outstanding source checks in [Data Quality](#190--data-quality).
 - [x] Verify the Chromium Blog redirect and Edge vertical tabs page. Prefer a stable publisher URL without marketing parameters. Keep persistent DOIs and moving release pointers intact.
-- [ ] Add structured release sources beyond Chrome for Testing and Firefox when the publisher offers a stable feed. Preserve the difference between an announced release, staged rollout and a user’s installed build.
+See [Release Tracker](#1140--release-tracker) for the shipped channel list and pending official feeds.
 - [ ] Review the new report against the 0.12.0 baseline before committing any change in license, project ownership or archive status.
 
 ## Publication checklist

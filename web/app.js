@@ -352,6 +352,7 @@ function detail(r) {
     ${show("sources") && supporting.length ? `<h2>Supporting sources</h2><ol>${supporting.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
     ${show("sources") && Object.keys(r.fieldSources || {}).length > 1 ? `<h2>Field sources</h2>
       <ul>${Object.entries(r.fieldSources).map(([k,u]) => `<li>${ext(u,k)}</li>`).join("")}</ul>` : ""}
+    ${show("sources") ? recordAudit(r) : ""}
     ${current === "overview" ? profileCases(r) + related(r) : ""}
     ${(db.changes || []).filter(s => s.changes[r.id]).map(s => `<p><a href="#changes">v${h(s.version)}</a> · ${changeLine(s.changes[r.id])}</p>`).join("")}
     <p>Only documented fields are shown. Repository licenses apply to the linked code. Inclusion does not imply endorsement.</p>
@@ -449,7 +450,7 @@ function updateQuery(patch) {
 const chosen = () => comparison(params.ids, index)
 const toCompare = () => link("compare", params)
 const selection = () => chosen().map(id => index.get(id))
-const facetLabel = (key,v) => key === "useCase" ? useCases.find(c => c.id === v)?.title || v : v
+const facetLabel = (key,v) => key === "qualityField" ? auditFields[v] || v : key === "useCase" ? useCases.find(c => c.id === v)?.title || v : v
 const filterKeys = [...Object.keys(facets), "since", "evidence"]
 
 function compareButton(r) {
@@ -465,8 +466,9 @@ function filterPanel() {
     <p>Historical marks past generations. Outdated marks editions with documented end of support or maintenance. Unmarked entries may still need review.</p>
     <p>Extension browser identifies a documented host. Web indicates a browser interface and Docker a container deployment.</p>
     <p>Platform, engine and runtime must match a single documented edition. Strict matching excludes missing values. Include unconfirmed editions to see partial matches with a missing engine or runtime. Conflicting values are always excluded.</p>
+    <p>Catalog field alone selects applicable records. Add an evidence status to match that specific field. Outdated evidence refers to the review date.</p>
     <div class="filter-grid">${Object.entries(facets).map(([key, label]) =>
-      `<label>${label}<select name="${key}"><option value="">Any</option>${options(db.records,key).map(v =>
+      `<label>${label}<select name="${key}"><option value="">Any</option>${(key === "fieldStatus" && db.audit ? Object.keys(db.audit.states) : options(db.records,key)).map(v =>
         `<option value="${h(v)}" ${params[key] === v ? "selected" : ""}>${h(facetLabel(key,v))}</option>`).join("")}</select></label>`).join("")}
       <label>Edition evidence<select name="evidence"><option value="">Strict matches only</option>
         <option value="include" ${params.evidence === "include" ? "selected" : ""}>Include unconfirmed editions</option>
@@ -528,6 +530,44 @@ function changesPage() {
       }).join("")}`).join("")}</section>`
 }
 
+const auditFields = {publisher:"Publisher", website:"Primary source", model:"Source model", engine:"Engine notes",
+  variants:"Editions", channels:"Channels", storage:"Storage", license:"License"}
+
+function recordAudit(r) {
+  if (!r.fieldStatus) return ""
+  return `<details class="audit-box"><summary>Field evidence</summary>
+    <p>Verified means a field has a specific source. Unknown fields may still need review. Outdated refers to the review date.</p>
+    <ul>${Object.entries(r.fieldStatus).map(([field,status]) => {
+      const refs = r.conflictSources?.[field] || (r.fieldSources?.[field] ? [r.fieldSources[field]] : [])
+      return `<li><span>${auditFields[field]} · <a href="${h(link("catalog",{qualityField:field,fieldStatus:status}))}">${h(status)}</a></span>
+        <span>${refs.map((url,i) => ext(url,"Source "+(i+1))).join(" ")}</span></li>`
+    }).join("")}</ul></details>`
+}
+
+function auditOverview(a) {
+  if (!a) return ""
+  const c = a.comparison
+  const applicable = Object.values(a.byGroup).reduce((sum,b) => sum+b.applicable,0)
+  const delta = c.after - c.before
+  const changes = Object.entries(c.fields)
+  return `<section class="audit" aria-label="Field evidence summary">
+    <h2>Field evidence · ${h(a.asOf)}</h2>
+    <p>${c.after} of ${applicable} applicable fields documented (${(100*c.after/applicable).toFixed(1)}%). Counts below refer to fields. Each link opens matching resources.</p>
+    <div class="audit-states">${Object.entries(a.states).map(([key,n]) =>
+      `<a href="${h(link("catalog",{fieldStatus:key}))}">${h(key)} ${count(n)}</a>`).join("")}</div>
+    <p>Verified fields have a dedicated citation, including each primary URL. Unverified values lack one. Unknown covers missing values. Conflicting requires competing sources. Outdated means the record review was at least 180 days old at release. These labels do not rate product safety.</p>
+    <h2>v${h(c.base)} → v${h(a.version)}</h2>
+    <p>Documented fields ${c.before} → ${c.after} (${delta > 0 ? "+" : ""}${delta}) · ${c.added.length} resources added · ${c.removed.length} removed · ${changes.length} existing records gained or lost fields.</p>
+    ${changes.length ? `<ul>${changes.map(([id,v]) => `<li><a href="#resource/${h(id)}">${h(index.get(id)?.name || id)}</a>
+      ${v.gained.length ? " · Gained "+h(v.gained.join(", ")) : ""}${v.lost.length ? " · Lost "+h(v.lost.join(", ")) : ""}</li>`).join("")}</ul>` : ""}
+    <details class="audit-box"><summary>Coverage by specialty (${Object.keys(a.byCategory).length})</summary>
+      <p>Documented and verified counts use the same applicable fields.</p>
+      <ul>${Object.entries(a.byCategory).sort(([x],[y]) => x.localeCompare(y,"en")).map(([name,b]) =>
+        `<li><a href="${h(link("catalog",{category:name}))}">${h(name)} (${b.records})</a>
+        <span>${b.documented}/${b.applicable} documented · ${b.verified}/${b.applicable} verified</span></li>`).join("")}</ul>
+    </details></section>`
+}
+
 function qualityPage() {
   const rows = [...db.records].sort((a,b) => a.reviewed.localeCompare(b.reviewed))
   if (!rows[0]?.quality) return empty("Reload to get the latest coverage data")
@@ -536,6 +576,8 @@ function qualityPage() {
     variants:"Editions", channels:"Channels", storage:"Storage", license:"License"}
   return `<section class="wrap inner">${back()}<h1>Data Quality &amp; Freshness</h1>
     <p>${rows.length} resources · Latest editorial review ${h(rows.at(-1).reviewed)} · ${stale.length} reviewed at least 180 days ago</p>
+    ${auditOverview(db.audit)}
+    <h2>Coverage by group</h2>
     <p>Counts show documented fields out of applicable fields. They measure catalog coverage only.
     Unknown means the review was inconclusive. Not reviewed means no field review is recorded.
     Not applicable fields are excluded. A license note alone does not establish a license.</p>

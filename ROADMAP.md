@@ -116,3 +116,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.83.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.83.0) | Release Tracker | Compare 200 CrawlRoute leads with official notices. Publish verified product updates separately from browser channel observations. |
 | [1.84.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.84.0) | Browse by use case | Link ten catalog scenarios, scope notes and evidence filters. |
 | [1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.85.0) | Scheduled discovery | Compare public metadata on standard runners and require manual source review. |
+| [1.86.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.86.0) | Catalog Data Quality 2.0 | Separate field evidence from coverage. Link filters, specialty totals, profiles and snapshot differences. |

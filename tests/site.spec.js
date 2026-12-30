@@ -1719,3 +1719,33 @@ test("downloads separates scheduled review reports from published records", asyn
     await expect(review.getByRole("link",{name})).toHaveAttribute("href",base+path)
   }
 })
+
+test("quality audit links to matching fields, profiles and specialties", async ({page}) => {
+  await page.goto("./#quality")
+  const {audit} = await (await page.request.get("./downloads/quality.json")).json()
+  const section = page.getByRole("region",{name:"Field evidence summary"})
+  await expect(section).toContainText("v"+audit.comparison.base+" → v"+audit.version)
+  await expect(section.locator(".audit-states a")).toHaveCount(6)
+  await section.locator("summary").click()
+  await expect(section.locator("li a[href*='category=']")).toHaveCount(Object.keys(audit.byCategory).length)
+  await section.locator(".audit-states a").filter({hasText:"Unknown"}).click()
+  await page.locator('[data-act="filter"]').click()
+  await page.locator('select[name="qualityField"]').selectOption("channels")
+  await page.getByRole("button",{name:"Apply filters"}).click()
+  await page.reload()
+  const {records} = await (await page.request.get("./downloads/catalog.json")).json()
+  const matches = records.filter(r => r.fieldStatus.channels === "Unknown")
+  const checkResults = async () => {
+    await expect(page.locator(".results > .toolbar h2 .count")).toHaveText(String(matches.length))
+    const cards = page.locator(".card h3 a")
+    await expect(cards.first()).toBeVisible()
+    for (const name of await cards.allTextContents()) expect(matches.some(r => r.name === name)).toBeTruthy()
+  }
+  await checkResults()
+  await page.locator(".card h3 a").first().click()
+  await page.locator(".panel .audit-box summary").click()
+  const channel = page.locator(".panel .audit-box li").filter({hasText:"Channels"})
+  await channel.getByRole("link",{name:"Unknown"}).click()
+  await expect(page).toHaveURL(/qualityField=channels&fieldStatus=Unknown/)
+  await checkResults()
+})

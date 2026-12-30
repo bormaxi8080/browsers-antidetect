@@ -355,3 +355,13 @@ main.directory dd {margin:0;font-weight:600}
 .case-picker nav a:is(:hover,[aria-current]){background:var(--mint);text-decoration:underline}
 .case-picker small,.case-note{color:var(--dim);font-size:14px}
 .profile-cases li{margin-bottom:8px}
+
+.audit-states{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:10px}
+.audit-states a,.audit-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.audit-states a,.audit-box li{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.audit-states a,.audit-box summary,.audit-box a{font-weight:650;color:var(--green)}
+.audit-states a:hover{background:var(--soft)}
+.audit-box{margin-block:18px}
+.audit-box summary{cursor:pointer}
+.audit-box ul{padding:0;margin-bottom:0}
+.audit-box li{border-top:1px solid var(--line);padding:10px 0;font-size:14px;font-variant-numeric:tabular-nums}
