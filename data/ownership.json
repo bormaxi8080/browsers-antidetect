@@ -1,0 +1,329 @@
+{
+  "reviewed": "2026-12-30",
+  "entities": {
+    "alphabet": {
+      "name": "Alphabet Inc.",
+      "website": "https://abc.xyz/",
+      "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "facts": {
+        "Principal executive offices": [
+          "Mountain View, California, US",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        "Incorporation": [
+          "Delaware, US",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        "Holding company since": [
+          "2015",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm"
+        ]
+      },
+      "products": {},
+      "links": {}
+    },
+    "google": {
+      "name": "Google LLC",
+      "website": "https://about.google/",
+      "source": "https://policies.google.com/terms?hl=en-US",
+      "facts": {
+        "US terms": [
+          "Delaware, US · Google LLC",
+          "https://policies.google.com/terms?hl=en-US"
+        ],
+        "Predecessor incorporated": [
+          "September 1998 · Google Inc.",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm"
+        ]
+      },
+      "products": {
+        "google-chrome": [
+          "Publisher",
+          "https://www.google.com/chrome/"
+        ]
+      },
+      "links": {
+        "Privacy": "https://policies.google.com/privacy",
+        "US terms": "https://policies.google.com/terms?hl=en-US",
+        "GitHub": "https://github.com/google"
+      }
+    },
+    "apple": {
+      "name": "Apple Inc.",
+      "website": "https://www.apple.com/",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "facts": {
+        "Principal executive offices": [
+          "Cupertino, California, US",
+          "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+        ],
+        "Incorporation": [
+          "California, US",
+          "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+        ],
+        "Founded": [
+          "1 April 1976",
+          "https://www.apple.com/newsroom/2026/03/apple-to-celebrate-50-years-of-thinking-different/"
+        ]
+      },
+      "products": {
+        "apple-safari": [
+          "Publisher",
+          "https://www.apple.com/newsroom/2003/06/23Apple-Releases-Safari-1-0/"
+        ]
+      },
+      "links": {
+        "Privacy": "https://www.apple.com/legal/privacy/en-ww/",
+        "Site terms": "https://www.apple.com/legal/internet-services/terms/site.html",
+        "GitHub": "https://github.com/apple"
+      }
+    },
+    "microsoft": {
+      "name": "Microsoft Corporation",
+      "website": "https://www.microsoft.com/",
+      "source": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "facts": {
+        "Principal executive offices": [
+          "Redmond, Washington, US",
+          "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+        ],
+        "Incorporation": [
+          "Washington, US",
+          "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+        ],
+        "Headquarters": [
+          "Redmond, Washington, US",
+          "https://news.microsoft.com/facts-about-microsoft/"
+        ],
+        "Founded": [
+          "1975",
+          "https://www.microsoft.com/investor/reports/ar25/index.html"
+        ]
+      },
+      "products": {
+        "microsoft-edge": [
+          "Publisher",
+          "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+        ],
+        "bing": [
+          "Publisher",
+          "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+        ]
+      },
+      "links": {
+        "Privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+        "Services agreement": "https://www.microsoft.com/en-us/servicesagreement",
+        "GitHub": "https://github.com/microsoft"
+      }
+    },
+    "atlassian": {
+      "name": "Atlassian Corporation",
+      "website": "https://www.atlassian.com/",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "facts": {
+        "Principal executive offices": [
+          "San Francisco, California, US",
+          "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm"
+        ],
+        "Incorporation": [
+          "Delaware, US",
+          "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm"
+        ],
+        "Founded": [
+          "2002 · Sydney, Australia",
+          "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm"
+        ]
+      },
+      "products": {},
+      "links": {
+        "Privacy": "https://www.atlassian.com/legal/privacy-policy",
+        "Customer agreement": "https://www.atlassian.com/legal/atlassian-customer-agreement",
+        "GitHub": "https://github.com/atlassian"
+      }
+    },
+    "browser-company": {
+      "name": "The Browser Company of New York Inc.",
+      "website": "https://www.thebrowser.company/",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "facts": {
+        "Dia terms address": [
+          "Brooklyn, New York, US",
+          "https://www.diabrowser.com/termsofuse"
+        ]
+      },
+      "products": {
+        "arc": [
+          "Developer",
+          "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm"
+        ],
+        "dia": [
+          "Developer",
+          "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm"
+        ]
+      },
+      "links": {
+        "Dia terms": "https://www.diabrowser.com/termsofuse",
+        "Arc privacy": "https://arc.net/privacy",
+        "GitHub": "https://github.com/thebrowsercompany"
+      }
+    },
+    "mozilla-foundation": {
+      "name": "Mozilla Foundation",
+      "website": "https://www.mozillafoundation.org/",
+      "source": "https://www.mozilla.org/en-US/about/governance/organizations/",
+      "facts": {
+        "Established": [
+          "July 2003",
+          "https://www-archive.mozilla.org/press/mozilla-2005-08-03.html"
+        ],
+        "Incorporation": [
+          "California, US · nonprofit",
+          "https://www.mozilla.org/en-US/about/governance/organizations/"
+        ]
+      },
+      "products": {},
+      "links": {}
+    },
+    "mozilla-corporation": {
+      "name": "Mozilla Corporation",
+      "website": "https://www.mozilla.org/en-US/foundation/moco/",
+      "source": "https://www.mozilla.org/en-US/foundation/moco/",
+      "facts": {
+        "Established": [
+          "August 2005",
+          "https://www.mozilla.org/en-US/foundation/moco/"
+        ]
+      },
+      "products": {
+        "mozilla-firefox": [
+          "Developer with community contributors",
+          "https://www-archive.mozilla.org/press/mozilla-2005-08-03.html"
+        ]
+      },
+      "links": {
+        "Firefox terms": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
+        "Firefox privacy": "https://www.mozilla.org/en-US/privacy/firefox/",
+        "GitHub": "https://github.com/mozilla"
+      }
+    },
+    "tor-project": {
+      "name": "The Tor Project, Inc.",
+      "website": "https://www.torproject.org/",
+      "source": "https://www.torproject.org/about/history/",
+      "facts": {
+        "US nonprofit since": [
+          "2006",
+          "https://www.torproject.org/about/history/"
+        ]
+      },
+      "products": {
+        "tor-browser": [
+          "Developer",
+          "https://www.torproject.org/about/history/"
+        ],
+        "mullvad-browser": [
+          "Developer",
+          "https://support.torproject.org/mullvad-browser/faqs/what-is-mullvad-browser/"
+        ]
+      },
+      "links": {}
+    },
+    "amagicom": {
+      "name": "Amagicom AB",
+      "website": "https://mullvad.net/en/about",
+      "source": "https://mullvad.net/en/about",
+      "facts": {},
+      "products": {},
+      "links": {}
+    },
+    "mullvad": {
+      "name": "Mullvad VPN AB",
+      "website": "https://mullvad.net/",
+      "source": "https://mullvad.net/en/about",
+      "facts": {
+        "Postal address": [
+          "Gothenburg, Sweden",
+          "https://mullvad.net/en/about"
+        ],
+        "VPN service launched": [
+          "March 2009",
+          "https://mullvad.net/en/about"
+        ]
+      },
+      "products": {
+        "mullvad-browser": [
+          "Collaborator and distributor",
+          "https://support.torproject.org/mullvad-browser/faqs/what-is-mullvad-browser/"
+        ]
+      },
+      "links": {
+        "VPN privacy": "https://mullvad.net/en/help/privacy-policy",
+        "VPN terms": "https://mullvad.net/en/help/terms-service",
+        "GitHub": "https://github.com/mullvad"
+      }
+    }
+  },
+  "relationships": [
+    {
+      "parent": "mozilla-foundation",
+      "child": "mozilla-corporation",
+      "basis": "Wholly owned subsidiary",
+      "source": "https://www.mozilla.org/en-US/foundation/moco/",
+      "events": [
+        [
+          "2005-08-03",
+          "Formation announced",
+          "The Foundation announced the formation of its taxable subsidiary.",
+          "https://www-archive.mozilla.org/press/mozilla-2005-08-03.html"
+        ]
+      ]
+    },
+    {
+      "parent": "alphabet",
+      "child": "google",
+      "basis": "Group parent",
+      "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "events": [
+        [
+          "2015-08-10",
+          "Plan announced",
+          "Google Inc. announced a holding company structure.",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm"
+        ],
+        [
+          "2015-10-02",
+          "Reorganized",
+          "Alphabet became the parent of Google Inc., the predecessor of Google LLC. This was a reorganization under common control.",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm"
+        ]
+      ]
+    },
+    {
+      "parent": "atlassian",
+      "child": "browser-company",
+      "basis": "Acquired all outstanding equity",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "events": [
+        [
+          "2025-09-04",
+          "Agreement announced",
+          "Atlassian announced an agreement to acquire the developer of Arc and Dia.",
+          "https://www.atlassian.com/blog/company-news/atlassian-acquires-the-browser-company"
+        ],
+        [
+          "2025-10-20",
+          "Acquisition closed",
+          "Atlassian acquired all outstanding equity. Product support dates are separate.",
+          "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm"
+        ]
+      ]
+    },
+    {
+      "parent": "amagicom",
+      "child": "mullvad",
+      "basis": "Parent company",
+      "source": "https://mullvad.net/en/about",
+      "events": []
+    }
+  ]
+}
