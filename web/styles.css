@@ -421,3 +421,15 @@ main.directory dd {margin:0;font-weight:600}
 .archive-list .links{margin-bottom:0}
 .archive-list small,.timeline small{font-weight:600;color:var(--dim)}
 .timeline a{overflow-wrap:anywhere;color:var(--green)}
+
+.release-month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:16px;max-width:800px}
+.release-month>*{display:grid;place-content:center;text-align:center;min-height:48px;border-radius:9px;font-variant-numeric:tabular-nums}
+.release-month span,.release-month strong{color:var(--dim)}
+.release-month a{color:var(--green);font-weight:650;background:var(--mint)}
+.release-month a[aria-current=date]{background:var(--green);color:var(--paper)}
+.release-month small{font-size:12px;color:inherit}
+.calendar-agenda{display:grid;gap:10px;overflow-wrap:anywhere}
+.calendar-agenda article p{margin:6px 0}
+.channel-history summary{cursor:pointer;color:var(--green);font-weight:650}
+.channel-history li{margin-bottom:6px}
+@media(max-width:480px){.release-month{gap:2px;font-size:14px}.release-month strong{font-size:12px}}

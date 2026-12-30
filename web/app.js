@@ -755,6 +755,7 @@ function setup() {
       // A preceding reset may have changed the URL before hashchange renders it.
       const current = new URLSearchParams(location.hash.split("?")[1])
       current.delete("page")
+      if (current.get("tab") === "calendar") current.delete("day")
       const key = e.target.dataset.eventFilter
       if (e.target.value) current.set(key, e.target.value)
       else current.delete(key)

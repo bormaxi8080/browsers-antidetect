@@ -298,3 +298,20 @@ test("the history download matches the public API and keeps product scope", asyn
   assert.ok(unknown.includes("No transitions match"))
   assert.ok(!unknown.includes("<script>"))
 })
+
+test("publication calendar, dated snapshots and API agree", () => {
+  const get = file => JSON.parse(readFileSync("dist/downloads/"+file))
+  const calendar = get("release-calendar.json")
+  assert.deepEqual(calendar, JSON.parse(readFileSync("dist/api/v1/ecosystem.json")).releaseCalendar)
+  const ids = new Set(calendar.publications.map(p => p.id))
+  assert.equal(ids.size, calendar.publications.length)
+  for (const event of get("release-events.json")) {
+    assert.equal(ids.has("event-"+event.id),event.basis !== "month")
+  }
+  for (const day of calendar.snapshots) {
+    assert.ok(get("channel-archive/"+day+".json").every(row => row.checked <= day))
+  }
+  const ics = readFileSync("dist/downloads/releases.ics","utf8").replaceAll("\r\n ","")
+  assert.equal(ics.match(/BEGIN:VEVENT/g).length,ids.size)
+  for (const id of ids) assert.ok(ics.includes("UID:"+id+"@browsers.osintech.dev"))
+})

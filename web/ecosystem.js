@@ -172,23 +172,82 @@ function trackedEvents(records, events, params) {
       <span>Page ${page} of ${pages}</span>${page < pages ? `<a href="${url(page+1)}">Next →</a>` : ""}</div>` : ""}</section>`
 }
 
+function releaseFilter(key,label,items,value) {
+  return `<label>${label}<select data-event-filter="${key}"><option value="">All</option>${items.map(([id,name]) =>
+    `<option value="${h(id)}" ${id === value ? "selected" : ""}>${h(name)}</option>`).join("")}</select></label>`
+}
+
+function releaseCalendar(data,params,records) {
+  const entries = data.releaseCalendar?.publications || []
+  if (!entries.length) return "<p>No dated publications available.</p>"
+  const months = [...new Set(entries.map(e => e.date.slice(0,7)))].sort().reverse()
+  const month = months.includes(params.month) ? params.month : months[0]
+  const [year,m] = month.split("-").map(Number)
+  const offset = (new Date(Date.UTC(year,m-1,1)).getUTCDay()+6)%7
+  const days = new Date(Date.UTC(year,m,0)).getUTCDate()
+  const products = new Set(entries.map(e => e.product))
+  const selected = entries.filter(e => e.date.startsWith(month) && (!params.product || params.product === e.product))
+  const dates = new Map()
+  for (const entry of selected) dates.set(entry.date,(dates.get(entry.date) || 0)+1)
+  const day = dates.has(params.day) ? params.day : ""
+  const url = patch => h(link("ecosystem",{view:"releases",tab:"calendar",month,product:params.product,...patch}))
+  const monthLabel = x => new Date(x+"-01T00:00:00Z").toLocaleDateString("en",{month:"long",year:"numeric",timeZone:"UTC"})
+  const basis = {metadata:"Publisher metadata",package:"First PyPI upload",publisher:"Published",channel:"Channel publication"}
+  return `<p>Only publications with a confirmed day appear here. Month-only notes stay in Product updates.
+    First observations and rollout starts have separate dates in Browser channels.</p>
+    <div class="links"><a href="downloads/releases.ics" download>Download full calendar (ICS)</a>
+    <a href="downloads/release-calendar.json">Calendar JSON</a><a href="#ecosystem?view=releases&amp;tab=calendar">Reset calendar</a></div>
+    <div class="filter-grid"><label>Publication month<select data-event-filter="month">${months.map(x =>
+      `<option value="${x}" ${x === month ? "selected" : ""}>${monthLabel(x)}</option>`).join("")}</select></label>
+    ${releaseFilter("product","Calendar product",records.filter(r => products.has(r.id)).map(r => [r.id,r.name]),params.product)}</div>
+    <h3>${monthLabel(month)} · ${selected.length} publications</h3>
+    <div class="release-month">${["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d => `<strong>${d}</strong>`).join("")}
+    ${'<span></span>'.repeat(offset)}${Array.from({length:days},(_,i) => {
+      const date = month+"-"+String(i+1).padStart(2,"0")
+      const n = dates.get(date)
+      return n ? `<a href="${url({day:date === day ? "" : date})}" aria-current="${day === date ? "date" : "false"}"
+        aria-label="${date} · ${n} publications">${i+1}<small>${n}</small></a>` : `<span>${i+1}</span>`
+    }).join("")}</div>
+    <p>Small numbers show publication counts. ${day ? `<a href="${url({day:""})}">Show whole month</a>` : ""}</p>
+    <section class="calendar-agenda"><h3>${day || "Monthly agenda"}</h3>
+    ${selected.filter(e => !day || day === e.date).map(e =>
+      `<article class="item"><small>${basis[e.basis]} · <time>${e.date}</time></small>
+      <h3><a class="more" href="#resource/${h(e.product)}">${h(e.title)}</a></h3>
+      <p>${h(e.description)}</p><a class="more" href="${h(e.url)}">Source ↗</a></article>`).join("") || "<p>No publications match this month and product.</p>"}</section>`
+}
+
 function releaseTracker(db, data, params) {
   const events = data.releaseEvents || []
-  const showEvents = params.tab === "events"
-  return `<nav class="links" aria-label="Release tracker views">
-    <a href="#ecosystem?view=releases" ${showEvents ? "" : 'aria-current="page"'}>Browser channels</a>
-    <a href="#ecosystem?view=releases&amp;tab=events" ${showEvents ? 'aria-current="page"' : ""}>Product updates · ${events.length}</a>
-  </nav>${showEvents ? trackedEvents(db.records,events,params) : releases(db,data,params)}`
+  const tab = ["events","calendar"].includes(params.tab) ? params.tab : ""
+  const tabs = [["","Browser channels"],["events","Product updates · "+events.length],["calendar","Calendar"]]
+  return `<nav class="links" aria-label="Release tracker views">${tabs.map(([id,name]) =>
+    `<a href="${h(link("ecosystem",{view:"releases",tab:id}))}" ${tab === id ? 'aria-current="page"' : ""}>${name}</a>`).join("")}</nav>
+    ${tab === "calendar" ? releaseCalendar(data,params,db.records) : tab === "events" ?
+      trackedEvents(db.records,events,params) : releases(db,data,params)}`
 }
 
 function releases(db, data, params) {
   const all = data.releases || []
-  const selected = db.records.find(r => r.id === params.browser && all.some(row => row.product === r.id))
-  const feed = selected ? all.filter(row => row.product === selected.id) : all
+  const {targets = {},observations = [],snapshots = []} = data.releaseCalendar || {}
   const manual = ["chromium","vivaldi","opera","apple-safari","webkit"]
-  const history = feed.flatMap(row => (row.history || []).map(e => ({...e,label:row.label})))
-    .sort((a,b) => b.seen.localeCompare(a.seen))
-  return `${selected ? `<p>${h(selected.name)} · <a href="#ecosystem?view=releases">All channels</a></p>` : ""}
+  const products = db.records.filter(r => all.some(row => row.product === r.id))
+  const feed = all.filter(r => (!params.browser || params.browser === r.product) &&
+    (!params.channel || targets[r.id]?.channel === params.channel) &&
+    (!params.platform || targets[r.id]?.platform === params.platform))
+  const options = key => [...new Set(Object.values(targets).map(t => t[key]))].sort().map(v => [v,v])
+  const labels = new Map(feed.map(row => [row.id,row.label]))
+  const history = observations.filter(e => labels.has(e.channel))
+  return `<div class="filter-grid">
+    ${releaseFilter("browser","Tracked product",products.map(r => [r.id,r.name]),params.browser)}
+    ${releaseFilter("channel","Channel",options("channel"),params.channel)}
+    ${releaseFilter("platform","Platform or feed scope",options("platform"),params.platform)}</div>
+    <div class="links"><strong>${feed.length} channels</strong><a href="#ecosystem?view=releases">All channels</a>
+    <a href="downloads/releases.ics">Publication calendar (ICS)</a></div>
+    <details class="channel-history"><summary>Observation history · ${history.length}</summary>
+      <p>First observed in UTC per channel and version. Dated snapshots cover all channels.</p>
+      <div class="links">${snapshots.map(day => `<a href="downloads/channel-archive/${day}.json">${day} JSON</a>`).join("")}</div>
+      <ol>${history.map(e => `<li>${h(e.seen)} · ${h(labels.get(e.channel))} · ${h(e.version)}</li>`).join("")}</ol></details>
+    ${feed.length ? "" : "<p>No channels match these filters.</p>"}
     <p>Feed observations show the version reported when checked. Release dates, installed versions and rollout coverage can differ.</p>
     <div class="files">${feed.map(item => `<article class="item"><h3>${h(item.label)}</h3><p>${h(item.version || "No observation")}</p>
       ${item.packageRevision ? `<p>Debian revision ${h(item.packageRevision)}</p>` : ""}
@@ -201,9 +260,6 @@ function releases(db, data, params) {
       ${item.id === "webkit-gtk" ? ` · <a href="#resource/webkitgtk">WebKitGTK profile</a>` : ""}
       ${item.product ? ` · <a href="${h(link("ecosystem",{view:"dna",browser:item.product}))}">Browser DNA</a>` : ""}</article>`).join("")}</div>
     <p><a href="downloads/releases.rss">RSS</a> · <a href="downloads/releases.atom">Atom</a> · <a href="downloads/releases.json">Download observations</a> · <a href="guide/browsers/releases/">Release sources</a></p>
-    <details><summary>Observation history</summary>
-    <p>First observed dates in UTC. Up to 30 versions per channel.</p>
-    <ol>${history.map(e => `<li>${h(e.seen)} · ${h(e.label)} · ${h(e.version)}</li>`).join("")}</ol></details>
     <h2>Additional publisher checks</h2><ul>${manual.map(id => db.records.find(r => r.id === id)).filter(Boolean).map(r =>
       `<li><a href="#resource/${h(r.id)}">${h(r.name)}</a> · <a href="${h(r.details.releases || r.website)}">Publisher ↗</a></li>`).join("")}</ul>`
 }
