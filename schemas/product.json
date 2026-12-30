@@ -19,6 +19,20 @@
     "status": {"type":"string"},
     "details": {"type":"object","required":["summary","publisher"]},
     "quality": {"type":"object","additionalProperties":{"enum":["Documented","Not reviewed","Unknown","Not applicable"]}},
+    "access": {"type":"array","items":{
+      "type":"object","additionalProperties":false,
+      "required":["edition","pricing","billing","deployment","account","card","amount","currency","unit","scope","source","reviewed"],
+      "properties":{
+        "edition":{"type":"string"},"scope":{"type":"string"},
+        "pricing":{"enum":["Free","Freemium","Free trial","Intro credits","Paid","Unverified"]},
+        "billing":{"enum":["No charge","Subscription","Pay as you go","Unverified"]},
+        "deployment":{"enum":["Local","Hosted","Self-hosted","Unverified"]},
+        "account":{"enum":["Required","Optional","Not required",null]},
+        "card":{"enum":["Required","Optional","Not required",null]},
+        "amount":{"type":["string","null"]},"currency":{"enum":["USD","EUR",null]},"unit":{"type":["string","null"]},
+        "source":{"type":"string","format":"uri"},"reviewed":{"type":"string","format":"date"}
+      }
+    }},
     "profileFacts": {"type":"object","additionalProperties":{
       "type":"object","required":["value","scope","source","reviewed"],
       "properties":{"value":{"type":"string"},"scope":{"type":"string"},"source":{"type":"string","format":"uri"},"reviewed":{"type":"string","format":"date"}}

@@ -37,5 +37,5 @@ class PublicApi(unittest.TestCase):
                 self.assertEqual(load("products/" + r["id"] + ".json"), r)
                 self.assertFalse({"inventory", "icon", "article"} & r.keys())
                 self.assertNotIn("licenseFollowUp", r["details"])
-                for k in ("id", "group", "quality", "website", "reviewed"):
+                for k in ("id", "group", "quality", "website", "reviewed", "access"):
                     self.assertEqual(r[k], original[k])

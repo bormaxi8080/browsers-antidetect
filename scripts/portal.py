@@ -17,7 +17,7 @@ ROOT = catalog.ROOT
 SITE = ROOT / "site"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS) + list(catalog.EXTRACTION_FIELDS) + list(catalog.HTTP_FIELDS) + ['fieldStatus']
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS) + list(catalog.EXTRACTION_FIELDS) + list(catalog.HTTP_FIELDS) + ['fieldStatus', 'access']
 
 
 def route(article):
@@ -49,6 +49,7 @@ def dataset():
     version = (ROOT / "VERSION").read_text().strip()
     catalog.require(history and history[0]["version"] == version, "Missing release history")
     as_of = date.fromisoformat(history[0]["date"])
+    profiles.attach_access(records, json.loads((ROOT / "data/access.json").read_text()), as_of)
     profiles.attach(records, json.loads((ROOT / "data/profile-facts.json").read_text()), as_of)
     conflicts = json.loads((ROOT / "data/field-conflicts.json").read_text())
     catalog.require(conflicts.keys() <= {r["id"] for r in records}, "Unknown conflict ID")

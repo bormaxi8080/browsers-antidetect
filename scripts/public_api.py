@@ -47,7 +47,7 @@ def publish(out, data, graph, statistics):
     for r in data["records"]:
         item = {k: r[k] for k in ("id", "name", "aliases", "category", "group", "website", "github",
                                   "engine", "license", "status", "reviewed", "details", "quality",
-                                  "fieldSources", "citation", "profileFacts", "alternatives") if k in r}
+                                  "fieldSources", "citation", "profileFacts", "alternatives", "access") if k in r}
         item["details"] = {k: v for k, v in r["details"].items() if k != "licenseFollowUp"}
         item.update(profile=BASE + "resources/" + r["id"] + "/", guide=BASE + r["guide"])
         products.append(item)

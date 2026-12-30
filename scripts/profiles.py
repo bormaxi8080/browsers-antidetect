@@ -1,5 +1,6 @@
 """Join dated profile facts and suggest comparable catalog entries offline."""
 from datetime import date
+import re
 from scripts.catalog import plain, require, source_url
 
 FIELDS = ("Developer", "Legal entity", "Owner", "Parent company", "Jurisdiction",
@@ -45,3 +46,36 @@ def attach(rows, registry, as_of):
             candidates.append((-len(common), other["name"], oid, common))
         row["alternatives"] = [dict(id=oid, name=name, platforms=common)
                                for _, name, oid, common in sorted(candidates)[:3]]
+
+
+def attach_access(rows, registry, as_of):
+    """Keep price and eligibility scoped to the same offer."""
+    require(registry.keys() <= {r["id"] for r in rows}, "Unknown access ID")
+    expected = {"edition", "pricing", "billing", "deployment", "account", "card",
+                "amount", "currency", "unit", "scope", "source", "reviewed"}
+    for row in rows:
+        key = row["id"]
+        plans = registry.get(key, [])
+        require(isinstance(plans, list) and (plans or key not in registry), key)
+        seen = set()
+        for p in plans:
+            require(isinstance(p, dict) and set(p) == expected, key)
+            require(plain(p["edition"]) and p["edition"].casefold() not in seen and plain(p["scope"])
+                    and source_url(p["source"]) and date.fromisoformat(p["reviewed"]) <= as_of, key)
+            seen.add(p["edition"].casefold())
+            require(p["deployment"] in {"Local", "Hosted", "Self-hosted", "Unverified"}, key)
+            for name in ("account", "card"):
+                require(p[name] in {None, "Required", "Optional", "Not required"}, key)
+            if p["pricing"] == "Paid":
+                require(p["billing"] in {"Subscription", "Pay as you go"} and plain(p["unit"])
+                        and p["currency"] in {"USD", "EUR"} and isinstance(p["amount"], str)
+                        and re.fullmatch(r"(?:0|[1-9][0-9]*)(?:[.][0-9]+)?", p["amount"])
+                        and any(c in "123456789" for c in p["amount"]), key)
+            else:
+                require(p["currency"] is None and p["unit"] is None, key)
+                if p["pricing"] == "Unverified":
+                    require(p["amount"] is None and p["billing"] == "Unverified", key)
+                else:
+                    require(p["pricing"] in {"Free", "Freemium", "Free trial", "Intro credits"}
+                            and p["amount"] == "0" and p["billing"] == "No charge", key)
+        row["access"] = plans

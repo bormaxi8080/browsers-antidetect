@@ -45,3 +45,28 @@ class ProductProfiles(unittest.TestCase):
                 self.assertEqual(entry["platforms"], sorted(platforms(row) & platforms(other)))
                 if platforms(row) or platforms(other):
                     self.assertTrue(entry["platforms"])
+
+    def test_access_terms_are_explicit(self):
+        import csv
+        import io
+        import json
+        plans = self.rows["firecrawl"]["access"]
+        self.assertEqual([p["card"] for p in plans], ["Not required", "Required", None])
+        self.assertIsNone(plans[2]["amount"])
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        for row in csv.DictReader(io.StringIO(stream.getvalue())):
+            self.assertEqual(json.loads(row["access"]), self.rows[row["id"]]["access"])
+
+    def test_invalid_offer_cannot_be_published(self):
+        plan = self.rows["tavily"]["access"][1]
+        def check(items):
+            profiles.attach_access([{"id":"x"}], {"x":items}, date(2026,12,30))
+        check([plan])
+        for patch in ({"amount":"0"}, {"amount":"-1"}, {"amount":"1e6"}, {"unit":None},
+                      {"currency":None}, {"pricing":"Free"}, {"account":False}, {"card":"No"},
+                      {"source":"http://example.com"}, {"reviewed":"2100-01-01"}):
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                check([plan | patch])
+        with self.assertRaises(ValueError):
+            check([plan, plan])

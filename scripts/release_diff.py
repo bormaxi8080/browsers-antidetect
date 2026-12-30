@@ -46,6 +46,12 @@ def snapshot(tag, day):
         for key, fields in evidence.items():
             for field, source in fields.items():
                 rows[key]["citation." + field] = source
+    access_path = "data/access.json"
+    old_access = json.loads(subprocess.check_output(
+        ["git", "show", f"refs/tags/{tag}:{access_path}"], cwd=catalog.ROOT)) if access_path in old_paths else {}
+    for rows, offers in ((previous, old_access), (current, json.loads((catalog.ROOT / access_path).read_text()))):
+        for key, plans in offers.items():
+            rows[key]["access"] = plans
     facts_path = "data/profile-facts.json"
     old_facts = json.loads(subprocess.check_output(
         ["git", "show", f"refs/tags/{tag}:{facts_path}"], cwd=catalog.ROOT)) if facts_path in old_paths else {}

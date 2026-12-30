@@ -1,0 +1,680 @@
+{
+  "google-chrome": [
+    {
+      "edition": "Chrome",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Consumer browser download and use",
+      "source": "https://support.google.com/chrome/answer/16738344",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "mozilla-firefox": [
+    {
+      "edition": "Firefox Browser",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Browser only. Optional services have separate terms.",
+      "source": "https://www.mozilla.org/en-US/firefox/faq/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "brave": [
+    {
+      "edition": "Brave Browser",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Base browser, excluding paid services",
+      "source": "https://brave.com/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "waterfox": [
+    {
+      "edition": "Waterfox",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": "Not required",
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Ordinary browsing without signing in",
+      "source": "https://www.waterfox.com/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "mullvad-browser": [
+    {
+      "edition": "Mullvad Browser",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "The browser does not require a Mullvad VPN subscription.",
+      "source": "https://mullvad.net/en/browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "tor-browser": [
+    {
+      "edition": "Tor Browser",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Official browser distribution",
+      "source": "https://support.torproject.org/tor-browser/general/cost-to-use-tor/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "archivebox": [
+    {
+      "edition": "Community software",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Self-hosted",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Software only. Budget separately for infrastructure and storage.",
+      "source": "https://archivebox.io/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "polypane": [
+    {
+      "edition": "Desktop evaluation",
+      "pricing": "Free trial",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "14 days",
+      "source": "https://polypane.app/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "kameleo": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Unverified",
+      "account": "Not required",
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "300 browser minutes and two concurrent browsers. Renewal interval unconfirmed.",
+      "source": "https://kameleo.io/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Startup",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Unverified",
+      "account": null,
+      "card": null,
+      "amount": "59",
+      "currency": "EUR",
+      "unit": "month",
+      "scope": "Displayed configuration with ten concurrent browsers",
+      "source": "https://kameleo.io/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "gologin": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Unverified",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Up to three profiles without a time limit",
+      "source": "https://gologin.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "adspower": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Unverified",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Two profiles for individual use",
+      "source": "https://www.adspower.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "octo-browser": [
+    {
+      "edition": "Lite",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Unverified",
+      "account": null,
+      "card": null,
+      "amount": "10",
+      "currency": "EUR",
+      "unit": "month",
+      "scope": "Base monthly rate before discounts",
+      "source": "https://octobrowser.net/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "apify": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "USD 5 platform usage each month",
+      "source": "https://apify.com/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Starter",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "19",
+      "currency": "USD",
+      "unit": "month",
+      "scope": "USD 19 usage included. Extra usage can cost more.",
+      "source": "https://apify.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserbase": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "One browser hour included. Check overage rules before use.",
+      "source": "https://www.browserbase.com/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Developer",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "20",
+      "currency": "USD",
+      "unit": "month",
+      "scope": "100 browser hours included, then usage charges",
+      "source": "https://www.browserbase.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserless": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "1,000 monthly units",
+      "source": "https://www.browserless.io/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Prototyping",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "25",
+      "currency": "USD",
+      "unit": "month billed annually",
+      "scope": "Monthly equivalent with an annual commitment",
+      "source": "https://www.browserless.io/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserling": [
+    {
+      "edition": "Free Sandbox",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Ten three-minute sessions per month, at most three per day",
+      "source": "https://www.browserling.com/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Essential",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "19",
+      "currency": "USD",
+      "unit": "user per month billed annually",
+      "scope": "Monthly equivalent with an annual commitment",
+      "source": "https://www.browserling.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "hyperbrowser": [
+    {
+      "edition": "Free",
+      "pricing": "Intro credits",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "5,000 initial credits per free account. Recurrence unconfirmed.",
+      "source": "https://www.hyperbrowser.ai/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Startup",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "30",
+      "currency": "USD",
+      "unit": "month",
+      "scope": "USD 30 usage included each month",
+      "source": "https://www.hyperbrowser.ai/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "steel": [
+    {
+      "edition": "Launch",
+      "pricing": "Paid",
+      "billing": "Pay as you go",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "0.10",
+      "currency": "USD",
+      "unit": "browser hour",
+      "scope": "USD 30 one-time credit. Additional resources are metered separately.",
+      "source": "https://steel.dev/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "firecrawl": [
+    {
+      "edition": "Cloud Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "1,000 credits per month. Optional automatic top-ups can incur charges.",
+      "source": "https://www.firecrawl.dev/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Cloud Free optional top-up",
+      "pricing": "Paid",
+      "billing": "Pay as you go",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": "Required",
+      "amount": "5",
+      "currency": "USD",
+      "unit": "increment of 2,500 credits",
+      "scope": "Single-team accounts with automatic top-ups enabled. Disable to avoid extra spend.",
+      "source": "https://www.firecrawl.dev/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Self-hosted edition",
+      "pricing": "Unverified",
+      "billing": "Unverified",
+      "deployment": "Self-hosted",
+      "account": null,
+      "card": null,
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "scope": "Deployment documentation only. Infrastructure and external services may cost extra.",
+      "source": "https://docs.firecrawl.dev/contributing/self-host",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "tavily": [
+    {
+      "edition": "Free API",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "1,000 credits each month. API key required.",
+      "source": "https://www.tavily.com/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Pay As You Go",
+      "pricing": "Paid",
+      "billing": "Pay as you go",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "0.008",
+      "currency": "USD",
+      "unit": "credit",
+      "scope": "Metered API credits",
+      "source": "https://www.tavily.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "zenrows": [
+    {
+      "edition": "Free API",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "5,000 monthly credits. Browser access is excluded.",
+      "source": "https://www.zenrows.com/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Build",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "19",
+      "currency": "USD",
+      "unit": "month",
+      "scope": "45,000 credits on monthly billing",
+      "source": "https://www.zenrows.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browse-ai": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "50 credits each month",
+      "source": "https://www.browse.ai/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "scraperapi": [
+    {
+      "edition": "Trial",
+      "pricing": "Free trial",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "5,000 credits for seven days",
+      "source": "https://www.scraperapi.com/pricing/",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "1,000 monthly credits, separate from the trial",
+      "source": "https://www.scraperapi.com/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "scrapingbee": [
+    {
+      "edition": "Sign-up credits",
+      "pricing": "Intro credits",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "1,000 initial API credits. Renewal unconfirmed.",
+      "source": "https://www.scrapingbee.com/pricing/",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Hobby",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "19",
+      "currency": "USD",
+      "unit": "month",
+      "scope": "100,000 API credits",
+      "source": "https://www.scrapingbee.com/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "scrapingdog": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "100 request credits. No renewal interval assumed.",
+      "source": "https://www.scrapingdog.com/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "searchapi": [
+    {
+      "edition": "Sign-up searches",
+      "pricing": "Intro credits",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "100 free searches on registration",
+      "source": "https://www.searchapi.io/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "zyte": [
+    {
+      "edition": "Zyte API trial",
+      "pricing": "Free trial",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "USD 5 credit for 30 days",
+      "source": "https://www.zyte.com/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "diffbot": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "9,500 credits per month split across services",
+      "source": "https://www.diffbot.com/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "stillio": [
+    {
+      "edition": "Evaluation",
+      "pricing": "Free trial",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Up to 14 days",
+      "source": "https://www.stillio.com/pricing",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "Snap Shot",
+      "pricing": "Paid",
+      "billing": "Subscription",
+      "deployment": "Hosted",
+      "account": null,
+      "card": null,
+      "amount": "29",
+      "currency": "USD",
+      "unit": "month",
+      "scope": "Published monthly price",
+      "source": "https://www.stillio.com/pricing",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "screenshotone": [
+    {
+      "edition": "Evaluation",
+      "pricing": "Intro credits",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": null,
+      "card": "Not required",
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "100 screenshots. Recurring allowance unconfirmed.",
+      "source": "https://screenshotone.com/pricing/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "screenshotlayer": [
+    {
+      "edition": "Free",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Hosted",
+      "account": "Required",
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "100 snapshots per month without a trial deadline",
+      "source": "https://screenshotlayer.com/product",
+      "reviewed": "2026-12-30"
+    }
+  ]
+}
