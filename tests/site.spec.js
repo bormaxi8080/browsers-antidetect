@@ -1590,3 +1590,31 @@ test("glossary navigation works on narrow screens and with scripts disabled", as
     await expect(plain.locator("article h3")).toHaveCount(49)
   } finally { await plain.close() }
 })
+
+test("category names and counts stay inside the sidebar at both desktop widths", async ({page}) => {
+  await page.goto("./")
+  const device = page.locator('aside nav a[href*="group=device-browsers"]')
+  await expect(device).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  for (const selected of [false,true]) {
+    if (selected) await device.click()
+    for (const width of [1440,1191,1190,1024,791]) {
+      await page.setViewportSize({width,height:900})
+      await expect(device).toContainText("Embedded & Device Browsers")
+      const overflow = await page.locator("aside nav a").evaluateAll(links => links.filter(link => {
+        const counter = link.querySelector("span").getBoundingClientRect()
+        const box = link.getBoundingClientRect()
+        return link.scrollWidth > link.clientWidth || counter.right > box.right - 6 ||
+          counter.left < link.querySelector("svg").getBoundingClientRect().right
+      }).map(link => link.textContent.trim()))
+      expect(overflow, "sidebar width " + width).toEqual([])
+      expect(await device.evaluate(link => link.clientHeight)).toBeLessThanOrEqual(70)
+    }
+  }
+  for (const width of [790,375,320]) {
+    await page.setViewportSize({width,height:800})
+    await expect(page.locator("#group")).toHaveValue("device-browsers")
+    await expect(page.locator(".results > .toolbar h2")).toContainText("Embedded & Device Browsers")
+    expect(await page.locator(".mobile-group").evaluate(el => el.scrollWidth <= el.clientWidth)).toBeTruthy()
+  }
+})

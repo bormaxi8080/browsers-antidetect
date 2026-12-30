@@ -55,7 +55,8 @@ kbd{font:14px/24px DM,sans-serif;width:25px;text-align:center;background:var(--s
 .layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(28px,3vw,54px);align-items:start;margin-top:34px}
 .small{color:var(--dim);margin:13px 12px 16px}
 aside nav a,.aside-link{display:flex;align-items:center;padding:11px 12px;gap:12px;font-size:15px;font-weight:550;border-radius:9px;margin-bottom:2px;color:var(--dim);white-space:nowrap}
-aside nav a span{margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums}
+aside nav a{display:grid;grid-template-columns:19px minmax(0,1fr) max-content;white-space:normal;text-wrap:balance}
+aside nav a span{white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
 aside nav a:hover,.aside-link:hover,.item:hover{background:var(--soft)}
 aside nav a[aria-current]{background:var(--mint);color:var(--green);font-weight:740}
 aside nav{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px}
@@ -133,6 +134,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-block:30px;gap:2
 footer .wordmark{font-size:16px;margin-right:auto}
 footer .support,footer .support img{display:block;border-radius:8px}
 @media(max-width:1190px){
+  aside nav a{gap:8px;padding-inline:10px;font-size:14px}
   .wrap{width:93%}.layout{grid-template-columns:195px minmax(0,1fr);gap:23px}
   .cards{gap:12px}.card{padding:16px}.name h3{font-size:16px}.mark{width:36px;height:36px}.row{gap:9px}
   .top{gap:12px}.top nav{gap:15px;font-size:14px}.wordmark{font-size:18px;gap:6px}
@@ -252,6 +254,10 @@ td a{color:var(--green);display:block}
   .mobile-group{display:flex;margin-bottom:16px;gap:10px}
   .mobile-group select{flex:1;max-width:none;padding:0 4px;text-align:right;color:var(--green);min-width:0}
   .mobile-group .icon{pointer-events:none}
+}
+@media(max-width:430px){
+  .mobile-group .category-label{display:none}
+  .mobile-group{gap:5px}
 }
 a.os-coffee { display:inline-flex; align-items:center; justify-content:center; min-height:44px; max-width:100%; border-radius:8px }
 a.os-coffee img { display:block; width:170px; max-width:100%; height:auto; border-radius:8px }

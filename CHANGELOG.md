@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.82.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.82.1) · 2026-12-30
+
+- Wrap long category names inside the catalog sidebar and align resource counts. Leave more space for the selected category on narrow phones.
+
 ## [1.82.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.82.0) · 2026-12-30
 
 - Expand the browser glossary to 49 linked terms covering all [25 reviewed topics](reports/discovery/glossary.md). Add local definition search, alphabet navigation, shareable searches and exact-title priority in the research library.

@@ -97,7 +97,7 @@ function sidebar() {
     return `<a href="${h(go({group}))}" ${(params.group || "") === group ? 'aria-current="true"' : ""}>
       ${icon(labels[group]?.[1] || "layout-grid")}${groupLabel(group)}<span>${n}</span></a>`
   }).join("")
-  return `<aside><label class="box mobile-group">${icon("layout-grid")}Category
+  return `<aside><label class="box mobile-group">${icon("layout-grid")}<span class="category-label">Category</span>
     <select id="group" aria-label="Category">${entries.map(([key,n]) => `<option value="${key}" ${params.group === key ? "selected" : ""}>${groupLabel(key)} (${n})</option>`).join("")}</select>${icon("chevron-down")}</label>
     <h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
     <a class="aside-link" href="${h(go({saved: params.saved ? "" : "1"}))}">${icon("bookmark")}Saved${count(saved.size)}</a>
