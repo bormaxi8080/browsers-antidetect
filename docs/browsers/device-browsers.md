@@ -714,9 +714,27 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-The original Internet Explorer editions became KioWare Classic. The vendor documented version 7.6.0 for Basic and Full in 2017. KioWare for Windows 8.0 introduced a separate Chromium line. Check the installed Classic configuration for timeout and site data removal. The newer Windows client and the Android app use different browser components.
+The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client. The IE-based Lite FAQ documents cache and cookie clearing. Earlier KioWare guidance also lists print queue cleanup and an optional session-end URL when returning to the attract screen. Classic 7.x defaults remain unverified.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
+
+#### Classic release and support evidence
+
+| Vendor announcement | Editions explicitly identified | What it establishes |
+| --- | --- | --- |
+| [November 2015](https://www.kioware.com/kioware_classic_for_windows_new_release_/) | Lite, Basic, Full | Version 7.4.0 used the Classic name. |
+| [October 2016](https://www.kioware.com/kioware_classic_for_windows_update/) | Lite, Basic, Full | Version 7.5.0 introduced tabbed browsing options. |
+| [December 2017](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) | Basic, Full | The 7.6.0 announcement names these editions. It does not settle the Lite version. |
+
+The [current version history](https://www.kioware.com/support/kioware-version-history/) does not establish a final installer build for any Classic edition. These are the latest edition-specific notices found in this review. A later maintenance build could exist.
+
+The [July 2015 policy](https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/) linked Classic maintenance to Internet Explorer support. [KioWare’s IE guidance](https://www.kioware.com/news_about_internet_explorer_end_of_support/) identifies 7.1.0 as the first Classic release supporting IE11. [Microsoft’s June 15, 2022 deadline](https://learn.microsoft.com/en-us/lifecycle/announcements/internet-explorer-11-end-of-support) concerned the IE11 desktop app on certain Windows versions. It cannot establish a single end date for KioWare Classic or an individual support agreement.
+
+#### Classic session cleanup evidence
+
+The [IE-based Lite FAQ](https://sales.kioware.com/faqs.aspx?id=2144795532) references clearing cache and cookies. The [2011 session-end guidance](https://www.kioware.com/security-features-for-self-service-deployments/) describes returning to the attract screen, clearing cache, cookies and the print queue, and optionally visiting a cleanup URL. It predates the Classic name. Neither source specifies the factory settings for 7.5.0 or 7.6.0.
+
+For a named installation, record the edition, build, idle timeout, session-end trigger and enabled cleanup actions. Check cookie retention, cached pages and server sign-out separately. No runtime test or inference from the newer Chromium client is included here.
 
 ### KioWare OS for Linux
 

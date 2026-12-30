@@ -64,7 +64,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Separate SiteKiosk Classic and KioWare Classic from the current product profiles.
 - [x] Check SiteKiosk Classic Android compatibility and update policy independently of the sales cutoff.
 - [ ] Find a dated vendor policy for assistance under existing Classic Android contracts. Keep the Windows 2030 deadline separate.
-- [ ] Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.
+- [x] Trace Classic 7.4.0 through 7.6.0 announcements, the IE support policy and historical session-end options.
+- [ ] Obtain a final KioWare Classic build number and dated support cutoff per edition from a vendor archive or authorized customer records. Confirm whether Lite received 7.6.0.
+- [ ] Check an original Classic manual or clean configuration for each edition’s timeout, default cache and cookie actions, exceptions, print queue and session-end URL. Keep runtime checks separate.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.

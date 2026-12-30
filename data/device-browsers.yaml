@@ -2913,7 +2913,7 @@
   inventory: []
   details:
     publisher: Analytical Design Solutions, Inc.
-    summary: The original Internet Explorer editions became KioWare Classic. The vendor documented version 7.6.0 for Basic and Full in 2017. KioWare for Windows 8.0 introduced a separate Chromium line.
+    summary: The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client.
     channels:
     - Classic Lite
     - Classic Basic
@@ -2927,14 +2927,23 @@
     - https://www.kioware.com/new_releases_of_kioware_for_android__classic/
     - https://account.kioware.com/news.aspx?nid=228
     - https://account.kioware.com/examples.aspx?id=6
+    - https://www.kioware.com/kioware_classic_for_windows_new_release_/
+    - https://www.kioware.com/kioware_classic_for_windows_update/
+    - https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/
+    - https://www.kioware.com/news_about_internet_explorer_end_of_support/
+    - https://learn.microsoft.com/en-us/lifecycle/announcements/internet-explorer-11-end-of-support
+    - https://sales.kioware.com/faqs.aspx?id=2144795532
+    - https://www.kioware.com/security-features-for-self-service-deployments/
+    - https://www.kioware.com/support/kioware-version-history/
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app
-    sessionControl: Check the installed Classic configuration for timeout and site data removal. The newer Windows client and the Android app use different browser components.
+    sessionControl: The IE-based Lite FAQ documents cache and cookie clearing. Earlier KioWare guidance also lists print queue cleanup and an optional session-end URL when returning to the attract screen. Classic 7.x defaults
+      remain unverified.
     lifecycle:
     - Historical
-    supportSource: https://www.kioware.com/new_releases_of_kioware_for_android__classic/
-    supportNote: This profile covers the historical Internet Explorer product line. The final support date is unconfirmed.
+    supportSource: https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/
+    supportNote: In 2015 KioWare tied Classic support to Microsoft support for Internet Explorer. A final Classic support date remains unconfirmed.
 - id: kioware-os
   name: KioWare OS for Linux
   category: Kiosk Browsers

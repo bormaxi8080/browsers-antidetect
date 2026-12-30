@@ -394,3 +394,13 @@ class DeviceBrowserTests(unittest.TestCase):
         for text in ("2.11.8554", "up to Android 10", "no further Android updates", "Windows support ends on December 31, 2030"):
             self.assertIn(text, details["summary"])
         self.assertNotIn("no further Android updates", self.rows["sitekiosk-online"]["details"]["summary"])
+
+    def test_kioware_classic_notices_do_not_imply_final_builds(self):
+        details = self.rows["kioware-classic"]["details"]
+        for text in ("7.5.0 for Classic Lite", "7.6.0 for Basic and Full", "Final builds are unconfirmed"):
+            self.assertIn(text, details["summary"])
+        self.assertIn(details["supportSource"], details["sources"])
+        self.assertIn("2015", details["supportNote"])
+        self.assertIn("date remains unconfirmed", details["supportNote"])
+        self.assertIn("Classic 7.x defaults remain unverified", details["sessionControl"])
+        self.assertNotIn("Classic 7.x", self.rows["kioware"]["details"]["sessionControl"])

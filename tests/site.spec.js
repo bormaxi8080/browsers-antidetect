@@ -1266,3 +1266,12 @@ test("Classic Android compatibility stays distinct from Windows support", async 
     await expect(page.locator("table")).toContainText(label)
   }
 })
+
+test("Classic version notices and cleanup limits stay visible", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  await expect(page.locator("main")).toContainText("Classic 7.x defaults remain unverified")
+  await page.goto("./#compare?ids=kioware-classic,kioware")
+  for (const label of ["7.5.0 for Classic Lite", "7.6.0 for Basic and Full", "Final builds are unconfirmed"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+})
