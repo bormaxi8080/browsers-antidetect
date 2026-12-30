@@ -1510,3 +1510,15 @@ test("visual tasks and web APIs filter, compare and export by workflow", async (
   await page.goto("./resources/parse-bot/")
   await expect(page.locator("body")).toContainText("January 15, 2027")
 })
+
+test("HTTP guide links to JSON with distinct false, null and missing values", async ({page}) => {
+  await page.goto("./guide/extraction/http-data/")
+  const link = page.getByRole("link", {name:"sample response", exact:true})
+  const url = await link.evaluate(a => a.href)
+  expect(new URL(url).origin).toBe(new URL(page.url()).origin)
+  const response = await page.request.get(url)
+  expect(response.status()).toBe(200)
+  expect(response.headers()["content-type"]).toContain("application/json")
+  const {records} = await response.json()
+  expect(records).toEqual([{id:"a",active:true},{id:"b",active:false},{id:"c",active:null},{id:"d"}])
+})

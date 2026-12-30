@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "id": "a",
+      "active": true
+    },
+    {
+      "id": "b",
+      "active": false
+    },
+    {
+      "id": "c",
+      "active": null
+    },
+    {
+      "id": "d"
+    }
+  ]
+}

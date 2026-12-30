@@ -78,6 +78,7 @@ nav:
       - Web archiving: preservation/archiving.md
       - Screenshots and rendering: preservation/screenshots.md
       - Change monitoring: preservation/monitoring.md
+      - HTTP and data processing: extraction/http-data.md
       - Content extraction: extraction/content.md
       - Research data formats: preservation/formats.md
       - Evidence and reproducibility: preservation/evidence.md

@@ -29,6 +29,8 @@ On December 30, 2026 we compared 102 [CrawlRoute](https://crawlroute.com/) entri
 
 For example, [Browserbase](https://crawlroute.com/tools/browserbase/) describes a platform. The catalog already covers a Browserbase MCP example. Those entries deserve separate reviews. The directory [discloses](https://crawlroute.com/disclosure/) that its operator also runs AdsCrawl and places it first. We ignore rank and treat open-source labels as claims until the license is verified. This review added no products to the catalog.
 
+See the [current review queue](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/discovery/crawlroute.md) and [HTTP, selectors and crawler references](../extraction/http-data.md#when-a-page-needs-more-work) for subsequent decisions.
+
 ## Before reusing a chart
 
 Reconstruct the denominator from the methodology. Determine whether the chart contains site visits, unique sites, users or runs. Check whether the source releases aggregate counts, raw observations or only a visualization. A public chart does not automatically authorize redistribution of underlying data.

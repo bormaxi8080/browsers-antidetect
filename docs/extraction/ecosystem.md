@@ -4,6 +4,8 @@ A crawler finds pages. A renderer constructs a page state. A parser identifies f
 
 [Compare visual tasks and web data APIs](web-data.md) and check row coverage on a synthetic page.
 
+[Choose an HTTP client and process JSON locally](http-data.md) before adding browser automation.
+
 ## Where each tool fits
 
 | Task | Candidates and sources | What to verify |
