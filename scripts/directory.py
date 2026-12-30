@@ -244,6 +244,12 @@ def profile(data, row):
                   ("License notes", d.get("licenseNote")), ("Channels", d.get("channels")),
                   ("Profile storage", d.get("storage")), ("Status", row["status"]),
                   ("Reviewed", row["reviewed"])])
+    if row.get("automationConfigs"):
+        body += "<h2>Automation compatibility</h2>"
+        for config in row["automationConfigs"]:
+            body += facts([("Execution", config["deployment"]), ("Compatibility", config["compatibility"]),
+                           ("Interfaces", config["interfaces"])])
+            body += link(config["source"], "Source · " + config["reviewed"])
     if row.get("extensionPackages"):
         body += "<h2>Extension packages</h2><p>Declared permissions only. Actual use is unverified.</p>"
         for host, e in row["extensionPackages"].items():

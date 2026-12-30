@@ -23,3 +23,19 @@ class InfrastructureTests(unittest.TestCase):
         self.assertEqual(self.rows["playwright-python"]["details"]["repositoryScope"], "Python binding")
         self.assertIsNone(self.rows["browserstack"]["license"])
         self.assertIn("Cloudflare Browser Rendering", self.rows["cloudflare-browser"]["aliases"])
+
+    def test_configurations_keep_evidence(self):
+        for key, row in self.rows.items():
+            with self.subTest(key=key):
+                for config in row["automationConfigs"]:
+                    self.assertIn(config["source"], [row["website"], *row["details"]["sources"]])
+        self.assertEqual(self.rows["webdriver-bidi"]["automationConfigs"][0]["deployment"], "Specification")
+
+    def test_reject_invalid_configurations(self):
+        from datetime import date
+        row = self.rows["steel"]
+        for change in ({"interfaces": []}, {"deployment": "Paid"}, {"source": "https://example.org"},
+                       {"reviewed": "2099-12-31"}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                portal.attach_automation([dict(row)], {"steel": [row["automationConfigs"][0] | change]},
+                                         date(2026, 12, 30))

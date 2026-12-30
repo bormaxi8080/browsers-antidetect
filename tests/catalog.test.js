@@ -315,3 +315,13 @@ test("publication calendar, dated snapshots and API agree", () => {
   assert.equal(ics.match(/BEGIN:VEVENT/g).length,ids.size)
   for (const id of ids) assert.ok(ics.includes("UID:"+id+"@browsers.osintech.dev"))
 })
+
+test("automation interfaces match the same deployment", () => {
+  const sample = [{...records.find(r => r.id === "steel"), automationConfigs:[
+    {deployment:"Hosted",interfaces:["HTTP"]}, {deployment:"Self-hosted",interfaces:["CDP"]}
+  ]}]
+  assert.equal(select(sample,{execution:"Hosted",interface:"CDP"}).length,0)
+  assert.equal(select(sample,{execution:"Self-hosted",interface:"CDP"}).length,1)
+  assert.ok(select(records,{execution:"Hosted",interface:"WebDriver"}).some(r => r.id === "browserstack"))
+  assert.ok(select(records,{execution:"Local",interface:"MCP"}).every(r => r.category !== "Protocol"))
+})

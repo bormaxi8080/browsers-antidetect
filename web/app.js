@@ -411,6 +411,15 @@ function packagePanel(r) {
       "<p>" + h(host) + " · <code>" + h(e.sha256) + "</code></p>").join("") + "</details></section>"
 }
 
+function automationPanel(r) {
+  return '<section class="automation-configs"><h2>Automation compatibility</h2>' +
+    '<p>Selected configurations. Local execution can still involve remote services. Repository licenses cover the linked code only.</p>' +
+    r.automationConfigs.map(c => '<h3>' + h(c.deployment) + ' · ' + h(c.compatibility) + '</h3>' +
+      '<div class="chips">' + c.interfaces.map(value => '<a href="' +
+        h(link("catalog",{execution:c.deployment,interface:value})) + '">' + h(value) + '</a>').join("") +
+        '</div><p>' + ext(c.source,"Source · " + c.reviewed) + '</p>').join("") + '</section>'
+}
+
 function detail(r) {
   if (!r) return empty("Unknown resource")
   const d = r.details
@@ -428,7 +437,7 @@ function detail(r) {
   const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
   const history = (db.changes || []).filter(s => s.changes[r.id])
-  const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
+  const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages || r.automationConfigs,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
     pricing:r.access?.length, releases:d.releases || d.channels,research:r.citation,sources:true,history:history.length}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
@@ -460,6 +469,7 @@ function detail(r) {
     ${r.icon.artwork === "provider" ? "<p>The icon identifies the provider or host. A separate component logo remains unverified.</p>" : ""}
     ${current === "sources" && r.icon.artwork === "readme" ? "<p>The thumbnail shows artwork from the project README. A standalone logo remains unverified.</p>" : ""}
     <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+    ${show("technical") && r.automationConfigs ? automationPanel(r) : ""}
     ${show("technical") && r.extensionPackages ? packagePanel(r) : ""}
     ${show("pricing") ? accessPanel(r) : ""}
     ${show("sources") ? identity(r) : ""}
@@ -735,6 +745,8 @@ function comparePage() {
     ["Publisher", r => r.details.publisher], ["Description", r => r.details.summary],
     ...[...deviceFields, ...inAppFields, ...captureFields, ...extractionFields, ...httpFields].filter(([key]) => rows.some(r => r.details[key]))
       .map(([key,label]) => [label, r => r.details[key]]),
+    ...(rows.some(r => r.automationConfigs) ? [["Execution · compatibility · interfaces", r =>
+      r.automationConfigs?.map(c => [c.deployment,c.compatibility,c.interfaces.join(", ")].join(" · ")).join("\n")]] : []),
     ["Extension browsers", r => r.details.extensionHosts?.join(", ")],
     ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],
     ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["Repository scope", r => r.details.repositoryScope],
@@ -751,7 +763,7 @@ function comparePage() {
       <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button></th>`).join("")}</tr></thead>
     <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r =>
       `<td>${h(value(r) || r.quality?.[comparisonKeys[key]] || "Not reviewed")}</td>`).join("")}</tr>`).join("")}
-      ${rows.some(r => r.extensionPackages) ? '<tr><th scope="row">Repository</th>' +
+      ${rows.some(r => r.extensionPackages || r.automationConfigs) ? '<tr><th scope="row">Repository</th>' +
         rows.map(r => "<td>" + (r.github ? ext(r.github,"GitHub") : "Not verified") + "</td>").join("") + "</tr>" +
         ["Chrome","Firefox"].filter(host => rows.some(r => r.extensionPackages?.[host])).map(host => {
           const entries = rows.map(r => r.extensionPackages?.[host])

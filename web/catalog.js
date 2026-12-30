@@ -25,6 +25,7 @@ export function select(records, params, saved) {
   const items = records.filter(r =>
     accepts(r, params) && (!params.group || r.group === params.group) && (!params.saved || saved.has(r.id)) &&
     matches([r.name, r.category, r.id, ...r.aliases || [],
+      ...(r.automationConfigs || []).flatMap(c => [c.compatibility, c.deployment, ...c.interfaces]),
       ...Object.values(r.extensionPackages || {}).flatMap(e => [e.identifier,e.slug,e.publisher]), r.engine, r.license, r.status,
       labels[r.group][0], ...Object.values(r.details), JSON.stringify(r.details.variants || []),
       ...Object.values(r.profileFacts || {}).map(f => f.value), ...Object.values(r.citation || {})].join(" "), params.q))
@@ -96,7 +97,7 @@ export const facets = {
   kioskType:"Kiosk deployment",
   renderingMode:"Rendering mode", handheldType:"Handheld application", consoleType:"Console type", deviceMaker:"Device manufacturer", deviceFamily:"Device family", integration:"Integration type",
   artwork:"Card artwork", badge:"Documented badge",
-  hostApp:"Host application", host:"Extension browser", manifest:"Extension manifest", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
+  hostApp:"Host application", execution:"Automation deployment", interface:"Automation interface", host:"Extension browser", manifest:"Extension manifest", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
   publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
   license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"
 }
@@ -124,6 +125,8 @@ function values(r, key) {
     const states = Object.values(r.quality || {})
     return states.length ? [states.some(v => v === "Unknown" || v === "Not reviewed") ? "Has gaps" : "Complete"] : []
   }
+  if (key === "execution") return (r.automationConfigs || []).map(c => c.deployment)
+  if (key === "interface") return (r.automationConfigs || []).flatMap(c => c.interfaces)
   if (key === "manifest") return Object.values(r.extensionPackages || {}).map(e => "MV" + e.manifest)
   if (key === "host") return d.extensionHosts || []
   if (key === "lifecycle") return d.lifecycle || []
@@ -156,6 +159,8 @@ export function editionMatch(r, p) {
 }
 
 function accepts(r, p) {
+  if (p.execution && p.interface && !r.automationConfigs?.some(c =>
+    c.deployment === p.execution && c.interfaces.includes(p.interface))) return false
   if (p.host && p.manifest && "MV" + r.extensionPackages?.[p.host]?.manifest !== p.manifest) return false
   if (accessKeys.some(key => p[key]) && !matchingPlans(r,p).length) return false
   if (p.qualityField && p.fieldStatus && r.fieldStatus?.[p.qualityField] !== p.fieldStatus) return false

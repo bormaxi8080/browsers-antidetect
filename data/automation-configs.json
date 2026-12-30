@@ -1,0 +1,1009 @@
+{
+  "playwright": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Playwright"
+      ],
+      "compatibility": "Chromium, Firefox and WebKit",
+      "source": "https://playwright.dev/docs/browsers",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "puppeteer": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Puppeteer"
+      ],
+      "compatibility": "Chrome and Firefox",
+      "source": "https://pptr.dev/faq",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "selenium-webdriver": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "Browser-specific drivers",
+      "source": "https://www.selenium.dev/documentation/webdriver/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "seleniumbase": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://seleniumbase.io/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "pydoll": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python",
+        "CDP"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://github.com/autoscrape-labs/pydoll",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "selenium-wire": [
+    {
+      "deployment": "Historical",
+      "interfaces": [
+        "Python",
+        "WebDriver"
+      ],
+      "compatibility": "Archived Selenium integration",
+      "source": "https://github.com/wkeeling/selenium-wire",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "webdriver-classic": [
+    {
+      "deployment": "Specification",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "Conforming remote ends",
+      "source": "https://www.w3.org/TR/webdriver2/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "webdriver-bidi": [
+    {
+      "deployment": "Specification",
+      "interfaces": [
+        "WebDriver BiDi"
+      ],
+      "compatibility": "Bidirectional browser sessions",
+      "source": "https://www.w3.org/TR/webdriver-bidi/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "chrome-devtools-protocol": [
+    {
+      "deployment": "Specification",
+      "interfaces": [
+        "CDP"
+      ],
+      "compatibility": "Chrome debugging targets",
+      "source": "https://chromedevtools.github.io/devtools-protocol/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "model-context-protocol": [
+    {
+      "deployment": "Specification",
+      "interfaces": [
+        "MCP"
+      ],
+      "compatibility": "Tool hosts and servers",
+      "source": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "chatgpt-atlas": [
+    {
+      "deployment": "Historical",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Retired Chromium desktop edition",
+      "source": "https://openai.com/index/introducing-chatgpt-atlas/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "comet": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Desktop Chromium browser",
+      "source": "https://www.perplexity.ai/comet",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "ego-lite": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Assistant browser",
+      "source": "https://lite.ego.app/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "alibaba-page-agent": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript"
+      ],
+      "compatibility": "In-page agent",
+      "source": "https://github.com/alibaba/page-agent",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "nanobrowser": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Extension"
+      ],
+      "compatibility": "Chromium extension",
+      "source": "https://github.com/nanobrowser/nanobrowser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "hyperagent": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Playwright",
+        "CLI"
+      ],
+      "compatibility": "Model-guided browser tasks",
+      "source": "https://github.com/hyperbrowserai/HyperAgent",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "skyvern": [
+    {
+      "deployment": "Self-hosted",
+      "interfaces": [
+        "Python"
+      ],
+      "compatibility": "Browser workflows",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "opentabs": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "MCP"
+      ],
+      "compatibility": "Existing browser session",
+      "source": "https://github.com/opentabs-dev/opentabs",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "playwright-computer-use": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Playwright"
+      ],
+      "compatibility": "Computer-use browser tasks",
+      "source": "https://github.com/invariantlabs-ai/playwright-computer-use",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "cuawright": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python",
+        "Playwright"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://github.com/microsoft/CUAWright",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "microsoft-playwright-mcp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "MCP",
+        "Playwright"
+      ],
+      "compatibility": "Chromium, Firefox and WebKit",
+      "source": "https://github.com/microsoft/playwright-mcp",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "executeautomation-playwright-mcp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "MCP",
+        "Playwright"
+      ],
+      "compatibility": "Playwright browser sessions",
+      "source": "https://github.com/executeautomation/mcp-playwright",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserbase-mcp-example": [
+    {
+      "deployment": "Historical",
+      "interfaces": [
+        "MCP"
+      ],
+      "compatibility": "Archived Browserbase example",
+      "source": "https://github.com/browserbase/mcp-server-browserbase",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "vibetest-mcp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "MCP"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://github.com/browser-use/vibetest-use",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "blood-browser": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Playwright",
+        "Puppeteer",
+        "MCP"
+      ],
+      "compatibility": "Independent headless runtime",
+      "source": "https://github.com/context-dot-dev/blood-browser/blob/main/docs/SUPPORT.md",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "lightpanda": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "CDP"
+      ],
+      "compatibility": "Independent headless runtime with partial CDP support",
+      "source": "https://github.com/lightpanda-io/browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "rom": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "CLI"
+      ],
+      "compatibility": "Independent Rust runtime",
+      "source": "https://github.com/Rxflex/rom",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "puppeteer-examples": [
+    {
+      "deployment": "Reference",
+      "interfaces": [
+        "Puppeteer"
+      ],
+      "compatibility": "Examples for Puppeteer",
+      "source": "https://github.com/puppeteer/examples",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browser-harness": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python",
+        "CDP"
+      ],
+      "compatibility": "Chrome",
+      "source": "https://github.com/browser-use/browser-harness",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browser-harness-js": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript",
+        "CDP",
+        "MCP"
+      ],
+      "compatibility": "Chrome",
+      "source": "https://github.com/browser-use/browser-harness-js",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "mini-browser": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "CLI"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://github.com/runablehq/mini-browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "noi": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Desktop workspace",
+      "source": "https://github.com/lencx/Noi",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "tandem-browser": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Electron",
+      "source": "https://github.com/hydro13/tandem-browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "linked-helper": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Desktop application",
+      "source": "https://www.linkedhelper.com/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browser-use": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python",
+        "CDP"
+      ],
+      "compatibility": "Chromium or Chrome",
+      "source": "https://docs.browser-use.com/open-source/introduction",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browser-use-cloud": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API"
+      ],
+      "compatibility": "Managed Chrome",
+      "source": "https://docs.browser-use.com/cloud/quickstart",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "stagehand": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "CDP"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://docs.stagehand.dev/v4/configuration/browser",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "CDP"
+      ],
+      "compatibility": "Remote Chromium",
+      "source": "https://docs.stagehand.dev/v4/configuration/browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "notte": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python"
+      ],
+      "compatibility": "Playwright-based agent",
+      "source": "https://docs.notte.cc/docs/get-started/agent-setup",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "CDP"
+      ],
+      "compatibility": "Remote session",
+      "source": "https://docs.notte.cc/docs/sessions",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "clawengine": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Agent interface"
+      ],
+      "compatibility": "OpenClaw browser profile",
+      "source": "https://clawengine.ai/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "drissionpage": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://www.drissionpage.cn/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserless": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "CDP",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Hosted Chromium",
+      "source": "https://docs.browserless.io/",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "deployment": "Self-hosted",
+      "interfaces": [
+        "CDP",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Self-managed Chromium",
+      "source": "https://docs.browserless.io/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browser-lol": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Chrome, Firefox, Edge and Brave",
+      "source": "https://browser.lol/en",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserling": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Chrome, Firefox, Edge and Safari",
+      "source": "https://www.browserling.com/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "hyperbrowser": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "CDP",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Cloud Chrome",
+      "source": "https://www.hyperbrowser.ai/docs/home",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "n-eko": [
+    {
+      "deployment": "Self-hosted",
+      "interfaces": [
+        "WebRTC"
+      ],
+      "compatibility": "Containerized browser",
+      "source": "https://neko.m1k1o.net/docs/v3/customization/browsers",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "networkchuck-cloud-browser": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Browser UI"
+      ],
+      "compatibility": "Remote container workspace",
+      "source": "https://browser.networkchuck.com/docs/latest/faq.html",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "testmu-ai": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "Selenium grid",
+      "source": "https://www.testmuai.com/support/docs/selenium-automation-capabilities/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserbase": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Python"
+      ],
+      "compatibility": "Managed Chromium",
+      "source": "https://github.com/browserbase/sdk-python",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "anchor-browser": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API"
+      ],
+      "compatibility": "Managed Chromium",
+      "source": "https://docs.anchorbrowser.io/introduction",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browsercloud": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Playwright"
+      ],
+      "compatibility": "Cloud Chrome",
+      "source": "https://browsercloud.io/docs/playwright",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "steel": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API",
+        "CDP",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Managed Chromium",
+      "source": "https://steel.dev/docs",
+      "reviewed": "2026-12-30"
+    },
+    {
+      "deployment": "Self-hosted",
+      "interfaces": [
+        "CDP",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Steel Browser",
+      "source": "https://github.com/steel-dev/steel-browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "kernel": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API",
+        "CDP",
+        "Playwright"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://www.kernel.sh/docs",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "adscrawl": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API"
+      ],
+      "compatibility": "Cloud Chromium",
+      "source": "https://docs.adscrawl.net/concepts/cloud-browsers",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "remote-browser": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API"
+      ],
+      "compatibility": "Isolated Chromium sessions",
+      "source": "https://remote-browser.dev/architecture",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "lexmount-browser": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API"
+      ],
+      "compatibility": "Moli or Chromium",
+      "source": "https://docs.browser.lexmount.com/overview",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "headlessbrowserapi": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "HTTP"
+      ],
+      "compatibility": "HTML, screenshot and PDF output",
+      "source": "https://headlessbrowserapi.com/documentation/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "stealthbrowser": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Hosted API"
+      ],
+      "compatibility": "Managed Chromium",
+      "source": "https://www.stealthbrowser.cloud/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "surfsky": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Managed Chromium",
+      "source": "https://docs.surfsky.io/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "scrapeless": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Playwright"
+      ],
+      "compatibility": "Chromium",
+      "source": "https://docs.scrapeless.com/en/docs/developer-tools/sdks/overview/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "cypress": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript"
+      ],
+      "compatibility": "Chrome, Edge and Firefox",
+      "source": "https://docs.cypress.io/app/references/launching-browsers",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "webdriverio": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "WebDriver browsers",
+      "source": "https://github.com/webdriverio/webdriverio",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "nightwatch": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "WebDriver browsers",
+      "source": "https://github.com/nightwatchjs/nightwatch",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "testcafe": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript"
+      ],
+      "compatibility": "Desktop browsers",
+      "source": "https://github.com/DevExpress/testcafe",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "codeceptjs": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript"
+      ],
+      "compatibility": "Playwright and Puppeteer helpers",
+      "source": "https://github.com/codeceptjs/CodeceptJS",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "appium": [
+    {
+      "deployment": "Self-hosted",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "Driver-specific mobile web contexts",
+      "source": "https://appium.io/docs/en/latest/guides/context/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "selenide": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Java"
+      ],
+      "compatibility": "Selenium WebDriver",
+      "source": "https://github.com/selenide/selenide",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "watir": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Ruby"
+      ],
+      "compatibility": "Chrome, Edge and Firefox via Selenium",
+      "source": "https://github.com/watir/watir",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "robot-framework-browser": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Robot Framework"
+      ],
+      "compatibility": "Playwright",
+      "source": "https://github.com/MarketSquare/robotframework-browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "taiko": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript"
+      ],
+      "compatibility": "Chromium browsers",
+      "source": "https://github.com/getgauge/taiko",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "chromedp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Go",
+        "CDP"
+      ],
+      "compatibility": "Chrome",
+      "source": "https://github.com/chromedp/chromedp",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "rod": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Go",
+        "CDP"
+      ],
+      "compatibility": "CDP endpoints",
+      "source": "https://github.com/go-rod/rod",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "playwright-python": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python",
+        "Playwright"
+      ],
+      "compatibility": "Chromium, Firefox and WebKit",
+      "source": "https://github.com/microsoft/playwright-python",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "puppeteer-sharp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        ".NET"
+      ],
+      "compatibility": "Chrome",
+      "source": "https://github.com/hardkoded/puppeteer-sharp",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "chrome-devtools-mcp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "MCP"
+      ],
+      "compatibility": "Chrome",
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "agent-browser": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "CLI"
+      ],
+      "compatibility": "Chrome",
+      "source": "https://github.com/vercel-labs/agent-browser",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "midscene": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript",
+        "Playwright"
+      ],
+      "compatibility": "Playwright",
+      "source": "https://github.com/web-infra-dev/midscene",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browsergym": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "Python"
+      ],
+      "compatibility": "Chromium via Playwright",
+      "source": "https://github.com/ServiceNow/BrowserGym",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browser-mcp": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "MCP"
+      ],
+      "compatibility": "Chrome",
+      "source": "https://github.com/BrowserMCP/mcp",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "vitest": [
+    {
+      "deployment": "Local",
+      "interfaces": [
+        "JavaScript"
+      ],
+      "compatibility": "Playwright and WebdriverIO providers",
+      "source": "https://vitest.dev/guide/browser/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browserstack": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "Selenium WebDriver",
+      "source": "https://www.browserstack.com/docs/automate/selenium",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "sauce-labs": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "Selenium WebDriver",
+      "source": "https://docs.saucelabs.com/web-apps/automated-testing/selenium/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "browsercat": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "Playwright",
+        "CDP"
+      ],
+      "compatibility": "Playwright and CDP clients",
+      "source": "https://www.browsercat.com/docs",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "cloudflare-browser": [
+    {
+      "deployment": "Hosted",
+      "interfaces": [
+        "HTTP",
+        "CDP",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Playwright, Puppeteer and CDP clients",
+      "source": "https://developers.cloudflare.com/browser-rendering/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "selenium-grid": [
+    {
+      "deployment": "Self-hosted",
+      "interfaces": [
+        "WebDriver"
+      ],
+      "compatibility": "WebDriver nodes",
+      "source": "https://www.selenium.dev/documentation/grid/",
+      "reviewed": "2026-12-30"
+    }
+  ],
+  "moon": [
+    {
+      "deployment": "Self-hosted",
+      "interfaces": [
+        "WebDriver",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "compatibility": "Selenium, Playwright and Puppeteer",
+      "source": "https://aerokube.com/moon/latest/",
+      "reviewed": "2026-12-30"
+    }
+  ]
+}

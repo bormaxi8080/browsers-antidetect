@@ -17,7 +17,7 @@ ROOT = catalog.ROOT
 SITE = ROOT / "site"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS) + list(catalog.EXTRACTION_FIELDS) + list(catalog.HTTP_FIELDS) + ['fieldStatus', 'access', 'extensionPackages']
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS) + list(catalog.EXTRACTION_FIELDS) + list(catalog.HTTP_FIELDS) + ['fieldStatus', 'access', 'extensionPackages', 'automationConfigs']
 
 
 def route(article):
@@ -57,6 +57,26 @@ def attach_packages(records, packages):
         rows[key]["extensionPackages"] = editions
 
 
+def attach_automation(records, matrix, as_of):
+    """Keep interfaces and compatibility scoped to one deployment."""
+    rows = {r["id"]: r for r in records if r["group"] in {"automation", "cloud-browsers"}}
+    catalog.require(matrix.keys() == rows.keys(), "Check automation configuration coverage")
+    for key, configs in matrix.items():
+        row = rows[key]
+        sources = [row["website"], *row["details"].get("sources", [])]
+        catalog.require(isinstance(configs, list) and configs, key)
+        for config in configs:
+            catalog.require(config.keys() == {"deployment", "interfaces", "compatibility", "source", "reviewed"}
+                            and config["deployment"] in {"Local", "Hosted", "Self-hosted", "Historical",
+                                                         "Specification", "Reference"}
+                            and config["source"] in sources and catalog.plain(config["compatibility"])
+                            and date.fromisoformat(config["reviewed"]) <= as_of, key)
+            tags = config["interfaces"]
+            catalog.require(isinstance(tags, list) and tags and all(map(catalog.plain, tags))
+                            and len(tags) == len(set(tags)), key)
+        row["automationConfigs"] = configs
+
+
 def dataset():
     groups, _ = catalog.load_catalog()
     records = []
@@ -82,6 +102,7 @@ def dataset():
     version = (ROOT / "VERSION").read_text().strip()
     catalog.require(history and history[0]["version"] == version, "Missing release history")
     as_of = date.fromisoformat(history[0]["date"])
+    attach_automation(records, json.loads((ROOT / "data/automation-configs.json").read_text()), as_of)
     profiles.attach_access(records, json.loads((ROOT / "data/access.json").read_text()), as_of)
     profiles.attach(records, json.loads((ROOT / "data/profile-facts.json").read_text()), as_of)
     conflicts = json.loads((ROOT / "data/field-conflicts.json").read_text())

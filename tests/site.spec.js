@@ -2020,3 +2020,15 @@ test("extension comparison keeps unreviewed hosts distinct", async ({page}) => {
   await expect(region).toContainText("Firefox package")
   await expect(region.getByRole("link",{name:"GitHub",exact:false}).first()).toBeVisible()
 })
+
+test("automation profiles link to compatible execution choices", async ({page}) => {
+  await page.goto("./#resource/moon?section=technical")
+  await page.locator(".automation-configs").getByRole("link",{name:"WebDriver",exact:true}).click()
+  await expect(page.locator(".card h3")).toContainText([/Moon/,/Selenium Grid/])
+  await expect(page.locator(".card")).not.toContainText([/BrowserStack/])
+  await page.goto("./#compare?ids=moon,browsercat,playwright-python")
+  const row = page.locator("tr").filter({hasText:"Execution · compatibility"})
+  await expect(row.locator("td")).toContainText(["Self-hosted","Hosted","Local"])
+  await page.goto("./resources/cloudflare-browser/")
+  await expect(page.locator("main")).toContainText("Playwright, Puppeteer")
+})
