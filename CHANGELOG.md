@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.94.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.94.0) · 2026-12-30
+
+- Expand the [browser directory](docs/browsers/directory.md) from 84 to 100 standalone profiles, including discontinued editions. The catalog now covers 434 resources with 401 project images.
+- Add Dillo, Luakit, Browsh, Thorium, Vieb, Responsively App, IronFox and Ghostery Desktop Browser. Add a BSD platform filter and badge.
+- Add Island, Wavebox, Cốc Cốc, NAVER Whale, Opera Mini, Dolphin Browser, Puffin Cloud Browser and Camino. Link Camino to the graveyard and its dated Browser DNA event.
+
 ## [1.93.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.93.0) · 2026-12-30
 
 - Expand [Release Tracker](https://browsers.osintech.dev/#ecosystem?view=releases) from 35 to 47 channel targets. Filter observations by product, channel and platform. Preserve dated snapshots alongside rolling history, RSS and Atom.

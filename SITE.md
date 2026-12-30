@@ -178,3 +178,9 @@ Open [Graveyard](https://browsers.osintech.dev/#ecosystem?view=graveyard) under 
 The existing Pages job refreshes public metadata. Additional Edge targets share one response. Chrome adds three public VersionHistory requests. No extra job, paid service, installer or browser account is required. Use [the calendar](https://browsers.osintech.dev/#ecosystem?view=releases&tab=calendar) to browse by publication month, product and day. Select the active day again to see the whole month.
 
 Each refresh retains up to 30 observations per target. At a release review, verify data/channels.json, then preserve a new dated copy under data/channel-archive/YYYY-MM-DD.json. Keep prior files unchanged. These checkpoints cover reviewed snapshots only. Scheduled builds reuse published history and never write to Git. RSS and Atom continue to use first observation dates.
+
+## Standalone browsers
+
+[Browse 100 profiles](https://browsers.osintech.dev/#catalog?group=browsers) in 1.94.0. This total includes historical editions. Check lifecycle notices before choosing a browser. A platform badge identifies a documented target and does not guarantee current packages for every OS release.
+
+Use the [BSD filter](https://browsers.osintech.dev/#catalog?group=browsers&platform=BSD) to compare Dillo and Luakit. Open [Camino](https://browsers.osintech.dev/#resource/camino) to follow its retirement notice into the graveyard. The standalone group excludes embedded views, extensions and hosted browser infrastructure.

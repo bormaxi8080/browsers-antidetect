@@ -22,7 +22,10 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 
 ### Phase III — Catalog expansion
 
-- [ ] **1.94.0 — Browser Catalog Expansion.** Aim for 100–120 standalone browsers. Cover independent engines, Chromium and Firefox alternatives, Linux and BSD, text and terminal, enterprise, developer, historical and regional browsers.
+- [x] **1.94.0 — Browser Catalog Expansion.** Aim for 100–120 standalone browsers. Cover independent engines, Chromium and Firefox alternatives, Linux and BSD, text and terminal, enterprise, developer, historical and regional browsers.
+  - [x] Reach 100 standalone profiles, including two newly documented discontinued desktop products. Record all 16 image sources and hashes.
+  - [ ] Continue toward 120+. Check BSD release availability per distribution, Ghostery Desktop's exact end date and publisher country evidence before adding more flags.
+  - [ ] Source current NAVER Whale desktop engine details and per-mode rendering for Opera Mini, Dolphin and Puffin. Separate device and server behavior. Verify other mobile editions independently.
 - [ ] **1.95.0 — Extensions Intelligence.** Aim for 40–60 extensions covering archiving, metadata, evidence capture, privacy, accessibility, developer tools, translation, tabs, research and monitoring. Compare Chrome and Firefox store IDs, permissions, manifest versions, publishers, repositories and privacy policies.
 - [ ] **1.96.0 — Automation, AI & Cloud Infrastructure.** Reach 60+ automation and AI resources and 25+ cloud browsers. Compare AI browsers, agents, SDKs, MCP servers, testing frameworks, remote browsers, infrastructure, rendering and browser-as-a-service by compatibility, API, license and deployment.
 - [ ] **1.97.0 — Research Library 2.0.** Expand from eight to 50+ publications. Include DOI, authors, affiliations, year, venue, abstract, methods, results, limitations, datasets, code and related products. Validate BibTeX, RIS and CSL JSON exports.
