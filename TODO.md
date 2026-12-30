@@ -195,6 +195,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 ## OSINT source review
 
+- [ ] Review [CrawlRoute](https://crawlroute.com/) and its public content for catalog and field guide additions. Compare coverage with existing records and recommend what to link, summarize or extract. Include sample URLs, candidate fields, source attribution, duplicate handling and update frequency. Check available feeds or APIs, terms of use, licensing, robots.txt and rate limits before proposing automated collection.
 - [x] Review the [2024 presentation transcript](docs/browsers/products/the-hound.md#engine-evidence) for browser lineage, profile retention and distribution. The demonstration used LibreWolf. The Gecko attribution is inferred from upstream documentation.
 - [x] Compare [selected original audio and frames](docs/browsers/products/the-hound.md#engine-evidence) with the presentation transcript. Confirm LibreWolf branding, a saved entry in the open session and the historical Windows-only page.
 - [ ] Resolve the gaps in the account of persistence after reopening and the exact macOS import process with written publisher documentation. Verify whether current macOS support means a standalone installer or a profile. Seek dated build evidence for each platform. Defer checking runtime versions, manually saved login retention and profile migration to authorized disposable Windows and macOS environments. Keep updates to the curated links separate from software releases.
