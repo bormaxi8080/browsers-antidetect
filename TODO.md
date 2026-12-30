@@ -68,7 +68,7 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Disambiguate the Android Lite reference in the 2017 announcement and check the annual support renewal rule.
 - [x] Trace Arquivo.pt’s 2020 vendor feed, 2021 Classic order form and 2022 mobile redirect. Distinguish the mobile 404 from the www download category.
 - [x] Recover the www KWClassic trial page in CC-MAIN-2020-05 with edition-specific sizes and versions.
-- [ ] Verify original Lite and Basic/Full installers independently. The captured form has no direct installer URLs. Check publisher signatures, build numbers and file digests.
+- [ ] Verify original 7.7.0 Lite (`KioWareLiteSetup.exe`) and Basic/Full (`KioWareSetup.exe`) installers independently. The captured form has no direct installer URLs. Check publisher signatures, build numbers and file digests.
 - [x] Identify the legacy Lite help paths from the archived guide index link and vendor FAQ. Record archive coverage in the [guide](docs/browsers/device-browsers.md#finding-the-original-lite-manual).
 - [x] Retry both archives. The Common Crawl API timed out, but the public cluster indexes and WARC ranges yielded vendor histories and trial metadata.
 - [ ] Revisit Wayback Machine for independent captures when available. The December 30 retry returned HTTP 429.
@@ -80,7 +80,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Determine whether 7.2.1 had its own Lite installer. The release entry excludes Lite and Basic from the fix.
 - [ ] Confirm the final installer build and product support cutoff for each Classic edition. A customer contract expiry cannot establish retirement.
 - [x] Separate historical cache options, session duration and attract screen behavior from Classic factory settings.
-- [ ] Lite 7.5.0 — verify default cache and cookie actions, including whether the 6.3.0 selective rules survived and which were enabled.
+- [x] Locate the [original installation and session chapters](docs/browsers/device-browsers.md#original-windows-manuals-and-trial-packages). Verify selective cache rules and automatic cookie removal when clearing cache.
+- [ ] Confirm factory settings in clean 7.7.0 configurations for Lite, Basic and Full separately. The manual images are examples.
+- [ ] Lite 7.5.0 — verify which cache and cookie options were enabled by default.
 - [ ] Basic 7.6.0 — find a factory settings record for cache and cookie removal and exceptions, independent of Lite.
 - [ ] Full 7.6.0 — verify initial cache and cookie settings before any management policy or imported configuration.
 - [ ] For each edition, verify the maximum session duration, inactivity timer, print queue and session-end URL from a matching manual or clean configuration. Keep runtime retention tests separate.

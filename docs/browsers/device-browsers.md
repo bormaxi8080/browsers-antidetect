@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The Windows trial page lists 7.7.0 for Lite and Basic/Full. Final builds are unconfirmed. Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported a session time limit.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The Windows trial page lists 7.7.0 for Lite and Basic/Full. Final builds are unconfirmed. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -765,6 +765,17 @@ The [October 2019 vendor homepage](https://arquivo.pt/noFrame/replay/20191011094
 
 On December 30, 2026, searches of [Arquivo.pt’s KioWare index](https://arquivo.pt/wayback/cdx?url=kioware.com&matchType=domain&output=json) and exact URL histories returned no copy of those help pages. Among 4,742 indexed records reviewed, no successful capture identified a Classic installer by an EXE, MSI or ZIP extension. This check cannot exclude files behind forms, on other hosts or under extensionless URLs. The surviving links do not identify a manual revision or a default setting.
 
+#### Original Windows manuals and trial packages
+
+The archived [guide index and redirects](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) identify the documentation routes. In December 2018 both routes pointed to 7.6.0. In April 2021 the Lite route pointed to 7.7.0. The vendor still serves the following chapters on its account site.
+
+| Windows edition | Installation chapter and documented filename | Session controls |
+| --- | --- | --- |
+| Lite | [7.7.0 installation](https://account.kioware.com/docs.aspx?u=manualinstallation.html&p=1&v=7.7.0&t=2) · `KioWareLiteSetup.exe` | [7.2.0](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.2.0&t=2) · [7.5.0](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.5.0&t=2) · [7.6.0](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.6.0&t=2) · [7.7.0](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.7.0&t=2) |
+| Basic and Full | [7.7.0 installation](https://account.kioware.com/docs.aspx?u=manualinstallation.html&p=1&v=7.7.0&t=4) · `KioWareSetup.exe` | [7.2.0](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.2.0&t=4) · [7.6.0](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.6.0&t=4) · [7.7.0](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.7.0&t=4) |
+
+The filenames come from the manuals. There is no verified executable or installer digest in this review. The Lite guide selector jumps from 7.2.0 to 7.3.0. Requesting 7.2.1 returned the 7.7.0 chapter, so the version history remains the source for 7.2.1.
+
 #### Annual coverage and retirement
 
 The [2016 renewal instructions](https://www.kioware.com/renew-kioware-support/) set the annual renewal date to the anniversary of the first purchase. The account’s maintenance status shows the actual contract end date separately. [Annual coverage](https://account.kioware.com/supportrenewal.aspx) included technical assistance and upgrade access. The December 2017 announcement required current coverage for upgrades.
@@ -773,12 +784,19 @@ The reviewed terms give no separate retirement dates for Lite, Basic or Full. An
 
 #### Classic session cleanup evidence
 
+**Cache and cookies.** All the linked session chapters describe the same dependency. Enabling cache removal also removes cookies, even when the cookie checkbox is clear. Cache rules can retain media or target HTTPS content. The print queue and session-end URL have separate controls. The manuals warn that a job already sent to a printer may survive queue cleanup.
+
+**Illustrations and defaults.** The [Lite example](https://account.kioware.com/documentation/windowsclassic/kwl/7.7.0/pages/attractTab.png) shows a 120-second inactivity timer, no maximum duration and unchecked cache and cookie boxes. The [Basic/Full example](https://account.kioware.com/documentation/windowsclassic/kwf/7.7.0/pages/attractTab.png) shows a disabled inactivity control, a 10,000-second maximum and a checked cache box with the cookie box unchecked. Under the documented rule, that second configuration still clears cookies. The illustrations recur across versions and do not establish factory settings.
+
 The [IE-based Lite FAQ](https://sales.kioware.com/faqs.aspx?id=2144795532) references clearing cache and cookies. The [2011 session-end guidance](https://www.kioware.com/security-features-for-self-service-deployments/) describes returning to the attract screen, clearing cache, cookies and the print queue, and optionally visiting a cleanup URL. It predates the Classic name. Neither source specifies the factory settings for 7.5.0 or 7.6.0.
 
 #### Factory settings by Classic edition
 
 | Classic edition reviewed | Session duration and inactivity defaults | Cache and cookie defaults | Evidence from earlier releases |
 | --- | --- | --- | --- |
+| Lite 7.7.0 | Unverified | Unverified | See the Lite example above. |
+| Basic 7.7.0 | Unverified | Unverified | The shared manual does not identify a Basic preset. |
+| Full 7.7.0 | Unverified | Unverified | The shared manual does not identify a Full preset. |
 | Lite 7.5.0 | Unverified | Unverified | [Lite 6.3.0](https://www.kioware.com/new_versions_of_kioware_lite_and_basic_ship/) offered a choice to remove only HTTPS data or retain only media files in the cache. [Lite 6.5.0](https://www.kioware.com/kioware_lite_version_650_released/) supported a session time limit. |
 | Basic 7.6.0 | Unverified | Unverified | [Kiosk Basic 6.5.0](https://www.kioware.com/kioware_kiosk_basic_version_650_released/) supported a session time limit. The release note gives no preset duration. |
 | Full 7.6.0 | Unverified | Unverified | The [Classic 7.4.0 announcement](https://www.kioware.com/kioware_classic_for_windows_new_release_/) describes inherited features. It gives no initial cleanup values for Full. |

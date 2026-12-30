@@ -2949,11 +2949,20 @@
     - https://arquivo.pt/noFrame/replay/20220501194935id_/https://m.kioware.com/Windows/Version_History
     - https://arquivo.pt/noFrame/replay/20191011094126id_/https://www.kioware.com/
     - https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json
+    - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.7.0&t=2
+    - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.7.0&t=4
+    - https://account.kioware.com/docs.aspx?u=manualinstallation.html&p=1&v=7.7.0&t=2
+    - https://account.kioware.com/docs.aspx?u=manualinstallation.html&p=1&v=7.7.0&t=4
+    - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.2.0&t=2
+    - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.2.0&t=4
+    - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.6.0&t=4
+    - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.6.0&t=2
+    - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.5.0&t=2
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app
-    sessionControl: Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported
-      a session time limit.
+    sessionControl: The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for
+      Lite, Basic and Full.
     lifecycle:
     - Historical
     supportSource: https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/

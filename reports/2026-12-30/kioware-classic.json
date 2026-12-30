@@ -48,5 +48,48 @@
     "offset": 546058799,
     "length": 20253,
     "recordSha256": "a19a37cba7e39851d9dd23f4b524d1a84230c4626181d11f8bd8747e54e642aa"
+  },
+  {
+    "source": "https://www.kioware.com/docs.aspx",
+    "captured": "2020-01-21T14:41:42Z",
+    "record": "<urn:uuid:78255385-8607-497d-8d76-b06d0f825b5e>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-05/segments/1579250604397.40/warc/CC-MAIN-20200121132900-20200121161900-00392.warc.gz",
+    "offset": 933273292,
+    "length": 6188,
+    "recordSha256": "5314ebd465b5f1906f31068d93c1c63aebe0775198af76ef4393e694aa9c0cd6"
+  },
+  {
+    "source": "https://www.kioware.com/docs.aspx?p=1&t=2",
+    "captured": "2018-12-19T10:36:55Z",
+    "record": "<urn:uuid:0aa8623b-1d6b-4196-99d7-8bd9b7777592>",
+    "status": 302,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2018-51/segments/1544376831933.96/crawldiagnostics/CC-MAIN-20181219090209-20181219112209-00384.warc.gz",
+    "offset": 27083756,
+    "length": 801,
+    "recordSha256": "e950855e7f389668d94bf58dc67d5025eb8bd565e537de490dc023e28c2903ad",
+    "location": "/docs.aspx?u=introduction.html&p=1&v=7.6.0&t=2"
+  },
+  {
+    "source": "https://www.kioware.com/docs.aspx?p=1&t=4",
+    "captured": "2018-12-19T10:46:19Z",
+    "record": "<urn:uuid:605cd7b0-edd4-453d-b23c-3033bd6ea2f2>",
+    "status": 302,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2018-51/segments/1544376831933.96/crawldiagnostics/CC-MAIN-20181219090209-20181219112209-00386.warc.gz",
+    "offset": 26127949,
+    "length": 801,
+    "recordSha256": "96d03df65d92f0f5f7705f841a2a3ffa41b5ea3625e2355620a890bf6e87ad1c",
+    "location": "/docs.aspx?u=introduction.html&p=1&v=7.6.0&t=4"
+  },
+  {
+    "source": "https://www.kioware.com/docs.aspx?p=1&t=2",
+    "captured": "2021-04-14T15:37:26Z",
+    "record": "<urn:uuid:30c954a6-907e-4c1a-9be1-012c6e640a39>",
+    "status": 302,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-17/segments/1618038077818.23/crawldiagnostics/CC-MAIN-20210414125133-20210414155133-00384.warc.gz",
+    "offset": 23416584,
+    "length": 790,
+    "recordSha256": "ff40bcdb2bb4ada326130b15be7675cb74ccc2a0323979c2c34caabcc4c593a0",
+    "location": "/docs.aspx?u=introduction.html&p=1&v=7.7.0&t=2"
   }
 ]

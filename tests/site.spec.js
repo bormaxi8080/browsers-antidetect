@@ -1287,14 +1287,14 @@ test("The joint KioWare release notice does not add Classic to Android", async (
   await expect(page.locator("main")).toContainText("7.6.0 (December 2017)")
 })
 
-test("KioWare historical options are separate from Classic factory values", async ({page}) => {
+test("KioWare Classic cache behavior remains separate from factory settings", async ({page}) => {
   await page.goto("./#resource/kioware-classic")
   const main = page.locator("main")
   await expect(main).toContainText("Classic 7.x defaults remain unverified for Lite, Basic and Full")
-  await expect(main).toContainText("Historical Lite 6.3.0")
+  await expect(main).toContainText("also clears cookies")
   await page.goto("./#resource/kioware")
   await expect(page.locator("main h1")).toContainText("KioWare")
-  await expect(main).not.toContainText("Historical Lite 6.3.0")
+  await expect(main).not.toContainText("also clears cookies")
 })
 
 test("Classic trial listing identifies editions without claiming a final build", async ({page}) => {
