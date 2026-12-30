@@ -1,5 +1,5 @@
 import {ecosystem, relations, organizationLinks} from "./ecosystem.js"
-import {matchingPlans, useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
+import {publicationSearch, matchingPlans, useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
 const $ = sel => document.querySelector(sel)
@@ -28,7 +28,8 @@ let dark = read("dark", matchMedia("(prefers-color-scheme: dark)").matches) === 
 document.documentElement.dataset.theme = dark ? "dark" : "light"
 const pageSize = 12
 const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
-const back = () => `<a class="back" href="${h(link("catalog", {...params,section:""}))}">${icon("arrow-left")} Back to catalog</a>`
+const back = () => route.startsWith("resource/") && params.view === "papers" ?
+  `<a class="back" href="${h(link("library",{...params,section:""}))}">${icon("arrow-left")} Back to publications</a>` : `<a class="back" href="${h(link("catalog", {...params,section:""}))}">${icon("arrow-left")} Back to catalog</a>`
 const groupLabel = group => Object.hasOwn(labels,group) ? labels[group][0] : "All resources"
 const count = text => `<span class="count">${text}</span>`
 
@@ -477,8 +478,10 @@ function detail(r) {
     ${show("sources") ? identity(r) : ""}
     ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h([v.platforms.join(", "), v.engine, v.javascript].filter(Boolean).join(" · "))}</p>`).join("")}` : ""}
-    ${show("research") && r.citation ? `<h2>${h(r.citation.venue)} · ${r.citation.year}</h2><p>${h(r.citation.authors.join(", "))}</p>
-      <p>${h(r.citation.finding)}</p><p>${h(r.citation.limitation)}</p>` : ""}
+    ${show("research") && r.citation ? researchProfile(r) : ""}
+    ${!r.citation && db.records.some(p => p.citation?.related.includes(r.id)) ?
+      '<h2>Related reading</h2><ul>' + db.records.filter(p => p.citation?.related.includes(r.id)).map(p =>
+        '<li><a href="#resource/' + h(p.id) + '?section=research">' + h(p.name) + '</a></li>').join("") + '</ul>' : ""}
     ${show("sources") && supporting.length ? `<h2>Supporting sources</h2><ol>${supporting.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
     ${show("sources") && Object.keys(r.fieldSources || {}).length > 1 ? `<h2>Field sources</h2>
       <ul>${Object.entries(r.fieldSources).map(([k,u]) => `<li>${ext(u,k)}</li>`).join("")}</ul>` : ""}
@@ -489,7 +492,54 @@ function detail(r) {
     </article></div>`
 }
 
+function citationDownloads() {
+  return '<nav class="links" aria-label="Download complete bibliography">All citations ' +
+    [["bib","BibTeX"],["ris","RIS"],["csl.json","CSL JSON"]].map(([file,label]) =>
+      '<a href="downloads/references.' + file + '" download>' + label + ' ' + icon("download") + '</a>').join("") + '</nav>'
+}
+
+function researchProfile(r) {
+  const c = r.citation
+  const people = c.authors.map((name,i) => '<li>' + h(name) +
+    (c.affiliations[i] ? ' · ' + h(c.affiliations[i]) : ' · Affiliation unverified') + '</li>').join("")
+  const links = [[c.doi && "https://doi.org/" + c.doi,c.doi], [c.fullText,"Full text"],
+    [c.code,"Code"], [c.dataset,"Dataset"], [c.artifact,"Research materials"]]
+  return '<section class="research-note"><h2>' + h(c.title) + '</h2><p>' +
+    h([c.venue,c.year,c.issue && "Issue " + c.issue,c.pages].filter(Boolean).join(" · ")) +
+    '</p><h3>' + (r.category === "Guidance" ? "Editors" : "Authors") + '</h3><ul>' + people +
+    '</ul><div class="links">' + links.filter(([url],i) => url && (i !== 4 || ![c.dataset,c.code].includes(url)))
+      .map(([url,label]) => ext(url,label)).join("") + '</div><h3>Editorial abstract</h3><p>' +
+    h(c.abstract) + '</p><h3>Methods</h3><p>' + h(c.methods) + '</p><h3>Limitations</h3><p>' +
+    h(c.limitation) + '</p><h3>Related products</h3><p>For context. These products may not have been tested in the study.</p>' +
+    '<div class="chips">' + c.related.map(id => '<a href="#resource/' + h(id) + '">' + h(index.get(id).name) +
+    '</a>').join("") + '</div>' + citationDownloads() + '</section>'
+}
+
+function paperLibrary() {
+  const all = db.records.filter(r => r.citation)
+  const hits = publicationSearch(all,params)
+  const page = pageOf(hits)
+  const unique = field => [...new Set(all.flatMap(r => r.citation[field]))].sort()
+  const filters = [["year","Year",unique("year").reverse()],["topic","Topic",unique("topics")],
+    ["venue","Venue",unique("venue")],["material","Available material",["DOI","Full text","Code","Dataset","Research materials"]]]
+  return '<div class="filter-grid">' + filters.map(([key,label,values]) =>
+    '<label>' + label + '<select class="box" data-paper="' + key + '"><option value="">All</option>' +
+    values.map(v => '<option' + (params[key] === String(v) ? ' selected' : '') + '>' + h(v) + '</option>').join("") +
+    '</select></label>').join("") + '</div><div class="toolbar"><h2 aria-live="polite">' + hits.length +
+    ' publications</h2><a href="#library?view=papers">Reset filters</a></div>' +
+    (hits.length ? slice(hits,page).map(r => {
+      const c = r.citation
+      const href = link("resource/"+r.id,{...params,section:"research"})
+      return '<a class="item paper" href="' + h(href) + '"><div class="row">' + mark(r) +
+        '<div><small>' + h(c.year + " · " + c.venue) + '</small><h3>' + h(c.title) +
+        '</h3></div></div><p>' + h(c.authors.join(", ")) + '</p><p>' + h(c.finding) +
+        '</p><div class="tags">' + [...c.topics,c.code && "Code",c.dataset && "Dataset",c.fullText && "Full text"]
+          .filter(Boolean).map(t => '<span>' + h(t) + '</span>').join("") + '</div></a>'
+    }).join("") : '<p>No publications match. Try another topic or clear the filters.</p>') + pager(hits.length,page)
+}
+
 function library() {
+  if (params.view === "papers") return paperLibrary()
   const hits = sectionsFor(sections, params.q)
   const page = pageOf(hits)
   return `<p><a href="collections/osint-research-toolkit/">OSINT Research Toolkit</a> · <a href="guide/research/privacy-review/">Catalog privacy review</a></p>
@@ -502,7 +552,7 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
@@ -554,7 +604,10 @@ function render() {
   if (route === "catalog") $("#main").innerHTML = hero() + `<div id="results" class="wrap layout">${results()}</div>`
   else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
     <p><a href="guide/research/glossary/">Browser glossary</a> · ${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
-    ${input(params.q,"Search every guide section…")}<div id="results">${library()}</div></section>`
+    <nav class="links" aria-label="Library views"><a href="#library">Field guide</a>
+      <a href="#library?view=papers">Publications (${db.records.filter(r => r.citation).length})</a></nav>
+    ${params.view === "papers" ? citationDownloads() : ""}
+    ${input(params.q,params.view === "papers" ? "Search by title, author, affiliation, DOI or method…" : "Search every guide section…")}<div id="results">${library()}</div></section>`
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "changes") $("#main").innerHTML = changesPage()
@@ -804,6 +857,7 @@ function setup() {
     if (e.target.id === "query") updateQuery({q:e.target.value})
   })
   document.addEventListener("change", e => {
+    if (e.target.dataset.paper) location.hash = go({[e.target.dataset.paper]:e.target.value})
     if (e.target.id === "group") location.hash = go({group:e.target.value})
     if (e.target.dataset.eventFilter) {
       // A preceding reset may have changed the URL before hashchange renders it.

@@ -36,8 +36,6 @@ topics:
   javascriptcore: code-xml
   mdn-browser-compatibility-data: table-properties
   openwpm: microscope
-  assessing-web-fingerprinting-risk-www-2024: graduation-cap
-  beyond-the-crawl-www-2025: book-open
   fp-stalker-2018: book-text
   mozilla-fingerprinting-in-the-wild-2026: chart-column
   taming-the-shape-shifter-2020: graduation-cap
@@ -3738,3 +3736,14 @@ logos:
     artwork: venue
     asset: rfc-editor
     note: RFC Editor publication.
+  assessing-web-fingerprinting-risk-www-2024: &research-google
+    format: png
+    source: https://www.google.com/images/branding/googleg/1x/googleg_standard_color_128dp.png
+    sha256: 5b95eed86b7603081f22edd5da01de4c028b118b20885793b9b3ad5f6cbe1e71
+    reviewed: '2026-12-30'
+    usage: identification
+    artwork: venue
+    asset: google
+    plate: light
+    note: Google mark for the Google Research publication page, independent of the conference.
+  beyond-the-crawl-www-2025: *research-google

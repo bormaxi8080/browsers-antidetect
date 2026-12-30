@@ -183,3 +183,15 @@ export function asCSV(rows, columns) {
   const lines = rows.map(r => columns.map(field => r[field] ?? r.details[field]))
   return "\ufeff" + [columns, ...lines].map(row => row.map(quote).join(",")).join("\r\n") + "\r\n"
 }
+
+export function publicationSearch(records, p) {
+  const material = {"DOI":"doi","Full text":"fullText","Code":"code","Dataset":"dataset","Research materials":"artifact"}
+  const query = (p.q || "").replace(/^https?:\/\/(dx\.)?doi\.org\//i,"")
+  return records.filter(r => {
+    const c = r.citation
+    return c && (!p.year || String(c.year) === p.year) && (!p.topic || c.topics.includes(p.topic)) &&
+      (!p.venue || c.venue === p.venue) && (!p.material || c[material[p.material]]) &&
+      matches([r.name,c.title,c.year,c.venue,c.doi,...c.authors,...c.affiliations,...c.topics,
+        c.abstract,c.methods,c.limitation].join(" "),query)
+  }).sort((a,b) => b.citation.year - a.citation.year || a.citation.title.localeCompare(b.citation.title,"en"))
+}

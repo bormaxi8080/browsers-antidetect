@@ -438,3 +438,9 @@ main.directory dd {margin:0;font-weight:600}
 .packages th:first-child{min-width:105px}
 .packages th a,.packages td a{color:var(--green)}
 .packages summary{cursor:pointer}
+
+.paper .row{align-items:flex-start}
+.paper .row>div,.inner .filter-grid label{min-width:0}
+.inner .filter-grid select{display:block;width:100%;margin-top:6px}
+.research-note{overflow-wrap:anywhere}
+.research-note .links{display:flex;flex-wrap:wrap}

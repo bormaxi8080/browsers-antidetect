@@ -244,6 +244,18 @@ def profile(data, row):
                   ("License notes", d.get("licenseNote")), ("Channels", d.get("channels")),
                   ("Profile storage", d.get("storage")), ("Status", row["status"]),
                   ("Reviewed", row["reviewed"])])
+    if row.get("citation"):
+        c = row["citation"]
+        people = [name + (" · " + org if org else "") for name, org in zip(c["authors"], c["affiliations"])]
+        body += f"<h2>{esc(c['title'])}</h2>" + facts([
+            ("Editors" if row["category"] == "Guidance" else "Authors", people),
+            ("Venue", c["venue"]), ("Year", str(c["year"])), ("Editorial abstract", c["abstract"]),
+            ("Methods", c["methods"]), ("Limitations", c["limitation"])])
+        body += "<p>" + " · ".join(link(url, label) for url, label in [
+            ("https://doi.org/" + c["doi"] if c["doi"] else None, c["doi"]),
+            (c["fullText"], "Full text"), (c["code"], "Code"), (c["dataset"], "Dataset"),
+            (c["artifact"] if c["artifact"] not in (c["code"], c["dataset"]) else None, "Materials")] if url) + "</p>"
+        body += "<p>Related products for context · " + " · ".join(link("../" + k + "/", k) for k in c["related"]) + "</p>"
     if row.get("automationConfigs"):
         body += "<h2>Automation compatibility</h2>"
         for config in row["automationConfigs"]:

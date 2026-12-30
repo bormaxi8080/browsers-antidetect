@@ -1,7 +1,7 @@
 import test from "node:test"
 import assert from "node:assert/strict"
 import {readFileSync} from "node:fs"
-import {matchingPlans, useCases, documentation, options, link, select, escapeHtml, sectionsFor} from "../web/catalog.js"
+import {publicationSearch, matchingPlans, useCases, documentation, options, link, select, escapeHtml, sectionsFor} from "../web/catalog.js"
 
 const {records} = JSON.parse(readFileSync("dist/downloads/catalog.json"))
 const sections = JSON.parse(readFileSync("dist/sections.json"))
@@ -324,4 +324,12 @@ test("automation interfaces match the same deployment", () => {
   assert.equal(select(sample,{execution:"Self-hosted",interface:"CDP"}).length,1)
   assert.ok(select(records,{execution:"Hosted",interface:"WebDriver"}).some(r => r.id === "browserstack"))
   assert.ok(select(records,{execution:"Local",interface:"MCP"}).every(r => r.category !== "Protocol"))
+})
+
+test("publication search combines DOI, affiliation and material", () => {
+  const lookup = p => publicationSearch(records,p).map(r => r.id)
+  assert.deepEqual(lookup({q:"https://doi.org/10.56553/popets-2025-0038"}),["popets-2025-0038"])
+  assert.ok(lookup({q:"CISPA",year:"2024"}).includes("state-of-the-krawlers-usenix-security-2024"))
+  assert.ok(lookup({topic:"agents",material:"Dataset"}).includes("popets-2026-0140"))
+  assert.equal(lookup({year:"2024",topic:"agents",material:"Dataset"}).length,0)
 })
