@@ -1409,3 +1409,14 @@ test("agent profiles link to scoped DNA evidence with local icons", async ({page
   await expect(page.locator("#dna-browser")).toHaveValue("browserbase")
   await expect(page.locator(".panel")).toContainText("Archived MCP server example")
 })
+
+test("published parser sample gives the HTML5 control counts", async ({page}) => {
+  await page.goto("./guide/extraction/parsers/#recovering-malformed-html")
+  const sample = page.locator("article pre").filter({hasText:"outside?"})
+  const observation = await sample.evaluate(el => {
+    const doc = new DOMParser().parseFromString(el.textContent, "text/html")
+    return ["table > div", "table > tbody", "p i"].map(q => doc.querySelectorAll(q).length)
+      .concat(doc.querySelector("td").textContent)
+  })
+  expect(observation).toEqual([0, 1, 2, "Café & 東京"])
+})

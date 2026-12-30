@@ -9,6 +9,19 @@ from docs.examples.extract_article import extract
 
 
 class ExtractionTests(unittest.TestCase):
+    def test_recovery_observations(self):
+        root = Path(__file__).resolve().parents[1]
+        lab = root / "reports/parser-recovery"
+        sample = (lab / "sample.txt").read_bytes()
+        self.assertIn(hashlib.sha256(sample).hexdigest(), (lab / "README.md").read_text())
+        chapter = (root / "docs/extraction/parsers.md").read_text()
+        self.assertIn(sample.decode("utf-8"), chapter)
+        observed = [line for line in chapter.splitlines() if line.startswith("| [") and " | 0 | " in line]
+        self.assertEqual(len(observed), 6)
+        for line in observed:
+            expected = "1 | 0 | 1" if "HTML4" in line or "Parsel" in line else "0 | 1 | 2"
+            self.assertIn(expected, line)
+
     def test_manifest(self):
         root = Path(__file__).resolve().parents[1] / "docs/examples"
         sample = json.loads((root / "article-observation.json").read_text(encoding="utf-8"))

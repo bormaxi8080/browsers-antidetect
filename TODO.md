@@ -794,7 +794,7 @@ Preserve original IDs, date each review and attach the matching primary source a
 
 ## Automation and extraction
 
-- [ ] Compare the same malformed HTML fragment with named parser backends and document recovery differences. Keep the current single-article exercise deterministic.
+- [x] Compare the same [malformed HTML fragment](reports/parser-recovery/README.md) with named parser backends and document recovery differences. Keep the current single-article exercise deterministic.
 - [x] Record the [Web-Use repository transfer](docs/research/collections.md#bookmark-source-review) for B104. Keep hosted processor retention questions in the [bookmark queue](#first-review-after-0120).
 
 ## Research library
