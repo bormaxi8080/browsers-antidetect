@@ -10,6 +10,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: South Korea
+    countryCode: kr
+    countryBasis: Headquarters
+    countryEntity: Samsung Electronics
+    countrySource: https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf#page=4
+    countryReviewed: '2026-12-30'
     publisher: Samsung
     summary: Samsung lists a large-screen browser under Internet. Its TV edition has a separate application ID.
     channels:
@@ -69,6 +75,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Amazon.com, Inc. (2024 filing)
+    countrySource: https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm
+    countryReviewed: '2026-12-30'
     publisher: Amazon
     summary: Silk supports bookmarks and private browsing on Fire TV. Amazon WebView has a separate role in hybrid apps.
     channels:
@@ -224,6 +236,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms?hl=en-US
+    countryReviewed: '2026-12-30'
     publisher: Google
     summary: Chrome runs on compatible cars with Google built-in. Polestar announced a Polestar 2 beta in 2024.
     channels:
@@ -541,6 +559,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-30'
     publisher: Microsoft
     summary: The September 2021 Xbox update added mouse support and the ability to send a tab to another signed-in device.
     channels:
@@ -574,6 +598,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-30'
     publisher: Microsoft
     summary: Xbox Wire described pinning web pages to the dashboard or web hub in the 2012 release.
     channels:
@@ -609,6 +639,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Publisher address
+    countryEntity: Nintendo Co., Ltd.
+    countrySource: https://www.nintendo.co.jp/corporate/en/outline/index.html
+    countryReviewed: '2026-12-30'
     publisher: Nintendo
     summary: DS and DS Lite use a browser cartridge and a matching Memory Expansion Pak in the Game Boy Advance slot.
     channels:
@@ -644,6 +680,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Publisher address
+    countryEntity: Nintendo Co., Ltd.
+    countrySource: https://www.nintendo.co.jp/corporate/en/outline/index.html
+    countryReviewed: '2026-12-30'
     publisher: Nintendo
     summary: The dual-screen DSi browser shipped on some units and was offered through the DSi Shop. New downloads ended in 2017.
     channels:
@@ -682,6 +724,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Publisher address
+    countryEntity: Nintendo Co., Ltd.
+    countrySource: https://www.nintendo.co.jp/corporate/en/outline/index.html
+    countryReviewed: '2026-12-30'
     publisher: Nintendo
     summary: The Internet Channel brought Opera to Wii. Nintendo says the channel can no longer be downloaded from the Wii Shop.
     channels:
@@ -722,6 +770,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Publisher address
+    countryEntity: Nintendo Co., Ltd.
+    countrySource: https://www.nintendo.co.jp/corporate/en/outline/index.html
+    countryReviewed: '2026-12-30'
     publisher: Nintendo
     summary: The original 3DS and 2DS family uses NetFront Browser. Nintendo documents stylus navigation and image handling.
     channels:
@@ -759,6 +813,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Publisher address
+    countryEntity: Nintendo Co., Ltd.
+    countrySource: https://www.nintendo.co.jp/corporate/en/outline/index.html
+    countryReviewed: '2026-12-30'
     publisher: Nintendo
     summary: Nintendo documents a separate NX browser for New 3DS hardware. Requesting the mobile site changes the user-agent string.
     channels:
@@ -794,6 +854,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: Japan
+    countryCode: jp
+    countryBasis: Publisher address
+    countryEntity: Nintendo Co., Ltd.
+    countrySource: https://www.nintendo.co.jp/corporate/en/outline/index.html
+    countryReviewed: '2026-12-30'
     publisher: Nintendo
     summary: The Wii U browser supports tabs and GamePad navigation. Nintendo documents partial Web Storage support.
     channels:
@@ -907,6 +973,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Meta Platforms, Inc. (2024 filing)
+    countrySource: https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm
+    countryReviewed: '2026-12-30'
     publisher: Meta
     summary: Open Browser from Apps in Navigator. Meta documents multiple windows, tabs and bookmarks.
     channels:
@@ -939,6 +1011,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Apple Inc.
+    countrySource: https://www.apple.com/contact/
+    countryReviewed: '2026-12-30'
     publisher: Apple
     summary: Safari 18 on visionOS 2 introduced immersive VR sessions in the browser.
     channels:
@@ -969,6 +1047,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-30'
     publisher: Microsoft
     summary: Windows Holographic 21H1 introduced Chromium-based Edge on HoloLens 2. First launch imports legacy Edge settings and data.
     channels:
@@ -999,6 +1083,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Amazon.com, Inc. (2024 filing)
+    countrySource: https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm
+    countryReviewed: '2026-12-30'
     publisher: Amazon
     summary: Open Experimental Browser from the Home menu. Amazon’s guide requires Wi-Fi for most sites and describes bookmarks and separate history and cookie controls.
     channels:
@@ -1154,6 +1244,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Amazon.com, Inc. (2024 filing)
+    countrySource: https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm
+    countryReviewed: '2026-12-30'
     publisher: Amazon
     summary: Silk supports web searches and bookmarks for both sites and searches on Echo Show. Amazon identifies Chromium as the upstream project.
     channels:
@@ -1218,6 +1314,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms?hl=en-US
+    countryReviewed: '2026-12-30'
     publisher: Google
     summary: Assistant can show web results or open a website directly. Google documents different defaults depending on SafeSearch support.
     channels:
@@ -1244,6 +1346,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: South Korea
+    countryCode: kr
+    countryBasis: Headquarters
+    countryEntity: Samsung Electronics
+    countrySource: https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf#page=4
+    countryReviewed: '2026-12-30'
     publisher: Samsung
     summary: Samsung lists Internet alongside other Family Hub apps. Its US feature page documents search and saved bookmarks.
     channels:
@@ -1643,6 +1751,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms?hl=en-US
+    countryReviewed: '2026-12-30'
     publisher: Google
     summary: Valve documented a Chrome installation fix in its March 2022 client update and a Flatpak shutdown fix in August.
     channels:
@@ -1674,6 +1788,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-30'
     publisher: Microsoft
     summary: Microsoft describes a community-maintained Edge Flatpak. Microsoft does not officially support Edge on SteamOS.
     channels:
@@ -2125,6 +2245,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-30'
     publisher: Microsoft
     summary: Edge offers full-screen signage for one site and a public browsing mode with multiple tabs. Both use InPrivate sessions.
     channels:
@@ -2183,6 +2309,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms?hl=en-US
+    countryReviewed: '2026-12-30'
     publisher: Google
     summary: Administrators can assign a website, progressive web app or isolated web app to a managed ChromeOS kiosk.
     channels:
@@ -2212,6 +2344,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms?hl=en-US
+    countryReviewed: '2026-12-30'
     publisher: Google
     summary: Google supplies a Chromium component for apps that embed web pages through Android WebView.
     channels:
@@ -2272,6 +2410,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Apple Inc.
+    countrySource: https://www.apple.com/contact/
+    countryReviewed: '2026-12-30'
     publisher: Apple
     summary: Apple’s WebKit view displays content in native apps. The host can select a persistent or nonpersistent website data store.
     channels:
@@ -2307,6 +2451,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Microsoft Corporation
+    countrySource: https://news.microsoft.com/facts-about-microsoft/
+    countryReviewed: '2026-12-30'
     publisher: Microsoft
     summary: WebView2 embeds Chromium in Windows applications. A host can create separate browsing profiles under one user data folder.
     channels:
@@ -2339,6 +2489,12 @@
   article: docs/browsers/device-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Amazon.com, Inc. (2024 filing)
+    countrySource: https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm
+    countryReviewed: '2026-12-30'
     publisher: Amazon
     summary: Fire OS hybrid apps can use Amazon WebView (AWV) through the Android WebView API. AWV and the Silk browser can differ in supported features.
     channels:

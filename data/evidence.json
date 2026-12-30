@@ -32,6 +32,9 @@
   "brave-search": {
     "variants": "https://search.brave.com/"
   },
+  "browse-ai": {
+    "variants": "https://www.browse.ai/"
+  },
   "browser-lol": {
     "variants": "https://browser.lol/en"
   },
@@ -65,11 +68,17 @@
   "comet": {
     "variants": "https://www.perplexity.ai/en-GB/comet"
   },
+  "crawl4ai": {
+    "variants": "https://docs.crawl4ai.com/core/self-hosting/"
+  },
   "crawlee": {
     "variants": "https://crawlee.dev/js/docs/guides/docker-images"
   },
   "creepjs": {
     "variants": "https://abrahamjuliot.github.io/creepjs/"
+  },
+  "curl": {
+    "variants": "https://curl.se/download.html"
   },
   "duckduckgo": {
     "variants": "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/get-duckduckgo-browser-on-windows"
@@ -122,6 +131,9 @@
   },
   "internet-explorer-11": {
     "variants": "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support"
+  },
+  "jq": {
+    "variants": "https://jqlang.org/download/"
   },
   "kiwi-browser": {
     "engine": "https://github.com/kiwibrowser/src.next/blob/kiwi/README.md"
@@ -188,6 +200,9 @@
   "nyxt": {
     "variants": "https://nyxt.atlas.engineer/download"
   },
+  "octoparse": {
+    "variants": "https://www.octoparse.com/download"
+  },
   "opera": {
     "variants": "https://www.opera.com/download"
   },
@@ -246,6 +261,9 @@
   },
   "startpage": {
     "variants": "https://www.startpage.com/"
+  },
+  "steel": {
+    "variants": "https://github.com/steel-dev/steel-browser"
   },
   "stillio": {
     "variants": "https://www.stillio.com/"

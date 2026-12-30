@@ -12,6 +12,12 @@
   article: docs/browsers/in-app-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Meta Platforms, Inc. (2024 filing)
+    countrySource: https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm
+    countryReviewed: '2026-12-30'
     publisher: Meta Platforms, Inc.
     summary: Opens links from Facebook. Meta documented its Android WebView rollout in September 2022.
     hostApp: Facebook
@@ -284,6 +290,12 @@
   article: docs/browsers/in-app-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Publisher address
+    countryEntity: Meta Platforms, Inc. (2024 filing)
+    countrySource: https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm
+    countryReviewed: '2026-12-30'
     publisher: Meta Platforms, Inc.
     summary: Opens links from Messenger conversations. The host and its settings differ from the Facebook app.
     hostApp: Messenger
@@ -572,6 +584,12 @@
   article: docs/browsers/in-app-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms?hl=en-US
+    countryReviewed: '2026-12-30'
     publisher: Google LLC
     summary: Search results can open within the Google app on Android and iOS.
     hostApp: Google app
@@ -608,6 +626,12 @@
   article: docs/browsers/in-app-browsers.md
   inventory: []
   details:
+    country: United States
+    countryCode: us
+    countryBasis: Registration
+    countryEntity: Google LLC
+    countrySource: https://policies.google.com/terms?hl=en-US
+    countryReviewed: '2026-12-30'
     publisher: Google LLC
     summary: Gmail for Android offers a preference for opening web links from email inside the app.
     hostApp: Gmail

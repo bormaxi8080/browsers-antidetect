@@ -462,12 +462,18 @@
   article: docs/extraction/ecosystem.md
   inventory: []
   details:
+    variants:
+    - platforms:
+      - Docker
+      engine: null
+      javascript: null
     publisher: UncleCode
     summary: Python crawler for collecting pages and producing Markdown or structured records. This entry covers the repository, separate from the hosted API.
     model: Source available
     channels:
     - PyPI
     sources:
+    - https://docs.crawl4ai.com/core/self-hosting/
     - https://github.com/unclecode/crawl4ai
     - https://github.com/unclecode/crawl4ai/blob/main/LICENSE
     - https://docs.crawl4ai.com/core/markdown-generation/
@@ -691,6 +697,11 @@
   article: docs/extraction/web-data.md
   inventory: []
   details:
+    variants:
+    - platforms:
+      - Web
+      engine: null
+      javascript: null
     publisher: Browse AI
     summary: Train a robot to extract repeated records and monitor a page for changes.
     channels:
@@ -734,6 +745,12 @@
   article: docs/extraction/web-data.md
   inventory: []
   details:
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      engine: null
+      javascript: null
     publisher: Octoparse
     summary: Define a task in the desktop editor and choose a local or cloud run to collect structured records.
     channels:
@@ -742,6 +759,7 @@
     extractionWorkflow: Desktop task
     resultType: Rows
     sources:
+    - https://www.octoparse.com/download
     - https://docs.octoparse.com/en/desktop/build-your-first-task
 
 - id: parsehub
@@ -1472,6 +1490,13 @@
   article: docs/extraction/http-data.md
   inventory: []
   details:
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: null
+      javascript: null
     publisher: curl project
     model: Open source
     channels:
@@ -1479,6 +1504,7 @@
     releases: https://github.com/curl/curl/releases
     summary: Command-line transfer tool for inspecting HTTP responses, saving headers and downloading bodies. The project also maintains libcurl.
     sources:
+    - https://curl.se/download.html
     - https://curl.se/docs/manpage.html
     - https://github.com/curl/curl
     - https://curl.se/logo/
@@ -1502,6 +1528,13 @@
   article: docs/extraction/http-data.md
   inventory: []
   details:
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: null
+      javascript: null
     publisher: jq project
     model: Open source
     channels:
@@ -1509,6 +1542,7 @@
     releases: https://github.com/jqlang/jq/releases
     summary: Command-line JSON processor that selects, transforms and aggregates values from files or standard input.
     sources:
+    - https://jqlang.org/download/
     - https://jqlang.org/manual/
     - https://github.com/jqlang/jq
     - https://github.com/jqlang/jq/blob/master/COPYING

@@ -239,6 +239,11 @@
   article: docs/automation/remote-browsers.md
   inventory: []
   details:
+    variants:
+    - platforms:
+      - Docker
+      engine: null
+      javascript: null
     publisher: Steel
     summary: Hosted Chromium sessions with live handoff and reusable profiles. Steel Browser is also available for self-hosting.
     channels:

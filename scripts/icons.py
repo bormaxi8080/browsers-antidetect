@@ -116,9 +116,12 @@ def assign(records, registry=None, root=MARKS):
 def coverage(data):
     """Count displayed artwork and list every record using a topic illustration."""
     groups = {key: {"logos": 0, "topics": 0} for key in GROUPS}
+    badges = {key: {"flags": 0, "platforms": 0, "hosts": 0} for key in GROUPS}
     topics = {}
     for row in data["records"]:
         group = groups[row["group"]]
+        for badge, field in (("flags", "countryCode"), ("platforms", "variants"), ("hosts", "extensionHosts")):
+            badges[row["group"]][badge] += bool(row["details"].get(field))
         if "src" in row["icon"]:
             group["logos"] += 1
         else:
@@ -126,7 +129,7 @@ def coverage(data):
             topics[row["id"]] = row["icon"]["symbol"]
     total = len(data["records"])
     return {"version": data["version"], "total": total, "logos": total - len(topics),
-            "topics": topics, "groups": groups}
+            "topics": topics, "groups": groups, "badges": badges}
 
 
 def topic_review(records, decisions):
@@ -152,6 +155,12 @@ def report(data):
              "| Group | Product or project images | Topic symbols | Total |", "| --- | ---: | ---: | ---: |"]
     for slug, counts in stats["groups"].items():
         lines.append(f"| {GROUPS[slug]} | {counts['logos']} | {counts['topics']} | {sum(counts.values())} |")
+    lines += ["", "## Badge coverage", "",
+              "Counts are records with evidence. A record may have several badges. "
+              "Only some resources have applicable platforms or extension hosts.", "",
+              "| Group | Country flags | Platform badges | Extension hosts |", "| --- | ---: | ---: | ---: |"]
+    for slug, counts in stats["badges"].items():
+        lines.append(f"| {GROUPS[slug]} | {counts['flags']} | {counts['platforms']} | {counts['hosts']} |")
     hosts = [r for r in data["records"] if r["icon"].get("artwork") == "host"]
     if hosts:
         lines += ["", f"{len(hosts)} in-app browser images identify the host application."]

@@ -19,6 +19,23 @@ See the [source registry](../data/icons.yaml) and [review notes](../web/ASSETS.m
 | Research tools and references | 53 | 8 | 61 |
 | Publications | 0 | 8 | 8 |
 
+## Badge coverage
+
+Counts are records with evidence. A record may have several badges. Only some resources have applicable platforms or extension hosts.
+
+| Group | Country flags | Platform badges | Extension hosts |
+| --- | ---: | ---: | ---: |
+| Browsers | 48 | 84 | 0 |
+| Antidetect browsers and profile tools | 4 | 13 | 2 |
+| Embedded & Device Browsers | 27 | 88 | 0 |
+| In-App Browsers | 6 | 22 | 0 |
+| Remote and cloud browsers | 1 | 6 | 0 |
+| Automation and agents | 11 | 11 | 2 |
+| Web extraction | 4 | 12 | 1 |
+| Research extensions | 3 | 2 | 11 |
+| Research tools and references | 24 | 31 | 0 |
+| Publications | 0 | 0 | 0 |
+
 22 in-app browser images identify the host application.
 
 Project images include 6 README illustrations for Microbrowser, PaperWeb, Tab5 Web Display, Browser Harness, Browser Harness JS, Browserbase MCP example. Separate logos remain unverified.

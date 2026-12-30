@@ -274,3 +274,17 @@ class IconTests(unittest.TestCase):
         self.assertEqual(stats["logos"], len(self.registry["logos"]))
         self.assertDictEqual(stats["topics"], self.registry["topics"])
         self.assertEqual(sum(sum(counts.values()) for counts in stats["groups"].values()), len(self.rows))
+
+    def test_badge_counts_and_scoped_editions(self):
+        badges = icons.coverage({"version": "test", "records": self.rows})["badges"]
+        for group, counts in badges.items():
+            details = [r["details"] for r in self.rows if r["group"] == group]
+            for field, label in (("countryCode","flags"), ("variants","platforms"), ("extensionHosts","hosts")):
+                self.assertEqual(counts[label], len([d for d in details if d.get(field)]))
+        rows = {r["id"]: r["details"] for r in self.rows}
+        self.assertEqual(rows["wii-u-browser"]["countryCode"], "jp")
+        self.assertEqual(rows["gmail-in-app-browser"]["countryBasis"], "Registration")
+        for key, names in (("steel", ["Docker"]), ("crawl4ai", ["Docker"]), ("browse-ai", ["Web"]),
+                           ("jq", ["Windows", "macOS", "Linux"]), ("curl", ["Windows", "macOS", "Linux"]),
+                           ("octoparse", ["Windows", "macOS"])):
+            self.assertEqual(rows[key]["variants"], [{"platforms": names, "engine": None, "javascript": None}])
