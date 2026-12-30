@@ -1,6 +1,6 @@
 import {escapeHtml as h, link, labels} from "./catalog.js"
 
-const tabs = {family:"Family tree",dna:"Browser DNA",ownership:"Ownership map",timeline:"Timeline",releases:"Release tracker",tv:"TV engines",statistics:"Statistics"}
+const tabs = {family:"Family tree",dna:"Browser DNA",ownership:"Ownership map",timeline:"Timeline",graveyard:"Graveyard",releases:"Release tracker",tv:"TV engines",statistics:"Statistics"}
 const product = {Firefox:"mozilla-firefox", Chrome:"google-chrome", Edge:"microsoft-edge",
   IceCat:"gnu-icecat", Safari:"apple-safari", "Mullvad Browser":"mullvad-browser"}
 
@@ -37,20 +37,71 @@ function graph(view, edges, params, records) {
     <a class="more" href="guide/browsers/${view === "family" ? "family-tree" : "ownership"}/">Evidence and scope →</a>`
 }
 
-function timeline(events, params) {
-  const years = [...new Set(events.flatMap(e => e.date.match(/\d{4}/g)).map(year => year.slice(0,3)+"0s"))]
+function historyLink(view, filters = {}) {
+  return h(link("ecosystem",{view,...filters}))
+}
+
+function timeline(data, params) {
+  const events = data.timeline
+  const entries = data.graveyard || []
+  const selected = entries.find(item => item.id === params.entry)
+  const topics = [...new Set(events.map(e => e.topic).filter(Boolean))]
   const exact = [...new Set(events.flatMap(e => e.date.match(/\d{4}/g) || []))].sort()
-  const filtered = events.filter(e => params.year ? e.date.includes(params.year) :
-    !params.decade || e.date.includes(params.decade.slice(0,3)))
-  return `<p>Project milestones, releases and transitions. Each date retains the precision of its source.</p>
-    <div class="chips">${["",...years].map(d => `<a aria-current="${d === (params.decade || "")}"
-    href="${h(link("ecosystem",{view:"timeline",decade:d}))}">${d || "All dates"}</a>`).join("")}</div>
-    <label>Year <select class="box" id="timeline-year"><option value="">All years</option>${exact.map(y =>
+  const decades = [...new Set(exact.map(year => year.slice(0,3)+"0s"))]
+  const filtered = events.filter(e => (!params.topic || e.topic === params.topic) &&
+    (!params.entry || e.entry === params.entry || e.related?.includes(params.entry)) &&
+    (params.year ? e.date.includes(params.year) : !params.decade || e.date.includes(params.decade.slice(0,3))))
+  const url = fields => historyLink("timeline",{topic:params.topic,entry:params.entry,...fields})
+  return `<p>Project milestones, browser competition, ownership and support changes. Dates retain the precision of the evidence.</p>
+    <div class="links"><a href="${historyLink("graveyard")}">Browser graveyard</a>
+      <a href="${historyLink("timeline")}">Reset timeline</a><a href="downloads/history.json">Download history</a></div>
+    ${selected ? `<p>Related events · ${h(selected.name)}</p>` : ""}
+    <div class="chips">${["",...decades].map(d => `<a aria-current="${d === (params.decade || "") && !params.year}"
+    href="${url({decade:d})}">${d || "All dates"}</a>`).join("")}</div>
+    <div class="filter-grid"><label>Year <select class="box" id="timeline-year"><option value="">All years</option>${exact.map(y =>
       `<option ${params.year === y ? "selected" : ""}>${y}</option>`).join("")}</select></label>
-    <ol class="timeline">${filtered.map(e => `<li><strong>${h(e.date)}</strong><div><a class="more" href="${h(e.url)}">${h(e.event)} ↗</a>
-      <p>${h(e.note)}</p></div></li>`).join("")}</ol>
-    <div class="links"><a href="guide/browsers/graveyard/">Browser graveyard</a>
+    <label>Topic <select data-event-filter="topic"><option value="">All topics</option>${topics.map(t =>
+      `<option ${params.topic === t ? "selected" : ""}>${h(t)}</option>`).join("")}</select></label></div>
+    <p role="status">${filtered.length ? filtered.length+(filtered.length === 1 ? " event" : " events") : "No events match these filters."}</p>
+    <ol class="timeline">${filtered.map(e => `<li><strong>${h(e.date)}</strong><div>
+      <small>${h(e.topic || "Milestones")}</small><br><a class="more" href="${h(e.url)}">${h(e.event)} ↗</a>
+      <p>${h(e.note)}</p>
+      ${e.entry ? `<a class="more" href="${historyLink("graveyard",{entry:e.entry})}">Related history · ${h(entries.find(row => row.id === e.entry).name)}</a>` : ""}
+      ${e.company ? organizationLink(data.organizations,e.company) : ""}
+      ${(e.related || []).map(id => ` · <a href="${historyLink("graveyard",{entry:id})}">${h(entries.find(row => row.id === id).name)}</a>`).join("")}</div></li>`).join("")}</ol>
+    <div class="links"><a href="guide/browsers/graveyard/">Transition guide</a>
       <a href="guide/browsers/releases/">Release sources</a></div>`
+}
+
+function graveyard(data,records,params) {
+  const entries = data.graveyard || []
+  const rows = entries.filter(row => (!params.entry || row.id === params.entry) &&
+    (!params.engine || row.engine === params.engine) && (!params.kind || row.kind === params.kind))
+  const source = (url,label="Source") => `<a href="${h(url)}" rel="noreferrer">${h(label)} ↗</a>`
+  const product = id => `<a href="#resource/${h(id)}">${h(records.find(r => r.id === id)?.name || id)}</a>`
+  const facts = row => [
+    ["Version evidence",row.version],["Reason or context",row.reason]
+  ].filter(([,fact]) => fact).map(([title,[text,url]]) =>
+    `<p><strong>${title}</strong> · ${h(text)} ${source(url)}</p>`).join("")
+  return `<p>Explore retired browser editions, support deadlines and engine changes. A release gap alone cannot establish retirement.
+    Missing dates, reasons and final builds remain unverified. Reviewed ${h(data.historyReviewed || "date unavailable")}.</p>
+    <div class="links"><a href="${historyLink("graveyard")}">All transitions</a>
+      <a href="${historyLink("timeline",{topic:"Browser wars"})}">Browser wars</a>
+      <a href="#catalog?lifecycle=Historical">Historical catalog</a>
+      <a href="guide/browsers/graveyard/">Research guide</a><a href="downloads/history.json">Download history</a></div>
+    ${params.entry ? "" : `<div class="filter-grid">${[["engine","Historical engine"],["kind","Transition type"]].map(([key,label]) =>
+      `<label>${label}<select data-event-filter="${key}"><option value="">All</option>
+      ${[...new Set(entries.map(row => row[key]))].sort().map(v => `<option ${params[key] === v ? "selected" : ""}>${h(v)}</option>`).join("")}
+      </select></label>`).join("")}</div>`}
+    ${rows.length ? "" : "<p role='status'>No transitions match this selection.</p>"}
+    <div class="archive-list">${rows.map(row => `<article class="panel">
+      <small><time>${h(row.date)}</time> · ${h(row.kind)} · ${h(row.engine)}</small>
+      <h3><a href="${historyLink("graveyard",{entry:row.id})}">${h(row.name)}</a></h3>
+      <p>${h(row.note)} ${source(row.source)}</p>${facts(row)}
+      ${row.next ? `<p><strong>Transition</strong> · ${h(row.next[1])} ${source(row.next[2])} · ${product(row.next[0])}</p>` : ""}
+      <div class="links"><a href="${historyLink("timeline",{entry:row.id})}">Related events</a>
+      ${row.product ? `${product(row.product)}<a href="${historyLink("dna",{browser:row.product})}">Browser DNA</a>` : ""}
+      </div></article>`).join("")}</div>`
 }
 
 function tvEngines(rows, params) {
@@ -270,6 +321,8 @@ function dna(records, data, params) {
     <div class="links"><a href="#resource/${h(r.id)}">Product profile</a>
     ${r.github ? `<a href="${h(r.github)}">GitHub</a>` : ""}
     <a href="${h(r.guide)}">Field guide</a></div>
+    ${(data.graveyard || []).filter(item => item.product === r.id).map(item =>
+      `<p><a href="${historyLink("graveyard",{entry:item.id})}">Browser graveyard · ${h(item.name)}</a></p>`).join("")}
     ${tracked.length ? `<h3><a href="${h(link("ecosystem",{view:"releases",browser:r.id}))}">Release tracker</a></h3>
     <ul>${tracked.map(row => `<li>${h(row.label)} · ${h(row.version || "No observation")} · ${h(row.checked || "Awaiting check")}${row.stale || Date.now()-Date.parse(row.checked)>172800000 ? " · Stale" : ""}</li>`).join("")}</ul>` : ""}
     <h3>Rendering and JavaScript</h3>
@@ -339,7 +392,7 @@ export function ecosystem(db, data, params) {
     organizations(data.organizations, db.records, params.company) +
     (params.company ? "" : graph(view,data[view],params,db.records)) :
     view === "dna" ? dna(db.records,data,params) : view === "statistics" ? statistics(db) :
-    view === "tv" ? tvEngines(data.tv || [],params) : view === "releases" ? releaseTracker(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
+    view === "tv" ? tvEngines(data.tv || [],params) : view === "releases" ? releaseTracker(db,data,params) : view === "graveyard" ? graveyard(data,db.records,params) : view === "timeline" ? timeline(data,params) : graph(view,data[view],params,db.records)
   return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
     <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>
       `<a href="#ecosystem?view=${key}" ${key === view ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</nav>

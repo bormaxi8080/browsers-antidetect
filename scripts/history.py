@@ -60,8 +60,14 @@ def compile_history(data, records, timeline, organizations):
     for relation in organizations["relationships"]:
         for day, stage, note, url in relation["events"]:
             check_date(day, reviewed)
-            events.append(dict(date=day, event=stage, note=note, url=url,
-                               topic="Corporate history", company=relation["child"]))
+            company = relation["child"]
+            event = dict(date=day, event=stage, note=note, url=url,
+                         topic="Corporate history", company=company)
+            links = [row["id"] for row in data["entries"]
+                     if row["product"] in organizations["entities"][company]["products"]]
+            if links:
+                event["related"] = links
+            events.append(event)
     return {"reviewed": data["reviewed"], "entries": data["entries"],
             "timeline": sorted(events, key=chronological_key)}
 

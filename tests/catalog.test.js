@@ -281,3 +281,20 @@ test("DNA matches edition pairs, evidence dates and independent organization rol
   assert.ok(ids({kind:"runtime"}).includes("javascriptcore"))
   assert.ok(ids({publisher:"Microsoft",engine:"Blink"}).includes("microsoft-edge"))
 })
+
+test("the history download matches the public API and keeps product scope", async () => {
+  const {ecosystem} = await import("../web/ecosystem.js")
+  const history = JSON.parse(readFileSync("dist/downloads/history.json"))
+  const data = JSON.parse(readFileSync("dist/api/v1/ecosystem.json"))
+  for (const [key,value] of Object.entries(history)) assert.deepEqual(data[key],value)
+  for (const row of history.graveyard) {
+    const html = ecosystem({records},data,{view:"graveyard",entry:row.id})
+    assert.ok(html.includes(escapeHtml(row.name)))
+    assert.ok(html.includes(escapeHtml(row.source)))
+    assert.equal(html.includes("Reason or context"),Boolean(row.reason))
+    if (row.next) assert.ok(html.includes("#resource/"+row.next[0]))
+  }
+  const unknown = ecosystem({records},data,{view:"graveyard",entry:"<script>"})
+  assert.ok(unknown.includes("No transitions match"))
+  assert.ok(!unknown.includes("<script>"))
+})

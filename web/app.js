@@ -408,6 +408,8 @@ function detail(r) {
     ${country(r,true)}${platforms(r,true)}${extensionHosts(r,true)}${lifecycle(r,true)}
     <p>${editionNotice(r)}${h(d.summary)}</p>
     ${organizationLinks(connections.organizations,r.id)}
+    ${(connections.graveyard || []).filter(item => item.product === r.id).map(item =>
+      `<p><a href="${h(link("ecosystem",{view:"graveyard",entry:item.id}))}">Browser graveyard · ${h(item.name)}</a></p>`).join("")}
     ${connections.tv?.some(row => row.profile === r.id) ?
       `<p><a href="#ecosystem?view=tv&amp;browser=${h(r.id)}">TV engines by year</a></p>` : ""}
     ${connections.releaseEvents?.some(row => row.product === r.id) ?
@@ -455,7 +457,7 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>

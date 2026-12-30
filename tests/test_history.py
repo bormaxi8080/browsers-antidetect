@@ -21,6 +21,8 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(items["opera-presto"]["kind"], "Engine transition")
         self.assertEqual(items["kiwi"]["date"], "2025-01")
         self.assertIsNone(items["arc"]["reason"])
+        self.assertEqual([e["event"] for e in graph["timeline"] if "arc" in e.get("related", [])],
+                         ["Agreement announced", "Acquisition closed"])
         self.assertFalse(any(e["product"] == "bromite" for e in items.values()))
         self.assertEqual([e["date"] for e in graph["timeline"] if e.get("company") == "browser-company"],
                          ["2025-09-04", "2025-10-20"])
