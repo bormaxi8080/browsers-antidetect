@@ -28,7 +28,9 @@ let dark = read("dark", matchMedia("(prefers-color-scheme: dark)").matches) === 
 document.documentElement.dataset.theme = dark ? "dark" : "light"
 const pageSize = 12
 const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
-const back = () => route.startsWith("resource/") && params.view === "sources" ?
+const back = () => route.startsWith("resource/") && params.view === "privacy" ?
+  `<a class="back" href="${h(link("library",{...params,section:""}))}">${icon("arrow-left")} Back to evidence</a>` :
+  route.startsWith("resource/") && params.view === "sources" ?
   `<a class="back" href="${h(link("library",params))}">${icon("arrow-left")} Back to sources</a>` :
   route.startsWith("resource/") && params.view === "papers" ?
   `<a class="back" href="${h(link("library",{...params,section:""}))}">${icon("arrow-left")} Back to publications</a>` : `<a class="back" href="${h(link("catalog", {...params,section:""}))}">${icon("arrow-left")} Back to catalog</a>`
@@ -441,7 +443,7 @@ function detail(r) {
   const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
   const history = (db.changes || []).filter(s => s.changes[r.id])
-  const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages || r.automationConfigs,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
+  const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages || r.automationConfigs,privacy:r.privacyEvidence?.length || d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
     pricing:r.access?.length, releases:d.releases || d.channels,research:r.citation,sources:true,history:history.length}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
@@ -474,6 +476,7 @@ function detail(r) {
     ${r.icon.artwork === "provider" ? "<p>The icon identifies the provider or host. A separate component logo remains unverified.</p>" : ""}
     ${current === "sources" && r.icon.artwork === "readme" ? "<p>The thumbnail shows artwork from the project README. A standalone logo remains unverified.</p>" : ""}
     <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+    ${current === "privacy" && r.privacyEvidence ? evidencePanel(r) : ""}
     ${show("technical") && r.automationConfigs ? automationPanel(r) : ""}
     ${show("technical") && r.extensionPackages ? packagePanel(r) : ""}
     ${show("pricing") ? accessPanel(r) : ""}
@@ -569,7 +572,62 @@ function sourceLibrary() {
     ${cards || "<p>No listings match these filters.</p>"}`
 }
 
+const isLab = e => e.basis === "Lab observation"
+
+function evidenceItem(e) {
+  const fields = [["Platform or host",e.platform],["Build scope",e.build],["Fix reported",e.fix],
+    ["Event",e.event],["Reviewed",e.reviewed],["SHA-256",e.sha256]]
+  return `<div class="finding">
+    <div class="tags"><span>${h(e.topic)}</span><span>${h(e.basis)}</span></div>
+    <h4>${h(e.title)}</h4><p>${h(e.note)}</p>
+    <small>Evidence · ${h(e.strength)}</small>
+    <dl>${fields.filter(([,v]) => v).map(([key,v]) =>
+      `<dt>${key}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+    ${ext(e.source,"Evidence source")}</div>`
+}
+
+function evidencePanel(r) {
+  const normal = r.privacyEvidence.filter(e => !isLab(e))
+  const lab = r.privacyEvidence.filter(isLab)
+  return `<section><h2>Privacy &amp; supply chain</h2>
+    <a href="#library?view=privacy">Browse evidence across products</a>
+    ${normal.map(evidenceItem).join("")}
+    ${lab.length ? `<details ${params.lab === "yes" ? "open" : ""}><summary>Lab observations (${lab.length})</summary>
+      ${lab.map(evidenceItem).join("")}</details>` : ""}</section>`
+}
+
+function privacyLibrary() {
+  const all = db.records.flatMap(r => (r.privacyEvidence || []).map(e => ({r,e})))
+  const query = (params.q || "").trim().toLowerCase()
+  const filters = [["topic","Topic"],["basis","Source type"],["platform","Platform or host"]]
+  const rows = all.filter(({r,e}) => isLab(e) === (params.lab === "yes"))
+  const hits = rows.filter(({r,e}) => filters.every(([k]) => !params[k] || params[k] === e[k]) &&
+    [r.name,r.id,...Object.values(e)].join(" ").toLowerCase().includes(query))
+    .sort((a,b) => (b.e.event || "").localeCompare(a.e.event || "") ||
+      b.e.reviewed.localeCompare(a.e.reviewed) || a.r.name.localeCompare(b.r.name))
+  const page = pageOf(hits)
+  return `<h2>Privacy &amp; supply chain</h2>
+    <p>Each finding has a scope. Historical fixes are not recommended installation versions.
+    A recorded signature does not establish privacy. Missing evidence is not a safety rating.</p>
+    <div class="links"><a href="#library?view=privacy">Main review</a>
+      <a href="#library?view=privacy&amp;lab=yes">Lab observations</a>
+      <a href="#resource/cosign">Cosign</a><a href="#resource/slsa">SLSA</a>
+      <a href="downloads/privacy.json" download>Download all evidence</a></div>
+    <div class="filter-grid">${filters.map(([key,label]) =>
+      `<label>${label}<select class="box" data-paper="${key}"><option value="">All</option>
+      ${[...new Set(rows.map(({e}) => e[key]).filter(Boolean))].sort().map(v =>
+        `<option ${params[key] === v ? "selected" : ""}>${h(v)}</option>`).join("")}</select></label>`).join("")}</div>
+    <div class="toolbar"><h2 aria-live="polite">${params.lab === "yes" ? "Lab" : "Review"} · ${hits.length} findings</h2>
+      <a href="#library?view=privacy${params.lab === "yes" ? "&amp;lab=yes" : ""}">Reset filters</a></div>
+    ${hits.length ? slice(hits,page).map(({r,e}) =>
+      `<article class="panel evidence-card"><div class="row">${mark(r)}
+        <h3><a href="${h(link("resource/"+r.id,{...params,section:"privacy"}))}">${h(r.name)}</a></h3></div>
+        ${evidenceItem(e)}</article>`).join("") : "<p>No findings match these filters.</p>"}
+    ${pager(hits.length,page)}`
+}
+
 function library() {
+  if (params.view === "privacy") return privacyLibrary()
   if (params.view === "sources") return sourceLibrary()
   if (params.view === "papers") return paperLibrary()
   const hits = sectionsFor(sections, params.q)
@@ -584,7 +642,7 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","directories.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","privacy.json","directories.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
@@ -638,9 +696,10 @@ function render() {
     <p><a href="guide/research/glossary/">Browser glossary</a> · ${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
     <nav class="links" aria-label="Library views"><a href="#library">Field guide</a>
       <a href="#library?view=papers">Publications (${db.records.filter(r => r.citation).length})</a>
-      <a href="#library?view=sources">External sources</a></nav>
+      <a href="#library?view=sources">External sources</a>
+      <a href="#library?view=privacy">Privacy &amp; supply chain</a></nav>
     ${params.view === "papers" ? citationDownloads() : ""}
-    ${input(params.q,params.view === "papers" ? "Search by title, author, affiliation, DOI or method…" : params.view === "sources" ? "Search directories, products or review notes…" : "Search every guide section…")}<div id="results">${library()}</div></section>`
+    ${input(params.q,params.view === "papers" ? "Search by title, author, affiliation, DOI or method…" : params.view === "privacy" ? "Search products, CVEs, builds or SHA-256…" : params.view === "sources" ? "Search directories, products or review notes…" : "Search every guide section…")}<div id="results">${library()}</div></section>`
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "changes") $("#main").innerHTML = changesPage()

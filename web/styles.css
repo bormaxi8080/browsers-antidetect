@@ -451,3 +451,9 @@ main.directory dd {margin:0;font-weight:600}
 .source-review ul{padding:0;list-style:none}
 .source-review li{padding-top:12px;border-top:1px solid var(--line)}
 .source-review strong{display:inline-block;min-width:6em;text-transform:capitalize}
+
+.evidence-card{margin-block:16px}
+.finding{overflow-wrap:anywhere;border-top:1px solid var(--line);margin-block:16px;padding-block:16px}
+.finding h4{margin-block:12px 0;font-size:1.1rem}
+.finding dl{margin:10px 0 16px}
+.evidence-card h3{margin:0;min-width:0;overflow-wrap:anywhere}
