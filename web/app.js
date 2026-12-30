@@ -379,6 +379,38 @@ function profileHistory(r, history, expanded) {
     </section>`
 }
 
+const packageFields = [
+  ["Identifier", e => e.identifier], ["Store slug", e => e.slug],
+  ["Publisher", e => e.publisher], ["Required APIs", e => e.required.join(", ") || "None declared"],
+  ["Required hosts", e => e.requiredHosts.join(", ") || "None declared"],
+  ["Optional APIs", e => e.optional.join(", ") || "None declared"],
+  ["Optional hosts", e => e.optionalHosts.join(", ") || "None declared"],
+  ["Reviewed", e => e.reviewed]
+]
+
+function packageCell(e) {
+  if (!e) return "Not verified"
+  return ext(e.listing,e.distribution) + " · " + h(e.version) + " · MV" + e.manifest +
+    "<br>" + (e.policy ? ext(e.policy,"Privacy policy") : "Policy not verified")
+}
+
+function packageTable(rows) {
+  const fields = packageFields.filter(([name,value]) => name !== "Store slug" || rows.some(e => e && value(e)))
+  return fields.map(([label,value]) => '<tr><th scope="row">' + label + "</th>" +
+    rows.map(e => "<td>" + h(e && value(e) || "Not verified") + "</td>").join("") + "</tr>").join("")
+}
+
+function packagePanel(r) {
+  const editions = Object.entries(r.extensionPackages)
+  return '<section class="packages"><h2>Extension packages</h2>' +
+    '<p>Manifest declarations at review time. Optional access needs a separate grant. These lists do not show actual use or all content script matches. Only reviewed builds appear here.</p>' +
+    '<div class="table-wrap" role="region" aria-label="Package comparison" tabindex="0"><table><thead><tr><th scope="col">Field</th>' +
+    editions.map(([host,e]) => '<th scope="col">' + h(host) + "<br>" + packageCell(e) + "</th>").join("") +
+    "</tr></thead><tbody>" + packageTable(Object.values(r.extensionPackages)) + "</tbody></table></div>" +
+    "<details><summary>Package SHA-256</summary>" + editions.map(([host,e]) =>
+      "<p>" + h(host) + " · <code>" + h(e.sha256) + "</code></p>").join("") + "</details></section>"
+}
+
 function detail(r) {
   if (!r) return empty("Unknown resource")
   const d = r.details
@@ -396,7 +428,7 @@ function detail(r) {
   const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
   const history = (db.changes || []).filter(s => s.changes[r.id])
-  const sections = {overview:true,technical:tech.length || d.variants,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
+  const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
     pricing:r.access?.length, releases:d.releases || d.channels,research:r.citation,sources:true,history:history.length}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
@@ -428,6 +460,7 @@ function detail(r) {
     ${r.icon.artwork === "provider" ? "<p>The icon identifies the provider or host. A separate component logo remains unverified.</p>" : ""}
     ${current === "sources" && r.icon.artwork === "readme" ? "<p>The thumbnail shows artwork from the project README. A standalone logo remains unverified.</p>" : ""}
     <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+    ${show("technical") && r.extensionPackages ? packagePanel(r) : ""}
     ${show("pricing") ? accessPanel(r) : ""}
     ${show("sources") ? identity(r) : ""}
     ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
@@ -718,6 +751,13 @@ function comparePage() {
       <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button></th>`).join("")}</tr></thead>
     <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r =>
       `<td>${h(value(r) || r.quality?.[comparisonKeys[key]] || "Not reviewed")}</td>`).join("")}</tr>`).join("")}
+      ${rows.some(r => r.extensionPackages) ? '<tr><th scope="row">Repository</th>' +
+        rows.map(r => "<td>" + (r.github ? ext(r.github,"GitHub") : "Not verified") + "</td>").join("") + "</tr>" +
+        ["Chrome","Firefox"].filter(host => rows.some(r => r.extensionPackages?.[host])).map(host => {
+          const entries = rows.map(r => r.extensionPackages?.[host])
+          return '<tr><th scope="row">' + host + " package</th>" + entries.map(e =>
+            "<td>" + packageCell(e) + "</td>").join("") + "</tr>" + packageTable(entries)
+        }).join("") : ""}
       ${rows.some(r => r.access?.length) ? `<tr><th scope="row">Pricing &amp; access</th>${rows.map(r =>
         `<td>${r.access?.length ? r.access.map(p => `<p>${h(planSummary(p))} · ${h(p.scope)} · ${ext(p.source,p.reviewed)}</p>`).join("") : "Not reviewed"}</td>`).join("")}</tr>` : ""}
       ${rows.some(r => r.details.advisory) ? `<tr><th scope="row">Advisory</th>${rows.map(r =>

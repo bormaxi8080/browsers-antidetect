@@ -1992,3 +1992,31 @@ test("BSD platforms and the Camino archive lead to standalone profiles", async (
   await expect(page.locator(".archive-list article")).toHaveCount(1)
   await expect(page.locator(".archive-list")).toContainText("Camino for Mac")
 })
+
+test("manifest filters and IDs resolve one host at a time", async ({page}) => {
+  const id = "mpiodijhokgodhhofbcjdecpffjipkle"
+  await page.goto("./#catalog?group=extensions&host=Firefox&manifest=MV3&q=" + id)
+  await expect(page.locator(".card")).toHaveCount(0)
+  await page.goto("./#catalog?group=extensions&host=Chrome&manifest=MV3&q=" + id)
+  await expect(page.locator(".card h3")).toHaveText("SingleFile")
+  await page.locator(".card h3 a").click()
+  const table = page.getByRole("region",{name:"Package comparison"})
+  await expect(table.locator("thead th").nth(1)).toContainText("MV3")
+  await expect(table.locator("thead th").nth(2)).toContainText("MV2")
+  await expect(table.getByRole("link",{name:"Privacy policy"})).toHaveCount(2)
+  await expect(table).toContainText("<all_urls>")
+  await page.setViewportSize({width:375,height:812})
+  await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
+  await page.goto("./resources/single-file/")
+  await expect(page.locator("main")).toContainText(id)
+  await expect(page.locator("main")).toContainText("Firefox · 1.52.0 · MV2")
+})
+
+test("extension comparison keeps unreviewed hosts distinct", async ({page}) => {
+  await page.goto("./#compare?ids=single-file,sidebery")
+  const region = page.getByRole("region",{name:"Comparison"})
+  const chrome = region.getByRole("row").filter({hasText:"Chrome package"})
+  await expect(chrome.locator("td").last()).toHaveText("Not verified")
+  await expect(region).toContainText("Firefox package")
+  await expect(region.getByRole("link",{name:"GitHub",exact:false}).first()).toBeVisible()
+})

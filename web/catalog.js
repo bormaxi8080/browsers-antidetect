@@ -24,7 +24,8 @@ export function matches(text, query = "") {
 export function select(records, params, saved) {
   const items = records.filter(r =>
     accepts(r, params) && (!params.group || r.group === params.group) && (!params.saved || saved.has(r.id)) &&
-    matches([r.name, r.category, r.id, ...r.aliases || [], r.engine, r.license, r.status,
+    matches([r.name, r.category, r.id, ...r.aliases || [],
+      ...Object.values(r.extensionPackages || {}).flatMap(e => [e.identifier,e.slug,e.publisher]), r.engine, r.license, r.status,
       labels[r.group][0], ...Object.values(r.details), JSON.stringify(r.details.variants || []),
       ...Object.values(r.profileFacts || {}).map(f => f.value), ...Object.values(r.citation || {})].join(" "), params.q))
   const rank = r => featured.includes(r.id) ? featured.indexOf(r.id) : featured.length
@@ -50,7 +51,7 @@ export const useCases = [
   ["browser", "Choose a browser", "Compare desktop and mobile editions by platform and engine. Historical entries have a separate route.",
     r => r.group === "browsers" && !historical(r)],
   ["privacy", "Research privacy", "Check storage, fingerprinting research and privacy notices. A match is not a safety rating.",
-    r => r.details.advisory || category("Privacy and storage","Privacy research")(r) || r.group === "publications" && /fingerprinting|fp-|shape-shifter/.test(r.id)],
+    r => r.details.advisory || category("Privacy","Privacy and storage","Privacy research")(r) || r.group === "publications" && /fingerprinting|fp-|shape-shifter/.test(r.id)],
   ["engines", "Explore engines", "Find engine documentation and embedded runtimes. Host applications can use different runtime versions.",
     category("Engine documentation","Embedded Runtimes")],
   ["automation", "Automate browsers", "Compare frameworks, protocols and remote automation. Check platform support before choosing a tool.",
@@ -60,7 +61,7 @@ export const useCases = [
   ["extraction", "Extract web data", "Find crawlers, parsers and data services. HTTP clients alone do not render pages.",
     r => r.group === "scraping" && r.category !== "Screenshot service"],
   ["capture", "Capture pages", "Compare screenshots, web archives and evidence tools. Archive lookup depends on prior captures.",
-    r => category("Screenshot service","Screenshot API","Research capture","Web archive","Archive lookup")(r) || r.id === "stillio"],
+    r => category("Archiving","Evidence capture","Screenshot service","Screenshot API","Research capture","Web archive","Archive lookup")(r) || r.id === "stillio"],
   ["monitoring", "Monitor changes", "Track page changes. Check scheduling and alert options with each provider.",
     category("Change monitoring")],
   ["cloud", "Run remote browsers", "Explore remote sessions and hosted agents. Some tools require your own infrastructure.",
@@ -95,7 +96,7 @@ export const facets = {
   kioskType:"Kiosk deployment",
   renderingMode:"Rendering mode", handheldType:"Handheld application", consoleType:"Console type", deviceMaker:"Device manufacturer", deviceFamily:"Device family", integration:"Integration type",
   artwork:"Card artwork", badge:"Documented badge",
-  hostApp:"Host application", host:"Extension browser", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
+  hostApp:"Host application", host:"Extension browser", manifest:"Extension manifest", country:"Publisher or origin country", countryBasis:"Country evidence", lifecycle:"Lifecycle", coverage:"Field coverage", platform:"Platform", engine:"Engine", runtime:"JavaScript runtime", model:"Source model",
   publisher:"Publisher or project", channel:"Release channel", storage:"Profile storage",
   license:"Repository license", status:"Status", github:"GitHub repository", category:"Specialty"
 }
@@ -123,6 +124,7 @@ function values(r, key) {
     const states = Object.values(r.quality || {})
     return states.length ? [states.some(v => v === "Unknown" || v === "Not reviewed") ? "Has gaps" : "Complete"] : []
   }
+  if (key === "manifest") return Object.values(r.extensionPackages || {}).map(e => "MV" + e.manifest)
   if (key === "host") return d.extensionHosts || []
   if (key === "lifecycle") return d.lifecycle || []
   if (key === "github") return [r.github ? "Linked" : "No link"]
@@ -154,6 +156,7 @@ export function editionMatch(r, p) {
 }
 
 function accepts(r, p) {
+  if (p.host && p.manifest && "MV" + r.extensionPackages?.[p.host]?.manifest !== p.manifest) return false
   if (accessKeys.some(key => p[key]) && !matchingPlans(r,p).length) return false
   if (p.qualityField && p.fieldStatus && r.fieldStatus?.[p.qualityField] !== p.fieldStatus) return false
   if (p.since && r.reviewed < p.since) return false

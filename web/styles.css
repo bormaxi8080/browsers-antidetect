@@ -433,3 +433,8 @@ main.directory dd {margin:0;font-weight:600}
 .channel-history summary{cursor:pointer;color:var(--green);font-weight:650}
 .channel-history li{margin-bottom:6px}
 @media(max-width:480px){.release-month{gap:2px;font-size:14px}.release-month strong{font-size:12px}}
+
+.packages,.compare-view td{overflow-wrap:anywhere}
+.packages th:first-child{min-width:105px}
+.packages th a,.packages td a{color:var(--green)}
+.packages summary{cursor:pointer}

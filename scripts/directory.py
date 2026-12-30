@@ -244,6 +244,19 @@ def profile(data, row):
                   ("License notes", d.get("licenseNote")), ("Channels", d.get("channels")),
                   ("Profile storage", d.get("storage")), ("Status", row["status"]),
                   ("Reviewed", row["reviewed"])])
+    if row.get("extensionPackages"):
+        body += "<h2>Extension packages</h2><p>Declared permissions only. Actual use is unverified.</p>"
+        for host, e in row["extensionPackages"].items():
+            body += f"<h3>{esc(host)} · {esc(e['version'])} · MV{e['manifest']}</h3>"
+            body += link(e["listing"], e["distribution"]) + " · "
+            body += link(e["policy"], "Privacy policy") if e["policy"] else "Policy not verified"
+            body += facts([("Identifier", e["identifier"]), ("Store slug", e.get("slug")),
+                           ("Publisher", e["publisher"] or "Not verified"),
+                           ("Required APIs", e["required"] or "None declared"),
+                           ("Required hosts", e["requiredHosts"] or "None declared"),
+                           ("Optional APIs", e["optional"] or "None declared"),
+                           ("Optional hosts", e["optionalHosts"] or "None declared"),
+                           ("Reviewed", e["reviewed"]), ("SHA-256", e["sha256"])])
     if d.get("getRedirects"):
         body += "<h2>HTTP client defaults</h2>" + facts([(label, d[k]) for k, label in HTTP_FIELDS.items()])
     if d.get("extractionWorkflow"):
