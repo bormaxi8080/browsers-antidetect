@@ -457,3 +457,10 @@ main.directory dd {margin:0;font-weight:600}
 .finding h4{margin-block:12px 0;font-size:1.1rem}
 .finding dl{margin:10px 0 16px}
 .evidence-card h3{margin:0;min-width:0;overflow-wrap:anywhere}
+
+.database{overflow-wrap:anywhere}
+.database .files img{display:block;background:white;object-fit:contain;border-radius:6px;margin-bottom:12px;padding:3px}
+.database .files .item{display:block}
+.database .item.row{display:flex;justify-content:flex-start;gap:14px}
+.database .row div{min-width:0}
+.database .row h3{margin:3px 0}

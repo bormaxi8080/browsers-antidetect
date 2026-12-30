@@ -641,9 +641,65 @@ function library() {
     }).join("")}${pager(hits.length,page)}`
 }
 
+function membersAt(version) {
+  const ids = new Set(index.keys())
+  for (const release of db.changes) {
+    if (release.version === version) break
+    for (const [key,delta] of Object.entries(release.changes)) {
+      if (delta.kind === "added") ids.delete(key)
+      if (delta.kind === "removed") ids.add(key)
+    }
+  }
+  return ids
+}
+
+function databasePage() {
+  const versions = [...db.changes.map(c => c.version),db.changes.at(-1).base.slice(1)]
+  const from = versions.includes(params.from) ? params.from : "1.85.0"
+  const to = versions.includes(params.to) ? params.to : db.version
+  const before = membersAt(from), after = membersAt(to)
+  const added = [...after].filter(k => !before.has(k)).sort()
+  const removed = [...before].filter(k => !after.has(k)).sort()
+  const diff = [...added,...removed]
+  const page = pageOf(diff)
+  const picker = (key,label,value) => `<label>${label}<select data-snapshot="${key}">
+    ${versions.map(v => `<option value="${h(v)}" ${v === value ? "selected" : ""}>v${h(v)}</option>`).join("")}</select></label>`
+  return `<section class="wrap inner database">
+    <a class="back" href="#downloads">${icon("arrow-left")} Downloads</a>
+    <h1>Browser Intelligence Database</h1>
+    <p>v${h(db.version)} · ${db.records.length} resources · ${versions.length} membership snapshots</p>
+    <div class="files">
+      <a class="item" href="api/v2/catalog.sqlite" download><img src="assets/sqlite.svg" width="92" height="44" alt="">
+        <strong>Download SQLite</strong><p>Query products, findings, field quality and release membership offline.</p></a>
+      <a class="item" href="api/v2/database.json" download><img src="assets/json.gif" width="44" height="44" alt="">
+        <strong>Download JSON v2</strong><p>Look up a resource by stable ID and read its grouped fields.</p></a>
+    </div>
+    <div class="links"><a href="api/v2/index.json">API v2</a><a href="api/v2/schema.json">Schema</a>
+      <a href="api/v2/mapping.json">Field mapping</a><a href="api/v2/checksums.json">SHA-256</a>
+      <a href="api/v2/audit.json">Quality audit</a>
+      ${ext(repo+"/blob/main/MIGRATION.md","Migration guide")}</div>
+    <h2>Full product snapshots</h2>
+    <p>These files use API v1 fields for direct comparison. Historical IDs alone do not describe older product features.</p>
+    <div class="links">${[...new Set(["1.99.0",db.version])].map(v =>
+      `<a href="api/v2/snapshots/${h(v)}.json" download>v${h(v)} JSON</a>`).join("")}
+      <a href="api/v2/membership.json" download>All membership lists</a></div>
+    <h2>Compare release membership</h2>
+    <p>Compare two sets of IDs in either direction. Links open current profiles. See <a href="#changes">field changes</a> for edits to existing records.</p>
+    <div class="filter-grid snapshot-picker">${picker("from","From",from)}${picker("to","To",to)}</div>
+    <p class="snapshot-total" aria-live="polite">${before.size} → ${after.size} resources · ${added.length} added · ${removed.length} removed</p>
+    ${slice(diff,page).map(key => {
+      const r = index.get(key)
+      return `<div class="item row">${r ? mark(r) : ""}<div><small>${after.has(key) ? "Added" : "Removed"} · ${h(key)}</small>
+        ${r ? `<h3><a href="#resource/${h(key)}">${h(r.name)}</a></h3>` : ""}</div></div>`
+    }).join("") || "<p>Both releases contain the same IDs.</p>"}${pager(diff.length,page)}
+    </section>`
+}
+
 function downloads() {
   const files = ["catalog.json","privacy.json","directories.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
-  return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
+  return `<section class="wrap inner">${back()}<h1>Downloads</h1>
+    <a class="item" href="#database"><strong>Browser Intelligence Database</strong>
+      <p>Download SQLite or JSON, compare releases and migrate from API v1.</p></a><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
     <p><a href="#pricing">Pricing &amp; access</a></p>
@@ -705,6 +761,7 @@ function render() {
   else if (route === "changes") $("#main").innerHTML = changesPage()
   else if (route === "pricing") $("#main").innerHTML = pricingPage()
   else if (route === "quality") $("#main").innerHTML = qualityPage()
+  else if (route === "database") $("#main").innerHTML = databasePage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
   else if (route.startsWith("resource/")) {
     const id = route.slice("resource/".length)
@@ -955,6 +1012,10 @@ function setup() {
     }
   })
   document.addEventListener("change", e => {
+    if (e.target.dataset.snapshot) {
+      const form = e.target.closest(".snapshot-picker")
+      location.hash = link("database",Object.fromEntries([...form.querySelectorAll("select")].map(s => [s.dataset.snapshot,s.value])))
+    }
     if (e.target.dataset.paper) location.hash = go({[e.target.dataset.paper]:e.target.value})
     if (e.target.id === "group") location.hash = go({group:e.target.value})
     if (e.target.dataset.eventFilter) {

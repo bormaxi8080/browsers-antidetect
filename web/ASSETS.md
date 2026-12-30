@@ -439,3 +439,5 @@ Google Research source pages use the official 128 px Google mark already reviewe
 The six directory marks in `assets/discovery/` identify sources. Their original URLs and SHA-256 digests are recorded in `data/discovery/directories.json`. Product artwork uses the separate icon registry. Rich Results Test uses the Search Console mark and MarkItDown MCP uses Microsoft's account image.
 
 SLSA and Sigstore use the official project account images. The Sigstore mark identifies the parent project of Cosign. See the icon registry for source URLs and digests.
+
+The database download links identify formats with the original [SQLite banner](https://sqlite.org/images/sqlite370_banner.svg) and [JSON logo](https://www.json.org/img/json160.gif). Both images are local, static and unmodified. The projects do not endorse this catalog.

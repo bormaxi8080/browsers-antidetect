@@ -38,6 +38,7 @@
   "web/assets/globe.svg": "9d3b638257be79eca93bf9fb0fb8f65dff13f2ab71ceaf788157599e0153ee22",
   "web/assets/hyperagent-LICENSE.txt": "8f86997eb738a1d16ff5bb242c5ff8fb8a69dcd73a0424f04499dd987b0611f0",
   "web/assets/icons.svg": "f2b29876bde940adf2f99e364c5b66a574317b2111bb6fe8a929fa90638a7533",
+  "web/assets/json.gif": "0f86c80ce5fa855c9e3e0b08accf5080db4d78993c9f5710c3a10f104b2ff94f",
   "web/assets/kiwi-LICENSE.txt": "9961b7426d43e1b2f69756e9c734c3dc818afaa6d13c2cc7ed5de84aa5b4da70",
   "web/assets/lucide-LICENSE.txt": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
   "web/assets/madify-LICENSE.txt": "a5f6cbc4da03b9f73b96fa97403885fe915f5eb408223142277dc0f4ce63a72c",
@@ -515,5 +516,6 @@
   "web/assets/marks/scraping/zyte.png": "992a1fd5cfce631443e74f0787720e22a4969f9228247710ad9152df5af38d0b",
   "web/assets/platforms.svg": "e0cc023656ddce7b9052a52fd5ab8ce62c70cd34fb9a80c070875543920109ac",
   "web/assets/rom-LICENSE.txt": "8a9bbceb93602dfb736d08c6a1a9133bf9304f132c9c3d4f393a189f58928ddb",
+  "web/assets/sqlite.svg": "462c4ce8229b585dd6880cd308b121d9de63eb619db05e469598594e80d7b151",
   "web/brand.svg": "58a87c8e5b197952de7a0b67feb8c51484172fc4f25266d59a53598ed4cdf177"
 }
