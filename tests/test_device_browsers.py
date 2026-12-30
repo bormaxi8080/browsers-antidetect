@@ -465,3 +465,19 @@ class DeviceBrowserTests(unittest.TestCase):
                               details["sources"])
         self.assertFalse(any("v=7.2.1" in url for url in details["sources"]))
         self.assertIn("also clears cookies", details["sessionControl"])
+
+    def test_classic_browser_trial_is_not_the_basic_or_lite_package(self):
+        import json
+        captures = json.loads((catalog.ROOT / "reports/2026-12-30/kioware-classic.json").read_text())
+        groups = set()
+        for entry in captures:
+            if "cat=KWClassic" not in entry["source"]:
+                continue
+            browser = "kwb=true" in entry["source"]
+            groups.add(browser)
+            trials = [(p["edition"], p["version"], p["displaySize"]) for p in entry["advertisedTrials"]]
+            if browser:
+                self.assertEqual(trials, [("Browser", "7.3.0", "9.1 MB")])
+            else:
+                self.assertEqual(trials, [("Lite", "7.7.0", "11.8 MB"), ("Basic/Full", "7.7.0", "14.1 MB")])
+        self.assertEqual(groups, {True, False})

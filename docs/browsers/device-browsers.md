@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The Windows trial page lists 7.7.0 for Lite and Basic/Full. Final builds are unconfirmed. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. Archived Windows pages list 7.7.0 for Lite and Basic/Full as two downloads. Lite is 11.8 MB and Basic/Full share a 14.1 MB package. Final builds are unconfirmed. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -753,6 +753,17 @@ The [July 2015 policy](https://www.kioware.com/original_kioware_for_windows_now_
 | [May 1, 2022 · Windows history](https://arquivo.pt/noFrame/replay/20220501194935id_/https://m.kioware.com/Windows/Version_History) | The destination describes importing Classic XML settings into the newer Windows client. | The importer entry supplies no Classic installer version or factory settings. |
 
 Common Crawl captured the original www trial listing separately from the mobile responses above. The download buttons submitted a form. No executable was recovered or run.
+
+#### Identifying the Windows trial packages
+
+The [dated captures](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) separate two similar download pages. In March 2019, the Classic page listed two Windows trials. The page with the extra `kwb=true` parameter listed a different product, **KioWare Classic Browser 7.3.0** (9.1 MB). The same distinction appears in early 2021.
+
+| Windows trial | Version | Advertised size | Documentation |
+| --- | --- | --- | --- |
+| Lite | 7.7.0 | 11.8 MB | [KioWareLiteSetup.exe](https://account.kioware.com/docs.aspx?u=manualinstallation.html&p=1&v=7.7.0&t=2) |
+| Basic and Full | 7.7.0 | 14.1 MB | [KioWareSetup.exe](https://account.kioware.com/docs.aspx?u=manualinstallation.html&p=1&v=7.7.0&t=4) |
+
+The links open installation chapters. The filenames come from those manuals and the sizes are rounded values from the trial listings. Neither field uniquely identifies a file.
 
 #### Finding the original Lite manual
 

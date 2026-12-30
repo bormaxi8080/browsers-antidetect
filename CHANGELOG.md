@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.69.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.69.0) · 2026-12-30
+
+- Distinguish the two Classic 7.7.0 trial packages from the separate Classic Browser download.
+
 ## [1.68.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.68.0) · 2026-12-30
 
 - Link the original KioWare Classic manuals and document the relationship between cache and cookie removal.

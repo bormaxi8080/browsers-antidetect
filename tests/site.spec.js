@@ -1310,3 +1310,9 @@ test("Classic comparison qualifies the scope of the 7.2.1 fix", async ({page}) =
   await expect(table).toContainText("7.7.0")
   await expect(table).toContainText("7.2.1")
 })
+
+test("Classic groups Basic and Full under one trial download", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  await expect(page.locator("main")).toContainText("Basic/Full share a 14.1 MB package")
+  await expect(page.locator("main")).not.toContainText("9.1 MB")
+})

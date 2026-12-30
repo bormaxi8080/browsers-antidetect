@@ -37,7 +37,19 @@
     "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-05/segments/1579250604397.40/warc/CC-MAIN-20200121132900-20200121161900-00389.warc.gz",
     "offset": 944604687,
     "length": 8081,
-    "recordSha256": "a9edcf87ab04874bc3ce66a6ad44f1b189ed0a2b01a82de61090d9deeeabecae"
+    "recordSha256": "a9edcf87ab04874bc3ce66a6ad44f1b189ed0a2b01a82de61090d9deeeabecae",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
   },
   {
     "source": "https://m.kioware.com/classic-windows/version_history",
@@ -91,5 +103,105 @@
     "length": 790,
     "recordSha256": "ff40bcdb2bb4ada326130b15be7675cb74ccc2a0323979c2c34caabcc4c593a0",
     "location": "/docs.aspx?u=introduction.html&p=1&v=7.7.0&t=2"
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2019-03-21T13:18:03Z",
+    "record": "<urn:uuid:695d1d55-09f0-437e-9546-667cd6570f3d>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912202523.0/warc/CC-MAIN-20190321112407-20190321134407-00389.warc.gz",
+    "offset": 802756162,
+    "length": 8096,
+    "recordSha256": "b9ca97f952a347b529abbcbe47b8c75f34523160de9c368047040a92f50b5552",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic&kwb=true",
+    "captured": "2019-03-23T15:17:19Z",
+    "record": "<urn:uuid:c5dbc7d6-f1e2-42c5-8db2-cc322b7909c1>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912202872.8/warc/CC-MAIN-20190323141433-20190323163433-00406.warc.gz",
+    "offset": 818090746,
+    "length": 7532,
+    "recordSha256": "e7c4f460c5aded166940ed3ebeb12c841f3a02a618eaf17be4ecdc0f1e286d3b",
+    "advertisedTrials": [
+      {
+        "edition": "Browser",
+        "version": "7.3.0",
+        "displaySize": "9.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2020-12-05T18:48:39Z",
+    "record": "<urn:uuid:a2ddc3a9-c87a-4487-92b6-31e9982ca432>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-50/segments/1606141748276.94/warc/CC-MAIN-20201205165649-20201205195649-00389.warc.gz",
+    "offset": 721807331,
+    "length": 8080,
+    "recordSha256": "430c6f9b8908b2bd67a905674d0920b36092fe772322edb76b240370393a22d9",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2021-03-05T02:42:21Z",
+    "record": "<urn:uuid:c3bcc1a9-54d9-4d56-a9dc-e129a75d7f1c>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-10/segments/1614178369553.75/warc/CC-MAIN-20210304235759-20210305025759-00069.warc.gz",
+    "offset": 826194046,
+    "length": 8079,
+    "recordSha256": "7ed4469da3fb07300d1609a6d906d6b2842fdc204f56abad5014267f1b3638f4",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic&kwb=true",
+    "captured": "2021-04-14T15:19:10Z",
+    "record": "<urn:uuid:e7614de9-074d-4645-8ca0-ff40356cfff2>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-17/segments/1618038077818.23/warc/CC-MAIN-20210414125133-20210414155133-00406.warc.gz",
+    "offset": 961143737,
+    "length": 7520,
+    "recordSha256": "1be0799f944eaf584a2a3623de12cda756cd5edddfd03d7ed57facbc4eed541f",
+    "advertisedTrials": [
+      {
+        "edition": "Browser",
+        "version": "7.3.0",
+        "displaySize": "9.1 MB"
+      }
+    ]
   }
 ]
