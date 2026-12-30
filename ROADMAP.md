@@ -106,3 +106,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.74.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.74.0) | Embedded & Device Browsers | Distinguish Classic Remote Monitoring licensing from the Full feature and document printer output, monitoring and retraction. |
 | [1.75.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.75.0) | Discovery | Compare 102 CrawlRoute entries with the catalog and publish the evidence and review queue separately. |
 | [1.76.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.76.0) | Cloud Browsers | Add 12 cloud browser and rendering services with original icons and scoped repository references. |
+| [1.77.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.77.0) | AI Browser Agents | Add five AI browser tools and distinguish integrations, supported browsers and migration guidance in Browser DNA. |

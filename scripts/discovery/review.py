@@ -18,8 +18,6 @@ COVERED = {
     "selenium": ("Selenium", "selenium.dev", "selenium-webdriver", "https://www.selenium.dev/documentation/webdriver/"),
 }
 RELATED = {
-    "browser-use": ("browser-harness", "Agent versus browser harness"),
-    "browser-use-cloud": ("browser-harness", "Hosted service versus harness"),
     "context-dev": ("blood-browser", "Service versus browser project"),
     "scrapegraphai": ("scrapegraphai", "Hosted API versus library"),
     "playwright-python": ("playwright", "Language documentation"),

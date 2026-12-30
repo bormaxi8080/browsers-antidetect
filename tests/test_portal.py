@@ -58,7 +58,7 @@ class PortalTests(unittest.TestCase):
     def test_dna_evidence(self):
         records = portal.dataset()["records"]
         edges = portal.ecosystem(records)["dna"]
-        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition", "engine", "successor", "integration"})
+        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition", "engine", "successor", "integration", "target", "migration"})
         edge = edges[0]
         for patch in ({}, {"parent": "missing"}, {"child": edge["parent"]},
                       {"source": "http://example.org"}, {"kind": "owns"}, {"reviewed": "unknown"}):
@@ -74,6 +74,30 @@ class PortalTests(unittest.TestCase):
                       dict(child="browserbase"), dict(scope=" ")):
             with self.assertRaises(ValueError):
                 portal.validate_dna([dict(example, **patch)], records)
+
+    def test_agent_dna_and_component_scope(self):
+        records = portal.dataset()["records"]
+        by_id = {r["id"]: r for r in records}
+        edges = portal.ecosystem(records)["dna"]
+        indexed = {(e["parent"], e["child"]): e for e in edges}
+        for parent, child, kind in [
+            ("browser-harness-js", "browser-use", "migration"),
+            ("browser-harness", "browser-use", "integration"),
+            ("browser-use-cloud", "browser-use", "integration"),
+            ("browserbase", "stagehand", "integration"),
+            ("stagehand", "browserbase-mcp-example", "integration"),
+            ("playwright", "notte", "integration"),
+            ("chromium", "clawengine", "target"),
+        ]:
+            edge = indexed[parent, child]
+            self.assertEqual(edge["kind"], kind)
+            self.assertIn(edge["source"], [by_id[parent]["github"], by_id[child]["website"], by_id[child]["github"],
+                                           *by_id[child]["details"]["sources"]])
+        self.assertEqual(by_id["notte"]["license"], "SSPL-1.0")
+        self.assertEqual(by_id["notte"]["details"]["model"], "Source available")
+        self.assertIsNone(by_id["browser-use-cloud"]["license"])
+        self.assertNotEqual(by_id["browser-use-cloud"]["github"], by_id["browser-use"]["github"])
+        self.assertEqual(by_id["browserbase-mcp-example"]["status"], "archived")
 
     def test_reject_unparsed_new_relationships(self):
         with self.assertRaises(ValueError):

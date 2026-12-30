@@ -1386,3 +1386,26 @@ test("cloud infrastructure cards and details keep the same local marks", async (
     await image.evaluate(el => el.decode())
   }
 })
+
+test("agent profiles link to scoped DNA evidence with local icons", async ({page}) => {
+  for (const [id, evidence] of [
+    ["browser-use", "recommended migration path from"],
+    ["browser-use-cloud", "Managed Chrome connection"],
+    ["notte", "Local browser framework"],
+    ["clawengine", "One supported OpenClaw browser option"],
+    ["stagehand", "Optional hosted browser in Stagehand v4"]
+  ]) {
+    await page.goto("./#resource/" + id)
+    const mark = page.locator('.panel img[data-mark="' + id + '"]')
+    await expect(mark).toHaveAttribute("src", "assets/marks/automation/" + id + (id === "browser-use-cloud" ? ".ico" : ".png"))
+    await mark.evaluate(el => el.decode())
+    await page.getByRole("link", {name:"Browser DNA"}).click()
+    await expect(page.locator("#dna-browser")).toHaveValue(id)
+    await expect(page.locator(".panel")).toContainText(evidence)
+    await expect(page.locator(".panel")).not.toContainText("is a fork of")
+  }
+  await page.locator(".panel").getByRole("link", {name:"Browserbase", exact:true}).click()
+  await page.reload()
+  await expect(page.locator("#dna-browser")).toHaveValue("browserbase")
+  await expect(page.locator(".panel")).toContainText("Archived MCP server example")
+})

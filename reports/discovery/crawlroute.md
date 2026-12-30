@@ -11,7 +11,7 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Mozilla Readability | parse | github.com | readability | Mozilla library reviewed against https://github.com/mozilla/readability |
 | Selenium | browser | selenium.dev | selenium-webdriver | WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/ |
 
-## Likely duplicates (29)
+## Likely duplicates (34)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
@@ -19,10 +19,13 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | [Anchor Browser](https://crawlroute.com/tools/anchor-browser/) | browser | anchorbrowser.io | anchor-browser | name/id + domain |
 | [Apify](https://crawlroute.com/tools/apify/) | platform | apify.com | apify | name/id + domain |
 | [Beautiful Soup](https://crawlroute.com/tools/beautifulsoup/) | parse | crummy.com | beautiful-soup | name/id + domain |
+| [Browser Use](https://crawlroute.com/tools/browser-use/) | agent | browser-use.com | browser-use | name/id + domain + repository |
+| [Browser Use Cloud](https://crawlroute.com/tools/browser-use-cloud/) | agent | cloud.browser-use.com | browser-use-cloud | name/id + domain |
 | [Browserbase](https://crawlroute.com/tools/browserbase/) | browser | browserbase.com | browserbase | name/id + domain |
 | [BrowserCloud](https://crawlroute.com/tools/browsercloud/) | browser | browsercloud.io | browsercloud | name/id + domain |
 | [Browserless](https://crawlroute.com/tools/browserless/) | browser | browserless.io | browserless | name/id + domain |
 | [Cheerio](https://crawlroute.com/tools/cheerio/) | parse | cheerio.js.org | cheerio | name/id + domain |
+| ClawEngine.ai | agent | clawengine.ai | clawengine | name/id + domain |
 | [Colly](https://crawlroute.com/tools/colly/) | framework | go-colly.org | colly | name/id + domain + repository |
 | [Crawlee](https://crawlroute.com/tools/crawlee/) | framework | crawlee.dev | crawlee | name/id + domain + repository |
 | Firecrawl | api | firecrawl.dev | firecrawl | name/id + domain |
@@ -32,6 +35,7 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Lexmount Browser | browser | browser.lexmount.com | lexmount-browser | name/id + domain |
 | Lightpanda | browser | lightpanda.io | lightpanda | name/id + domain |
 | lxml | parse | lxml.de | lxml | name/id + domain |
+| Notte | agent | notte.cc | notte | name/id + domain |
 | [Playwright](https://crawlroute.com/tools/playwright/) | browser | playwright.dev | playwright | name/id + domain + repository |
 | Puppeteer | browser | pptr.dev | puppeteer | name/id + domain |
 | Remote Browser | browser | remote-browser.dev | remote-browser | name/id + domain |
@@ -39,6 +43,7 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Scrapeless | browser | scrapeless.com | scrapeless | name/id + domain |
 | [Scrapy](https://crawlroute.com/tools/scrapy/) | framework | scrapy.org | scrapy | name/id + domain + repository |
 | Skyvern | agent | skyvern.com | skyvern | name/id + domain |
+| Stagehand | agent | stagehand.dev | stagehand | name/id + domain |
 | StealthBrowser | browser | stealthbrowser.cloud | stealthbrowser | name/id + domain |
 | Steel | browser | steel.dev | steel | name/id + domain |
 | Surfsky | browser | surfsky.io | surfsky | name/id + domain |
@@ -50,18 +55,16 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
 
-## Related resources (6)
+## Related resources (4)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
-| [Browser Use](https://crawlroute.com/tools/browser-use/) | agent | browser-use.com | browser-harness | Agent versus browser harness |
-| [Browser Use Cloud](https://crawlroute.com/tools/browser-use-cloud/) | agent | cloud.browser-use.com | browser-harness | Hosted service versus harness |
 | [Context.dev](https://crawlroute.com/tools/context-dev/) | api | context.dev | blood-browser | Service versus browser project |
 | Playwright Python documentation | learn | playwright.dev | playwright | Language documentation |
 | ScrapeGraphAI | api | scrapegraphai.com | scrapegraphai | Hosted API versus library |
 | Scrapy Getting Started Tutorial | learn | docs.scrapy.org | scrapy | Tutorial |
 
-## Unmatched candidates (65)
+## Unmatched candidates (62)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
@@ -70,7 +73,6 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | [Axiom.ai](https://crawlroute.com/tools/axiom/) | platform | axiom.ai | — | No match |
 | [Bright Data](https://crawlroute.com/tools/brightdata/) | proxy | brightdata.com | — | No match |
 | [Browse AI](https://crawlroute.com/tools/browse-ai/) | platform | browse.ai | — | No match |
-| ClawEngine.ai | agent | clawengine.ai | — | No match |
 | [Crawl4AI](https://crawlroute.com/tools/crawl4ai/) | api | docs.crawl4ai.com | — | No match |
 | [Crawlbase](https://crawlroute.com/tools/crawlbase/) | api | crawlbase.com | — | No match |
 | [curl](https://crawlroute.com/tools/curl/) | http | curl.se | — | No match |
@@ -95,7 +97,6 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | MDN · CSS selectors | learn | developer.mozilla.org | — | No match |
 | Nimble | api | nimbleway.com | — | No match |
 | [Nokogiri](https://crawlroute.com/tools/nokogiri/) | parse | nokogiri.org | — | No match |
-| Notte | agent | notte.cc | — | No match |
 | Octoparse | platform | octoparse.com | — | No match |
 | Olostep | api | olostep.com | — | No match |
 | Oxylabs | proxy | oxylabs.io | — | No match |
@@ -122,7 +123,6 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | selectolax | parse | github.com | — | No match |
 | SOAX | proxy | soax.com | — | No match |
 | Spider | api | spider.cloud | — | No match |
-| Stagehand | agent | stagehand.dev | — | No match |
 | Tavily | api | tavily.com | — | No match |
 | Web Scraper Cloud | platform | webscraper.io | — | No match |
 | WebCrawlerAPI | api | webcrawlerapi.com | — | No match |

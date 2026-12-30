@@ -246,5 +246,93 @@
     "scope": "JavaScript and TypeScript reference bridge",
     "source": "https://github.com/browser-use/browser-harness-js",
     "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "browser-harness",
+    "child": "browser-use",
+    "kind": "integration",
+    "scope": "Browser Use 1.0 Python helpers",
+    "source": "https://docs.browser-use.com/open-source/introduction",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "browser-harness-js",
+    "child": "browser-use",
+    "kind": "migration",
+    "scope": "Recommendation for new projects from the JS bridge maintainers",
+    "source": "https://github.com/browser-use/browser-harness-js",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "browser-use-cloud",
+    "child": "browser-use",
+    "kind": "integration",
+    "scope": "Optional managed browser for the Python agent",
+    "source": "https://github.com/browser-use/browser-use",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chrome-devtools-protocol",
+    "child": "browser-use-cloud",
+    "kind": "integration",
+    "scope": "Managed Chrome connection",
+    "source": "https://docs.browser-use.com/cloud/quickstart",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "browserbase",
+    "child": "stagehand",
+    "kind": "integration",
+    "scope": "Optional hosted browser in Stagehand v4",
+    "source": "https://docs.stagehand.dev/v4/configuration/browser",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "stagehand",
+    "child": "browserbase-mcp-example",
+    "kind": "integration",
+    "scope": "Archived server example",
+    "source": "https://github.com/browserbase/mcp-server-browserbase",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "playwright",
+    "child": "notte",
+    "kind": "integration",
+    "scope": "Local browser framework",
+    "source": "https://github.com/nottelabs/notte",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "puppeteer",
+    "child": "notte",
+    "kind": "integration",
+    "scope": "Optional client for hosted sessions",
+    "source": "https://docs.notte.cc/docs/sessions",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chromium",
+    "child": "clawengine",
+    "kind": "target",
+    "scope": "One supported OpenClaw browser option",
+    "source": "https://clawengine.ai/openclaw-browser",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chromium",
+    "child": "stagehand",
+    "kind": "target",
+    "scope": "Existing browser connection in Stagehand v4",
+    "source": "https://docs.stagehand.dev/v4/configuration/browser",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chromium",
+    "child": "browser-use",
+    "kind": "target",
+    "scope": "Optional local Chromium session",
+    "source": "https://docs.browser-use.com/open-source/introduction",
+    "reviewed": "2026-12-30"
   }
 ]

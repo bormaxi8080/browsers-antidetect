@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 359 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 364 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 26 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 134 |
+| Open question | 139 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -274,6 +274,11 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [Browser Use](https://browser-use.com/) | Open question | Which page observations reach the selected model provider? |
+| [Browser Use Cloud](https://cloud.browser-use.com/) | Open question | When are task outputs and profile snapshots deleted? |
+| [Stagehand](https://www.stagehand.dev/) | Open question | Which observations leave the local browser when a model is called? |
+| [Notte](https://www.notte.cc/) | Open question | Who can access session recordings, files and saved profiles? |
+| [ClawEngine.ai](https://clawengine.ai/) | Open question | How are browser downloads separated across team members and backups? |
 | [Alibaba Page Agent](https://github.com/alibaba/page-agent) | Data transfer | [The test API processes data via Alibaba Cloud. A configured remote model receives task data.](privacy-advisories.md#alibaba-page-agent) |
 | [Blood Browser](https://bloodbrowser.context.dev/) | Data transfer | [In agent mode the selected model endpoint receives the prompt and tool results, potentially including private page content.](privacy-advisories.md#blood-browser) |
 | [Browser Harness](https://github.com/browser-use/browser-harness) | Telemetry or logs | [The Browser Harness CLI documents opt-out anonymous telemetry.](privacy-advisories.md#browser-harness) |

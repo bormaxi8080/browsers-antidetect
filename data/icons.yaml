@@ -2532,3 +2532,43 @@ logos:
     sha256: f26dfc03c649840b57d57bb1e37e0fec881e6d74b0d050634347ea3c2ec517de
     usage: identification
     plate: light
+
+  browser-use:
+    format: png
+    source: https://browser-use.com/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 79038a3f370c0a247ac307a43443cf6e17a113b3962b2488aca2d9d28b1243ab
+    usage: identification
+    plate: light
+
+  browser-use-cloud:
+    format: ico
+    source: https://cloud.browser-use.com/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 76f74c3c12f0ffbc16a18c32999e0c0520c0ba1b25b2e34fa9ec9efeec246a55
+    usage: identification
+    plate: light
+
+  stagehand:
+    format: png
+    source: https://www.stagehand.dev/apple-icon.png?apple-icon.3_vqjztxzz_km.png
+    reviewed: '2026-12-30'
+    sha256: 7d53033c68a38bd42a8a95e555938c7baf1a9e64132623c67ce58c411bdcb3c7
+    usage: identification
+    plate: light
+
+  notte:
+    format: png
+    source: https://www.notte.cc/favicons/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 910fccba4c19811f02eb870569ec61167b7092ddabfae353ff734ec64a46696b
+    usage: identification
+    plate: light
+
+  clawengine:
+    format: png
+    source: https://clawengine.ai/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 31267582fb541efd1ecb5a94ab05db73cdd8c76b97d2c91639ef1a26d7229e7e
+    usage: identification
+    plate: light

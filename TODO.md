@@ -203,7 +203,8 @@ Proposed milestones. Verify each product against primary sources, check reposito
 
 - [x] 1.76.0 — Cloud browsers and infrastructure. Review Browserbase, Anchor Browser, BrowserCloud, Steel, Kernel, AdsCrawl, Remote Browser, Lexmount Browser, HeadlessBrowserAPI, StealthBrowser, Surfsky and Scrapeless. Resolve the Selenium and Readability matches before extending existing records.
 - [ ] Confirm the operator relationship between AdsCrawl, its site copyright holder and CrawlRoute. Check the Remote Browser repository license, current engines behind HeadlessBrowserAPI endpoints, exact hosted builds, and Scrapeless recording defaults by client. Verify individual origins and platforms before assigning country or OS badges. Keep provider performance and isolation claims unverified pending controlled tests.
-- [ ] 1.77.0 — AI agents and Browser DNA. Review Browser Use, Browser Use Cloud, Stagehand, Notte and ClawEngine.ai. Source the links to Browser Harness, Browserbase MCP and related platforms.
+- [x] 1.77.0 — AI agents and Browser DNA. Review Browser Use, Browser Use Cloud, Stagehand, Notte and ClawEngine.ai. Source the links to Browser Harness, Browserbase MCP and related platforms.
+- [ ] Check package-specific license evidence for the [Browser Use Cloud SDKs](https://github.com/browser-use/sdk), exact ClawEngine browser builds, Notte hosted engine versions and publisher-country evidence for Stagehand, Notte and ClawEngine. Verify profile isolation and recording retention separately on authorized test deployments.
 - [ ] 1.78.0 — Crawling and parsing. Review Crawl4AI, Scrapling, Crawlee Python, DrissionPage, feapder, scrapy-redis, selectolax, jsoup, Nokogiri, goquery and Parsel. Compare language, selectors, recovery, encoding and licenses using the malformed HTML exercise.
 - [ ] 1.79.0 — Web capture and preservation. Compare ApiFlash, Screenshot Machine, ScreenshotAPI, Screenshotlayer, ScreenshotOne and ScreenshotAPI.net. Distinguish full-page capture, PDF rendering, scheduled capture, change monitoring and archives.
 - [ ] 1.80.0 — Visual extraction and web data APIs. Triage the platform and API rows, including Browse AI, Axiom.ai, Octoparse, ParseHub, Zyte, Jina Reader, Context.dev, Diffbot and Tavily. Verify the Blood Browser relationship and distinguish ScrapeGraphAI hosted service from library.
@@ -300,6 +301,12 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [StealthBrowser](https://www.stealthbrowser.cloud/) — What happens to the virtual disk when a session ends?
 - [ ] [Surfsky](https://surfsky.io/) — Which cookies and session artifacts can be reused after disconnecting?
 - [ ] [Scrapeless](https://www.scrapeless.com/en) — Which recording settings apply to each client and who can access a replay?
+
+- [ ] [Browser Use](https://browser-use.com/) — Which page observations reach the selected model provider?
+- [ ] [Browser Use Cloud](https://cloud.browser-use.com/) — When are task outputs and profile snapshots deleted?
+- [ ] [Stagehand](https://www.stagehand.dev/) — Which observations leave the local browser when a model is called?
+- [ ] [Notte](https://www.notte.cc/) — Who can access session recordings, files and saved profiles?
+- [ ] [ClawEngine.ai](https://clawengine.ai/) — How are browser downloads separated across team members and backups?
 
 - [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
 

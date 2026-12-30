@@ -344,3 +344,10 @@ TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Des
 - [StealthBrowser](https://www.stealthbrowser.cloud/icon.svg?48533f3d2620b63e) · Original site icon.
 - [Surfsky](https://surfsky.io/apple-touch-icon.png) · Original site icon.
 - [Scrapeless](https://www.scrapeless.com/favicon.ico) · Original site icon.
+
+## AI browser agents
+- [Browser Use](https://browser-use.com/apple-touch-icon.png) · Original official site icon for identification.
+- [Browser Use Cloud](https://cloud.browser-use.com/favicon.ico) · Original official site icon for identification.
+- [Stagehand](https://www.stagehand.dev/apple-icon.png?apple-icon.3_vqjztxzz_km.png) · Original official site icon for identification.
+- [Notte](https://www.notte.cc/favicons/apple-touch-icon.png) · Original official site icon for identification.
+- [ClawEngine.ai](https://clawengine.ai/apple-touch-icon.png) · Original official site icon for identification.

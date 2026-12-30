@@ -792,3 +792,150 @@
     advisoryType: Access or retention
     advisory: "Standalone Linked Helper stores collected account data in a local database."
     sources: ["https://www.linkedhelper.com/downloads", "https://www.linkedhelper.com/features/contact-management-crm", "https://www.linkedhelper.com/features/data-export", "https://support.linkedhelper.com/hc/en-us/articles/360015376519-Is-Linked-Helper-a-cloud-solution-Can-it-process-my-leads-while-PC-is-off", "https://support.linkedhelper.com/hc/en-us/articles/360016640219-Linked-Helper-lists-explained"]
+
+- id: browser-use
+  name: Browser Use
+  category: AI browser agent
+  website: https://browser-use.com/
+  github: https://github.com/browser-use/browser-use
+  engine: Local Chromium, Chrome or a CDP endpoint
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agent-review.md
+  inventory: []
+  details:
+    publisher: Browser Use
+    summary: A Python agent that controls a local or managed browser through the Chrome DevTools Protocol in a persistent interpreter.
+    channels:
+    - Python package
+    storage:
+    - Local
+    - Cloud
+    sources:
+    - https://docs.browser-use.com/open-source/introduction
+    - https://github.com/browser-use/browser-use
+    repositoryScope: Python agent
+    model: Open source
+    licenseNote: MIT applies to the Python agent. Check hosted service terms separately.
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Browser Use Inc.
+    countrySource: https://browser-use.com/legal/terms-of-service
+    countryReviewed: '2026-12-30'
+
+- id: browser-use-cloud
+  name: Browser Use Cloud
+  category: Hosted browser agent
+  website: https://cloud.browser-use.com/
+  github: https://github.com/browser-use/sdk
+  engine: Hosted Chrome
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agent-review.md
+  inventory: []
+  details:
+    publisher: Browser Use
+    summary: Managed Chrome sessions and hosted agent tasks. A reusable profile can carry cookies and local storage between sessions.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Persistent profile
+    sources:
+    - https://docs.browser-use.com/cloud/quickstart
+    - https://docs.browser-use.com/cloud/agent/quickstart
+    - https://docs.browser-use.com/cloud/browser/sticky-identity
+    - https://github.com/browser-use/sdk
+    repositoryScope: Python and TypeScript SDKs
+    licenseNote: The official SDK repository has no GitHub license classification.
+    licenseFollowUp: Check the terms of each published SDK package separately.
+    country: United States
+    countryCode: us
+    countryBasis: Headquarters
+    countryEntity: Browser Use Inc.
+    countrySource: https://browser-use.com/legal/terms-of-service
+    countryReviewed: '2026-12-30'
+
+- id: stagehand
+  name: Stagehand
+  category: Agent SDK
+  website: https://www.stagehand.dev/
+  github: https://github.com/browserbase/stagehand
+  engine: Local or remote Chromium via CDP
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agent-review.md
+  inventory: []
+  details:
+    publisher: Browserbase
+    summary: An SDK for browser agents that supports local execution, a connected Chromium browser or Browserbase sessions.
+    channels:
+    - TypeScript
+    - Python
+    - Go
+    storage:
+    - Local
+    - Cloud
+    sources:
+    - https://docs.stagehand.dev/v4/configuration/browser
+    - https://github.com/browserbase/mcp-server-browserbase
+    - https://github.com/browserbase/stagehand
+    repositoryScope: Stagehand SDK
+    model: Open source
+    licenseNote: MIT applies to the Stagehand SDK. Check hosted service terms separately.
+
+- id: notte
+  name: Notte
+  category: AI browser agent
+  website: https://www.notte.cc/
+  github: https://github.com/nottelabs/notte
+  engine: Playwright-based framework and hosted CDP sessions
+  license: SSPL-1.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agent-review.md
+  inventory: []
+  details:
+    publisher: Notte Labs, Inc.
+    summary: A browser automation framework with local sessions and a hosted platform. Agents and Playwright scripts can operate on the same session.
+    channels:
+    - Python package
+    - Hosted service
+    storage:
+    - Local
+    - Cloud
+    - Saved profiles
+    sources:
+    - https://docs.notte.cc/docs/sessions
+    - https://docs.notte.cc/docs/get-started/agent-setup
+    - https://github.com/nottelabs/notte/blob/main/LICENSE
+    - https://github.com/nottelabs/notte
+    repositoryScope: Notte repository
+    model: Source available
+    licenseNote: SSPL-1.0 applies to the Notte repository. Check hosted service terms separately.
+
+- id: clawengine
+  name: ClawEngine.ai
+  category: Hosted browser agent
+  website: https://clawengine.ai/
+  github: null
+  engine: Chromium-based OpenClaw browser profile
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agent-review.md
+  inventory: []
+  details:
+    publisher: ClawEngine.ai
+    summary: Managed OpenClaw hosting with a headless browser tool for team tasks. The hosted instance uses a separate profile and a managed download folder.
+    channels:
+    - Hosted service
+    storage:
+    - Managed instance
+    sources:
+    - https://clawengine.ai/openclaw-browser
+    - https://clawengine.ai/terms

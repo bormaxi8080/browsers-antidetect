@@ -63,19 +63,19 @@
   },
   {
     "id": "browser-use",
-    "status": "related",
+    "status": "likely",
     "targets": [
-      "browser-harness"
+      "browser-use"
     ],
-    "reason": "Agent versus browser harness"
+    "reason": "name/id + domain + repository"
   },
   {
     "id": "browser-use-cloud",
-    "status": "related",
+    "status": "likely",
     "targets": [
-      "browser-harness"
+      "browser-use-cloud"
     ],
-    "reason": "Hosted service versus harness"
+    "reason": "name/id + domain"
   },
   {
     "id": "browserbase",
@@ -111,9 +111,11 @@
   },
   {
     "id": "clawengine",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "clawengine"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "colly",
@@ -341,9 +343,11 @@
   },
   {
     "id": "notte",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "notte"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "octoparse",
@@ -599,9 +603,11 @@
   },
   {
     "id": "stagehand",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "stagehand"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "stealthbrowser",
