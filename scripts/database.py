@@ -154,12 +154,18 @@ def publish(out, data):
     emit("schema.json", json.loads((ROOT / "schemas/database.json").read_text()))
     emit("audit.json", audit)
     emit("membership.json", history)
-    for snapshot in (baseline, catalog):
-        emit("snapshots/" + snapshot["version"] + ".json", snapshot)
+    # The 2.0.0 migration changed the envelope only. Keep both snapshots
+    # reproducible after later releases without duplicating the baseline file.
+    snapshots = {"1.99.0": baseline, "2.0.0": dict(baseline, version="2.0.0")}
+    if version in snapshots:
+        require(catalog == snapshots[version], "Frozen product snapshot changed")
+    snapshots[version] = catalog
+    for tag, snapshot in snapshots.items():
+        emit("snapshots/" + tag + ".json", snapshot)
     build_sql(root / "catalog.sqlite", entries, states, history)
     hashes["catalog.sqlite"] = sha256((root / "catalog.sqlite").read_bytes()).hexdigest()
     emit("index.json", dict(schema=2, version=version, resource="resources/{id}.json",
-                            snapshots=list(dict.fromkeys([baseline["version"], version])),
+                            snapshots=list(snapshots),
                             files=["database.json", "membership.json", "audit.json", "mapping.json",
                                    "schema.json", "catalog.sqlite", "checksums.json"]))
     emit("checksums.json", dict(sorted(hashes.items())))

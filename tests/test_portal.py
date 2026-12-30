@@ -145,6 +145,13 @@ class PortalTests(unittest.TestCase):
             "sections.json": "[{}]", "ecosystem.json": '{"family":[{}]}'
         }
         self.assertEqual(verify("1.0.0", files.get), 1)
+        current = {k:v.replace("1.0.0","2.0.0") for k,v in files.items()}
+        current["api/v2/index.json"] = '{"version":"2.0.0","schema":2,"snapshots":["2.0.0"]}'
+        current["api/v2/audit.json"] = '{"version":"2.0.0","roundTrips":1,"resources":1}'
+        self.assertEqual(verify("2.0.0", current.get), 1)
+        current["api/v2/audit.json"] = '{"version":"1.99.0"}'
+        with self.assertRaisesRegex(ValueError, "Stale database"):
+            verify("2.0.0", current.get)
         with self.assertRaisesRegex(ValueError, "version mismatch"):
             verify("1.0.1", files.get)
         files["downloads/statistics.json"] = '{"version":"1.0.0","total":2}'

@@ -680,7 +680,7 @@ function databasePage() {
       ${ext(repo+"/blob/main/MIGRATION.md","Migration guide")}</div>
     <h2>Full product snapshots</h2>
     <p>These files use API v1 fields for direct comparison. Historical IDs alone do not describe older product features.</p>
-    <div class="links">${[...new Set(["1.99.0",db.version])].map(v =>
+    <div class="links">${[...new Set(["1.99.0","2.0.0",db.version])].map(v =>
       `<a href="api/v2/snapshots/${h(v)}.json" download>v${h(v)} JSON</a>`).join("")}
       <a href="api/v2/membership.json" download>All membership lists</a></div>
     <h2>Compare release membership</h2>

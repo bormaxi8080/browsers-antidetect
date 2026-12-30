@@ -216,3 +216,9 @@ Open [Privacy & supply chain](https://browsers.osintech.dev/#library?view=privac
 The main review combines overlapping evidence. Filter by Notice for editorial summaries, including mixed access and retention topics. Select Advisory for specific security bulletins. Dates distinguish a release or incident from the review. A fixed build does not identify every affected version. Historical fixes are included for research. Use a currently supported release.
 
 Maintainers edit `data/privacy.json` for individually sourced findings. The build also reads existing notices, documented account fields, package inventories and archived signature results. Test with `python -m unittest discover -s tests -p test_privacy.py`. A changed digest or version requires a fresh review before associating a proof. Builds run offline and perform no new package or behavioral tests.
+
+## Browser Intelligence Database
+
+[Compare releases](https://browsers.osintech.dev/#database) by selecting From and To. Both directions are supported. The initial comparison uses v1.85.0 and the current release. The URL preserves both selections. Membership is reconstructed from release differences. Open the full snapshots for historical product fields or [changes](https://browsers.osintech.dev/#changes) for edited field names.
+
+The [migration guide](MIGRATION.md) documents schema 2 and the SQLite tables. The static build reads only public product data and requires Python's standard SQLite library. The compatibility baseline lives in [reports/database/contract.json](reports/database/contract.json). The build checks every original v1 path and product round trip. Run `python -m unittest discover -s tests -p test_database.py` before publishing. Archive product projections when cutting a release and retain prior snapshots.

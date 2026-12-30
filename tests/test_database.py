@@ -32,6 +32,8 @@ class DatabaseTests(unittest.TestCase):
                                            if p.is_file() and p.name != "checksums.json"})
             for name, digest in checks.items():
                 self.assertEqual(sha256((root / name).read_bytes()).hexdigest(), digest)
+            self.assertEqual(read("snapshots/1.99.0.json")["records"],
+                             read("snapshots/2.0.0.json")["records"])
             rows = read("database.json")["resources"]
             audit = read("audit.json")
             self.assertEqual(audit["roundTrips"], len(rows))

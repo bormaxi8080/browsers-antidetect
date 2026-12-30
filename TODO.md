@@ -54,7 +54,10 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 - [ ] **1.104.0 — Accessibility, SEO & Performance.** Check VoiceOver, NVDA, keyboard navigation, mobile layouts, Schema.org, indexing, individual social previews, catalog and image loading, permanent links and legacy URLs.
 - [ ] Extend the [privacy evidence register](https://browsers.osintech.dev/#library?view=privacy) with complete affected ranges for historical bulletins and the Leo sharing fix, a dated fixed Android build for the Local Mess finding, pinned Brave release references and additional downstream dependency mappings. Do not infer exposure from a shared engine.
 - [ ] Keep lab follow-up separate. Check actual deletion after telemetry opt-out, live revocation and newly distributed signed packages only in a future approved environment. Preserve earlier digests and audit dates when replacing builds. Document policy changes and unverified retention windows before adding more platform-specific claims.
-- [ ] **2.0.0 — Browser Intelligence Database.** Publish the data model, stable identifiers, historical snapshots, migration guide and field mappings. Verify API compatibility and complete a full quality audit before any breaking change.
+- [x] **2.0.0 — Browser Intelligence Database.** Publish the data model, stable identifiers, historical snapshots, migration guide and field mappings. Verify API compatibility and complete a full quality audit before any breaking change.
+
+- [ ] Follow the [2.0 quality audit](https://browsers.osintech.dev/api/v2/audit.json). Resolve the 528 unknown and 1,678 unverified field states using product-specific evidence. Prioritize extension metadata and in-app browsers. Revisit the 28 topic symbols when dedicated artwork is verified.
+- [ ] Reconstruct earlier full product snapshots only where the tagged data and transformations can be reproduced. Membership alone cannot establish past field values. Plan explicit tombstones before retiring a stable API ID.
 
 ### Editorial targets for 2.0
 
@@ -959,7 +962,7 @@ Track verified parent companies, forks and successors in [Browser Intelligence](
 
 ### 2.0.0 — Browser Intelligence Database
 
-**Strategic milestone.** Integrate the research database and updated interface. Reserve a major release for a documented breaking change to public paths, stable identifiers or data semantics. Continue compatible work in 1.x otherwise.
+**Published.** The [migration guide](MIGRATION.md) describes the new resource model and the retained v1 interface.
 
 The [2.0 delivery milestone](#phase-v--publication-and-migration) owns the migration checklist.
 

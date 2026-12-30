@@ -1,5 +1,7 @@
 # Static catalog API v1
 
+For the new keyed database see [API v2](https://browsers.osintech.dev/api/v2/index.json) and the [migration guide](MIGRATION.md). All paths below remain on v1.
+
 Start at the [index](https://browsers.osintech.dev/api/v1/index.json). All paths in the manifests are relative to that API root. HTTPS GET returns UTF-8 JSON. No account is required. The site does not process query filters. Filter downloaded data locally and cache responses.
 
 ```sh

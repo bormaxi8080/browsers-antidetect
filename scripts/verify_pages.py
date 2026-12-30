@@ -26,6 +26,13 @@ def verify(version, fetch):
     check(icons["version"] == version and icons["total"] == stats["total"], "Stale icon coverage")
     check(icons["logos"] == sum(bool(r["icon"].get("src")) for r in data["records"]), "Logo count mismatch")
     check(icons["logos"] + len(icons["topics"]) == stats["total"], "Unaccounted icons")
+    if int(version.split(".")[0]) >= 2:
+        manifest = json.loads(fetch("api/v2/index.json"))
+        audit = json.loads(fetch("api/v2/audit.json"))
+        check(manifest["schema"] == 2 and manifest["version"] == audit["version"] == version,
+              "Stale database")
+        check(audit["resources"] == audit["roundTrips"] == stats["total"], "Database size mismatch")
+        check(version in manifest["snapshots"], "Missing database snapshot")
     return stats["total"]
 
 

@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0.0) · 2026-12-30
+
+- Introduce [Browser Intelligence Database](https://browsers.osintech.dev/#database) with offline SQLite, per-resource JSON and a machine-readable [schema](schemas/database.json). Schema 2 replaces the flat product array with a keyed resource map and grouped fields. Follow the [migration guide](MIGRATION.md) before switching endpoints.
+- Retain API v1, downloads, profile links and IDs. Check all 546 records against the previous release, reverse every mapping and audit 4,368 field states. No product facts changed in this migration.
+- Compare 96 release memberships from 1.8.2 onward. Provide full product snapshots for 1.99.0 and 2.0.0 and keep membership history distinct from field changes.
+
 ## [1.99.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.99.0) · 2026-12-30
 
 - Publish [Privacy & Supply Chain Intelligence](https://browsers.osintech.dev/#library?view=privacy) with 275 evidence entries across 208 products. Separate lab observations from the main review and link each finding to its source.
