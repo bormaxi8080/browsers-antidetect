@@ -2259,3 +2259,46 @@ logos:
     sha256: 9eaac4e67bbf412b348b6ee88c2fa8b5438a50e90492aedd927ce11f1b48075f
     usage: identification
     note: Chrome browser mark for managed ChromeOS web kiosks. Individual sites may supply different artwork.
+
+  android-system-webview:
+    format: png
+    source: https://play-lh.googleusercontent.com/VEAUJxC9ppzMhFqoGgJo7sxl47lg4V2wK6oqbkbJ6f60M6gW0cvqGmWsG5hqWQhTLBruCOFgcGTh9RdXIcsW=s192
+    reviewed: '2026-12-30'
+    sha256: d37dc076f2c11150ab7ad1363634a23e12aae2561759bc19dd2617923ce27a01
+    usage: identification
+    note: Google Play icon for com.google.android.webview.
+
+  geckoview:
+    format: png
+    source: https://mozilla.github.io/geckoview/assets/geckoview_icon_fullcolor-green.png
+    reviewed: '2026-12-30'
+    sha256: c8125b5f42f6eec0869c2413fe071bf18650cb249bf184449e8d9dd1fd9aa67a
+    usage: identification
+    note: GeckoView icon from Mozilla’s project homepage.
+
+  wkwebview:
+    format: png
+    source: https://webkit.org/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 57efad9d254211633443796bb5e474af1e8ee9a0c0c6d1fc2270bb58567f2599
+    usage: identification
+    note: WebKit project mark identifying the framework behind WKWebView.
+    artwork: provider
+
+  webview2:
+    format: ico
+    source: https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4443.33/icon
+    reviewed: '2026-12-30'
+    sha256: 67ea6719dc9c6e4ec4ce4068e5b1f6261c1932f82b65c903b05a1a681f31be91
+    usage: identification
+    note: Official WebView2 SDK package icon from Microsoft on NuGet.
+
+  amazon-webview:
+    format: ico
+    source: https://www.amazon.com/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 5866636f18764cd66366ae6eb682e972b4eae1771512cd76b304b6dd3c0f1d2d
+    usage: identification
+    note: Amazon provider mark. A separate AWV icon remains unverified.
+    artwork: provider
+    plate: light

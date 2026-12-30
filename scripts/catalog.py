@@ -74,6 +74,7 @@ DEVICE_FIELDS = {
     "handheldType": "Handheld application",
     "renderingMode": "Rendering mode",
     "pageProcessing": "Page processing",
+    "runtimeType": "Runtime type",
     "kioskType": "Kiosk deployment",
     "sessionControl": "Visitor session",
     "deviceMaker": "Device manufacturer",
@@ -99,6 +100,11 @@ def source_url(value):
 def check_details(info, label):
     require(isinstance(info, dict) and info and info.keys() <= DETAIL_KEYS, f"{label} invalid details")
     require(("advisory" in info) == ("advisoryType" in info), f"{label} incomplete advisory")
+    if "runtimeType" in info:
+        require(info.get("integration") == "Web runtime" and "updateMethod" in info
+                and info["runtimeType"] in ("Platform WebView", "Embeddable library",
+                                            "Application framework", "Embedded port"),
+                f"{label} invalid embedded runtime")
     if "kioskType" in info or "sessionControl" in info:
         require("sessionControl" in info and info.get("kioskType") in
                 ("Dedicated app", "Browser mode", "Managed web app"), f"{label} invalid kiosk deployment")
@@ -231,6 +237,9 @@ def load_catalog():
             check_record(row, f"{key}.yaml entry {i}")
             require(("deviceFamily" in row.get("details", {})) == (key == "device-browsers"),
                     f"Check device family for {row['id']}")
+            require(("runtimeType" in row.get("details", {})) ==
+                    (key == "device-browsers" and row["category"] == "Embedded Runtimes"),
+                    f"Check embedded runtime for {row['id']}")
             require(("kioskType" in row.get("details", {})) ==
                     (key == "device-browsers" and row["category"] == "Kiosk Browsers"),
                     f"Check kiosk deployment for {row['id']}")

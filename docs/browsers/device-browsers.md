@@ -1,6 +1,6 @@
 # Embedded & Device Browsers
 
-[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Handheld Device Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Handheld+Device+Browsers) · [Microcontroller Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Microcontroller+Browsers) · [Kiosk Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Kiosk+Browsers) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
+[Smart TV](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+TV) · [Automotive](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Automotive) · [Gaming Consoles](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Gaming+Consoles) · [VR / AR Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=VR+%2F+AR+Browsers) · [E-Reader Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=E-Reader+Browsers) · [Smart Display Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Smart+Display+Browsers) · [Single-Board Computer Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Single-Board+Computer+Browsers) · [Handheld Device Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Handheld+Device+Browsers) · [Microcontroller Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Microcontroller+Browsers) · [Kiosk Browsers](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Kiosk+Browsers) · [Embedded Runtimes](https://browsers.osintech.dev/#catalog?group=device-browsers&category=Embedded+Runtimes) · [Compare four TV browsers](https://browsers.osintech.dev/#compare?ids=samsung-tv-browser,lg-web-browser,amazon-silk-tv,odin-vidaa)
 
 Record the model, region and software version before comparing behavior. A built-in browser is part of the device software described by its manufacturer. A platform app has a manufacturer listing, which does not guarantee installation on every device. An installable browser has a separate package. A web runtime may have no user interface.
 
@@ -595,3 +595,39 @@ Firefox hides browser controls for full-screen use. The macOS system menu remain
 Administrators can assign a website, progressive web app or isolated web app to a managed ChromeOS kiosk. Google documents automatic permission grants for the configured origin, including camera and microphone access without a visitor prompt. Review additional allowed origins for sites and PWAs.
 
 [Source 1](https://support.google.com/chrome/a/answer/9781496?hl=en)
+
+## Embedded Runtimes
+
+[Compare Android components and Amazon WebView](https://browsers.osintech.dev/#compare?ids=android-system-webview,geckoview,amazon-webview) · [Compare platform controls](https://browsers.osintech.dev/#compare?ids=android-system-webview,wkwebview,webview2)
+
+A runtime draws web content inside a host application. Record the host version, runtime build and operating system separately. Two apps on the same device can ship different engines. Check how the host chooses a profile before drawing conclusions about shared cookies, permissions or private sessions.
+
+### Android System WebView
+
+Google supplies a Chromium component for apps that embed web pages through Android WebView. Check the active provider package and version. Google Play can update the component independently of the host app.
+
+[Source 1](https://play.google.com/store/apps/details?id=com.google.android.webview) · [Source 2](https://developer.android.com/reference/androidx/webkit/WebViewCompat) · [Source 3](https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/)
+
+### GeckoView
+
+GeckoView gives Android applications a self-contained Gecko engine. The application chooses the library version. The developer selects a Mozilla Maven dependency and ships the library with the app. Check the installed app build.
+
+[Source 1](https://mozilla.github.io/geckoview/) · [Source 2](https://firefox-source-docs.mozilla.org/mobile/android/geckoview/consumer/geckoview-quick-start.html) · [Source 3](https://github.com/mozilla-firefox/firefox)
+
+### WKWebView
+
+Apple’s WebKit view displays content in native apps. The host can select a persistent or nonpersistent website data store. Record the installed system WebKit version alongside the app and OS release.
+
+[Source 1](https://developer.apple.com/documentation/webkit/wkwebview) · [Source 2](https://developer.apple.com/documentation/webkit/wkwebsitedatastore) · [Source 3](https://webkit.org/blog/16439/webkit-features-in-safari-18-3/) · [Source 4](https://github.com/WebKit/WebKit)
+
+### Microsoft Edge WebView2
+
+WebView2 embeds Chromium in Windows applications. A host can create separate browsing profiles under one user data folder. Evergreen updates a shared runtime automatically. With Fixed Version the application distributor supplies runtime updates.
+
+[Source 1](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) · [Source 2](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution) · [Source 3](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/multi-profile-support)
+
+### Amazon WebView for Fire TV
+
+Fire OS hybrid apps can use Amazon WebView (AWV) through the Android WebView API. AWV and the Silk browser can differ in supported features. Check the AWV build on the specific Fire OS device. A Silk version alone cannot establish the embedded version.
+
+[Source 1](https://developer.amazon.com/docs/fire-tv/web-hybrid-app-faq)

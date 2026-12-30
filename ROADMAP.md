@@ -76,3 +76,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.44.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.44.0) | Embedded & Device Browsers | Compare Babe32, Microbrowser and Tab5 Web Display by where HTML is processed and what reaches the board. |
 | [1.45.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.45.0) | Embedded & Device Browsers | Add dedicated Android and iPad kiosk browsers with store icons, deployment filters and visitor session notes. |
 | [1.46.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.46.0) | Embedded & Device Browsers | Compare Edge and Firefox kiosk modes with managed ChromeOS web kiosks. Document reset, relaunch and permission boundaries. |
+| [1.47.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.47.0) | Embedded & Device Browsers | Compare five embedded web views by engine, host platform and update method. Identify Amazon WebView separately from Silk. |

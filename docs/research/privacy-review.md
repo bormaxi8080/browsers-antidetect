@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 326 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 331 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -25,7 +25,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Reference | 27 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
-| Component | 13 |
+| Component | 18 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
 | Open question | 114 |
@@ -341,6 +341,11 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [ArchiveBox](https://archivebox.io/) | Access or retention | [Authenticated captures and browser profile material can expose private account data.](privacy-advisories.md#archivebox) |
 | [Bing](https://www.bing.com/) | Access or retention | [Bing search history can include queries, dates and sites visited from results.](privacy-advisories.md#bing) |
 | [Blacklight](https://themarkup.org/blacklight) | Access or retention | [Blacklight can return cached results. The 24–48 hour interval comes from a 2024 publication.](privacy-advisories.md#blacklight) |
+| [Android System WebView](https://play.google.com/store/apps/details?id=com.google.android.webview) | Component | Check the active provider package and version. Google Play can update the component independently of the host app. |
+| [GeckoView](https://mozilla.github.io/geckoview/) | Component | The developer selects a Mozilla Maven dependency and ships the library with the app. Check the installed app build. |
+| [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) | Component | Record the installed system WebKit version alongside the app and OS release. |
+| [Microsoft Edge WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) | Component | Evergreen updates a shared runtime automatically. With Fixed Version the application distributor supplies runtime updates. |
+| [Amazon WebView for Fire TV](https://developer.amazon.com/docs/fire-tv/web-hybrid-app-faq) | Component | Check the AWV build on the specific Fire OS device. A Silk version alone cannot establish the embedded version. |
 | [Blink](https://www.chromium.org/blink/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Brave Search](https://search.brave.com/) | Data transfer | [Optional local results use your IP address to estimate location.](privacy-advisories.md#brave-search) |
 | [Browser Release Calendar](https://browsercalendar.com/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |

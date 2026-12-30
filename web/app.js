@@ -244,6 +244,7 @@ const deviceFields = Object.entries({
   "handheldType": "Handheld application",
   "renderingMode": "Rendering mode",
   "pageProcessing": "Page processing",
+  "runtimeType": "Runtime type",
   "kioskType": "Kiosk deployment",
   "sessionControl": "Visitor session",
   "deviceMaker": "Device manufacturer",

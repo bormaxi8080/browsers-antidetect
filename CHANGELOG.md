@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.47.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.47.0) · 2026-12-30
+
+- Compare five embedded web views by engine, host platform and update method. Identify Amazon WebView separately from Silk.
+
 ## [1.46.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.46.0) · 2026-12-30
 
 - Compare Edge and Firefox kiosk modes with managed ChromeOS web kiosks. Document reset, relaunch and permission boundaries.

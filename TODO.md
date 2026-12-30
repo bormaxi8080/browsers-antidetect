@@ -47,8 +47,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify the current Kiosk Pro Lite engine after the version 12 changes. Test exit restrictions, idle resets and storage on managed devices before making isolation claims.
 - [x] Separate browser modes and managed ChromeOS web deployments from dedicated applications.
 - [ ] Verify download retention, crash recovery, permission prompts and relaunch on managed hardware. Review Porteus Kiosk, SiteKiosk, KioWare, SureFox and current iCab kiosk controls separately.
-- [ ] Cover embedded runtimes separately.
-- [ ] Confirm whether HiBrowser and Odin share code. Review Amazon WebView separately from Silk. Check the regional availability of JioSphere and TV Bro package variants.
+- [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.
+- [ ] Confirm current Amazon WebView coverage and update paths per Fire OS build. Check host-specific profile isolation and storage removal on physical devices. Find dedicated WKWebView and AWV artwork if published.
+- [ ] Confirm whether HiBrowser and Odin share code. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.
 
 ## In-App Browsers

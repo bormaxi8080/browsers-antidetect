@@ -1078,3 +1078,17 @@ test("kiosk modes and managed apps retain distinct scopes on reload", async ({pa
     await expect(page.locator("table")).toContainText(label)
   }
 })
+
+test("Android runtime filtering keeps the system provider separate from GeckoView", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Embedded+Runtimes&platform=Android"
+  await page.goto(url)
+  await expect(page.locator(".card")).toHaveCount(2)
+  await page.goto(url + "&runtimeType=Platform+WebView")
+  await page.reload()
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Android System WebView")
+  await page.goto("./#compare?ids=webview2,wkwebview,amazon-webview")
+  for (const label of ["Runtime type", "Evergreen", "WKWebsiteDataStore", "Silk version"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+})

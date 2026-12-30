@@ -2200,3 +2200,157 @@
     sessionControl: Google documents automatic permission grants for the configured origin, including camera and microphone access without a visitor prompt. Review additional allowed origins for sites and
       PWAs.
     hardwareRequirements: Managed ChromeOS device
+- id: android-system-webview
+  name: Android System WebView
+  category: Embedded Runtimes
+  website: https://play.google.com/store/apps/details?id=com.google.android.webview
+  github: null
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Google
+    summary: Google supplies a Chromium component for apps that embed web pages through Android WebView.
+    channels:
+    - Google Play
+    variants:
+    - platforms:
+      - Android
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://play.google.com/store/apps/details?id=com.google.android.webview
+    - https://developer.android.com/reference/androidx/webkit/WebViewCompat
+    - https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/
+    deviceFamily: Android devices
+    integration: Web runtime
+    runtimeType: Platform WebView
+    updateMethod: Check the active provider package and version. Google Play can update the component independently of the host app.
+- id: geckoview
+  name: GeckoView
+  category: Embedded Runtimes
+  website: https://mozilla.github.io/geckoview/
+  github: https://github.com/mozilla-firefox/firefox
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Mozilla
+    summary: GeckoView gives Android applications a self-contained Gecko engine. The application chooses the library version.
+    channels:
+    - Mozilla Maven
+    variants:
+    - platforms:
+      - Android
+      engine: Gecko
+      javascript: SpiderMonkey
+    sources:
+    - https://mozilla.github.io/geckoview/
+    - https://firefox-source-docs.mozilla.org/mobile/android/geckoview/consumer/geckoview-quick-start.html
+    - https://github.com/mozilla-firefox/firefox
+    deviceFamily: Android devices
+    integration: Web runtime
+    runtimeType: Embeddable library
+    updateMethod: The developer selects a Mozilla Maven dependency and ships the library with the app. Check the installed app build.
+    repositoryScope: Firefox source tree including GeckoView
+    model: Open source
+- id: wkwebview
+  name: WKWebView
+  category: Embedded Runtimes
+  website: https://developer.apple.com/documentation/webkit/wkwebview
+  github: https://github.com/WebKit/WebKit
+  engine: WebKit
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Apple
+    summary: Apple’s WebKit view displays content in native apps. The host can select a persistent or nonpersistent website data store.
+    channels:
+    - Apple WebKit framework
+    variants:
+    - platforms:
+      - iOS
+      - iPadOS
+      - macOS
+      engine: WebKit
+      javascript: JavaScriptCore
+    sources:
+    - https://developer.apple.com/documentation/webkit/wkwebview
+    - https://developer.apple.com/documentation/webkit/wkwebsitedatastore
+    - https://webkit.org/blog/16439/webkit-features-in-safari-18-3/
+    - https://github.com/WebKit/WebKit
+    deviceFamily: Apple devices
+    integration: Web runtime
+    runtimeType: Platform WebView
+    updateMethod: Record the installed system WebKit version alongside the app and OS release.
+    repositoryScope: WebKit project including the Cocoa API
+    storage:
+    - WKWebsiteDataStore selected by the host
+- id: webview2
+  name: Microsoft Edge WebView2
+  category: Embedded Runtimes
+  website: https://developer.microsoft.com/en-us/microsoft-edge/webview2/
+  github: null
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: WebView2 embeds Chromium in Windows applications. A host can create separate browsing profiles under one user data folder.
+    channels:
+    - Evergreen
+    - Fixed Version
+    variants:
+    - platforms:
+      - Windows
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://developer.microsoft.com/en-us/microsoft-edge/webview2/
+    - https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution
+    - https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/multi-profile-support
+    deviceFamily: Windows applications
+    integration: Web runtime
+    runtimeType: Platform WebView
+    updateMethod: Evergreen updates a shared runtime automatically. With Fixed Version the application distributor supplies runtime updates.
+    storage:
+    - Profile folders within the user data folder
+- id: amazon-webview
+  name: Amazon WebView for Fire TV
+  category: Embedded Runtimes
+  website: https://developer.amazon.com/docs/fire-tv/web-hybrid-app-faq
+  github: null
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Amazon
+    summary: Fire OS hybrid apps can use Amazon WebView (AWV) through the Android WebView API. AWV and the Silk browser can differ in supported features.
+    channels:
+    - Fire OS
+    variants:
+    - platforms:
+      - Fire TV
+      engine: Chromium
+      javascript: V8
+    sources:
+    - https://developer.amazon.com/docs/fire-tv/web-hybrid-app-faq
+    deviceFamily: Fire OS televisions and players
+    integration: Web runtime
+    runtimeType: Platform WebView
+    updateMethod: Check the AWV build on the specific Fire OS device. A Silk version alone cannot establish the embedded version.

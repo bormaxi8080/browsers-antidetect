@@ -295,3 +295,11 @@ The chip outline represents the platform. The following notes distinguish launch
 - [Microsoft Edge kiosk mode](https://www.npmjs.com/package/@browser-logos/edge/v/2.0.7) · Microsoft · Microsoft Edge product mark for its Windows kiosk mode.
 - [Firefox kiosk mode](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox product mark for its desktop kiosk mode.
 - [ChromeOS web kiosk](https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0) · Google · Chrome browser mark for managed ChromeOS web kiosks. Individual sites may supply different artwork.
+
+## Embedded Runtimes
+
+- [Android System WebView](https://play-lh.googleusercontent.com/VEAUJxC9ppzMhFqoGgJo7sxl47lg4V2wK6oqbkbJ6f60M6gW0cvqGmWsG5hqWQhTLBruCOFgcGTh9RdXIcsW=s192) · Google · Google Play icon for com.google.android.webview.
+- [GeckoView](https://mozilla.github.io/geckoview/assets/geckoview_icon_fullcolor-green.png) · Mozilla · GeckoView icon from Mozilla’s project homepage.
+- [WKWebView](https://webkit.org/apple-touch-icon.png) · Apple · WebKit project mark identifying the framework behind WKWebView.
+- [Microsoft Edge WebView2](https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4443.33/icon) · Microsoft · Official WebView2 SDK package icon from Microsoft on NuGet.
+- [Amazon WebView for Fire TV](https://www.amazon.com/favicon.ico) · Amazon · Amazon provider mark. A separate AWV icon remains unverified.

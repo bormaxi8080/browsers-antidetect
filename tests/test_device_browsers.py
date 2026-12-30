@@ -251,3 +251,16 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(self.rows["chromeos-web-kiosk"]["details"]["integration"], "Web runtime")
         with self.assertRaisesRegex(ValueError, "inconsistent browser mode"):
             catalog.check_details(self.rows["edge-kiosk"]["details"] | {"integration": "Installable"}, "Edge")
+
+    def test_runtime_scope_and_exports(self):
+        info = self.rows["geckoview"]["details"]
+        for change in ({"integration": "Installable"}, {"runtimeType": "Browser"}, {"updateMethod": ""}):
+            with self.assertRaises(ValueError):
+                catalog.check_details(info | change, "GeckoView")
+        stream = io.StringIO()
+        portal.write_csv(self.rows.values(), stream)
+        rows = {r["id"]: r for r in csv.DictReader(io.StringIO(stream.getvalue()))}
+        self.assertEqual(rows["geckoview"]["runtimeType"], "Embeddable library")
+        self.assertIn("Evergreen", rows["webview2"]["updateMethod"])
+        self.assertFalse(rows["amazon-silk-tv"]["runtimeType"])
+        self.assertNotEqual(self.rows["amazon-webview"]["icon"]["src"], self.rows["amazon-silk-tv"]["icon"]["src"])
