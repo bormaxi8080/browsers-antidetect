@@ -1,0 +1,1645 @@
+{
+  "source": "https://crawlroute.com/updates/",
+  "observed": "2026-12-30",
+  "entries": [
+    {
+      "id": "scrapeless-2026-12-28-regions",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-december-21-27-2026",
+      "reportedDate": "2026-12-28",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-28-people",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/people-search",
+      "reportedDate": "2026-12-28",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "browserless-undated-handoff",
+      "tool": "browserless",
+      "source": "https://www.browserless.io/changelog/2026-11",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "browserless-undated-actions",
+      "tool": "browserless",
+      "source": "https://www.browserless.io/changelog/2026-10",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "browserless-2026-12-structured",
+      "tool": "browserless",
+      "source": "https://www.browserless.io/changelog/2026-12",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "tavily-undated-parallel",
+      "tool": "tavily",
+      "source": "https://docs.tavily.com/changelog",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "tavily-undated-limits",
+      "tool": "tavily",
+      "source": "https://docs.tavily.com/changelog",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "tavily-undated-cli",
+      "tool": "tavily",
+      "source": "https://docs.tavily.com/changelog",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "headlessbrowserapi-2026-12-27-mcp",
+      "tool": "headlessbrowserapi",
+      "source": "https://headlessbrowserapi.com/headlessbrowserapi-now-works-with-claude-chatgpt-and-other-ai-assistants/",
+      "reportedDate": "2026-12-27",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeops-undated-transport",
+      "tool": "scrapeops",
+      "source": "https://scrapeops.io/product-updates/mcp-server/",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "scrapeops-undated-credits",
+      "tool": "scrapeops",
+      "source": "https://scrapeops.io/product-updates/proxy-api-aggregator/",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "olostep-2026-12-26-sheets",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-26",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "anchor-browser-undated-mac",
+      "tool": "anchor-browser",
+      "source": "https://anchorbrowser.io/blog/mac-sessions-generally-available",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "anchor-browser-undated-deployment",
+      "tool": "anchor-browser",
+      "source": "https://anchorbrowser.io/blog/anchor-byoc-on-prem",
+      "reportedDate": null,
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-12-24-search",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-dec21-27-2026/",
+      "reportedDate": "2026-12-24",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-12-24-maintenance",
+      "tool": "crawl4ai",
+      "source": "https://github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md",
+      "reportedDate": "2026-12-24",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-23-company",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/company-data-relaunch",
+      "reportedDate": "2026-12-23",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "olostep-2026-12-22-scope",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-22",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-22-native-network-capture",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/network-capture",
+      "reportedDate": "2026-12-22",
+      "directoryChecked": "2026-12-25",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawlee-2026-12-22-locks",
+      "tool": "crawlee",
+      "source": "https://github.com/apify/crawlee-python/blob/master/CHANGELOG.md",
+      "reportedDate": "2026-12-22",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "kadoa-2026-12-21-tags",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-mcp-tags",
+      "reportedDate": "2026-12-21",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-21-perplexity-connector",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/perplexity-connector",
+      "reportedDate": "2026-12-21",
+      "directoryChecked": "2026-12-24",
+      "archiveAddition": false
+    },
+    {
+      "id": "scrapingdog-2026-12-18-ads",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-dec14-20-2026/",
+      "reportedDate": "2026-12-18",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-12-18-places",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-12-18",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "crawlee-2026-12-18-config",
+      "tool": "crawlee",
+      "source": "https://crawlee.dev/js/api/core/changelog",
+      "reportedDate": "2026-12-18",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "browse-ai-2026-12-18-usage",
+      "tool": "browse-ai",
+      "source": "https://www.browse.ai/blog/browse-ai-product-update-december-2026",
+      "reportedDate": "2026-12-18",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-12-17-headers",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.3.0",
+      "reportedDate": "2026-12-17",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-12-17-media",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-12-17",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "olostep-2026-12-17-delivery",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-17",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "locoy-2026-12-17-mcp",
+      "tool": "locoy",
+      "source": "https://www.locoy.com/news_detail/id/705",
+      "reportedDate": "2026-12-17",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "kernel-2026-12-17-packs",
+      "tool": "kernel",
+      "source": "https://www.kernel.sh/changelog",
+      "reportedDate": "2026-12-17",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "year"
+    },
+    {
+      "id": "kadoa-2026-12-17-files",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-chat-files",
+      "reportedDate": "2026-12-17",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-17-filings",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/stock-research",
+      "reportedDate": "2026-12-17",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "olostep-2026-12-16-limits",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-16",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-16-shopping",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/shopping-plugin",
+      "reportedDate": "2026-12-16",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawlee-2026-12-16-headers",
+      "tool": "crawlee",
+      "source": "https://github.com/apify/crawlee-python/blob/master/CHANGELOG.md",
+      "reportedDate": "2026-12-16",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "browse-ai-2026-12-16-mcp",
+      "tool": "browse-ai",
+      "source": "https://www.browse.ai/blog/browse-ai-mcp-server",
+      "reportedDate": "2026-12-16",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-12-15-selectors",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.2.0",
+      "reportedDate": "2026-12-15",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-15-antigravity",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/antigravity-marketplace",
+      "reportedDate": "2026-12-15",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-12-14-playground",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-december-07-13-2026",
+      "reportedDate": "2026-12-14",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawlee-2026-12-14-schemes",
+      "tool": "crawlee",
+      "source": "https://crawlee.dev/js/api/core/changelog",
+      "reportedDate": "2026-12-14",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapling-2026-12-13-json",
+      "tool": "scrapling",
+      "source": "https://scrapling.readthedocs.io/en/latest/changelog.html",
+      "reportedDate": "2026-12-13",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawlbase-2026-12-12-webhooks",
+      "tool": "crawlbase",
+      "source": "https://crawlbase.com/docs/changelog",
+      "reportedDate": "2026-12-12",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-12-11-links",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-dec7-13-2026/",
+      "reportedDate": "2026-12-11",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "selenium-2026-12-10-errors",
+      "tool": "selenium",
+      "source": "https://www.selenium.dev/blog/2026/selenium-4-55-released/",
+      "reportedDate": "2026-12-10",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "playwright-2026-12-10-retry",
+      "tool": "playwright",
+      "source": "https://github.com/microsoft/playwright/releases",
+      "reportedDate": "2026-12-10",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-12-10-gemini",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-12-10",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "kadoa-2026-12-10-monitoring",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-mission-critical-workflows",
+      "reportedDate": "2026-12-10",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-10-jobs",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/job-search-for-agents",
+      "reportedDate": "2026-12-10",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "zyte-2026-12-09-agent",
+      "tool": "zyte",
+      "source": "https://www.zyte.com/videos/product-announcement/zyte-agent-is-here/",
+      "reportedDate": "2026-12-09",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true,
+      "hold": "text"
+    },
+    {
+      "id": "puppeteer-2026-12-09-recording",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.1.0",
+      "reportedDate": "2026-12-09",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "olostep-2026-12-09-support",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-09",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "nimble-2026-12-09-governance",
+      "tool": "nimble",
+      "source": "https://www.nimbleway.com/blog/introducing-web-governance-for-agents",
+      "reportedDate": "2026-12-09",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-09-search",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/firecrawl-local-free-search",
+      "reportedDate": "2026-12-09",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "curl-2026-12-09-auth",
+      "tool": "curl",
+      "source": "https://curl.se/changes.html",
+      "reportedDate": "2026-12-09",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-12-08-citations",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-12-08",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "olostep-2026-12-08-sdk",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-08",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-08-maps",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/local-business-search",
+      "reportedDate": "2026-12-08",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "browser-use-cloud-2026-12-08-runtime",
+      "tool": "browser-use-cloud",
+      "source": "https://browser-use.com/changelog/8-12-2026",
+      "reportedDate": "2026-12-08",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-12-07-ads",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-12-07",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "scrapling-2026-12-06-python",
+      "tool": "scrapling",
+      "source": "https://scrapling.readthedocs.io/en/latest/changelog.html",
+      "reportedDate": "2026-12-06",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "apify-2026-12-06-assistant",
+      "tool": "apify",
+      "source": "https://apify.com/change-log/apify-ai-the-ai-assistant-in-apify-console",
+      "reportedDate": "2026-12-06",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "olostep-2026-12-05-signin",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-05",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "kadoa-2026-12-05-identity",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-personal-api-keys-and-service-accounts",
+      "reportedDate": "2026-12-05",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-12-04-research",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-nov30-dec6-2026/",
+      "reportedDate": "2026-12-04",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-12-04-meijer",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-12-04",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "olostep-2026-12-04-integration",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-12-04",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "kadoa-2026-12-04-archive",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-archive-workflows",
+      "reportedDate": "2026-12-04",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "axiom-2026-12-04-region",
+      "tool": "axiom",
+      "source": "https://axiom.ai/docs/no-code-tool/release-notes",
+      "reportedDate": "2026-12-04",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "stagehand-2026-12-03-locators",
+      "tool": "stagehand",
+      "source": "https://www.stagehand.dev/blog/changelog-stagehand-4-5",
+      "reportedDate": "2026-12-03",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-03-file-parsing-plugin",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/fast-file-parsing",
+      "reportedDate": "2026-12-03",
+      "directoryChecked": "2026-12-06",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawlee-2026-12-03-v4-persisted-state",
+      "tool": "crawlee",
+      "source": "https://crawlee.dev/js/api/core/changelog",
+      "reportedDate": "2026-12-03",
+      "directoryChecked": "2026-12-06",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-12-02-click",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases",
+      "reportedDate": "2026-12-02",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-12-02-local-crawl",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/firecrawl-local-crawl",
+      "reportedDate": "2026-12-02",
+      "directoryChecked": "2026-12-04",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-12-01-targeting",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-12-01",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "kadoa-2026-12-01-highlight",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-pdf-change-highlights",
+      "reportedDate": "2026-12-01",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawlee-2026-12-01-delay",
+      "tool": "crawlee",
+      "source": "https://github.com/apify/crawlee-python/blob/master/CHANGELOG.md",
+      "reportedDate": "2026-12-01",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-11-30-html",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-november-23-29-2026",
+      "reportedDate": "2026-11-30",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-11-30-startups",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/startup-program",
+      "reportedDate": "2026-11-30",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapling-2026-11-29-follow",
+      "tool": "scrapling",
+      "source": "https://scrapling.readthedocs.io/en/latest/changelog.html",
+      "reportedDate": "2026-11-29",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "steel-2026-11-27-vaults",
+      "tool": "steel",
+      "source": "https://steel.dev/blog/credentials",
+      "reportedDate": "2026-11-27",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "lxml-2026-11-27-parser",
+      "tool": "lxml",
+      "source": "https://lxml.de/changes-6.2.0.html",
+      "reportedDate": "2026-11-27",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-11-27-stock",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/product-unknown-stock",
+      "reportedDate": "2026-11-27",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "browser-use-2026-11-27-migration",
+      "tool": "browser-use",
+      "source": "https://browser-use.com/changelog/27-11-2026",
+      "reportedDate": "2026-11-27",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-11-26-bing",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-11-26",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "kadoa-2026-11-26-confirmation",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-agent-mcp-november-updates",
+      "reportedDate": "2026-11-26",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "steel-2026-11-25-mcp",
+      "tool": "steel",
+      "source": "https://steel.dev/blog/steel-mcp-server",
+      "reportedDate": "2026-11-25",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-11-25-close",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v25.19.0",
+      "reportedDate": "2026-11-25",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "apify-2026-11-25-local-actor-runtime",
+      "tool": "apify",
+      "source": "https://apify.com/change-log/build-and-test-with-the-local-actor-runtime",
+      "reportedDate": "2026-11-25",
+      "directoryChecked": "2026-12-03",
+      "archiveAddition": true
+    },
+    {
+      "id": "trafilatura-2026-11-23-fallback",
+      "tool": "trafilatura",
+      "source": "https://github.com/adbar/trafilatura/releases/tag/v2.4.0",
+      "reportedDate": "2026-11-23",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "selenium-2026-11-23-ports",
+      "tool": "selenium",
+      "source": "https://www.selenium.dev/blog/2026/selenium-4-54-released/",
+      "reportedDate": "2026-11-23",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-11-23-engines",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-november-16-22-2026",
+      "reportedDate": "2026-11-23",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "olostep-2026-11-23-search",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-11-23",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-11-20-wayfair",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-nov16-22-2026/",
+      "reportedDate": "2026-11-20",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-11-20-isolation",
+      "tool": "crawl4ai",
+      "source": "https://github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md",
+      "reportedDate": "2026-11-20",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-11-19-sessions",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-11-19",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "firecrawl-2026-11-19-grok",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/grok-bot-mcp",
+      "reportedDate": "2026-11-19",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "olostep-2026-11-18-team",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-11-18",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-11-18-local",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/firecrawl-local",
+      "reportedDate": "2026-11-18",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "selenium-2026-11-17-accessibility",
+      "tool": "selenium",
+      "source": "https://www.selenium.dev/blog/2026/selenium-4-53-released/",
+      "reportedDate": "2026-11-17",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrape-do-2026-11-17-webhook",
+      "tool": "scrape-do",
+      "source": "https://scrape.do/documentation/changelog/2026-11-17-async-api-update/",
+      "reportedDate": "2026-11-17",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-11-17-navigation",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v25.18.0",
+      "reportedDate": "2026-11-17",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "lightpanda-2026-11-17-settled",
+      "tool": "lightpanda",
+      "source": "https://lightpanda.io/blog/posts/wait-until-settled",
+      "reportedDate": "2026-11-17",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-11-16-account",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-november-09-15-2026",
+      "reportedDate": "2026-11-16",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "olostep-2026-11-16-cancel",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-11-16",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "apify-2026-11-16-server",
+      "tool": "apify",
+      "source": "https://apify.com/change-log/apify-server-actors",
+      "reportedDate": "2026-11-16",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-11-14-site",
+      "tool": "crawl4ai",
+      "source": "https://crawl4ai.com/changelog/",
+      "reportedDate": "2026-11-14",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true,
+      "hold": "cloud"
+    },
+    {
+      "id": "scrapingdog-2026-11-13-images",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-nov9-15-2026/",
+      "reportedDate": "2026-11-13",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-11-13-hotels",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-11-13",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "axiom-2026-11-13-setup",
+      "tool": "axiom",
+      "source": "https://axiom.ai/docs/no-code-tool/release-notes/axiom-version-5-4-0",
+      "reportedDate": "2026-11-13",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-11-12-zapier",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-11-12",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "oxylabs-2026-11-12-retail",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-11-12",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "firecrawl-2026-11-12-parallel",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/firecrawl-mcp-v3",
+      "reportedDate": "2026-11-12",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-11-10-stream",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v25.17.0",
+      "reportedDate": "2026-11-10",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-11-10-networks",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-11-10",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "browse-ai-2026-11-10-inputs",
+      "tool": "browse-ai",
+      "source": "https://www.browse.ai/blog/table-studio-clicks-types-and-moves-between-pages",
+      "reportedDate": "2026-11-10",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true,
+      "hold": "edit"
+    },
+    {
+      "id": "scrapeless-2026-11-09-mode",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-november-02-08-2026",
+      "reportedDate": "2026-11-09",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-11-09-markets",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-11-09",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "scrapy-2026-11-06-memory",
+      "tool": "scrapy",
+      "source": "https://docs.scrapy.org/en/latest/news.html",
+      "reportedDate": "2026-11-06",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-11-06-stays",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-nov2-8-2026/",
+      "reportedDate": "2026-11-06",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "nimble-2026-11-06-extract",
+      "tool": "nimble",
+      "source": "https://www.nimbleway.com/blog/max-extract-easiest-way-for-agents-to-access-hard-to-reach-web-data",
+      "reportedDate": "2026-11-06",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "kadoa-2026-11-06-docs",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-mcp-docs-tools",
+      "reportedDate": "2026-11-06",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "stagehand-2026-11-05-detach",
+      "tool": "stagehand",
+      "source": "https://www.stagehand.dev/blog/changelog-stagehand-4-4",
+      "reportedDate": "2026-11-05",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "playwright-2026-11-05-bun",
+      "tool": "playwright",
+      "source": "https://github.com/microsoft/playwright/releases",
+      "reportedDate": "2026-11-05",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapling-2026-11-04-remote",
+      "tool": "scrapling",
+      "source": "https://scrapling.readthedocs.io/en/latest/changelog.html",
+      "reportedDate": "2026-11-04",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "kernel-2026-11-04-incident",
+      "tool": "kernel",
+      "source": "https://www.kernel.sh/blog/public-notice-of-security-incident-nov-4-2026",
+      "reportedDate": "2026-11-04",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "browse-ai-2026-11-04-drafts",
+      "tool": "browse-ai",
+      "source": "https://www.browse.ai/blog/robot-drafts-api",
+      "reportedDate": "2026-11-04",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-11-02-places",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-october-26-november-01-2026",
+      "reportedDate": "2026-11-02",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "conflict"
+    },
+    {
+      "id": "browse-ai-2026-10-31-training",
+      "tool": "browse-ai",
+      "source": "https://www.browse.ai/blog/browse-ai-product-update-october-2026",
+      "reportedDate": "2026-10-31",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-10-30-travel",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-oct26-nov1-2026/",
+      "reportedDate": "2026-10-30",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-10-30-image",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-30",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "kadoa-2026-10-30-diff",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-code-visibility",
+      "reportedDate": "2026-10-30",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-10-30-eve",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/eve-integration",
+      "reportedDate": "2026-10-30",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-10-30-schema",
+      "tool": "crawl4ai",
+      "source": "https://crawl4ai.com/changelog/",
+      "reportedDate": "2026-10-30",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true,
+      "hold": "cloud"
+    },
+    {
+      "id": "browser-use-cloud-2026-10-30-ultrafast",
+      "tool": "browser-use-cloud",
+      "source": "https://browser-use.com/changelog/30-10-2026",
+      "reportedDate": "2026-10-30",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "apify-2026-10-30-store",
+      "tool": "apify",
+      "source": "https://apify.com/change-log/apify-store-api",
+      "reportedDate": "2026-10-30",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "selenium-2026-10-29-certificates",
+      "tool": "selenium",
+      "source": "https://www.selenium.dev/blog/2026/selenium-4-52-released/",
+      "reportedDate": "2026-10-29",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-10-29-remote",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-29",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "crawl4ai-2026-10-29-proxy",
+      "tool": "crawl4ai",
+      "source": "https://crawl4ai.com/changelog/",
+      "reportedDate": "2026-10-29",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true,
+      "hold": "cloud"
+    },
+    {
+      "id": "oxylabs-2026-10-28-sources",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-28",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "crawlbase-2026-10-28-members",
+      "tool": "crawlbase",
+      "source": "https://crawlbase.com/docs/changelog",
+      "reportedDate": "2026-10-28",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrape-do-2026-10-27-proxy",
+      "tool": "scrape-do",
+      "source": "https://scrape.do/documentation/changelog/2026-10-27-proxy-mode-new-address/",
+      "reportedDate": "2026-10-27",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-10-27-storage",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-27",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "kadoa-2026-10-27-document",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-pdf-extraction",
+      "reportedDate": "2026-10-27",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-10-26-cli",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-october-19-25-2026",
+      "reportedDate": "2026-10-26",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-10-26-offers",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-26",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "olostep-2026-10-26-paths",
+      "tool": "olostep",
+      "source": "https://www.olostep.com/changelog",
+      "reportedDate": "2026-10-26",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-10-23-coupons",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-oct19-25-2026/",
+      "reportedDate": "2026-10-23",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-10-23-dashboard",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-23",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "selectolax-2026-10-22-move",
+      "tool": "selectolax",
+      "source": "https://github.com/rushter/selectolax/blob/master/CHANGES.md",
+      "reportedDate": "2026-10-22",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-10-22-post",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v25.16.0",
+      "reportedDate": "2026-10-22",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-10-21-login",
+      "tool": "crawl4ai",
+      "source": "https://crawl4ai.com/changelog/",
+      "reportedDate": "2026-10-21",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true,
+      "hold": "cloud"
+    },
+    {
+      "id": "stagehand-2026-10-20-sdk",
+      "tool": "stagehand",
+      "source": "https://www.stagehand.dev/blog/changelog-stagehand-4-3",
+      "reportedDate": "2026-10-20",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-10-20-handshake",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v25.15.0",
+      "reportedDate": "2026-10-20",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-10-20-fallback",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-20",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "kernel-2026-10-20-startup",
+      "tool": "kernel",
+      "source": "https://www.kernel.sh/blog/startups",
+      "reportedDate": "2026-10-20",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "kadoa-2026-10-20-agent",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-global-agent",
+      "reportedDate": "2026-10-20",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-10-19-counts",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-october-12-18-2026",
+      "reportedDate": "2026-10-19",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-10-19-marketplace",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/google-cloud-launch",
+      "reportedDate": "2026-10-19",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "selectolax-2026-10-17-noscript",
+      "tool": "selectolax",
+      "source": "https://github.com/rushter/selectolax/blob/master/CHANGES.md",
+      "reportedDate": "2026-10-17",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapling-2026-10-17-snapshot",
+      "tool": "scrapling",
+      "source": "https://scrapling.readthedocs.io/en/latest/changelog.html",
+      "reportedDate": "2026-10-17",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-10-17-region",
+      "tool": "crawl4ai",
+      "source": "https://crawl4ai.com/changelog/",
+      "reportedDate": "2026-10-17",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true,
+      "hold": "cloud"
+    },
+    {
+      "id": "scrapingdog-2026-10-16-inr",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-oct12-18-2026/",
+      "reportedDate": "2026-10-16",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "kernel-2026-10-16-policy",
+      "tool": "kernel",
+      "source": "https://www.kernel.sh/changelog",
+      "reportedDate": "2026-10-16",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "year"
+    },
+    {
+      "id": "apify-2026-10-16-build",
+      "tool": "apify",
+      "source": "https://apify.com/change-log/build-and-debug-actors-with-new-apify-mcp-tools",
+      "reportedDate": "2026-10-16",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "zyte-2026-10-15-markdown",
+      "tool": "zyte",
+      "source": "https://www.zyte.com/blog/train-ai-on-industry-leading-markdown-with-zytes-new-extraction-mode/",
+      "reportedDate": "2026-10-15",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawlee-2026-10-15-python",
+      "tool": "crawlee",
+      "source": "https://github.com/apify/crawlee-python/blob/master/CHANGELOG.md",
+      "reportedDate": "2026-10-15",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-10-14-headers",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v25.14.0",
+      "reportedDate": "2026-10-14",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "curl-2026-10-14-smb",
+      "tool": "curl",
+      "source": "https://curl.se/changes.html",
+      "reportedDate": "2026-10-14",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-10-14-validation",
+      "tool": "crawl4ai",
+      "source": "https://github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md",
+      "reportedDate": "2026-10-14",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "brightdata-2026-10-13-gateway",
+      "tool": "brightdata",
+      "source": "https://brightdata.com/blog/products-updates/digitalocean-action-gateway-bright-data",
+      "reportedDate": "2026-10-13",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "axiom-2026-10-13-builder",
+      "tool": "axiom",
+      "source": "https://axiom.ai/docs/no-code-tool/release-notes/axiom-version-5-3-0",
+      "reportedDate": "2026-10-13",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "stagehand-2026-10-12-tools",
+      "tool": "stagehand",
+      "source": "https://www.stagehand.dev/blog/changelog-stagehand-4-2",
+      "reportedDate": "2026-10-12",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "selenium-2026-10-09-java",
+      "tool": "selenium",
+      "source": "https://www.selenium.dev/blog/2026/selenium-4-51-released/",
+      "reportedDate": "2026-10-09",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-10-09-compare",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-oct5-11-2026/",
+      "reportedDate": "2026-10-09",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "puppeteer-2026-10-08-console",
+      "tool": "puppeteer",
+      "source": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v25.13.0",
+      "reportedDate": "2026-10-08",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-10-08-universal",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/universal-scrape",
+      "reportedDate": "2026-10-08",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "crawl4ai-2026-10-08-serp",
+      "tool": "crawl4ai",
+      "source": "https://crawl4ai.com/changelog/",
+      "reportedDate": "2026-10-08",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true,
+      "hold": "cloud"
+    },
+    {
+      "id": "playwright-2026-10-07-webmcp",
+      "tool": "playwright",
+      "source": "https://github.com/microsoft/playwright/releases",
+      "reportedDate": "2026-10-07",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "oxylabs-2026-10-07-web",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-07",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "oxylabs-2026-10-07-balance",
+      "tool": "oxylabs",
+      "source": "https://oxylabs.io/developers/release-notes",
+      "reportedDate": "2026-10-07",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "proxy"
+    },
+    {
+      "id": "kernel-2026-10-07-registry",
+      "tool": "kernel",
+      "source": "https://www.kernel.sh/blog/config-registry",
+      "reportedDate": "2026-10-07",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "kernel-2026-10-06-executors",
+      "tool": "kernel",
+      "source": "https://www.kernel.sh/changelog",
+      "reportedDate": "2026-10-06",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "year"
+    },
+    {
+      "id": "crawlbase-2026-10-06-renewal",
+      "tool": "crawlbase",
+      "source": "https://crawlbase.com/docs/changelog",
+      "reportedDate": "2026-10-06",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "apify-2026-10-06-categories",
+      "tool": "apify",
+      "source": "https://apify.com/change-log/new-actor-categories",
+      "reportedDate": "2026-10-06",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapeless-2026-10-05-links",
+      "tool": "scrapeless",
+      "source": "https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-september-28-october-04-2026",
+      "reportedDate": "2026-10-05",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true,
+      "hold": "conflict"
+    },
+    {
+      "id": "crawlbase-2026-10-05-account",
+      "tool": "crawlbase",
+      "source": "https://crawlbase.com/docs/changelog",
+      "reportedDate": "2026-10-05",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "aiohttp-2026-10-04-form",
+      "tool": "aiohttp",
+      "source": "https://docs.aiohttp.org/en/stable/changes.html",
+      "reportedDate": "2026-10-04",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "selectolax-2026-10-03-lexbor",
+      "tool": "selectolax",
+      "source": "https://github.com/rushter/selectolax/blob/master/CHANGES.md",
+      "reportedDate": "2026-10-03",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "trafilatura-2026-10-02-dedup",
+      "tool": "trafilatura",
+      "source": "https://github.com/adbar/trafilatura/releases/tag/v2.3.0",
+      "reportedDate": "2026-10-02",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "steel-2026-10-02-recordings",
+      "tool": "steel",
+      "source": "https://steel.dev/changelog/changelog-038",
+      "reportedDate": "2026-10-02",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "scrapingdog-2026-10-02-play",
+      "tool": "scrapingdog",
+      "source": "https://www.scrapingdog.com/blog/scrapingdog-weekly-changelog-sep28-oct6-2026/",
+      "reportedDate": "2026-10-02",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "lightpanda-2026-10-02-cors",
+      "tool": "lightpanda",
+      "source": "https://lightpanda.io/blog/posts/lightpanda-1-0",
+      "reportedDate": "2026-10-02",
+      "directoryChecked": "2026-12-27",
+      "archiveAddition": true
+    },
+    {
+      "id": "kadoa-2026-10-01-explorer",
+      "tool": "kadoa",
+      "source": "https://www.kadoa.com/changelog/2026-data-explorer",
+      "reportedDate": "2026-10-01",
+      "directoryChecked": "2026-12-29",
+      "archiveAddition": true
+    },
+    {
+      "id": "browse-ai-2026-10-01-forms",
+      "tool": "browse-ai",
+      "source": "https://www.browse.ai/blog/table-studio-clicks-types-and-moves-between-pages",
+      "reportedDate": "2026-10-01",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "zyte-2026-09-30-mcp",
+      "tool": "zyte",
+      "source": "https://www.zyte.com/blog/introducing-zyte-mcp/",
+      "reportedDate": "2026-09-30",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "selenium-2026-09-30-locators",
+      "tool": "selenium",
+      "source": "https://www.selenium.dev/blog/2026/selenium-4-50-released/",
+      "reportedDate": "2026-09-30",
+      "directoryChecked": "2026-12-26",
+      "archiveAddition": true
+    },
+    {
+      "id": "browse-ai-2026-09-30-table",
+      "tool": "browse-ai",
+      "source": "https://www.browse.ai/blog/browse-ai-product-update-september-2026",
+      "reportedDate": "2026-09-30",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "selectolax-2026-09-29-build",
+      "tool": "selectolax",
+      "source": "https://github.com/rushter/selectolax/blob/master/CHANGES.md",
+      "reportedDate": "2026-09-29",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    },
+    {
+      "id": "firecrawl-2026-09-29-alexandria",
+      "tool": "firecrawl",
+      "source": "https://www.firecrawl.dev/changelog/alexandria-chatgpt-codex",
+      "reportedDate": "2026-09-29",
+      "directoryChecked": "2026-12-28",
+      "archiveAddition": true
+    }
+  ]
+}

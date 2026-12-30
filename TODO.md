@@ -706,6 +706,18 @@ Baseline from the [catalog](https://browsers.osintech.dev/downloads/catalog.json
 - [ ] Add dated historical graph views and expand the text equivalents.
 - [ ] Build **Browser Ownership Intelligence** with company pages, developer, legal entity, parent, jurisdiction, founding year, acquisitions, related products, privacy policy, terms and dated sources. Preserve conflicting evidence and historical ownership.
 
+### Release Tracker source checks · 1.83.0
+
+[Source review](reports/discovery/updates.md) · [Decision metadata](data/discovery/updates.json)
+
+- [ ] No catalog profile. Review provider scope, jurisdiction and provenance before inclusion. (26 entries) [Review links](reports/discovery/updates.md#proxy)
+- [ ] Verify the hosted Crawl4AI service separately from the Python package. (6 entries) [Review links](reports/discovery/updates.md#cloud)
+- [ ] Confirm the year of the individual Kernel entry. Month and day alone are insufficient. (3 entries) [Review links](reports/discovery/updates.md#year)
+- [ ] Reconcile the visible day with publisher metadata before assigning a date. (2 entries) [Review links](reports/discovery/updates.md#conflict)
+- [ ] Separate the November edit from the original October article and confirm the edit year. (1 entries) [Review links](reports/discovery/updates.md#edit)
+- [ ] Find a written release note for Zyte Agent with sufficient detail. No video playback. (1 entries) [Review links](reports/discovery/updates.md#text)
+- [ ] Recheck Browserless and Tavily month-only entries if dated publisher notices become available. Confirm exact package publication separately from repository announcements. Require explicit publisher evidence for repository moves, license changes and acquisitions. A removed capability does not mean product retirement.
+
 ### 1.14.0 — Release Tracker
 
 **High priority.** Extend the [release directory](docs/browsers/releases.md) and source maintenance workflow.
