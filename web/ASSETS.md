@@ -303,3 +303,7 @@ The chip outline represents the platform. The following notes distinguish launch
 - [WKWebView](https://webkit.org/apple-touch-icon.png) · Apple · WebKit project mark identifying the framework behind WKWebView.
 - [Microsoft Edge WebView2](https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4443.33/icon) · Microsoft · Official WebView2 SDK package icon from Microsoft on NuGet.
 - [Amazon WebView for Fire TV](https://www.amazon.com/favicon.ico) · Amazon · Amazon provider mark. A separate AWV icon remains unverified.
+- [Chromium Embedded Framework (CEF)](https://avatars.githubusercontent.com/u/26285756?s=192&v=4) · CEF Project · Official chromiumembedded organization mark from GitHub.
+- [Qt WebEngine](https://github.com/qt.png?size=192) · The Qt Company · Qt project mark from the official GitHub organization.
+- [Electron](https://www.electronjs.org/assets/img/logo.svg) · Electron Project · Electron project logo from the official website.
+- [WPE WebKit](https://wpewebkit.org/assets/img/logo-blue.svg) · WebKit Project · WPE project logo from its official site.

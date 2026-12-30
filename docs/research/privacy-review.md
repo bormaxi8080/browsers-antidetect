@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 331 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 335 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -25,7 +25,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Reference | 27 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
-| Component | 18 |
+| Component | 22 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
 | Open question | 114 |
@@ -346,6 +346,10 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) | Component | Record the installed system WebKit version alongside the app and OS release. |
 | [Microsoft Edge WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) | Component | Evergreen updates a shared runtime automatically. With Fixed Version the application distributor supplies runtime updates. |
 | [Amazon WebView for Fire TV](https://developer.amazon.com/docs/fire-tv/web-hybrid-app-faq) | Component | Check the AWV build on the specific Fire OS device. A Silk version alone cannot establish the embedded version. |
+| [Chromium Embedded Framework (CEF)](https://github.com/chromiumembedded/cef) | Component | Identify the CEF binary distribution included with the app and its Chromium branch. Updating desktop Chrome does not replace those libraries. |
+| [Qt WebEngine](https://doc.qt.io/qt-6/qtwebengine-index.html) | Component | Qt selects a Chromium baseline and applies later security patches. Check the Qt WebEngine version and patch level together. |
+| [Electron](https://www.electronjs.org/docs/latest/) | Component | Check the Electron version shipped by the application and map it to Chromium using the Electron releases table. |
+| [WPE WebKit](https://wpewebkit.org/) | Component | Compare the device package with WPE releases and vendor patches. A Safari release number does not identify a WPE build. |
 | [Blink](https://www.chromium.org/blink/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Brave Search](https://search.brave.com/) | Data transfer | [Optional local results use your IP address to estimate location.](privacy-advisories.md#brave-search) |
 | [Browser Release Calendar](https://browsercalendar.com/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |

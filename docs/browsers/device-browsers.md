@@ -600,6 +600,10 @@ Administrators can assign a website, progressive web app or isolated web app to 
 
 [Compare Android components and Amazon WebView](https://browsers.osintech.dev/#compare?ids=android-system-webview,geckoview,amazon-webview) · [Compare platform controls](https://browsers.osintech.dev/#compare?ids=android-system-webview,wkwebview,webview2)
 
+[Compare Chromium integrations](https://browsers.osintech.dev/#compare?ids=cef,qt-webengine,electron) · [WPE WebKit](https://browsers.osintech.dev/#resource/wpe-webkit)
+
+Use **Runtime type** to narrow the list. A platform WebView exposes a system or shared control. An embeddable library lets an application integrate an engine. An application framework also provides the app environment. An embedded port adapts an engine to a device platform.
+
 A runtime draws web content inside a host application. Record the host version, runtime build and operating system separately. Two apps on the same device can ship different engines. Check how the host chooses a profile before drawing conclusions about shared cookies, permissions or private sessions.
 
 ### Android System WebView
@@ -631,3 +635,27 @@ WebView2 embeds Chromium in Windows applications. A host can create separate bro
 Fire OS hybrid apps can use Amazon WebView (AWV) through the Android WebView API. AWV and the Silk browser can differ in supported features. Check the AWV build on the specific Fire OS device. A Silk version alone cannot establish the embedded version.
 
 [Source 1](https://developer.amazon.com/docs/fire-tv/web-hybrid-app-faq)
+
+### Chromium Embedded Framework (CEF)
+
+CEF exposes Chromium through native C and C++ interfaces. The host can control navigation, resource loading and menus. Identify the CEF binary distribution included with the app and its Chromium branch. Updating desktop Chrome does not replace those libraries.
+
+[Source 1](https://github.com/chromiumembedded/cef) · [Source 2](https://cef-builds.spotifycdn.com/index.html) · [Source 3](https://github.com/chromiumembedded/cef/blob/master/LICENSE.txt)
+
+### Qt WebEngine
+
+Qt integrates Chromium into Qt Quick and Widgets applications. Views can share a profile or use an off-the-record profile. Qt selects a Chromium baseline and applies later security patches. Check the Qt WebEngine version and patch level together.
+
+[Source 1](https://doc.qt.io/qt-6/qtwebengine-index.html) · [Source 2](https://doc.qt.io/qt-6/qtwebengine-overview.html) · [Source 3](https://doc.qt.io/qt-6/qtwebengine-platform-notes.html) · [Source 4](https://doc.qt.io/qt-6/qml-qtwebengine-webengineprofile.html) · [Source 5](https://github.com/qt/qtwebengine)
+
+### Electron
+
+Electron packages Chromium and Node.js for desktop applications. A host can choose persistent or in-memory session partitions. Check the Electron version shipped by the application and map it to Chromium using the Electron releases table.
+
+[Source 1](https://www.electronjs.org/docs/latest/) · [Source 2](https://www.electronjs.org/docs/latest/api/session) · [Source 3](https://releases.electronjs.org/) · [Source 4](https://github.com/electron/electron)
+
+### WPE WebKit
+
+WPE brings WebKit to embedded Linux systems with hardware-accelerated rendering. The integrating application supplies the user interface. Compare the device package with WPE releases and vendor patches. A Safari release number does not identify a WPE build.
+
+[Source 1](https://wpewebkit.org/) · [Source 2](https://webkit.org/wpe/) · [Source 3](https://wpewebkit.org/release/) · [Source 4](https://github.com/WebKit/WebKit)

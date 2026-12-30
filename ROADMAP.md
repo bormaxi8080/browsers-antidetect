@@ -77,3 +77,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.45.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.45.0) | Embedded & Device Browsers | Add dedicated Android and iPad kiosk browsers with store icons, deployment filters and visitor session notes. |
 | [1.46.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.46.0) | Embedded & Device Browsers | Compare Edge and Firefox kiosk modes with managed ChromeOS web kiosks. Document reset, relaunch and permission boundaries. |
 | [1.47.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.47.0) | Embedded & Device Browsers | Compare five embedded web views by engine, host platform and update method. Identify Amazon WebView separately from Silk. |
+| [1.48.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.48.0) | Embedded & Device Browsers | Add CEF, Qt WebEngine, Electron and WPE WebKit with upstream release links and profile notes. |

@@ -264,3 +264,14 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("Evergreen", rows["webview2"]["updateMethod"])
         self.assertFalse(rows["amazon-silk-tv"]["runtimeType"])
         self.assertNotEqual(self.rows["amazon-webview"]["icon"]["src"], self.rows["amazon-silk-tv"]["icon"]["src"])
+
+    def test_embedded_runtime_types_and_upstreams(self):
+        for key, kind, engine in (("wpe-webkit", "Embedded port", "WebKit"),
+                                  ("cef", "Embeddable library", "Blink"),
+                                  ("qt-webengine", "Embeddable library", "Blink"),
+                                  ("electron", "Application framework", "Blink")):
+            row = self.rows[key]
+            self.assertEqual(row["details"]["runtimeType"], kind)
+            self.assertEqual(row["details"]["variants"][0]["engine"], engine)
+            self.assertIn(row["github"], row["details"]["sources"])
+            self.assertEqual(row["details"]["integration"], "Web runtime")

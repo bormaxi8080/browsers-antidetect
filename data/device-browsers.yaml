@@ -2354,3 +2354,146 @@
     integration: Web runtime
     runtimeType: Platform WebView
     updateMethod: Check the AWV build on the specific Fire OS device. A Silk version alone cannot establish the embedded version.
+- id: cef
+  name: Chromium Embedded Framework (CEF)
+  category: Embedded Runtimes
+  website: https://github.com/chromiumembedded/cef
+  github: https://github.com/chromiumembedded/cef
+  engine: Blink
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: CEF Project
+    summary: CEF exposes Chromium through native C and C++ interfaces. The host can control navigation, resource loading and menus.
+    channels:
+    - Binary distributions
+    - Source builds
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://github.com/chromiumembedded/cef
+    - https://cef-builds.spotifycdn.com/index.html
+    - https://github.com/chromiumembedded/cef/blob/master/LICENSE.txt
+    deviceFamily: Desktop applications
+    integration: Web runtime
+    runtimeType: Embeddable library
+    updateMethod: Identify the CEF binary distribution included with the app and its Chromium branch. Updating desktop Chrome does not replace those libraries.
+    model: Open source
+    releases: https://cef-builds.spotifycdn.com/index.html
+- id: qt-webengine
+  name: Qt WebEngine
+  category: Embedded Runtimes
+  website: https://doc.qt.io/qt-6/qtwebengine-index.html
+  github: https://github.com/qt/qtwebengine
+  engine: Blink
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: The Qt Company
+    summary: Qt integrates Chromium into Qt Quick and Widgets applications. Views can share a profile or use an off-the-record profile.
+    channels:
+    - Qt module releases
+    variants:
+    - platforms:
+      - Windows
+      - Linux
+      - macOS
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://doc.qt.io/qt-6/qtwebengine-index.html
+    - https://doc.qt.io/qt-6/qtwebengine-overview.html
+    - https://doc.qt.io/qt-6/qtwebengine-platform-notes.html
+    - https://doc.qt.io/qt-6/qml-qtwebengine-webengineprofile.html
+    - https://github.com/qt/qtwebengine
+    deviceFamily: Qt applications
+    integration: Web runtime
+    runtimeType: Embeddable library
+    updateMethod: Qt selects a Chromium baseline and applies later security patches. Check the Qt WebEngine version and patch level together.
+    repositoryScope: Qt WebEngine module
+    storage:
+    - Profile-specific storage
+    - Off-the-record profiles in memory
+- id: electron
+  name: Electron
+  category: Embedded Runtimes
+  website: https://www.electronjs.org/docs/latest/
+  github: https://github.com/electron/electron
+  engine: Blink
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Electron Project
+    summary: Electron packages Chromium and Node.js for desktop applications. A host can choose persistent or in-memory session partitions.
+    channels:
+    - Stable
+    - Beta
+    - Nightly
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://www.electronjs.org/docs/latest/
+    - https://www.electronjs.org/docs/latest/api/session
+    - https://releases.electronjs.org/
+    - https://github.com/electron/electron
+    deviceFamily: Desktop applications
+    integration: Web runtime
+    runtimeType: Application framework
+    updateMethod: Check the Electron version shipped by the application and map it to Chromium using the Electron releases table.
+    model: Open source
+    releases: https://releases.electronjs.org/
+    storage:
+    - Named persistent partitions
+    - Named in-memory partitions
+- id: wpe-webkit
+  name: WPE WebKit
+  category: Embedded Runtimes
+  website: https://wpewebkit.org/
+  github: https://github.com/WebKit/WebKit
+  engine: WebKit
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: WebKit Project
+    summary: WPE brings WebKit to embedded Linux systems with hardware-accelerated rendering. The integrating application supplies the user interface.
+    channels:
+    - WPE source releases
+    variants:
+    - platforms:
+      - Linux
+      engine: WebKit
+      javascript: JavaScriptCore
+    sources:
+    - https://wpewebkit.org/
+    - https://webkit.org/wpe/
+    - https://wpewebkit.org/release/
+    - https://github.com/WebKit/WebKit
+    deviceFamily: Embedded Linux devices
+    integration: Web runtime
+    runtimeType: Embedded port
+    updateMethod: Compare the device package with WPE releases and vendor patches. A Safari release number does not identify a WPE build.
+    repositoryScope: WebKit source tree including the WPE port
+    model: Open source
+    releases: https://wpewebkit.org/release/

@@ -2302,3 +2302,38 @@ logos:
     note: Amazon provider mark. A separate AWV icon remains unverified.
     artwork: provider
     plate: light
+
+  cef:
+    format: png
+    source: https://avatars.githubusercontent.com/u/26285756?s=192&v=4
+    reviewed: '2026-12-30'
+    sha256: 01dc587eaa185fbdc2bd471ac0c54b879f324c628f1ca4d837b8df4b61ef1dc3
+    usage: identification
+    note: Official chromiumembedded organization mark from GitHub.
+    plate: light
+
+  qt-webengine:
+    format: png
+    source: https://github.com/qt.png?size=192
+    reviewed: '2026-12-30'
+    sha256: 21c900d8be1abd9262f0f8fa80f253da6759e17c8fa0417369b32e4501b7bf0b
+    usage: identification
+    note: Qt project mark from the official GitHub organization.
+    artwork: provider
+
+  electron:
+    format: svg
+    source: https://www.electronjs.org/assets/img/logo.svg
+    reviewed: '2026-12-30'
+    sha256: 7930bf7b96e0a0d17dd45426318ca045a15cb0e86ef391a9ac472c5da9926846
+    usage: identification
+    note: Electron project logo from the official website.
+
+  wpe-webkit:
+    format: svg
+    source: https://wpewebkit.org/assets/img/logo-blue.svg
+    reviewed: '2026-12-30'
+    sha256: f09a7e19ad287e3b8caae59db624c5509454b9b1924b398b6ce9ac0cd63b516c
+    usage: identification
+    note: WPE project logo from its official site.
+    plate: light

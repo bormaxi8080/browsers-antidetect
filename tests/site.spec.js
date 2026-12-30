@@ -1092,3 +1092,18 @@ test("Android runtime filtering keeps the system provider separate from GeckoVie
     await expect(page.locator("table")).toContainText(label)
   }
 })
+
+test("runtime images decode and Linux ports stay distinct from desktop frameworks", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Embedded+Runtimes"
+  await page.goto(url)
+  const marks = page.locator(".card img.mark")
+  await expect(marks).toHaveCount(9)
+  await marks.evaluateAll(items => Promise.all(items.map(i => i.decode())))
+  await page.goto(url + "&platform=Linux&runtimeType=Embedded+port")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("WPE WebKit")
+  await page.goto("./#compare?ids=cef,qt-webengine,electron")
+  for (const label of ["Application framework", "Embeddable library", "Chromium baseline", "Node.js"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+})
