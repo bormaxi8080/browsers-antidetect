@@ -16,6 +16,31 @@ The descriptions reflect project and vendor documentation reviewed on 15 Decembe
 | [NetworkChuck Cloud Browser](https://browser.networkchuck.com/) | Cloud-hosted browser workloads in containers. | Does any workspace storage outlive a container? |
 | [TestMu AI](https://www.testmuai.com/cross-browser-testing/) | Interactive and automated testing across browser and device configurations. | Was the result from a real device, an emulator or a desktop viewport? |
 
+## Cloud browser infrastructure
+
+These 12 entries were reviewed on 30 December 2026 using provider documentation. A session is a running browser. A saved profile can carry state into another session. A replay is a separate record of earlier activity. An API returning rendered HTML may expose neither a browser window nor a reusable session.
+
+| Service | Documented capabilities | Question for deployment review |
+| --- | --- | --- |
+| [Browserbase](https://www.browserbase.com/) · [Reference](https://docs.browserbase.com/platform/browser/core-features/contexts) | Hosted browser sessions with reusable contexts for cookies and application data. The platform is separate from the Browserbase MCP example. | Who can reuse a context after its original session ends? |
+| [Anchor Browser](https://anchorbrowser.io/) · [Reference](https://docs.anchorbrowser.io/introduction) | Managed browser sessions with live viewing, reusable profiles and optional persistent volumes. | Which files survive when a volume is detached? |
+| [BrowserCloud](https://browsercloud.io/) · [Reference](https://browsercloud.io/docs/playwright) | Cloud Chrome sessions accessible through Playwright or Puppeteer. The provider describes separate containers for concurrent sessions. | When are session containers and their logs removed? |
+| [Steel](https://steel.dev/) · [Reference](https://steel.dev/docs) | Hosted Chromium sessions with live handoff and reusable profiles. Steel Browser is also available for self-hosting. | Do hosted and self-managed deployments retain the same artifacts? |
+| [Kernel](https://www.kernel.sh/) · [Reference](https://www.kernel.sh/docs) | Cloud browsers with visible or headless sessions, reusable profiles and support for CDP and WebDriver BiDi. | Who can attach a saved profile to a new session? |
+| [AdsCrawl](https://www.adscrawl.net/) · [Reference](https://docs.adscrawl.net/concepts/cloud-browsers) | Cloud browsers with saved profiles, live previews and interactive handoff. Stopping a browser can leave the profile available for reuse. | How long does profile data remain after deletion is requested? |
+| [Remote Browser](https://remote-browser.dev/) · [Reference](https://remote-browser.dev/architecture) | Hosted Chromium with a separate pod for each session and optional profiles for recurring work. | Which parts of browsing history survive a profile reset? |
+| [Lexmount Browser](https://browser.lexmount.com/) · [Reference](https://docs.browser.lexmount.com/overview) | Browser sessions with a choice of Moli or Chromium. Recorded Chromium sessions can be replayed, and saved profiles can be reused. | Can a recording survive deletion of the associated profile? |
+| [HeadlessBrowserAPI](https://headlessbrowserapi.com/) · [Reference](https://headlessbrowserapi.com/documentation/) | A rendering API that returns page HTML, screenshots or PDFs. Its documentation lists Puppeteer and PhantomJS endpoints. | How long are rendered documents and request parameters retained? |
+| [StealthBrowser](https://www.stealthbrowser.cloud/) · [Reference](https://www.stealthbrowser.cloud/privacy-policy) | Hosted browser sessions with API control. The vendor describes a dedicated virtual machine for each browser instance. | What happens to the virtual disk when a session ends? |
+| [Surfsky](https://surfsky.io/) · [Reference](https://docs.surfsky.io/) | Managed browsers for automation clients including Playwright, Puppeteer and Selenium. | Which cookies and session artifacts can be reused after disconnecting? |
+| [Scrapeless](https://www.scrapeless.com/en) · [Reference](https://docs.scrapeless.com/en/docs/developer-tools/sdks/overview/) | Agent Browser sessions with live viewing, saved profiles and replay controls. The Node.js SDK has its own license. | Which recording settings apply to each client and who can access a replay? |
+
+### Reading repository licenses
+
+[Browserbase](https://github.com/browserbase/sdk-python) and [Scrapeless](https://github.com/scrapeless-ai/sdk-node) publish client SDKs. The [Browserbase MCP example](https://github.com/browserbase/mcp-server-browserbase) is a separate integration. [Anchor Browser](https://github.com/anchorbrowser/skills) publishes agent skills and [Kernel](https://github.com/kernel/kernel-images) publishes browser images. [Moli](https://github.com/lexmount/moli) is one of the engines Lexmount offers. [Steel Browser](https://github.com/steel-dev/steel-browser) can be deployed independently. Check the scope of each license before drawing conclusions about a hosted service.
+
+The [CrawlRoute disclosure](https://crawlroute.com/disclosure/) identifies AdsCrawl as a related product. We used provider pages for these descriptions and did not test performance, deletion or isolation.
+
 ## A test for session continuity
 
 Use a synthetic page your team is permitted to host. The [bookmark example](../examples/bookmarks.html) has a visible state change and stores no login data. A remote browser cannot ordinarily read files on your laptop. Use an approved test deployment for remote trials.

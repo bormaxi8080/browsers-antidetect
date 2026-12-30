@@ -105,3 +105,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.73.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.73.0) | Embedded & Device Browsers | Compare KioWare Classic Basic and Full client features, management options and the limits of the documented cleanup defaults. |
 | [1.74.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.74.0) | Embedded & Device Browsers | Distinguish Classic Remote Monitoring licensing from the Full feature and document printer output, monitoring and retraction. |
 | [1.75.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.75.0) | Discovery | Compare 102 CrawlRoute entries with the catalog and publish the evidence and review queue separately. |
+| [1.76.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.76.0) | Cloud Browsers | Add 12 cloud browser and rendering services with original icons and scoped repository references. |

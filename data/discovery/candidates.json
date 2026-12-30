@@ -1,9 +1,11 @@
 [
   {
     "id": "adscrawl",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "adscrawl"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "aiohttp",
@@ -13,9 +15,11 @@
   },
   {
     "id": "anchor-browser",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "anchor-browser"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "apiflash",
@@ -75,17 +79,19 @@
   },
   {
     "id": "browserbase",
-    "status": "related",
+    "status": "likely",
     "targets": [
-      "browserbase-mcp-example"
+      "browserbase"
     ],
-    "reason": "Platform versus MCP example"
+    "reason": "name/id + domain"
   },
   {
     "id": "browsercloud",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "browsercloud"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "browserless",
@@ -209,9 +215,11 @@
   },
   {
     "id": "headlessbrowserapi",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "headlessbrowserapi"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "houyicaiji",
@@ -265,9 +273,11 @@
   },
   {
     "id": "kernel",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "kernel"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "keydatas",
@@ -277,9 +287,11 @@
   },
   {
     "id": "lexmount-browser",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "lexmount-browser"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "lightpanda",
@@ -409,9 +421,11 @@
   },
   {
     "id": "remote-browser",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "remote-browser"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "requests",
@@ -449,9 +463,11 @@
   },
   {
     "id": "scrapeless",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrapeless"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapeops",
@@ -589,21 +605,27 @@
   },
   {
     "id": "stealthbrowser",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "stealthbrowser"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "steel",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "steel"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "surfsky",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "surfsky"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "tavily",

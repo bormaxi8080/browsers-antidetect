@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.76.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.76.0) · 2026-12-30
+
+- Add 12 cloud browser and rendering services with original icons and scoped repository references.
+
 ## [1.75.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.75.0) · 2026-12-30
 
 - Compare 102 CrawlRoute entries with the catalog and publish the evidence and review queue separately.

@@ -11,25 +11,37 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Mozilla Readability | parse | github.com | readability | Mozilla library reviewed against https://github.com/mozilla/readability |
 | Selenium | browser | selenium.dev | selenium-webdriver | WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/ |
 
-## Likely duplicates (17)
+## Likely duplicates (29)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
+| [AdsCrawl](https://crawlroute.com/tools/adscrawl/) | browser | adscrawl.net | adscrawl | name/id + domain |
+| [Anchor Browser](https://crawlroute.com/tools/anchor-browser/) | browser | anchorbrowser.io | anchor-browser | name/id + domain |
 | [Apify](https://crawlroute.com/tools/apify/) | platform | apify.com | apify | name/id + domain |
 | [Beautiful Soup](https://crawlroute.com/tools/beautifulsoup/) | parse | crummy.com | beautiful-soup | name/id + domain |
+| [Browserbase](https://crawlroute.com/tools/browserbase/) | browser | browserbase.com | browserbase | name/id + domain |
+| [BrowserCloud](https://crawlroute.com/tools/browsercloud/) | browser | browsercloud.io | browsercloud | name/id + domain |
 | [Browserless](https://crawlroute.com/tools/browserless/) | browser | browserless.io | browserless | name/id + domain |
 | [Cheerio](https://crawlroute.com/tools/cheerio/) | parse | cheerio.js.org | cheerio | name/id + domain |
 | [Colly](https://crawlroute.com/tools/colly/) | framework | go-colly.org | colly | name/id + domain + repository |
 | [Crawlee](https://crawlroute.com/tools/crawlee/) | framework | crawlee.dev | crawlee | name/id + domain + repository |
 | Firecrawl | api | firecrawl.dev | firecrawl | name/id + domain |
+| HeadlessBrowserAPI | browser | headlessbrowserapi.com | headlessbrowserapi | name/id + domain |
 | Hyperbrowser | browser | hyperbrowser.ai | hyperbrowser | name/id + domain |
+| Kernel | browser | kernel.sh | kernel | name/id + domain |
+| Lexmount Browser | browser | browser.lexmount.com | lexmount-browser | name/id + domain |
 | Lightpanda | browser | lightpanda.io | lightpanda | name/id + domain |
 | lxml | parse | lxml.de | lxml | name/id + domain |
 | [Playwright](https://crawlroute.com/tools/playwright/) | browser | playwright.dev | playwright | name/id + domain + repository |
 | Puppeteer | browser | pptr.dev | puppeteer | name/id + domain |
+| Remote Browser | browser | remote-browser.dev | remote-browser | name/id + domain |
 | Requests | http | requests.readthedocs.io | requests | name/id + domain |
+| Scrapeless | browser | scrapeless.com | scrapeless | name/id + domain |
 | [Scrapy](https://crawlroute.com/tools/scrapy/) | framework | scrapy.org | scrapy | name/id + domain + repository |
 | Skyvern | agent | skyvern.com | skyvern | name/id + domain |
+| StealthBrowser | browser | stealthbrowser.cloud | stealthbrowser | name/id + domain |
+| Steel | browser | steel.dev | steel | name/id + domain |
+| Surfsky | browser | surfsky.io | surfsky | name/id + domain |
 | Thunderbit | platform | thunderbit.com | thunderbit | name/id + domain |
 | [Trafilatura](https://crawlroute.com/tools/trafilatura/) | parse | trafilatura.readthedocs.io | trafilatura | name/id + domain + repository |
 
@@ -38,30 +50,26 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
 
-## Related resources (7)
+## Related resources (6)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
 | [Browser Use](https://crawlroute.com/tools/browser-use/) | agent | browser-use.com | browser-harness | Agent versus browser harness |
 | [Browser Use Cloud](https://crawlroute.com/tools/browser-use-cloud/) | agent | cloud.browser-use.com | browser-harness | Hosted service versus harness |
-| [Browserbase](https://crawlroute.com/tools/browserbase/) | browser | browserbase.com | browserbase-mcp-example | Platform versus MCP example |
 | [Context.dev](https://crawlroute.com/tools/context-dev/) | api | context.dev | blood-browser | Service versus browser project |
 | Playwright Python documentation | learn | playwright.dev | playwright | Language documentation |
 | ScrapeGraphAI | api | scrapegraphai.com | scrapegraphai | Hosted API versus library |
 | Scrapy Getting Started Tutorial | learn | docs.scrapy.org | scrapy | Tutorial |
 
-## Unmatched candidates (76)
+## Unmatched candidates (65)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
-| [AdsCrawl](https://crawlroute.com/tools/adscrawl/) | browser | adscrawl.net | — | No match |
 | [aiohttp](https://crawlroute.com/tools/aiohttp/) | http | docs.aiohttp.org | — | No match |
-| [Anchor Browser](https://crawlroute.com/tools/anchor-browser/) | browser | anchorbrowser.io | — | No match |
 | [ApiFlash](https://crawlroute.com/tools/apiflash/) | screenshot | apiflash.com | — | No match |
 | [Axiom.ai](https://crawlroute.com/tools/axiom/) | platform | axiom.ai | — | No match |
 | [Bright Data](https://crawlroute.com/tools/brightdata/) | proxy | brightdata.com | — | No match |
 | [Browse AI](https://crawlroute.com/tools/browse-ai/) | platform | browse.ai | — | No match |
-| [BrowserCloud](https://crawlroute.com/tools/browsercloud/) | browser | browsercloud.io | — | No match |
 | ClawEngine.ai | agent | clawengine.ai | — | No match |
 | [Crawl4AI](https://crawlroute.com/tools/crawl4ai/) | api | docs.crawl4ai.com | — | No match |
 | [Crawlbase](https://crawlroute.com/tools/crawlbase/) | api | crawlbase.com | — | No match |
@@ -74,7 +82,6 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | GcrawlAI | api | gcrawlai.com | — | No match |
 | [goquery](https://crawlroute.com/tools/goquery/) | parse | github.com | — | No match |
 | HasData | api | hasdata.com | — | No match |
-| HeadlessBrowserAPI | browser | headlessbrowserapi.com | — | No match |
 | Houyi Collector | platform | houyicaiji.com | — | No match |
 | HTTPX | http | python-httpx.org | — | No match |
 | IPRoyal | proxy | iproyal.com | — | No match |
@@ -82,9 +89,7 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | jq | http | jqlang.org | — | No match |
 | [jsoup](https://crawlroute.com/tools/jsoup/) | parse | github.com | — | No match |
 | Kadoa | platform | kadoa.com | — | No match |
-| Kernel | browser | kernel.sh | — | No match |
 | Keydatas | platform | keydatas.com | — | No match |
-| Lexmount Browser | browser | browser.lexmount.com | — | No match |
 | Locoy | platform | locoy.com | — | No match |
 | MDN · HTTP Guide | learn | developer.mozilla.org | — | No match |
 | MDN · CSS selectors | learn | developer.mozilla.org | — | No match |
@@ -98,11 +103,9 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | ParseHub | platform | parsehub.com | — | No match |
 | [Parsel](https://crawlroute.com/tools/parsel/) | parse | github.com | — | No match |
 | Rayobyte | proxy | rayobyte.com | — | No match |
-| Remote Browser | browser | remote-browser.dev | — | No match |
 | Robots protocol specification | learn | rfc-editor.org | — | No match |
 | Scrape.do | api | scrape.do | — | No match |
 | ScrapeBadger | api | scrapebadger.com | — | No match |
-| Scrapeless | browser | scrapeless.com | — | No match |
 | ScrapeOps | proxy | scrapeops.io | — | No match |
 | ScraperAPI | api | scraperapi.com | — | No match |
 | Scrapfly | api | scrapfly.io | — | No match |
@@ -120,9 +123,6 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | SOAX | proxy | soax.com | — | No match |
 | Spider | api | spider.cloud | — | No match |
 | Stagehand | agent | stagehand.dev | — | No match |
-| StealthBrowser | browser | stealthbrowser.cloud | — | No match |
-| Steel | browser | steel.dev | — | No match |
-| Surfsky | browser | surfsky.io | — | No match |
 | Tavily | api | tavily.com | — | No match |
 | Web Scraper Cloud | platform | webscraper.io | — | No match |
 | WebCrawlerAPI | api | webcrawlerapi.com | — | No match |

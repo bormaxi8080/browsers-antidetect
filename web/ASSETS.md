@@ -330,3 +330,17 @@ The chip outline represents the platform. The following notes distinguish launch
 - [NW.js](https://nwjs.io/img/logo.png) · NW.js Authors · Original NW.js logo from the project homepage.
 
 TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Design credits and logo terms](https://github.com/tauri-apps/tauri#licenses) · [Trademark guidelines](https://tauri.app/about/trademark/)
+
+## Cloud browser infrastructure
+- [Browserbase](https://www.browserbase.com/favicon.svg) · Original site icon.
+- [Anchor Browser](https://cdn.prod.website-files.com/68e76a236cc487333075990b/68e76a236cc487333075996a_webclip.png) · Original site icon.
+- [BrowserCloud](https://browsercloud.io/favicon.svg) · Original site icon.
+- [Steel](https://steel.dev/favicons/website-180.png) · Original site icon.
+- [Kernel](https://www.kernel.sh/apple-touch-icon.png) · Original site icon.
+- [AdsCrawl](https://www.adscrawl.net/apple-touch-icon.png) · Original site icon.
+- [Remote Browser](https://remote-browser.dev/logo-mark.png) · Original site icon.
+- [Lexmount Browser](https://browser.lexmount.com/apple-touch-icon.png) · Original site icon.
+- [HeadlessBrowserAPI](https://headlessbrowserapi.com/wp-content/uploads/2021/01/cropped-headlessbrowserapi-192x192.jpg) · Official 192 by 192 JPEG icon converted to PNG without resizing.
+- [StealthBrowser](https://www.stealthbrowser.cloud/icon.svg?48533f3d2620b63e) · Original site icon.
+- [Surfsky](https://surfsky.io/apple-touch-icon.png) · Original site icon.
+- [Scrapeless](https://www.scrapeless.com/favicon.ico) · Original site icon.

@@ -1365,3 +1365,24 @@ test("CrawlRoute review links to the versioned queue outside the catalog", async
     .toHaveAttribute("href", /v1\.75\.0\/reports\/discovery\/crawlroute\.md$/)
   await expect(page.locator("body")).toContainText("Unmatched candidates")
 })
+
+test("cloud infrastructure cards and details keep the same local marks", async ({page}) => {
+  const ids = ["browserbase","anchor-browser","browsercloud","steel","kernel","adscrawl","remote-browser","lexmount-browser","headlessbrowserapi","stealthbrowser","surfsky","scrapeless"]
+  const seen = new Set()
+  for (const number of [1, 2]) {
+    await page.goto("./#catalog?group=cloud-browsers&page=" + number)
+    const images = page.locator(".card img.mark")
+    await expect(images).toHaveCount(number === 1 ? 12 : 7)
+    for (const image of await images.all()) {
+      await image.evaluate(el => el.decode())
+      seen.add(await image.getAttribute("data-mark"))
+    }
+  }
+  for (const id of ids) {
+    expect(seen.has(id)).toBe(true)
+    await page.goto("./#resource/" + id)
+    const image = page.locator(".panel img.mark")
+    await expect(image).toHaveAttribute("data-mark", id)
+    await image.evaluate(el => el.decode())
+  }
+})

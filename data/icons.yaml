@@ -2435,3 +2435,100 @@ logos:
     sha256: 41a81c94af2506c59cc245e15ab79cef5a5801cd79899323f127c9e68386ca44
     usage: identification
     note: Original KioWare OS badge from the Linux release announcement.
+
+  browserbase:
+    format: svg
+    source: https://www.browserbase.com/favicon.svg
+    reviewed: '2026-12-30'
+    sha256: 32e32931a1c1d6b4c8f0f073ed5bfa7df5e4141eaf4174cba7dca5753917dbfd
+    usage: identification
+    plate: light
+
+  anchor-browser:
+    format: png
+    source: https://cdn.prod.website-files.com/68e76a236cc487333075990b/68e76a236cc487333075996a_webclip.png
+    reviewed: '2026-12-30'
+    sha256: 4c38cb48e40dc0dbe99957db9cfb557738407439198a7e65e9c655bb7ff5fdb8
+    usage: identification
+    plate: light
+
+  browsercloud:
+    format: svg
+    source: https://browsercloud.io/favicon.svg
+    reviewed: '2026-12-30'
+    sha256: 5ce425791bd173a4c4e406f8e47168d9149918863f8a292d28f1223d374e1525
+    usage: identification
+    plate: light
+
+  steel:
+    format: png
+    source: https://steel.dev/favicons/website-180.png
+    reviewed: '2026-12-30'
+    sha256: dde020e0b0d2e3d0c89ea57e3c34065365fc2f6fa19d256de5fd8e0acd231460
+    usage: identification
+    plate: light
+
+  kernel:
+    format: png
+    source: https://www.kernel.sh/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 261e03e9f9b73533cb3ed8ce51f3127e60d01c3b299b71e82a7003c9da010b5c
+    usage: identification
+    plate: light
+
+  adscrawl:
+    format: png
+    source: https://www.adscrawl.net/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 79adb54ef2fc0ed51aa73dd8b9806fac5a485c897126e29b6356f688b139b6f1
+    usage: identification
+    plate: light
+
+  remote-browser:
+    format: png
+    source: https://remote-browser.dev/logo-mark.png
+    reviewed: '2026-12-30'
+    sha256: 7f13083f604f425cb2af85c94a00bb63d5c8cf87d35c47c5b4c497bea4d1c75a
+    usage: identification
+    plate: light
+
+  lexmount-browser:
+    format: png
+    source: https://browser.lexmount.com/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 5b16fa2faa986a8aa27485f589962ad8bfd170e906bccb30ba7031c69799c91c
+    usage: identification
+    plate: light
+
+  headlessbrowserapi:
+    format: png
+    source: https://headlessbrowserapi.com/wp-content/uploads/2021/01/cropped-headlessbrowserapi-192x192.jpg
+    reviewed: '2026-12-30'
+    sha256: 88b1fa01b053b0d5e819919bdf288e06ba0b6f6fa8b0abf32ac55ecc153b3df8
+    usage: identification
+    plate: light
+    note: Official 192 by 192 JPEG icon converted to PNG without resizing.
+
+  stealthbrowser:
+    format: svg
+    source: https://www.stealthbrowser.cloud/icon.svg?48533f3d2620b63e
+    reviewed: '2026-12-30'
+    sha256: b40646b05bf71565bb0c6e9248d5aa3ba932919c56b104f4095c2fcec9f2393b
+    usage: identification
+    plate: light
+
+  surfsky:
+    format: png
+    source: https://surfsky.io/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: a6b502a9ee98602cbc36792948457dbc593b063dcd2d5480966823f17eaa69f8
+    usage: identification
+    plate: light
+
+  scrapeless:
+    format: ico
+    source: https://www.scrapeless.com/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: f26dfc03c649840b57d57bb1e37e0fec881e6d74b0d050634347ea3c2ec517de
+    usage: identification
+    plate: light

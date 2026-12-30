@@ -153,3 +153,299 @@
     advisoryType: "Access or retention"
     advisory: "TestMu AI enables Selenium video by default. Web Automation normally keeps videos, logs and screenshots for 30 days."
     sources: ["https://www.testmuai.com/support/docs/selenium-automation-capabilities/", "https://www.testmuai.com/support/docs/data-retention-policy/", "https://www.testmuai.com/cross-browser-testing/"]
+
+- id: browserbase
+  name: Browserbase
+  category: Hosted automation
+  website: https://www.browserbase.com/
+  github: https://github.com/browserbase/sdk-python
+  engine: Chromium
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Browserbase
+    summary: Hosted browser sessions with reusable contexts for cookies and application data. The platform is separate from the Browserbase MCP example.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Reusable context
+    sources:
+    - https://docs.browserbase.com/platform/browser/core-features/contexts
+    - https://github.com/browserbase/sdk-python
+    repositoryScope: Python SDK
+    licenseNote: Apache-2.0 covers the Python SDK repository only. Hosted service terms are separate.
+    model: Mixed
+
+- id: anchor-browser
+  name: Anchor Browser
+  category: Hosted automation
+  website: https://anchorbrowser.io/
+  github: https://github.com/anchorbrowser/skills
+  engine: Chromium sessions
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Anchor Browser
+    summary: Managed browser sessions with live viewing, reusable profiles and optional persistent volumes.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Persistent profile
+    sources:
+    - https://docs.anchorbrowser.io/introduction
+    - https://github.com/anchorbrowser/skills
+    repositoryScope: Agent skills
+    licenseNote: MIT covers the Agent skills repository only. Hosted service terms are separate.
+    model: Mixed
+
+- id: browsercloud
+  name: BrowserCloud
+  category: Hosted automation
+  website: https://browsercloud.io/
+  github: null
+  engine: Chrome
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: BrowserCloud
+    summary: Cloud Chrome sessions accessible through Playwright or Puppeteer. The provider describes separate containers for concurrent sessions.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    sources:
+    - https://browsercloud.io/docs/playwright
+
+- id: steel
+  name: Steel
+  category: Hosted automation
+  website: https://steel.dev/
+  github: https://github.com/steel-dev/steel-browser
+  engine: Chromium
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Steel
+    summary: Hosted Chromium sessions with live handoff and reusable profiles. Steel Browser is also available for self-hosting.
+    channels:
+    - Hosted API
+    - Self-hosted
+    storage:
+    - Cloud
+    - Persistent profile
+    - Self-hosted
+    sources:
+    - https://steel.dev/docs
+    - https://github.com/steel-dev/steel-browser
+    repositoryScope: Steel Browser server
+    licenseNote: Apache-2.0 covers the Steel Browser server repository only. Hosted service terms are separate.
+    model: Mixed
+
+- id: kernel
+  name: Kernel
+  category: Hosted automation
+  website: https://www.kernel.sh/
+  github: https://github.com/kernel/kernel-images
+  engine: Chromium
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Kernel
+    summary: Cloud browsers with visible or headless sessions, reusable profiles and support for CDP and WebDriver BiDi.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Persistent profile
+    sources:
+    - https://www.kernel.sh/docs
+    - https://github.com/kernel/kernel-images
+    repositoryScope: Browser images
+    licenseNote: Apache-2.0 covers the Browser images repository only. Hosted service terms are separate.
+    model: Mixed
+
+- id: adscrawl
+  name: AdsCrawl
+  category: Hosted automation
+  website: https://www.adscrawl.net/
+  github: null
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: AdsCrawl
+    summary: Cloud browsers with saved profiles, live previews and interactive handoff. Stopping a browser can leave the profile available for reuse.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Persistent profile
+    sources:
+    - https://docs.adscrawl.net/concepts/cloud-browsers
+    - https://www.adscrawl.net/privacy-policy/
+
+- id: remote-browser
+  name: Remote Browser
+  category: Hosted automation
+  website: https://remote-browser.dev/
+  github: https://github.com/OnFinality-io/remote-browser
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Remote-browser, Inc.
+    summary: Hosted Chromium with a separate pod for each session and optional profiles for recurring work.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Persistent profile
+    sources:
+    - https://remote-browser.dev/architecture
+    - https://remote-browser.dev/documentation/browser/authentication/profiles
+    - https://github.com/OnFinality-io/remote-browser
+    repositoryScope: Provider project repository
+    licenseNote: No repository license identified in the public metadata.
+    licenseFollowUp: Confirm the terms with the publisher.
+
+- id: lexmount-browser
+  name: Lexmount Browser
+  category: Hosted automation
+  website: https://browser.lexmount.com/
+  github: https://github.com/lexmount/moli
+  engine: Moli or Chromium
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Lexmount Browser
+    summary: Browser sessions with a choice of Moli or Chromium. Recorded Chromium sessions can be replayed, and saved profiles can be reused.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Persistent profile
+    sources:
+    - https://docs.browser.lexmount.com/overview
+    - https://docs.browser.lexmount.com/guides/contexts
+    - https://github.com/lexmount/moli
+    repositoryScope: Moli engine
+    licenseNote: Apache-2.0 covers the Moli engine repository only. Hosted service terms are separate.
+    model: Mixed
+
+- id: headlessbrowserapi
+  name: HeadlessBrowserAPI
+  category: Rendering API
+  website: https://headlessbrowserapi.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: HeadlessBrowserAPI
+    summary: A rendering API that returns page HTML, screenshots or PDFs. Its documentation lists Puppeteer and PhantomJS endpoints.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    sources:
+    - https://headlessbrowserapi.com/documentation/
+
+- id: stealthbrowser
+  name: StealthBrowser
+  category: Hosted automation
+  website: https://www.stealthbrowser.cloud/
+  github: null
+  engine: Custom Chromium build (vendor description)
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: StealthBrowser
+    summary: Hosted browser sessions with API control. The vendor describes a dedicated virtual machine for each browser instance.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    sources:
+    - https://www.stealthbrowser.cloud/privacy-policy
+
+- id: surfsky
+  name: Surfsky
+  category: Hosted automation
+  website: https://surfsky.io/
+  github: null
+  engine: Managed Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Surfsky
+    summary: Managed browsers for automation clients including Playwright, Puppeteer and Selenium.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    sources:
+    - https://docs.surfsky.io/
+
+- id: scrapeless
+  name: Scrapeless
+  category: Hosted automation
+  website: https://www.scrapeless.com/en
+  github: https://github.com/scrapeless-ai/sdk-node
+  engine: Chromium via Playwright
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Scrapeless
+    summary: Agent Browser sessions with live viewing, saved profiles and replay controls. The Node.js SDK has its own license.
+    channels:
+    - Hosted API
+    storage:
+    - Cloud
+    - Persistent profile
+    sources:
+    - https://docs.scrapeless.com/en/docs/developer-tools/sdks/overview/
+    - https://docs.scrapeless.com/en/docs/browser-crawl/agent-browser/playwright/
+    - https://docs.scrapeless.com/en/docs/browser-crawl/agent-browser/profiles/
+    - https://docs.scrapeless.com/en/docs/browser-crawl/agent-browser/session-replay/
+    - https://github.com/scrapeless-ai/sdk-node
+    repositoryScope: Node.js SDK
+    licenseNote: MIT covers the Node.js SDK repository only. Hosted service terms are separate.
+    model: Mixed

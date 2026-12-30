@@ -1,0 +1,2671 @@
+{
+  "base": "v1.75.0",
+  "date": "2026-12-30",
+  "version": "1.76.0",
+  "before": 347,
+  "after": 359,
+  "changes": {
+    "adscrawl": {
+      "kind": "added",
+      "fields": []
+    },
+    "anchor-browser": {
+      "kind": "added",
+      "fields": []
+    },
+    "browserbase": {
+      "kind": "added",
+      "fields": []
+    },
+    "browsercloud": {
+      "kind": "added",
+      "fields": []
+    },
+    "headlessbrowserapi": {
+      "kind": "added",
+      "fields": []
+    },
+    "kernel": {
+      "kind": "added",
+      "fields": []
+    },
+    "lexmount-browser": {
+      "kind": "added",
+      "fields": []
+    },
+    "remote-browser": {
+      "kind": "added",
+      "fields": []
+    },
+    "scrapeless": {
+      "kind": "added",
+      "fields": []
+    },
+    "stealthbrowser": {
+      "kind": "added",
+      "fields": []
+    },
+    "steel": {
+      "kind": "added",
+      "fields": []
+    },
+    "surfsky": {
+      "kind": "added",
+      "fields": []
+    }
+  },
+  "documented": {
+    "360-extreme-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "360-secure-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "adobe-flash-player": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "adscrawl": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "adspower": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "aliasmode": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "alibaba-page-agent": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "alipay-ampe": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "alipay-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "amazon-silk-echo-show": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "amazon-silk-tv": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "amazon-webview": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "amigo": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "amiunique": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "anchor-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "android-system-webview": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "angelfish": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "apify": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "apple-safari": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "arc": [
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "archivebox": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "arkweb": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "assessing-web-fingerprinting-risk-www-2024": [
+      "publisher",
+      "website"
+    ],
+    "assistant-display-web": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "atom-browser": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "aurora-browser": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "awesome-browser-extensions-for-osint": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "babe32": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "basilisk": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "beautiful-soup": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "beyond-the-crawl-www-2025": [
+      "publisher",
+      "website"
+    ],
+    "bing": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "blacklight": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "blink": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "blisk": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "blood-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "bluesky-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "bmw-connecteddrive-internet": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "boox-neobrowser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "brave": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "brave-search": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "bromite": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browser-harness": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browser-harness-js": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browser-lol": [
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browser-release-calendar": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "browser-versions": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "browserbase": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "browserbase-mcp-example": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browsercloud": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "browserless": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browserling": [
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "browsersl-ist": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "browserslist": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "browsertrix-crawler": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "camoucat": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "cef": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "chameleon": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chatgpt-atlas": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "cheerio": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-automotive": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "chrome-devtools-protocol": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-extension-source-viewer": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-for-testing": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "chrome-for-testing-data": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "chrome-releases": [
+      "publisher",
+      "website"
+    ],
+    "chrome-steam-deck": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "chrome-versionhistory-api": [
+      "publisher",
+      "website"
+    ],
+    "chromeos-web-kiosk": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "chromium": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "chromium-armbian": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "chromium-dash": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "chromium-dietpi": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "chromium-gost": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "chromium-raspberry-pi": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "clearurls": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "cloakbrowser-manager": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "colly": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "comet": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "crawlee": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "creepjs": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "cromite": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "cuawright": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "datalogic-enterprise-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "dia": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "discord-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "dnslytics": [
+      "publisher",
+      "website"
+    ],
+    "dolphin-anty": [
+      "channels",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "donut-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "duckduckgo": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "edge-hololens": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "edge-kiosk": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "edge-steam-deck": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "edge-xbox": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "eff-cover-your-tracks": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ego-lite": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "electron": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "epic-privacy-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "epiphany-armbian": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "epiphany-raspbian": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "executeautomation-playwright-mcp": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "facebook-in-app-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "falkon": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "family-hub-internet": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firecrawl": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firecrawl-simple": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "firefox-developer-edition": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "firefox-dietpi": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firefox-echo-show": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firefox-esr-armbian": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firefox-focus": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "firefox-kiosk": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firefox-multi-account-containers": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "firefox-raspberry-pi": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firefox-reality": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "firefox-release-archive": [
+      "publisher",
+      "website"
+    ],
+    "firefox-release-calendar": [
+      "channels",
+      "publisher",
+      "website"
+    ],
+    "firefox-steam-deck": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "floorp": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "fp-scanner-usenix-security-2018": [
+      "publisher",
+      "website"
+    ],
+    "fp-stalker-2018": [
+      "publisher",
+      "website"
+    ],
+    "free-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "fulguris": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "fully-kiosk-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "gecko": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "geckoview": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ghost-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "gmail-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "gnome-web-epiphany": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "gnu-icecat": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "gologin": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "google-chrome": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "google-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "google-search": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "hackers-arise-osint": [
+      "publisher",
+      "website"
+    ],
+    "headlessbrowserapi": [
+      "channels",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "helium": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "hibrowser-tv": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "honeywell-enterprise-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "huawei-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "huginn": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "hunchly": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "hyperagent": [
+      "channels",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "hyperbrowser": [
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "icab": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "icab-kiosk": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "iceraven": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ie-xbox-360": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "incogniton": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "instagram-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "internet-archive-wayback-machine": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "internet-explorer-11": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "isbot": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "ivanti-velocity-web": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ja3": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "ja4-plus": [
+      "channels",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "javascriptcore": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "jiosphere-tv": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kakaotalk-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kameleo": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "kernel": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "kindle-paperwhite-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kiosk-browser-lockdown": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kiosk-pro-lite": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kioware": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kioware-classic": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kioware-os": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kiwi-browser": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "kobo-web-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "konqueror": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ladybird": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "lenovo-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "lexmount-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "lg-web-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "librewolf": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "liff-in-app-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "lightning-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "lightpanda": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "line-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "linked-helper": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "linkedin-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "localcdn": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "loona-browser": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "lunascape": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "lxml": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "lynx": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "madify": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "marginalia": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "maxthon": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mbux-eqb-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mdn-browser-compatibility-data": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "messenger-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "meta-quest-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "mi-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "microbrowser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "microsoft-edge": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "microsoft-edge-legacy": [
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "microsoft-edge-stable-channel-notes": [
+      "channels",
+      "publisher",
+      "website"
+    ],
+    "microsoft-playwright-mcp": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "min": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mini-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "model-context-protocol": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "mojeek": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "morelogin": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mozilla-fingerprinting-in-the-wild-2026": [
+      "publisher",
+      "website"
+    ],
+    "mozilla-firefox": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "mpaas-kernel": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "mullvad-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "multilogin": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "n-eko": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "nanobrowser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "netscape-navigator-9": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "netsurf": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "networkchuck-cloud-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "new-nintendo-3ds-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "nintendo-3ds-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "nintendo-ds-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "nintendo-dsi-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "noi": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "nook-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "noscript": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "nwjs": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "nyxt": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "octo-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "odin-vidaa": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "onion-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "opentabs": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "openwpm": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "opera": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "opera-gx": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "orbitum": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "orion": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "otter-browser": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "page-deltas": [
+      "publisher",
+      "website"
+    ],
+    "pale-moon": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "paperos-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "paperweb": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "peekvoya": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "perma-cc": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "pip-arduino": [
+      "channels",
+      "engine",
+      "license",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "pipet": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "playwright": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "playwright-computer-use": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "pocketbook-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "polypane": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "porteus-kiosk": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "privacytests": [
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ps3-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ps4-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "psp-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "public-api-lists": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "puppeteer": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "puppeteer-examples": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "pydoll": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "qq-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "qt-webengine": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "quark-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "qutebrowser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "rambler-nichrome": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "readability": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "reddit-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "remote-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "requests": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "resurrect-pages": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "rom": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "rsshub": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "safari-release-notes": [
+      "publisher",
+      "website"
+    ],
+    "safari-technology-preview": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "safari-visionos": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "samsung-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "samsung-tv-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "scrapegraphai": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "scrapeless": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "scrapeserv": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "scrapy": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "seamonkey": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "searchapi": [
+      "publisher",
+      "website"
+    ],
+    "selenium-webdriver": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "selenium-wire": [
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "seleniumbase": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "sessionbox": [
+      "channels",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "sigmaos": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "sitekiosk-classic": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "sitekiosk-online": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "skyvern": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "slack-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "smartcookieweb": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "smartcookieweb-preview": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "snapchat-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "sony-reader-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "spidermonkey": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "sputnik-browser": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "srware-iron": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "stanbyme-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "startpage": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "state-of-the-krawlers-usenix-security-2024": [
+      "publisher",
+      "website"
+    ],
+    "stealthbrowser": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "steel": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "stillio": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "surefox": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "surfsky": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "website"
+    ],
+    "tab5-web-display": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "taming-the-shape-shifter-2020": [
+      "publisher",
+      "website"
+    ],
+    "tampermonkey": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "tandem-browser": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "taobao-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "taobao-windvane": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "tauri": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "telegram-in-app-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "tencent-x5": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "tesla-model-3-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "testmu-ai": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "the-hound": [
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "thunderbit": [
+      "publisher",
+      "website"
+    ],
+    "tiktok-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "tor-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "trafilatura": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "truth-hounds-guide": [
+      "publisher",
+      "website"
+    ],
+    "tsurugi-linux": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "tv-bro": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "uc-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "uc-kernel": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ultralight": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "ungoogled-chromium": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "uran": [
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "v8": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "viber-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "vibetest-mcp": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "visualping": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "vita-browser": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "vivaldi": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "vivaldi-automotive": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "vk-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "w3c-mitigating-browser-fingerprinting-in-web-specifications": [
+      "publisher",
+      "website"
+    ],
+    "waterfox": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "wayback-machine": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "web-platform-tests": [
+      "channels",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webdriver-bidi": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webdriver-classic": [
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webkit": [
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webkitgtk": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "webmainbench": [
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "webview2": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "wechat-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "wii-internet-channel": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "wii-u-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "wkwebview": [
+      "channels",
+      "engine",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "wolvic": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "wpe-webkit": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "x-in-app-browser": [
+      "channels",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "xberg": [
+      "channels",
+      "license",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "yandex-browser": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "yandex-browser-lite": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "yandex-search": [
+      "model",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "yandex-station-duo-max": [
+      "channels",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ],
+    "zapier": [
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "zebra-enterprise-browser": [
+      "channels",
+      "engine",
+      "publisher",
+      "variants",
+      "website"
+    ],
+    "zeeschuimer": [
+      "channels",
+      "engine",
+      "model",
+      "publisher",
+      "website"
+    ],
+    "zen": [
+      "channels",
+      "engine",
+      "license",
+      "model",
+      "publisher",
+      "storage",
+      "variants",
+      "website"
+    ]
+  }
+}

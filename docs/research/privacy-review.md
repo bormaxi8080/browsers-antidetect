@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 347 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 359 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 26 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 122 |
+| Open question | 134 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -250,6 +250,18 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [Browserbase](https://www.browserbase.com/) | Open question | Who can reuse a context after its original session ends? |
+| [Anchor Browser](https://anchorbrowser.io/) | Open question | Which files survive when a volume is detached? |
+| [BrowserCloud](https://browsercloud.io/) | Open question | When are session containers and their logs removed? |
+| [Steel](https://steel.dev/) | Open question | Do hosted and self-managed deployments retain the same artifacts? |
+| [Kernel](https://www.kernel.sh/) | Open question | Who can attach a saved profile to a new session? |
+| [AdsCrawl](https://www.adscrawl.net/) | Open question | How long does profile data remain after deletion is requested? |
+| [Remote Browser](https://remote-browser.dev/) | Open question | Which parts of browsing history survive a profile reset? |
+| [Lexmount Browser](https://browser.lexmount.com/) | Open question | Can a recording survive deletion of the associated profile? |
+| [HeadlessBrowserAPI](https://headlessbrowserapi.com/) | Open question | How long are rendered documents and request parameters retained? |
+| [StealthBrowser](https://www.stealthbrowser.cloud/) | Open question | What happens to the virtual disk when a session ends? |
+| [Surfsky](https://surfsky.io/) | Open question | Which cookies and session artifacts can be reused after disconnecting? |
+| [Scrapeless](https://www.scrapeless.com/en) | Open question | Which recording settings apply to each client and who can access a replay? |
 | [Browser.lol](https://browser.lol/en) | Telemetry or logs | [The remote browser service processes client IP addresses, device attributes and session identifiers.](privacy-advisories.md#browser-lol) |
 | [Browserless](https://docs.browserless.io/) | Access or retention | [BrowserQL replays can expose page text and unrecognized inputs. Hosted retention ranges from 1 to 90 days by plan.](privacy-advisories.md#browserless) |
 | [Browserling](https://www.browserling.com/) | Access or retention | [Users can save and share browser screenshots separately from the disposable session.](privacy-advisories.md#browserling) |

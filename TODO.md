@@ -201,7 +201,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 
 Proposed milestones. Verify each product against primary sources, check repository and licensing, obtain original icons with attribution, and refresh discovery decisions. Include English documentation, offline and browser tests, release notes, staged commits, tags and deployed site verification. Keep unresolved items here.
 
-- [ ] 1.76.0 — Cloud browsers and infrastructure. Review Browserbase, Anchor Browser, BrowserCloud, Steel, Kernel, AdsCrawl, Remote Browser, Lexmount Browser, HeadlessBrowserAPI, StealthBrowser, Surfsky and Scrapeless. Resolve the Selenium and Readability matches before extending existing records.
+- [x] 1.76.0 — Cloud browsers and infrastructure. Review Browserbase, Anchor Browser, BrowserCloud, Steel, Kernel, AdsCrawl, Remote Browser, Lexmount Browser, HeadlessBrowserAPI, StealthBrowser, Surfsky and Scrapeless. Resolve the Selenium and Readability matches before extending existing records.
+- [ ] Confirm the operator relationship between AdsCrawl, its site copyright holder and CrawlRoute. Check the Remote Browser repository license, current engines behind HeadlessBrowserAPI endpoints, exact hosted builds, and Scrapeless recording defaults by client. Verify individual origins and platforms before assigning country or OS badges. Keep provider performance and isolation claims unverified pending controlled tests.
 - [ ] 1.77.0 — AI agents and Browser DNA. Review Browser Use, Browser Use Cloud, Stagehand, Notte and ClawEngine.ai. Source the links to Browser Harness, Browserbase MCP and related platforms.
 - [ ] 1.78.0 — Crawling and parsing. Review Crawl4AI, Scrapling, Crawlee Python, DrissionPage, feapder, scrapy-redis, selectolax, jsoup, Nokogiri, goquery and Parsel. Compare language, selectors, recovery, encoding and licenses using the malformed HTML exercise.
 - [ ] 1.79.0 — Web capture and preservation. Compare ApiFlash, Screenshot Machine, ScreenshotAPI, Screenshotlayer, ScreenshotOne and ScreenshotAPI.net. Distinguish full-page capture, PDF rendering, scheduled capture, change monitoring and archives.
@@ -286,6 +287,19 @@ Proposed milestones. Verify each product against primary sources, check reposito
 ## Catalog privacy review queue
 
 See the [dated coverage table](docs/research/privacy-review.md). Retain the package version, affected setting, supporting URL and any fix when promoting a question to an advisory.
+
+- [ ] [Browserbase](https://www.browserbase.com/) — Who can reuse a context after its original session ends?
+- [ ] [Anchor Browser](https://anchorbrowser.io/) — Which files survive when a volume is detached?
+- [ ] [BrowserCloud](https://browsercloud.io/) — When are session containers and their logs removed?
+- [ ] [Steel](https://steel.dev/) — Do hosted and self-managed deployments retain the same artifacts?
+- [ ] [Kernel](https://www.kernel.sh/) — Who can attach a saved profile to a new session?
+- [ ] [AdsCrawl](https://www.adscrawl.net/) — How long does profile data remain after deletion is requested?
+- [ ] [Remote Browser](https://remote-browser.dev/) — Which parts of browsing history survive a profile reset?
+- [ ] [Lexmount Browser](https://browser.lexmount.com/) — Can a recording survive deletion of the associated profile?
+- [ ] [HeadlessBrowserAPI](https://headlessbrowserapi.com/) — How long are rendered documents and request parameters retained?
+- [ ] [StealthBrowser](https://www.stealthbrowser.cloud/) — What happens to the virtual disk when a session ends?
+- [ ] [Surfsky](https://surfsky.io/) — Which cookies and session artifacts can be reused after disconnecting?
+- [ ] [Scrapeless](https://www.scrapeless.com/en) — Which recording settings apply to each client and who can access a replay?
 
 - [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
 
