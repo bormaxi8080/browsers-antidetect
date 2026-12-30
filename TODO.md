@@ -2,6 +2,97 @@
 
 Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/README.md) intact. The generated [bookmark tracker](drafts/STATUS.md) lists each open source with its review question.
 
+## Delivery plan through 2.24.0
+
+Start from [v2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0.0). The roadmap sets the order. The research queues below retain the questions and evidence. Record partial work explicitly. A release does not close every related research question.
+
+### I. Quality and user tools
+
+- [ ] **2.1.0 — Research Backlog & Data Quality 3.0.** Consolidate outdated and overlapping tasks. Give questions stable IDs, priorities, statuses and explicit product links. Separate documentary research, lab work and development. Publish machine-readable data and a Research Dashboard with open counts, coverage, progress, missing documentation, review dates and repeat checks. Filter by Needs research, Missing metadata, Missing artwork and Unverified evidence.
+- [ ] **2.2.0 — Product Profiles 3.0.** Extend 100 profiles first. Separate developer, publisher, legal entity, parent, origin, jurisdiction, founding and launch dates, acquisitions and renames. Link official sites, docs, GitHub and GitLab. Cover licensing, platforms, pricing, free limits, privacy, latest confirmed releases and alternatives. Show completeness and cite each material claim.
+- [ ] **2.3.0 — Compare 2.0.** Keep four products. Compare editions and platforms, show differences only, hide empty rows, pin headers and highlight changes with text and color. Cite cells, save multiple sets, share permanent links and export Markdown, CSV and printable PDF.
+- [ ] **2.4.0 — Collections & Curated Lists.** Publish permanent URLs, criteria, descriptions, review dates, canonical cards and individual previews. Launch Open Source Browsers, Privacy-Oriented Browsers, Browsers for Developers, Independent Browser Engines, Web Archiving Toolkit, Browser Research Toolkit, AI Browser Agents, Historical Browsers, Browser Diagnostics, Academic Research Resources, Chromium Alternatives, Browsers without Google Services, Lightweight Browsers, Terminal Browsers and Self-Hosted Browser Infrastructure.
+- [ ] **2.5.0 — Personal Workspace.** Store private collections, favorites, notes, tags, saved queries, comparison history and reading lists in IndexedDB without accounts. Validate JSON backups and imports. Handle duplicates, retired IDs and recovery. Keep private state out of URLs and remote services.
+- [ ] **2.6.0 — Offline Mode & PWA.** Offer installation and optional offline data, documentation and images. Show cached versions and available updates. Provide manual refresh, cache clearing, safe rollback and recovery from stale records or interrupted upgrades.
+
+### II. Browser intelligence and visual analysis
+
+- [ ] **2.7.0 — Browser World Map.** Use local geography and SVG. Distinguish origin, developer location, registration, headquarters, parent, regional presence, engine distribution and historical projects. Link country selections to products, companies and evidence.
+- [ ] **2.8.0 — Browser Family Tree.** Add chronological zoom and family filters alongside the DNA graph. Distinguish forks, shared code, engine dependencies, component integration, succession, renaming and acquisitions. Include text equivalents.
+- [ ] **2.9.0 — Ownership Intelligence 2.0.** Extend 11 company profiles with dated parent and subsidiary relationships, acquisitions, legal names, jurisdiction changes and documented financing. Link each company to browsers, infrastructure and extensions in both directions.
+- [ ] **2.10.0 — Browser Independence.** Publish a dependency matrix for engines, upstream updates, distribution, hosted services, sync, third-party components and source access. Require a reproducible methodology and limitations before scoring.
+- [ ] **2.11.0 — Release Tracker 3.0.** Reach 75+ channels and 300+ events. Extend calendar, engine transitions, cadence, upstream lag and end-of-support coverage. Distinguish Stable, Beta, Dev, Nightly, ESR, regional editions and actual rollout. Revisit Chromium, Vivaldi, Safari, WebKit and Opera. Offer static RSS and Atom selections.
+- [ ] **2.12.0 — Browser Change Monitor.** Compare 7, 30 or 90 days, custom dates or two releases. Show before and after values and sources for ownership, licensing, engine, status, pricing, platform, warnings and documentation changes. Distinguish corrections from product changes.
+
+### III. Catalog expansion
+
+- [ ] **2.13.0 — Browser Catalog Expansion 2.0.** Seek 150+ standalone browsers. Review independent engines, regional, European and Asian projects, Linux and BSD, terminal, experimental, enterprise, historical, discontinued and mobile browsers. Verify official artwork, origin, licensing and primary sources.
+- [ ] **2.14.0 — Embedded & Device Browsers 2.0.** Revisit 47 open questions and seek 120+ records. Cover Smart TV, automotive, consoles, VR/AR, e-readers, smart displays, single-board computers, handhelds, microcontrollers, kiosks, embedded runtimes, industrial panels and specialist devices.
+- [ ] **2.15.0 — In-App Browsers 2.0.** Seek 40+ entries across social, messaging, mail, banking, marketplaces, enterprise platforms and mini apps. Compare Android and iOS separately, distinguishing WebViews, system components, privacy settings and external links.
+- [ ] **2.16.0 — Extensions Intelligence 2.0.** Recheck the 19 single-host entries first. Seek 75+ extensions. Match official Chrome, Firefox and other stores. Compare manifest versions, permissions, publisher, source, license, privacy, updates and maintenance per edition.
+- [ ] **2.17.0 — Automation, AI & Cloud 2.0.** Seek 100+ automation and AI records and 35+ cloud browsers. Cover agents, SDKs, testing frameworks, MCP, self-hosting, protocols, free limits, session retention, local and hosted editions.
+
+### IV. Research and security
+
+- [ ] **2.18.0 — Privacy Intelligence 2.0.** Triage the 268 initial product questions. Start with data collection, telemetry, crashes, retention, accounts, sync, deletion, transfers and independent studies. Filter confirmed risks. Require source, date, scope and evidence strength. Keep lab work separate.
+- [ ] **2.19.0 — Security Advisories & Supply Chain 2.0.** Index official bulletins, CVEs, affected and fixed builds, dates, distribution, signing, provenance, update policies, support windows and public incidents. Automate free source checks with editorial approval before publishing warnings.
+- [ ] **2.20.0 — Research Library 3.0.** Reach 100+ publications across papers, preprints, conference proceedings, reports, standards, datasets, replication and independent research. Link works, authors, institutions, studies and products in a graph. Preserve BibTeX, RIS and CSL JSON.
+- [ ] **2.21.0 — Browser Glossary 2.0.** Reach 250+ terms. Add synonyms, acronyms, difficulty levels, illustrations and diagrams. Link products, documentation and research. Offer definitions on hover, focus and touch in profiles.
+
+### V. Open research platform
+
+- [ ] **2.22.0 — Public Data API 2.1.** Extend the static v2 API with resources, browsers, engines, companies, relationships, extensions, platforms, countries, releases, advisories, publications, collections, history, glossary, snapshots and schemas. Add OpenAPI, JSON Schema for every envelope, dated bundles including channel observations, checksums, Python and JavaScript examples, SQLite views and compatibility tests. Reproduce historical full records only with evidence.
+- [ ] **2.23.0 — Community & Open Research.** Add CITATION.cff, SECURITY.md, CONTRIBUTORS.md, EDITORIAL_POLICY.md and docs/architecture.md. Prepare GitHub Issue Forms for additions, updates, factual corrections, broken links, discontinued products, publications, artwork, source questions and site bugs. Plan Discussions and Releases with tested datasets, notes, licenses and checksums.
+- [ ] **2.24.0 — Accessibility, SEO & Performance.** Audit WCAG 2.2 AA, keyboard, VoiceOver, NVDA, mobile layouts, images, lazy loading, indexing, Schema.org, product previews, permanent links and legacy URLs. Benchmark 1,000+ resources. Report physical device checks separately from automation.
+
+### Reserve ideas for 2.x
+
+Evaluate independently. Related milestones above own implementation where scope overlaps.
+
+| Idea | Research or design question |
+| --- | --- |
+| Browser Observatory | Which indicators summarize the ecosystem without double-counting products? |
+| Browser Market Share | Compare licensed browser and engine usage series with sampling and historical coverage notes. |
+| Alternative To | Match verified features and explain why each alternative qualifies. |
+| Browser Picker | Select by platform, licensing and user requirements. |
+| Browser Timeline Explorer | Explore key events interactively across families. |
+| Browser Graveyard 2.0 | Verify closures, final releases by platform and successors. |
+| Browser Standards Explorer | Connect standards and web features to documented support. |
+| Browser Company Explorer | Navigate from a producer to its product ecosystem. |
+| Browser License Explorer | Separate component, repository and product licensing. |
+| Browser Update Lag | Measure documented upstream and downstream release intervals with comparable dates. |
+| Research Watchlist | Follow selected products locally. |
+| Source Reliability | Classify provenance and strength with explicit criteria. |
+| Dataset Explorer | Inspect and filter published datasets in the browser. |
+| Browser Sustainability | Track maintenance, activity and retirement history. |
+| Browser Atlas | Connect geography, history, ownership and technical lineage. |
+
+### Editorial targets for 2.24.0
+
+These are goals, not release gates. Preserve uncertainty and count distinct identities.
+
+| Measure | 2.0.0 | Goal |
+| --- | ---: | ---: |
+| Resources | 546 | 800+ |
+| Standalone browsers | 100 | 150+ |
+| Device browsers | 88 | 120+ |
+| In-app browsers | 22 | 40+ |
+| Extension products | 41 | 75+ |
+| Automation and AI | 61 | 100+ |
+| Cloud browsers | 25 | 35+ |
+| Publications | 55 | 100+ |
+| Extended profiles | 29 | 200+ |
+| Pricing and access | 31 | 150+ |
+| Company profiles | 11 | 75+ |
+| Release channels | 47 | 75+ |
+| Release events | 164 | 500+ |
+| Project artwork | 94.9% | 98%+ |
+| Verified applicable fields | 27.6% | 75%+ |
+
+### Cost and delivery
+
+Keep incremental cost at zero. Use static GitHub Pages, public standard Actions runners within free allowances, YAML, JSON, SQLite, IndexedDB, Service Worker and Cache API. Prefer local search, SVG, D3.js, Leaflet with local geography or Cytoscape.js when needed. Use Zensical, Playwright, Python unittest, axe-core and Lighthouse. Prefer open RSS, Atom and publisher sources. Support JSON, CSV, SQLite, Markdown and print-to-PDF. Avoid paid APIs, paid models, commercial datasets, external analytics, mandatory accounts and dedicated servers. Test, document, commit, push and verify each release. Keep the project in English. Do not play videos.
+
 ## Delivery plan through 2.0.0
 
 Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.85.0). Use these milestones for sequencing and the topic queues below for evidence and unresolved questions. Keep historical checkpoints intact. Use English, static GitHub Pages, standard public GitHub Actions runners, free libraries, local search and browser storage. No paid APIs, mandatory backend or external analytics. Target incremental cost: $0/month. Test, document, tag and verify each published release. Require editorial review before promoting discoveries. Defer studies needing dedicated labs or devices. Do not play videos.
@@ -44,14 +135,14 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 ### Phase IV — Privacy and user tools
 
 - [x] **1.99.0 — Privacy & Supply Chain Intelligence.** Organize notices, advisories, telemetry, retention, account requirements, provenance, signatures, update infrastructure, dependencies and incidents. Record evidence strength, affected builds, platforms, dates and fixes. Keep lab work separate.
-- [ ] **1.100.0 — Compare & Collections.** Implement the [comparison and ten editorial collection requirements](#1170--compare--collections), including differences only, empty-row controls, editions, cell citations, saved comparisons and CSV, Markdown and print-to-PDF output.
-- [ ] **1.101.0 — Personal Workspace & Offline Mode.** Add local collections, notes, filters, favorites, verified JSON import/export, backups and an optional offline PWA with cached version, update and recovery controls. No accounts or server storage.
-- [ ] **1.102.0 — Public Data API 2.0.** Extend static datasets to companies, relationships, engines, history, collections, publications and confirmed notices. Publish JSON Schema, OpenAPI, versioned archives, examples, compatibility checks and checksums.
+- Scope of 1.100.0 transferred to 2.3.0 and 2.4.0.
+- Scope of 1.101.0 transferred to 2.5.0 and 2.6.0.
+- Scope of 1.102.0 transferred to 2.22.0.
 
 ### Phase V — Publication and migration
 
-- [ ] **1.103.0 — Community & Open Research.** Add CITATION.cff, SECURITY.md, CONTRIBUTORS.md, EDITORIAL_POLICY.md and docs/architecture.md. Introduce GitHub Issue Forms for submissions and corrections, Discussions and Releases with tested data, notes, licenses and checksums.
-- [ ] **1.104.0 — Accessibility, SEO & Performance.** Check VoiceOver, NVDA, keyboard navigation, mobile layouts, Schema.org, indexing, individual social previews, catalog and image loading, permanent links and legacy URLs.
+- Scope of 1.103.0 transferred to 2.23.0.
+- Scope of 1.104.0 transferred to 2.24.0.
 - [ ] Extend the [privacy evidence register](https://browsers.osintech.dev/#library?view=privacy) with complete affected ranges for historical bulletins and the Leo sharing fix, a dated fixed Android build for the Local Mess finding, pinned Brave release references and additional downstream dependency mappings. Do not infer exposure from a shared engine.
 - [ ] Keep lab follow-up separate. Check actual deletion after telemetry opt-out, live revocation and newly distributed signed packages only in a future approved environment. Preserve earlier digests and audit dates when replacing builds. Document policy changes and unverified retention windows before adding more platform-specific claims.
 - [x] **2.0.0 — Browser Intelligence Database.** Publish the data model, stable identifiers, historical snapshots, migration guide and field mappings. Verify API compatibility and complete a full quality audit before any breaking change.
@@ -800,7 +891,7 @@ The 27 December review covered the earlier queue. New records need separate docu
 
 ## Browser Intelligence Database development plan
 
-These historical milestones retain detailed requirements. Use the [current plan](#delivery-plan-through-200) for release order. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).
+These historical milestones retain detailed requirements. Use the [current plan](#delivery-plan-through-2240) for release order. Keep the guide, catalog and public data in English. Use GitHub Actions to build and verify static releases for GitHub Pages. Preserve the [existing compatibility commitments](SITE.md#compatibility-from-100) and [release policy](CONTRIBUTING.md#releases).
 
 [Coverage targets](#coverage-targets) · [Bookmark decisions](#first-review-after-0120) · [Product evidence](#product-evidence) · [Artwork](#product-artwork) · [Maintenance](#maintenance-follow-up)
 
