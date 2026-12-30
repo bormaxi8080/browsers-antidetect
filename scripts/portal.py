@@ -154,18 +154,19 @@ def events(markdown):
 
 
 def validate_dna(edges, records):
-    from urllib.parse import urlsplit
-
     groups = {r["id"]: r["group"] for r in records}
     seen = set()
     for edge in edges:
         pair = parent, child = edge["parent"], edge["child"]
         kind = edge["kind"]
-        url = urlsplit(edge["source"])
-        if kind in {"base", "fork", "edition", "successor"}:
+        if kind == "fork" and parent == "webkit":
+            valid = child == "blink" and {parent, child} <= groups.keys()
+        elif kind in {"base", "fork", "edition", "successor", "replacement"}:
             valid = groups.get(parent) == groups.get(child) == "browsers"
-        elif kind == "engine":
-            valid = parent == "webkit" and parent in groups and groups.get(child) == "browsers"
+        elif kind in {"engine", "runtime"}:
+            components = {"engine": {"webkit", "blink", "gecko"},
+                          "runtime": {"spidermonkey", "javascriptcore", "v8"}}
+            valid = parent in components[kind] and parent in groups and groups.get(child) == "browsers"
         elif kind == "integration":
             valid = groups.get(parent) in {"automation", "cloud-browsers"} and groups.get(child) == "automation"
         elif kind == "migration":
@@ -176,7 +177,7 @@ def validate_dna(edges, records):
             valid = False
         catalog.require(valid and parent != child and pair not in seen,
                         f"Invalid browser relationship {pair}")
-        catalog.require(catalog.plain(edge["scope"]) and url.scheme == "https" and url.hostname,
+        catalog.require(catalog.plain(edge["scope"]) and catalog.source_url(edge["source"]),
                         f"Invalid evidence for {pair}")
         date.fromisoformat(edge["reviewed"])
         seen.add(pair)
@@ -201,6 +202,40 @@ def tv_engines(records):
     return sorted(rows, key=lambda row: (-int(row["year"][:4]), row["platform"]))
 
 
+def dna_history(events, records, edges, organizations):
+    """Keep date precision and attach corporate events only to reviewed product roles."""
+    linked = {e[k] for e in edges for k in ("parent", "child")}
+    ids = linked | {r["id"] for r in records if r["group"] == "browsers"}
+    history = list(events)
+    for row in records:
+        launch = row.get("profileFacts", {}).get("Launch year")
+        if row["id"] in ids and launch:
+            history.append(dict(products=[row["id"]], date=launch["value"], kind="Launch milestone",
+                                note=launch["scope"], source=launch["source"], reviewed=launch["reviewed"]))
+    for rel in organizations["relationships"]:
+        entity = organizations["entities"][rel["child"]]
+        products = sorted(ids.intersection(entity["products"]))
+        if products:
+            for day, stage, text, source in rel["events"]:
+                history.append(dict(products=products, date=day, kind=stage, note=text,
+                                    source=source, reviewed=organizations["reviewed"], company=rel["child"]))
+    seen = set()
+    for item in history:
+        day, products = item["date"], item["products"]
+        catalog.require(isinstance(products, list) and products and len(set(products)) == len(products)
+                        and set(products) <= ids, "Invalid DNA event products")
+        catalog.require(re.fullmatch(r"[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?", day)
+                        and date.fromisoformat(day + {4: "-01-01", 7: "-01", 10: ""}[len(day)])
+                        <= date.fromisoformat(item["reviewed"]), "Invalid DNA event date")
+        catalog.require(catalog.source_url(item["source"]) and catalog.plain(item["kind"])
+                        and catalog.plain(item["note"]), "Invalid DNA event evidence")
+        for product in products:
+            key = product, day, item["kind"]
+            catalog.require(key not in seen, "Duplicate DNA event")
+            seen.add(key)
+    return sorted(history, key=lambda e: e["date"])
+
+
 def ecosystem(records=None):
     def article(slug):
         return (ROOT / "docs/browsers" / (slug + ".md")).read_text(encoding="utf-8")
@@ -208,7 +243,9 @@ def ecosystem(records=None):
     edges = json.loads((ROOT / "data/dna.json").read_text(encoding="utf-8"))
     if records is None:
         records = dataset()["records"]
-    return {"organizations": ownership.load(records),
+    organizations = ownership.load(records)
+    return {"organizations": organizations,
+            "dnaHistory": dna_history(catalog.read_yaml("data/dna-history.json"), records, edges, organizations),
             "releaseEvents": release_events.load(records), "dna": validate_dna(edges, records), "tv": tv_engines(records),
             "family": graph(article("family-tree")), "ownership": graph(article("ownership")),
             "timeline": events(article("timeline"))}
@@ -279,6 +316,7 @@ def assemble(out):
     write_json(out / "sections.json", sections)
     network = ecosystem(data["records"])
     network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
+    write_json(downloads / "dna.json", {key: network[key] for key in ("dna", "dnaHistory")})
     write_json(downloads / "ownership.json", network["organizations"])
     write_json(downloads / "tv-engines.json", network["tv"])
     write_json(downloads / "release-events.json", network["releaseEvents"])

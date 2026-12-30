@@ -334,5 +334,101 @@
     "scope": "Optional local Chromium session",
     "source": "https://docs.browser-use.com/open-source/introduction",
     "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "webkit",
+    "child": "blink",
+    "kind": "fork",
+    "scope": "Chromium's rendering engine split from WebKit",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "blink",
+    "child": "google-chrome",
+    "kind": "engine",
+    "scope": "Desktop rendering only",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "blink",
+    "child": "microsoft-edge",
+    "kind": "engine",
+    "scope": "Desktop rendering only",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "blink",
+    "child": "brave",
+    "kind": "engine",
+    "scope": "Desktop rendering only",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "blink",
+    "child": "opera",
+    "kind": "engine",
+    "scope": "Desktop rendering only",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "blink",
+    "child": "vivaldi",
+    "kind": "engine",
+    "scope": "Desktop rendering only",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "blink",
+    "child": "arc",
+    "kind": "engine",
+    "scope": "Desktop rendering only",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "gecko",
+    "child": "mozilla-firefox",
+    "kind": "engine",
+    "scope": "Desktop Firefox",
+    "source": "https://developer.chrome.com/docs/web-platform/blink?hl=en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "v8",
+    "child": "google-chrome",
+    "kind": "runtime",
+    "scope": "Desktop Chrome",
+    "source": "https://v8.dev/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "javascriptcore",
+    "child": "apple-safari",
+    "kind": "runtime",
+    "scope": "Safari via WebKit",
+    "source": "https://docs.webkit.org/Deep%20Dive/JSC/JavaScriptCore.html",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "spidermonkey",
+    "child": "mozilla-firefox",
+    "kind": "runtime",
+    "scope": "Desktop Firefox",
+    "source": "https://spidermonkey.dev/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "arc",
+    "child": "dia",
+    "kind": "replacement",
+    "scope": "Vendor recommendation for former Arc desktop users",
+    "source": "https://arc.net/",
+    "reviewed": "2026-12-30"
   }
 ]

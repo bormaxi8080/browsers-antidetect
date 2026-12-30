@@ -1,0 +1,98 @@
+[
+  {
+    "products": [
+      "webkit"
+    ],
+    "date": "2001-06-25",
+    "kind": "Project start",
+    "note": "WebKit dates the project’s start to June, before its first repository check-in.",
+    "source": "https://webkit.org/blog/6888/celebrating-15-years-of-webkit/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "netscape-navigator-9"
+    ],
+    "date": "2008-03-01",
+    "kind": "Support ended",
+    "note": "AOL ended support for Netscape browsers.",
+    "source": "https://arstechnica.com/uncategorized/2008/02/aol-ending-all-support-for-netscape-on-march-1/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "blink",
+      "chromium",
+      "webkit"
+    ],
+    "date": "2013-04",
+    "kind": "Engine announcement",
+    "note": "Chromium announced Blink after using WebKit. Individual product releases followed their own schedules.",
+    "source": "https://blog.chromium.org/2013/04/blink-rendering-engine-for-chromium.html?version=published",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "microsoft-edge",
+      "microsoft-edge-legacy"
+    ],
+    "date": "2018-12-06",
+    "kind": "Transition announced",
+    "note": "Microsoft announced plans to adopt Chromium for desktop Edge. The new line shipped later.",
+    "source": "https://blogs.windows.com/windowsexperience/2018/12/06/microsoft-edge-making-the-web-better-through-more-open-source-collaboration/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "microsoft-edge-legacy"
+    ],
+    "date": "2021-03-09",
+    "kind": "Support ended",
+    "note": "Support ended for the EdgeHTML desktop line.",
+    "source": "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "microsoft-edge-legacy",
+      "microsoft-edge"
+    ],
+    "date": "2021-04",
+    "kind": "Replacement",
+    "note": "The Windows 10 cumulative update replaced Edge Legacy with Chromium-based Edge on affected systems.",
+    "source": "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "internet-explorer-11",
+      "microsoft-edge"
+    ],
+    "date": "2022-06-15",
+    "kind": "Support ended",
+    "note": "IE11 desktop support ended on specified Windows 10 versions. IE mode in Edge has a separate lifecycle.",
+    "source": "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "kiwi-browser"
+    ],
+    "date": "2025-01",
+    "kind": "Final maintenance month",
+    "note": "The project said maintenance would stop after January 2025.",
+    "source": "https://github.com/kiwibrowser/src.next/blob/kiwi/README.md",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
+      "arc",
+      "dia"
+    ],
+    "date": "2026-12-22",
+    "kind": "Desktop retirement",
+    "note": "Arc for macOS and Windows was deprecated. The vendor points users to Dia.",
+    "source": "https://arc.net/",
+    "reviewed": "2026-12-30"
+  }
+]

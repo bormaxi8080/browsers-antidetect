@@ -58,12 +58,30 @@ class PortalTests(unittest.TestCase):
     def test_dna_evidence(self):
         records = portal.dataset()["records"]
         edges = portal.ecosystem(records)["dna"]
-        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition", "engine", "successor", "integration", "target", "migration"})
+        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition", "engine", "successor", "replacement", "runtime", "integration", "target", "migration"})
         edge = edges[0]
         for patch in ({}, {"parent": "missing"}, {"child": edge["parent"]},
                       {"source": "http://example.org"}, {"kind": "owns"}, {"reviewed": "unknown"}):
             with self.assertRaises(ValueError):
                 portal.validate_dna([edge, dict(edge, **patch)] if not patch else [dict(edge, **patch)], records)
+
+    def test_dna_milestones_and_roles(self):
+        rows = portal.dataset()["records"]
+        graph = portal.ecosystem(rows)
+        history = graph["dnaHistory"]
+        self.assertEqual([x["date"] for x in history], sorted(x["date"] for x in history))
+        self.assertEqual([x["date"] for x in history if "arc" in x["products"]],
+                         ["2025-09-04", "2025-10-20", "2026-12-22"])
+        self.assertTrue(any(e["date"] == "2013-04" and "blink" in e["products"] for e in history))
+        self.assertFalse(any("mullvad-browser" in e["products"] and "company" in e for e in history))
+        for patch in ({"products": ["missing"]}, {"date": "2001-02-29"}, {"date": "2099"},
+                      {"source": "http://example.org"}, {"products": []}, {}):
+            with self.assertRaises(ValueError):
+                portal.dna_history([history[0], dict(history[0], **patch)], rows, graph["dna"], graph["organizations"])
+        for edge in graph["dna"]:
+            if edge["kind"] == "runtime":
+                with self.assertRaises(ValueError):
+                    portal.validate_dna([dict(edge, kind="engine")], rows)
 
     def test_dna_separates_integrations_from_lineage(self):
         records = portal.dataset()["records"]
