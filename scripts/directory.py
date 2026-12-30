@@ -1,6 +1,6 @@
 """Generate crawlable catalog pages from the same data as the interactive view."""
 from collections import defaultdict
-from scripts.catalog import CAPTURE_FIELDS, DEVICE_FIELDS, EXTRACTION_FIELDS, IAB_FIELDS
+from scripts.catalog import CAPTURE_FIELDS, DEVICE_FIELDS, EXTRACTION_FIELDS, HTTP_FIELDS, IAB_FIELDS
 from html import escape as esc
 import json
 import re
@@ -200,6 +200,8 @@ def profile(data, row):
                   ("License notes", d.get("licenseNote")), ("Channels", d.get("channels")),
                   ("Profile storage", d.get("storage")), ("Status", row["status"]),
                   ("Reviewed", row["reviewed"])])
+    if d.get("getRedirects"):
+        body += "<h2>HTTP client defaults</h2>" + facts([(label, d[k]) for k, label in HTTP_FIELDS.items()])
     if d.get("extractionWorkflow"):
         body += "<h2>Web extraction</h2>" + facts([(label, d[k]) for k, label in EXTRACTION_FIELDS.items()])
     if d.get("fullPage"):

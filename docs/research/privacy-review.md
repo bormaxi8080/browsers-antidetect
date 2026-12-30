@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 414 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 418 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 184 |
+| Open question | 188 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -372,6 +372,10 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [lxml](https://lxml.de/parsing.html) | Historical finding | [Historical local file disclosure risk in two XML parser defaults before lxml 6.1.0 (CVE-2026-41066).](privacy-advisories.md#lxml) |
 | [Pipet](https://github.com/bjesus/pipet) | Access or retention | [An HTML pipe can pass the entire selected element to a downstream command.](privacy-advisories.md#pipet) |
 | [Readability](https://github.com/mozilla/readability) | Component | Review the installed version, dependency advisories and the application supplying input. |
+| [HTTPX](https://www.python-httpx.org/) | Open question | Which request fields appear in client and transport debug logs under each supported configuration? |
+| [aiohttp](https://docs.aiohttp.org/en/stable/) | Open question | Which cookies survive a session boundary when applications supply their own cookie jar? |
+| [curl](https://curl.se/) | Open question | Which URL parameters and headers persist in verbose and trace files across packaged curl versions? |
+| [jq](https://jqlang.org/) | Open question | Which malformed input fragments appear on standard error when processing sensitive JSON in automated jobs? |
 | [Requests](https://requests.readthedocs.io/en/latest/) | Historical finding | [Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081).](privacy-advisories.md#requests) |
 | [RSSHub](https://github.com/DIYgod/RSSHub) | Access or retention | [RSSHub defaults to an in-memory cache with separate route and content expiration settings.](privacy-advisories.md#rsshub) |
 | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Telemetry or logs | [The Python project discloses usage telemetry with an opt-out.](privacy-advisories.md#scrapegraphai) |

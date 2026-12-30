@@ -13,11 +13,12 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | ScrapeGraphAI | api | scrapegraphai.com | scrapegraphai-api | Hosted service reviewed against https://scrapegraphai.com/ |
 | Selenium | browser | selenium.dev | selenium-webdriver | WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/ |
 
-## Likely duplicates (74)
+## Likely duplicates (78)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
 | [AdsCrawl](https://crawlroute.com/tools/adscrawl/) | browser | adscrawl.net | adscrawl | name/id + domain |
+| [aiohttp](https://crawlroute.com/tools/aiohttp/) | http | docs.aiohttp.org | aiohttp | name/id + domain |
 | [Anchor Browser](https://crawlroute.com/tools/anchor-browser/) | browser | anchorbrowser.io | anchor-browser | name/id + domain |
 | [ApiFlash](https://crawlroute.com/tools/apiflash/) | screenshot | apiflash.com | apiflash | name/id + domain |
 | [Apify](https://crawlroute.com/tools/apify/) | platform | apify.com | apify | name/id + domain |
@@ -34,6 +35,7 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | [Colly](https://crawlroute.com/tools/colly/) | framework | go-colly.org | colly | name/id + domain + repository |
 | [Crawl4AI](https://crawlroute.com/tools/crawl4ai/) | api | docs.crawl4ai.com | crawl4ai | name/id + domain + repository |
 | [Crawlbase](https://crawlroute.com/tools/crawlbase/) | api | crawlbase.com | crawlbase | name/id + domain |
+| [curl](https://crawlroute.com/tools/curl/) | http | curl.se | curl | name/id + domain |
 | Diffbot | api | diffbot.com | diffbot | name/id + domain |
 | feapder | framework | feapder.com | feapder | name/id + domain |
 | Firecrawl | api | firecrawl.dev | firecrawl | name/id + domain |
@@ -42,8 +44,10 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | HasData | api | hasdata.com | hasdata | name/id + domain |
 | HeadlessBrowserAPI | browser | headlessbrowserapi.com | headlessbrowserapi | name/id + domain |
 | Houyi Collector | platform | houyicaiji.com | houyicaiji | name/id + domain |
+| HTTPX | http | python-httpx.org | httpx | name/id + domain |
 | Hyperbrowser | browser | hyperbrowser.ai | hyperbrowser | name/id + domain |
 | Jina Reader | api | jina.ai | jina-reader | name/id + domain |
+| jq | http | jqlang.org | jq | name/id + domain |
 | Kadoa | platform | kadoa.com | kadoa | name/id + domain |
 | Kernel | browser | kernel.sh | kernel | name/id + domain |
 | Keydatas | platform | keydatas.com | keydatas | name/id + domain |
@@ -111,22 +115,23 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Playwright Python documentation | learn | playwright.dev | playwright | Language documentation |
 | Scrapy Getting Started Tutorial | learn | docs.scrapy.org | scrapy | Tutorial |
 
-## Unmatched candidates (15)
+## Field guide references (3)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
-| [aiohttp](https://crawlroute.com/tools/aiohttp/) | http | docs.aiohttp.org | — | No match |
+| MDN · HTTP Guide | learn | developer.mozilla.org | — | [Field guide reference](../../docs/extraction/http-data.md#when-a-page-needs-more-work) |
+| MDN · CSS selectors | learn | developer.mozilla.org | — | [Field guide reference](../../docs/extraction/http-data.md#when-a-page-needs-more-work) |
+| Robots protocol specification | learn | rfc-editor.org | — | [Field guide reference](../../docs/extraction/http-data.md#when-a-page-needs-more-work) |
+
+## Unmatched candidates (8)
+
+| Resource | Category | Display domain | Catalog IDs | Evidence |
+| --- | --- | --- | --- | --- |
 | [Bright Data](https://crawlroute.com/tools/brightdata/) | proxy | brightdata.com | — | No match |
-| [curl](https://crawlroute.com/tools/curl/) | http | curl.se | — | No match |
 | Decodo | proxy | decodo.com | — | No match |
-| HTTPX | http | python-httpx.org | — | No match |
 | IPRoyal | proxy | iproyal.com | — | No match |
-| jq | http | jqlang.org | — | No match |
-| MDN · HTTP Guide | learn | developer.mozilla.org | — | No match |
-| MDN · CSS selectors | learn | developer.mozilla.org | — | No match |
 | Oxylabs | proxy | oxylabs.io | — | No match |
 | Rayobyte | proxy | rayobyte.com | — | No match |
-| Robots protocol specification | learn | rfc-editor.org | — | No match |
 | ScrapeOps | proxy | scrapeops.io | — | No match |
 | SOAX | proxy | soax.com | — | No match |
 | Webshare | proxy | webshare.io | — | No match |

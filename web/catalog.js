@@ -41,6 +41,7 @@ export function sectionsFor(sections, query) {
 }
 
 export const facets = {
+  getRedirects:"GET redirects",
   extractionWorkflow:"Extraction workflow", resultType:"Example result",
   pdfOutput:"PDF output", captureSchedule:"Scheduled capture",
   runtimeType:"Runtime type",

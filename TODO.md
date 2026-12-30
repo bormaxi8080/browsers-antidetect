@@ -217,7 +217,8 @@ Proposed milestones. Verify each product against primary sources, check reposito
 - [ ] Check repository licensing for Scrapfly, ScrapingAnt and ScrapingBee against package declarations. Verify the relationship of Spider Cloud to the Rust project and identify an official Olostep SDK before linking it.
 - [ ] Look for a standalone Houyi Collector icon. Keep the official wordmark emblem until confirmed.
 - [ ] Verify any production use of Blood Browser by Context.dev separately. Do not infer hosted retention or telemetry from the ScrapeGraphAI library. Defer live account, model and export tests to a controlled environment.
-- [ ] 1.81.0 — HTTP and data processing. Evaluate HTTPX, aiohttp, curl and jq. Route tutorials and standards to the field guide.
+- [x] 1.81.0 — HTTP and data processing. Evaluate HTTPX, aiohttp, curl and jq. Route tutorials and standards to the field guide.
+- [ ] Verify GET redirects, inactivity versus total deadlines and connection reuse on pinned HTTP client versions using controlled local fixtures. Check distribution-specific curl protocol and TLS backends before adding build claims.
 - [ ] 1.82.0 — Compare all 25 [glossary topics](https://crawlroute.com/glossary/) with the browser glossary. Write original definitions, examples, ambiguities, standards references and product links. Add search and alphabetical navigation.
 - [ ] 1.83.0 — Extend Release Tracker. Review [updates](https://crawlroute.com/updates/) against official feeds. Separate publication, discovery and verification dates, archived additions, versions, security and engine changes, features, API changes, retirement, repository moves, license changes and acquisitions.
 - [ ] 1.84.0 — Browse by use case. Link filters for browser choice, privacy, engines, automation, AI agents, extraction, capture, monitoring, cloud and historical browsers. Evaluate hosting, source, cost, account, API, GitHub, documentation and maintenance filters. Add use cases, limitations, related tools, sources, updates and verification dates to profiles.
@@ -364,6 +365,11 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [WebCrawlerAPI](https://webcrawlerapi.com/) — Does deleting a crawl also invalidate exported files?
 - [ ] [WebScrapingAPI](https://www.webscrapingapi.com/) — Which parameters persist in marketplace request logs?
 - [ ] [ZenRows](https://www.zenrows.com/) — Does removing a monitor also erase its earlier snapshots?
+
+- [ ] [HTTPX](https://www.python-httpx.org/) — Which request fields appear in client and transport debug logs under each supported configuration?
+- [ ] [aiohttp](https://docs.aiohttp.org/en/stable/) — Which cookies survive a session boundary when applications supply their own cookie jar?
+- [ ] [curl](https://curl.se/) — Which URL parameters and headers persist in verbose and trace files across packaged curl versions?
+- [ ] [jq](https://jqlang.org/) — Which malformed input fragments appear on standard error when processing sensitive JSON in automated jobs?
 
 - [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
 

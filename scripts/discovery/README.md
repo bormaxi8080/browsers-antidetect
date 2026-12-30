@@ -17,3 +17,5 @@ Each source ID gets one decision. Compare normalized names or IDs, exact display
 No decision publishes or merges a resource. Confirm the official site, repository, license, publisher and product scope independently. Record unresolved evidence in TODO. Source order is editorial and AdsCrawl shares the directory's operator. The report is a review queue with no quality or security ratings.
 
 Reviewed coverage records a decision to reuse an existing entry within its documented scope. The Selenium entry covers WebDriver, while Mozilla Readability identifies the library. A changed name, domain or target URL triggers a fresh comparison. Counts in the dated 1.75.0 guide remain historical.
+
+Field guide references have status `guide` and no product targets. Check the source ID, name, domain and learning category together. The report links to the relevant [guide section](../../docs/extraction/http-data.md#when-a-page-needs-more-work). Documentation for existing products can still use `related` with the product ID.

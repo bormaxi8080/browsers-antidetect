@@ -9,9 +9,11 @@
   },
   {
     "id": "aiohttp",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "aiohttp"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "anchor-browser",
@@ -166,9 +168,11 @@
   },
   {
     "id": "curl",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "curl"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "decodo",
@@ -258,9 +262,11 @@
   },
   {
     "id": "httpx",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "httpx"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "hyperbrowser",
@@ -286,9 +292,11 @@
   },
   {
     "id": "jq",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "jq"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "jsoup",
@@ -356,15 +364,15 @@
   },
   {
     "id": "mdn-http",
-    "status": "candidate",
+    "status": "guide",
     "targets": [],
-    "reason": "No match"
+    "reason": "Field guide reference"
   },
   {
     "id": "mdn-selectors",
-    "status": "candidate",
+    "status": "guide",
     "targets": [],
-    "reason": "No match"
+    "reason": "Field guide reference"
   },
   {
     "id": "nimble",
@@ -492,9 +500,9 @@
   },
   {
     "id": "robots-rfc",
-    "status": "candidate",
+    "status": "guide",
     "targets": [],
-    "reason": "No match"
+    "reason": "Field guide reference"
   },
   {
     "id": "scrape-do",

@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.81.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.81.0) · 2026-12-30
+
+- Add HTTPX, aiohttp, curl and jq with original icons. Compare default GET redirects and timeout policies with Requests. Link learning resources to the field guide and test JSON handling locally.
+
 ## [1.80.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.80.0) · 2026-12-30
 
 - Add 33 visual extraction products and web data APIs with original marks, workflow and result filters, and a local row coverage exercise. Separate hosted services from related repositories.

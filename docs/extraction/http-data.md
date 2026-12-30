@@ -6,10 +6,17 @@ Start with a known URL and a question about its response. Record the status, fin
 
 | Tool | Input and result | Decision to record |
 | --- | --- | --- |
+| [Requests](https://requests.readthedocs.io/en/latest/user/quickstart/) | A synchronous Python client retrieves a response. | GET follows redirects automatically. Specify a timeout because none applies by default. |
 | [HTTPX](https://www.python-httpx.org/) | A Python request returns a response through a synchronous or asynchronous client. | [Redirects](https://www.python-httpx.org/quickstart/) are opt-in. Record the redirect chain and distinguish [connect, read, write and pool timeouts](https://www.python-httpx.org/advanced/timeouts/). |
 | [aiohttp](https://docs.aiohttp.org/en/stable/) | An asyncio client session reuses connections for multiple requests. | Choose a [session lifetime](https://docs.aiohttp.org/en/stable/client_quickstart.html) and set a [total deadline](https://docs.aiohttp.org/en/stable/client_reference.html) for each request. |
 | [curl](https://curl.se/) | A command-line transfer can save response headers separately from the body. | Record the [options](https://curl.se/docs/manpage.html), HTTP status and exit code. A completed transfer can still have an HTTP error status. |
 | [jq](https://jqlang.org/) | A [filter](https://jqlang.org/manual/) reads JSON values from a file or standard input and emits derived values. | Decide whether an absent key, explicit null and false mean different things. |
+
+### Compare default GET requests
+
+HTTPX and [curl](https://everything.curl.dev/http/redirects.html) stop at a redirect unless configured to follow it. Requests and aiohttp follow redirects on GET. Record the first response before comparing final URLs.
+
+An idle connection and a slow transfer are different cases. HTTPX applies a five-second network inactivity timeout. The documented aiohttp session default is 300 seconds total with a 30-second socket connection timeout. For curl, [--max-time](https://everything.curl.dev/usingcurl/timeouts.html) limits each transfer attempt. These defaults describe the linked documentation. A wrapper or configuration file can change them.
 
 ## Try a local response
 

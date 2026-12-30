@@ -6,7 +6,7 @@
   engine: null
   license: Apache-2.0
   status: listed
-  reviewed: "2026-12-27"
+  reviewed: "2026-12-30"
   article: docs/extraction/ecosystem.md
   inventory: ["B085"]
   details:
@@ -17,7 +17,9 @@
     summary: "Python HTTP client for retrieving permitted resources and inspecting responses."
     advisoryType: Historical finding
     advisory: "Historical credential exposure in Requests before 2.32.4 (CVE-2024-47081)."
-    sources: ["https://github.com/advisories/GHSA-9hjg-9r4m-mvj7"]
+    getRedirects: Automatic
+    timeoutPolicy: "No timeout unless explicitly configured. A read timeout measures inactivity."
+    sources: ["https://github.com/advisories/GHSA-9hjg-9r4m-mvj7", "https://requests.readthedocs.io/en/latest/user/quickstart/"]
 
 - id: pipet
   name: Pipet
@@ -1407,3 +1409,108 @@
     - https://github.com/ZenRows/zenrows-python-sdk
     repositoryScope: Python client
     licenseNote: MIT covers the Python client. Hosted service terms are separate.
+
+- id: httpx
+  name: HTTPX
+  category: HTTP client
+  website: https://www.python-httpx.org/
+  github: https://github.com/encode/httpx
+  engine: null
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/http-data.md
+  inventory: []
+  details:
+    publisher: Encode
+    model: Open source
+    channels:
+    - Release
+    releases: https://github.com/encode/httpx/releases
+    summary: Python HTTP client with synchronous and asynchronous interfaces, connection pooling and optional HTTP/2.
+    sources:
+    - https://www.python-httpx.org/quickstart/
+    - https://github.com/encode/httpx
+    - https://www.python-httpx.org/advanced/timeouts/
+    getRedirects: Opt-in
+    timeoutPolicy: 5 seconds of network inactivity by default. Connect, read, write and pool limits can be set separately.
+
+- id: aiohttp
+  name: aiohttp
+  category: HTTP client
+  website: https://docs.aiohttp.org/en/stable/
+  github: https://github.com/aio-libs/aiohttp
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/http-data.md
+  inventory: []
+  details:
+    publisher: aio-libs
+    model: Open source
+    channels:
+    - Release
+    releases: https://github.com/aio-libs/aiohttp/releases
+    summary: Asyncio HTTP client and server framework. A client session pools connections and can retain cookies across requests.
+    sources:
+    - https://docs.aiohttp.org/en/stable/client_quickstart.html
+    - https://github.com/aio-libs/aiohttp
+    - https://docs.aiohttp.org/en/stable/client_reference.html
+    getRedirects: Automatic
+    timeoutPolicy: 300 seconds total and 30 seconds for socket connection by default in the documented client session.
+
+- id: curl
+  name: curl
+  category: HTTP client
+  website: https://curl.se/
+  github: https://github.com/curl/curl
+  engine: null
+  license: curl
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/http-data.md
+  inventory: []
+  details:
+    publisher: curl project
+    model: Open source
+    channels:
+    - Release
+    releases: https://github.com/curl/curl/releases
+    summary: Command-line transfer tool for inspecting HTTP responses, saving headers and downloading bodies. The project also maintains libcurl.
+    sources:
+    - https://curl.se/docs/manpage.html
+    - https://github.com/curl/curl
+    - https://curl.se/logo/
+    - https://curl.se/docs/copyright.html
+    - https://everything.curl.dev/http/redirects.html
+    - https://everything.curl.dev/usingcurl/timeouts.html
+    getRedirects: Opt-in
+    timeoutPolicy: No overall transfer deadline by default. Use --max-time per attempt. Connection limits are separate.
+    repositoryScope: curl command-line tool and libcurl
+    licenseNote: The project uses the curl license, identified by SPDX as curl.
+
+- id: jq
+  name: jq
+  category: Transformation
+  website: https://jqlang.org/
+  github: https://github.com/jqlang/jq
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/http-data.md
+  inventory: []
+  details:
+    publisher: jq project
+    model: Open source
+    channels:
+    - Release
+    releases: https://github.com/jqlang/jq/releases
+    summary: Command-line JSON processor that selects, transforms and aggregates values from files or standard input.
+    sources:
+    - https://jqlang.org/manual/
+    - https://github.com/jqlang/jq
+    - https://github.com/jqlang/jq/blob/master/COPYING
+    repositoryScope: jq implementation
+    licenseNote: MIT covers jq code. Documentation uses CC BY 3.0. Bundled components have separate notices.

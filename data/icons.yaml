@@ -2954,3 +2954,39 @@ logos:
     sha256: b8904cb8896fbf40d3778c3d85fb16da97346132486f214fd11f97efcc393c71
     usage: identification
     plate: light
+
+  httpx:
+    format: png
+    source: https://raw.githubusercontent.com/encode/httpx/master/docs/img/butterfly.png
+    reviewed: '2026-12-30'
+    sha256: bdc2d136bc3f2133edac4c3147bca37ae580abe5a2d3cf1349fd894bb3608da3
+    usage: identification
+    plate: light
+    note: Butterfly artwork from the official HTTPX documentation.
+
+  aiohttp:
+    format: svg
+    source: https://docs.aiohttp.org/en/stable/_static/aiohttp-plain.svg
+    reviewed: '2026-12-30'
+    sha256: 3e787873d94e83e8f28f123376949803dacf8d016a46d591a9a612d751729b3f
+    usage: identification
+    plate: light
+    note: Official aiohttp documentation logo.
+
+  curl:
+    format: svg
+    source: https://curl.se/logo/curl-symbol.svg
+    reviewed: '2026-12-30'
+    sha256: e1686432a1d35991f4a48b8a4ccaaa9d5a009c9ad116b2accd4e0e5b0389d417
+    usage: identification
+    plate: light
+    note: Official curl symbol.
+
+  jq:
+    format: png
+    source: https://jqlang.org/icon.png
+    reviewed: '2026-12-30'
+    sha256: 2c6e9c8f3e2f953b7ab046da040711a653e8a4be159d15c9d4f8ce21af75701c
+    usage: identification
+    plate: light
+    note: Official jq touch icon.

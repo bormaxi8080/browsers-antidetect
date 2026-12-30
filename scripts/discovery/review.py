@@ -19,6 +19,12 @@ COVERED = {
     "readability": ("Mozilla Readability", "github.com", "readability", "https://github.com/mozilla/readability"),
     "selenium": ("Selenium", "selenium.dev", "selenium-webdriver", "https://www.selenium.dev/documentation/webdriver/"),
 }
+GUIDE = {
+    "mdn-http": ("MDN · HTTP Guide", "developer.mozilla.org"),
+    "mdn-selectors": ("MDN · CSS selectors", "developer.mozilla.org"),
+    "robots-rfc": ("Robots protocol specification", "rfc-editor.org"),
+}
+GUIDE_PATH = "docs/extraction/http-data.md#when-a-page-needs-more-work"
 RELATED = {
     "context-dev": ("blood-browser", "Service versus browser project"),
     "scrapegraphai": ("scrapegraphai", "Hosted API versus library"),
@@ -44,6 +50,9 @@ def repo(url):
 
 def compare(card, records):
     key = card["id"]
+    if (card.get("category") == "learn"
+            and GUIDE.get(key) == (card["name"], card["domain"])):
+        return "guide", [], "Field guide reference"
     if key in COVERED:
         name, domain, target, source = COVERED[key]
         if (card["name"], card["domain"]) == (name, domain) and records.get(target, {}).get("website") == source:
@@ -103,7 +112,8 @@ def report(snapshot, rows):
              "[decision rules](../../scripts/discovery/README.md). "
              "All matches require review. No products are imported.", ""]
     for status, title in [("covered", "Reviewed coverage"), ("likely", "Likely duplicates"), ("review", "Ambiguous matches"),
-                          ("related", "Related resources"), ("candidate", "Unmatched candidates")]:
+                          ("related", "Related resources"), ("guide", "Field guide references"),
+                          ("candidate", "Unmatched candidates")]:
         lines.extend([f"## {title} ({counts[status]})", "",
                       "| Resource | Category | Display domain | Catalog IDs | Evidence |",
                       "| --- | --- | --- | --- | --- |"])
@@ -113,8 +123,11 @@ def report(snapshot, rows):
                 name = cell(card["name"])
                 if card.get("detail"):
                     name = f"[{name}]({BASE}tools/{card['id']}/)"
+                reason = cell(row["reason"])
+                if status == "guide":
+                    reason = f"[{reason}](../../{GUIDE_PATH})"
                 lines.append(f"| {name} | {cell(card['category'])} | {cell(card['domain'])} "
-                             f"| {', '.join(row['targets']) or '—'} | {cell(row['reason'])} |")
+                             f"| {', '.join(row['targets']) or '—'} | {reason} |")
         lines.append("")
     return "\n".join(lines)
 

@@ -406,3 +406,10 @@ TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Des
 - [WebCrawlerAPI](https://webcrawlerapi.com/favicon.png) · WebCrawlerAPI · Official site icon for identification.
 - [WebScrapingAPI](https://www.webscrapingapi.com/favicon.ico?fd00a0ff5afd0263) · WebScrapingAPI · Official site icon for identification.
 - [ZenRows](https://www.zenrows.com/_assets/favicon.svg?v=5) · ZenRows · Official site icon for identification.
+
+## HTTP and data processing
+
+- [HTTPX](https://raw.githubusercontent.com/encode/httpx/master/docs/img/butterfly.png) · Encode · Butterfly artwork from the official HTTPX documentation.
+- [aiohttp](https://docs.aiohttp.org/en/stable/_static/aiohttp-plain.svg) · aio-libs · Official aiohttp documentation logo.
+- [curl](https://curl.se/logo/curl-symbol.svg) · curl project · Official curl symbol.
+- [jq](https://jqlang.org/icon.png) · jq project · Official jq touch icon.

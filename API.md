@@ -96,3 +96,12 @@ From 1.80.0, the Visual extraction and Web data API categories include two field
 - `resultType` distinguishes repeated `Rows`, document-level `Page content` and schema-based `Structured data`. This describes the useful unit, independent of file encoding.
 
 The hosted `scrapegraphai-api` and `context-dev` records have distinct IDs from `scrapegraphai` and `blood-browser`. Repository licenses apply to the named implementation or client. See the [workflow examples](docs/extraction/web-data.md).
+
+## HTTP client defaults
+
+From 1.81.0, HTTP client records expose two fields in JSON `details`, CSV and comparisons. Other tools leave them empty.
+
+- `getRedirects` is filterable. `Automatic` means a default GET follows redirects. `Opt-in` means the caller must enable following them.
+- `timeoutPolicy` describes defaults and their scope. Inactivity timers and total transfer deadlines are not directly comparable.
+
+These values describe documented client behavior before user configuration. They do not describe other methods or every downstream build. See the [local HTTP and JSON example](docs/extraction/http-data.md).

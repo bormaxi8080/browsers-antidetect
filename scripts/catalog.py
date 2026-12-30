@@ -96,7 +96,8 @@ CAPTURE_FIELDS = {
 EXTRACTION_FIELDS = {"extractionWorkflow": "Extraction workflow", "resultType": "Example result"}
 EXTRACTION_WORKFLOWS = {"Robot", "Browser steps", "Desktop task", "Saved project", "Managed pipeline",
                         "Reader API", "Crawl API", "Extraction API", "Search and extract"}
-DETAIL_KEYS = EXTRACTION_FIELDS.keys() | CAPTURE_FIELDS.keys() | DEVICE_FIELDS.keys() | IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+HTTP_FIELDS = {"getRedirects": "GET redirects", "timeoutPolicy": "Default timeout policy"}
+DETAIL_KEYS = HTTP_FIELDS.keys() | EXTRACTION_FIELDS.keys() | CAPTURE_FIELDS.keys() | DEVICE_FIELDS.keys() | IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -130,6 +131,9 @@ def check_details(info, label):
                 ("Desktop browser", "Enterprise browser", "Web client"), f"{label} invalid handheld application")
     if "consoleType" in info:
         require(info["consoleType"] in ("Home console", "Handheld", "Hybrid"), f"{label} invalid console type")
+    if HTTP_FIELDS.keys() & info.keys():
+        require(info.get("sources") and info.get("getRedirects") in ("Automatic", "Opt-in")
+                and plain(info.get("timeoutPolicy")), f"{label} invalid HTTP client evidence")
     if EXTRACTION_FIELDS.keys() & info.keys():
         require(info.get("sources") and info.get("extractionWorkflow") in EXTRACTION_WORKFLOWS
                 and info.get("resultType") in ("Rows", "Page content", "Structured data"),
@@ -259,6 +263,9 @@ def load_catalog():
         require(isinstance(rows, list) and rows, f"Expected entries for {title}")
         for i, row in enumerate(rows, 1):
             check_record(row, f"{key}.yaml entry {i}")
+            require(("getRedirects" in row.get("details", {})) ==
+                    (key == "scraping" and row["category"] == "HTTP client"),
+                    f"Check HTTP client defaults for {row['id']}")
             require(("extractionWorkflow" in row.get("details", {})) ==
                     (key == "scraping" and row["category"] in ("Visual extraction", "Web data API")),
                     f"Check extraction workflow for {row['id']}")

@@ -1522,3 +1522,26 @@ test("HTTP guide links to JSON with distinct false, null and missing values", as
   const {records} = await response.json()
   expect(records).toEqual([{id:"a",active:true},{id:"b",active:false},{id:"c",active:null},{id:"d"}])
 })
+
+test("GET defaults filter HTTP clients and leave jq outside the client set", async ({page}) => {
+  const url = "./#catalog?group=scraping&category=HTTP+client"
+  for (const [mode, ids] of [["Opt-in", ["curl","httpx"]], ["Automatic", ["requests","aiohttp"]]]) {
+    await page.goto(url + "&getRedirects=" + mode)
+    await expect(page.locator(".card")).toHaveCount(2)
+    for (const id of ids) await expect(page.locator('.card img[data-mark="' + id + '"]')).toHaveCount(1)
+  }
+  await page.goto("./#compare?ids=httpx,aiohttp,curl,requests")
+  const timeouts = page.locator("tr").filter({hasText:"Default timeout policy"})
+  for (const term of ["5 seconds", "300 seconds", "--max-time", "No timeout"]) {
+    await expect(timeouts).toContainText(term)
+  }
+  for (const id of ["httpx","aiohttp","curl","jq"]) {
+    await page.goto("./#resource/" + id)
+    const mark = page.locator('.panel img[data-mark="' + id + '"]')
+    await expect(mark).toHaveAttribute("src", new RegExp("^assets/marks/scraping/" + id + "[.](png|svg)$"))
+    await mark.evaluate(img => img.decode())
+    await expect(page.locator(".panel").getByText("GET redirects", {exact:true})).toHaveCount(id === "jq" ? 0 : 1)
+  }
+  await page.goto("./guide/extraction/http-data/#when-a-page-needs-more-work")
+  await expect(page.locator("#when-a-page-needs-more-work")).toBeVisible()
+})
