@@ -1,0 +1,17 @@
+# CrawlRoute discovery
+
+[Directory](https://crawlroute.com/) · [Disclosure](https://crawlroute.com/disclosure/) · [Review queue](../../reports/discovery/crawlroute.md)
+
+Run from the repository root with the catalog dependencies installed. CI compares the checked-in files offline.
+
+1. Review [robots.txt](https://crawlroute.com/robots.txt), site terms and reuse permissions before each manual refresh.
+2. Run `python -m scripts.discovery.crawlroute` with curl available. This is the only network step. It reads the English directory, sitemap and English product pages sequentially, waits at least two seconds and stops on HTTP errors including 429. Respect any longer retry window before another run. Reconcile missing IDs manually before accepting a smaller snapshot.
+3. Inspect the diff in [source metadata](../../data/discovery/crawlroute.json). Verify scope, changed domains and editorial exceptions. The observation date is local to the collector. References are unverified outbound citations. The display domain and open-source flag are source claims. No redirects, images, descriptions or ranking are imported.
+4. Run `python -m scripts.discovery.review --write` after a snapshot or catalog change. Run without the flag to verify [decisions](../../data/discovery/candidates.json) and the report offline.
+5. Run `python -m unittest discover -s tests -p test_discovery.py`. Review the Git diff before committing.
+
+## Decisions
+
+Each source ID gets one decision. Compare normalized names or IDs, exact display hosts after removing www, and GitHub owner/repository pairs from references. Generic shared hosts cannot identify a product. Two signals pointing to one record give a likely duplicate. A single signal or conflicting records require review. The RELATED table in review.py records editorial distinctions between services, libraries, examples and documentation. Revisit these exceptions when adding a standalone product. Remaining entries are unmatched candidates.
+
+No decision publishes or merges a resource. Confirm the official site, repository, license, publisher and product scope independently. Record unresolved evidence in TODO. Source order is editorial and AdsCrawl shares the directory's operator. The report is a review queue with no quality or security ratings.

@@ -1,0 +1,666 @@
+[
+  {
+    "id": "adscrawl",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "aiohttp",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "anchor-browser",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "apiflash",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "apify",
+    "status": "likely",
+    "targets": [
+      "apify"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "axiom",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "beautifulsoup",
+    "status": "likely",
+    "targets": [
+      "beautiful-soup"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "brightdata",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "browse-ai",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "browser-use",
+    "status": "related",
+    "targets": [
+      "browser-harness"
+    ],
+    "reason": "Agent versus browser harness"
+  },
+  {
+    "id": "browser-use-cloud",
+    "status": "related",
+    "targets": [
+      "browser-harness"
+    ],
+    "reason": "Hosted service versus harness"
+  },
+  {
+    "id": "browserbase",
+    "status": "related",
+    "targets": [
+      "browserbase-mcp-example"
+    ],
+    "reason": "Platform versus MCP example"
+  },
+  {
+    "id": "browsercloud",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "browserless",
+    "status": "likely",
+    "targets": [
+      "browserless"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "cheerio",
+    "status": "likely",
+    "targets": [
+      "cheerio"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "clawengine",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "colly",
+    "status": "likely",
+    "targets": [
+      "colly"
+    ],
+    "reason": "name/id + domain + repository"
+  },
+  {
+    "id": "context-dev",
+    "status": "related",
+    "targets": [
+      "blood-browser"
+    ],
+    "reason": "Service versus browser project"
+  },
+  {
+    "id": "crawl4ai",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "crawlbase",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "crawlee",
+    "status": "likely",
+    "targets": [
+      "crawlee"
+    ],
+    "reason": "name/id + domain + repository"
+  },
+  {
+    "id": "curl",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "decodo",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "diffbot",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "drissionpage",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "feapder",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "firecrawl",
+    "status": "likely",
+    "targets": [
+      "firecrawl"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "gaffa",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "gcrawlai",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "goquery",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "hasdata",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "headlessbrowserapi",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "houyicaiji",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "httpx",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "hyperbrowser",
+    "status": "likely",
+    "targets": [
+      "hyperbrowser"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "iproyal",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "jina-reader",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "jq",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "jsoup",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "kadoa",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "kernel",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "keydatas",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "lexmount-browser",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "lightpanda",
+    "status": "likely",
+    "targets": [
+      "lightpanda"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "locoy",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "lxml",
+    "status": "likely",
+    "targets": [
+      "lxml"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "mdn-http",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "mdn-selectors",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "nimble",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "nokogiri",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "notte",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "octoparse",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "olostep",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "oxylabs",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "parse-bot",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "parsehub",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "parsel",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "playwright",
+    "status": "likely",
+    "targets": [
+      "playwright"
+    ],
+    "reason": "name/id + domain + repository"
+  },
+  {
+    "id": "playwright-python",
+    "status": "related",
+    "targets": [
+      "playwright"
+    ],
+    "reason": "Language documentation"
+  },
+  {
+    "id": "puppeteer",
+    "status": "likely",
+    "targets": [
+      "puppeteer"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "rayobyte",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "readability",
+    "status": "review",
+    "targets": [
+      "readability"
+    ],
+    "reason": "readability (name/id)"
+  },
+  {
+    "id": "remote-browser",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "requests",
+    "status": "likely",
+    "targets": [
+      "requests"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "robots-rfc",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrape-do",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapebadger",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapegraphai",
+    "status": "related",
+    "targets": [
+      "scrapegraphai"
+    ],
+    "reason": "Hosted API versus library"
+  },
+  {
+    "id": "scrapeless",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapeops",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scraperapi",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapfly",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapingant",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapingbee",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapingdog",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapling",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapy",
+    "status": "likely",
+    "targets": [
+      "scrapy"
+    ],
+    "reason": "name/id + domain + repository"
+  },
+  {
+    "id": "scrapy-redis",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "scrapy-tutorial",
+    "status": "related",
+    "targets": [
+      "scrapy"
+    ],
+    "reason": "Tutorial"
+  },
+  {
+    "id": "screenshot-machine",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "screenshotapi-net",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "screenshotapi-to",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "screenshotlayer",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "screenshotone",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "selectolax",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "selenium",
+    "status": "review",
+    "targets": [
+      "selenium-webdriver"
+    ],
+    "reason": "selenium-webdriver (domain)"
+  },
+  {
+    "id": "skyvern",
+    "status": "likely",
+    "targets": [
+      "skyvern"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "soax",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "spider",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "stagehand",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "stealthbrowser",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "steel",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "surfsky",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "tavily",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "thunderbit",
+    "status": "likely",
+    "targets": [
+      "thunderbit"
+    ],
+    "reason": "name/id + domain"
+  },
+  {
+    "id": "trafilatura",
+    "status": "likely",
+    "targets": [
+      "trafilatura"
+    ],
+    "reason": "name/id + domain + repository"
+  },
+  {
+    "id": "web-scraper",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "webcrawlerapi",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "webscrapingapi",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "webshare",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "zenrows",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  },
+  {
+    "id": "zyte",
+    "status": "candidate",
+    "targets": [],
+    "reason": "No match"
+  }
+]

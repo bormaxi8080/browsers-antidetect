@@ -1,0 +1,956 @@
+{
+  "source": "https://crawlroute.com/",
+  "observed": "2026-12-30",
+  "cards": [
+    {
+      "id": "adscrawl",
+      "name": "AdsCrawl",
+      "category": "browser",
+      "domain": "adscrawl.net",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/adscrawl/",
+      "references": [
+        "https://docs.adscrawl.net/concepts/browser-tasks",
+        "https://docs.adscrawl.net/concepts/cloud-browsers",
+        "https://docs.adscrawl.net/concepts/remote-cdp",
+        "https://docs.adscrawl.net/credits-and-limits",
+        "https://docs.adscrawl.net/pricing",
+        "https://docs.adscrawl.net/sdks/overview",
+        "https://www.adscrawl.net/pricing/"
+      ]
+    },
+    {
+      "id": "aiohttp",
+      "name": "aiohttp",
+      "category": "http",
+      "domain": "docs.aiohttp.org",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/aiohttp/",
+      "references": [
+        "https://docs.aiohttp.org/en/stable/changes.html",
+        "https://docs.aiohttp.org/en/stable/client_advanced.html",
+        "https://docs.aiohttp.org/en/stable/client_advanced.html#limiting-connection-pool-size",
+        "https://docs.aiohttp.org/en/stable/client_quickstart.html",
+        "https://pypi.org/project/aiohttp/3.14.5/"
+      ]
+    },
+    {
+      "id": "anchor-browser",
+      "name": "Anchor Browser",
+      "category": "browser",
+      "domain": "anchorbrowser.io",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/anchor-browser/",
+      "references": [
+        "https://anchorbrowser.io/",
+        "https://anchorbrowser.io/blog/anchor-byoc-on-prem",
+        "https://anchorbrowser.io/blog/mac-sessions-generally-available",
+        "https://docs.anchorbrowser.io/quickstart/use-via-sdk"
+      ]
+    },
+    {
+      "id": "apiflash",
+      "name": "ApiFlash",
+      "category": "screenshot",
+      "domain": "apiflash.com",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/apiflash/",
+      "references": [
+        "https://apiflash.com/",
+        "https://apiflash.com/documentation",
+        "https://apiflash.com/faq",
+        "https://apiflash.com/terms_of_service"
+      ]
+    },
+    {
+      "id": "apify",
+      "name": "Apify",
+      "category": "platform",
+      "domain": "apify.com",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/apify/",
+      "references": [
+        "https://apify.com/change-log/apify-ai-the-ai-assistant-in-apify-console",
+        "https://apify.com/change-log/apify-server-actors",
+        "https://apify.com/change-log/apify-store-api",
+        "https://apify.com/change-log/build-and-debug-actors-with-new-apify-mcp-tools",
+        "https://apify.com/change-log/build-and-test-with-the-local-actor-runtime",
+        "https://apify.com/change-log/new-actor-categories",
+        "https://apify.com/pricing",
+        "https://docs.apify.com/actors/running/actors-in-store",
+        "https://docs.apify.com/api/v2"
+      ]
+    },
+    {
+      "id": "axiom",
+      "name": "Axiom.ai",
+      "category": "platform",
+      "domain": "axiom.ai",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/axiom/",
+      "references": [
+        "https://axiom.ai/",
+        "https://axiom.ai/docs/no-code-tool/release-notes",
+        "https://axiom.ai/docs/no-code-tool/release-notes/axiom-version-5-3-0",
+        "https://axiom.ai/docs/no-code-tool/release-notes/axiom-version-5-4-0",
+        "https://axiom.ai/pricing/"
+      ]
+    },
+    {
+      "id": "beautifulsoup",
+      "name": "Beautiful Soup",
+      "category": "parse",
+      "domain": "crummy.com",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/beautifulsoup/",
+      "references": [
+        "https://pypi.org/project/beautifulsoup4/",
+        "https://www.crummy.com/software/BeautifulSoup/bs4/doc/"
+      ]
+    },
+    {
+      "id": "brightdata",
+      "name": "Bright Data",
+      "category": "proxy",
+      "domain": "brightdata.com",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/brightdata/",
+      "references": [
+        "https://brightdata.com/blog/products-updates/digitalocean-action-gateway-bright-data",
+        "https://brightdata.com/products/web-scraper"
+      ]
+    },
+    {
+      "id": "browse-ai",
+      "name": "Browse AI",
+      "category": "platform",
+      "domain": "browse.ai",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/browse-ai/",
+      "references": [
+        "https://www.browse.ai/",
+        "https://www.browse.ai/blog/browse-ai-mcp-server",
+        "https://www.browse.ai/blog/browse-ai-product-update-december-2026",
+        "https://www.browse.ai/blog/browse-ai-product-update-october-2026",
+        "https://www.browse.ai/blog/browse-ai-product-update-september-2026",
+        "https://www.browse.ai/blog/robot-drafts-api",
+        "https://www.browse.ai/blog/table-studio-clicks-types-and-moves-between-pages",
+        "https://www.browse.ai/pricing"
+      ]
+    },
+    {
+      "id": "browser-use",
+      "name": "Browser Use",
+      "category": "agent",
+      "domain": "browser-use.com",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/browser-use/",
+      "references": [
+        "https://browser-use.com/changelog/27-11-2026",
+        "https://github.com/browser-use/browser-use",
+        "https://github.com/browser-use/browser-use/blob/main/LICENSE",
+        "https://github.com/browser-use/browser-use/blob/main/pyproject.toml"
+      ]
+    },
+    {
+      "id": "browser-use-cloud",
+      "name": "Browser Use Cloud",
+      "category": "agent",
+      "domain": "cloud.browser-use.com",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/browser-use-cloud/",
+      "references": [
+        "https://browser-use.com/changelog/30-10-2026",
+        "https://browser-use.com/changelog/8-12-2026",
+        "https://browser-use.com/pricing",
+        "https://docs.browser-use.com/cloud/api-reference/introduction",
+        "https://docs.browser-use.com/cloud/quickstart"
+      ]
+    },
+    {
+      "id": "browserbase",
+      "name": "Browserbase",
+      "category": "browser",
+      "domain": "browserbase.com",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/browserbase/",
+      "references": [
+        "https://docs.browserbase.com/features/contexts",
+        "https://docs.browserbase.com/fundamentals/using-browser-session",
+        "https://docs.browserbase.com/integrations/vercel/quickstart",
+        "https://www.browserbase.com/pricing"
+      ]
+    },
+    {
+      "id": "browsercloud",
+      "name": "BrowserCloud",
+      "category": "browser",
+      "domain": "browsercloud.io",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/browsercloud/",
+      "references": [
+        "https://browsercloud.io/",
+        "https://browsercloud.io/docs/playwright",
+        "https://browsercloud.io/docs/puppeteer"
+      ]
+    },
+    {
+      "id": "browserless",
+      "name": "Browserless",
+      "category": "browser",
+      "domain": "browserless.io",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/browserless/",
+      "references": [
+        "https://docs.browserless.io/overview/comparison",
+        "https://www.browserless.io/changelog/2026-10",
+        "https://www.browserless.io/changelog/2026-11",
+        "https://www.browserless.io/changelog/2026-12",
+        "https://www.browserless.io/pricing"
+      ]
+    },
+    {
+      "id": "cheerio",
+      "name": "Cheerio",
+      "category": "parse",
+      "domain": "cheerio.js.org",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/cheerio/",
+      "references": [
+        "https://cheerio.js.org/docs/basics/loading/",
+        "https://cheerio.js.org/docs/intro/",
+        "https://raw.githubusercontent.com/cheeriojs/cheerio/main/LICENSE"
+      ]
+    },
+    {
+      "id": "clawengine",
+      "name": "ClawEngine.ai",
+      "category": "agent",
+      "domain": "clawengine.ai",
+      "open_source_claim": false
+    },
+    {
+      "id": "colly",
+      "name": "Colly",
+      "category": "framework",
+      "domain": "go-colly.org",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/colly/",
+      "references": [
+        "https://github.com/gocolly/colly",
+        "https://github.com/gocolly/colly/blob/master/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "context-dev",
+      "name": "Context.dev",
+      "category": "api",
+      "domain": "context.dev",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/context-dev/",
+      "references": [
+        "https://docs.context.dev/agent-quickstart.md",
+        "https://docs.context.dev/keyless.md",
+        "https://www.context.dev/"
+      ]
+    },
+    {
+      "id": "crawl4ai",
+      "name": "Crawl4AI",
+      "category": "api",
+      "domain": "docs.crawl4ai.com",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/crawl4ai/",
+      "references": [
+        "https://crawl4ai.com/changelog/",
+        "https://crawl4ai.com/docs?ref=docs#pricing",
+        "https://crawl4ai.com/pricing/",
+        "https://docs.crawl4ai.com/",
+        "https://docs.crawl4ai.com/core/installation/",
+        "https://docs.crawl4ai.com/core/markdown-generation/",
+        "https://docs.crawl4ai.com/core/quickstart/",
+        "https://docs.crawl4ai.com/core/self-hosting/",
+        "https://github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md",
+        "https://github.com/unclecode/crawl4ai/blob/main/LICENSE"
+      ]
+    },
+    {
+      "id": "crawlbase",
+      "name": "Crawlbase",
+      "category": "api",
+      "domain": "crawlbase.com",
+      "open_source_claim": false,
+      "detail": "https://crawlroute.com/tools/crawlbase/",
+      "references": [
+        "https://crawlbase.com/",
+        "https://crawlbase.com/docs/changelog",
+        "https://crawlbase.com/docs/crawling-api",
+        "https://crawlbase.com/pricing"
+      ]
+    },
+    {
+      "id": "crawlee",
+      "name": "Crawlee",
+      "category": "framework",
+      "domain": "crawlee.dev",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/crawlee/",
+      "references": [
+        "https://crawlee.dev/js/api/core/changelog",
+        "https://crawlee.dev/js/docs/guides/request-storage",
+        "https://crawlee.dev/js/docs/guides/scaling-crawlers",
+        "https://crawlee.dev/js/docs/quick-start",
+        "https://crawlee.dev/python/docs/quick-start",
+        "https://github.com/apify/crawlee-python/blob/master/CHANGELOG.md",
+        "https://github.com/apify/crawlee-python/blob/master/LICENSE",
+        "https://github.com/apify/crawlee/blob/master/LICENSE.md"
+      ]
+    },
+    {
+      "id": "curl",
+      "name": "curl",
+      "category": "http",
+      "domain": "curl.se",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/curl/",
+      "references": [
+        "https://curl.se/changes.html",
+        "https://curl.se/docs/copyright.html",
+        "https://curl.se/docs/faq.html",
+        "https://curl.se/docs/manpage.html",
+        "https://curl.se/download.html"
+      ]
+    },
+    {
+      "id": "decodo",
+      "name": "Decodo",
+      "category": "proxy",
+      "domain": "decodo.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "diffbot",
+      "name": "Diffbot",
+      "category": "api",
+      "domain": "diffbot.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "drissionpage",
+      "name": "DrissionPage",
+      "category": "browser",
+      "domain": "github.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "feapder",
+      "name": "feapder",
+      "category": "framework",
+      "domain": "feapder.com",
+      "open_source_claim": true
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "category": "api",
+      "domain": "firecrawl.dev",
+      "open_source_claim": true
+    },
+    {
+      "id": "gaffa",
+      "name": "Gaffa",
+      "category": "api",
+      "domain": "gaffa.dev",
+      "open_source_claim": false
+    },
+    {
+      "id": "gcrawlai",
+      "name": "GcrawlAI",
+      "category": "api",
+      "domain": "gcrawlai.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "goquery",
+      "name": "goquery",
+      "category": "parse",
+      "domain": "github.com",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/goquery/",
+      "references": [
+        "https://pkg.go.dev/github.com/PuerkitoBio/goquery",
+        "https://raw.githubusercontent.com/PuerkitoBio/goquery/master/LICENSE"
+      ]
+    },
+    {
+      "id": "hasdata",
+      "name": "HasData",
+      "category": "api",
+      "domain": "hasdata.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "headlessbrowserapi",
+      "name": "HeadlessBrowserAPI",
+      "category": "browser",
+      "domain": "headlessbrowserapi.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "houyicaiji",
+      "name": "Houyi Collector",
+      "category": "platform",
+      "domain": "houyicaiji.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "httpx",
+      "name": "HTTPX",
+      "category": "http",
+      "domain": "python-httpx.org",
+      "open_source_claim": true
+    },
+    {
+      "id": "hyperbrowser",
+      "name": "Hyperbrowser",
+      "category": "browser",
+      "domain": "hyperbrowser.ai",
+      "open_source_claim": false
+    },
+    {
+      "id": "iproyal",
+      "name": "IPRoyal",
+      "category": "proxy",
+      "domain": "iproyal.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "jina-reader",
+      "name": "Jina Reader",
+      "category": "api",
+      "domain": "jina.ai",
+      "open_source_claim": false
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "category": "http",
+      "domain": "jqlang.org",
+      "open_source_claim": true
+    },
+    {
+      "id": "jsoup",
+      "name": "jsoup",
+      "category": "parse",
+      "domain": "github.com",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/jsoup/",
+      "references": [
+        "https://raw.githubusercontent.com/jhy/jsoup/master/LICENSE",
+        "https://raw.githubusercontent.com/jhy/jsoup/master/README.md",
+        "https://raw.githubusercontent.com/jhy/jsoup/master/pom.xml"
+      ]
+    },
+    {
+      "id": "kadoa",
+      "name": "Kadoa",
+      "category": "platform",
+      "domain": "kadoa.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "kernel",
+      "name": "Kernel",
+      "category": "browser",
+      "domain": "kernel.sh",
+      "open_source_claim": false
+    },
+    {
+      "id": "keydatas",
+      "name": "Keydatas",
+      "category": "platform",
+      "domain": "keydatas.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "lexmount-browser",
+      "name": "Lexmount Browser",
+      "category": "browser",
+      "domain": "browser.lexmount.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "lightpanda",
+      "name": "Lightpanda",
+      "category": "browser",
+      "domain": "lightpanda.io",
+      "open_source_claim": true
+    },
+    {
+      "id": "locoy",
+      "name": "Locoy",
+      "category": "platform",
+      "domain": "locoy.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "lxml",
+      "name": "lxml",
+      "category": "parse",
+      "domain": "lxml.de",
+      "open_source_claim": true
+    },
+    {
+      "id": "mdn-http",
+      "name": "MDN · HTTP Guide",
+      "category": "learn",
+      "domain": "developer.mozilla.org",
+      "open_source_claim": false
+    },
+    {
+      "id": "mdn-selectors",
+      "name": "MDN · CSS selectors",
+      "category": "learn",
+      "domain": "developer.mozilla.org",
+      "open_source_claim": false
+    },
+    {
+      "id": "nimble",
+      "name": "Nimble",
+      "category": "api",
+      "domain": "nimbleway.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "nokogiri",
+      "name": "Nokogiri",
+      "category": "parse",
+      "domain": "nokogiri.org",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/nokogiri/",
+      "references": [
+        "https://nokogiri.org/tutorials/installing_nokogiri.html",
+        "https://nokogiri.org/tutorials/parsing_an_html5_document.html",
+        "https://nokogiri.org/tutorials/searching_a_xml_html_document.html",
+        "https://raw.githubusercontent.com/sparklemotion/nokogiri/main/LICENSE.md"
+      ]
+    },
+    {
+      "id": "notte",
+      "name": "Notte",
+      "category": "agent",
+      "domain": "notte.cc",
+      "open_source_claim": false
+    },
+    {
+      "id": "octoparse",
+      "name": "Octoparse",
+      "category": "platform",
+      "domain": "octoparse.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "olostep",
+      "name": "Olostep",
+      "category": "api",
+      "domain": "olostep.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "oxylabs",
+      "name": "Oxylabs",
+      "category": "proxy",
+      "domain": "oxylabs.io",
+      "open_source_claim": false
+    },
+    {
+      "id": "parse-bot",
+      "name": "Parse",
+      "category": "api",
+      "domain": "parse.bot",
+      "open_source_claim": false
+    },
+    {
+      "id": "parsehub",
+      "name": "ParseHub",
+      "category": "platform",
+      "domain": "parsehub.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "parsel",
+      "name": "Parsel",
+      "category": "parse",
+      "domain": "github.com",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/parsel/",
+      "references": [
+        "https://pypi.org/project/parsel/1.12.1/",
+        "https://raw.githubusercontent.com/scrapy/parsel/v1.12.1/LICENSE",
+        "https://raw.githubusercontent.com/scrapy/parsel/v1.12.1/docs/usage.rst"
+      ]
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "category": "browser",
+      "domain": "playwright.dev",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/playwright/",
+      "references": [
+        "https://github.com/microsoft/playwright/blob/main/LICENSE",
+        "https://github.com/microsoft/playwright/releases",
+        "https://playwright.dev/docs/actionability",
+        "https://playwright.dev/docs/intro",
+        "https://playwright.dev/docs/library"
+      ]
+    },
+    {
+      "id": "playwright-python",
+      "name": "Playwright Python documentation",
+      "category": "learn",
+      "domain": "playwright.dev",
+      "open_source_claim": false
+    },
+    {
+      "id": "puppeteer",
+      "name": "Puppeteer",
+      "category": "browser",
+      "domain": "pptr.dev",
+      "open_source_claim": true
+    },
+    {
+      "id": "rayobyte",
+      "name": "Rayobyte",
+      "category": "proxy",
+      "domain": "rayobyte.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "readability",
+      "name": "Mozilla Readability",
+      "category": "parse",
+      "domain": "github.com",
+      "open_source_claim": true
+    },
+    {
+      "id": "remote-browser",
+      "name": "Remote Browser",
+      "category": "browser",
+      "domain": "remote-browser.dev",
+      "open_source_claim": false
+    },
+    {
+      "id": "requests",
+      "name": "Requests",
+      "category": "http",
+      "domain": "requests.readthedocs.io",
+      "open_source_claim": true
+    },
+    {
+      "id": "robots-rfc",
+      "name": "Robots protocol specification",
+      "category": "learn",
+      "domain": "rfc-editor.org",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrape-do",
+      "name": "Scrape.do",
+      "category": "api",
+      "domain": "scrape.do",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapebadger",
+      "name": "ScrapeBadger",
+      "category": "api",
+      "domain": "scrapebadger.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapegraphai",
+      "name": "ScrapeGraphAI",
+      "category": "api",
+      "domain": "scrapegraphai.com",
+      "open_source_claim": true
+    },
+    {
+      "id": "scrapeless",
+      "name": "Scrapeless",
+      "category": "browser",
+      "domain": "scrapeless.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapeops",
+      "name": "ScrapeOps",
+      "category": "proxy",
+      "domain": "scrapeops.io",
+      "open_source_claim": false
+    },
+    {
+      "id": "scraperapi",
+      "name": "ScraperAPI",
+      "category": "api",
+      "domain": "scraperapi.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapfly",
+      "name": "Scrapfly",
+      "category": "api",
+      "domain": "scrapfly.io",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapingant",
+      "name": "ScrapingAnt",
+      "category": "api",
+      "domain": "scrapingant.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapingbee",
+      "name": "ScrapingBee",
+      "category": "api",
+      "domain": "scrapingbee.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapingdog",
+      "name": "Scrapingdog",
+      "category": "api",
+      "domain": "scrapingdog.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "scrapling",
+      "name": "Scrapling",
+      "category": "framework",
+      "domain": "scrapling.readthedocs.io",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/scrapling/",
+      "references": [
+        "https://github.com/D4Vinci/Scrapling",
+        "https://raw.githubusercontent.com/D4Vinci/Scrapling/main/LICENSE",
+        "https://scrapling.readthedocs.io/en/latest/changelog.html"
+      ]
+    },
+    {
+      "id": "scrapy",
+      "name": "Scrapy",
+      "category": "framework",
+      "domain": "scrapy.org",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/scrapy/",
+      "references": [
+        "https://docs.scrapy.org/en/2.20/topics/broad-crawls.html",
+        "https://docs.scrapy.org/en/latest/",
+        "https://docs.scrapy.org/en/latest/faq.html",
+        "https://docs.scrapy.org/en/latest/intro/install.html",
+        "https://docs.scrapy.org/en/latest/intro/overview.html",
+        "https://docs.scrapy.org/en/latest/intro/tutorial.html",
+        "https://docs.scrapy.org/en/latest/news.html",
+        "https://docs.scrapy.org/en/latest/topics/architecture.html",
+        "https://docs.scrapy.org/en/latest/topics/asyncio.html",
+        "https://docs.scrapy.org/en/latest/topics/broad-crawls.html",
+        "https://docs.scrapy.org/en/latest/topics/deploy.html",
+        "https://docs.scrapy.org/en/latest/topics/dynamic-content.html",
+        "https://docs.scrapy.org/en/latest/topics/feed-exports.html",
+        "https://docs.scrapy.org/en/latest/topics/practices.html",
+        "https://docs.scrapy.org/en/latest/topics/settings.html",
+        "https://docs.scrapy.org/en/master/topics/broad-crawls.html",
+        "https://github.com/scrapy/scrapy",
+        "https://github.com/scrapy/scrapy/releases/latest",
+        "https://pypi.org/project/Scrapy/",
+        "https://raw.githubusercontent.com/scrapy/scrapy/2.20.0/LICENSE",
+        "https://scrapy.org/"
+      ]
+    },
+    {
+      "id": "scrapy-redis",
+      "name": "scrapy-redis",
+      "category": "framework",
+      "domain": "github.com",
+      "open_source_claim": true
+    },
+    {
+      "id": "scrapy-tutorial",
+      "name": "Scrapy Getting Started Tutorial",
+      "category": "learn",
+      "domain": "docs.scrapy.org",
+      "open_source_claim": false
+    },
+    {
+      "id": "screenshot-machine",
+      "name": "Screenshot Machine",
+      "category": "screenshot",
+      "domain": "screenshotmachine.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "screenshotapi-net",
+      "name": "ScreenshotAPI.net",
+      "category": "screenshot",
+      "domain": "screenshotapi.net",
+      "open_source_claim": false
+    },
+    {
+      "id": "screenshotapi-to",
+      "name": "ScreenshotAPI",
+      "category": "screenshot",
+      "domain": "screenshotapi.to",
+      "open_source_claim": false
+    },
+    {
+      "id": "screenshotlayer",
+      "name": "Screenshotlayer",
+      "category": "screenshot",
+      "domain": "screenshotlayer.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "screenshotone",
+      "name": "ScreenshotOne",
+      "category": "screenshot",
+      "domain": "screenshotone.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "selectolax",
+      "name": "selectolax",
+      "category": "parse",
+      "domain": "github.com",
+      "open_source_claim": true
+    },
+    {
+      "id": "selenium",
+      "name": "Selenium",
+      "category": "browser",
+      "domain": "selenium.dev",
+      "open_source_claim": true
+    },
+    {
+      "id": "skyvern",
+      "name": "Skyvern",
+      "category": "agent",
+      "domain": "skyvern.com",
+      "open_source_claim": true
+    },
+    {
+      "id": "soax",
+      "name": "SOAX",
+      "category": "proxy",
+      "domain": "soax.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "spider",
+      "name": "Spider",
+      "category": "api",
+      "domain": "spider.cloud",
+      "open_source_claim": false
+    },
+    {
+      "id": "stagehand",
+      "name": "Stagehand",
+      "category": "agent",
+      "domain": "stagehand.dev",
+      "open_source_claim": false
+    },
+    {
+      "id": "stealthbrowser",
+      "name": "StealthBrowser",
+      "category": "browser",
+      "domain": "stealthbrowser.cloud",
+      "open_source_claim": false
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "category": "browser",
+      "domain": "steel.dev",
+      "open_source_claim": true
+    },
+    {
+      "id": "surfsky",
+      "name": "Surfsky",
+      "category": "browser",
+      "domain": "surfsky.io",
+      "open_source_claim": false
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "category": "api",
+      "domain": "tavily.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "thunderbit",
+      "name": "Thunderbit",
+      "category": "platform",
+      "domain": "thunderbit.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "trafilatura",
+      "name": "Trafilatura",
+      "category": "parse",
+      "domain": "trafilatura.readthedocs.io",
+      "open_source_claim": true,
+      "detail": "https://crawlroute.com/tools/trafilatura/",
+      "references": [
+        "https://github.com/adbar/trafilatura/releases/tag/v2.3.0",
+        "https://github.com/adbar/trafilatura/releases/tag/v2.4.0",
+        "https://raw.githubusercontent.com/adbar/trafilatura/master/LICENSE",
+        "https://trafilatura.readthedocs.io/en/latest/installation.html",
+        "https://trafilatura.readthedocs.io/en/latest/troubleshooting.html",
+        "https://trafilatura.readthedocs.io/en/latest/usage-python.html"
+      ]
+    },
+    {
+      "id": "web-scraper",
+      "name": "Web Scraper Cloud",
+      "category": "platform",
+      "domain": "webscraper.io",
+      "open_source_claim": false
+    },
+    {
+      "id": "webcrawlerapi",
+      "name": "WebCrawlerAPI",
+      "category": "api",
+      "domain": "webcrawlerapi.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "webscrapingapi",
+      "name": "WebScrapingAPI",
+      "category": "api",
+      "domain": "webscrapingapi.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "webshare",
+      "name": "Webshare",
+      "category": "proxy",
+      "domain": "webshare.io",
+      "open_source_claim": false
+    },
+    {
+      "id": "zenrows",
+      "name": "ZenRows",
+      "category": "api",
+      "domain": "zenrows.com",
+      "open_source_claim": false
+    },
+    {
+      "id": "zyte",
+      "name": "Zyte",
+      "category": "platform",
+      "domain": "zyte.com",
+      "open_source_claim": false
+    }
+  ]
+}
