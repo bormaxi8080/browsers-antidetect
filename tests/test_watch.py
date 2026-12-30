@@ -92,3 +92,22 @@ class DiscoveryWatch(unittest.TestCase):
         self.assertFalse(output.exists())
         self.assertEqual(watch.retry_at("Thu, 01 Jan 1970 02:00:00 GMT", 0), 7200)
         self.assertEqual(watch.retry_at(None, 0), 3600)
+
+    def test_workflow_scope(self):
+        import yaml
+        path = watch.DATA.parents[1] / ".github/workflows/discovery.yml"
+        workflow = yaml.safe_load(path.read_text())
+        self.assertEqual(workflow["permissions"], {"contents": "read"})
+        job = workflow["jobs"]["review"]
+        self.assertIn("visibility == 'public'", job["if"])
+        self.assertEqual(job["runs-on"], "ubuntu-latest")
+        self.assertFalse(job["steps"][0]["with"]["persist-credentials"])
+        self.assertEqual(job["steps"][-1]["with"]["retention-days"], 7)
+        schedules = workflow.get("on", workflow.get(True))["schedule"]
+        mode = next(step["env"]["MODE"] for step in job["steps"] if "env" in step)
+        self.assertEqual(len(schedules), 3)
+        for trigger in schedules[1:]:
+            self.assertIn(trigger["cron"], mode)
+        for step in job["steps"]:
+            if "uses" in step:
+                self.assertRegex(step["uses"], r"^actions/[a-z/-]+@[0-9a-f]{40}$")

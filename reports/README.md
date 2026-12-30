@@ -1,6 +1,8 @@
 # Source maintenance
 
-Use the [workflow history](https://github.com/bormaxi8080/browsers-antidetect/actions/workflows/maintenance.yml) for current results. Each run uploads a Markdown bundle named **source-review** followed by the run ID and attempt. The bundle has a 30-day retention setting. The job has read-only repository access. It cannot update editorial dates or deploy a site.
+Use the [workflow history](https://github.com/bormaxi8080/browsers-antidetect/actions/workflows/maintenance.yml) for current results. Each run uploads a Markdown bundle named **source-review** followed by the run ID and attempt. The bundle has a 14-day retention setting. The job has read-only repository access. It cannot update editorial dates or deploy a site.
+
+See [discovery review](../scripts/discovery/README.md#scheduled-review) for daily update checks, weekly sitemap comparisons and monthly detail refreshes. These produce separate JSON reports.
 
 ## 29 December 2026
 
@@ -38,8 +40,8 @@ The [initial run](https://github.com/bormaxi8080/browsers-antidetect/actions/run
 | Trigger | Checks |
 | --- | --- |
 | Pull request or push to main | Catalog schema, duplicate identifiers and sources, README and navigation, generated files, tests, offline reports and a strict local build |
-| Monday at 04:17 UTC | Offline reports, GitHub metadata, release feeds and cited external URLs |
-| First day of the month at 05:37 UTC | Offline reports and GitHub metadata, including license and archive changes |
+| Monday at 04:17 UTC | Offline reports, GitHub metadata and release feeds |
+| First day of the month at 05:37 UTC | Offline reports, GitHub metadata and cited external URLs |
 | Manual dispatch or change to the maintenance workflow on main | Full weekly review |
 
 See the [guide checks](../.github/workflows/guide.yml) and [source maintenance](../.github/workflows/maintenance.yml) definitions. Scheduling uses [GitHub Actions](https://docs.github.com/en/actions/reference/workflows/events-that-trigger-workflows#schedule). Actual start times may vary.

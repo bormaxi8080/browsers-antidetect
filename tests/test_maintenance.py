@@ -45,13 +45,19 @@ class ReviewTests(TestCase):
         self.assertNotIn("| web-platform-tests |", report)
         self.assertNotIn("| yandex-search |", report)
 
-    def test_monthly_reuses_metadata_without_public_link_requests(self):
+    def test_monthly_checks_links_without_repeating_release_feeds(self):
         with patch.object(review, "repository_reports", return_value={"test": "ok"}), \
-                patch.object(review, "link_report", side_effect=AssertionError), \
+                patch.object(review, "link_report", return_value="checked"), \
                 patch.object(review, "release_report", side_effect=AssertionError):
             reports = review.generate("monthly")
         self.assertIn("test", reports)
-        self.assertNotIn("broken-links", reports)
+        self.assertEqual("checked", reports["broken-links"].splitlines()[0])
+
+    def test_weekly_avoids_full_link_sweep(self):
+        with patch.object(review, "repository_reports", return_value={}), patch.object(
+                review, "link_report", side_effect=AssertionError), patch.object(
+                review, "release_report", return_value="checked"):
+            self.assertEqual("checked", review.generate("weekly")["browser-releases"].splitlines()[0])
 
     def test_website_review_inputs(self):
         sources = review.citations()

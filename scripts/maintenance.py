@@ -277,6 +277,7 @@ def generate(mode):
         reports.update(repository_reports(records))
     if mode == "weekly":
         reports["browser-releases"] = release_report()
+    if mode == "monthly":
         reports["broken-links"] = link_report(citations())
     stamp = now.strftime("%Y-%m-%d %H:%M UTC")
     version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
