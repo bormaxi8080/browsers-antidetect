@@ -71,6 +71,65 @@ function tvEngines(rows, params) {
       <a href="#catalog?group=device-browsers">Device browsers</a><a href="guide/browsers/device-browsers/">Field guide</a></div>`
 }
 
+const eventTypes = {
+  version:"Version release", security:"Security", engine:"Engine change", feature:"Feature",
+  api:"API change", change:"Behavior or dependency", plan:"Plan or pricing", retirement:"Retirement",
+  repository:"Repository move", license:"License change", acquisition:"Acquisition"
+}
+
+function trackedEvents(records, events, params) {
+  const profiles = new Map(records.map(row => [row.id, row.name]))
+  const products = [...new Set(events.map(row => row.product))].map(id => [id, profiles.get(id)])
+    .sort((a,b) => a[1].localeCompare(b[1], "en"))
+  const months = [...new Set(events.map(row => row.published.slice(0,7)))]
+  const criteria = [
+    ["product","Product",products],
+    ["kind","Change type",Object.entries(eventTypes).filter(([id]) => events.some(row => row.kind === id))],
+    ["month","Publication month",months.map(m => [m,m])],
+    ["scope","Source & version",[["archive","Archive additions"],["other","Without archive label"],["versioned","With version number"]]]
+  ]
+  const filters = criteria.map(([key,label,values]) => `<label>${label}
+    <select data-event-filter="${key}"><option value="">All</option>${values.map(([id,name]) =>
+      `<option value="${h(id)}" ${params[key] === id ? "selected" : ""}>${h(name)}</option>`).join("")}</select></label>`).join("")
+  const rows = events.filter(row => (!params.product || row.product === params.product) &&
+    (!params.kind || row.kind === params.kind) && (!params.month || row.published.slice(0,7) === params.month) &&
+    (!params.scope || (params.scope === "versioned" && row.version) || (params.scope === "archive" && row.archiveAddition) ||
+      (params.scope === "other" && !row.archiveAddition)))
+  const size = 12
+  const pages = Math.ceil(rows.length / size)
+  const page = Math.max(1, Math.min(pages, parseInt(params.page,10) || 1))
+  const url = n => h(link("ecosystem", {...params, page:n}))
+  const basis = {month:"Publication month", package:"First PyPI upload", metadata:"Publisher metadata", publisher:"Published"}
+  return `<p>Reviewed announcements by publication date. Archive additions describe how CrawlRoute listed an event.
+    Month-only entries appear after dated entries in the same month.</p>
+    <div class="filter-grid event-filters">${filters}</div>
+    <div class="links"><a href="#ecosystem?view=releases&amp;tab=events">Reset filters</a>
+    <a href="downloads/release-events.json">Download all events</a>
+    <a href="guide/browsers/releases/#product-updates">Review method</a></div>
+    <section id="results" class="event-results"><h3 aria-live="polite">${rows.length} ${rows.length === 1 ? "event" : "events"}</h3>
+    ${rows.slice((page-1)*size,page*size).map(row => `<article class="item release-event">
+      <div class="tags"><span>${h(eventTypes[row.kind])}</span>${row.archiveAddition ? "<span>Archive addition</span>" : ""}</div>
+      <h3><a class="more" href="#resource/${h(row.product)}">${h(profiles.get(row.product))}</a>${row.version ? " · " + h(row.version) : ""}</h3>
+      <p>${h(row.summary)}</p>
+      <div class="event-dates"><span>${basis[row.basis]} <time datetime="${row.published}">${row.published}</time></span>
+      <span>Discovered ${row.discovered}</span><span>Verified ${row.verified}</span></div>
+      <div class="links"><a href="${h(row.source)}">Official source ↗</a>
+      ${row.evidence ? `<a href="${h(row.evidence)}">Release evidence ↗</a>` : ""}
+      <a href="${h(row.discoveryUrl)}">CrawlRoute · checked ${row.directoryChecked} ↗</a></div>
+    </article>`).join("") || "<p>No events match these filters.</p>"}
+    ${pages > 1 ? `<div class="pages">${page > 1 ? `<a href="${url(page-1)}">← Previous</a>` : ""}
+      <span>Page ${page} of ${pages}</span>${page < pages ? `<a href="${url(page+1)}">Next →</a>` : ""}</div>` : ""}</section>`
+}
+
+function releaseTracker(db, data, params) {
+  const events = data.releaseEvents || []
+  const showEvents = params.tab === "events"
+  return `<nav class="links" aria-label="Release tracker views">
+    <a href="#ecosystem?view=releases" ${showEvents ? "" : 'aria-current="page"'}>Browser channels</a>
+    <a href="#ecosystem?view=releases&amp;tab=events" ${showEvents ? 'aria-current="page"' : ""}>Product updates · ${events.length}</a>
+  </nav>${showEvents ? trackedEvents(db.records,events,params) : releases(db,data,params)}`
+}
+
 function releases(db, data, params) {
   const all = data.releases || []
   const selected = db.records.find(r => r.id === params.browser && all.some(row => row.product === r.id))
@@ -159,7 +218,7 @@ function dna(records, edges, params, releases = []) {
 export function ecosystem(db, data, params) {
   const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
   const content = view === "dna" ? dna(db.records,data.dna,params,data.releases) : view === "statistics" ? statistics(db) :
-    view === "tv" ? tvEngines(data.tv || [],params) : view === "releases" ? releases(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
+    view === "tv" ? tvEngines(data.tv || [],params) : view === "releases" ? releaseTracker(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
   return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
     <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>
       `<a href="#ecosystem?view=${key}" ${key === view ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</nav>

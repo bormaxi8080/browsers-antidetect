@@ -65,6 +65,7 @@ def publish(out, data, graph, statistics):
                           "guide": BASE + "guide/browsers/ownership/"})
     directory("companies", companies)
     directory("releases", graph["releases"])
+    directory("release-events", graph["releaseEvents"])
     directory("changes", [dict(snapshot, id=snapshot["version"]) for snapshot in data["changes"]])
     emit("catalog.json", {"schema": 1, "version": data["version"], "records": products})
     emit("statistics.json", statistics)

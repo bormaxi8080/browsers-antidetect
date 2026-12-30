@@ -19,3 +19,11 @@ No decision publishes or merges a resource. Confirm the official site, repositor
 Reviewed coverage records a decision to reuse an existing entry within its documented scope. The Selenium entry covers WebDriver, while Mozilla Readability identifies the library. A changed name, domain or target URL triggers a fresh comparison. Counts in the dated 1.75.0 guide remain historical.
 
 Field guide references have status `guide` and no product targets. Check the source ID, name, domain and learning category together. The report links to the relevant [guide section](../../docs/extraction/http-data.md#when-a-page-needs-more-work). Documentation for existing products can still use `related` with the product ID.
+
+## Product updates
+
+The [update inventory](../../data/discovery/updates.json) contains only source metadata and hold decisions. Keep previously observed IDs stable. Read the linked release section, confirm the product and package, and compare visible dates with publisher metadata. Record partial dates without inventing a day. Record the earliest package upload separately if a changelog lacks a date.
+
+Add one [reviewed event](../../data/release-events.json) per accepted lead. A held item needs a reason and a [review queue](../../reports/discovery/updates.md) entry instead. Keep the original discovery date during later reviews. Use the event kinds in scripts/release_events.py, including repository, license and acquisition only when the publisher explicitly supports that classification. No network requests run in this build step.
+
+Run `python -m unittest discover -s tests -p test_release_events.py` and rebuild the portal. Review the download and the API index together.

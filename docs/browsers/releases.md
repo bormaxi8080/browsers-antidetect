@@ -62,6 +62,18 @@ For automated tests, read [Playwright’s release notes](https://playwright.dev/
 
 [Find a browser](directory.md) · [Read engine documentation](engine-documentation.md) · [Compare WebKit with Safari](../automation/webkit-and-safari.md)
 
+## Product updates
+
+[Browse product updates](https://browsers.osintech.dev/#ecosystem?view=releases&tab=events) or [download event data](https://browsers.osintech.dev/downloads/release-events.json). The December 30 review used [CrawlRoute](https://crawlroute.com/updates/) for discovery and checked 200 entries against 137 publisher pages. The tracker includes 161 events for 36 profiles. The [review queue](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/discovery/updates.md) explains the remaining 39.
+
+- **Published** records the date on the official notice or release notes. A month stays a month when the publisher gives no day. Two Anchor posts use publisher metadata. Four selectolax releases use the first PyPI file upload, labeled separately.
+- **Discovered** records when this project collected the lead. **Verified** records when an editor checked the publisher evidence. Verification covers the announcement, without testing the product or confirming rollout to individual accounts.
+- **Archive addition** preserves the directory's backfill label. Its own check date appears on the directory link. Neither date establishes when a feature became available.
+
+Use the change filter to find security notices or API changes. Choose **With version number** to find numbered releases across all change types. A retirement can affect one capability. For example, [curl](https://curl.se/changes.html) removed support for SMB while continuing to ship the tool. The [Playwright release log](https://github.com/microsoft/playwright/releases) includes multiple versions on one page. Follow the release evidence link for the specific tag.
+
+Browser channel feeds below retain their original update schedule. Product updates are a manually reviewed snapshot, separate from the browser RSS and Atom feeds.
+
 ## Reading the automated tracker
 
 [Release tracker](https://browsers.osintech.dev/#ecosystem?view=releases) links observations to Browser DNA through catalog product IDs. Use the tracker link on a DNA page to isolate that product.

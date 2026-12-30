@@ -10,7 +10,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import catalog, channels, icons, quality, public_api
+from scripts import catalog, channels, icons, quality, public_api, release_events
 from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
@@ -194,7 +194,7 @@ def ecosystem(records=None):
     edges = json.loads((ROOT / "data/dna.json").read_text(encoding="utf-8"))
     if records is None:
         records = dataset()["records"]
-    return {"dna": validate_dna(edges, records), "tv": tv_engines(records),
+    return {"releaseEvents": release_events.load(records), "dna": validate_dna(edges, records), "tv": tv_engines(records),
             "family": graph(article("family-tree")), "ownership": graph(article("ownership")),
             "timeline": events(article("timeline"))}
 
@@ -265,6 +265,7 @@ def assemble(out):
     network = ecosystem(data["records"])
     network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
     write_json(downloads / "tv-engines.json", network["tv"])
+    write_json(downloads / "release-events.json", network["releaseEvents"])
     write_json(downloads / "releases.json", network["releases"])
     channels.syndicate(network["releases"], downloads)
     write_json(out / "ecosystem.json", network)

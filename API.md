@@ -14,6 +14,7 @@ curl --fail --silent --show-error https://browsers.osintech.dev/api/v1/products/
 | browsers/index.json, publications/index.json | Subsets by group |
 | engines/index.json | Resources classified as engine documentation |
 | companies/index.json | Selected organizations and labeled edges from the ownership guide. A collaboration does not establish ownership. |
+| release-events/index.json | Reviewed publisher events keyed by stable discovery ID |
 | releases/index.json | Channel observations and last successful UTC check dates |
 | changes/index.json | Historical field differences by release. Changes can refer to retired IDs. |
 | ecosystem.json | Timeline, directed relationship triples and release observations |
@@ -105,3 +106,12 @@ From 1.81.0, HTTP client records expose two fields in JSON `details`, CSV and co
 - `timeoutPolicy` describes defaults and their scope. Inactivity timers and total transfer deadlines are not directly comparable.
 
 These values describe documented client behavior before user configuration. They do not describe other methods or every downstream build. See the [local HTTP and JSON example](docs/extraction/http-data.md).
+
+## Release Tracker events
+
+Use [the API index](https://browsers.osintech.dev/api/v1/release-events/index.json) for individual records or [download all events](https://browsers.osintech.dev/downloads/release-events.json). The same rows appear in `ecosystem.json` under `releaseEvents`. Existing channel observations retain their schema.
+
+- `product` joins a catalog ID. `kind` gives the main change. `version` is optional across kinds. A retirement may apply to one protocol only.
+- `published` is YYYY-MM-DD for a publisher notice, publisher metadata or initial package upload. A YYYY-MM string preserves month precision. Read `basis` as publisher, metadata, package or month. Month-only entries sort after dated entries of that month.
+- `discovered` and `verified` are project review dates. `directoryChecked`, `archiveAddition` and `discoveryUrl` describe the directory entry. Never parse the ID as a date.
+- `source` is the primary reference. Optional `evidence` narrows a rolling log to a release tag or package. The `summary` describes what the publisher announced.

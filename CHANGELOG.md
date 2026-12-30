@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.83.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.83.0) · 2026-12-30
+
+- Publish 161 reviewed events across 36 catalog profiles in Release Tracker. Separate archive labels, publication precision, discovery and verification. Add product, type, month and version filters, JSON and API access. Keep 39 leads in the [review queue](reports/discovery/updates.md).
+
 ## [1.82.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.82.1) · 2026-12-30
 
 - Wrap long category names inside the catalog sidebar and align resource counts. Leave more space for the selected category on narrow phones.

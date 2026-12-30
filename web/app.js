@@ -310,6 +310,8 @@ function detail(r) {
     <p>${editionNotice(r)}${h(d.summary)}</p>
     ${connections.tv?.some(row => row.profile === r.id) ?
       `<p><a href="#ecosystem?view=tv&amp;browser=${h(r.id)}">TV engines by year</a></p>` : ""}
+    ${connections.releaseEvents?.some(row => row.product === r.id) ?
+      `<p><a href="${h(link("ecosystem",{view:"releases",tab:"events",product:r.id}))}">Product updates</a></p>` : ""}
     <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
@@ -350,7 +352,7 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
@@ -579,6 +581,15 @@ function setup() {
   })
   document.addEventListener("change", e => {
     if (e.target.id === "group") location.hash = go({group:e.target.value})
+    if (e.target.dataset.eventFilter) {
+      // A preceding reset may have changed the URL before hashchange renders it.
+      const current = new URLSearchParams(location.hash.split("?")[1])
+      current.delete("page")
+      const key = e.target.dataset.eventFilter
+      if (e.target.value) current.set(key, e.target.value)
+      else current.delete(key)
+      location.hash = "ecosystem?" + current
+    }
     if (e.target.id === "timeline-year") location.hash = go({year:e.target.value, decade:""})
     if (e.target.id === "dna-browser") location.hash = go({browser:e.target.value})
     if (e.target.id === "node") location.hash = go({node:e.target.value})
