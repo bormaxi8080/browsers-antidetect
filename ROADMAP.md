@@ -82,3 +82,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.50.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.50.0) | Embedded & Device Browsers | Compare Tauri platform WebViews with NW.js and Electron. Test framework filters across platforms and both runtime pages. |
 | [1.51.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.51.0) | Embedded & Device Browsers | Distinguish a Linux kiosk OS from a browser mode. Link the iCab for Mac profile to its kiosk controls. |
 | [1.52.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.52.0) | Embedded & Device Browsers | Compare SiteKiosk Online, KioWare and SureFox by platform, browser integration and visitor reset options. |
+| [1.53.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.53.0) | Embedded & Device Browsers | Separate the Classic editions of SiteKiosk and KioWare from their successors. Record platform-specific sales and support dates. |

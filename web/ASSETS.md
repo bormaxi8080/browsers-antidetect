@@ -306,6 +306,10 @@ The chip outline represents the platform. The following notes distinguish launch
 
 - [SureFox Kiosk Browser](https://play-lh.googleusercontent.com/uRVFgTzoZhH9srlxki4eExT-enDHu9cwq7qFIWCD7LAgifgY3k6pAxXJGM5MyukXmEGRBjjFi1kc8gbUhHoR9eE=s192) · 42Gears Mobility Systems · SureFox Android application icon from the 42Gears Google Play listing.
 
+- [SiteKiosk Classic](https://www.sitekiosk.com/wp-content/themes/sitekiosk/icon.svg) · SiteKiosk · Official SiteKiosk family symbol. A distinct Classic launcher icon remains unverified.
+
+- [KioWare Classic for Windows](https://www.kioware.com/kwwmedia/newsmedia/CLASSIC_7.6.0_200px.png) · Analytical Design Solutions, Inc. · Original Classic 7.6.0 release badge from the vendor announcement. The version identifies the artwork.
+
 ## Embedded Runtimes
 
 - [Android System WebView](https://play-lh.googleusercontent.com/VEAUJxC9ppzMhFqoGgJo7sxl47lg4V2wK6oqbkbJ6f60M6gW0cvqGmWsG5hqWQhTLBruCOFgcGTh9RdXIcsW=s192) · Google · Google Play icon for com.google.android.webview.

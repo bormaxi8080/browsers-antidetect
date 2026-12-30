@@ -2411,3 +2411,20 @@ logos:
     sha256: 49b8e83b25014733773e1e454ae634d88d1c61312a2ce962bc0b5dfe2129a226
     usage: identification
     note: SureFox Android application icon from the 42Gears Google Play listing.
+
+  sitekiosk-classic:
+    format: svg
+    source: https://www.sitekiosk.com/wp-content/themes/sitekiosk/icon.svg
+    reviewed: '2026-12-30'
+    sha256: f89c41d7d84cebbea52bbbf99e11aa8e5290d1585dce6add06537fe1c722dcca
+    usage: identification
+    note: Official SiteKiosk family symbol. A distinct Classic launcher icon remains unverified.
+    artwork: provider
+
+  kioware-classic:
+    format: png
+    source: https://www.kioware.com/kwwmedia/newsmedia/CLASSIC_7.6.0_200px.png
+    reviewed: '2026-12-30'
+    sha256: 5b04bf30445d20614cbe80948fb448e33fbd23e026650a8dae821d689bf3b30c
+    usage: identification
+    note: Original Classic 7.6.0 release badge from the vendor announcement. The version identifies the artwork.

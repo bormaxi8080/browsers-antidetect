@@ -1054,7 +1054,7 @@ test("dedicated kiosks show store artwork and visitor session controls", async (
   const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers&kioskType=Dedicated+app"
   await page.goto(url)
   const images = page.locator(".card img.mark")
-  await expect(images).toHaveCount(6)
+  await expect(images).toHaveCount(8)
   await images.evaluateAll(items => Promise.all(items.map(i => i.decode())))
   await page.goto(url + "&platform=iPadOS")
   await expect(page.locator(".card")).toHaveCount(2)
@@ -1176,4 +1176,15 @@ test("kiosk client filters do not mix engine evidence across platforms", async (
   for (const label of ["WebView2", "Chromium Embedded Framework", "turning off the screen"]) {
     await expect(page.locator("table")).toContainText(label)
   }
+})
+
+test("Classic kiosk evidence stays with its edition", async ({page}) => {
+  await page.goto("./#compare?ids=sitekiosk-classic,sitekiosk-online,kioware-classic,kioware")
+  const table = page.locator("table")
+  for (const label of ["September 15, 2026", "December 31, 2030", "Internet Explorer", "WebView2"]) {
+    await expect(table).toContainText(label)
+  }
+  await page.goto("./#resource/kioware-classic")
+  await expect(page.locator("main")).toContainText("Historical")
+  await expect(page.locator("main")).toContainText("7.6.0")
 })

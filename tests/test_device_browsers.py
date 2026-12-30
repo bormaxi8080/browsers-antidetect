@@ -315,3 +315,14 @@ class DeviceBrowserTests(unittest.TestCase):
             self.assertEqual(engines(key, "Android"), {"Android WebView"})
         for platform in ("Android", "iOS", "iPadOS"):
             self.assertEqual(engines("surefox", platform), {None})
+
+    def test_classic_editions_keep_support_and_engine_evidence_separate(self):
+        site = self.rows["sitekiosk-classic"]
+        self.assertEqual(site["status"], "retirement-announced")
+        self.assertIn("2030", site["details"]["summary"])
+        self.assertEqual(site["icon"]["artwork"], "provider")
+        self.assertEqual(self.rows["kioware-classic"]["engine"], "Internet Explorer")
+        self.assertEqual(self.rows["kioware-classic"]["details"]["lifecycle"], ["Historical"])
+        for current in ("sitekiosk-online", "kioware"):
+            self.assertEqual(self.rows[current]["status"], "listed")
+            self.assertNotIn("lifecycle", self.rows[current]["details"])

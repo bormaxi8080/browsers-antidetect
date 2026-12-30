@@ -2835,3 +2835,81 @@
     integration: Installable
     kioskType: Dedicated app
     sessionControl: Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
+- id: sitekiosk-classic
+  name: SiteKiosk Classic
+  category: Kiosk Browsers
+  website: https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/
+  github: null
+  engine: Platform and skin dependent
+  license: null
+  status: retirement-announced
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: SiteKiosk
+    summary: The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android uses the system WebView. New Android sales ended on September 15, 2026. Windows support ends on December
+      31, 2030.
+    channels:
+    - Windows standalone
+    - Android legacy installations
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium (Chrome skin)
+      javascript: V8
+    - platforms:
+      - Windows
+      engine: Internet Explorer (historical)
+      javascript: null
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    sources:
+    - https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/
+    - https://www.sitekiosk.com/eu/sitekiosk-classic-android-version-history/
+    - https://www.sitekiosk.com/eu/news/sitekiosk-classic-pricing-portfolio-adjustments-2026/
+    - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26351
+    - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25910
+    - https://www.sitekiosk.com/eu/software-downloads/
+    deviceFamily: Standalone kiosk terminals
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: For the Windows Chrome skin, support documents logout through the logout button or screensaver activation. Closing a window alone may leave session data.
+    releases: https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/
+- id: kioware-classic
+  name: KioWare Classic for Windows
+  category: Kiosk Browsers
+  website: https://www.kioware.com/new_releases_of_kioware_for_android__classic/
+  github: null
+  engine: Internet Explorer
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Analytical Design Solutions, Inc.
+    summary: The original Internet Explorer editions became KioWare Classic. The vendor documented version 7.6.0 for Basic and Full in 2017. KioWare for Windows 8.0 introduced a separate Chromium line.
+    channels:
+    - Classic Lite
+    - Classic Basic
+    - Classic Full
+    variants:
+    - platforms:
+      - Windows
+      engine: Internet Explorer
+      javascript: null
+    sources:
+    - https://www.kioware.com/new_releases_of_kioware_for_android__classic/
+    - https://account.kioware.com/news.aspx?nid=228
+    - https://account.kioware.com/examples.aspx?id=6
+    deviceFamily: Windows kiosk terminals
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: Check the installed Classic configuration for timeout and site data removal. The newer Windows client and the Android app use different browser components.
+    lifecycle:
+    - Historical
+    supportSource: https://www.kioware.com/new_releases_of_kioware_for_android__classic/
+    supportNote: This profile covers the historical Internet Explorer product line. The final support date is unconfirmed.

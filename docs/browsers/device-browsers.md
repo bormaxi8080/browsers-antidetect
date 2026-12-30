@@ -552,6 +552,10 @@ Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser r
 
 ## Kiosk Browsers
 
+[Compare current and Classic clients](https://browsers.osintech.dev/#compare?ids=sitekiosk-classic,sitekiosk-online,kioware-classic,kioware)
+
+Check the edition before applying a vendor notice. SiteKiosk lists separate dates for Android sales and Windows support. KioWare renamed its Internet Explorer line Classic when it introduced a separate Windows product based on Chromium.
+
 [Compare SiteKiosk Online, KioWare and SureFox](https://browsers.osintech.dev/#compare?ids=sitekiosk-online,kioware,surefox)
 
 Check the client platform first. SiteKiosk Online offers an engine choice on Windows. KioWare documents different browser components for Windows and Android. SureFox has separate settings for inactivity and clearing data. These are vendor descriptions. The actual result depends on the deployed configuration.
@@ -631,6 +635,18 @@ KioWare restricts access to the desktop and browser. The vendor identifies Chrom
 SureFox limits browsing to approved websites on Android, iPhone and iPad. Operators can restrict navigation and control how a visitor session ends. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
 
 [Source 1](https://docs.42gears.com/v2/surefox-android/introduction/) · [Source 2](https://play.google.com/store/apps/details?id=com.gears42.surefox) · [Source 3](https://docs.42gears.com/v2/surefox-android/configure-surefox-settings/configure-browser-preferences/idle-timeout) · [Source 4](https://docs.42gears.com/v2/surefox-ios/introduction) · [Source 5](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) · [Source 6](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828)
+
+### SiteKiosk Classic
+
+The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android uses the system WebView. New Android sales ended on September 15, 2026. Windows support ends on December 31, 2030. For the Windows Chrome skin, support documents logout through the logout button or screensaver activation. Closing a window alone may leave session data.
+
+[Source 1](https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/) · [Source 2](https://www.sitekiosk.com/eu/sitekiosk-classic-android-version-history/) · [Source 3](https://www.sitekiosk.com/eu/news/sitekiosk-classic-pricing-portfolio-adjustments-2026/) · [Source 4](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26351) · [Source 5](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25910) · [Source 6](https://www.sitekiosk.com/eu/software-downloads/)
+
+### KioWare Classic for Windows
+
+The original Internet Explorer editions became KioWare Classic. The vendor documented version 7.6.0 for Basic and Full in 2017. KioWare for Windows 8.0 introduced a separate Chromium line. Check the installed Classic configuration for timeout and site data removal. The newer Windows client and the Android app use different browser components.
+
+[Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
 ## Embedded Runtimes
 
