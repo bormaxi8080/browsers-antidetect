@@ -431,3 +431,5 @@ The 30 extension icons introduced in 1.95.0 use the largest PNG supplied by each
 Version 1.96.0 uses original project site icons and project account marks. BrowserGym, Chrome DevTools MCP, the Playwright binding, Selenium Grid, Cloudflare Browser Run, BrowserStack Automate, Sauce Labs Selenium and Vitest Browser Mode use provider or parent marks. Their metadata preserves this distinction.
 
 The Robot Framework Browser SVG has trailing spaces removed. Its shapes and colors are unchanged.
+
+Publication marks identify a venue or source. Papers from the same venue share one file. The PET Symposium avatar comes from the [official account](https://infosec.exchange/@PET_Symposium) linked from the [proceedings](https://petsymposium.org/popets/2026/). W3C, USENIX, RFC Editor and the NIST index use their original site icons. The NIST mark identifies the hosting index only.

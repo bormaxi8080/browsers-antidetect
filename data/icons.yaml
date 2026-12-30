@@ -38,12 +38,9 @@ topics:
   openwpm: microscope
   assessing-web-fingerprinting-risk-www-2024: graduation-cap
   beyond-the-crawl-www-2025: book-open
-  fp-scanner-usenix-security-2018: file-search
   fp-stalker-2018: book-text
   mozilla-fingerprinting-in-the-wild-2026: chart-column
-  state-of-the-krawlers-usenix-security-2024: scroll-text
   taming-the-shape-shifter-2020: graduation-cap
-  w3c-mitigating-browser-fingerprinting-in-web-specifications: file-check
 logos:
   hyperagent:
     format: svg
@@ -3646,3 +3643,98 @@ logos:
     usage: identification
     plate: light
     note: Original mark from the project website or official project account.
+  popets-2026-0020: &pets
+    format: jpg
+    source: https://media.infosec.exchange/infosec.exchange/accounts/avatars/109/362/506/087/554/223/original/a5fdda254a27de18.jpeg
+    reviewed: '2026-12-30'
+    sha256: 8c36161f1b33c8287c6ec0767e7cf207743d626a7013579a4adc93a1ef0cccfb
+    usage: identification
+    plate: light
+    artwork: venue
+    asset: pets
+    note: PET Symposium account linked by the proceedings website.
+  popets-2026-0027: *pets
+  popets-2026-0039: *pets
+  popets-2026-0054: *pets
+  popets-2026-0102: *pets
+  popets-2026-0122: *pets
+  popets-2026-0140: *pets
+  popets-2025-0007: *pets
+  popets-2025-0038: *pets
+  popets-2025-0138: *pets
+  popets-2025-0155: *pets
+  popets-2025-0158: *pets
+  popets-2024-0002: *pets
+  popets-2024-0011: *pets
+  popets-2024-0012: *pets
+  popets-2024-0048: *pets
+  popets-2024-0086: *pets
+  popets-2024-0092: *pets
+  popets-2024-0093: *pets
+  popets-2024-0125: *pets
+  popets-2023-0002: *pets
+  popets-2023-0003: *pets
+  popets-2023-0051: *pets
+  popets-2023-0112: *pets
+  popets-2022-0012: *pets
+  popets-2022-0030: *pets
+  popets-2022-0040: *pets
+  popets-2022-0046: *pets
+  popets-2022-0056: *pets
+  popets-2022-0063: *pets
+  popets-2022-0082: *pets
+  popets-2022-0096: *pets
+  popets-2021-0004: *pets
+  popets-2021-0049: *pets
+  popets-2021-0082: *pets
+  popets-2020-0016: *pets
+  popets-2020-0038: *pets
+  popets-2020-0041: *pets
+  popets-2020-0070: *pets
+  popets-2019-0023: *pets
+  popets-2019-0046: *pets
+  popets-2023-0073: *pets
+  w3c-mitigating-browser-fingerprinting-in-web-specifications: &w3c
+    format: ico
+    source: https://www.w3.org/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 1838f0e6ed15ed21a9b999553077f43c170fe1450cbfc55f097ec1c434b6a349
+    usage: identification
+    plate: light
+    artwork: venue
+    asset: w3c
+    note: W3C publication.
+  w3c-webarch: *w3c
+  rdfa-core: *w3c
+  ethical-web-principles: *w3c
+  fp-scanner-usenix-security-2018: &usenix
+    format: ico
+    source: https://www.usenix.org/themes/motherboard/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: cfe6241270287fe8479959849932effff789ae7a5ed8e09dac8ba8330a731b89
+    usage: identification
+    plate: light
+    artwork: venue
+    asset: usenix
+    note: USENIX conference.
+  state-of-the-krawlers-usenix-security-2024: *usenix
+  tls-browser-study: &nist
+    format: ico
+    source: https://www.nist.gov/themes/custom/nist_www/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 78eacb1a528cb29d29a908dec235826144799489ac4101848bb0686e38558655
+    usage: identification
+    plate: light
+    artwork: venue
+    asset: nist
+    note: NIST publication index.
+  rfc7089: &rfc-editor
+    format: png
+    source: https://www.rfc-editor.org/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 25a32df301e7211776728bebf1583b019bbf979fe48f41fed6f2f9ac92a95798
+    usage: identification
+    plate: light
+    artwork: venue
+    asset: rfc-editor
+    note: RFC Editor publication.

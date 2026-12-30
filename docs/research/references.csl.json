@@ -1,0 +1,2160 @@
+[
+  {
+    "id": "w3c-webarch",
+    "type": "document",
+    "title": "Architecture of the World Wide Web, Volume One",
+    "editor": [
+      {
+        "family": "Jacobs",
+        "given": "Ian"
+      },
+      {
+        "family": "Walsh",
+        "given": "Norman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "publisher": "W3C Recommendation",
+    "URL": "https://www.w3.org/TR/webarch/",
+    "abstract": "How are resource identity and representation related? A resource can have several representations under one identifier.",
+    "keyword": "architecture"
+  },
+  {
+    "id": "rfc7089",
+    "type": "report",
+    "title": "HTTP Framework for Time-Based Access to Resource States -- Memento",
+    "author": [
+      {
+        "family": "Van de Sompel",
+        "given": "Herbert"
+      },
+      {
+        "family": "Nelson",
+        "given": "Michael"
+      },
+      {
+        "family": "Sanderson",
+        "given": "Robert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "publisher": "RFC Editor",
+    "URL": "https://www.rfc-editor.org/rfc/rfc7089.html",
+    "abstract": "How can a client request an earlier state of a web resource? The framework describes discovery of prior representations and their capture times.",
+    "keyword": "archiving",
+    "number": "RFC 7089",
+    "DOI": "10.17487/RFC7089"
+  },
+  {
+    "id": "rdfa-core",
+    "type": "document",
+    "title": "RDFa Core 1.1 - Third Edition",
+    "editor": [
+      {
+        "family": "Adida",
+        "given": "Ben"
+      },
+      {
+        "family": "Birbeck",
+        "given": "Mark"
+      },
+      {
+        "family": "McCarron",
+        "given": "Shane"
+      },
+      {
+        "family": "Herman",
+        "given": "Ivan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "publisher": "W3C Recommendation",
+    "URL": "https://www.w3.org/TR/rdfa-core/",
+    "abstract": "How can a reader interpret data embedded in markup? The processing model describes how document context determines extracted statements.",
+    "keyword": "web extraction"
+  },
+  {
+    "id": "fp-scanner-usenix-security-2018",
+    "type": "paper-conference",
+    "title": "Fp-Scanner: The Privacy Implications of Browser Fingerprint Inconsistencies",
+    "author": [
+      {
+        "family": "Vastel",
+        "given": "Antoine"
+      },
+      {
+        "family": "Laperdrix",
+        "given": "Pierre"
+      },
+      {
+        "family": "Rudametkin",
+        "given": "Walter"
+      },
+      {
+        "family": "Rouvoy",
+        "given": "Romain"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "27th USENIX Security Symposium",
+    "URL": "https://www.usenix.org/conference/usenixsecurity18/presentation/vastel",
+    "abstract": "Do privacy measures change the consistency of browser observations? Changes intended to improve privacy can produce discrepancies between related observations.",
+    "keyword": "privacy, measurement validity"
+  },
+  {
+    "id": "fp-stalker-2018",
+    "type": "paper-conference",
+    "title": "FP-STALKER: Tracking Browser Fingerprint Evolutions",
+    "author": [
+      {
+        "family": "Vastel",
+        "given": "Antoine"
+      },
+      {
+        "family": "Laperdrix",
+        "given": "Pierre"
+      },
+      {
+        "family": "Rudametkin",
+        "given": "Walter"
+      },
+      {
+        "family": "Rouvoy",
+        "given": "Romain"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "IEEE Symposium on Security and Privacy",
+    "URL": "https://ieeexplore.ieee.org/document/8418634/",
+    "abstract": "How stable is recognition over repeated visits? Repeated observations of the same instances show why a single snapshot cannot describe changes across visits.",
+    "keyword": "stability, longitudinal studies",
+    "DOI": "10.1109/SP.2018.00008"
+  },
+  {
+    "id": "popets-2019-0023",
+    "type": "article-journal",
+    "title": "4 Years of EU Cookie Law: Results and Lessons Learned",
+    "author": [
+      {
+        "family": "Trevisan",
+        "given": "Martino"
+      },
+      {
+        "family": "Traverso",
+        "given": "Stefano"
+      },
+      {
+        "family": "Bassi",
+        "given": "Eleonora"
+      },
+      {
+        "family": "Mellia",
+        "given": "Marco"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2019/popets-2019-0023.php",
+    "abstract": "How closely did banner deployment follow consent practices? The study found frequent discrepancies between notices and cookie placement.",
+    "keyword": "cookies",
+    "volume": "2019",
+    "issue": "2",
+    "page": "126-145",
+    "DOI": "10.2478/popets-2019-0023"
+  },
+  {
+    "id": "popets-2019-0046",
+    "type": "article-journal",
+    "title": "A QUIC Look at Web Tracking",
+    "author": [
+      {
+        "family": "Sy",
+        "given": "Erik"
+      },
+      {
+        "family": "Burkert",
+        "given": "Christian"
+      },
+      {
+        "family": "Federrath",
+        "given": "Hannes"
+      },
+      {
+        "family": "Fischer",
+        "given": "Mathias"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2019/popets-2019-0046.php",
+    "abstract": "Can transport state persist across web connections? A browser restart limited persistence in the tested implementations.",
+    "keyword": "transport",
+    "volume": "2019",
+    "issue": "3",
+    "page": "255-266",
+    "DOI": "10.2478/popets-2019-0046"
+  },
+  {
+    "id": "tls-browser-study",
+    "type": "paper-conference",
+    "title": "Browser fingerprinting using combinatorial sequence testing",
+    "author": [
+      {
+        "family": "Garn",
+        "given": "Bernhard"
+      },
+      {
+        "family": "Simos",
+        "given": "Dimitris E."
+      },
+      {
+        "family": "Zauner",
+        "given": "Stefan"
+      },
+      {
+        "family": "Kuhn",
+        "given": "Rick"
+      },
+      {
+        "family": "Kacker",
+        "given": "Raghu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Hot Topics in the Science of Security",
+    "URL": "https://www.nist.gov/publications/browser-fingerprinting-using-combinatorial-sequence-testing",
+    "abstract": "Can browser behavior vary during transport negotiation? The authors observed differences between the tested clients.",
+    "keyword": "TLS fingerprinting",
+    "DOI": "10.1145/3314058.3314062"
+  },
+  {
+    "id": "popets-2020-0016",
+    "type": "article-journal",
+    "title": "A Comparative Measurement Study of Web Tracking on Mobile and Desktop Environments",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "Zhiju"
+      },
+      {
+        "family": "Yue",
+        "given": "Chuan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2020/popets-2020-0016.php",
+    "abstract": "Can desktop measurements stand in for mobile visits? Mobile-specific trackers contributed to different exposure patterns.",
+    "keyword": "mobile",
+    "volume": "2020",
+    "issue": "2",
+    "page": "24-44",
+    "DOI": "10.2478/popets-2020-0016"
+  },
+  {
+    "id": "popets-2020-0038",
+    "type": "article-journal",
+    "title": "Missed by Filter Lists: Detecting Unknown Third-Party Trackers with Invisible Pixels",
+    "author": [
+      {
+        "family": "fouad",
+        "given": "Imane"
+      },
+      {
+        "family": "Bielova",
+        "given": "Nataliia"
+      },
+      {
+        "family": "Legout",
+        "given": "Arnaud"
+      },
+      {
+        "family": "Sarafijanovic-Djukic",
+        "given": "Natasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2020/popets-2020-0038.php",
+    "abstract": "Do popular lists cover tracking pixels? Even combined lists missed tracking requests.",
+    "keyword": "tracking",
+    "volume": "2020",
+    "issue": "2",
+    "page": "499-518",
+    "DOI": "10.2478/popets-2020-0038"
+  },
+  {
+    "id": "popets-2020-0041",
+    "type": "article-journal",
+    "title": "Long-Term Observation on Browser Fingerprinting: Users’ Trackability and Perspective",
+    "author": [
+      {
+        "family": "Pugliese",
+        "given": "Gaston"
+      },
+      {
+        "family": "Riess",
+        "given": "Christian"
+      },
+      {
+        "family": "Gassmann",
+        "given": "Freya"
+      },
+      {
+        "family": "Benenson",
+        "given": "Zinaida"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2020/popets-2020-0041.php",
+    "abstract": "How does one person’s use of multiple devices affect measurement? The authors derived different feature sets for mobile and desktop analysis.",
+    "keyword": "fingerprinting",
+    "volume": "2020",
+    "issue": "2",
+    "page": "558-577",
+    "DOI": "10.2478/popets-2020-0041"
+  },
+  {
+    "id": "popets-2020-0070",
+    "type": "article-journal",
+    "title": "No boundaries: data exfiltration by third parties embedded on web pages",
+    "author": [
+      {
+        "family": "Acar",
+        "given": "Gunes"
+      },
+      {
+        "family": "Englehardt",
+        "given": "Steven"
+      },
+      {
+        "family": "Narayanan",
+        "given": "Arvind"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2020/popets-2020-0070.php",
+    "abstract": "Which embedded parties receive page data? Some third parties collected extensive page content.",
+    "keyword": "tracking",
+    "volume": "2020",
+    "issue": "4",
+    "page": "220-238",
+    "DOI": "10.2478/popets-2020-0070"
+  },
+  {
+    "id": "taming-the-shape-shifter-2020",
+    "type": "paper-conference",
+    "title": "Short Paper - Taming the Shape Shifter: Detecting Anti-fingerprinting Browsers",
+    "author": [
+      {
+        "family": "Azad",
+        "given": "Babak Amin"
+      },
+      {
+        "family": "Starov",
+        "given": "Oleksii"
+      },
+      {
+        "family": "Laperdrix",
+        "given": "Pierre"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "DIMVA",
+    "URL": "https://researchconnect.stonybrook.edu/en/publications/short-paper-taming-the-shape-shifter-detecting-anti-fingerprintin/",
+    "abstract": "How should claims about specialized browsers be evaluated? A comparison of four historical products illustrates why claims need version-specific evidence.",
+    "keyword": "historical comparisons, privacy",
+    "DOI": "10.1007/978-3-030-52683-2_8"
+  },
+  {
+    "id": "popets-2021-0004",
+    "type": "article-journal",
+    "title": "Unveiling Web Fingerprinting in the Wild Via Code Mining and Machine Learning",
+    "author": [
+      {
+        "family": "Rizzo",
+        "given": "Valentino"
+      },
+      {
+        "family": "Traverso",
+        "given": "Stefano"
+      },
+      {
+        "family": "Mellia",
+        "given": "Marco"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2021/popets-2021-0004.php",
+    "abstract": "Which fingerprinting services are absent from block lists? Many identified services were absent from popular blocking lists.",
+    "keyword": "fingerprinting",
+    "volume": "2021",
+    "issue": "1",
+    "page": "43-63",
+    "DOI": "10.2478/popets-2021-0004"
+  },
+  {
+    "id": "popets-2021-0049",
+    "type": "article-journal",
+    "title": "Awareness, Adoption, and Misconceptions of Web Privacy Tools",
+    "author": [
+      {
+        "family": "Story",
+        "given": "Peter"
+      },
+      {
+        "family": "Smullen",
+        "given": "Daniel"
+      },
+      {
+        "family": "Yao",
+        "given": "Yaxing"
+      },
+      {
+        "family": "Acquisti",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Cranor",
+        "given": "Lorrie Faith"
+      },
+      {
+        "family": "Sadeh",
+        "given": "Norman"
+      },
+      {
+        "family": "Schaub",
+        "given": "Florian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2021/popets-2021-0049.php",
+    "abstract": "What protection do users expect from privacy tools? Participants sometimes expected broader protection than tools offered.",
+    "keyword": "usability",
+    "volume": "2021",
+    "issue": "3",
+    "page": "308-333",
+    "DOI": "10.2478/popets-2021-0049"
+  },
+  {
+    "id": "popets-2021-0082",
+    "type": "article-journal",
+    "title": "Managing Potentially Intrusive Practices in the Browser: A User-Centered Perspective",
+    "author": [
+      {
+        "family": "Smullen",
+        "given": "Daniel"
+      },
+      {
+        "family": "Yao",
+        "given": "Yaxing"
+      },
+      {
+        "family": "Feng",
+        "given": "Yuanyuan"
+      },
+      {
+        "family": "Sadeh",
+        "given": "Norman"
+      },
+      {
+        "family": "Edelstein",
+        "given": "Arthur"
+      },
+      {
+        "family": "Weiss",
+        "given": "Rebecca"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2021/popets-2021-0082.php",
+    "abstract": "Where should a browser place privacy decisions? Context-specific choices reduced the burden of permissive defaults.",
+    "keyword": "usability",
+    "volume": "2021",
+    "issue": "4",
+    "page": "500-527",
+    "DOI": "10.2478/popets-2021-0082"
+  },
+  {
+    "id": "popets-2022-0012",
+    "type": "article-journal",
+    "title": "OmniCrawl: Comprehensive Measurement of Web Tracking With Real Desktop and Mobile Browsers",
+    "author": [
+      {
+        "family": "Cassel",
+        "given": "Darion"
+      },
+      {
+        "family": "Lin",
+        "given": "Su-Chin"
+      },
+      {
+        "family": "Buraggina",
+        "given": "Alessio"
+      },
+      {
+        "family": "Wang",
+        "given": "William"
+      },
+      {
+        "family": "Zhang",
+        "given": "Andrew"
+      },
+      {
+        "family": "Bauer",
+        "given": "Lujo"
+      },
+      {
+        "family": "Hsiao",
+        "given": "Hsu-Chun"
+      },
+      {
+        "family": "Jia",
+        "given": "Limin"
+      },
+      {
+        "family": "Libert",
+        "given": "Timothy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0012.php",
+    "abstract": "Do simulated clients reproduce real browsing conditions? Some automated configurations elicited different website behavior.",
+    "keyword": "reproducibility",
+    "volume": "2022",
+    "issue": "1",
+    "page": "227-252",
+    "DOI": "10.2478/popets-2022-0012"
+  },
+  {
+    "id": "popets-2022-0030",
+    "type": "article-journal",
+    "title": "Setting the Bar Low: Are Websites Complying With the Minimum Requirements of the CCPA?",
+    "author": [
+      {
+        "family": "Van Nortwick",
+        "given": "Maggie"
+      },
+      {
+        "family": "Wilson",
+        "given": "Christo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0030.php",
+    "abstract": "How consistently can visitors find a sale opt-out link? The study documents variation in opt-out presentation and adoption.",
+    "keyword": "measurement",
+    "volume": "2022",
+    "issue": "1",
+    "page": "608-628",
+    "DOI": "10.2478/popets-2022-0030"
+  },
+  {
+    "id": "popets-2022-0040",
+    "type": "article-journal",
+    "title": "Increasing Adoption of Tor Browser Using Informational and Planning Nudges",
+    "author": [
+      {
+        "family": "Story",
+        "given": "Peter"
+      },
+      {
+        "family": "Smullen",
+        "given": "Daniel"
+      },
+      {
+        "family": "Chen",
+        "given": "Rex"
+      },
+      {
+        "family": "Yao",
+        "given": "Yaxing"
+      },
+      {
+        "family": "Acquisti",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Cranor",
+        "given": "Lorrie Faith"
+      },
+      {
+        "family": "Sadeh",
+        "given": "Norman"
+      },
+      {
+        "family": "Schaub",
+        "given": "Florian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0040.php",
+    "abstract": "Does planning help people adopt a privacy browser? The reported increase from coping plans was shorter-lived.",
+    "keyword": "usability",
+    "volume": "2022",
+    "issue": "2",
+    "page": "152-183",
+    "DOI": "10.2478/popets-2022-0040"
+  },
+  {
+    "id": "popets-2022-0046",
+    "type": "article-journal",
+    "title": "Checking Websites’ GDPR Consent Compliance for Marketing Emails",
+    "author": [
+      {
+        "family": "Kubíček",
+        "given": "Karel"
+      },
+      {
+        "family": "Merane",
+        "given": "Jakob"
+      },
+      {
+        "family": "Cotrini",
+        "given": "Carlos"
+      },
+      {
+        "family": "Stremitzer",
+        "given": "Alexander"
+      },
+      {
+        "family": "Bechtold",
+        "given": "Stefan"
+      },
+      {
+        "family": "Basin",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0046.php",
+    "abstract": "How do sign-up forms and subsequent messages differ? The researchers flagged potential problems at both stages.",
+    "keyword": "cookies",
+    "volume": "2022",
+    "issue": "2",
+    "page": "282-303",
+    "DOI": "10.2478/popets-2022-0046"
+  },
+  {
+    "id": "popets-2022-0056",
+    "type": "article-journal",
+    "title": "FP-Radar: Longitudinal Measurement and Early Detection of Browser Fingerprinting",
+    "author": [
+      {
+        "family": "Bahrami",
+        "given": "Pouneh Nikkhah"
+      },
+      {
+        "family": "Iqbal",
+        "given": "Umar"
+      },
+      {
+        "family": "Shafiq",
+        "given": "Zubair"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0056.php",
+    "abstract": "Can longitudinal measurement reveal changes in API use? The authors identified previously overlooked API use.",
+    "keyword": "fingerprinting",
+    "volume": "2022",
+    "issue": "2",
+    "page": "557-577",
+    "DOI": "10.2478/popets-2022-0056"
+  },
+  {
+    "id": "popets-2022-0063",
+    "type": "article-journal",
+    "title": "My Cookie is a phoenix: detection, measurement, and lawfulness of cookie respawning with browser fingerprinting",
+    "author": [
+      {
+        "family": "Fouad",
+        "given": "Imane"
+      },
+      {
+        "family": "Santos",
+        "given": "Cristiana"
+      },
+      {
+        "family": "Legout",
+        "given": "Arnaud"
+      },
+      {
+        "family": "Bielova",
+        "given": "Nataliia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0063.php",
+    "abstract": "How often do deleted cookies return in a browser-dependent form? The authors attributed recurrence to browser features on 150 sites.",
+    "keyword": "cookies",
+    "volume": "2022",
+    "issue": "3",
+    "page": "79-98",
+    "DOI": "10.56553/popets-2022-0063"
+  },
+  {
+    "id": "popets-2022-0082",
+    "type": "article-journal",
+    "title": "On dark patterns and manipulation of website publishers by CMPs",
+    "author": [
+      {
+        "family": "Toth",
+        "given": "Michael"
+      },
+      {
+        "family": "Bielova",
+        "given": "Nataliia"
+      },
+      {
+        "family": "Roca",
+        "given": "Vincent"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0082.php",
+    "abstract": "How do design choices affect site publishers? Some interfaces steered publishers toward particular defaults.",
+    "keyword": "cookies",
+    "volume": "2022",
+    "issue": "3",
+    "page": "478-497",
+    "DOI": "10.56553/popets-2022-0082"
+  },
+  {
+    "id": "popets-2022-0096",
+    "type": "article-journal",
+    "title": "Blocked or Broken? Automatically Detecting When Privacy Interventions Break Websites",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Michael"
+      },
+      {
+        "family": "Snyder",
+        "given": "Peter"
+      },
+      {
+        "family": "Haller",
+        "given": "Moritz"
+      },
+      {
+        "family": "Livshits",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Stefan",
+        "given": "Deian"
+      },
+      {
+        "family": "Haddadi",
+        "given": "Hamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2022/popets-2022-0096.php",
+    "abstract": "Can compatibility problems be flagged before a filter change ships? Behavioral indicators helped predict breakage.",
+    "keyword": "reproducibility",
+    "volume": "2022",
+    "issue": "4",
+    "page": "6-23",
+    "DOI": "10.56553/popets-2022-0096"
+  },
+  {
+    "id": "popets-2023-0002",
+    "type": "article-journal",
+    "title": "Privacy Rarely Considered: Exploring Considerations in the Adoption of Third-Party Services by Websites",
+    "author": [
+      {
+        "family": "Utz",
+        "given": "Christine"
+      },
+      {
+        "family": "Amft",
+        "given": "Sabrina"
+      },
+      {
+        "family": "Degeling",
+        "given": "Martin"
+      },
+      {
+        "family": "Holz",
+        "given": "Thorsten"
+      },
+      {
+        "family": "Fahl",
+        "given": "Sascha"
+      },
+      {
+        "family": "Schaub",
+        "given": "Florian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2023/popets-2023-0002.php",
+    "abstract": "How do site maintainers consider visitor privacy? Formal requirements influenced when teams considered privacy.",
+    "keyword": "research ethics",
+    "volume": "2023",
+    "issue": "1",
+    "page": "5-28",
+    "DOI": "10.56553/popets-2023-0002"
+  },
+  {
+    "id": "popets-2023-0003",
+    "type": "article-journal",
+    "title": "Not Your Average App: A Large-scale Privacy Analysis of Android Browsers",
+    "author": [
+      {
+        "family": "Pradeep",
+        "given": "Amogh"
+      },
+      {
+        "family": "Feal",
+        "given": "Álvaro"
+      },
+      {
+        "family": "Gamba",
+        "given": "Julien"
+      },
+      {
+        "family": "Rao",
+        "given": "Ashwin"
+      },
+      {
+        "family": "Lindorfer",
+        "given": "Martina"
+      },
+      {
+        "family": "Vallina-Rodriguez",
+        "given": "Narseo"
+      },
+      {
+        "family": "Choffnes",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2023/popets-2023-0003.php",
+    "abstract": "What can app-level tests miss about browsing data? The authors observed disclosure of identifiers in some tested apps.",
+    "keyword": "mobile",
+    "volume": "2023",
+    "issue": "1",
+    "page": "29-46",
+    "DOI": "10.56553/popets-2023-0003"
+  },
+  {
+    "id": "popets-2023-0051",
+    "type": "article-journal",
+    "title": "How Website Owners Face Privacy Issues: Thematic Analysis of Responses from a Covert Notification Study Reveals Diverse Circumstances and Challenges",
+    "author": [
+      {
+        "family": "Stöver",
+        "given": "Alina"
+      },
+      {
+        "family": "Gerber",
+        "given": "Nina"
+      },
+      {
+        "family": "Pridöhl",
+        "given": "Henning"
+      },
+      {
+        "family": "Maass",
+        "given": "Max"
+      },
+      {
+        "family": "Bretthauer",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Spiecker gen. Döhmann",
+        "given": "Indra"
+      },
+      {
+        "family": "Hollick",
+        "given": "Matthias"
+      },
+      {
+        "family": "Herrmann",
+        "given": "Dominik"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2023/popets-2023-0051.php",
+    "abstract": "What makes privacy remediation difficult? Knowledge gaps and coordination delays complicated fixes.",
+    "keyword": "research ethics",
+    "volume": "2023",
+    "issue": "2",
+    "page": "251-264",
+    "DOI": "10.56553/popets-2023-0051"
+  },
+  {
+    "id": "popets-2023-0073",
+    "type": "article-journal",
+    "title": "CERTainty: Detecting DNS Manipulation at Scale using TLS Certificates",
+    "author": [
+      {
+        "family": "Tsai",
+        "given": "Elisa"
+      },
+      {
+        "family": "Kumar",
+        "given": "Deepak"
+      },
+      {
+        "family": "Sundara Raman",
+        "given": "Ram"
+      },
+      {
+        "family": "Li",
+        "given": "Gavin"
+      },
+      {
+        "family": "Eiger",
+        "given": "Yael"
+      },
+      {
+        "family": "Ensafi",
+        "given": "Roya"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2023/popets-2023-0073.php",
+    "abstract": "Can certificates help interpret anomalous DNS results? The authors distinguished additional clusters of blocking pages.",
+    "keyword": "transport",
+    "volume": "2023",
+    "issue": "3",
+    "page": "122-137",
+    "DOI": "10.56553/popets-2023-0073"
+  },
+  {
+    "id": "popets-2023-0112",
+    "type": "article-journal",
+    "title": "Your DRM Can Watch You Too: Exploring the Privacy Implications of Browsers (mis)Implementations of Widevine EME",
+    "author": [
+      {
+        "family": "Patat",
+        "given": "Gwendal"
+      },
+      {
+        "family": "Sabt",
+        "given": "Mohamed"
+      },
+      {
+        "family": "Fouque",
+        "given": "Pierre-Alain"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2023/popets-2023-0112.php",
+    "abstract": "How do media components affect browser privacy boundaries? The study found implementation-dependent privacy differences.",
+    "keyword": "privacy",
+    "volume": "2023",
+    "issue": "4",
+    "page": "306-321",
+    "DOI": "10.56553/popets-2023-0112"
+  },
+  {
+    "id": "assessing-web-fingerprinting-risk-www-2024",
+    "type": "paper-conference",
+    "title": "Assessing Web Fingerprinting Risk",
+    "author": [
+      {
+        "family": "Bacis",
+        "given": "Enrico"
+      },
+      {
+        "family": "Bilogrevic",
+        "given": "Igor"
+      },
+      {
+        "family": "Busa-Fekete",
+        "given": "Robert"
+      },
+      {
+        "family": "Herath",
+        "given": "Asanka"
+      },
+      {
+        "family": "Sartori",
+        "given": "Antonio"
+      },
+      {
+        "family": "Syed",
+        "given": "Umar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "ACM Web Conference",
+    "URL": "https://research.google/pubs/assessing-web-fingerprinting-risk/",
+    "abstract": "How much identifying information do web features contribute together? The study uses observed web feature use and accounts for dependence among measurements when estimating information.",
+    "keyword": "entropy, telemetry",
+    "DOI": "10.1145/3589335.3648322"
+  },
+  {
+    "id": "ethical-web-principles",
+    "type": "document",
+    "title": "Ethical Web Principles",
+    "editor": [
+      {
+        "family": "Appelquist",
+        "given": "Daniel"
+      },
+      {
+        "family": "Beeman",
+        "given": "Hadley"
+      },
+      {
+        "family": "Guy",
+        "given": "Amy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "W3C Statement",
+    "URL": "https://www.w3.org/TR/ethical-web-principles/",
+    "abstract": "Whose interests should shape Web design? The statement prioritizes people affected by technology, including people outside its immediate user base.",
+    "keyword": "research ethics"
+  },
+  {
+    "id": "popets-2024-0002",
+    "type": "article-journal",
+    "title": "A Large-Scale Study of Cookie Banner Interaction Tools and their Impact on Users' Privacy",
+    "author": [
+      {
+        "family": "Demir",
+        "given": "Nurullah"
+      },
+      {
+        "family": "Urban",
+        "given": "Tobias"
+      },
+      {
+        "family": "Pohlmann",
+        "given": "Norbert"
+      },
+      {
+        "family": "Wressnegger",
+        "given": "Christian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0002.php",
+    "abstract": "Do automation tools implement equivalent choices? Identical preferences sometimes produced different cookie sets.",
+    "keyword": "cookies",
+    "volume": "2024",
+    "issue": "1",
+    "page": "5-20",
+    "DOI": "10.56553/popets-2024-0002"
+  },
+  {
+    "id": "popets-2024-0011",
+    "type": "article-journal",
+    "title": "Supporting Informed Choices about Browser Cookies: The Impact of Personalised Cookie Banners",
+    "author": [
+      {
+        "family": "Biselli",
+        "given": "Tom"
+      },
+      {
+        "family": "Utz",
+        "given": "Laura"
+      },
+      {
+        "family": "Reuter",
+        "given": "Christian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0011.php",
+    "abstract": "Can explanations adapt to prior knowledge? Tailored banners improved perceived usability.",
+    "keyword": "cookies",
+    "volume": "2024",
+    "issue": "1",
+    "page": "171-191",
+    "DOI": "10.56553/popets-2024-0011"
+  },
+  {
+    "id": "popets-2024-0012",
+    "type": "article-journal",
+    "title": "Block Cookies, Not Websites: Analysing Mental Models and Usability of the Privacy-Preserving Browser Extension CookieBlock",
+    "author": [
+      {
+        "family": "Schöni",
+        "given": "Lorin"
+      },
+      {
+        "family": "Kubicek",
+        "given": "Karel"
+      },
+      {
+        "family": "Zimmermann",
+        "given": "Verena"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0012.php",
+    "abstract": "Can users recover when cookie controls break a page? Eighteen participants needed assistance despite favorable usability scores.",
+    "keyword": "usability",
+    "volume": "2024",
+    "issue": "1",
+    "page": "192-216",
+    "DOI": "10.56553/popets-2024-0012"
+  },
+  {
+    "id": "popets-2024-0048",
+    "type": "article-journal",
+    "title": "Website Data Transparency in the Browser",
+    "author": [
+      {
+        "family": "Zimmeck",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Goldelman",
+        "given": "Daniel"
+      },
+      {
+        "family": "Kaplan",
+        "given": "Owen"
+      },
+      {
+        "family": "Brown",
+        "given": "Logan"
+      },
+      {
+        "family": "Casler",
+        "given": "Justin"
+      },
+      {
+        "family": "Jean-Charles",
+        "given": "Judeley"
+      },
+      {
+        "family": "Champeau",
+        "given": "Joe"
+      },
+      {
+        "family": "Harkous",
+        "given": "Hamza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0048.php",
+    "abstract": "Can an in-browser history explain data collection? Most participants found the interface useful.",
+    "keyword": "transparency",
+    "volume": "2024",
+    "issue": "2",
+    "page": "211-234",
+    "DOI": "10.56553/popets-2024-0048"
+  },
+  {
+    "id": "popets-2024-0086",
+    "type": "article-journal",
+    "title": "Client-side and Server-side Tracking on Meta: Effectiveness and Accuracy",
+    "author": [
+      {
+        "family": "El fraihi",
+        "given": "Asmaa"
+      },
+      {
+        "family": "Amieur",
+        "given": "Nardjes"
+      },
+      {
+        "family": "Rudametkin",
+        "given": "Walter"
+      },
+      {
+        "family": "Goga",
+        "given": "Oana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0086.php",
+    "abstract": "How often do server and browser measurements identify the correct profile? Server-side matches were less accurate than pixel matches in these tests.",
+    "keyword": "tracking",
+    "volume": "2024",
+    "issue": "3",
+    "page": "431-445",
+    "DOI": "10.56553/popets-2024-0086"
+  },
+  {
+    "id": "popets-2024-0092",
+    "type": "article-journal",
+    "title": "FP-tracer: Fine-grained Browser Fingerprinting Detection via Taint-tracking and Entropy-based Thresholds",
+    "author": [
+      {
+        "family": "Boussaha",
+        "given": "Soumaya"
+      },
+      {
+        "family": "Hock",
+        "given": "Lukas"
+      },
+      {
+        "family": "Bermejo",
+        "given": "Miguel"
+      },
+      {
+        "family": "Cuevas Rumin",
+        "given": "Ruben"
+      },
+      {
+        "family": "Cuevas Rumin",
+        "given": "Angel"
+      },
+      {
+        "family": "Klein",
+        "given": "David"
+      },
+      {
+        "family": "Johns",
+        "given": "Martin"
+      },
+      {
+        "family": "Compagna",
+        "given": "Luca"
+      },
+      {
+        "family": "Antonioli",
+        "given": "Daniele"
+      },
+      {
+        "family": "Barber",
+        "given": "Thomas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0092.php",
+    "abstract": "How often does identification span domains? Multiple domains participated in 38% of detected fingerprinting cases.",
+    "keyword": "fingerprinting",
+    "volume": "2024",
+    "issue": "3",
+    "page": "540-560",
+    "DOI": "10.56553/popets-2024-0092"
+  },
+  {
+    "id": "popets-2024-0093",
+    "type": "article-journal",
+    "title": "Crumbling Cookie Categories: Deconstructing Common Cookie Categories to Create Categories that People Understand",
+    "author": [
+      {
+        "family": "Jiwani",
+        "given": "Soha"
+      },
+      {
+        "family": "Sasheendran",
+        "given": "Rachna"
+      },
+      {
+        "family": "Abhyankar",
+        "given": "Adhishree"
+      },
+      {
+        "family": "Bouma-Sims",
+        "given": "Elijah"
+      },
+      {
+        "family": "Cranor",
+        "given": "Lorrie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0093.php",
+    "abstract": "Do category names help people choose? Participants struggled to distinguish categories even with revised labels.",
+    "keyword": "cookies",
+    "volume": "2024",
+    "issue": "3",
+    "page": "561-588",
+    "DOI": "10.56553/popets-2024-0093"
+  },
+  {
+    "id": "popets-2024-0125",
+    "type": "article-journal",
+    "title": "The Devil is in the Details: Detection, Measurement and Lawfulness of Server-Side Tracking on the Web",
+    "author": [
+      {
+        "family": "Fouad",
+        "given": "Imane"
+      },
+      {
+        "family": "Santos",
+        "given": "Cristiana"
+      },
+      {
+        "family": "Laperdrix",
+        "given": "Pierre"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2024/popets-2024-0125.php",
+    "abstract": "How does moving processing to a server affect observation? Some trackers became less visible behind server-side domains.",
+    "keyword": "tracking",
+    "volume": "2024",
+    "issue": "4",
+    "page": "450-465",
+    "DOI": "10.56553/popets-2024-0125"
+  },
+  {
+    "id": "state-of-the-krawlers-usenix-security-2024",
+    "type": "paper-conference",
+    "title": "SoK: State of the Krawlers – Evaluating the Effectiveness of Crawling Algorithms for Web Security Measurements",
+    "author": [
+      {
+        "family": "Stafeev",
+        "given": "Aleksei"
+      },
+      {
+        "family": "Pellegrino",
+        "given": "Giancarlo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "33rd USENIX Security Symposium",
+    "URL": "https://www.usenix.org/conference/usenixsecurity24/presentation/stafeev",
+    "abstract": "What does a crawler actually cover? Different coverage metrics capture different aspects of a crawl, including links and code.",
+    "keyword": "coverage, crawling"
+  },
+  {
+    "id": "beyond-the-crawl-www-2025",
+    "type": "paper-conference",
+    "title": "Beyond the Crawl: Unmasking Browser Fingerprinting in Real User Interactions",
+    "author": [
+      {
+        "family": "Annamalai",
+        "given": "Meenatchi Sundaram Muthu Selva"
+      },
+      {
+        "family": "De Cristofaro",
+        "given": "Emiliano"
+      },
+      {
+        "family": "Bilogrevic",
+        "given": "Igor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ACM Web Conference",
+    "URL": "https://research.google/pubs/beyond-the-crawl-unmasking-browser-fingerprinting-in-real-user-interactions/",
+    "abstract": "What do automated crawls miss in interactive browsing? User sessions exposed activity absent from the compared crawls. Interaction and page selection changed the observed sample.",
+    "keyword": "sampling, interaction",
+    "DOI": "10.1145/3696410.3714871"
+  },
+  {
+    "id": "popets-2025-0007",
+    "type": "article-journal",
+    "title": "Beyond the Request: Harnessing HTTP Response Headers for Cross-Browser Web Tracker Detection in an Imbalanced Setting",
+    "author": [
+      {
+        "family": "Rieder",
+        "given": "Wolf"
+      },
+      {
+        "family": "Raschke",
+        "given": "Philip"
+      },
+      {
+        "family": "Cory",
+        "given": "Thomas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2025/popets-2025-0007.php",
+    "abstract": "Can a tracker classifier transfer between browsers? Performance fell on Brave relative to Chrome and Firefox.",
+    "keyword": "measurement",
+    "volume": "2025",
+    "issue": "1",
+    "page": "100-117",
+    "DOI": "10.56553/popets-2025-0007"
+  },
+  {
+    "id": "popets-2025-0038",
+    "type": "article-journal",
+    "title": "How Unique is Whose Web Browser? The role of demographics in browser fingerprinting among US users",
+    "author": [
+      {
+        "family": "Berke",
+        "given": "Alex"
+      },
+      {
+        "family": "Ghazi",
+        "given": "Badih"
+      },
+      {
+        "family": "Bacis",
+        "given": "Enrico"
+      },
+      {
+        "family": "Kamath",
+        "given": "Pritish"
+      },
+      {
+        "family": "Kumar",
+        "given": "Ravi"
+      },
+      {
+        "family": "Lassonde",
+        "given": "Robin"
+      },
+      {
+        "family": "Manurangsi",
+        "given": "Pasin"
+      },
+      {
+        "family": "Syed",
+        "given": "Umar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2025/popets-2025-0038.php",
+    "abstract": "Who is represented in browser uniqueness studies? Risk estimates and willingness to share data varied across groups.",
+    "keyword": "fingerprinting",
+    "volume": "2025",
+    "issue": "1",
+    "page": "720-758",
+    "DOI": "10.56553/popets-2025-0038"
+  },
+  {
+    "id": "popets-2025-0138",
+    "type": "article-journal",
+    "title": "Intractable Cookie Crumbs: Unveiling the Nexus of Stateful Banner Interaction and Tracking Cookies",
+    "author": [
+      {
+        "family": "Rasaii",
+        "given": "Ali"
+      },
+      {
+        "family": "Dao",
+        "given": "Ha"
+      },
+      {
+        "family": "Feldmann",
+        "given": "Anja"
+      },
+      {
+        "family": "Javid",
+        "given": "Mohammadmahdi"
+      },
+      {
+        "family": "Gasser",
+        "given": "Oliver"
+      },
+      {
+        "family": "Gosain",
+        "given": "Devashish"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2025/popets-2025-0138.php",
+    "abstract": "Do cookie choices persist across visits? Later refusals could reduce persistent tracking further.",
+    "keyword": "cookies",
+    "volume": "2025",
+    "issue": "4",
+    "page": "429-445",
+    "DOI": "10.56553/popets-2025-0138"
+  },
+  {
+    "id": "popets-2025-0155",
+    "type": "article-journal",
+    "title": "Tracking Without Borders: Studying the Role of WebViews in Bridging Mobile and Web Tracking",
+    "author": [
+      {
+        "family": "Weerasekara",
+        "given": "Nipuna"
+      },
+      {
+        "family": "Moreno",
+        "given": "José Miguel"
+      },
+      {
+        "family": "Matic",
+        "given": "Srdjan"
+      },
+      {
+        "family": "Reardon",
+        "given": "Joel"
+      },
+      {
+        "family": "Tapiador",
+        "given": "Juan"
+      },
+      {
+        "family": "Vallina-Rodríguez",
+        "given": "Narseo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2025/popets-2025-0155.php",
+    "abstract": "Where does mobile app tracking meet web tracking? Some embedded content linked identifiers across app and web contexts.",
+    "keyword": "in-app browsers",
+    "volume": "2025",
+    "issue": "4",
+    "page": "745-762",
+    "DOI": "10.56553/popets-2025-0155"
+  },
+  {
+    "id": "popets-2025-0158",
+    "type": "article-journal",
+    "title": "Rethinking Fingerprinting: An Assessment of Behavior-based Methods at Scale and Implications for Web Tracking",
+    "author": [
+      {
+        "family": "Crichton",
+        "given": "Kyle"
+      },
+      {
+        "family": "Cranor",
+        "given": "Lorrie Faith"
+      },
+      {
+        "family": "Christin",
+        "given": "Nicolas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2025/popets-2025-0158.php",
+    "abstract": "Can browsing patterns persist across changes in device attributes? Combining signals improved classification in the evaluated population.",
+    "keyword": "fingerprinting",
+    "volume": "2025",
+    "issue": "4",
+    "page": "795-811",
+    "DOI": "10.56553/popets-2025-0158"
+  },
+  {
+    "id": "w3c-mitigating-browser-fingerprinting-in-web-specifications",
+    "type": "document",
+    "title": "Mitigating Browser Fingerprinting in Web Specifications",
+    "editor": [
+      {
+        "family": "Doty",
+        "given": "Nick"
+      },
+      {
+        "family": "Ritter",
+        "given": "Tom"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "W3C Group Note",
+    "URL": "https://www.w3.org/TR/fingerprinting-guidance/",
+    "abstract": "What should standards authors check before exposing new features? Describes how web features can increase recognition risk and suggests questions for specification authors.",
+    "keyword": "standards, privacy"
+  },
+  {
+    "id": "mozilla-fingerprinting-in-the-wild-2026",
+    "type": "paper-conference",
+    "title": "Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild",
+    "author": [
+      {
+        "family": "Ritter",
+        "given": "Tom"
+      },
+      {
+        "family": "Kilic",
+        "given": "Fatih"
+      },
+      {
+        "family": "Braun",
+        "given": "Frederik"
+      },
+      {
+        "family": "Luo",
+        "given": "Elisa"
+      },
+      {
+        "family": "Voelker",
+        "given": "Geoffrey M."
+      },
+      {
+        "family": "Savage",
+        "given": "Stefan"
+      },
+      {
+        "family": "Kerschbaumer",
+        "given": "Christoph"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ACM SIGSAC Conference on Computer and Communications Security",
+    "URL": "https://fingerprinting.study/",
+    "abstract": "How do Firefox protections affect identifiability? The study reports a lower singleton share under the evaluated Firefox protections. Its companion site supplies aggregate data and analysis materials.",
+    "keyword": "Firefox, telemetry, mitigations",
+    "DOI": "10.1145/3830454.3846585"
+  },
+  {
+    "id": "popets-2026-0020",
+    "type": "article-journal",
+    "title": "ReporTor: Facilitating User Reporting of Issues Encountered in Naturalistic Web Browsing via Tor Browser",
+    "author": [
+      {
+        "family": "Micallef",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Cartier",
+        "given": "Cameron"
+      },
+      {
+        "family": "Gallagher",
+        "given": "Kevin"
+      },
+      {
+        "family": "Zagal",
+        "given": "Lucas"
+      },
+      {
+        "family": "Patil",
+        "given": "Sameer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2026/popets-2026-0020.php",
+    "abstract": "Can users report broken pages without routine telemetry? Reports helped distinguish underlying causes of browsing failures.",
+    "keyword": "usability",
+    "volume": "2026",
+    "issue": "1",
+    "page": "393-410",
+    "DOI": "10.56553/popets-2026-0020"
+  },
+  {
+    "id": "popets-2026-0027",
+    "type": "article-journal",
+    "title": "Privacy vs. Profit: The Impact of Google's Manifest Version 3 (MV3) Update on Ad Blocker Effectiveness",
+    "author": [
+      {
+        "family": "Lukic",
+        "given": "Karlo"
+      },
+      {
+        "family": "Papadopoulos",
+        "given": "Lazaros"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2026/popets-2026-0027.php",
+    "abstract": "How did Chrome’s manifest change affect blockers? The tested MV3 editions generally retained blocking performance.",
+    "keyword": "extensions",
+    "volume": "2026",
+    "issue": "1",
+    "page": "529-551",
+    "DOI": "10.56553/popets-2026-0027"
+  },
+  {
+    "id": "popets-2026-0039",
+    "type": "article-journal",
+    "title": "The Empire Strikes Back (at Your Privacy): An Archaeology of Tracking on Government Websites",
+    "author": [
+      {
+        "family": "Singh",
+        "given": "Sachin Kumar"
+      },
+      {
+        "family": "Mahmud",
+        "given": "Faisal"
+      },
+      {
+        "family": "Ricci",
+        "given": "Robert"
+      },
+      {
+        "family": "Siby",
+        "given": "Sandra"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2026/popets-2026-0039.php",
+    "abstract": "How did tracking enter public services? Third parties drove much of the growth, with large regional differences.",
+    "keyword": "archiving",
+    "volume": "2026",
+    "issue": "2",
+    "page": "108-126",
+    "DOI": "10.56553/popets-2026-0039"
+  },
+  {
+    "id": "popets-2026-0054",
+    "type": "article-journal",
+    "title": "Analyzing Societal Awareness and Perception of Digital Fingerprinting and Fingerprinting Countermeasures",
+    "author": [
+      {
+        "family": "Schramm",
+        "given": "Pascal"
+      },
+      {
+        "family": "Syrmoudis",
+        "given": "Emmanuel"
+      },
+      {
+        "family": "Markou",
+        "given": "Alexandros"
+      },
+      {
+        "family": "Grossklags",
+        "given": "Jens"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2026/popets-2026-0054.php",
+    "abstract": "Which inconveniences will people accept for privacy? Privacy-conscious respondents tolerated more disruption.",
+    "keyword": "usability",
+    "volume": "2026",
+    "issue": "2",
+    "page": "397-435",
+    "DOI": "10.56553/popets-2026-0054"
+  },
+  {
+    "id": "popets-2026-0102",
+    "type": "article-journal",
+    "title": "An Improved Entropy Measure for Web Browser Fingerprinting Risk",
+    "author": [
+      {
+        "family": "Berke",
+        "given": "Alex"
+      },
+      {
+        "family": "Bacis",
+        "given": "Enrico"
+      },
+      {
+        "family": "Syed",
+        "given": "Umar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2026/popets-2026-0102.php",
+    "abstract": "What properties should a risk statistic satisfy? Only the Tsallis measure met all three selected criteria.",
+    "keyword": "fingerprinting",
+    "volume": "2026",
+    "issue": "3",
+    "page": "703-720",
+    "DOI": "10.56553/popets-2026-0102"
+  },
+  {
+    "id": "popets-2026-0122",
+    "type": "article-journal",
+    "title": "From Syntactic Matching to Taint Tracking and Back: A Comparative Study of Web Tracking Detection Techniques",
+    "author": [
+      {
+        "family": "Calzavara",
+        "given": "Stefano"
+      },
+      {
+        "family": "Casarin",
+        "given": "Samuele"
+      },
+      {
+        "family": "Squarcina",
+        "given": "Marco"
+      },
+      {
+        "family": "Maffei",
+        "given": "Matteo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2026/popets-2026-0122.php",
+    "abstract": "Do common detectors agree on identifiers? Both methods missed cases and produced false alarms.",
+    "keyword": "measurement",
+    "volume": "2026",
+    "issue": "4",
+    "page": "305-320",
+    "DOI": "10.56553/popets-2026-0122"
+  },
+  {
+    "id": "popets-2026-0140",
+    "type": "article-journal",
+    "title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks",
+    "author": [
+      {
+        "family": "Ramesh",
+        "given": "Guruprasad Viswanathan"
+      },
+      {
+        "family": "Nayak",
+        "given": "Asmit"
+      },
+      {
+        "family": "Siddique",
+        "given": "Basieem"
+      },
+      {
+        "family": "Fawaz",
+        "given": "Kassem"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings on Privacy Enhancing Technologies",
+    "URL": "https://petsymposium.org/popets/2026/popets-2026-0140.php",
+    "abstract": "Can agents complete user-facing privacy tasks? Agents struggled to explore unfamiliar controls reliably.",
+    "keyword": "agents",
+    "volume": "2026",
+    "issue": "4",
+    "page": "666-702",
+    "DOI": "10.56553/popets-2026-0140"
+  }
+]

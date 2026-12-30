@@ -39,7 +39,8 @@ function topicMark(r) {
 
 function mark(r) {
   if (!r.icon?.src) return topicMark(r)
-  const credit = r.icon.artwork === "provider" ? 'data-artwork="provider" title="Provider or host mark, component logo unverified"' :
+  const credit = r.icon.artwork === "venue" ? 'data-artwork="venue" title="Publication venue or source"' :
+    r.icon.artwork === "provider" ? 'data-artwork="provider" title="Provider or host mark, component logo unverified"' :
     r.icon.artwork === "host" ? 'data-artwork="host" title="Host application icon"' :
     r.icon.artwork === "readme" ? 'data-artwork="readme" title="Project README illustration"' : ""
   return `<img class="mark plate-${r.icon.plate}" alt="" width="44" height="44"
@@ -466,6 +467,7 @@ function detail(r) {
       `<a href="${h(link("resource/"+r.id,{...params,section:k === "overview" ? "" : k}))}"
       ${current === k ? 'aria-current="page"' : ""}>${k[0].toUpperCase()+k.slice(1)}</a>`).join("")}</nav>
     ${current === "sources" ? "<h2>Sources and evidence</h2>" : ""}
+    ${r.icon.artwork === "venue" ? "<p>Icon of the publication venue or source.</p>" : ""}
     ${r.icon.artwork === "provider" ? "<p>The icon identifies the provider or host. A separate component logo remains unverified.</p>" : ""}
     ${current === "sources" && r.icon.artwork === "readme" ? "<p>The thumbnail shows artwork from the project README. A standalone logo remains unverified.</p>" : ""}
     <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>

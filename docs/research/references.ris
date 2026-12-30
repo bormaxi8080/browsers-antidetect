@@ -1,0 +1,1024 @@
+TY  - GEN
+ID  - w3c-webarch
+TI  - Architecture of the World Wide Web, Volume One
+A2  - Jacobs, Ian
+A2  - Walsh, Norman
+PY  - 2004
+PB  - W3C Recommendation
+UR  - https://www.w3.org/TR/webarch/
+AB  - How are resource identity and representation related? A resource can have several representations under one identifier.
+KW  - architecture
+ER  -
+
+TY  - RPRT
+ID  - rfc7089
+TI  - HTTP Framework for Time-Based Access to Resource States -- Memento
+AU  - Van de Sompel, Herbert
+AU  - Nelson, Michael
+AU  - Sanderson, Robert
+PY  - 2013
+PB  - RFC Editor
+UR  - https://www.rfc-editor.org/rfc/rfc7089.html
+AB  - How can a client request an earlier state of a web resource? The framework describes discovery of prior representations and their capture times.
+KW  - archiving
+M1  - RFC 7089
+DO  - 10.17487/RFC7089
+ER  -
+
+TY  - GEN
+ID  - rdfa-core
+TI  - RDFa Core 1.1 - Third Edition
+A2  - Adida, Ben
+A2  - Birbeck, Mark
+A2  - McCarron, Shane
+A2  - Herman, Ivan
+PY  - 2015
+PB  - W3C Recommendation
+UR  - https://www.w3.org/TR/rdfa-core/
+AB  - How can a reader interpret data embedded in markup? The processing model describes how document context determines extracted statements.
+KW  - web extraction
+ER  -
+
+TY  - CONF
+ID  - fp-scanner-usenix-security-2018
+TI  - Fp-Scanner: The Privacy Implications of Browser Fingerprint Inconsistencies
+AU  - Vastel, Antoine
+AU  - Laperdrix, Pierre
+AU  - Rudametkin, Walter
+AU  - Rouvoy, Romain
+PY  - 2018
+T2  - 27th USENIX Security Symposium
+UR  - https://www.usenix.org/conference/usenixsecurity18/presentation/vastel
+AB  - Do privacy measures change the consistency of browser observations? Changes intended to improve privacy can produce discrepancies between related observations.
+KW  - privacy
+KW  - measurement validity
+ER  -
+
+TY  - CONF
+ID  - fp-stalker-2018
+TI  - FP-STALKER: Tracking Browser Fingerprint Evolutions
+AU  - Vastel, Antoine
+AU  - Laperdrix, Pierre
+AU  - Rudametkin, Walter
+AU  - Rouvoy, Romain
+PY  - 2018
+T2  - IEEE Symposium on Security and Privacy
+UR  - https://ieeexplore.ieee.org/document/8418634/
+AB  - How stable is recognition over repeated visits? Repeated observations of the same instances show why a single snapshot cannot describe changes across visits.
+KW  - stability
+KW  - longitudinal studies
+DO  - 10.1109/SP.2018.00008
+ER  -
+
+TY  - JOUR
+ID  - popets-2019-0023
+TI  - 4 Years of EU Cookie Law: Results and Lessons Learned
+AU  - Trevisan, Martino
+AU  - Traverso, Stefano
+AU  - Bassi, Eleonora
+AU  - Mellia, Marco
+PY  - 2019
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2019/popets-2019-0023.php
+AB  - How closely did banner deployment follow consent practices? The study found frequent discrepancies between notices and cookie placement.
+KW  - cookies
+VL  - 2019
+IS  - 2
+SP  - 126
+EP  - 145
+DO  - 10.2478/popets-2019-0023
+ER  -
+
+TY  - JOUR
+ID  - popets-2019-0046
+TI  - A QUIC Look at Web Tracking
+AU  - Sy, Erik
+AU  - Burkert, Christian
+AU  - Federrath, Hannes
+AU  - Fischer, Mathias
+PY  - 2019
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2019/popets-2019-0046.php
+AB  - Can transport state persist across web connections? A browser restart limited persistence in the tested implementations.
+KW  - transport
+VL  - 2019
+IS  - 3
+SP  - 255
+EP  - 266
+DO  - 10.2478/popets-2019-0046
+ER  -
+
+TY  - CONF
+ID  - tls-browser-study
+TI  - Browser fingerprinting using combinatorial sequence testing
+AU  - Garn, Bernhard
+AU  - Simos, Dimitris E.
+AU  - Zauner, Stefan
+AU  - Kuhn, Rick
+AU  - Kacker, Raghu
+PY  - 2019
+T2  - Hot Topics in the Science of Security
+UR  - https://www.nist.gov/publications/browser-fingerprinting-using-combinatorial-sequence-testing
+AB  - Can browser behavior vary during transport negotiation? The authors observed differences between the tested clients.
+KW  - TLS fingerprinting
+DO  - 10.1145/3314058.3314062
+ER  -
+
+TY  - JOUR
+ID  - popets-2020-0016
+TI  - A Comparative Measurement Study of Web Tracking on Mobile and Desktop Environments
+AU  - Yang, Zhiju
+AU  - Yue, Chuan
+PY  - 2020
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2020/popets-2020-0016.php
+AB  - Can desktop measurements stand in for mobile visits? Mobile-specific trackers contributed to different exposure patterns.
+KW  - mobile
+VL  - 2020
+IS  - 2
+SP  - 24
+EP  - 44
+DO  - 10.2478/popets-2020-0016
+ER  -
+
+TY  - JOUR
+ID  - popets-2020-0038
+TI  - Missed by Filter Lists: Detecting Unknown Third-Party Trackers with Invisible Pixels
+AU  - fouad, Imane
+AU  - Bielova, Nataliia
+AU  - Legout, Arnaud
+AU  - Sarafijanovic-Djukic, Natasa
+PY  - 2020
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2020/popets-2020-0038.php
+AB  - Do popular lists cover tracking pixels? Even combined lists missed tracking requests.
+KW  - tracking
+VL  - 2020
+IS  - 2
+SP  - 499
+EP  - 518
+DO  - 10.2478/popets-2020-0038
+ER  -
+
+TY  - JOUR
+ID  - popets-2020-0041
+TI  - Long-Term Observation on Browser Fingerprinting: Users’ Trackability and Perspective
+AU  - Pugliese, Gaston
+AU  - Riess, Christian
+AU  - Gassmann, Freya
+AU  - Benenson, Zinaida
+PY  - 2020
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2020/popets-2020-0041.php
+AB  - How does one person’s use of multiple devices affect measurement? The authors derived different feature sets for mobile and desktop analysis.
+KW  - fingerprinting
+VL  - 2020
+IS  - 2
+SP  - 558
+EP  - 577
+DO  - 10.2478/popets-2020-0041
+ER  -
+
+TY  - JOUR
+ID  - popets-2020-0070
+TI  - No boundaries: data exfiltration by third parties embedded on web pages
+AU  - Acar, Gunes
+AU  - Englehardt, Steven
+AU  - Narayanan, Arvind
+PY  - 2020
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2020/popets-2020-0070.php
+AB  - Which embedded parties receive page data? Some third parties collected extensive page content.
+KW  - tracking
+VL  - 2020
+IS  - 4
+SP  - 220
+EP  - 238
+DO  - 10.2478/popets-2020-0070
+ER  -
+
+TY  - CONF
+ID  - taming-the-shape-shifter-2020
+TI  - Short Paper - Taming the Shape Shifter: Detecting Anti-fingerprinting Browsers
+AU  - Azad, Babak Amin
+AU  - Starov, Oleksii
+AU  - Laperdrix, Pierre
+PY  - 2020
+T2  - DIMVA
+UR  - https://researchconnect.stonybrook.edu/en/publications/short-paper-taming-the-shape-shifter-detecting-anti-fingerprintin/
+AB  - How should claims about specialized browsers be evaluated? A comparison of four historical products illustrates why claims need version-specific evidence.
+KW  - historical comparisons
+KW  - privacy
+DO  - 10.1007/978-3-030-52683-2_8
+ER  -
+
+TY  - JOUR
+ID  - popets-2021-0004
+TI  - Unveiling Web Fingerprinting in the Wild Via Code Mining and Machine Learning
+AU  - Rizzo, Valentino
+AU  - Traverso, Stefano
+AU  - Mellia, Marco
+PY  - 2021
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2021/popets-2021-0004.php
+AB  - Which fingerprinting services are absent from block lists? Many identified services were absent from popular blocking lists.
+KW  - fingerprinting
+VL  - 2021
+IS  - 1
+SP  - 43
+EP  - 63
+DO  - 10.2478/popets-2021-0004
+ER  -
+
+TY  - JOUR
+ID  - popets-2021-0049
+TI  - Awareness, Adoption, and Misconceptions of Web Privacy Tools
+AU  - Story, Peter
+AU  - Smullen, Daniel
+AU  - Yao, Yaxing
+AU  - Acquisti, Alessandro
+AU  - Cranor, Lorrie Faith
+AU  - Sadeh, Norman
+AU  - Schaub, Florian
+PY  - 2021
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2021/popets-2021-0049.php
+AB  - What protection do users expect from privacy tools? Participants sometimes expected broader protection than tools offered.
+KW  - usability
+VL  - 2021
+IS  - 3
+SP  - 308
+EP  - 333
+DO  - 10.2478/popets-2021-0049
+ER  -
+
+TY  - JOUR
+ID  - popets-2021-0082
+TI  - Managing Potentially Intrusive Practices in the Browser: A User-Centered Perspective
+AU  - Smullen, Daniel
+AU  - Yao, Yaxing
+AU  - Feng, Yuanyuan
+AU  - Sadeh, Norman
+AU  - Edelstein, Arthur
+AU  - Weiss, Rebecca
+PY  - 2021
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2021/popets-2021-0082.php
+AB  - Where should a browser place privacy decisions? Context-specific choices reduced the burden of permissive defaults.
+KW  - usability
+VL  - 2021
+IS  - 4
+SP  - 500
+EP  - 527
+DO  - 10.2478/popets-2021-0082
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0012
+TI  - OmniCrawl: Comprehensive Measurement of Web Tracking With Real Desktop and Mobile Browsers
+AU  - Cassel, Darion
+AU  - Lin, Su-Chin
+AU  - Buraggina, Alessio
+AU  - Wang, William
+AU  - Zhang, Andrew
+AU  - Bauer, Lujo
+AU  - Hsiao, Hsu-Chun
+AU  - Jia, Limin
+AU  - Libert, Timothy
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0012.php
+AB  - Do simulated clients reproduce real browsing conditions? Some automated configurations elicited different website behavior.
+KW  - reproducibility
+VL  - 2022
+IS  - 1
+SP  - 227
+EP  - 252
+DO  - 10.2478/popets-2022-0012
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0030
+TI  - Setting the Bar Low: Are Websites Complying With the Minimum Requirements of the CCPA?
+AU  - Van Nortwick, Maggie
+AU  - Wilson, Christo
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0030.php
+AB  - How consistently can visitors find a sale opt-out link? The study documents variation in opt-out presentation and adoption.
+KW  - measurement
+VL  - 2022
+IS  - 1
+SP  - 608
+EP  - 628
+DO  - 10.2478/popets-2022-0030
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0040
+TI  - Increasing Adoption of Tor Browser Using Informational and Planning Nudges
+AU  - Story, Peter
+AU  - Smullen, Daniel
+AU  - Chen, Rex
+AU  - Yao, Yaxing
+AU  - Acquisti, Alessandro
+AU  - Cranor, Lorrie Faith
+AU  - Sadeh, Norman
+AU  - Schaub, Florian
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0040.php
+AB  - Does planning help people adopt a privacy browser? The reported increase from coping plans was shorter-lived.
+KW  - usability
+VL  - 2022
+IS  - 2
+SP  - 152
+EP  - 183
+DO  - 10.2478/popets-2022-0040
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0046
+TI  - Checking Websites’ GDPR Consent Compliance for Marketing Emails
+AU  - Kubíček, Karel
+AU  - Merane, Jakob
+AU  - Cotrini, Carlos
+AU  - Stremitzer, Alexander
+AU  - Bechtold, Stefan
+AU  - Basin, David
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0046.php
+AB  - How do sign-up forms and subsequent messages differ? The researchers flagged potential problems at both stages.
+KW  - cookies
+VL  - 2022
+IS  - 2
+SP  - 282
+EP  - 303
+DO  - 10.2478/popets-2022-0046
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0056
+TI  - FP-Radar: Longitudinal Measurement and Early Detection of Browser Fingerprinting
+AU  - Bahrami, Pouneh Nikkhah
+AU  - Iqbal, Umar
+AU  - Shafiq, Zubair
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0056.php
+AB  - Can longitudinal measurement reveal changes in API use? The authors identified previously overlooked API use.
+KW  - fingerprinting
+VL  - 2022
+IS  - 2
+SP  - 557
+EP  - 577
+DO  - 10.2478/popets-2022-0056
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0063
+TI  - My Cookie is a phoenix: detection, measurement, and lawfulness of cookie respawning with browser fingerprinting
+AU  - Fouad, Imane
+AU  - Santos, Cristiana
+AU  - Legout, Arnaud
+AU  - Bielova, Nataliia
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0063.php
+AB  - How often do deleted cookies return in a browser-dependent form? The authors attributed recurrence to browser features on 150 sites.
+KW  - cookies
+VL  - 2022
+IS  - 3
+SP  - 79
+EP  - 98
+DO  - 10.56553/popets-2022-0063
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0082
+TI  - On dark patterns and manipulation of website publishers by CMPs
+AU  - Toth, Michael
+AU  - Bielova, Nataliia
+AU  - Roca, Vincent
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0082.php
+AB  - How do design choices affect site publishers? Some interfaces steered publishers toward particular defaults.
+KW  - cookies
+VL  - 2022
+IS  - 3
+SP  - 478
+EP  - 497
+DO  - 10.56553/popets-2022-0082
+ER  -
+
+TY  - JOUR
+ID  - popets-2022-0096
+TI  - Blocked or Broken? Automatically Detecting When Privacy Interventions Break Websites
+AU  - Smith, Michael
+AU  - Snyder, Peter
+AU  - Haller, Moritz
+AU  - Livshits, Benjamin
+AU  - Stefan, Deian
+AU  - Haddadi, Hamed
+PY  - 2022
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2022/popets-2022-0096.php
+AB  - Can compatibility problems be flagged before a filter change ships? Behavioral indicators helped predict breakage.
+KW  - reproducibility
+VL  - 2022
+IS  - 4
+SP  - 6
+EP  - 23
+DO  - 10.56553/popets-2022-0096
+ER  -
+
+TY  - JOUR
+ID  - popets-2023-0002
+TI  - Privacy Rarely Considered: Exploring Considerations in the Adoption of Third-Party Services by Websites
+AU  - Utz, Christine
+AU  - Amft, Sabrina
+AU  - Degeling, Martin
+AU  - Holz, Thorsten
+AU  - Fahl, Sascha
+AU  - Schaub, Florian
+PY  - 2023
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2023/popets-2023-0002.php
+AB  - How do site maintainers consider visitor privacy? Formal requirements influenced when teams considered privacy.
+KW  - research ethics
+VL  - 2023
+IS  - 1
+SP  - 5
+EP  - 28
+DO  - 10.56553/popets-2023-0002
+ER  -
+
+TY  - JOUR
+ID  - popets-2023-0003
+TI  - Not Your Average App: A Large-scale Privacy Analysis of Android Browsers
+AU  - Pradeep, Amogh
+AU  - Feal, Álvaro
+AU  - Gamba, Julien
+AU  - Rao, Ashwin
+AU  - Lindorfer, Martina
+AU  - Vallina-Rodriguez, Narseo
+AU  - Choffnes, David
+PY  - 2023
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2023/popets-2023-0003.php
+AB  - What can app-level tests miss about browsing data? The authors observed disclosure of identifiers in some tested apps.
+KW  - mobile
+VL  - 2023
+IS  - 1
+SP  - 29
+EP  - 46
+DO  - 10.56553/popets-2023-0003
+ER  -
+
+TY  - JOUR
+ID  - popets-2023-0051
+TI  - How Website Owners Face Privacy Issues: Thematic Analysis of Responses from a Covert Notification Study Reveals Diverse Circumstances and Challenges
+AU  - Stöver, Alina
+AU  - Gerber, Nina
+AU  - Pridöhl, Henning
+AU  - Maass, Max
+AU  - Bretthauer, Sebastian
+AU  - Spiecker gen. Döhmann, Indra
+AU  - Hollick, Matthias
+AU  - Herrmann, Dominik
+PY  - 2023
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2023/popets-2023-0051.php
+AB  - What makes privacy remediation difficult? Knowledge gaps and coordination delays complicated fixes.
+KW  - research ethics
+VL  - 2023
+IS  - 2
+SP  - 251
+EP  - 264
+DO  - 10.56553/popets-2023-0051
+ER  -
+
+TY  - JOUR
+ID  - popets-2023-0073
+TI  - CERTainty: Detecting DNS Manipulation at Scale using TLS Certificates
+AU  - Tsai, Elisa
+AU  - Kumar, Deepak
+AU  - Sundara Raman, Ram
+AU  - Li, Gavin
+AU  - Eiger, Yael
+AU  - Ensafi, Roya
+PY  - 2023
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2023/popets-2023-0073.php
+AB  - Can certificates help interpret anomalous DNS results? The authors distinguished additional clusters of blocking pages.
+KW  - transport
+VL  - 2023
+IS  - 3
+SP  - 122
+EP  - 137
+DO  - 10.56553/popets-2023-0073
+ER  -
+
+TY  - JOUR
+ID  - popets-2023-0112
+TI  - Your DRM Can Watch You Too: Exploring the Privacy Implications of Browsers (mis)Implementations of Widevine EME
+AU  - Patat, Gwendal
+AU  - Sabt, Mohamed
+AU  - Fouque, Pierre-Alain
+PY  - 2023
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2023/popets-2023-0112.php
+AB  - How do media components affect browser privacy boundaries? The study found implementation-dependent privacy differences.
+KW  - privacy
+VL  - 2023
+IS  - 4
+SP  - 306
+EP  - 321
+DO  - 10.56553/popets-2023-0112
+ER  -
+
+TY  - CONF
+ID  - assessing-web-fingerprinting-risk-www-2024
+TI  - Assessing Web Fingerprinting Risk
+AU  - Bacis, Enrico
+AU  - Bilogrevic, Igor
+AU  - Busa-Fekete, Robert
+AU  - Herath, Asanka
+AU  - Sartori, Antonio
+AU  - Syed, Umar
+PY  - 2024
+T2  - ACM Web Conference
+UR  - https://research.google/pubs/assessing-web-fingerprinting-risk/
+AB  - How much identifying information do web features contribute together? The study uses observed web feature use and accounts for dependence among measurements when estimating information.
+KW  - entropy
+KW  - telemetry
+DO  - 10.1145/3589335.3648322
+ER  -
+
+TY  - GEN
+ID  - ethical-web-principles
+TI  - Ethical Web Principles
+A2  - Appelquist, Daniel
+A2  - Beeman, Hadley
+A2  - Guy, Amy
+PY  - 2024
+PB  - W3C Statement
+UR  - https://www.w3.org/TR/ethical-web-principles/
+AB  - Whose interests should shape Web design? The statement prioritizes people affected by technology, including people outside its immediate user base.
+KW  - research ethics
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0002
+TI  - A Large-Scale Study of Cookie Banner Interaction Tools and their Impact on Users' Privacy
+AU  - Demir, Nurullah
+AU  - Urban, Tobias
+AU  - Pohlmann, Norbert
+AU  - Wressnegger, Christian
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0002.php
+AB  - Do automation tools implement equivalent choices? Identical preferences sometimes produced different cookie sets.
+KW  - cookies
+VL  - 2024
+IS  - 1
+SP  - 5
+EP  - 20
+DO  - 10.56553/popets-2024-0002
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0011
+TI  - Supporting Informed Choices about Browser Cookies: The Impact of Personalised Cookie Banners
+AU  - Biselli, Tom
+AU  - Utz, Laura
+AU  - Reuter, Christian
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0011.php
+AB  - Can explanations adapt to prior knowledge? Tailored banners improved perceived usability.
+KW  - cookies
+VL  - 2024
+IS  - 1
+SP  - 171
+EP  - 191
+DO  - 10.56553/popets-2024-0011
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0012
+TI  - Block Cookies, Not Websites: Analysing Mental Models and Usability of the Privacy-Preserving Browser Extension CookieBlock
+AU  - Schöni, Lorin
+AU  - Kubicek, Karel
+AU  - Zimmermann, Verena
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0012.php
+AB  - Can users recover when cookie controls break a page? Eighteen participants needed assistance despite favorable usability scores.
+KW  - usability
+VL  - 2024
+IS  - 1
+SP  - 192
+EP  - 216
+DO  - 10.56553/popets-2024-0012
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0048
+TI  - Website Data Transparency in the Browser
+AU  - Zimmeck, Sebastian
+AU  - Goldelman, Daniel
+AU  - Kaplan, Owen
+AU  - Brown, Logan
+AU  - Casler, Justin
+AU  - Jean-Charles, Judeley
+AU  - Champeau, Joe
+AU  - Harkous, Hamza
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0048.php
+AB  - Can an in-browser history explain data collection? Most participants found the interface useful.
+KW  - transparency
+VL  - 2024
+IS  - 2
+SP  - 211
+EP  - 234
+DO  - 10.56553/popets-2024-0048
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0086
+TI  - Client-side and Server-side Tracking on Meta: Effectiveness and Accuracy
+AU  - El fraihi, Asmaa
+AU  - Amieur, Nardjes
+AU  - Rudametkin, Walter
+AU  - Goga, Oana
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0086.php
+AB  - How often do server and browser measurements identify the correct profile? Server-side matches were less accurate than pixel matches in these tests.
+KW  - tracking
+VL  - 2024
+IS  - 3
+SP  - 431
+EP  - 445
+DO  - 10.56553/popets-2024-0086
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0092
+TI  - FP-tracer: Fine-grained Browser Fingerprinting Detection via Taint-tracking and Entropy-based Thresholds
+AU  - Boussaha, Soumaya
+AU  - Hock, Lukas
+AU  - Bermejo, Miguel
+AU  - Cuevas Rumin, Ruben
+AU  - Cuevas Rumin, Angel
+AU  - Klein, David
+AU  - Johns, Martin
+AU  - Compagna, Luca
+AU  - Antonioli, Daniele
+AU  - Barber, Thomas
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0092.php
+AB  - How often does identification span domains? Multiple domains participated in 38% of detected fingerprinting cases.
+KW  - fingerprinting
+VL  - 2024
+IS  - 3
+SP  - 540
+EP  - 560
+DO  - 10.56553/popets-2024-0092
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0093
+TI  - Crumbling Cookie Categories: Deconstructing Common Cookie Categories to Create Categories that People Understand
+AU  - Jiwani, Soha
+AU  - Sasheendran, Rachna
+AU  - Abhyankar, Adhishree
+AU  - Bouma-Sims, Elijah
+AU  - Cranor, Lorrie
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0093.php
+AB  - Do category names help people choose? Participants struggled to distinguish categories even with revised labels.
+KW  - cookies
+VL  - 2024
+IS  - 3
+SP  - 561
+EP  - 588
+DO  - 10.56553/popets-2024-0093
+ER  -
+
+TY  - JOUR
+ID  - popets-2024-0125
+TI  - The Devil is in the Details: Detection, Measurement and Lawfulness of Server-Side Tracking on the Web
+AU  - Fouad, Imane
+AU  - Santos, Cristiana
+AU  - Laperdrix, Pierre
+PY  - 2024
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2024/popets-2024-0125.php
+AB  - How does moving processing to a server affect observation? Some trackers became less visible behind server-side domains.
+KW  - tracking
+VL  - 2024
+IS  - 4
+SP  - 450
+EP  - 465
+DO  - 10.56553/popets-2024-0125
+ER  -
+
+TY  - CONF
+ID  - state-of-the-krawlers-usenix-security-2024
+TI  - SoK: State of the Krawlers – Evaluating the Effectiveness of Crawling Algorithms for Web Security Measurements
+AU  - Stafeev, Aleksei
+AU  - Pellegrino, Giancarlo
+PY  - 2024
+T2  - 33rd USENIX Security Symposium
+UR  - https://www.usenix.org/conference/usenixsecurity24/presentation/stafeev
+AB  - What does a crawler actually cover? Different coverage metrics capture different aspects of a crawl, including links and code.
+KW  - coverage
+KW  - crawling
+ER  -
+
+TY  - CONF
+ID  - beyond-the-crawl-www-2025
+TI  - Beyond the Crawl: Unmasking Browser Fingerprinting in Real User Interactions
+AU  - Annamalai, Meenatchi Sundaram Muthu Selva
+AU  - De Cristofaro, Emiliano
+AU  - Bilogrevic, Igor
+PY  - 2025
+T2  - ACM Web Conference
+UR  - https://research.google/pubs/beyond-the-crawl-unmasking-browser-fingerprinting-in-real-user-interactions/
+AB  - What do automated crawls miss in interactive browsing? User sessions exposed activity absent from the compared crawls. Interaction and page selection changed the observed sample.
+KW  - sampling
+KW  - interaction
+DO  - 10.1145/3696410.3714871
+ER  -
+
+TY  - JOUR
+ID  - popets-2025-0007
+TI  - Beyond the Request: Harnessing HTTP Response Headers for Cross-Browser Web Tracker Detection in an Imbalanced Setting
+AU  - Rieder, Wolf
+AU  - Raschke, Philip
+AU  - Cory, Thomas
+PY  - 2025
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2025/popets-2025-0007.php
+AB  - Can a tracker classifier transfer between browsers? Performance fell on Brave relative to Chrome and Firefox.
+KW  - measurement
+VL  - 2025
+IS  - 1
+SP  - 100
+EP  - 117
+DO  - 10.56553/popets-2025-0007
+ER  -
+
+TY  - JOUR
+ID  - popets-2025-0038
+TI  - How Unique is Whose Web Browser? The role of demographics in browser fingerprinting among US users
+AU  - Berke, Alex
+AU  - Ghazi, Badih
+AU  - Bacis, Enrico
+AU  - Kamath, Pritish
+AU  - Kumar, Ravi
+AU  - Lassonde, Robin
+AU  - Manurangsi, Pasin
+AU  - Syed, Umar
+PY  - 2025
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2025/popets-2025-0038.php
+AB  - Who is represented in browser uniqueness studies? Risk estimates and willingness to share data varied across groups.
+KW  - fingerprinting
+VL  - 2025
+IS  - 1
+SP  - 720
+EP  - 758
+DO  - 10.56553/popets-2025-0038
+ER  -
+
+TY  - JOUR
+ID  - popets-2025-0138
+TI  - Intractable Cookie Crumbs: Unveiling the Nexus of Stateful Banner Interaction and Tracking Cookies
+AU  - Rasaii, Ali
+AU  - Dao, Ha
+AU  - Feldmann, Anja
+AU  - Javid, Mohammadmahdi
+AU  - Gasser, Oliver
+AU  - Gosain, Devashish
+PY  - 2025
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2025/popets-2025-0138.php
+AB  - Do cookie choices persist across visits? Later refusals could reduce persistent tracking further.
+KW  - cookies
+VL  - 2025
+IS  - 4
+SP  - 429
+EP  - 445
+DO  - 10.56553/popets-2025-0138
+ER  -
+
+TY  - JOUR
+ID  - popets-2025-0155
+TI  - Tracking Without Borders: Studying the Role of WebViews in Bridging Mobile and Web Tracking
+AU  - Weerasekara, Nipuna
+AU  - Moreno, José Miguel
+AU  - Matic, Srdjan
+AU  - Reardon, Joel
+AU  - Tapiador, Juan
+AU  - Vallina-Rodríguez, Narseo
+PY  - 2025
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2025/popets-2025-0155.php
+AB  - Where does mobile app tracking meet web tracking? Some embedded content linked identifiers across app and web contexts.
+KW  - in-app browsers
+VL  - 2025
+IS  - 4
+SP  - 745
+EP  - 762
+DO  - 10.56553/popets-2025-0155
+ER  -
+
+TY  - JOUR
+ID  - popets-2025-0158
+TI  - Rethinking Fingerprinting: An Assessment of Behavior-based Methods at Scale and Implications for Web Tracking
+AU  - Crichton, Kyle
+AU  - Cranor, Lorrie Faith
+AU  - Christin, Nicolas
+PY  - 2025
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2025/popets-2025-0158.php
+AB  - Can browsing patterns persist across changes in device attributes? Combining signals improved classification in the evaluated population.
+KW  - fingerprinting
+VL  - 2025
+IS  - 4
+SP  - 795
+EP  - 811
+DO  - 10.56553/popets-2025-0158
+ER  -
+
+TY  - GEN
+ID  - w3c-mitigating-browser-fingerprinting-in-web-specifications
+TI  - Mitigating Browser Fingerprinting in Web Specifications
+A2  - Doty, Nick
+A2  - Ritter, Tom
+PY  - 2025
+PB  - W3C Group Note
+UR  - https://www.w3.org/TR/fingerprinting-guidance/
+AB  - What should standards authors check before exposing new features? Describes how web features can increase recognition risk and suggests questions for specification authors.
+KW  - standards
+KW  - privacy
+ER  -
+
+TY  - CONF
+ID  - mozilla-fingerprinting-in-the-wild-2026
+TI  - Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild
+AU  - Ritter, Tom
+AU  - Kilic, Fatih
+AU  - Braun, Frederik
+AU  - Luo, Elisa
+AU  - Voelker, Geoffrey M.
+AU  - Savage, Stefan
+AU  - Kerschbaumer, Christoph
+PY  - 2026
+T2  - ACM SIGSAC Conference on Computer and Communications Security
+UR  - https://fingerprinting.study/
+AB  - How do Firefox protections affect identifiability? The study reports a lower singleton share under the evaluated Firefox protections. Its companion site supplies aggregate data and analysis materials.
+KW  - Firefox
+KW  - telemetry
+KW  - mitigations
+DO  - 10.1145/3830454.3846585
+ER  -
+
+TY  - JOUR
+ID  - popets-2026-0020
+TI  - ReporTor: Facilitating User Reporting of Issues Encountered in Naturalistic Web Browsing via Tor Browser
+AU  - Micallef, Nicholas
+AU  - Cartier, Cameron
+AU  - Gallagher, Kevin
+AU  - Zagal, Lucas
+AU  - Patil, Sameer
+PY  - 2026
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2026/popets-2026-0020.php
+AB  - Can users report broken pages without routine telemetry? Reports helped distinguish underlying causes of browsing failures.
+KW  - usability
+VL  - 2026
+IS  - 1
+SP  - 393
+EP  - 410
+DO  - 10.56553/popets-2026-0020
+ER  -
+
+TY  - JOUR
+ID  - popets-2026-0027
+TI  - Privacy vs. Profit: The Impact of Google's Manifest Version 3 (MV3) Update on Ad Blocker Effectiveness
+AU  - Lukic, Karlo
+AU  - Papadopoulos, Lazaros
+PY  - 2026
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2026/popets-2026-0027.php
+AB  - How did Chrome’s manifest change affect blockers? The tested MV3 editions generally retained blocking performance.
+KW  - extensions
+VL  - 2026
+IS  - 1
+SP  - 529
+EP  - 551
+DO  - 10.56553/popets-2026-0027
+ER  -
+
+TY  - JOUR
+ID  - popets-2026-0039
+TI  - The Empire Strikes Back (at Your Privacy): An Archaeology of Tracking on Government Websites
+AU  - Singh, Sachin Kumar
+AU  - Mahmud, Faisal
+AU  - Ricci, Robert
+AU  - Siby, Sandra
+PY  - 2026
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2026/popets-2026-0039.php
+AB  - How did tracking enter public services? Third parties drove much of the growth, with large regional differences.
+KW  - archiving
+VL  - 2026
+IS  - 2
+SP  - 108
+EP  - 126
+DO  - 10.56553/popets-2026-0039
+ER  -
+
+TY  - JOUR
+ID  - popets-2026-0054
+TI  - Analyzing Societal Awareness and Perception of Digital Fingerprinting and Fingerprinting Countermeasures
+AU  - Schramm, Pascal
+AU  - Syrmoudis, Emmanuel
+AU  - Markou, Alexandros
+AU  - Grossklags, Jens
+PY  - 2026
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2026/popets-2026-0054.php
+AB  - Which inconveniences will people accept for privacy? Privacy-conscious respondents tolerated more disruption.
+KW  - usability
+VL  - 2026
+IS  - 2
+SP  - 397
+EP  - 435
+DO  - 10.56553/popets-2026-0054
+ER  -
+
+TY  - JOUR
+ID  - popets-2026-0102
+TI  - An Improved Entropy Measure for Web Browser Fingerprinting Risk
+AU  - Berke, Alex
+AU  - Bacis, Enrico
+AU  - Syed, Umar
+PY  - 2026
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2026/popets-2026-0102.php
+AB  - What properties should a risk statistic satisfy? Only the Tsallis measure met all three selected criteria.
+KW  - fingerprinting
+VL  - 2026
+IS  - 3
+SP  - 703
+EP  - 720
+DO  - 10.56553/popets-2026-0102
+ER  -
+
+TY  - JOUR
+ID  - popets-2026-0122
+TI  - From Syntactic Matching to Taint Tracking and Back: A Comparative Study of Web Tracking Detection Techniques
+AU  - Calzavara, Stefano
+AU  - Casarin, Samuele
+AU  - Squarcina, Marco
+AU  - Maffei, Matteo
+PY  - 2026
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2026/popets-2026-0122.php
+AB  - Do common detectors agree on identifiers? Both methods missed cases and produced false alarms.
+KW  - measurement
+VL  - 2026
+IS  - 4
+SP  - 305
+EP  - 320
+DO  - 10.56553/popets-2026-0122
+ER  -
+
+TY  - JOUR
+ID  - popets-2026-0140
+TI  - WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks
+AU  - Ramesh, Guruprasad Viswanathan
+AU  - Nayak, Asmit
+AU  - Siddique, Basieem
+AU  - Fawaz, Kassem
+PY  - 2026
+JO  - Proceedings on Privacy Enhancing Technologies
+UR  - https://petsymposium.org/popets/2026/popets-2026-0140.php
+AB  - Can agents complete user-facing privacy tasks? Agents struggled to explore unfamiliar controls reliably.
+KW  - agents
+VL  - 2026
+IS  - 4
+SP  - 666
+EP  - 702
+DO  - 10.56553/popets-2026-0140
+ER  -

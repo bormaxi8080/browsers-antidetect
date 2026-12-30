@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 490 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 537 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -22,7 +22,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | --- | ---: |
 | Access or retention | 53 |
 | Data transfer | 44 |
-| Reference | 27 |
+| Reference | 74 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
 | Component | 31 |
@@ -558,6 +558,53 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Assessing Web Fingerprinting Risk · WWW 2024](https://research.google/pubs/assessing-web-fingerprinting-risk/) | Reference | Research citation. The publication is not an installed product. |
 | [Beyond the Crawl, WWW 2025](https://research.google/pubs/beyond-the-crawl-unmasking-browser-fingerprinting-in-real-user-interactions/) | Reference | Research citation. The publication is not an installed product. |
 | [FP-Scanner · USENIX Security 2018](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) | Reference | Research citation. The publication is not an installed product. |
+| [ReporTor · 2026](https://petsymposium.org/popets/2026/popets-2026-0020.php) | Reference | Research citation. |
+| [Manifest V3 and ad blocking · 2026](https://petsymposium.org/popets/2026/popets-2026-0027.php) | Reference | Research citation. |
+| [Tracking on government sites · 2026](https://petsymposium.org/popets/2026/popets-2026-0039.php) | Reference | Research citation. |
+| [Fingerprinting awareness · 2026](https://petsymposium.org/popets/2026/popets-2026-0054.php) | Reference | Research citation. |
+| [Entropy and fingerprinting risk · 2026](https://petsymposium.org/popets/2026/popets-2026-0102.php) | Reference | Research citation. |
+| [Comparing tracking detectors · 2026](https://petsymposium.org/popets/2026/popets-2026-0122.php) | Reference | Research citation. |
+| [WebSP-Eval · 2026](https://petsymposium.org/popets/2026/popets-2026-0140.php) | Reference | Research citation. |
+| [HTTP response headers and tracking · 2025](https://petsymposium.org/popets/2025/popets-2025-0007.php) | Reference | Research citation. |
+| [Demographics and browser uniqueness · 2025](https://petsymposium.org/popets/2025/popets-2025-0038.php) | Reference | Research citation. |
+| [Consent across visits · 2025](https://petsymposium.org/popets/2025/popets-2025-0138.php) | Reference | Research citation. |
+| [WebViews and mobile tracking · 2025](https://petsymposium.org/popets/2025/popets-2025-0155.php) | Reference | Research citation. |
+| [Behavioral fingerprinting · 2025](https://petsymposium.org/popets/2025/popets-2025-0158.php) | Reference | Research citation. |
+| [Cookie banner tools · 2024](https://petsymposium.org/popets/2024/popets-2024-0002.php) | Reference | Research citation. |
+| [Personalized consent interfaces · 2024](https://petsymposium.org/popets/2024/popets-2024-0011.php) | Reference | Research citation. |
+| [CookieBlock usability · 2024](https://petsymposium.org/popets/2024/popets-2024-0012.php) | Reference | Research citation. |
+| [Privacy Pioneer · 2024](https://petsymposium.org/popets/2024/popets-2024-0048.php) | Reference | Research citation. |
+| [Meta tracking accuracy · 2024](https://petsymposium.org/popets/2024/popets-2024-0086.php) | Reference | Research citation. |
+| [FP-tracer · 2024](https://petsymposium.org/popets/2024/popets-2024-0092.php) | Reference | Research citation. |
+| [Cookie category labels · 2024](https://petsymposium.org/popets/2024/popets-2024-0093.php) | Reference | Research citation. |
+| [Server-side tracking · 2024](https://petsymposium.org/popets/2024/popets-2024-0125.php) | Reference | Research citation. |
+| [Choosing third-party services · 2023](https://petsymposium.org/popets/2023/popets-2023-0002.php) | Reference | Research citation. |
+| [Android browser privacy · 2023](https://petsymposium.org/popets/2023/popets-2023-0003.php) | Reference | Research citation. |
+| [Website owner responses · 2023](https://petsymposium.org/popets/2023/popets-2023-0051.php) | Reference | Research citation. |
+| [DRM and browser privacy · 2023](https://petsymposium.org/popets/2023/popets-2023-0112.php) | Reference | Research citation. |
+| [OmniCrawl · 2022](https://petsymposium.org/popets/2022/popets-2022-0012.php) | Reference | Research citation. |
+| [Opt-out link visibility · 2022](https://petsymposium.org/popets/2022/popets-2022-0030.php) | Reference | Research citation. |
+| [Tor adoption nudges · 2022](https://petsymposium.org/popets/2022/popets-2022-0040.php) | Reference | Research citation. |
+| [Marketing email consent · 2022](https://petsymposium.org/popets/2022/popets-2022-0046.php) | Reference | Research citation. |
+| [FP-Radar · 2022](https://petsymposium.org/popets/2022/popets-2022-0056.php) | Reference | Research citation. |
+| [Cookie respawning · 2022](https://petsymposium.org/popets/2022/popets-2022-0063.php) | Reference | Research citation. |
+| [Consent platform defaults · 2022](https://petsymposium.org/popets/2022/popets-2022-0082.php) | Reference | Research citation. |
+| [Predicting site breakage · 2022](https://petsymposium.org/popets/2022/popets-2022-0096.php) | Reference | Research citation. |
+| [Fingerprinting code in the wild · 2021](https://petsymposium.org/popets/2021/popets-2021-0004.php) | Reference | Research citation. |
+| [Misconceptions about privacy tools · 2021](https://petsymposium.org/popets/2021/popets-2021-0049.php) | Reference | Research citation. |
+| [Managing intrusive practices · 2021](https://petsymposium.org/popets/2021/popets-2021-0082.php) | Reference | Research citation. |
+| [Mobile and desktop tracking · 2020](https://petsymposium.org/popets/2020/popets-2020-0016.php) | Reference | Research citation. |
+| [Invisible pixels and filter lists · 2020](https://petsymposium.org/popets/2020/popets-2020-0038.php) | Reference | Research citation. |
+| [Longitudinal browser fingerprints · 2020](https://petsymposium.org/popets/2020/popets-2020-0041.php) | Reference | Research citation. |
+| [Third-party access to page data · 2020](https://petsymposium.org/popets/2020/popets-2020-0070.php) | Reference | Research citation. |
+| [Four years of cookie regulation · 2019](https://petsymposium.org/popets/2019/popets-2019-0023.php) | Reference | Research citation. |
+| [QUIC and browser state · 2019](https://petsymposium.org/popets/2019/popets-2019-0046.php) | Reference | Research citation. |
+| [CERTainty · 2023](https://petsymposium.org/popets/2023/popets-2023-0073.php) | Reference | Research citation. |
+| [Web architecture · 2004](https://www.w3.org/TR/webarch/) | Reference | Research citation. |
+| [RDFa Core 1.1 · 2015](https://www.w3.org/TR/rdfa-core/) | Reference | Research citation. |
+| [Ethical Web Principles · 2024](https://www.w3.org/TR/ethical-web-principles/) | Reference | Research citation. |
+| [Memento RFC 7089 · 2013](https://www.rfc-editor.org/rfc/rfc7089.html) | Reference | Research citation. |
+| [TLS browser behavior · 2019](https://www.nist.gov/publications/browser-fingerprinting-using-combinatorial-sequence-testing) | Reference | Research citation. |
 | [FP-STALKER · 2018](https://ieeexplore.ieee.org/document/8418634/) | Reference | Research citation. The publication is not an installed product. |
 | [Mozilla · Fingerprinting in the Wild · 2026](https://fingerprinting.study/) | Reference | Research citation. The publication is not an installed product. |
 | [State of the Krawlers, USENIX Security 2024](https://www.usenix.org/conference/usenixsecurity24/presentation/stafeev) | Reference | Research citation. The publication is not an installed product. |

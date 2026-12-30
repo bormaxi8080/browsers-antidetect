@@ -310,6 +310,9 @@ def load_catalog():
             require(source not in sources, f"Repeated source {source}")
             sources.add(source)
         groups[title] = sorted(rows, key=lambda row: row["name"].casefold())
+    for paper in groups["Publications"]:
+        require(all(target in records and "citation" not in records[target]
+                    for target in paper["citation"].get("related", [])), f"Unknown related product {paper['id']}")
     return groups, records
 
 
@@ -440,48 +443,94 @@ def status_page(entries, assigned):
 
 def bibliography(papers):
     """Keep citation data with the catalog entry that owns its source URL."""
-    bib, keys = [], set()
+    bib, keys, titles = [], set(), set()
+    ris, csl = [], []
     guide = ["# Annotated bibliography", "", NOTICE, "",
-             "The linked [BibTeX file](references.bib) uses catalog IDs as citation keys. "
-             "An omitted DOI means no identifier was recorded. For the W3C note the people listed are editors.",
+             "[BibTeX](references.bib), [RIS](references.ris) and [CSL JSON](references.csl.json) share catalog IDs. "
+             "An omitted DOI means no identifier was recorded. W3C entries list editors. Summaries and scope notes are editorial.",
              "", "[Reading guide](reading-list.md) · [Research method](methodology.md) · [Data sources](collections.md)"]
     for paper in sorted(papers, key=lambda row: (row["citation"]["year"], row["id"])):
         c, key = paper["citation"], paper["id"]
         require(isinstance(c, dict) and c.keys() == set(
-            "title authors year venue doi topics finding limitation code dataset".split()), f"Invalid citation {key}")
-        for name in ("title", "venue", "finding", "limitation"):
+            "title authors year venue doi topics finding limitation code dataset affiliations abstract methods related fullText artifact".split()) |
+            ({"volume", "issue", "pages"} if paper["category"] == "Journal article" else {"number"} if paper["category"] == "Technical report" else set()), f"Invalid citation {key}")
+        title = " ".join(c["title"].casefold().split())
+        require(isinstance(c["affiliations"], list) and len(c["affiliations"]) == len(c["authors"])
+                and all(a is None or plain(a) for a in c["affiliations"]), f"Invalid affiliations {key}")
+        require(isinstance(c["related"], list) and c["related"] and all(plain(x) for x in c["related"])
+                and len(set(c["related"])) == len(c["related"]), f"Invalid related products {key}")
+        for name in ("title", "venue", "finding", "limitation", "methods", "abstract"):
             require(plain(c[name]), f"Invalid {name} for {key}")
         for name in ("authors", "topics"):
             require(isinstance(c[name], list) and c[name] and all(plain(x) for x in c[name]),
                     f"Invalid {name} for {key}")
         require(type(c["year"]) is int and 1900 <= c["year"] <= dt.date.today().year, f"Invalid year for {key}")
-        for name in ("code", "dataset"):
+        for name in ("code", "dataset", "fullText", "artifact"):
             url = c[name]
-            require(url is None or (plain(url) and url.startswith("https://") and urlsplit(url).hostname),
+            require(url is None or (plain(url) and source_url(url) and not re.search(r"\s", url)),
                     f"Invalid {name} URL for {key}")
         doi = c["doi"]
         if doi is not None:
             require(plain(doi) and re.fullmatch(r"10\.\d{4,9}/[-._A-Za-z0-9/]+", doi)
                     and doi.lower() not in keys, f"Invalid or duplicate DOI for {key}")
             keys.add(doi.lower())
+        require(title not in titles and key not in {item["id"] for item in csl}, f"Duplicate work {key}")
+        titles.add(title)
+        journal = paper["category"] == "Journal article"
         note = paper["category"] == "Guidance"
-        kind = "misc" if note else "inproceedings"
-        fields = {"title": "{" + c["title"] + "}", "editor" if note else "author": " and ".join(c["authors"]),
-                  "year": c["year"], "howpublished" if note else "booktitle": c["venue"], "url": paper["website"]}
+        report = paper["category"] == "Technical report"
+        kind, ris_type, csl_type = (("article", "JOUR", "article-journal") if journal else
+                                    ("misc", "GEN", "document") if note else
+                                    ("techreport", "RPRT", "report") if report else
+                                    ("inproceedings", "CONF", "paper-conference"))
+        people = []
+        for author in c["authors"]:
+            family = next((part for part in ("Van de Sompel", "De Cristofaro", "El fraihi", "Cuevas Rumin",
+                                              "Spiecker gen. Döhmann", "Van Nortwick", "Sundara Raman")
+                           if author.endswith(" " + part)), author.split()[-1])
+            people.append({"family": family, "given": author[:-len(family)].strip()})
+        names = [p["family"] + ", " + p["given"] for p in people]
+        venue = "journal" if journal else "institution" if report else "howpublished" if note else "booktitle"
+        fields = {"title": "{" + c["title"] + "}", "editor" if note else "author": " and ".join(names),
+                  "year": c["year"], venue: c["venue"], "url": paper["website"]}
+        entry = {"id": key, "type": csl_type, "title": c["title"], "editor" if note else "author": people,
+                 "issued": {"date-parts": [[c["year"]]]}, "publisher" if report or note else "container-title": c["venue"],
+                 "URL": paper["website"], "abstract": c["abstract"], "keyword": ", ".join(c["topics"])}
+        tags = [("TY", ris_type), ("ID", key), ("TI", c["title"])]
+        tags.extend(("A2" if note else "AU", name) for name in names)
+        tags.extend([("PY", c["year"]), ("JO" if journal else "PB" if report or note else "T2", c["venue"]),
+                     ("UR", paper["website"]), ("AB", c["abstract"])])
+        tags.extend(("KW", t) for t in c["topics"])
+        if journal:
+            require(all(re.fullmatch(r"\d+", c[k]) for k in ("volume", "issue"))
+                    and re.fullmatch(r"\d+-\d+", c["pages"]), f"Invalid journal locator {key}")
+            start, end = c["pages"].split("-")
+            fields.update(volume=c["volume"], number=c["issue"], pages=start + "--" + end)
+            entry.update(volume=c["volume"], issue=c["issue"], page=c["pages"])
+            tags.extend([("VL", c["volume"]), ("IS", c["issue"]), ("SP", start), ("EP", end)])
+        if report:
+            require(plain(c.get("number")), f"Missing report number {key}")
+            fields["number"] = entry["number"] = c["number"]
+            tags.append(("M1", entry["number"]))
         if doi:
-            fields["doi"] = doi
+            fields["doi"] = entry["DOI"] = doi
+            tags.append(("DO", doi))
+        csl.append(entry)
+        ris.extend([f"{tag}  - {value}" for tag, value in tags] + ["ER  -", ""])
         body = ",\n".join(f"  {name} = {{{value}}}" for name, value in fields.items())
         bib.append("@" + kind + "{" + key + ",\n" + body + "\n}")
         links = [f"[Source]({paper['website']})"]
         if doi:
             links.append(f"[DOI](https://doi.org/{doi})")
-        for name in ("code", "dataset"):
-            if c[name]:
-                links.append(f"[{name.capitalize()}]({c[name]})")
+        for name in ("code", "dataset", "fullText", "artifact"):
+            if c[name] and c[name] != paper["website"] and (name != "artifact" or c[name] not in (c["code"], c["dataset"])):
+                links.append(f"[{'Full text' if name == 'fullText' else name.capitalize()}]({c[name]})")
         guide += ["", f"## {c['year']} · {c['title']}", "", ", ".join(c["authors"]) + ". " + c["venue"] + ".",
                   "", " · ".join(links) + " · " + ", ".join(c["topics"]), "",
-                  c["finding"], "", "**Scope.** " + c["limitation"]]
-    return {Path("docs/research/references.bib"): "\n\n".join(bib) + "\n",
+                  c["abstract"], "", "**Method.** " + c["methods"], "", "**Scope.** " + c["limitation"]]
+    return {Path("docs/research/references.ris"): "\n".join(ris),
+            Path("docs/research/references.csl.json"): json.dumps(csl, ensure_ascii=False, indent=2) + "\n",
+            Path("docs/research/references.bib"): "\n\n".join(bib) + "\n",
             Path("docs/research/bibliography.md"): "\n".join(guide) + "\n"}
 
 

@@ -362,7 +362,8 @@ def assemble(out):
         write_csv(data["records"], stream)
     for slug in data["groups"]:
         shutil.copyfile(ROOT / "data" / f"{slug}.yaml", downloads / f"{slug}.yaml")
-    shutil.copyfile(ROOT / "docs/research/references.bib", downloads / "references.bib")
+    for name in ("references.bib", "references.ris", "references.csl.json"):
+        shutil.copyfile(ROOT / "docs/research" / name, downloads / name)
     index = json.loads((SITE / "search.json").read_text(encoding="utf-8"))
     sections = search_sections(index["items"], pages)
     for section in sections:

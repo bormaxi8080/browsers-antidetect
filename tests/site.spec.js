@@ -281,7 +281,7 @@ test("page two shows product artwork in both views, details and comparison", asy
 })
 
 test("a publication uses the same visible topic in the catalog and its detail", async ({page}) => {
-  await page.goto("./#catalog?group=publications")
+  await page.goto("./#catalog?group=publications&q=FP-STALKER")
   const tile = page.locator(".card").first()
   const symbol = await tile.locator(".topic use").getAttribute("href")
   expect(symbol).toMatch(/^assets\/icons\.svg#.+/)

@@ -10,7 +10,7 @@ from scripts.catalog import GROUPS, ROOT, read_yaml, require, source_url
 ASSETS = ROOT / "web/assets"
 MARKS = ASSETS / "marks"
 FIELDS = {"format", "source", "reviewed", "sha256", "usage"}
-FORMATS = {"png", "svg", "ico", "webp"}
+FORMATS = {"png", "svg", "ico", "webp", "jpg"}
 
 
 def check_svg(raw, key):
@@ -46,6 +46,9 @@ def validate_image(raw, kind, key):
     """Check the container and length first. Playwright also decodes every image."""
     if kind == "svg":
         check_svg(raw, key)
+    elif kind == "jpg":
+        require(len(raw) > 32 and raw.startswith(b"\xff\xd8\xff") and raw.endswith(b"\xff\xd9"),
+                f"{key} invalid JPEG")
     elif kind == "png":
         require(len(raw) > 32 and raw.startswith(b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR")
                 and raw.endswith(b"IEND\xaeB\x60\x82"), f"{key} invalid PNG")
@@ -65,13 +68,13 @@ def validate_image(raw, kind, key):
 
 
 def check_logo(key, info, path):
-    require(isinstance(info, dict) and FIELDS <= info.keys() <= FIELDS | {"plate", "note", "artwork"},
+    require(isinstance(info, dict) and FIELDS <= info.keys() <= FIELDS | {"plate", "note", "artwork", "asset"},
             f"{key} invalid logo metadata")
     require(info["format"] in FORMATS, f"{key} invalid format")
     require(info["usage"] == "identification" and source_url(info["source"]), f"{key} invalid source or usage")
     require(info.get("plate", "none") in {"none", "light", "dark"}, f"{key} invalid plate")
     if "artwork" in info:
-        require(info["artwork"] in {"readme", "host", "provider"} and info.get("note"), f"{key} invalid artwork evidence")
+        require(info["artwork"] in {"readme", "host", "provider", "venue"} and info.get("note"), f"{key} invalid artwork evidence")
     reviewed = date.fromisoformat(info["reviewed"])
     require(reviewed <= datetime.now(ZoneInfo("Asia/Almaty")).date(), f"{key} future review")
     require(path.is_file() and not path.is_symlink(), f"{key} missing local file")
@@ -102,7 +105,11 @@ def assign(records, registry=None, root=MARKS):
             meta = logos[key]
             ext = meta.get("format")
             require(ext in FORMATS, f"{key} invalid format")
-            path = root / group / f"{key}.{ext}"
+            asset = meta.get("asset", key)
+            if "asset" in meta or meta.get("artwork") == "venue":
+                require(group == "publications" and meta.get("artwork") == "venue" and
+                        re.fullmatch("[a-z0-9-]+", asset), f"{key} invalid shared venue mark")
+            path = root / group / f"{asset}.{ext}"
             check_logo(key, meta, path)
             used.add(path)
             icon.update(src=f"assets/marks/{group}/{path.name}", plate=meta.get("plate", "none"))

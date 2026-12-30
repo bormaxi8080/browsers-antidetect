@@ -106,7 +106,8 @@ class IconTests(unittest.TestCase):
             icon = row["icon"]
             self.assertTrue(icon["symbol"])
             if row["id"] in self.registry["logos"]:
-                self.assertTrue(icon["src"].startswith(f'assets/marks/{row["group"]}/{row["id"]}.'))
+                asset = self.registry["logos"][row["id"]].get("asset", row["id"])
+                self.assertTrue(icon["src"].startswith(f'assets/marks/{row["group"]}/{asset}.'))
             else:
                 self.assertNotIn("src", icon)
 
@@ -238,7 +239,10 @@ class IconTests(unittest.TestCase):
         self.assertNotEqual(icons_by_id["firefox-release-calendar"]["src"],
                             icons_by_id["firefox-release-archive"]["src"])
         self.assertEqual(icons_by_id["webdriver-bidi"], {"symbol": "arrow-left-right"})
-        self.assertTrue(all("src" not in r["icon"] for r in self.rows if r["group"] == "publications"))
+        papers = [r for r in self.rows if r["group"] == "publications"]
+        self.assertTrue(all(r["icon"].get("artwork") == "venue" for r in papers if "src" in r["icon"]))
+        self.assertEqual({r["icon"]["src"] for r in papers if r["id"].startswith("popets-")},
+                         {"assets/marks/publications/pets.jpg"})
         self.assertNotEqual(icons_by_id["arc"]["src"], icons_by_id["dia"]["src"])
 
     def test_unassigned_and_overlapping_icons_are_rejected(self):
@@ -251,7 +255,7 @@ class IconTests(unittest.TestCase):
             icons.assign(self.rows, registry)
 
     def test_reject_truncated_or_mislabeled_images(self):
-        for kind in ["png", "webp", "ico"]:
+        for kind in ["png", "webp", "ico", "jpg"]:
             with self.subTest(kind=kind), self.assertRaises(ValueError):
                 icons.validate_image(b"not a picture", kind, "bad")
         with self.assertRaisesRegex(ValueError, "missing local file"):
