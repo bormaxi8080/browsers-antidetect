@@ -2413,13 +2413,12 @@ logos:
     note: SureFox Android application icon from the 42Gears Google Play listing.
 
   sitekiosk-classic:
-    format: svg
-    source: https://www.sitekiosk.com/wp-content/themes/sitekiosk/icon.svg
+    format: png
+    source: https://www.sitekiosk.com/eu/sitekiosk-classic-android-version-history/
     reviewed: '2026-12-30'
-    sha256: f89c41d7d84cebbea52bbbf99e11aa8e5290d1585dce6add06537fe1c722dcca
+    sha256: 700706dd500ba8b68cec5d0fac2a97fba52810c41fb57d3d57fe90d9c4ce4e12
     usage: identification
-    note: Official SiteKiosk family symbol. A distinct Classic launcher icon remains unverified.
-    artwork: provider
+    note: Original Android 2.11 build 8554 launcher icon, res/Cn.png (192 × 192). Windows artwork may differ.
 
   kioware-classic:
     format: png

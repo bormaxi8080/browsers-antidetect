@@ -322,7 +322,12 @@ class DeviceBrowserTests(unittest.TestCase):
         site = self.rows["sitekiosk-classic"]
         self.assertEqual(site["status"], "retirement-announced")
         self.assertIn("2030", site["details"]["summary"])
-        self.assertEqual(site["icon"]["artwork"], "provider")
+        self.assertNotIn("artwork", site["icon"])
+        classic = catalog.ROOT / "web" / site["icon"]["src"]
+        self.assertEqual(classic.suffix, ".png")
+        self.assertNotEqual(classic.read_bytes(), (catalog.ROOT / "web" / self.rows["sitekiosk-online"]["icon"]["src"]).read_bytes())
+        self.assertEqual(catalog.read_yaml("data/icons.yaml")["logos"]["sitekiosk-classic"]["sha256"],
+                         "700706dd500ba8b68cec5d0fac2a97fba52810c41fb57d3d57fe90d9c4ce4e12")
         self.assertEqual(self.rows["kioware-classic"]["engine"], "Internet Explorer")
         self.assertEqual(self.rows["kioware-classic"]["details"]["lifecycle"], ["Historical"])
         for current in ("sitekiosk-online", "kioware"):

@@ -1185,6 +1185,11 @@ test("Classic kiosk evidence stays with its edition", async ({page}) => {
   for (const label of ["September 15, 2026", "December 31, 2030", "Internet Explorer", "WebView2"]) {
     await expect(table).toContainText(label)
   }
+  await page.goto("./#resource/sitekiosk-classic")
+  const mark = page.locator('main img[data-mark="sitekiosk-classic"]')
+  await expect(mark).toHaveAttribute("src", /sitekiosk-classic\.png$/)
+  await mark.evaluate(i => i.decode())
+  expect(await mark.evaluate(i => [i.naturalWidth, i.naturalHeight])).toEqual([192, 192])
   await page.goto("./#resource/kioware-classic")
   await expect(page.locator("main")).toContainText("Historical")
   await expect(page.locator("main")).toContainText("7.6.0")

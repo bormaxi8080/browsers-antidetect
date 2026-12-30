@@ -52,8 +52,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Compare SiteKiosk Online, KioWare for Windows and Android, and SureFox for Android and Apple mobile devices.
 - [x] Record the October 2026 SureFox Android WebView cache note and WKWebView support in iOS 2.19.
 - [ ] Verify the active Android provider and current iPhone and iPad engines per SureFox build. Check whether the selected SiteKiosk engine changes cleanup.
+- [x] Trace the SiteKiosk Classic icon to the Android launcher resource in build 8554.
 - [x] Separate SiteKiosk Classic and KioWare Classic from the current product profiles.
-- [ ] Check SiteKiosk Classic Android maintenance separately from its sales cutoff. Find edition-specific SiteKiosk Classic artwork. Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.
+- [ ] Check SiteKiosk Classic Android maintenance separately from its sales cutoff. Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.

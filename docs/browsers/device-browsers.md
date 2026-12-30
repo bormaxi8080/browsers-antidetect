@@ -640,6 +640,8 @@ SureFox limits browsing to approved websites on Android, iPhone and iPad. In Oct
 
 ### SiteKiosk Classic
 
+The catalog uses the Android 2.11 build 8554 launcher icon. The Windows installer has separate setup artwork.
+
 The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android uses the system WebView. New Android sales ended on September 15, 2026. Windows support ends on December 31, 2030. For the Windows Chrome skin, support documents logout through the logout button or screensaver activation. Closing a window alone may leave session data.
 
 [Source 1](https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/) · [Source 2](https://www.sitekiosk.com/eu/sitekiosk-classic-android-version-history/) · [Source 3](https://www.sitekiosk.com/eu/news/sitekiosk-classic-pricing-portfolio-adjustments-2026/) · [Source 4](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26351) · [Source 5](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25910) · [Source 6](https://www.sitekiosk.com/eu/software-downloads/)
