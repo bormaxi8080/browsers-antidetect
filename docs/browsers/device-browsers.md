@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. Nine captures list 7.7.0 for Lite and Basic/Full. Lite is 11.8 MB and Basic/Full share a 14.1 MB package. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -797,9 +797,19 @@ The filenames come from the manuals. There is no verified executable or installe
 
 #### Annual coverage and retirement
 
+[Archived Classic pricing pages](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) describe optional annual support for the kiosk client in all three editions. The dates below are capture dates. The terms do not guarantee support today.
+
+| Windows edition | Pricing pages reviewed | Scope of support |
+| --- | --- | --- |
+| Lite | December 19, 2018 and April 14, 2021 | One-time kiosk license with optional annual upgrades. The [Lite support FAQ](https://account.kioware.com/faqs.aspx?id=-576862307) specifies 30 days of phone support and updates with a license purchase. |
+| Basic | December 19, 2018 and May 6, 2021 | One-time kiosk license with optional annual upgrades. No separate Basic support deadline appears in the pricing sheet. |
+| Full | December 19, 2018 and May 6, 2021 | Optional annual client coverage. KioCloud included support with its annual subscription. The self-hosted server had a separate annual support charge. |
+
+The [general maintenance FAQ](https://account.kioware.com/faqs.aspx?id=-2060584041) describes a 30-day window without annual coverage and phone assistance and updates throughout a paid contract year. It does not name Classic Basic or Full. The Lite FAQ names Lite without identifying a particular release. Neither FAQ sets a 30-day lifetime for the software.
+
 The [2016 renewal instructions](https://www.kioware.com/renew-kioware-support/) set the annual renewal date to the anniversary of the first purchase. The account’s maintenance status shows the actual contract end date separately. [Annual coverage](https://account.kioware.com/supportrenewal.aspx) included technical assistance and upgrade access. The December 2017 announcement required current coverage for upgrades.
 
-The reviewed terms give no separate retirement dates for Lite, Basic or Full. An expired agreement establishes the customer’s coverage status only. The historical renewal instructions do not establish that Classic renewals are available today.
+The archived January 2020 and September 2021 annual policies say that later purchases were prorated to the first renewal date. After a lapse, access to upgrades required payment for missed years. These historical terms give no separate retirement dates for Lite, Basic or Full. An expired agreement establishes the customer’s coverage status only. The historical renewal instructions do not establish that Classic renewals are available today.
 
 #### Classic session cleanup evidence
 

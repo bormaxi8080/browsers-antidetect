@@ -498,3 +498,17 @@ class DeviceBrowserTests(unittest.TestCase):
         summary = self.rows["kioware-classic"]["details"]["summary"]
         self.assertIn("Authenticode signatures remain unverified", summary)
         self.assertNotIn("8.29", summary)
+
+    def test_classic_support_terms_have_edition_specific_sources(self):
+        import json
+        details = self.rows["kioware-classic"]["details"]
+        self.assertIn("optional annual client support", details["summary"])
+        self.assertIn("Lite FAQ describes 30 days", details["supportNote"])
+        self.assertIn("date remains unconfirmed", details["supportNote"])
+        captures = json.loads((catalog.ROOT / "reports/2026-12-30/kioware-classic.json").read_text())
+        for route in ("kwlclassic", "kwk_basicclassic", "kwfwsclassic"):
+            years = {c["captured"][:4] for c in captures
+                     if f"/{route}.aspx?" in c["source"] and c["source"].endswith("_pricing")}
+            self.assertEqual(years, {"2018", "2021"})
+        for faq in ("-2060584041", "-576862307"):
+            self.assertIn(f"https://account.kioware.com/faqs.aspx?id={faq}", details["sources"])

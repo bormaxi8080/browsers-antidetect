@@ -80,7 +80,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
     - [IFV 2021, p. 21, item 11](https://arquivo.pt/noFrame/replay/20210911140544id_/https://ifv.nl/examens/documents/202105-uitvoeringsregeling-accreditatie-brwonderwijs.pdf#page=21) recommends a Chromium-based KioWare option without a Classic version.
 - [x] Confirm Windows Lite 7.6.0 in the dedicated Lite version history.
 - [ ] Determine whether 7.2.1 had its own Lite installer. The release entry excludes Lite and Basic from the fix.
-- [ ] Confirm the final installer build and product support cutoff for each Classic edition. A customer contract expiry cannot establish retirement.
+- [x] Compare the 2018 and 2021 Classic pricing sheets with the two support FAQs. Separate Full client coverage from KioCloud and server maintenance.
+- [ ] Confirm the final build and a dated end-of-support notice for each Classic edition. Check whether contracts for Classic Basic and Full explicitly include the general 30-day period. Neither purchase coverage nor IE desktop retirement dates establish Classic retirement.
 - [x] Separate historical cache options, session duration and attract screen behavior from Classic factory settings.
 - [x] Locate the [original installation and session chapters](docs/browsers/device-browsers.md#original-windows-manuals-and-trial-packages). Verify selective cache rules and automatic cookie removal when clearing cache.
 - [ ] Confirm factory settings in clean 7.7.0 configurations for Lite, Basic and Full separately. The manual images are examples.

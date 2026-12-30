@@ -1313,7 +1313,7 @@ test("Classic comparison qualifies the scope of the 7.2.1 fix", async ({page}) =
 
 test("Classic groups Basic and Full under one trial download", async ({page}) => {
   await page.goto("./#resource/kioware-classic")
-  await expect(page.locator("main")).toContainText("Basic/Full share a 14.1 MB package")
+  await expect(page.locator("main")).toContainText("Basic/Full shared a 14.1 MB package")
   await expect(page.locator("main")).not.toContainText("9.1 MB")
 })
 
@@ -1324,4 +1324,13 @@ test("Classic signature status stays with the historical product", async ({page}
   await page.goto("./#resource/kioware")
   await expect(main.locator("h1")).toContainText("KioWare")
   await expect(main).not.toContainText("Authenticode signatures remain unverified")
+})
+
+test("Classic client support is scoped to the historical editions", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  const main = page.locator("main")
+  await expect(main).toContainText("Lite, Basic and Full offered optional annual client support")
+  await page.goto("./#resource/kioware")
+  await expect(main.locator("h1")).toContainText("KioWare")
+  await expect(main).not.toContainText("optional annual client support")
 })

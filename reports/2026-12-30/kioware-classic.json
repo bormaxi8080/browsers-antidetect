@@ -341,5 +341,105 @@
         "displaySize": "121.5 MB"
       }
     ]
+  },
+  {
+    "source": "https://www.kioware.com/kwlclassic.aspx?c=kwlclassic_pricing",
+    "captured": "2018-12-19T10:35:55Z",
+    "record": "<urn:uuid:029ebdc9-8a0a-4647-9d6d-9642be2b41d7>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2018-51/segments/1544376831933.96/warc/CC-MAIN-20181219090209-20181219112209-00369.warc.gz",
+    "offset": 922994574,
+    "length": 6626,
+    "recordSha256": "32cac8b56302349808e7c8c338c0e71abcb80f40af762ad417418a6f2a1799dd"
+  },
+  {
+    "source": "https://www.kioware.com/kwk_basicclassic.aspx?c=kwkbclassic_pricing",
+    "captured": "2018-12-19T10:53:33Z",
+    "record": "<urn:uuid:6521c51e-ac2c-481e-9747-8a698d6a358a>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2018-51/segments/1544376831933.96/warc/CC-MAIN-20181219090209-20181219112209-00588.warc.gz",
+    "offset": 956627291,
+    "length": 6778,
+    "recordSha256": "93695097715ad45db7f9bb25af1d86e4cbdde03e214fd8217a3ed0897dfc6d75"
+  },
+  {
+    "source": "https://www.kioware.com/kwfwsclassic.aspx?c=kwfwsclassic_pricing",
+    "captured": "2018-12-19T10:00:37Z",
+    "record": "<urn:uuid:64ca36ce-da0c-4480-bd4a-b9e83db23219>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2018-51/segments/1544376831933.96/warc/CC-MAIN-20181219090209-20181219112140-00005.warc.gz",
+    "offset": 891345819,
+    "length": 8371,
+    "recordSha256": "329bb71a9f30cba216045f91d05999ae18c2c67b62a3b8bea61058d11bf00fa6"
+  },
+  {
+    "source": "https://www.kioware.com/kwlclassic.aspx?c=kwlclassic_pricing",
+    "captured": "2021-04-14T15:35:25Z",
+    "record": "<urn:uuid:a1df62ff-4c3b-4d6a-b517-4afd523c7f91>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-17/segments/1618038077818.23/warc/CC-MAIN-20210414125133-20210414155133-00369.warc.gz",
+    "offset": 946375064,
+    "length": 6615,
+    "recordSha256": "0ba781ebd8c39c60ecef66d6a61558d9d6b5aae82b83c2be627f8c4066b903c0"
+  },
+  {
+    "source": "https://www.kioware.com/kwk_basicclassic.aspx?c=kwkbclassic_pricing",
+    "captured": "2021-05-06T07:25:14Z",
+    "record": "<urn:uuid:ab00cebe-20ff-4e56-9374-26ad1d2eed81>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-21/segments/1620243988741.20/warc/CC-MAIN-20210506053729-20210506083729-00588.warc.gz",
+    "offset": 868060891,
+    "length": 6786,
+    "recordSha256": "b1da25c33f8fa235331a46452fb2e2b8858e24a20d5d1d2a05b1fff236e08298"
+  },
+  {
+    "source": "https://www.kioware.com/kwfwsclassic.aspx?c=kwfwsclassic_pricing",
+    "captured": "2021-05-06T05:59:47Z",
+    "record": "<urn:uuid:8c1a29c1-779e-4e66-85d9-b7813de6e733>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-21/segments/1620243988741.20/warc/CC-MAIN-20210506053729-20210506083729-00005.warc.gz",
+    "offset": 873629740,
+    "length": 8382,
+    "recordSha256": "7309d7dd17ab1ce4ae7ff1732f235f624a65979c4b740cc611bc84c167268498"
+  },
+  {
+    "source": "https://www.kioware.com/annualsupport.aspx",
+    "captured": "2020-01-23T09:40:43Z",
+    "record": "<urn:uuid:9cdba747-25c4-4d84-bcf4-6b5c51536dba>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-05/segments/1579250609478.50/warc/CC-MAIN-20200123071220-20200123100220-00493.warc.gz",
+    "offset": 940467533,
+    "length": 6824,
+    "recordSha256": "72171f5aa754833a2ba93e2053ea3c86920d99ce7a51fe317300bc052997e1b1"
+  },
+  {
+    "source": "https://www.kioware.com/annualsupport.aspx",
+    "captured": "2021-09-17T01:32:40Z",
+    "record": "<urn:uuid:1ecc41d0-39ff-40df-87e6-d363c92c6ed7>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-39/segments/1631780053918.46/warc/CC-MAIN-20210916234514-20210917024514-00173.warc.gz",
+    "offset": 800498202,
+    "length": 6820,
+    "recordSha256": "da4aed7b4ba26f78c0891b57370759c03a33f8bfd928ffbeb38e1d1787ad3b3e"
+  },
+  {
+    "source": "https://www.kioware.com/faqs.aspx?id=-2060584041",
+    "captured": "2022-07-06T16:38:11Z",
+    "record": "<urn:uuid:c347d105-30f6-46db-84db-743832abff60>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2022-27/segments/1656104675818.94/warc/CC-MAIN-20220706151618-20220706181618-00584.warc.gz",
+    "offset": 888910385,
+    "length": 6753,
+    "recordSha256": "e11693480278db233a61fc32f1a57fcba3bfc53f358198bd7bebae542fe8f4bb"
+  },
+  {
+    "source": "https://www.kioware.com/faqs.aspx?id=-576862307",
+    "captured": "2022-09-28T07:28:24Z",
+    "record": "<urn:uuid:42570469-7d9b-45cf-a044-b77af2d94424>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2022-40/segments/1664030335124.77/warc/CC-MAIN-20220928051515-20220928081515-00486.warc.gz",
+    "offset": 896522258,
+    "length": 6593,
+    "recordSha256": "3fa3b04105846bef589bf7ca049ca45d00b4b87ff1c171bf70f634e5f8088070"
   }
 ]

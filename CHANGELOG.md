@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.71.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.71.0) · 2026-12-30
+
+- Distinguish optional annual Classic client support, the Lite purchase window and separate Full management coverage.
+
 ## [1.70.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.70.0) · 2026-12-30
 
 - Trace the Classic trial redirect to Windows 8.29 and separate archived listing evidence from signature status.

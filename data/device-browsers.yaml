@@ -2913,8 +2913,8 @@
   inventory: []
   details:
     publisher: Analytical Design Solutions, Inc.
-    summary: KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. Nine captures list 7.7.0 for Lite and Basic/Full. Lite is 11.8 MB and Basic/Full
-      share a 14.1 MB package. Final builds are unconfirmed. Authenticode signatures remain unverified.
+    summary: KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full
+      shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Final builds are unconfirmed. Authenticode signatures remain unverified.
     channels:
     - Classic Lite
     - Classic Basic
@@ -2958,6 +2958,8 @@
     - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.6.0&t=4
     - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.6.0&t=2
     - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.5.0&t=2
+    - https://account.kioware.com/faqs.aspx?id=-576862307
+    - https://account.kioware.com/faqs.aspx?id=-2060584041
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app
@@ -2966,7 +2968,8 @@
     lifecycle:
     - Historical
     supportSource: https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/
-    supportNote: In 2015 KioWare tied Classic support to Microsoft support for Internet Explorer. Annual coverage was due on the first purchase anniversary each year. A final Classic support date remains unconfirmed.
+    supportNote: The 2015 policy linked Classic support to Internet Explorer. Annual coverage was due on the first purchase anniversary. The Lite FAQ describes 30 days of phone support and updates after purchase. A final Classic
+      support date remains unconfirmed.
 - id: kioware-os
   name: KioWare OS for Linux
   category: Kiosk Browsers
