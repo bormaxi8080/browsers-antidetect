@@ -1068,7 +1068,8 @@ test("dedicated kiosks show store artwork and visitor session controls", async (
 test("kiosk modes and managed apps retain distinct scopes on reload", async ({page}) => {
   const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers"
   await page.goto(url + "&kioskType=Browser+mode")
-  await expect(page.locator(".card")).toHaveCount(2)
+  await expect(page.locator(".card")).toHaveCount(3)
+  await expect(page.locator('.card [data-mark="icab-kiosk"]')).toHaveCount(1)
   await page.goto(url + "&kioskType=Managed+web+app")
   await page.reload()
   await expect(page.locator(".card")).toHaveCount(1)
@@ -1146,4 +1147,18 @@ test("framework filters match the same platform and engine", async ({page}) => {
     await expect(page.locator("table")).toContainText(label)
   }
   await expect(page.locator(".mark-credit")).toHaveCount(1)
+})
+
+test("Porteus browser selection and iCab mode retain their scope", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers&kioskType=Kiosk+OS"
+  for (const engine of ["Blink", "Gecko"]) {
+    await page.goto(url + "&engine=" + engine)
+    await expect(page.locator(".card")).toHaveCount(1)
+    await expect(page.locator(".card")).toContainText("Porteus Kiosk")
+  }
+  await page.goto("./#resource/icab")
+  await page.locator('main a[href="#resource/icab-kiosk"]').click()
+  await expect(page.locator("main")).toContainText("disable tabs")
+  await page.locator('main a[href="#resource/icab"]').click()
+  await expect(page.locator("main")).toContainText("iCloud")
 })

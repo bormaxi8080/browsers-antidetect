@@ -80,3 +80,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.48.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.48.0) | Embedded & Device Browsers | Add CEF, Qt WebEngine, Electron and WPE WebKit with upstream release links and profile notes. |
 | [1.49.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.49.0) | Embedded & Device Browsers | Connect WebKitGTK to the existing port release feed and compare it with WPE WebKit and the Ultralight SDK. |
 | [1.50.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.50.0) | Embedded & Device Browsers | Compare Tauri platform WebViews with NW.js and Electron. Test framework filters across platforms and both runtime pages. |
+| [1.51.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.51.0) | Embedded & Device Browsers | Distinguish a Linux kiosk OS from a browser mode. Link the iCab for Mac profile to its kiosk controls. |

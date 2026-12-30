@@ -2370,3 +2370,20 @@ logos:
     sha256: 0f1643f16302b2e7de66fdf91ae370a65c3811052e0c43a2908d49f60ee5a5e4
     usage: identification
     note: Original NW.js logo from the project homepage.
+
+  porteus-kiosk:
+    format: png
+    source: https://porteus-kiosk.org/css/images/logo@2x.png
+    reviewed: '2026-12-30'
+    sha256: 55e27333de5ac7b28c9e0bacbe74d4dfede3c6972fdbdd53c43f171cbb958e8a
+    usage: identification
+    note: Official high-resolution wordmark. The card displays the emblem on its left.
+    plate: light
+
+  icab-kiosk:
+    format: png
+    source: https://www.icab.de/img/iCab4Logo.png
+    reviewed: '2026-12-30'
+    sha256: 2ed86e90df2ed4fbd0788698a67971f65953bd5deb3ae200147d5d1d8e02ae80
+    usage: identification
+    note: Original iCab for Mac product icon. The kiosk setting uses the same browser.

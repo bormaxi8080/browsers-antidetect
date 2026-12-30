@@ -2656,3 +2656,68 @@
     storage:
     - App.dataPath identifies the application data directory
     releases: https://nwjs.io/downloads/
+- id: porteus-kiosk
+  name: Porteus Kiosk
+  category: Kiosk Browsers
+  website: https://porteus-kiosk.org/
+  github: null
+  engine: Firefox or Google Chrome
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Porteus Solutions
+    summary: This Linux system opens Firefox or Google Chrome at a configured homepage on boot. The administrator chooses the browser.
+    channels:
+    - Porteus Kiosk system image
+    variants:
+    - platforms:
+      - Linux
+      engine: Gecko
+      javascript: SpiderMonkey
+    - platforms:
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://porteus-kiosk.org/
+    - https://porteus-kiosk.org/parameters.html#session_idle
+    - https://porteus-kiosk.org/parameters.html#persistence
+    deviceFamily: Linux kiosk terminals
+    integration: Kiosk OS
+    kioskType: Kiosk OS
+    sessionControl: An idle restart requires a configured timeout. Persistence settings can retain visitor data across browser restarts. A screen lock preserves the session.
+    storage:
+    - Configurable persistence across restarts
+- id: icab-kiosk
+  name: iCab kiosk mode for Mac
+  category: Kiosk Browsers
+  website: https://www.icab.de/news.html
+  github: null
+  engine: WebKit
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Alexander Clauss
+    summary: The Mac browser fills the screen and restricts access to other applications. The release notes document controls for tabs and the favorites toolbar.
+    channels:
+    - iCab for Mac release
+    variants:
+    - platforms:
+      - macOS
+      engine: WebKit
+      javascript: null
+    sources:
+    - https://www.icab.de/news.html
+    - https://www.icab.de/
+    deviceFamily: Mac public workstations
+    integration: Browser mode
+    kioskType: Browser mode
+    sessionControl: Version 6.0.10 added the option to disable tabs. Verify data cleanup between visitors separately from full-screen restrictions.
+    model: Proprietary
+    releases: https://www.icab.de/news.html

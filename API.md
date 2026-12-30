@@ -70,8 +70,8 @@ Use `category=Microcontroller Browsers` with `renderingMode` (On device, Gateway
 
 Filter `category=Embedded Runtimes` by `runtimeType` (Platform WebView, Embeddable library, Application framework or Embedded port). These components use `integration=Web runtime`. Read `updateMethod` alongside the platform variant. Both runtime type and update method are available in details and CSV.
 
-Filter `category=Kiosk Browsers` by `kioskType` (Dedicated app, Browser mode or Managed web app). The `sessionControl` field describes documented controls and prerequisites. Both fields appear in details and CSV. A timeout alone gives no assurance of data removal.
+Filter `category=Kiosk Browsers` by `kioskType` (Dedicated app, Browser mode, Managed web app or Kiosk OS). The `sessionControl` field describes documented controls and prerequisites. Both fields appear in details and CSV. A timeout alone gives no assurance of data removal.
 
-The `Browser mode` integration refers to a configuration of an existing browser. ChromeOS web kiosks use `Web runtime` integration with the `Managed web app` deployment. Count deployment profiles separately from distinct browser products.
+The `Kiosk OS` integration and deployment identify a dedicated operating system. Each supported browser choice has a separate variant. The `Browser mode` integration refers to a configuration of an existing browser. ChromeOS web kiosks use `Web runtime` integration with the `Managed web app` deployment. Count deployment profiles separately from distinct browser products.
 
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.

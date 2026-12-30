@@ -296,6 +296,10 @@ The chip outline represents the platform. The following notes distinguish launch
 - [Firefox kiosk mode](https://www.npmjs.com/package/@browser-logos/firefox/v/3.0.10) · Mozilla · Firefox product mark for its desktop kiosk mode.
 - [ChromeOS web kiosk](https://www.npmjs.com/package/@browser-logos/chrome/v/2.0.0) · Google · Chrome browser mark for managed ChromeOS web kiosks. Individual sites may supply different artwork.
 
+- [Porteus Kiosk](https://porteus-kiosk.org/css/images/logo@2x.png) · Porteus Solutions · Official high-resolution wordmark. The card displays the emblem on its left.
+
+- [iCab kiosk mode for Mac](https://www.icab.de/img/iCab4Logo.png) · Alexander Clauss · Original iCab for Mac product icon. The kiosk setting uses the same browser.
+
 ## Embedded Runtimes
 
 - [Android System WebView](https://play-lh.googleusercontent.com/VEAUJxC9ppzMhFqoGgJo7sxl47lg4V2wK6oqbkbJ6f60M6gW0cvqGmWsG5hqWQhTLBruCOFgcGTh9RdXIcsW=s192) · Google · Google Play icon for com.google.android.webview.

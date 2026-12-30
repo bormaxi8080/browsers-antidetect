@@ -556,7 +556,9 @@ Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser r
 
 [Compare browser modes and managed web apps](https://browsers.osintech.dev/#compare?ids=edge-kiosk,firefox-kiosk,chromeos-web-kiosk)
 
-Use **Kiosk deployment** to distinguish a dedicated application from a launch mode of an existing browser or a web app assigned to a managed device. Edge and Firefox use their regular product icons. The Chrome mark identifies the platform browser for the ChromeOS deployment. A managed site can have its own icon.
+[Compare Porteus Kiosk and iCab kiosk mode](https://browsers.osintech.dev/#compare?ids=porteus-kiosk,icab-kiosk)
+
+Use **Kiosk deployment** to distinguish dedicated applications, browser modes, managed web apps and kiosk operating systems. Edge and Firefox use their regular product icons. The Chrome mark identifies the platform browser for the ChromeOS deployment. A managed site can have its own icon.
 
 For a shared terminal, check three things separately. Which sites can the visitor open? What keeps them inside the app? What happens to the previous visitor’s data? An idle timer may simply return to the first page. Confirm cookie, form and file cleanup on the deployed configuration before letting visitors enter personal data.
 
@@ -595,6 +597,18 @@ Firefox hides browser controls for full-screen use. The macOS system menu remain
 Administrators can assign a website, progressive web app or isolated web app to a managed ChromeOS kiosk. Google documents automatic permission grants for the configured origin, including camera and microphone access without a visitor prompt. Review additional allowed origins for sites and PWAs.
 
 [Source 1](https://support.google.com/chrome/a/answer/9781496?hl=en)
+
+### Porteus Kiosk
+
+This Linux system opens Firefox or Google Chrome at a configured homepage on boot. The administrator chooses the browser. An idle restart requires a configured timeout. Persistence settings can retain visitor data across browser restarts. A screen lock preserves the session.
+
+[Source 1](https://porteus-kiosk.org/) · [Source 2](https://porteus-kiosk.org/parameters.html#session_idle) · [Source 3](https://porteus-kiosk.org/parameters.html#persistence)
+
+### iCab kiosk mode for Mac
+
+The Mac browser fills the screen and restricts access to other applications. The release notes document controls for tabs and the favorites toolbar. Version 6.0.10 added the option to disable tabs. Verify data cleanup between visitors separately from full-screen restrictions.
+
+[Source 1](https://www.icab.de/news.html) · [Source 2](https://www.icab.de/)
 
 ## Embedded Runtimes
 

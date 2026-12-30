@@ -78,6 +78,7 @@ select{appearance:none;padding:0 23px 0 0;field-sizing:content;max-width:150px;h
 .card:hover{border-color:#93baaa;box-shadow:0 4px 16px #143a2b0d}
 .row{gap:13px}
 .mark{width:44px;height:44px;object-fit:contain;flex:none}
+.mark[data-mark="porteus-kiosk"]{object-fit:cover;object-position:left center}
 .topic{border-radius:12px;display:inline-grid;place-items:center;background:var(--mint);color:var(--green)}
 .topic .icon{width:58%;height:58%;stroke-width:1.7}
 .topic-publications,.topic-research-tools{background:var(--blue);color:var(--tag)}

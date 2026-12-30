@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.51.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.51.0) · 2026-12-30
+
+- Distinguish a Linux kiosk OS from a browser mode. Link the iCab for Mac profile to its kiosk controls.
+
 ## [1.50.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.50.0) · 2026-12-30
 
 - Compare Tauri platform WebViews with NW.js and Electron. Test framework filters across platforms and both runtime pages.

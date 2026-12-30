@@ -295,3 +295,13 @@ class DeviceBrowserTests(unittest.TestCase):
         nw = self.rows["nwjs"]["details"]
         self.assertEqual(nw["channels"], ["Normal", "SDK"])
         self.assertEqual(nw["variants"][0]["javascript"], "V8")
+
+    def test_kiosk_os_and_mac_mode(self):
+        info = self.rows["porteus-kiosk"]["details"]
+        self.assertEqual({v["engine"] for v in info["variants"]}, {"Gecko", "Blink"})
+        self.assertEqual(info["kioskType"], "Kiosk OS")
+        with self.assertRaisesRegex(ValueError, "inconsistent kiosk OS"):
+            catalog.check_details(info | {"integration": "Installable"}, "Porteus")
+        mac = self.rows["icab-kiosk"]["details"]
+        self.assertEqual(mac["variants"][0]["platforms"], ["macOS"])
+        self.assertEqual(mac["integration"], "Browser mode")

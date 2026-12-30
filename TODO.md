@@ -46,7 +46,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Compare dedicated kiosk applications for Android and iPad with edition-specific store artwork.
 - [ ] Verify the current Kiosk Pro Lite engine after the version 12 changes. Test exit restrictions, idle resets and storage on managed devices before making isolation claims.
 - [x] Separate browser modes and managed ChromeOS web deployments from dedicated applications.
-- [ ] Verify download retention, crash recovery, permission prompts and relaunch on managed hardware. Review Porteus Kiosk, SiteKiosk, KioWare, SureFox and current iCab kiosk controls separately.
+- [ ] Verify download retention, crash recovery, permission prompts and relaunch on managed hardware.
+- [x] Compare Porteus Kiosk with iCab kiosk mode on macOS. Record the two Porteus browser choices separately.
+- [ ] Verify persistence after timeout and restart on physical kiosks. Check iCab 6 tab controls and session cleanup with a fresh Mac profile.
+- [ ] Review SiteKiosk, KioWare and SureFox.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.
 - [x] Compare Chromium embedding in CEF, Electron and Qt WebEngine with the WPE port of WebKit for embedded Linux.
 - [ ] Check vendor backports and downstream WPE builds on specific devices. Verify the distribution of Qt WebEngine modules and licenses per build. Look for a dedicated module mark.
@@ -333,6 +336,8 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [New Nintendo 3DS Internet Browser](https://www.nintendo.co.jp/hardware/3dsseries/internetbrowser/modal_net.html) — Which browser preferences persist across console profiles?
 
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
+- [ ] [Porteus Kiosk](https://porteus-kiosk.org/) — Which cookies and saved form entries survive an idle restart for each persistence setting?
+- [ ] [iCab kiosk mode for Mac](https://www.icab.de/news.html) — Does the Mac kiosk mode clear site data or affect iCloud synchronization between visitors?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?
