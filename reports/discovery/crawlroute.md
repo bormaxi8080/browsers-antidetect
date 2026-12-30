@@ -11,7 +11,7 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Mozilla Readability | parse | github.com | readability | Mozilla library reviewed against https://github.com/mozilla/readability |
 | Selenium | browser | selenium.dev | selenium-webdriver | WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/ |
 
-## Likely duplicates (34)
+## Likely duplicates (37)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,8 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | [Cheerio](https://crawlroute.com/tools/cheerio/) | parse | cheerio.js.org | cheerio | name/id + domain |
 | ClawEngine.ai | agent | clawengine.ai | clawengine | name/id + domain |
 | [Colly](https://crawlroute.com/tools/colly/) | framework | go-colly.org | colly | name/id + domain + repository |
-| [Crawlee](https://crawlroute.com/tools/crawlee/) | framework | crawlee.dev | crawlee | name/id + domain + repository |
+| [Crawl4AI](https://crawlroute.com/tools/crawl4ai/) | api | docs.crawl4ai.com | crawl4ai | name/id + domain + repository |
+| feapder | framework | feapder.com | feapder | name/id + domain |
 | Firecrawl | api | firecrawl.dev | firecrawl | name/id + domain |
 | HeadlessBrowserAPI | browser | headlessbrowserapi.com | headlessbrowserapi | name/id + domain |
 | Hyperbrowser | browser | hyperbrowser.ai | hyperbrowser | name/id + domain |
@@ -35,12 +36,14 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Lexmount Browser | browser | browser.lexmount.com | lexmount-browser | name/id + domain |
 | Lightpanda | browser | lightpanda.io | lightpanda | name/id + domain |
 | lxml | parse | lxml.de | lxml | name/id + domain |
+| [Nokogiri](https://crawlroute.com/tools/nokogiri/) | parse | nokogiri.org | nokogiri | name/id + domain |
 | Notte | agent | notte.cc | notte | name/id + domain |
 | [Playwright](https://crawlroute.com/tools/playwright/) | browser | playwright.dev | playwright | name/id + domain + repository |
 | Puppeteer | browser | pptr.dev | puppeteer | name/id + domain |
 | Remote Browser | browser | remote-browser.dev | remote-browser | name/id + domain |
 | Requests | http | requests.readthedocs.io | requests | name/id + domain |
 | Scrapeless | browser | scrapeless.com | scrapeless | name/id + domain |
+| [Scrapling](https://crawlroute.com/tools/scrapling/) | framework | scrapling.readthedocs.io | scrapling | name/id + domain + repository |
 | [Scrapy](https://crawlroute.com/tools/scrapy/) | framework | scrapy.org | scrapy | name/id + domain + repository |
 | Skyvern | agent | skyvern.com | skyvern | name/id + domain |
 | Stagehand | agent | stagehand.dev | stagehand | name/id + domain |
@@ -50,10 +53,17 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Thunderbit | platform | thunderbit.com | thunderbit | name/id + domain |
 | [Trafilatura](https://crawlroute.com/tools/trafilatura/) | parse | trafilatura.readthedocs.io | trafilatura | name/id + domain + repository |
 
-## Ambiguous matches (0)
+## Ambiguous matches (7)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
+| [Crawlee](https://crawlroute.com/tools/crawlee/) | framework | crawlee.dev | crawlee, crawlee-python | crawlee (name/id + domain + repository), crawlee-python (domain + repository) |
+| DrissionPage | browser | github.com | drissionpage | drissionpage (name/id) |
+| [goquery](https://crawlroute.com/tools/goquery/) | parse | github.com | goquery | goquery (name/id) |
+| [jsoup](https://crawlroute.com/tools/jsoup/) | parse | github.com | jsoup | jsoup (name/id) |
+| [Parsel](https://crawlroute.com/tools/parsel/) | parse | github.com | parsel | parsel (name/id) |
+| scrapy-redis | framework | github.com | scrapy-redis | scrapy-redis (name/id) |
+| selectolax | parse | github.com | selectolax | selectolax (name/id) |
 
 ## Related resources (4)
 
@@ -64,7 +74,7 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | ScrapeGraphAI | api | scrapegraphai.com | scrapegraphai | Hosted API versus library |
 | Scrapy Getting Started Tutorial | learn | docs.scrapy.org | scrapy | Tutorial |
 
-## Unmatched candidates (62)
+## Unmatched candidates (52)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
@@ -73,36 +83,29 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | [Axiom.ai](https://crawlroute.com/tools/axiom/) | platform | axiom.ai | — | No match |
 | [Bright Data](https://crawlroute.com/tools/brightdata/) | proxy | brightdata.com | — | No match |
 | [Browse AI](https://crawlroute.com/tools/browse-ai/) | platform | browse.ai | — | No match |
-| [Crawl4AI](https://crawlroute.com/tools/crawl4ai/) | api | docs.crawl4ai.com | — | No match |
 | [Crawlbase](https://crawlroute.com/tools/crawlbase/) | api | crawlbase.com | — | No match |
 | [curl](https://crawlroute.com/tools/curl/) | http | curl.se | — | No match |
 | Decodo | proxy | decodo.com | — | No match |
 | Diffbot | api | diffbot.com | — | No match |
-| DrissionPage | browser | github.com | — | No match |
-| feapder | framework | feapder.com | — | No match |
 | Gaffa | api | gaffa.dev | — | No match |
 | GcrawlAI | api | gcrawlai.com | — | No match |
-| [goquery](https://crawlroute.com/tools/goquery/) | parse | github.com | — | No match |
 | HasData | api | hasdata.com | — | No match |
 | Houyi Collector | platform | houyicaiji.com | — | No match |
 | HTTPX | http | python-httpx.org | — | No match |
 | IPRoyal | proxy | iproyal.com | — | No match |
 | Jina Reader | api | jina.ai | — | No match |
 | jq | http | jqlang.org | — | No match |
-| [jsoup](https://crawlroute.com/tools/jsoup/) | parse | github.com | — | No match |
 | Kadoa | platform | kadoa.com | — | No match |
 | Keydatas | platform | keydatas.com | — | No match |
 | Locoy | platform | locoy.com | — | No match |
 | MDN · HTTP Guide | learn | developer.mozilla.org | — | No match |
 | MDN · CSS selectors | learn | developer.mozilla.org | — | No match |
 | Nimble | api | nimbleway.com | — | No match |
-| [Nokogiri](https://crawlroute.com/tools/nokogiri/) | parse | nokogiri.org | — | No match |
 | Octoparse | platform | octoparse.com | — | No match |
 | Olostep | api | olostep.com | — | No match |
 | Oxylabs | proxy | oxylabs.io | — | No match |
 | Parse | api | parse.bot | — | No match |
 | ParseHub | platform | parsehub.com | — | No match |
-| [Parsel](https://crawlroute.com/tools/parsel/) | parse | github.com | — | No match |
 | Rayobyte | proxy | rayobyte.com | — | No match |
 | Robots protocol specification | learn | rfc-editor.org | — | No match |
 | Scrape.do | api | scrape.do | — | No match |
@@ -113,14 +116,11 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | ScrapingAnt | api | scrapingant.com | — | No match |
 | ScrapingBee | api | scrapingbee.com | — | No match |
 | Scrapingdog | api | scrapingdog.com | — | No match |
-| [Scrapling](https://crawlroute.com/tools/scrapling/) | framework | scrapling.readthedocs.io | — | No match |
-| scrapy-redis | framework | github.com | — | No match |
 | Screenshot Machine | screenshot | screenshotmachine.com | — | No match |
 | ScreenshotAPI.net | screenshot | screenshotapi.net | — | No match |
 | ScreenshotAPI | screenshot | screenshotapi.to | — | No match |
 | Screenshotlayer | screenshot | screenshotlayer.com | — | No match |
 | ScreenshotOne | screenshot | screenshotone.com | — | No match |
-| selectolax | parse | github.com | — | No match |
 | SOAX | proxy | soax.com | — | No match |
 | Spider | api | spider.cloud | — | No match |
 | Tavily | api | tavily.com | — | No match |

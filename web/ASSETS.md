@@ -351,3 +351,13 @@ TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Des
 - [Stagehand](https://www.stagehand.dev/apple-icon.png?apple-icon.3_vqjztxzz_km.png) · Original official site icon for identification.
 - [Notte](https://www.notte.cc/favicons/apple-touch-icon.png) · Original official site icon for identification.
 - [ClawEngine.ai](https://clawengine.ai/apple-touch-icon.png) · Original official site icon for identification.
+
+## Crawling and parsing tools
+- [Crawl4AI](https://crawl4ai.com/apple-touch-icon.png) · UncleCode · Original artwork for identification.
+- [Scrapling](https://scrapling.readthedocs.io/en/latest/assets/logo.png) · D4Vinci · Original artwork for identification.
+- [Crawlee for Python](https://crawlee.dev/python/img/favicon.ico) · Apify · Original artwork for identification. Official favicon served as PNG bytes under an ICO filename.
+- [DrissionPage](https://www.drissionpage.cn/img/color_logo.png) · g1879 · Original artwork for identification.
+- [feapder](https://markdown-media.oss-cn-beijing.aliyuncs.com/2021/02/08/feapder.png) · Boris-code · Original artwork for identification.
+- [selectolax](https://selectolax.readthedocs.io/en/latest/_static/logo.png) · rushter · Original artwork for identification.
+- [jsoup](https://jsoup.org/favicon@0nJgOf.ico) · jhy · Original artwork for identification. Official favicon served as PNG bytes under an ICO filename.
+- [Nokogiri](https://nokogiri.org/images/nokogiri-serif-black.png) · Sparkle Motion · Original artwork for identification.

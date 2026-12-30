@@ -1420,3 +1420,22 @@ test("published parser sample gives the HTML5 control counts", async ({page}) =>
   })
   expect(observation).toEqual([0, 1, 2, "Café & 東京"])
 })
+
+test("crawler and parser profiles use local marks and link to the correct chapter", async ({page}) => {
+  const tools = ["crawl4ai", "scrapling", "crawlee-python", "drissionpage", "feapder", "scrapy-redis"]
+  for (const id of [...tools, "selectolax", "jsoup", "nokogiri", "goquery", "parsel"]) {
+    await page.goto("./#resource/" + id)
+    const panel = page.locator(".panel")
+    const chapter = tools.includes(id) ? "ecosystem" : "parsers"
+    await expect(panel.getByRole("link", {name:"Read the guide"})).toHaveAttribute("href",
+      new RegExp("guide/extraction/" + chapter + "/$"))
+    if (["scrapy-redis", "goquery", "parsel"].includes(id)) {
+      await expect(panel.locator(".topic svg")).toBeVisible()
+    } else {
+      const mark = panel.locator('img[data-mark="' + id + '"]')
+      const group = id === "drissionpage" ? "automation" : "scraping"
+      await expect(mark).toHaveAttribute("src", "assets/marks/" + group + "/" + id + ".png")
+      await mark.evaluate(el => el.decode())
+    }
+  }
+})

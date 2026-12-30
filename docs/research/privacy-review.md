@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 364 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 375 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -25,10 +25,10 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Reference | 27 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
-| Component | 26 |
+| Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 139 |
+| Open question | 145 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -279,6 +279,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Stagehand](https://www.stagehand.dev/) | Open question | Which observations leave the local browser when a model is called? |
 | [Notte](https://www.notte.cc/) | Open question | Who can access session recordings, files and saved profiles? |
 | [ClawEngine.ai](https://clawengine.ai/) | Open question | How are browser downloads separated across team members and backups? |
+| [DrissionPage](https://www.drissionpage.cn/) | Open question | How is session data handled when switching between browser and HTTP modes? |
 | [Alibaba Page Agent](https://github.com/alibaba/page-agent) | Data transfer | [The test API processes data via Alibaba Cloud. A configured remote model receives task data.](privacy-advisories.md#alibaba-page-agent) |
 | [Blood Browser](https://bloodbrowser.context.dev/) | Data transfer | [In agent mode the selected model endpoint receives the prompt and tool results, potentially including private page content.](privacy-advisories.md#blood-browser) |
 | [Browser Harness](https://github.com/browser-use/browser-harness) | Telemetry or logs | [The Browser Harness CLI documents opt-out anonymous telemetry.](privacy-advisories.md#browser-harness) |
@@ -318,6 +319,16 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [Crawl4AI](https://docs.crawl4ai.com/) | Open question | Which results are cached locally or passed to a configured model provider? |
+| [Scrapling](https://scrapling.readthedocs.io/en/latest/) | Open question | What session data and checkpoints remain after a spider stops? |
+| [Crawlee for Python](https://crawlee.dev/python/) | Open question | Which run data persists in the Python storage backend? |
+| [feapder](https://feapder.com/) | Open question | Which fields reach shared queues and monitoring logs? |
+| [scrapy-redis](https://scrapy-redis.readthedocs.io/en/latest/) | Open question | Who can read queued requests and how long do completed runs remain in Redis? |
+| [selectolax](https://selectolax.readthedocs.io/en/latest/) | Component | A local parsing library. Check input decoding and the installed Lexbor build. |
+| [jsoup](https://jsoup.org/) | Component | Separate fetching a URL from parsing a supplied string. |
+| [Nokogiri](https://nokogiri.org/) | Component | Record the selected backend and its native library versions. |
+| [goquery](https://pkg.go.dev/github.com/PuerkitoBio/goquery) | Component | The caller selects the input reader and performs any required transcoding. |
+| [Parsel](https://parsel.readthedocs.io/en/latest/) | Component | Distinguish local selection from the application supplying the document. |
 | [Apify](https://docs.apify.com/) | Access or retention | [Anyone with a resource ID may read data when the corresponding sharing mode is enabled.](privacy-advisories.md#apify) |
 | [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) | Component | Review the installed version, dependency advisories and the application supplying input. |
 | [Cheerio](https://cheerio.js.org/docs/basics/loading/) | Component | Review the installed version, dependency advisories and the application supplying input. |

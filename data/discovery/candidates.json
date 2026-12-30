@@ -135,9 +135,11 @@
   },
   {
     "id": "crawl4ai",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "crawl4ai"
+    ],
+    "reason": "name/id + domain + repository"
   },
   {
     "id": "crawlbase",
@@ -147,11 +149,12 @@
   },
   {
     "id": "crawlee",
-    "status": "likely",
+    "status": "review",
     "targets": [
-      "crawlee"
+      "crawlee",
+      "crawlee-python"
     ],
-    "reason": "name/id + domain + repository"
+    "reason": "crawlee (name/id + domain + repository), crawlee-python (domain + repository)"
   },
   {
     "id": "curl",
@@ -173,15 +176,19 @@
   },
   {
     "id": "drissionpage",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "review",
+    "targets": [
+      "drissionpage"
+    ],
+    "reason": "drissionpage (name/id)"
   },
   {
     "id": "feapder",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "feapder"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "firecrawl",
@@ -205,9 +212,11 @@
   },
   {
     "id": "goquery",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "review",
+    "targets": [
+      "goquery"
+    ],
+    "reason": "goquery (name/id)"
   },
   {
     "id": "hasdata",
@@ -263,9 +272,11 @@
   },
   {
     "id": "jsoup",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "review",
+    "targets": [
+      "jsoup"
+    ],
+    "reason": "jsoup (name/id)"
   },
   {
     "id": "kadoa",
@@ -337,9 +348,11 @@
   },
   {
     "id": "nokogiri",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "nokogiri"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "notte",
@@ -381,9 +394,11 @@
   },
   {
     "id": "parsel",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "review",
+    "targets": [
+      "parsel"
+    ],
+    "reason": "parsel (name/id)"
   },
   {
     "id": "playwright",
@@ -511,9 +526,11 @@
   },
   {
     "id": "scrapling",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrapling"
+    ],
+    "reason": "name/id + domain + repository"
   },
   {
     "id": "scrapy",
@@ -525,9 +542,11 @@
   },
   {
     "id": "scrapy-redis",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "review",
+    "targets": [
+      "scrapy-redis"
+    ],
+    "reason": "scrapy-redis (name/id)"
   },
   {
     "id": "scrapy-tutorial",
@@ -569,9 +588,11 @@
   },
   {
     "id": "selectolax",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "review",
+    "targets": [
+      "selectolax"
+    ],
+    "reason": "selectolax (name/id)"
   },
   {
     "id": "selenium",

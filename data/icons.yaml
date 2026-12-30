@@ -11,6 +11,9 @@ defaults:
   research-tools: microscope
   publications: book-open
 topics:
+  scrapy-redis: network
+  goquery: file-code
+  parsel: file-code
   hackers-arise-osint: book-open
   truth-hounds-guide: book-open
   microsoft-playwright-mcp: plug
@@ -2570,5 +2573,71 @@ logos:
     source: https://clawengine.ai/apple-touch-icon.png
     reviewed: '2026-12-30'
     sha256: 31267582fb541efd1ecb5a94ab05db73cdd8c76b97d2c91639ef1a26d7229e7e
+    usage: identification
+    plate: light
+
+  crawl4ai:
+    format: png
+    source: https://crawl4ai.com/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 9e0eb3fb0191c6adc4db4a8aa2d083aa122ddca74f3df296334fa9d94eeef8db
+    usage: identification
+    plate: light
+
+  scrapling:
+    format: png
+    source: https://scrapling.readthedocs.io/en/latest/assets/logo.png
+    reviewed: '2026-12-30'
+    sha256: c9789f2adbdc49861e2ca4953298cb0df0e711ba476da79236eddb0d392980b2
+    usage: identification
+    plate: light
+
+  crawlee-python:
+    format: png
+    source: https://crawlee.dev/python/img/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 19b2bfc42aee2cdc8f854f1eeedec5607a9524cf659a9fc82d714d8935f5cd02
+    usage: identification
+    plate: light
+    note: Official favicon served as PNG bytes under an ICO filename.
+
+  drissionpage:
+    format: png
+    source: https://www.drissionpage.cn/img/color_logo.png
+    reviewed: '2026-12-30'
+    sha256: f15f2cadcbf04d8ed9605abee0c2fcaf275ec4487510b653aaf111b162ca5310
+    usage: identification
+    plate: light
+
+  feapder:
+    format: png
+    source: https://markdown-media.oss-cn-beijing.aliyuncs.com/2021/02/08/feapder.png
+    reviewed: '2026-12-30'
+    sha256: 142f75540c758748868cb65932f1ce0b0057624ab8c8637e6584543c8c773e13
+    usage: identification
+    plate: light
+
+  selectolax:
+    format: png
+    source: https://selectolax.readthedocs.io/en/latest/_static/logo.png
+    reviewed: '2026-12-30'
+    sha256: cda7449f35121f38c54b57c72a319cc312063b61f0899dc5f82e49f3076e0521
+    usage: identification
+    plate: light
+
+  jsoup:
+    format: png
+    source: https://jsoup.org/favicon@0nJgOf.ico
+    reviewed: '2026-12-30'
+    sha256: d2726039f9526aa74ac339e0f2159a48d8f9aafaefb5f62bb95bce11f53d38db
+    usage: identification
+    plate: light
+    note: Official favicon served as PNG bytes under an ICO filename.
+
+  nokogiri:
+    format: png
+    source: https://nokogiri.org/images/nokogiri-serif-black.png
+    reviewed: '2026-12-30'
+    sha256: 54535a1e9095688b174360bc525d11aa0bc5fb54dd1ec170a072be5b49ea1d0d
     usage: identification
     plate: light

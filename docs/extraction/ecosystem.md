@@ -16,6 +16,25 @@ A crawler finds pages. A renderer constructs a page state. A parser identifies f
 | Interpret fields with a model | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) combines language models and processing steps. | Whether each field is explicitly present in the source or inferred |
 | Save a visual record | [ScrapeServ](https://github.com/goodreasonai/ScrapeServ) describes a self-hosted screenshot service. | Which viewport and scroll state were visible. A screenshot cannot prove record counts. |
 
+## Crawling frameworks and components
+
+These entries cover developer tools. Review the storage and rendering choices for each run. A repository license covers the named project. Hosted plans and dependencies can have separate terms.
+
+| Project | Role | Deployment question |
+| --- | --- | --- |
+| [Crawl4AI](https://docs.crawl4ai.com/) · [Repository](https://github.com/unclecode/crawl4ai) | Python crawler for collecting pages and producing Markdown or structured records. This entry covers the repository, separate from the hosted API. | Which results are cached locally or passed to a configured model provider? |
+| [Scrapling](https://scrapling.readthedocs.io/en/latest/) · [Repository](https://github.com/D4Vinci/Scrapling) | Python framework combining HTML selection, HTTP or browser fetching and concurrent spiders. | What session data and checkpoints remain after a spider stops? |
+| [Crawlee for Python](https://crawlee.dev/python/) · [Repository](https://github.com/apify/crawlee-python) | Python implementation of Crawlee with HTTP and Playwright crawlers, request queues and dataset storage. | Which run data persists in the Python storage backend? |
+| [DrissionPage](https://www.drissionpage.cn/) · [Repository](https://github.com/g1879/DrissionPage) | Python automation library for Chromium browsers and direct HTTP requests. Commercial use requires permission under the repository terms. | How is session data handled when switching between browser and HTTP modes? |
+| [feapder](https://feapder.com/) · [Repository](https://github.com/Boris-code/feapder) | Python framework for single-process, distributed and batch crawling with task scheduling and deduplication. | Which fields reach shared queues and monitoring logs? |
+| [scrapy-redis](https://scrapy-redis.readthedocs.io/en/latest/) · [Repository](https://github.com/rmax/scrapy-redis) | Redis components for distributing Scrapy requests among workers and detecting repeated requests. | Who can read queued requests and how long do completed runs remain in Redis? |
+
+### Reading the project terms
+
+[Crawl4AI](https://github.com/unclecode/crawl4ai/blob/main/LICENSE) appends a prominent attribution requirement to its Apache 2.0 text. [DrissionPage](https://github.com/g1879/DrissionPage/blob/master/LICENSE) requires separate authorization for commercial use. For feapder, compare the [repository text](https://github.com/Boris-code/feapder/blob/master/LICENSE) with the [package metadata](https://pypi.org/project/feapder/).
+
+The [JavaScript](https://crawlee.dev/js/docs/quick-start) and [Python](https://crawlee.dev/python/docs/quick-start) implementations of Crawlee have separate repositories. Record the implementation and package version before comparing runs. For parser behavior, see the [malformed HTML comparison](parsers.md#recovering-malformed-html).
+
 ## A decision you can test
 
 Take the [synthetic article](../examples/article.html) and the [bookmark page](../examples/bookmarks.html). For the article, retain its title, machine-readable date and body. For the bookmarks, retain the parent list, position, visible title and destination.

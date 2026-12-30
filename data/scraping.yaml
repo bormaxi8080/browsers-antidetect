@@ -447,3 +447,232 @@
     advisoryType: Access or retention
     advisory: "Zap history retains automation run data. The retention period depends on plan and settings."
     sources: ["https://help.zapier.com/hc/en-us/articles/8496327478413-Customize-data-retention-in-Zapier", "https://help.zapier.com/hc/en-us/articles/22234847450893-Classic-Zaps-quick-start-guide"]
+
+- id: crawl4ai
+  name: Crawl4AI
+  category: Crawler
+  website: https://docs.crawl4ai.com/
+  github: https://github.com/unclecode/crawl4ai
+  engine: Browser-backed Python crawler
+  license: Apache-2.0 with additional attribution
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/ecosystem.md
+  inventory: []
+  details:
+    publisher: UncleCode
+    summary: Python crawler for collecting pages and producing Markdown or structured records. This entry covers the repository, separate from the hosted API.
+    model: Source available
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/unclecode/crawl4ai
+    - https://github.com/unclecode/crawl4ai/blob/main/LICENSE
+    - https://docs.crawl4ai.com/core/markdown-generation/
+    licenseNote: The repository appends prominent attribution requirements to Apache 2.0. Review the full license before reuse.
+
+- id: scrapling
+  name: Scrapling
+  category: Crawler
+  website: https://scrapling.readthedocs.io/en/latest/
+  github: https://github.com/D4Vinci/Scrapling
+  engine: HTTP and browser fetchers
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/ecosystem.md
+  inventory: []
+  details:
+    publisher: D4Vinci
+    summary: Python framework combining HTML selection, HTTP or browser fetching and concurrent spiders.
+    model: Open source
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/D4Vinci/Scrapling
+    - https://github.com/D4Vinci/Scrapling/blob/main/LICENSE
+
+- id: crawlee-python
+  name: Crawlee for Python
+  category: Crawler
+  website: https://crawlee.dev/python/
+  github: https://github.com/apify/crawlee-python
+  engine: HTTP or Playwright
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/ecosystem.md
+  inventory: []
+  details:
+    publisher: Apify
+    summary: Python implementation of Crawlee with HTTP and Playwright crawlers, request queues and dataset storage.
+    model: Open source
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/apify/crawlee-python
+    - https://github.com/apify/crawlee-python/blob/master/LICENSE
+    - https://crawlee.dev/python/docs/quick-start
+    country: Czechia
+    countryCode: cz
+    countryBasis: Registration
+    countryEntity: Apify Technologies s.r.o.
+    countrySource: https://apify.com/contact
+    countryReviewed: '2026-12-30'
+
+- id: feapder
+  name: feapder
+  category: Crawler
+  website: https://feapder.com/
+  github: https://github.com/Boris-code/feapder
+  engine: Optional browser rendering
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/ecosystem.md
+  inventory: []
+  details:
+    publisher: Boris-code
+    summary: Python framework for single-process, distributed and batch crawling with task scheduling and deduplication.
+    model: Open source
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/Boris-code/feapder
+    - https://github.com/Boris-code/feapder/blob/master/LICENSE
+    - https://pypi.org/project/feapder/
+    licenseNote: The repository file carries a Modifications heading. PyPI identifies the project as MIT. Check the exact package terms.
+
+- id: scrapy-redis
+  name: scrapy-redis
+  category: Crawler component
+  website: https://scrapy-redis.readthedocs.io/en/latest/
+  github: https://github.com/rmax/scrapy-redis
+  engine: Redis-backed Scrapy components
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/ecosystem.md
+  inventory: []
+  details:
+    publisher: rmax
+    summary: Redis components for distributing Scrapy requests among workers and detecting repeated requests.
+    model: Open source
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/rmax/scrapy-redis
+    - https://github.com/rmax/scrapy-redis/blob/master/LICENSE
+    - https://pypi.org/project/scrapy-redis/
+
+- id: selectolax
+  name: selectolax
+  category: HTML parser
+  website: https://selectolax.readthedocs.io/en/latest/
+  github: https://github.com/rushter/selectolax
+  engine: Lexbor
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/parsers.md
+  inventory: []
+  details:
+    publisher: rushter
+    summary: Python HTML5 parser backed by Lexbor. CSS selectors operate on the recovered document tree.
+    model: Open source
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/rushter/selectolax
+    - https://github.com/rushter/selectolax/blob/master/LICENSE
+    - https://pypi.org/project/selectolax/
+    licenseNote: MIT covers selectolax. The project lists Apache 2.0 for Lexbor.
+
+- id: jsoup
+  name: jsoup
+  category: HTML parser
+  website: https://jsoup.org/
+  github: https://github.com/jhy/jsoup
+  engine: jsoup HTML and XML parsers
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/parsers.md
+  inventory: []
+  details:
+    publisher: jhy
+    summary: Java library for parsing HTML and XML with CSS and XPath queries. Its HTML parser repairs malformed markup.
+    model: Open source
+    channels:
+    - Maven Central
+    sources:
+    - https://github.com/jhy/jsoup
+    - https://github.com/jhy/jsoup/blob/master/LICENSE
+    - https://jsoup.org/cookbook/extracting-data/xpath-syntax
+
+- id: nokogiri
+  name: Nokogiri
+  category: HTML parser
+  website: https://nokogiri.org/
+  github: https://github.com/sparklemotion/nokogiri
+  engine: HTML4 and HTML5 backends
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/parsers.md
+  inventory: []
+  details:
+    publisher: Sparkle Motion
+    summary: Ruby library for HTML and XML with CSS and XPath selection. The HTML4 and HTML5 parsers can recover different trees.
+    model: Open source
+    channels:
+    - RubyGems
+    sources:
+    - https://github.com/sparklemotion/nokogiri
+    - https://github.com/sparklemotion/nokogiri/blob/main/LICENSE.md
+    - https://nokogiri.org/rdoc/Nokogiri.html
+    - https://github.com/sparklemotion/nokogiri/blob/main/LICENSE-DEPENDENCIES.md
+    licenseNote: MIT covers Nokogiri. Bundled dependencies have separate notices.
+
+- id: goquery
+  name: goquery
+  category: HTML parser
+  website: https://pkg.go.dev/github.com/PuerkitoBio/goquery
+  github: https://github.com/PuerkitoBio/goquery
+  engine: Go net/html and Cascadia
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/parsers.md
+  inventory: []
+  details:
+    publisher: PuerkitoBio
+    summary: Go library for traversing HTML with CSS selectors. Supply UTF-8 input to the underlying HTML parser.
+    model: Open source
+    channels:
+    - Go modules
+    sources:
+    - https://github.com/PuerkitoBio/goquery
+    - https://github.com/PuerkitoBio/goquery/blob/master/LICENSE
+
+- id: parsel
+  name: Parsel
+  category: Content parser
+  website: https://parsel.readthedocs.io/en/latest/
+  github: https://github.com/scrapy/parsel
+  engine: lxml for HTML and XML
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/parsers.md
+  inventory: []
+  details:
+    publisher: Scrapy
+    summary: Python selectors for HTML, XML and JSON. Use CSS or XPath for markup and JMESPath for JSON.
+    model: Open source
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/scrapy/parsel
+    - https://github.com/scrapy/parsel/blob/master/LICENSE
+    - https://parsel.readthedocs.io/en/latest/usage.html

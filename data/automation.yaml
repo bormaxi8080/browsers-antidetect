@@ -939,3 +939,26 @@
     sources:
     - https://clawengine.ai/openclaw-browser
     - https://clawengine.ai/terms
+
+- id: drissionpage
+  name: DrissionPage
+  category: Browser automation
+  website: https://www.drissionpage.cn/
+  github: https://github.com/g1879/DrissionPage
+  engine: Chromium-based browsers
+  license: Custom noncommercial terms
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/ecosystem.md
+  inventory: []
+  details:
+    publisher: g1879
+    summary: Python automation library for Chromium browsers and direct HTTP requests. Commercial use requires permission under the repository terms.
+    model: Source available
+    channels:
+    - PyPI
+    sources:
+    - https://github.com/g1879/DrissionPage
+    - https://github.com/g1879/DrissionPage/blob/master/LICENSE
+    - https://www.drissionpage.cn/get_start/installation/
+    licenseNote: The repository limits personal use and distribution to learning and lawful nonprofit purposes. Commercial use requires authorization.

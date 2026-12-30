@@ -22,6 +22,17 @@ class ExtractionTests(unittest.TestCase):
             expected = "1 | 0 | 1" if "HTML4" in line or "Parsel" in line else "0 | 1 | 2"
             self.assertIn(expected, line)
 
+    def test_implementation_and_license_scope(self):
+        from scripts.catalog import load_catalog
+        rows = load_catalog()[1]
+        self.assertEqual(rows["crawlee-python"]["github"], "https://github.com/apify/crawlee-python")
+        self.assertNotEqual(rows["crawlee-python"]["github"], rows["crawlee"]["github"])
+        for key, term in (("crawl4ai", "attribution"), ("drissionpage", "authorization")):
+            self.assertEqual(rows[key]["details"]["model"], "Source available")
+            self.assertIn(term, rows[key]["details"]["licenseNote"])
+        self.assertEqual(rows["selectolax"]["license"], "MIT")
+        self.assertIn("Apache 2.0 for Lexbor", rows["selectolax"]["details"]["licenseNote"])
+
     def test_manifest(self):
         root = Path(__file__).resolve().parents[1] / "docs/examples"
         sample = json.loads((root / "article-observation.json").read_text(encoding="utf-8"))

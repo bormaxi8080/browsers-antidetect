@@ -205,7 +205,10 @@ Proposed milestones. Verify each product against primary sources, check reposito
 - [ ] Confirm the operator relationship between AdsCrawl, its site copyright holder and CrawlRoute. Check the Remote Browser repository license, current engines behind HeadlessBrowserAPI endpoints, exact hosted builds, and Scrapeless recording defaults by client. Verify individual origins and platforms before assigning country or OS badges. Keep provider performance and isolation claims unverified pending controlled tests.
 - [x] 1.77.0 — AI agents and Browser DNA. Review Browser Use, Browser Use Cloud, Stagehand, Notte and ClawEngine.ai. Source the links to Browser Harness, Browserbase MCP and related platforms.
 - [ ] Check package-specific license evidence for the [Browser Use Cloud SDKs](https://github.com/browser-use/sdk), exact ClawEngine browser builds, Notte hosted engine versions and publisher-country evidence for Stagehand, Notte and ClawEngine. Verify profile isolation and recording retention separately on authorized test deployments.
-- [ ] 1.78.0 — Crawling and parsing. Review Crawl4AI, Scrapling, Crawlee Python, DrissionPage, feapder, scrapy-redis, selectolax, jsoup, Nokogiri, goquery and Parsel. Compare language, selectors, recovery, encoding and licenses using the malformed HTML exercise.
+- [x] 1.78.0 — Crawling and parsing. Review Crawl4AI, Scrapling, Crawlee Python, DrissionPage, feapder, scrapy-redis, selectolax, jsoup, Nokogiri, goquery and Parsel. Compare language, selectors, recovery, encoding and licenses using the malformed HTML exercise.
+- [ ] Find dedicated project marks for scrapy-redis, goquery and Parsel. The reviewed project trees and documentation did not establish independent marks. Do not substitute a sponsor, package host or upstream project.
+- [ ] Check release-specific terms for Crawl4AI, DrissionPage and feapder against packaged notices. Extend the parser exercise to conflicting encoding declarations and additional malformed inputs. Retain the original UTF-8 control.
+- [ ] Reconcile CrawlRoute source identities for DrissionPage, goquery, jsoup, Parsel, scrapy-redis and selectolax. The snapshot has only a shared GitHub host and a name match. Preserve both implementations for the Crawlee entry and verify multi-target matching separately.
 - [ ] 1.79.0 — Web capture and preservation. Compare ApiFlash, Screenshot Machine, ScreenshotAPI, Screenshotlayer, ScreenshotOne and ScreenshotAPI.net. Distinguish full-page capture, PDF rendering, scheduled capture, change monitoring and archives.
 - [ ] 1.80.0 — Visual extraction and web data APIs. Triage the platform and API rows, including Browse AI, Axiom.ai, Octoparse, ParseHub, Zyte, Jina Reader, Context.dev, Diffbot and Tavily. Verify the Blood Browser relationship and distinguish ScrapeGraphAI hosted service from library.
 - [ ] 1.81.0 — HTTP and data processing. Evaluate HTTPX, aiohttp, curl and jq. Route tutorials and standards to the field guide.
@@ -307,6 +310,13 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Stagehand](https://www.stagehand.dev/) — Which observations leave the local browser when a model is called?
 - [ ] [Notte](https://www.notte.cc/) — Who can access session recordings, files and saved profiles?
 - [ ] [ClawEngine.ai](https://clawengine.ai/) — How are browser downloads separated across team members and backups?
+
+- [ ] [Crawl4AI](https://docs.crawl4ai.com/) — Which results are cached locally or passed to a configured model provider?
+- [ ] [Scrapling](https://scrapling.readthedocs.io/en/latest/) — What session data and checkpoints remain after a spider stops?
+- [ ] [Crawlee for Python](https://crawlee.dev/python/) — Which run data persists in the Python storage backend?
+- [ ] [DrissionPage](https://www.drissionpage.cn/) — How is session data handled when switching between browser and HTTP modes?
+- [ ] [feapder](https://feapder.com/) — Which fields reach shared queues and monitoring logs?
+- [ ] [scrapy-redis](https://scrapy-redis.readthedocs.io/en/latest/) — Who can read queued requests and how long do completed runs remain in Redis?
 
 - [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
 
