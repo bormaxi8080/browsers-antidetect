@@ -1054,11 +1054,13 @@ test("dedicated kiosks show store artwork and visitor session controls", async (
   const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers&kioskType=Dedicated+app"
   await page.goto(url)
   const images = page.locator(".card img.mark")
-  await expect(images).toHaveCount(3)
+  await expect(images).toHaveCount(6)
   await images.evaluateAll(items => Promise.all(items.map(i => i.decode())))
   await page.goto(url + "&platform=iPadOS")
-  await expect(page.locator(".card")).toHaveCount(1)
-  await expect(page.locator(".card")).toContainText("Kiosk Pro Lite")
+  await expect(page.locator(".card")).toHaveCount(2)
+  for (const id of ["kiosk-pro-lite", "surefox"]) {
+    await expect(page.locator(`.card [data-mark="${id}"]`)).toHaveCount(1)
+  }
   await page.goto("./#compare?ids=fully-kiosk-browser,kiosk-browser-lockdown,kiosk-pro-lite")
   for (const label of ["Visitor session", "Guided Access", "default launcher", "clear on reload"]) {
     await expect(page.locator("table")).toContainText(label)
@@ -1161,4 +1163,17 @@ test("Porteus browser selection and iCab mode retain their scope", async ({page}
   await expect(page.locator("main")).toContainText("disable tabs")
   await page.locator('main a[href="#resource/icab"]').click()
   await expect(page.locator("main")).toContainText("iCloud")
+})
+
+test("kiosk client filters do not mix engine evidence across platforms", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Kiosk+Browsers&kioskType=Dedicated+app"
+  await page.goto(url + "&platform=Windows&engine=WebView2")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("SiteKiosk Online")
+  await page.goto(url + "&platform=Android&engine=WebView2")
+  await expect(page.locator(".card")).toHaveCount(0)
+  await page.goto("./#compare?ids=sitekiosk-online,kioware,surefox")
+  for (const label of ["WebView2", "Chromium Embedded Framework", "turning off the screen"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
 })

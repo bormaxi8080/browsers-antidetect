@@ -300,6 +300,12 @@ The chip outline represents the platform. The following notes distinguish launch
 
 - [iCab kiosk mode for Mac](https://www.icab.de/img/iCab4Logo.png) · Alexander Clauss · Original iCab for Mac product icon. The kiosk setting uses the same browser.
 
+- [SiteKiosk Online](https://www.sitekiosk.com/wp-content/themes/sitekiosk/apple-touch-icon.png) · SiteKiosk · SiteKiosk touch icon from the official product site.
+
+- [KioWare](https://play-lh.googleusercontent.com/2DKB8XkvI2vv8-sqBHnbu2wFNTd5uhO8e5vcbNTEBvTdMJPuaRlXdYWnz49_kJ3ISfKEA9860AB4jlIpyvDhkFQ=s192) · KioWare · KioWare for Android icon from Google Play. Other client artwork may differ.
+
+- [SureFox Kiosk Browser](https://play-lh.googleusercontent.com/uRVFgTzoZhH9srlxki4eExT-enDHu9cwq7qFIWCD7LAgifgY3k6pAxXJGM5MyukXmEGRBjjFi1kc8gbUhHoR9eE=s192) · 42Gears Mobility Systems · SureFox Android application icon from the 42Gears Google Play listing.
+
 ## Embedded Runtimes
 
 - [Android System WebView](https://play-lh.googleusercontent.com/VEAUJxC9ppzMhFqoGgJo7sxl47lg4V2wK6oqbkbJ6f60M6gW0cvqGmWsG5hqWQhTLBruCOFgcGTh9RdXIcsW=s192) · Google · Google Play icon for com.google.android.webview.

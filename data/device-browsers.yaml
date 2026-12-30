@@ -2721,3 +2721,117 @@
     sessionControl: Version 6.0.10 added the option to disable tabs. Verify data cleanup between visitors separately from full-screen restrictions.
     model: Proprietary
     releases: https://www.icab.de/news.html
+- id: sitekiosk-online
+  name: SiteKiosk Online
+  category: Kiosk Browsers
+  website: https://www.sitekiosk.com/
+  github: null
+  engine: Client-dependent browser
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: SiteKiosk
+    summary: SiteKiosk Online manages kiosk and signage clients. Windows uses Electron with Chromium by default and offers WebView2 for web content. Android uses the system WebView.
+    channels:
+    - Windows client
+    - Android client
+    variants:
+    - platforms:
+      - Windows
+      engine: Electron / Chromium
+      javascript: null
+    - platforms:
+      - Windows
+      engine: WebView2
+      javascript: null
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    sources:
+    - https://www.sitekiosk.com/
+    - https://www.sitekiosk.com/sitekiosk-online-version-history/
+    - https://sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26914
+    - https://www.sitekiosk.com/wp-content/uploads/sitekiosk-en.pdf#page=6
+    - https://www.sitekiosk.com/wp-content/uploads/sitekiosk-en.pdf#page=19
+    deviceFamily: Managed kiosk terminals
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: The vendor describes an idle reset that ends the visitor session, closes windows, clears cookies and downloads and reloads the start page. Confirm the active policy on each client.
+    releases: https://www.sitekiosk.com/sitekiosk-online-version-history/
+- id: kioware
+  name: KioWare
+  category: Kiosk Browsers
+  website: https://www.kioware.com/
+  github: null
+  engine: Client-dependent browser
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: KioWare
+    summary: KioWare restricts access to the desktop and browser. The vendor identifies Chromium Embedded Framework on Windows and Android System WebView on Android. This profile excludes Classic and KioWare OS.
+    channels:
+    - Windows client
+    - Android client
+    variants:
+    - platforms:
+      - Windows
+      engine: Chromium Embedded Framework
+      javascript: null
+    - platforms:
+      - Android
+      engine: Android WebView
+      javascript: null
+    sources:
+    - https://www.kioware.com/
+    - https://www.kioware.com/kiosk-software-product-comparison/
+    - https://account.kioware.com/examples.aspx?id=6
+    - https://play.google.com/store/apps/details?id=com.adsi.kioware.client.mobile.app
+    deviceFamily: Windows and Android kiosks
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: The Android listing describes a timed return to the start page that clears cookies and cache. Verify Windows reset settings separately.
+- id: surefox
+  name: SureFox Kiosk Browser
+  category: Kiosk Browsers
+  website: https://docs.42gears.com/v2/surefox-android/introduction/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: 42Gears Mobility Systems
+    summary: SureFox limits browsing to approved websites on Android, iPhone and iPad. Operators can restrict navigation and control how a visitor session ends.
+    channels:
+    - Google Play
+    - App Store
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    - platforms:
+      - iOS
+      - iPadOS
+      engine: null
+      javascript: null
+    sources:
+    - https://docs.42gears.com/v2/surefox-android/introduction/
+    - https://play.google.com/store/apps/details?id=com.gears42.surefox
+    - https://docs.42gears.com/v2/surefox-android/configure-surefox-settings/configure-browser-preferences/idle-timeout
+    - https://docs.42gears.com/v2/surefox-ios/introduction
+    - https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer
+    - https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828
+    deviceFamily: Mobile kiosks
+    integration: Installable
+    kioskType: Dedicated app
+    sessionControl: Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.

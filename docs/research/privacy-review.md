@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 341 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 344 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 26 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 116 |
+| Open question | 119 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -99,6 +99,9 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) | Open question | Which origin data is shared across Wii U users? |
 | [Porteus Kiosk](https://porteus-kiosk.org/) | Open question | Which cookies and saved form entries survive an idle restart for each persistence setting? |
 | [iCab kiosk mode for Mac](https://www.icab.de/news.html) | Open question | Does the Mac kiosk mode clear site data or affect iCloud synchronization between visitors? |
+| [SiteKiosk Online](https://www.sitekiosk.com/) | Open question | Which browser data remains after idle logout with each supported engine? |
+| [KioWare](https://www.kioware.com/) | Open question | Which site storage and downloaded files persist after the configured reset on Windows and Android? |
+| [SureFox Kiosk Browser](https://docs.42gears.com/v2/surefox-android/introduction/) | Open question | What data survives each idle action and the optional cookie and cache cleanup on return home? |
 | [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) | Open question | How do origin grants and stored site data change after a managed device restarts? |
 | [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) | Open question | What persists if the kiosk process terminates before a private session closes? |
 | [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) | Open question | Which downloads remain after timeout under each Windows policy? |

@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.52.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.52.0) · 2026-12-30
+
+- Compare SiteKiosk Online, KioWare and SureFox by platform, browser integration and visitor reset options.
+
 ## [1.51.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.51.0) · 2026-12-30
 
 - Distinguish a Linux kiosk OS from a browser mode. Link the iCab for Mac profile to its kiosk controls.

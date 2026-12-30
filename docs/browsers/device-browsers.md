@@ -552,6 +552,10 @@ Tab5 Web Display turns an M5Stack Tab5 into a remote touchscreen for a browser r
 
 ## Kiosk Browsers
 
+[Compare SiteKiosk Online, KioWare and SureFox](https://browsers.osintech.dev/#compare?ids=sitekiosk-online,kioware,surefox)
+
+Check the client platform first. SiteKiosk Online offers an engine choice on Windows. KioWare documents different browser components for Windows and Android. SureFox has separate settings for inactivity and clearing data. These are vendor descriptions. The actual result depends on the deployed configuration.
+
 [Compare dedicated apps](https://browsers.osintech.dev/#compare?ids=fully-kiosk-browser,kiosk-browser-lockdown,kiosk-pro-lite)
 
 [Compare browser modes and managed web apps](https://browsers.osintech.dev/#compare?ids=edge-kiosk,firefox-kiosk,chromeos-web-kiosk)
@@ -609,6 +613,24 @@ This Linux system opens Firefox or Google Chrome at a configured homepage on boo
 The Mac browser fills the screen and restricts access to other applications. The release notes document controls for tabs and the favorites toolbar. Version 6.0.10 added the option to disable tabs. Verify data cleanup between visitors separately from full-screen restrictions.
 
 [Source 1](https://www.icab.de/news.html) · [Source 2](https://www.icab.de/)
+
+### SiteKiosk Online
+
+SiteKiosk Online manages kiosk and signage clients. Windows uses Electron with Chromium by default and offers WebView2 for web content. Android uses the system WebView. The vendor describes an idle reset that ends the visitor session, closes windows, clears cookies and downloads and reloads the start page. Confirm the active policy on each client.
+
+[Source 1](https://www.sitekiosk.com/) · [Source 2](https://www.sitekiosk.com/sitekiosk-online-version-history/) · [Source 3](https://sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26914) · [Source 4](https://www.sitekiosk.com/wp-content/uploads/sitekiosk-en.pdf#page=6) · [Source 5](https://www.sitekiosk.com/wp-content/uploads/sitekiosk-en.pdf#page=19)
+
+### KioWare
+
+KioWare restricts access to the desktop and browser. The vendor identifies Chromium Embedded Framework on Windows and Android System WebView on Android. This profile excludes Classic and KioWare OS. The Android listing describes a timed return to the start page that clears cookies and cache. Verify Windows reset settings separately.
+
+[Source 1](https://www.kioware.com/) · [Source 2](https://www.kioware.com/kiosk-software-product-comparison/) · [Source 3](https://account.kioware.com/examples.aspx?id=6) · [Source 4](https://play.google.com/store/apps/details?id=com.adsi.kioware.client.mobile.app)
+
+### SureFox Kiosk Browser
+
+SureFox limits browsing to approved websites on Android, iPhone and iPad. Operators can restrict navigation and control how a visitor session ends. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
+
+[Source 1](https://docs.42gears.com/v2/surefox-android/introduction/) · [Source 2](https://play.google.com/store/apps/details?id=com.gears42.surefox) · [Source 3](https://docs.42gears.com/v2/surefox-android/configure-surefox-settings/configure-browser-preferences/idle-timeout) · [Source 4](https://docs.42gears.com/v2/surefox-ios/introduction) · [Source 5](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) · [Source 6](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828)
 
 ## Embedded Runtimes
 

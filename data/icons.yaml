@@ -2387,3 +2387,27 @@ logos:
     sha256: 2ed86e90df2ed4fbd0788698a67971f65953bd5deb3ae200147d5d1d8e02ae80
     usage: identification
     note: Original iCab for Mac product icon. The kiosk setting uses the same browser.
+
+  sitekiosk-online:
+    format: png
+    source: https://www.sitekiosk.com/wp-content/themes/sitekiosk/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 978de34fcdcc3f6fc405dbdf89cb1e06c0f1901b5be6465ce318a186ff039f76
+    usage: identification
+    note: SiteKiosk touch icon from the official product site.
+
+  kioware:
+    format: png
+    source: https://play-lh.googleusercontent.com/2DKB8XkvI2vv8-sqBHnbu2wFNTd5uhO8e5vcbNTEBvTdMJPuaRlXdYWnz49_kJ3ISfKEA9860AB4jlIpyvDhkFQ=s192
+    reviewed: '2026-12-30'
+    sha256: 4575659ae9f3001a7c1fd06484a5edb72205f04aa6c75503e1598262fb57517b
+    usage: identification
+    note: KioWare for Android icon from Google Play. Other client artwork may differ.
+
+  surefox:
+    format: png
+    source: https://play-lh.googleusercontent.com/uRVFgTzoZhH9srlxki4eExT-enDHu9cwq7qFIWCD7LAgifgY3k6pAxXJGM5MyukXmEGRBjjFi1kc8gbUhHoR9eE=s192
+    reviewed: '2026-12-30'
+    sha256: 49b8e83b25014733773e1e454ae634d88d1c61312a2ce962bc0b5dfe2129a226
+    usage: identification
+    note: SureFox Android application icon from the 42Gears Google Play listing.

@@ -49,7 +49,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify download retention, crash recovery, permission prompts and relaunch on managed hardware.
 - [x] Compare Porteus Kiosk with iCab kiosk mode on macOS. Record the two Porteus browser choices separately.
 - [ ] Verify persistence after timeout and restart on physical kiosks. Check iCab 6 tab controls and session cleanup with a fresh Mac profile.
-- [ ] Review SiteKiosk, KioWare and SureFox.
+- [x] Compare SiteKiosk Online, KioWare for Windows and Android, and SureFox for Android and Apple mobile devices.
+- [ ] Verify SureFox engines per release. Check whether the selected SiteKiosk engine changes cleanup. Review SiteKiosk Classic and KioWare Classic separately.
+- [ ] Confirm the browser and reset behavior of KioWare OS for Linux and clarify ChromeOS packaging before adding deployment profiles. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.
 - [x] Compare Chromium embedding in CEF, Electron and Qt WebEngine with the WPE port of WebKit for embedded Linux.
 - [ ] Check vendor backports and downstream WPE builds on specific devices. Verify the distribution of Qt WebEngine modules and licenses per build. Look for a dedicated module mark.
@@ -338,6 +340,9 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Wii U Internet Browser](https://www.nintendo.co.jp/hardware/wiiu/internetbrowser/browser/index.html) — Which origin data is shared across Wii U users?
 - [ ] [Porteus Kiosk](https://porteus-kiosk.org/) — Which cookies and saved form entries survive an idle restart for each persistence setting?
 - [ ] [iCab kiosk mode for Mac](https://www.icab.de/news.html) — Does the Mac kiosk mode clear site data or affect iCloud synchronization between visitors?
+- [ ] [SiteKiosk Online](https://www.sitekiosk.com/) — Which browser data remains after idle logout with each supported engine?
+- [ ] [KioWare](https://www.kioware.com/) — Which site storage and downloaded files persist after the configured reset on Windows and Android?
+- [ ] [SureFox Kiosk Browser](https://docs.42gears.com/v2/surefox-android/introduction/) — What data survives each idle action and the optional cookie and cache cleanup on return home?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

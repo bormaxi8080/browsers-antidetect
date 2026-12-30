@@ -305,3 +305,13 @@ class DeviceBrowserTests(unittest.TestCase):
         mac = self.rows["icab-kiosk"]["details"]
         self.assertEqual(mac["variants"][0]["platforms"], ["macOS"])
         self.assertEqual(mac["integration"], "Browser mode")
+
+    def test_kiosk_client_variants_are_platform_specific(self):
+        def engines(key, platform):
+            return {v["engine"] for v in self.rows[key]["details"]["variants"] if platform in v["platforms"]}
+        self.assertEqual(engines("sitekiosk-online", "Windows"), {"Electron / Chromium", "WebView2"})
+        self.assertEqual(engines("kioware", "Windows"), {"Chromium Embedded Framework"})
+        for key in ("sitekiosk-online", "kioware"):
+            self.assertEqual(engines(key, "Android"), {"Android WebView"})
+        for platform in ("Android", "iOS", "iPadOS"):
+            self.assertEqual(engines("surefox", platform), {None})
