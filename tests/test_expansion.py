@@ -18,3 +18,15 @@ class ExpansionTests(unittest.TestCase):
             self.assertEqual((edition["engine"],edition["javascript"]), ("Blink","V8"))
         self.assertEqual(self.rows["ghostery-browser"]["status"], "retired")
         self.assertEqual(self.rows["ironfox"]["details"]["variants"][0]["platforms"], ["Android"])
+
+    def test_browser_artwork_and_platform_evidence(self):
+        self.assertGreaterEqual(len(self.rows), 100)
+        for key in ("dillo", "luakit", "browsh", "thorium", "vieb", "responsively",
+                    "ghostery-browser", "ironfox", "island", "wavebox", "camino",
+                    "coc-coc", "naver-whale", "opera-mini", "dolphin-browser", "puffin"):
+            with self.subTest(browser=key):
+                row = self.rows[key]
+                self.assertEqual(row["icon"]["src"], f"assets/marks/browsers/{key}.png")
+                self.assertIn(row["fieldSources"]["variants"], row["details"]["sources"])
+        self.assertEqual(self.rows["island"]["engine"], "Blink via Chromium")
+        self.assertEqual(self.rows["camino"]["status"], "retired")

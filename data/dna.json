@@ -462,5 +462,37 @@
     "scope": "GTK and Lua interface",
     "source": "https://luakit.github.io/",
     "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chromium",
+    "child": "island",
+    "kind": "base",
+    "scope": "Desktop browser only, excluding the separate extension",
+    "source": "https://www.island.io/product/enterprise-browser",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chromium",
+    "child": "wavebox",
+    "kind": "base",
+    "scope": "Desktop workspaces",
+    "source": "https://wavebox.io/platform",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chromium",
+    "child": "coc-coc",
+    "kind": "base",
+    "scope": "Windows edition",
+    "source": "https://coccoc.com/en",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "gecko",
+    "child": "camino",
+    "kind": "engine",
+    "scope": "Historical Mac edition",
+    "source": "https://caminobrowser.org/features/",
+    "reviewed": "2026-12-30"
   }
 ]

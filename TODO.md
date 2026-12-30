@@ -579,6 +579,14 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Thorium](https://github.com/Alex313031/thorium) — Which upstream services are enabled by default in Linux packages?
 - [ ] [IronFox](https://ironfoxoss.org/) — How do optional sync and push services affect network requests?
 - [ ] [Ghostery Desktop Browser](https://github.com/ghostery/user-agent-desktop) — Which profile data can users export before migrating to Firefox?
+- [ ] [Camino](https://caminobrowser.org/blog/2013/) — What data remained in legacy profiles after migration to another browser?
+- [ ] [Island Enterprise Browser](https://www.island.io/product/enterprise-browser) — What session metadata can administrators collect under each policy?
+- [ ] [Wavebox](https://wavebox.io/platform) — Which account state crosses the boundary between spaces?
+- [ ] [Cốc Cốc](https://coccoc.com/en) — Which search suggestions and typing data leave a desktop profile?
+- [ ] [NAVER Whale](https://whale.naver.com/en/) — How does Dual Tab handle shared cookies and account sign-in?
+- [ ] [Opera Mini](https://www.opera.com/browsers/opera-mini) — Which page content is processed remotely under each data-saving mode?
+- [ ] [Dolphin Browser](https://dolphin.com/) — What data does the gesture feature retain on the device?
+- [ ] [Puffin Cloud Browser](https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser) — Which navigation and session records are retained by the remote renderer?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

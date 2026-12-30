@@ -423,3 +423,5 @@ Both files are unchanged and identify the respective services. The source regist
 ## Standalone browser expansion
 
 The BSD platform badge is an original terminal pictogram for the OS family. It represents no specific BSD distribution. Dillo, Luakit, Vieb, Thorium and Ghostery use pinned project files. Browsh, Responsively App and IronFox use publisher touch icons. See the registry for individual URLs and checksums.
+
+Camino and Cốc Cốc use unmodified marks from the pinned Browser Logos archive and collection respectively. Island, Wavebox, NAVER Whale, Opera Mini, Dolphin Browser and Puffin use publisher site icons. The Dolphin icon is specific to Android.

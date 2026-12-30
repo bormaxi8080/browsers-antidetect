@@ -2704,3 +2704,222 @@
     - Outdated
     supportNote: The desktop browser was discontinued. The Ghostery extension has a separate lifecycle.
     supportSource: https://github.com/ghostery/user-agent-desktop
+
+- id: camino
+  name: Camino
+  category: Historical distribution
+  website: https://caminobrowser.org/blog/2013/
+  github: null
+  engine: Gecko
+  license: null
+  status: retired
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Camino Project
+    summary: A native Mac browser built around Gecko. The project lists 2.1.2 as its last stable release.
+    variants:
+    - platforms:
+      - macOS
+      engine: Gecko
+      javascript: null
+    sources:
+    - https://caminobrowser.org/blog/2013/
+    - https://caminobrowser.org/download/
+    - https://caminobrowser.org/features/
+    - https://caminobrowser.org/releases/2.1.2/
+    releases: https://caminobrowser.org/releases/2.1.2/
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: Development ended in May 2013. The project warned that security updates had stopped.
+    supportSource: https://caminobrowser.org/blog/2013/
+
+- id: island
+  name: Island Enterprise Browser
+  category: Enterprise browser
+  website: https://www.island.io/product/enterprise-browser
+  github: null
+  engine: Blink via Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Island
+    summary: A managed desktop browser with organizational controls for data transfer. The Island extension for other browsers is a separate deployment.
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://www.island.io/product/enterprise-browser
+    - https://download.island.io/
+    - https://developer.chrome.com/docs/web-platform/blink?hl=en
+    channels:
+    - Managed deployment
+
+- id: wavebox
+  name: Wavebox
+  category: Workspaces and reading
+  website: https://wavebox.io/platform
+  github: null
+  engine: Blink via Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Wavebox
+    summary: Organizes web apps into groups and spaces in a side dock for switching between accounts.
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://wavebox.io/platform
+    - https://wavebox.io/download
+    - https://wavebox.io/about
+    - https://developer.chrome.com/docs/web-platform/blink?hl=en
+    channels:
+    - Release
+
+- id: coc-coc
+  name: Cốc Cốc
+  category: Everyday browser
+  website: https://coccoc.com/en
+  github: null
+  engine: Blink via Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Cốc Cốc
+    summary: Browser for Vietnamese users with a localized new tab page and built-in search tools. This entry covers Windows.
+    variants:
+    - platforms:
+      - Windows
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://coccoc.com/en
+    - https://coccoc.com/
+    - https://coccoc.com/en/desktop/features
+    - https://developer.chrome.com/docs/web-platform/blink?hl=en
+    channels:
+    - Release
+
+- id: naver-whale
+  name: NAVER Whale
+  category: Workspaces and reading
+  website: https://whale.naver.com/en/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: NAVER
+    summary: Dual Tab places two pages side by side and can split them back into separate tabs.
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: null
+      javascript: null
+    sources:
+    - https://whale.naver.com/en/
+    - https://whale.naver.com/en/download/
+    - https://help.whale.naver.com/en/desktop/dualtab/
+    channels:
+    - Release
+
+- id: opera-mini
+  name: Opera Mini
+  category: Everyday browser
+  website: https://www.opera.com/browsers/opera-mini
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Opera
+    summary: Mobile browser with data-saving modes and offline saved pages. This entry covers Android.
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://www.opera.com/browsers/opera-mini
+    - https://help.opera.com/en/mini/android/
+    channels:
+    - Release
+
+- id: dolphin-browser
+  name: Dolphin Browser
+  category: Everyday browser
+  website: https://dolphin.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Dolphin Browser
+    summary: Supports custom touch gestures for navigation. Check store availability separately from the feature page.
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://dolphin.com/
+    - https://play.google.com/store/apps/details?id=mobi.mgeek.TunnyBrowser
+    channels:
+    - Google Play
+
+- id: puffin
+  name: Puffin Cloud Browser
+  category: Alternative interface or engine
+  website: https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: CloudMosa
+    summary: Cloud servers render web content while the Android client draws the result. Consider this remote processing boundary before entering sensitive information.
+    variants:
+    - platforms:
+      - Android
+      engine: null
+      javascript: null
+    sources:
+    - https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser
+    - https://www.puffin.com/
+    - https://support.puffin.com/topic/141
+    channels:
+    - Google Play

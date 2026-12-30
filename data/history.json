@@ -47,7 +47,7 @@
     {
       "id": "camino",
       "name": "Camino for Mac",
-      "product": null,
+      "product": "camino",
       "date": "2013-05-30",
       "kind": "Development ended",
       "engine": "Gecko",

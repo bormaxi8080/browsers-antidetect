@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 426 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 434 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 196 |
+| Open question | 204 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -46,6 +46,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Thorium](https://github.com/Alex313031/thorium) | Open question | Which upstream services are enabled by default in Linux packages? |
 | [IronFox](https://ironfoxoss.org/) | Open question | How do optional sync and push services affect network requests? |
 | [Ghostery Desktop Browser](https://github.com/ghostery/user-agent-desktop) | Open question | Which profile data can users export before migrating to Firefox? |
+| [Camino](https://caminobrowser.org/blog/2013/) | Open question | What data remained in legacy profiles after migration to another browser? |
+| [Island Enterprise Browser](https://www.island.io/product/enterprise-browser) | Open question | What session metadata can administrators collect under each policy? |
+| [Wavebox](https://wavebox.io/platform) | Open question | Which account state crosses the boundary between spaces? |
+| [Cốc Cốc](https://coccoc.com/en) | Open question | Which search suggestions and typing data leave a desktop profile? |
+| [NAVER Whale](https://whale.naver.com/en/) | Open question | How does Dual Tab handle shared cookies and account sign-in? |
+| [Opera Mini](https://www.opera.com/browsers/opera-mini) | Open question | Which page content is processed remotely under each data-saving mode? |
+| [Dolphin Browser](https://dolphin.com/) | Open question | What data does the gesture feature retain on the device? |
+| [Puffin Cloud Browser](https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser) | Open question | Which navigation and session records are retained by the remote renderer? |
 | [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) | Open question | Which current builds share storage with the system browser? |
 | [Instagram In-App Browser](https://help.instagram.com/1076828371437103/) | Open question | Do current iOS and Android builds handle external links and cookies differently? |
 | [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) | Open question | Which implementation handles links on each current platform? |

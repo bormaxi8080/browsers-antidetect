@@ -64,6 +64,11 @@
     "publisher": "https://www.brow.sh/docs/introduction/",
     "variants": "https://www.brow.sh/docs/installation/"
   },
+  "camino": {
+    "engine": "https://caminobrowser.org/features/",
+    "publisher": "https://caminobrowser.org/blog/2013/",
+    "variants": "https://caminobrowser.org/download/"
+  },
   "camoucat": {
     "storage": "https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"
   },
@@ -72,6 +77,12 @@
   },
   "chromium-dash": {
     "variants": "https://chromiumdash.appspot.com/releases"
+  },
+  "coc-coc": {
+    "channels": "https://coccoc.com/",
+    "engine": "https://coccoc.com/en",
+    "publisher": "https://coccoc.com/en",
+    "variants": "https://coccoc.com/"
   },
   "comet": {
     "variants": "https://www.perplexity.ai/en-GB/comet"
@@ -95,6 +106,11 @@
     "model": "https://github.com/dillo-browser/dillo",
     "publisher": "https://dillo-browser.github.io/",
     "variants": "https://dillo-browser.github.io/"
+  },
+  "dolphin-browser": {
+    "channels": "https://dolphin.com/",
+    "publisher": "https://dolphin.com/",
+    "variants": "https://dolphin.com/"
   },
   "duckduckgo": {
     "variants": "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/get-duckduckgo-browser-on-windows"
@@ -161,6 +177,12 @@
     "publisher": "https://ironfoxoss.org/",
     "variants": "https://ironfoxoss.org/"
   },
+  "island": {
+    "channels": "https://www.island.io/product/enterprise-browser",
+    "engine": "https://www.island.io/product/enterprise-browser",
+    "publisher": "https://www.island.io/product/enterprise-browser",
+    "variants": "https://www.island.io/product/enterprise-browser"
+  },
   "jq": {
     "variants": "https://jqlang.org/download/"
   },
@@ -225,6 +247,11 @@
   "n-eko": {
     "variants": "https://neko.m1k1o.net/docs/v3/installation"
   },
+  "naver-whale": {
+    "channels": "https://whale.naver.com/en/download/",
+    "publisher": "https://whale.naver.com/en/",
+    "variants": "https://whale.naver.com/en/download/"
+  },
   "netscape-navigator-9": {
     "variants": "https://www-archive.mozilla.org/university/hof"
   },
@@ -247,6 +274,11 @@
     "engine": "https://www.opera.com/gx/compare/chrome",
     "variants": "https://www.opera.com/download"
   },
+  "opera-mini": {
+    "channels": "https://help.opera.com/en/mini/android/",
+    "publisher": "https://www.opera.com/browsers/opera-mini",
+    "variants": "https://help.opera.com/en/mini/android/"
+  },
   "orion": {
     "variants": "https://help.kagi.com/orion/getting-started/installing-orion.html"
   },
@@ -259,6 +291,11 @@
   },
   "privacytests": {
     "variants": "https://privacytests.org/"
+  },
+  "puffin": {
+    "channels": "https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser",
+    "publisher": "https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser",
+    "variants": "https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser"
   },
   "puppeteer": {
     "variants": "https://pptr.dev/guides/docker"
@@ -340,6 +377,12 @@
   },
   "waterfox": {
     "variants": "https://www.waterfox.com/download/"
+  },
+  "wavebox": {
+    "channels": "https://wavebox.io/download",
+    "engine": "https://wavebox.io/platform",
+    "publisher": "https://wavebox.io/platform",
+    "variants": "https://wavebox.io/download"
   },
   "yandex-browser": {
     "variants": "https://www.yandex.com/support/browser-mobile-android-phone/en/install/install"

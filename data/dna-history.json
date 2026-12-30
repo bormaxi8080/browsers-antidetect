@@ -33,6 +33,16 @@
   },
   {
     "products": [
+      "camino"
+    ],
+    "date": "2013-05-30",
+    "kind": "Development ended",
+    "note": "The Camino Project announced the end of development for its Mac browser.",
+    "source": "https://caminobrowser.org/blog/2013/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "products": [
       "microsoft-edge",
       "microsoft-edge-legacy"
     ],

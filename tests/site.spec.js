@@ -1980,3 +1980,15 @@ test("mobile release calendar retains exact dates and clears invalid day filters
   await expect(page).not.toHaveURL(/day=/)
   await expect(page.locator(".calendar-agenda")).toContainText("2026-12-17")
 })
+
+test("BSD platforms and the Camino archive lead to standalone profiles", async ({page}) => {
+  await page.goto("./#catalog?group=browsers&platform=BSD")
+  await expect(page.locator(".card h3")).toContainText([/Dillo/, /Luakit/i])
+  await page.locator(".card h3 a").filter({hasText:"Dillo"}).click()
+  await expect(page.locator(".panel .platforms").first()).toContainText("BSD")
+  await page.goto("./#resource/camino")
+  await expect(page.locator(".panel .life-note")).toContainText("2013")
+  await page.getByText("Browser graveyard · Camino for Mac").click()
+  await expect(page.locator(".archive-list article")).toHaveCount(1)
+  await expect(page.locator(".archive-list")).toContainText("Camino for Mac")
+})

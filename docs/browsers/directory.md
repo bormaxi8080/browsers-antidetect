@@ -2,7 +2,7 @@
 
 Choose a product by the behavior you need to examine, then look up its [release history](releases.md) and [engine documentation](engine-documentation.md). For managed profiles, see the separate [antidetect browser directory](../antidetect/directory.md).
 
-Each name links to a publisher or project source reviewed on 15 December 2026. The descriptions summarize documented capabilities. Availability can depend on platform, channel and settings. Check current release notes and independent evidence before relying on a security claim.
+Each name links to a publisher or project source reviewed in December 2026. The descriptions summarize documented capabilities. Availability can depend on platform, channel and settings. Check current release notes and independent evidence before relying on a security claim.
 
 ## Everyday browsers and platforms
 
@@ -221,3 +221,23 @@ Reviewed 30 December 2026. The BSD badge follows the project's family-level desc
 Use archived notices for historical comparison. These editions no longer receive maintenance.
 
 - **[Ghostery Desktop Browser](https://github.com/ghostery/user-agent-desktop)** — Discontinued Firefox fork with built-in tracker blocking. Ghostery now points users to its extension for Firefox. [Platform evidence](https://github.com/ghostery/user-agent-desktop/releases)
+
+- **[Camino](https://caminobrowser.org/blog/2013/)** — A native Mac browser built around Gecko. The project lists 2.1.2 as its last stable release. [Platform evidence](https://caminobrowser.org/download/) [Engine notes](https://caminobrowser.org/features/) [Release history](https://caminobrowser.org/releases/2.1.2/)
+
+## Managed work and productivity
+
+- **[Island Enterprise Browser](https://www.island.io/product/enterprise-browser)** — A managed desktop browser with organizational controls for data transfer. The Island extension for other browsers is a separate deployment.
+
+- **[Wavebox](https://wavebox.io/platform)** — Organizes web apps into groups and spaces in a side dock for switching between accounts. [Platform evidence](https://wavebox.io/download)
+
+## Regional and mobile browsers
+
+- **[Cốc Cốc](https://coccoc.com/en)** — Browser for Vietnamese users with a localized new tab page and built-in search tools. This entry covers Windows. [Platform evidence](https://coccoc.com/)
+
+- **[NAVER Whale](https://whale.naver.com/en/)** — Dual Tab places two pages side by side and can split them back into separate tabs. [Platform evidence](https://whale.naver.com/en/download/)
+
+- **[Opera Mini](https://www.opera.com/browsers/opera-mini)** — Mobile browser with data-saving modes and offline saved pages. This entry covers Android. [Platform evidence](https://help.opera.com/en/mini/android/)
+
+- **[Dolphin Browser](https://dolphin.com/)** — Supports custom touch gestures for navigation. Check store availability separately from the feature page.
+
+- **[Puffin Cloud Browser](https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser)** — Cloud servers render web content while the Android client draws the result. Consider this remote processing boundary before entering sensitive information.
