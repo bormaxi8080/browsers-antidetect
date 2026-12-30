@@ -1275,3 +1275,14 @@ test("Classic version notices and cleanup limits stay visible", async ({page}) =
     await expect(page.locator("table")).toContainText(label)
   }
 })
+
+test("The joint KioWare release notice does not add Classic to Android", async ({page}) => {
+  const route = "./#catalog?group=device-browsers&q=KioWare&platform="
+  const classic = page.locator('.card [data-mark="kioware-classic"]')
+  await page.goto(route + "Windows")
+  await expect(classic).toHaveCount(1)
+  await page.goto(route + "Android")
+  await expect(classic).toHaveCount(0)
+  await page.goto("./#resource/kioware-classic")
+  await expect(page.locator("main")).toContainText("concerns Android 3.14")
+})

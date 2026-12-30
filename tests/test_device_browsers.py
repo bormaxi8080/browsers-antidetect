@@ -404,3 +404,11 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("date remains unconfirmed", details["supportNote"])
         self.assertIn("Classic 7.x defaults remain unverified", details["sessionControl"])
         self.assertNotIn("Classic 7.x", self.rows["kioware"]["details"]["sessionControl"])
+
+    def test_kioware_annual_coverage_is_not_retirement(self):
+        details = self.rows["kioware-classic"]["details"]
+        self.assertIn("Android 3.14", details["summary"])
+        self.assertEqual(details["variants"][0]["platforms"], ["Windows"])
+        self.assertIn("first purchase anniversary", details["supportNote"])
+        self.assertIn("https://www.kioware.com/renew-kioware-support/", details["sources"])
+        self.assertIn("https://account.kioware.com/supportrenewal.aspx", details["sources"])

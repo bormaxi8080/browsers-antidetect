@@ -2913,7 +2913,8 @@
   inventory: []
   details:
     publisher: Analytical Design Solutions, Inc.
-    summary: The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client.
+    summary: The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed.
+      KioWare for Windows 8.0 introduced a separate Chromium client.
     channels:
     - Classic Lite
     - Classic Basic
@@ -2935,6 +2936,9 @@
     - https://sales.kioware.com/faqs.aspx?id=2144795532
     - https://www.kioware.com/security-features-for-self-service-deployments/
     - https://www.kioware.com/support/kioware-version-history/
+    - https://www.kioware.com/renew-kioware-support/
+    - https://account.kioware.com/supportrenewal.aspx
+    - https://kioskindustry.org/kiosk-software-new-release-kioware-android-kioware-classic-windows/
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app
@@ -2943,7 +2947,7 @@
     lifecycle:
     - Historical
     supportSource: https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/
-    supportNote: In 2015 KioWare tied Classic support to Microsoft support for Internet Explorer. A final Classic support date remains unconfirmed.
+    supportNote: In 2015 KioWare tied Classic support to Microsoft support for Internet Explorer. Annual coverage was due on the first purchase anniversary each year. A final Classic support date remains unconfirmed.
 - id: kioware-os
   name: KioWare OS for Linux
   category: Kiosk Browsers

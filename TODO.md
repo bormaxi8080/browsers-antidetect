@@ -65,7 +65,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Check SiteKiosk Classic Android compatibility and update policy independently of the sales cutoff.
 - [ ] Find a dated vendor policy for assistance under existing Classic Android contracts. Keep the Windows 2030 deadline separate.
 - [x] Trace Classic 7.4.0 through 7.6.0 announcements, the IE support policy and historical session-end options.
-- [ ] Obtain a final KioWare Classic build number and dated support cutoff per edition from a vendor archive or authorized customer records. Confirm whether Lite received 7.6.0.
+- [x] Disambiguate the Android Lite reference in the 2017 announcement and check the annual support renewal rule.
+- [ ] Find a Windows Lite 7.6.0 release record or identified Lite installer. The trade reprint repeats the joint Android and Windows notice.
+- [ ] Confirm the final installer build and product support cutoff for each Classic edition. A customer contract expiry cannot establish retirement.
 - [ ] Check an original Classic manual or clean configuration for each edition’s timeout, default cache and cookie actions, exceptions, print queue and session-end URL. Keep runtime checks separate.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
