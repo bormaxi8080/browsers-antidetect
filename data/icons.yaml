@@ -2689,3 +2689,268 @@ logos:
     sha256: 6df7f1f95d2b666eaec55aa06aa6f37515fd7ad368c5db4217853feb9b04fb51
     usage: identification
     plate: light
+
+  browse-ai:
+    format: png
+    source: https://www.browse.ai/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 44caab2521616ce2026f4970b08fe941c294e40f2313f38606e0878f67e7b01c
+    usage: identification
+    plate: light
+
+  axiom:
+    format: ico
+    source: https://axiom.ai/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 0946a831695c0763572b3525c4bb6e5197c77309e9b04689f259b7b7ab600d69
+    usage: identification
+    plate: light
+
+  octoparse:
+    format: ico
+    source: https://www.octoparse.com/favicon.ico?v1
+    reviewed: '2026-12-30'
+    sha256: 73ddf5790e387af373c881ae1cc31ad3eb46f931617fede510882c69b093dac6
+    usage: identification
+    plate: light
+
+  parsehub:
+    format: png
+    source: https://www.parsehub.com/static/images/phmini2.png
+    reviewed: '2026-12-30'
+    sha256: 2e2d09b44e487a72250d079352f27f7746b45d56879893a1d9cdc3a3f1ada623
+    usage: identification
+    plate: light
+
+  zyte:
+    format: png
+    source: https://www.zyte.com/apple-touch-icon.png?v=2
+    reviewed: '2026-12-30'
+    sha256: 992a1fd5cfce631443e74f0787720e22a4969f9228247710ad9152df5af38d0b
+    usage: identification
+    plate: light
+
+  jina-reader:
+    format: png
+    source: https://jina.ai/icons/favicon-128x128.png
+    reviewed: '2026-12-30'
+    sha256: a17142a0238b7f8d2bac9af7bdeb854f7e4abb2699a0ca3a89dbf48102c72b60
+    usage: identification
+    plate: light
+
+  context-dev:
+    format: ico
+    source: https://context.dev/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: b8beb6a09bd7b6704b361448efdc6f98dc014128be81e740ec7c6a71eb29c5c0
+    usage: identification
+    plate: light
+
+  diffbot:
+    format: png
+    source: https://www.diffbot.com/favicon-192.png
+    reviewed: '2026-12-30'
+    sha256: a69255cd1aada9eba18f4d1d06a9decbbd85aaa750d6522fbc7ba3b8c5891746
+    usage: identification
+    plate: light
+
+  tavily:
+    format: png
+    source: https://tavily.com/apple-icon.png?apple-icon.2rsjznomrsf77.png
+    reviewed: '2026-12-30'
+    sha256: 7f8dd7b74386f30b061ddfe57e58217d6d32f9318e3f95fdf4130db6a22e60dc
+    usage: identification
+    plate: light
+
+  scrapegraphai-api:
+    format: ico
+    source: https://scrapegraphai.com/favicon.ico?favicon.0sqya9o46_nfp.ico
+    reviewed: '2026-12-30'
+    sha256: 01813c26f8b7e61fd437b9a1543b607a2af73030af669152e21c1c34b6d85fc7
+    usage: identification
+    plate: light
+
+  kadoa:
+    format: svg
+    source: https://www.kadoa.com/favicon/favicon.svg?light
+    reviewed: '2026-12-30'
+    sha256: fc66aed2b7b20c58b7023a1d860053762a3931c0c7db6860ede0eef9148ced21
+    usage: identification
+    plate: light
+
+  web-scraper:
+    format: png
+    source: https://webscraper.io/logo-icon.png
+    reviewed: '2026-12-30'
+    sha256: 971dd1d58761f4305831ce9cab4e14eb9aaa0f18509068b94e8ec4ccef5f9d1d
+    usage: identification
+    plate: light
+
+  crawlbase:
+    format: png
+    source: https://crawlbase.com/assets/images/favicon-apple-180-18242c289e.png
+    reviewed: '2026-12-30'
+    sha256: 3ed3578eb4c18f5ce200f9d1757f788feb28cb873e37f5b0f420784a99348d06
+    usage: identification
+    plate: light
+
+  gaffa:
+    format: ico
+    source: https://gaffa.dev/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: f80b7bb75348957260b5e3ad179914807b86e7c5186f0898c1032ee3d3cc4268
+    usage: identification
+    plate: light
+
+  gcrawlai:
+    format: png
+    source: https://gcrawlai.com/assets/favicon.png
+    reviewed: '2026-12-30'
+    sha256: 160c01f573fb9128c987ab9402c02fb553901cecc01891857f9326003d48e712
+    usage: identification
+    plate: light
+
+  hasdata:
+    format: ico
+    source: https://hasdata.com/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 0033ab4f0c8065b23fa202023bd1e263c3c961edf7bb32b160372f3bbcd14537
+    usage: identification
+    plate: light
+
+  houyicaiji:
+    format: png
+    source: https://www.houyicaiji.com/wp-content/themes/twentyseventeen/assets/images/home_icon_cn.png?v=1
+    reviewed: '2026-12-30'
+    sha256: 7037cccb73bba3e149e55157b728839b2098994516c527a2e60c5397132af0ca
+    usage: identification
+    plate: light
+    note: Left emblem of the original Houyi wordmark displayed using CSS.
+
+  keydatas:
+    format: ico
+    source: https://hcdn2.keydatas.com/img/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: b2fcc6fc0833bae8a8893f9f10215d3ed372c2f7518cc8bd100ca1c7622cdc14
+    usage: identification
+    plate: light
+
+  locoy:
+    format: ico
+    source: https://www.locoy.com/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 98ad5606a7b13bda111b052e2ee5b02bee29650b572a0e3b000e19c2d86fb396
+    usage: identification
+    plate: light
+
+  nimble:
+    format: png
+    source: https://cdn.prod.website-files.com/699c65d475d592ff4cf972a8/69a6e7d7b99b10c3a2130733_Group%202147257030%20(3).png
+    reviewed: '2026-12-30'
+    sha256: 272e56b30465e290a9d739d39eff540ae3ad441539f6783e1dbf596d558fb411
+    usage: identification
+    plate: light
+
+  olostep:
+    format: png
+    source: https://www.olostep.com/images/webclip.png
+    reviewed: '2026-12-30'
+    sha256: baf37adf4b093eec5b0aee6e90e901f5de9d6a7216ece67e69ca4baeca4915bb
+    usage: identification
+    plate: light
+
+  parse-bot:
+    format: ico
+    source: https://parse.bot/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: 999d0cd3e7084b59e367898850ad6175a5ee4561615ef23cb2806bd28dc22a60
+    usage: identification
+    plate: light
+
+  scrape-do:
+    format: ico
+    source: https://scrape.do/favicon.ico
+    reviewed: '2026-12-30'
+    sha256: f255f45e860520d47575fdcc5c5942aa0a2709a6cb8e87f99e9549ff7a0c9c8a
+    usage: identification
+    plate: light
+
+  scrapebadger:
+    format: png
+    source: https://scrapebadger.com/favicon-192x192.png
+    reviewed: '2026-12-30'
+    sha256: ed30d9f8c11e1d5b26ca5947ec45c2cc5271edd55e3827785896425342909ceb
+    usage: identification
+    plate: light
+
+  scraperapi:
+    format: png
+    source: https://www.scraperapi.com/wp-content/uploads/favicon-512x512-1-150x150.png
+    reviewed: '2026-12-30'
+    sha256: 130c4d30387814a985a1b37b9edd54b17eb3ca1633e1fa0be5b9498dc98bf372
+    usage: identification
+    plate: light
+
+  scrapfly:
+    format: ico
+    source: https://cdn.scrapfly.io/0.1.2548/www/public/favicon.ico?version=0.1.2548
+    reviewed: '2026-12-30'
+    sha256: 991f8b6355ca7f00724155f9d203cb97c61c1b4a175d3771436de20ee6faacf2
+    usage: identification
+    plate: light
+
+  scrapingant:
+    format: png
+    source: https://scrapingant.com/images/webclip.png
+    reviewed: '2026-12-30'
+    sha256: d7ff002f2d4e117a05854ebbe9885329bdba17c6c4795883fccffdcea6b614da
+    usage: identification
+    plate: light
+
+  scrapingbee:
+    format: png
+    source: https://www.scrapingbee.com/images/favico.png
+    reviewed: '2026-12-30'
+    sha256: c3cf409579d355584f5579d5756d0e96afa76f80eaa13e6a9b3b235a571d504f
+    usage: identification
+    plate: light
+
+  scrapingdog:
+    format: png
+    source: https://www.scrapingdog.com/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 1ecaa2ac6cb821d3f125dc8ccde99a10bc32289a84a8d2add544077cbe4ba4b5
+    usage: identification
+    plate: light
+
+  spider:
+    format: png
+    source: https://spider.cloud/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 9a76551dcfe02b61e68f0f7fb67440cbeb3a10521925f0c5fcb308b24197ff13
+    usage: identification
+    plate: light
+
+  webcrawlerapi:
+    format: png
+    source: https://webcrawlerapi.com/favicon.png
+    reviewed: '2026-12-30'
+    sha256: d81a7b1e16163107691ceac5d7849667514327a398a530fc03c2a15e40b8961e
+    usage: identification
+    plate: light
+
+  webscrapingapi:
+    format: ico
+    source: https://www.webscrapingapi.com/favicon.ico?fd00a0ff5afd0263
+    reviewed: '2026-12-30'
+    sha256: 6f5e04fb4653b95500d4450c570f53904b9115d08dbe90223c2bf3eaa7c930fa
+    usage: identification
+    plate: light
+
+  zenrows:
+    format: svg
+    source: https://www.zenrows.com/_assets/favicon.svg?v=5
+    reviewed: '2026-12-30'
+    sha256: b8904cb8896fbf40d3778c3d85fb16da97346132486f214fd11f97efcc393c71
+    usage: identification
+    plate: light

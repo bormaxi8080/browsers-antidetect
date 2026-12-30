@@ -93,7 +93,10 @@ CAPTURE_FIELDS = {
     "changeDetection": "Change detection",
     "captureNotes": "Capture notes"
 }
-DETAIL_KEYS = CAPTURE_FIELDS.keys() | DEVICE_FIELDS.keys() | IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+EXTRACTION_FIELDS = {"extractionWorkflow": "Extraction workflow", "resultType": "Example result"}
+EXTRACTION_WORKFLOWS = {"Robot", "Browser steps", "Desktop task", "Saved project", "Managed pipeline",
+                        "Reader API", "Crawl API", "Extraction API", "Search and extract"}
+DETAIL_KEYS = EXTRACTION_FIELDS.keys() | CAPTURE_FIELDS.keys() | DEVICE_FIELDS.keys() | IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -127,6 +130,10 @@ def check_details(info, label):
                 ("Desktop browser", "Enterprise browser", "Web client"), f"{label} invalid handheld application")
     if "consoleType" in info:
         require(info["consoleType"] in ("Home console", "Handheld", "Hybrid"), f"{label} invalid console type")
+    if EXTRACTION_FIELDS.keys() & info.keys():
+        require(info.get("sources") and info.get("extractionWorkflow") in EXTRACTION_WORKFLOWS
+                and info.get("resultType") in ("Rows", "Page content", "Structured data"),
+                f"{label} invalid extraction evidence")
     if CAPTURE_FIELDS.keys() & info.keys():
         require(CAPTURE_FIELDS.keys() <= info.keys() and info.get("sources")
                 and all(info[k] in ("Documented", "Unverified") for k in ("fullPage", "pdfOutput"))
@@ -252,6 +259,9 @@ def load_catalog():
         require(isinstance(rows, list) and rows, f"Expected entries for {title}")
         for i, row in enumerate(rows, 1):
             check_record(row, f"{key}.yaml entry {i}")
+            require(("extractionWorkflow" in row.get("details", {})) ==
+                    (key == "scraping" and row["category"] in ("Visual extraction", "Web data API")),
+                    f"Check extraction workflow for {row['id']}")
             require(("deviceFamily" in row.get("details", {})) == (key == "device-browsers"),
                     f"Check device family for {row['id']}")
             require(("runtimeType" in row.get("details", {})) ==

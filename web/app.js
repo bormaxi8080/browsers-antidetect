@@ -235,6 +235,7 @@ function related(r) {
       <small>${h(reasons.join(" / "))}</small></li>`).join("")}</ul>` : ""}`
 }
 
+const extractionFields = [["extractionWorkflow", "Extraction workflow"], ["resultType", "Example result"]]
 const captureFields = Object.entries({
   "fullPage": "Full-page capture",
   "pdfOutput": "PDF output",
@@ -287,11 +288,11 @@ function detail(r) {
     ["Source model", d.model], ["Repository scope", d.repositoryScope],
     ["Repository license", r.license], ["License notes", d.licenseNote], ["Channels", d.channels?.join(", ")],
     ["Profile storage", d.storage?.join(", ")], ["Status", r.status], ["Reviewed", r.reviewed]]
-  const deviceRows = [...deviceFields, ...captureFields].filter(([key]) => d[key]).map(([key, label]) => [label, d[key]])
-  fields.push(...deviceRows)
+  const featureRows = [...deviceFields, ...captureFields, ...extractionFields].filter(([key]) => d[key]).map(([key, label]) => [label, d[key]])
+  fields.push(...featureRows)
   if (d.hostApp) fields.push(...inAppFields.map(([key, label]) => [label, d[key]]))
   const tech = fields.filter(([name,v]) => v && ["Engine notes","Source model","Repository scope","Repository license","License notes","Profile storage"].includes(name))
-  tech.push(...deviceRows)
+  tech.push(...featureRows)
   const relatedFields = keys => inAppFields.filter(([key]) => keys.includes(key)).map(([, label]) => label)
   const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
@@ -533,7 +534,7 @@ function comparePage() {
   const rows = selection()
   const fields = [
     ["Publisher", r => r.details.publisher], ["Description", r => r.details.summary],
-    ...[...deviceFields, ...inAppFields, ...captureFields].filter(([key]) => rows.some(r => r.details[key]))
+    ...[...deviceFields, ...inAppFields, ...captureFields, ...extractionFields].filter(([key]) => rows.some(r => r.details[key]))
       .map(([key,label]) => [label, r => r.details[key]]),
     ["Extension browsers", r => r.details.extensionHosts?.join(", ")],
     ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],

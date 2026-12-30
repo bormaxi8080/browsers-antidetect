@@ -17,7 +17,7 @@ ROOT = catalog.ROOT
 SITE = ROOT / "site"
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
-FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS)
+FIELDS = "id name group category summary website github publisher model license engine variants channels storage status reviewed releases guide advisory advisoryType homepage repositoryScope licenseNote quality lifecycle supportNote supportSource country countryCode countryBasis countryEntity countrySource countryReviewed extensionHosts".split() + list(catalog.IAB_FIELDS) + list(catalog.DEVICE_FIELDS) + list(catalog.CAPTURE_FIELDS) + list(catalog.EXTRACTION_FIELDS)
 
 
 def route(article):

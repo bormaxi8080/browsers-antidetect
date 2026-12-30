@@ -370,3 +370,39 @@ TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Des
 - [Screenshotlayer](https://screenshotlayer.com/images/icons/screenshotlayer_icon.png) · APILayer · Original site icon for identification.
 - [ScreenshotOne](https://screenshotone.com/apple-touch-icon.png) · ScreenshotOne · Original site icon for identification.
 - [ScreenshotAPI.net](https://www.screenshotapi.net/icons/apple-touch-icon.png) · ScreenshotAPI.net · Original site icon for identification.
+
+## Visual extraction and web data APIs
+
+- [Browse AI](https://www.browse.ai/apple-touch-icon.png) · Browse AI · Official site icon for identification.
+- [Axiom.ai](https://axiom.ai/favicon.ico) · Axiom.ai · Official site icon for identification.
+- [Octoparse](https://www.octoparse.com/favicon.ico?v1) · Octoparse · Official site icon for identification.
+- [ParseHub](https://www.parsehub.com/static/images/phmini2.png) · ParseHub · Official site icon for identification.
+- [Zyte API](https://www.zyte.com/apple-touch-icon.png?v=2) · Zyte · Official site icon for identification.
+- [Jina Reader](https://jina.ai/icons/favicon-128x128.png) · Jina AI · Official site icon for identification.
+- [Context.dev](https://context.dev/favicon.ico) · Context.dev · Official site icon for identification.
+- [Diffbot Extract](https://www.diffbot.com/favicon-192.png) · Diffbot · Official site icon for identification.
+- [Tavily](https://tavily.com/apple-icon.png?apple-icon.2rsjznomrsf77.png) · Tavily · Official site icon for identification.
+- [ScrapeGraphAI API](https://scrapegraphai.com/favicon.ico?favicon.0sqya9o46_nfp.ico) · ScrapeGraphAI · Official site icon for identification.
+- [Kadoa](https://www.kadoa.com/favicon/favicon.svg?light) · Kadoa · Official site icon for identification.
+- [Web Scraper Cloud](https://webscraper.io/logo-icon.png) · Web Scraper · Official site icon for identification.
+- [Crawlbase](https://crawlbase.com/assets/images/favicon-apple-180-18242c289e.png) · Crawlbase · Official site icon for identification.
+- [Gaffa](https://gaffa.dev/favicon.ico) · Gaffa · Official site icon for identification.
+- [GcrawlAI](https://gcrawlai.com/assets/favicon.png) · GcrawlAI · Official site icon for identification.
+- [HasData](https://hasdata.com/favicon.ico) · HasData · Official site icon for identification.
+- [Houyi Collector](https://www.houyicaiji.com/wp-content/themes/twentyseventeen/assets/images/home_icon_cn.png?v=1) · Houyi · Left emblem of the original Houyi wordmark displayed using CSS.
+- [Keydatas](https://hcdn2.keydatas.com/img/favicon.ico) · Keydatas · Official site icon for identification.
+- [Locoy](https://www.locoy.com/favicon.ico) · Locoy · Official site icon for identification.
+- [Nimble](https://cdn.prod.website-files.com/699c65d475d592ff4cf972a8/69a6e7d7b99b10c3a2130733_Group%202147257030%20%283%29.png) · Nimble · Official site icon for identification.
+- [Olostep](https://www.olostep.com/images/webclip.png) · Olostep · Official site icon for identification.
+- [Parse (parse.bot)](https://parse.bot/favicon.ico) · Parse · Official site icon for identification.
+- [Scrape.do](https://scrape.do/favicon.ico) · Scrape.do · Official site icon for identification.
+- [ScrapeBadger](https://scrapebadger.com/favicon-192x192.png) · ScrapeBadger · Official site icon for identification.
+- [ScraperAPI](https://www.scraperapi.com/wp-content/uploads/favicon-512x512-1-150x150.png) · ScraperAPI · Official site icon for identification.
+- [Scrapfly](https://cdn.scrapfly.io/0.1.2548/www/public/favicon.ico?version=0.1.2548) · Scrapfly · Official site icon for identification.
+- [ScrapingAnt](https://scrapingant.com/images/webclip.png) · ScrapingAnt · Official site icon for identification.
+- [ScrapingBee](https://www.scrapingbee.com/images/favico.png) · ScrapingBee · Official site icon for identification.
+- [Scrapingdog](https://www.scrapingdog.com/apple-touch-icon.png) · Scrapingdog · Official site icon for identification.
+- [Spider Cloud](https://spider.cloud/apple-touch-icon.png) · Spider · Official site icon for identification.
+- [WebCrawlerAPI](https://webcrawlerapi.com/favicon.png) · WebCrawlerAPI · Official site icon for identification.
+- [WebScrapingAPI](https://www.webscrapingapi.com/favicon.ico?fd00a0ff5afd0263) · WebScrapingAPI · Official site icon for identification.
+- [ZenRows](https://www.zenrows.com/_assets/favicon.svg?v=5) · ZenRows · Official site icon for identification.

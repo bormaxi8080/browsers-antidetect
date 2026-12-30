@@ -212,7 +212,11 @@ Proposed milestones. Verify each product against primary sources, check reposito
 - [x] 1.79.0 — Web capture and preservation. Compare ApiFlash, Screenshot Machine, ScreenshotAPI, Screenshotlayer, ScreenshotOne and ScreenshotAPI.net. Distinguish full-page capture, PDF rendering, scheduled capture, change monitoring and archives.
 - [ ] Verify PDF support for ApiFlash and Screenshotlayer, native schedules for both and Screenshot Machine, and provider-side image comparisons for services other than ScreenshotAPI.to. Verify replay separately from job history.
 - [ ] Confirm Screenshot Machine and Screenshotlayer engines, Screenshotlayer WebP support and archived reference license, and any official ScreenshotAPI.net repository. Defer hosted tests to an authorized synthetic fixture.
-- [ ] 1.80.0 — Visual extraction and web data APIs. Triage the platform and API rows, including Browse AI, Axiom.ai, Octoparse, ParseHub, Zyte, Jina Reader, Context.dev, Diffbot and Tavily. Verify the Blood Browser relationship and distinguish ScrapeGraphAI hosted service from library.
+- [x] 1.80.0 — Visual extraction and web data APIs. Triage the platform and API rows, including Browse AI, Axiom.ai, Octoparse, ParseHub, Zyte, Jina Reader, Context.dev, Diffbot and Tavily. Verify the Blood Browser relationship and distinguish ScrapeGraphAI hosted service from library.
+- [ ] Recheck [Parse](https://parse.bot/) after January 15, 2027 before marking it retired. Verify any migration and data deletion separately.
+- [ ] Check repository licensing for Scrapfly, ScrapingAnt and ScrapingBee against package declarations. Verify the relationship of Spider Cloud to the Rust project and identify an official Olostep SDK before linking it.
+- [ ] Look for a standalone Houyi Collector icon. Keep the official wordmark emblem until confirmed.
+- [ ] Verify any production use of Blood Browser by Context.dev separately. Do not infer hosted retention or telemetry from the ScrapeGraphAI library. Defer live account, model and export tests to a controlled environment.
 - [ ] 1.81.0 — HTTP and data processing. Evaluate HTTPX, aiohttp, curl and jq. Route tutorials and standards to the field guide.
 - [ ] 1.82.0 — Compare all 25 [glossary topics](https://crawlroute.com/glossary/) with the browser glossary. Write original definitions, examples, ambiguities, standards references and product links. Add search and alphabetical navigation.
 - [ ] 1.83.0 — Extend Release Tracker. Review [updates](https://crawlroute.com/updates/) against official feeds. Separate publication, discovery and verification dates, archived additions, versions, security and engine changes, features, API changes, retirement, repository moves, license changes and acquisitions.
@@ -326,6 +330,40 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Screenshotlayer](https://screenshotlayer.com/) — When are request logs deleted relative to the image cache?
 - [ ] [ScreenshotOne](https://screenshotone.com/) — What remains in provider storage after delivery to customer storage?
 - [ ] [ScreenshotAPI.net](https://www.screenshotapi.net/) — Does deleting a scheduled job remove its capture history and exports?
+
+- [ ] [Browse AI](https://www.browse.ai/) — Are previous robot runs removed when a monitored page is deleted?
+- [ ] [Axiom.ai](https://axiom.ai/) — Which browser inputs are copied into cloud run logs?
+- [ ] [Octoparse](https://www.octoparse.com/) — What task data is synchronized when a local run is selected?
+- [ ] [ParseHub](https://www.parsehub.com/) — Can a shared project expose earlier run results?
+- [ ] [Zyte API](https://www.zyte.com/zyte-api) — How long do diagnostic copies of rendered pages persist?
+- [ ] [Jina Reader](https://jina.ai/reader/) — Which URL components enter shared cache keys and logs?
+- [ ] [Context.dev](https://www.context.dev/) — Which search queries and monitor snapshots remain after deletion?
+- [ ] [Diffbot Extract](https://www.diffbot.com/products/extract) — How long are submitted URLs and returned entities stored?
+- [ ] [Tavily](https://www.tavily.com/) — Are submitted URLs retained separately from search queries?
+- [ ] [ScrapeGraphAI API](https://scrapegraphai.com/) — How long are submitted prompts and page contents kept in API history?
+- [ ] [Kadoa](https://www.kadoa.com/) — How are superseded records removed from historical datasets?
+- [ ] [Web Scraper Cloud](https://webscraper.io/) — Does deleting a sitemap revoke earlier export links?
+- [ ] [Crawlbase](https://crawlbase.com/) — How long do failed deliveries remain in the retry queue?
+- [ ] [Gaffa](https://gaffa.dev/) — Are action inputs included in browser diagnostics?
+- [ ] [GcrawlAI](https://gcrawlai.com/) — When do stored crawl results expire?
+- [ ] [HasData](https://hasdata.com/) — How long do job exports remain accessible after cancellation?
+- [ ] [Houyi Collector](https://www.houyicaiji.com/) — Which task definitions sync to the account when data stays local?
+- [ ] [Keydatas](https://www.keydatas.com/) — What access to connected publishing systems survives task deletion?
+- [ ] [Locoy](https://www.locoy.com/) — Which local project files store publishing credentials?
+- [ ] [Nimble](https://www.nimbleway.com/) — Can query logs be deleted independently of extracted content?
+- [ ] [Olostep](https://www.olostep.com/) — How long can a generated screenshot be retrieved?
+- [ ] [Parse (parse.bot)](https://parse.bot/) — What is the deletion schedule for remaining accounts and stored results after shutdown?
+- [ ] [Scrape.do](https://scrape.do/) — Do ready-made endpoints and general requests share a retention policy?
+- [ ] [ScrapeBadger](https://scrapebadger.com/) — What information from request parameters appears in usage history?
+- [ ] [ScraperAPI](https://www.scraperapi.com/) — When do asynchronous result links expire?
+- [ ] [Scrapfly](https://scrapfly.io/) — Can a user remove associated screenshots along with a request trace?
+- [ ] [ScrapingAnt](https://scrapingant.com/) — Does the service retain rendered pages independently of request logs?
+- [ ] [ScrapingBee](https://www.scrapingbee.com/) — What content is passed to model providers during AI extraction?
+- [ ] [Scrapingdog](https://www.scrapingdog.com/) — How long are parameters retained for dedicated search endpoints?
+- [ ] [Spider Cloud](https://spider.cloud/) — How long are intermediate crawl pages stored?
+- [ ] [WebCrawlerAPI](https://webcrawlerapi.com/) — Does deleting a crawl also invalidate exported files?
+- [ ] [WebScrapingAPI](https://www.webscrapingapi.com/) — Which parameters persist in marketplace request logs?
+- [ ] [ZenRows](https://www.zenrows.com/) — Does removing a monitor also erase its earlier snapshots?
 
 - [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
 

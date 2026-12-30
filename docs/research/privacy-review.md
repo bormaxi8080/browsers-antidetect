@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 381 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 414 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 151 |
+| Open question | 184 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -319,6 +319,39 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [Browse AI](https://www.browse.ai/) | Open question | Are previous robot runs removed when a monitored page is deleted? |
+| [Axiom.ai](https://axiom.ai/) | Open question | Which browser inputs are copied into cloud run logs? |
+| [Octoparse](https://www.octoparse.com/) | Open question | What task data is synchronized when a local run is selected? |
+| [ParseHub](https://www.parsehub.com/) | Open question | Can a shared project expose earlier run results? |
+| [Zyte API](https://www.zyte.com/zyte-api) | Open question | How long do diagnostic copies of rendered pages persist? |
+| [Jina Reader](https://jina.ai/reader/) | Open question | Which URL components enter shared cache keys and logs? |
+| [Context.dev](https://www.context.dev/) | Open question | Which search queries and monitor snapshots remain after deletion? |
+| [Diffbot Extract](https://www.diffbot.com/products/extract) | Open question | How long are submitted URLs and returned entities stored? |
+| [Tavily](https://www.tavily.com/) | Open question | Are submitted URLs retained separately from search queries? |
+| [ScrapeGraphAI API](https://scrapegraphai.com/) | Open question | How long are submitted prompts and page contents kept in API history? |
+| [Kadoa](https://www.kadoa.com/) | Open question | How are superseded records removed from historical datasets? |
+| [Web Scraper Cloud](https://webscraper.io/) | Open question | Does deleting a sitemap revoke earlier export links? |
+| [Crawlbase](https://crawlbase.com/) | Open question | How long do failed deliveries remain in the retry queue? |
+| [Gaffa](https://gaffa.dev/) | Open question | Are action inputs included in browser diagnostics? |
+| [GcrawlAI](https://gcrawlai.com/) | Open question | When do stored crawl results expire? |
+| [HasData](https://hasdata.com/) | Open question | How long do job exports remain accessible after cancellation? |
+| [Houyi Collector](https://www.houyicaiji.com/) | Open question | Which task definitions sync to the account when data stays local? |
+| [Keydatas](https://www.keydatas.com/) | Open question | What access to connected publishing systems survives task deletion? |
+| [Locoy](https://www.locoy.com/) | Open question | Which local project files store publishing credentials? |
+| [Nimble](https://www.nimbleway.com/) | Open question | Can query logs be deleted independently of extracted content? |
+| [Olostep](https://www.olostep.com/) | Open question | How long can a generated screenshot be retrieved? |
+| [Parse (parse.bot)](https://parse.bot/) | Open question | What is the deletion schedule for remaining accounts and stored results after shutdown? |
+| [Scrape.do](https://scrape.do/) | Open question | Do ready-made endpoints and general requests share a retention policy? |
+| [ScrapeBadger](https://scrapebadger.com/) | Open question | What information from request parameters appears in usage history? |
+| [ScraperAPI](https://www.scraperapi.com/) | Open question | When do asynchronous result links expire? |
+| [Scrapfly](https://scrapfly.io/) | Open question | Can a user remove associated screenshots along with a request trace? |
+| [ScrapingAnt](https://scrapingant.com/) | Open question | Does the service retain rendered pages independently of request logs? |
+| [ScrapingBee](https://www.scrapingbee.com/) | Open question | What content is passed to model providers during AI extraction? |
+| [Scrapingdog](https://www.scrapingdog.com/) | Open question | How long are parameters retained for dedicated search endpoints? |
+| [Spider Cloud](https://spider.cloud/) | Open question | How long are intermediate crawl pages stored? |
+| [WebCrawlerAPI](https://webcrawlerapi.com/) | Open question | Does deleting a crawl also invalidate exported files? |
+| [WebScrapingAPI](https://www.webscrapingapi.com/) | Open question | Which parameters persist in marketplace request logs? |
+| [ZenRows](https://www.zenrows.com/) | Open question | Does removing a monitor also erase its earlier snapshots? |
 | [Crawl4AI](https://docs.crawl4ai.com/) | Open question | Which results are cached locally or passed to a configured model provider? |
 | [Scrapling](https://scrapling.readthedocs.io/en/latest/) | Open question | What session data and checkpoints remain after a spider stops? |
 | [Crawlee for Python](https://crawlee.dev/python/) | Open question | Which run data persists in the Python storage backend? |

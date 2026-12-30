@@ -1474,7 +1474,7 @@ test("screenshot filters, local marks and comparison distinguish the two Screens
 test("visual extraction exercise preserves list membership before URL deduplication", async ({page}) => {
   await page.goto("./guide/extraction/web-data/")
   const guide = page.locator("article")
-  const expected = await guide.locator("table").last().locator("tbody tr").evaluateAll(rows =>
+  const expected = await guide.locator("table").filter({hasText:"Distinct destinations"}).locator("tbody tr").evaluateAll(rows =>
     rows.map(row => Array.from(row.cells).slice(1).map(cell => Number(cell.innerText))))
   expect(expected).toEqual([[13,12],[110,109]])
   await guide.getByRole("link", {name:"synthetic bookmark page"}).click()
@@ -1486,4 +1486,27 @@ test("visual extraction exercise preserves list membership before URL deduplicat
     expect(rows.filter(r => r.url.endsWith("/007")).map(r => r.list)).toEqual(["browsers","reading"])
     if (count === 13) await page.getByRole("button", {name:"Show 97 more"}).click()
   }
+})
+
+test("visual tasks and web APIs filter, compare and export by workflow", async ({page}) => {
+  await page.goto("./#catalog?group=scraping&category=Visual+extraction")
+  const icons = page.locator(".card img[data-mark]")
+  await expect(icons).toHaveCount(9)
+  await icons.evaluateAll(items => Promise.all(items.map(img => img.decode())))
+  await page.goto("./#catalog?group=scraping&category=Web+data+API&extractionWorkflow=Search+and+extract")
+  await expect(icons).toHaveCount(3)
+  for (const id of ["context-dev","nimble","tavily"]) {
+    await expect(page.locator('.card img[data-mark="' + id + '"]')).toHaveCount(1)
+  }
+  await page.goto("./#catalog?group=scraping&resultType=Rows")
+  await expect(icons).toHaveCount(9)
+  await page.goto("./#compare?ids=scrapegraphai-api,jina-reader")
+  const flow = page.locator("tr").filter({hasText:"Extraction workflow"})
+  await expect(flow).toContainText("Extraction API")
+  await expect(flow).toContainText("Reader API")
+  const csv = await (await page.request.get("./downloads/catalog.csv")).text()
+  const row = csv.split("\n").find(line => line.startsWith('"jina-reader",'))
+  expect(row).toContain('"Reader API","Page content"')
+  await page.goto("./resources/parse-bot/")
+  await expect(page.locator("body")).toContainText("January 15, 2027")
 })

@@ -39,9 +39,11 @@
   },
   {
     "id": "axiom",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "axiom"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "beautifulsoup",
@@ -59,9 +61,11 @@
   },
   {
     "id": "browse-ai",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "browse-ai"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "browser-use",
@@ -129,11 +133,11 @@
   },
   {
     "id": "context-dev",
-    "status": "related",
+    "status": "covered",
     "targets": [
-      "blood-browser"
+      "context-dev"
     ],
-    "reason": "Service versus browser project"
+    "reason": "Hosted service reviewed against https://www.context.dev/"
   },
   {
     "id": "crawl4ai",
@@ -145,9 +149,11 @@
   },
   {
     "id": "crawlbase",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "crawlbase"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "crawlee",
@@ -172,9 +178,11 @@
   },
   {
     "id": "diffbot",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "diffbot"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "drissionpage",
@@ -202,15 +210,19 @@
   },
   {
     "id": "gaffa",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "gaffa"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "gcrawlai",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "gcrawlai"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "goquery",
@@ -222,9 +234,11 @@
   },
   {
     "id": "hasdata",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "hasdata"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "headlessbrowserapi",
@@ -236,9 +250,11 @@
   },
   {
     "id": "houyicaiji",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "houyicaiji"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "httpx",
@@ -262,9 +278,11 @@
   },
   {
     "id": "jina-reader",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "jina-reader"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "jq",
@@ -282,9 +300,11 @@
   },
   {
     "id": "kadoa",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "kadoa"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "kernel",
@@ -296,9 +316,11 @@
   },
   {
     "id": "keydatas",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "keydatas"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "lexmount-browser",
@@ -318,9 +340,11 @@
   },
   {
     "id": "locoy",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "locoy"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "lxml",
@@ -344,9 +368,11 @@
   },
   {
     "id": "nimble",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "nimble"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "nokogiri",
@@ -366,15 +392,19 @@
   },
   {
     "id": "octoparse",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "octoparse"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "olostep",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "olostep"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "oxylabs",
@@ -384,15 +414,19 @@
   },
   {
     "id": "parse-bot",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "parse-bot"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "parsehub",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "parsehub"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "parsel",
@@ -464,23 +498,27 @@
   },
   {
     "id": "scrape-do",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrape-do"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapebadger",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrapebadger"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapegraphai",
-    "status": "related",
+    "status": "covered",
     "targets": [
-      "scrapegraphai"
+      "scrapegraphai-api"
     ],
-    "reason": "Hosted API versus library"
+    "reason": "Hosted service reviewed against https://scrapegraphai.com/"
   },
   {
     "id": "scrapeless",
@@ -498,33 +536,43 @@
   },
   {
     "id": "scraperapi",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scraperapi"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapfly",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrapfly"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapingant",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrapingant"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapingbee",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrapingbee"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapingdog",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "scrapingdog"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "scrapling",
@@ -630,9 +678,11 @@
   },
   {
     "id": "spider",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "spider"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "stagehand",
@@ -668,9 +718,11 @@
   },
   {
     "id": "tavily",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "tavily"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "thunderbit",
@@ -690,21 +742,27 @@
   },
   {
     "id": "web-scraper",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "web-scraper"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "webcrawlerapi",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "webcrawlerapi"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "webscrapingapi",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "webscrapingapi"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "webshare",
@@ -714,14 +772,18 @@
   },
   {
     "id": "zenrows",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "zenrows"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "zyte",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "zyte"
+    ],
+    "reason": "name/id + domain"
   }
 ]

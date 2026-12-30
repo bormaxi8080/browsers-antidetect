@@ -676,3 +676,734 @@
     - https://github.com/scrapy/parsel
     - https://github.com/scrapy/parsel/blob/master/LICENSE
     - https://parsel.readthedocs.io/en/latest/usage.html
+
+- id: browse-ai
+  name: Browse AI
+  category: Visual extraction
+  website: https://www.browse.ai/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Browse AI
+    summary: Train a robot to extract repeated records and monitor a page for changes.
+    channels:
+    - Web app
+    - Hosted API
+    extractionWorkflow: Robot
+    resultType: Rows
+    sources:
+    - https://docs.browse.ai/api/
+
+- id: axiom
+  name: Axiom.ai
+  category: Visual extraction
+  website: https://axiom.ai/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Axiom.ai
+    summary: Build an editable bot in a Chrome extension to collect fields and pass rows to a spreadsheet.
+    channels:
+    - Chrome extension
+    extractionWorkflow: Browser steps
+    resultType: Rows
+    sources:
+    - https://axiom.ai/docs/
+
+- id: octoparse
+  name: Octoparse
+  category: Visual extraction
+  website: https://www.octoparse.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Octoparse
+    summary: Define a task in the desktop editor and choose a local or cloud run to collect structured records.
+    channels:
+    - Desktop
+    - Cloud
+    extractionWorkflow: Desktop task
+    resultType: Rows
+    sources:
+    - https://docs.octoparse.com/en/desktop/build-your-first-task
+
+- id: parsehub
+  name: ParseHub
+  category: Visual extraction
+  website: https://www.parsehub.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: ParseHub
+    summary: Create a selection project, launch runs through the REST API and retrieve the resulting data.
+    channels:
+    - Desktop
+    - Hosted API
+    extractionWorkflow: Saved project
+    resultType: Rows
+    sources:
+    - https://www.parsehub.com/docs/ref/api/v2/
+
+- id: zyte
+  name: Zyte API
+  category: Web data API
+  website: https://www.zyte.com/zyte-api
+  github: https://github.com/zytedata/python-zyte-api
+  engine: null
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Zyte
+    summary: Request browser output or typed records for products, articles and job postings.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://docs.zyte.com/zyte-api/usage/reference.html
+    - https://github.com/zytedata/python-zyte-api
+    repositoryScope: Python client
+    licenseNote: BSD-3-Clause covers the Python client. Hosted service terms are separate.
+
+- id: jina-reader
+  name: Jina Reader
+  category: Web data API
+  website: https://jina.ai/reader/
+  github: https://github.com/jina-ai/reader
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Jina AI
+    summary: Convert a page URL into text or Markdown for downstream language model input.
+    channels:
+    - Hosted API
+    extractionWorkflow: Reader API
+    resultType: Page content
+    sources:
+    - https://github.com/jina-ai/reader
+    repositoryScope: Reader implementation
+    licenseNote: Apache-2.0 covers the Reader implementation. Hosted service terms are separate.
+
+- id: context-dev
+  name: Context.dev
+  category: Web data API
+  website: https://www.context.dev/
+  github: https://github.com/context-dot-dev/context-go-sdk
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Context.dev
+    summary: Search the web, read a URL as Markdown or collect selected fields through the hosted Context.dev API.
+    channels:
+    - Hosted API
+    extractionWorkflow: Search and extract
+    resultType: Structured data
+    sources:
+    - https://docs.context.dev/sdks.md
+    - https://github.com/context-dot-dev/blood-browser
+    - https://github.com/context-dot-dev/context-go-sdk
+    repositoryScope: Go SDK
+    licenseNote: MIT covers the Go SDK. Hosted service terms are separate.
+
+- id: diffbot
+  name: Diffbot Extract
+  category: Web data API
+  website: https://www.diffbot.com/products/extract
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Diffbot
+    summary: Identify article, product and list fields using page-specific extraction schemas.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://www.diffbot.com/docs/
+
+- id: tavily
+  name: Tavily
+  category: Web data API
+  website: https://www.tavily.com/
+  github: https://github.com/tavily-ai/tavily-python
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Tavily
+    summary: Find sources with Search, then use Extract for known URLs or Crawl for a site.
+    channels:
+    - Hosted API
+    extractionWorkflow: Search and extract
+    resultType: Page content
+    sources:
+    - https://docs.tavily.com/documentation/api-reference/endpoint/extract
+    - https://github.com/tavily-ai/tavily-python
+    repositoryScope: Python client
+    licenseNote: MIT covers the Python client. Hosted service terms are separate.
+
+- id: scrapegraphai-api
+  name: ScrapeGraphAI API
+  category: Web data API
+  website: https://scrapegraphai.com/
+  github: https://github.com/ScrapeGraphAI/scrapegraph-py
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: ScrapeGraphAI
+    summary: Send prompts and URLs to the hosted extraction API and retrieve structured results.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://docs.scrapegraphai.com/introduction
+    - https://github.com/ScrapeGraphAI/Scrapegraph-ai
+    - https://github.com/ScrapeGraphAI/scrapegraph-py
+    repositoryScope: Python client
+    licenseNote: MIT covers the Python client. Hosted service terms are separate.
+
+- id: kadoa
+  name: Kadoa
+  category: Visual extraction
+  website: https://www.kadoa.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Kadoa
+    summary: Build monitored datasets and validate incoming records for financial research.
+    channels:
+    - Managed service
+    extractionWorkflow: Managed pipeline
+    resultType: Rows
+    sources:
+    - https://docs.kadoa.com/docs/introduction
+
+- id: web-scraper
+  name: Web Scraper Cloud
+  category: Visual extraction
+  website: https://webscraper.io/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Web Scraper
+    summary: Run extraction sitemaps in the cloud and schedule recurring exports.
+    channels:
+    - Cloud
+    extractionWorkflow: Saved project
+    resultType: Rows
+    sources:
+    - https://webscraper.io/documentation
+
+- id: crawlbase
+  name: Crawlbase
+  category: Web data API
+  website: https://crawlbase.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Crawlbase
+    summary: Collect JavaScript-rendered pages and deliver crawl results through asynchronous jobs.
+    channels:
+    - Hosted API
+    extractionWorkflow: Crawl API
+    resultType: Structured data
+    sources:
+    - https://crawlbase.com/docs
+
+- id: gaffa
+  name: Gaffa
+  category: Web data API
+  website: https://gaffa.dev/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Gaffa
+    summary: Request browser actions and return HTML, Markdown, structured fields or screenshots.
+    channels:
+    - Hosted API
+    extractionWorkflow: Browser steps
+    resultType: Page content
+    sources:
+    - https://gaffa.dev/docs
+
+- id: gcrawlai
+  name: GcrawlAI
+  category: Web data API
+  website: https://gcrawlai.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: GcrawlAI
+    summary: Turn pages and crawls into Markdown or structured JSON for indexing.
+    channels:
+    - Hosted API
+    extractionWorkflow: Crawl API
+    resultType: Page content
+    sources:
+    - https://gcrawlai.com/docs
+
+- id: hasdata
+  name: HasData
+  category: Web data API
+  website: https://hasdata.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: HasData
+    summary: Request a page as JSON or Markdown or configure a recurring scraper job.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://docs.hasdata.com/
+
+- id: houyicaiji
+  name: Houyi Collector
+  category: Visual extraction
+  website: https://www.houyicaiji.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Houyi
+    summary: Select lists in a visual flow editor and export local results to CSV, Excel or HTML.
+    channels:
+    - Desktop
+    extractionWorkflow: Desktop task
+    resultType: Rows
+    sources:
+    - https://www.houyicaiji.com/?type=download
+
+- id: keydatas
+  name: Keydatas
+  category: Visual extraction
+  website: https://www.keydatas.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Keydatas
+    summary: Select fields visually in a hosted workspace and deliver records to files or publishing systems.
+    channels:
+    - Web app
+    - Hosted API
+    extractionWorkflow: Saved project
+    resultType: Rows
+    sources:
+    - https://api-docs.keydatas.com/
+
+- id: locoy
+  name: Locoy
+  category: Visual extraction
+  website: https://www.locoy.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Locoy
+    summary: Configure collection, processing and publication rules in the Locoy desktop collector.
+    channels:
+    - Desktop
+    extractionWorkflow: Desktop task
+    resultType: Rows
+    sources:
+    - https://www.locoy.com/
+
+- id: nimble
+  name: Nimble
+  category: Web data API
+  website: https://www.nimbleway.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Nimble
+    summary: Find ranked pages through Search and request structured web records through Extract.
+    channels:
+    - Hosted API
+    extractionWorkflow: Search and extract
+    resultType: Structured data
+    sources:
+    - https://docs.nimbleway.com/
+
+- id: olostep
+  name: Olostep
+  category: Web data API
+  website: https://www.olostep.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Olostep
+    summary: Retrieve a page in Markdown or HTML and optionally capture its visual appearance.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Page content
+    sources:
+    - https://docs.olostep.com/features/scrapes
+
+- id: parse-bot
+  name: Parse (parse.bot)
+  category: Web data API
+  website: https://parse.bot/
+  github: null
+  engine: null
+  license: null
+  status: retirement-announced
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Parse
+    summary: Web extraction API winding down. The operator says existing credits work until January 15, 2027.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://parse.bot/
+
+- id: scrape-do
+  name: Scrape.do
+  category: Web data API
+  website: https://scrape.do/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Scrape.do
+    summary: Choose a general page request or a ready-made endpoint with a parsed JSON response.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://scrape.do/documentation/
+
+- id: scrapebadger
+  name: ScrapeBadger
+  category: Web data API
+  website: https://scrapebadger.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: ScrapeBadger
+    summary: Use dedicated endpoints to request JSON records for search results and commerce pages.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://docs.scrapebadger.com
+
+- id: scraperapi
+  name: ScraperAPI
+  category: Web data API
+  website: https://www.scraperapi.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: ScraperAPI
+    summary: Submit asynchronous page requests or use structured endpoints for supported sites.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://docs.scraperapi.com
+
+- id: scrapfly
+  name: Scrapfly
+  category: Web data API
+  website: https://scrapfly.io/
+  github: https://github.com/scrapfly/python-scrapfly
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Scrapfly
+    summary: Collect page content, extract structured fields and request separate full-page captures.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://scrapfly.io/docs
+    - https://github.com/scrapfly/python-scrapfly
+    - https://pypi.org/project/scrapfly-sdk/
+    repositoryScope: Python client
+    licenseNote: PyPI declares BSD for scrapfly-sdk. Repository scope remains unverified.
+    licenseFollowUp: Check the repository license against the scrapfly-sdk distribution.
+
+- id: scrapingant
+  name: ScrapingAnt
+  category: Web data API
+  website: https://scrapingant.com/
+  github: https://github.com/ScrapingAnt/scrapingant-client-python
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: ScrapingAnt
+    summary: Render a URL with a browser and return the page in Markdown or JSON.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Page content
+    sources:
+    - https://docs.scrapingant.com/
+    - https://github.com/ScrapingAnt/scrapingant-client-python
+    - https://pypi.org/project/scrapingant-client/
+    repositoryScope: Python client
+    licenseNote: PyPI declares Apache-2.0 for scrapingant-client. Repository scope remains unverified.
+    licenseFollowUp: Check the repository license against the scrapingant-client distribution.
+
+- id: scrapingbee
+  name: ScrapingBee
+  category: Web data API
+  website: https://www.scrapingbee.com/
+  github: https://github.com/scrapingbee/scrapingbee-python
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: ScrapingBee
+    summary: Return HTML or Markdown, select elements or request structured fields with AI extraction.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Page content
+    sources:
+    - https://www.scrapingbee.com/documentation/
+    - https://github.com/scrapingbee/scrapingbee-python
+    - https://pypi.org/project/scrapingbee/
+    repositoryScope: Python client
+    licenseNote: PyPI declares MIT for scrapingbee. Repository scope remains unverified.
+    licenseFollowUp: Check the repository license against the scrapingbee distribution.
+
+- id: scrapingdog
+  name: Scrapingdog
+  category: Web data API
+  website: https://www.scrapingdog.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Scrapingdog
+    summary: Use a general scraping endpoint or request parsed JSON from a specialized endpoint.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://www.scrapingdog.com/documentation/
+
+- id: spider
+  name: Spider Cloud
+  category: Web data API
+  website: https://spider.cloud/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: Spider
+    summary: Read one page or crawl linked pages as Markdown or JSON for indexing.
+    channels:
+    - Hosted API
+    extractionWorkflow: Crawl API
+    resultType: Page content
+    sources:
+    - https://spider.cloud/docs
+
+- id: webcrawlerapi
+  name: WebCrawlerAPI
+  category: Web data API
+  website: https://webcrawlerapi.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: WebCrawlerAPI
+    summary: Collect documentation sites as Markdown for retrieval systems and knowledge bases.
+    channels:
+    - Hosted API
+    extractionWorkflow: Crawl API
+    resultType: Page content
+    sources:
+    - https://webcrawlerapi.com/docs/getting-started
+
+- id: webscrapingapi
+  name: WebScrapingAPI
+  category: Web data API
+  website: https://www.webscrapingapi.com/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: WebScrapingAPI
+    summary: Choose between page rendering, search results and marketplace records.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Structured data
+    sources:
+    - https://docs.webscrapingapi.com/
+
+- id: zenrows
+  name: ZenRows
+  category: Web data API
+  website: https://www.zenrows.com/
+  github: https://github.com/ZenRows/zenrows-python-sdk
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/extraction/web-data.md
+  inventory: []
+  details:
+    publisher: ZenRows
+    summary: Fetch pages as Markdown, submit a batch of URLs or monitor changes over time.
+    channels:
+    - Hosted API
+    extractionWorkflow: Extraction API
+    resultType: Page content
+    sources:
+    - https://docs.zenrows.com
+    - https://github.com/ZenRows/zenrows-python-sdk
+    repositoryScope: Python client
+    licenseNote: MIT covers the Python client. Hosted service terms are separate.

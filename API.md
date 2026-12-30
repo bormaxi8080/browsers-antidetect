@@ -87,3 +87,12 @@ Since 1.79.0, records in the Screenshot API category include five fields under `
 - `captureNotes` describes service-specific behavior. Job history alone does not establish archival replay.
 
 Unverified indicates an evidence gap. See the [capture guide](docs/preservation/screenshots.md) for the comparison and sources.
+
+## Visual extraction and web data APIs
+
+From 1.80.0, the Visual extraction and Web data API categories include two fields in JSON `details`, CSV, filters and comparisons. Both describe one documented workflow per product. Products can offer other routes and formats.
+
+- `extractionWorkflow` describes the selected task or API, for example `Desktop task` or `Search and extract`.
+- `resultType` distinguishes repeated `Rows`, document-level `Page content` and schema-based `Structured data`. This describes the useful unit, independent of file encoding.
+
+The hosted `scrapegraphai-api` and `context-dev` records have distinct IDs from `scrapegraphai` and `blood-browser`. Repository licenses apply to the named implementation or client. See the [workflow examples](docs/extraction/web-data.md).

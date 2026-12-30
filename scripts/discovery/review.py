@@ -14,6 +14,8 @@ REPORT = ROOT / "reports/discovery/crawlroute.md"
 SHARED = {"github.com", "gitlab.com", "pypi.org", "npmjs.com", "developer.mozilla.org"}
 # Only apply a manual decision while both the source identity and target match.
 COVERED = {
+    "context-dev": ("Context.dev", "context.dev", "context-dev", "https://www.context.dev/"),
+    "scrapegraphai": ("ScrapeGraphAI", "scrapegraphai.com", "scrapegraphai-api", "https://scrapegraphai.com/"),
     "readability": ("Mozilla Readability", "github.com", "readability", "https://github.com/mozilla/readability"),
     "selenium": ("Selenium", "selenium.dev", "selenium-webdriver", "https://www.selenium.dev/documentation/webdriver/"),
 }
@@ -45,9 +47,9 @@ def compare(card, records):
     if key in COVERED:
         name, domain, target, source = COVERED[key]
         if (card["name"], card["domain"]) == (name, domain) and records.get(target, {}).get("website") == source:
-            scope = "WebDriver scope" if key == "selenium" else "Mozilla library"
+            scope = {"selenium": "WebDriver scope", "readability": "Mozilla library"}.get(key, "Hosted service")
             return "covered", [target], f"{scope} reviewed against {source}"
-    if key in RELATED:
+    if key in RELATED and (key not in COVERED or COVERED[key][2] not in records):
         target, reason = RELATED[key]
         if target not in records:
             raise ValueError(f"Missing editorial target {target}")
