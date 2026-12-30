@@ -33,6 +33,11 @@ def verify(version, fetch):
               "Stale database")
         check(audit["resources"] == audit["roundTrips"] == stats["total"], "Database size mismatch")
         check(version in manifest["snapshots"], "Missing database snapshot")
+    if tuple(map(int, version.split("."))) >= (2, 1, 0):
+        backlog = json.loads(fetch("downloads/backlog.json"))
+        check(backlog == data.get("backlog") and backlog["version"] == version,
+              "Stale research register")
+        check(backlog["pending"] == sum(backlog["byKind"].values()) > 0, "Research totals mismatch")
     return stats["total"]
 
 

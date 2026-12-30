@@ -131,3 +131,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.98.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.98.0) | External Sources & Discovery | Review six directories and trace 36 decisions to their sources. |
 | [1.99.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.99.0) | Privacy & Supply Chain Intelligence | Connect dated, scoped evidence to product profiles, package digests and historical fixes. |
 | [2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0.0) | Browser Intelligence Database | Query SQLite, compare membership and migrate from flat records to keyed resources. |
+| [2.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.1.0) | Research Backlog & Data Quality 3.0 | Search questions, filter evidence gaps and follow research links between the register and products. |

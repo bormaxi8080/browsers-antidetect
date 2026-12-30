@@ -222,3 +222,11 @@ Maintainers edit `data/privacy.json` for individually sourced findings. The buil
 [Compare releases](https://browsers.osintech.dev/#database) by selecting From and To. Both directions are supported. The initial comparison uses v1.85.0 and the current release. The URL preserves both selections. Membership is reconstructed from release differences. Open the full snapshots for historical product fields or [changes](https://browsers.osintech.dev/#changes) for edited field names.
 
 The [migration guide](MIGRATION.md) documents schema 2 and the SQLite tables. The static build reads only public product data and requires Python's standard SQLite library. The compatibility baseline lives in [reports/database/contract.json](reports/database/contract.json). The build checks every original v1 path and product round trip. Run `python -m unittest discover -s tests -p test_database.py` before publishing. Archive product projections when cutting a release and retain prior snapshots.
+
+## Research Dashboard
+
+Open the [dashboard](https://browsers.osintech.dev/#research) from Library or Data Quality. Search by stable ID, text or product and combine priority, work type, status and area. Product profiles link back to their pending tasks. The default queue includes open, planned, deferred and recheck work. Closed tasks remain available through the status filter. Deferred work is outside the current review. A release on or after an explicit revisit date moves an unresolved task to Recheck.
+
+Four research filters can be combined with existing catalog filters. Needs research requires an explicit pending task link. Missing metadata means at least one Unknown field. Missing artwork means the card uses a topic symbol. Unverified evidence means at least one populated field lacks a dedicated citation. Groups can overlap. Product review dates refer to the record, not the question.
+
+Verified coverage divides Verified fields by all applicable fields. The six-release chart measures documented values and includes those without field-level citations. Counts may rise when products are added. Historical task counts before 2.1 are unavailable. See the [editorial rules](TODO.md#research-register) for priorities and the [export contract](API.md#editorial-research-register).

@@ -149,6 +149,14 @@ class PortalTests(unittest.TestCase):
         current["api/v2/index.json"] = '{"version":"2.0.0","schema":2,"snapshots":["2.0.0"]}'
         current["api/v2/audit.json"] = '{"version":"2.0.0","roundTrips":1,"resources":1}'
         self.assertEqual(verify("2.0.0", current.get), 1)
+        research = {k:v.replace("2.0.0","2.1.0") for k,v in current.items()}
+        register = dict(version="2.1.0", pending=1, byKind={"research":1})
+        research["downloads/backlog.json"] = json.dumps(register)
+        research["downloads/catalog.json"] = json.dumps(dict(json.loads(research["downloads/catalog.json"]), backlog=register))
+        self.assertEqual(verify("2.1.0", research.get), 1)
+        research["downloads/backlog.json"] = '{}'
+        with self.assertRaisesRegex(ValueError, "Stale research register"):
+            verify("2.1.0", research.get)
         current["api/v2/audit.json"] = '{"version":"1.99.0"}'
         with self.assertRaisesRegex(ValueError, "Stale database"):
             verify("2.0.0", current.get)

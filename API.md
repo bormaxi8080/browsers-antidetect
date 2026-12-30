@@ -169,3 +169,11 @@ Read the `citation` object in [product JSON](https://browsers.osintech.dev/api/v
 [privacy.json](https://browsers.osintech.dev/downloads/privacy.json) contains one row per finding with a catalog `product` ID. Product API v1 exposes the same rows without that ID in the optional `privacyEvidence` array. Absence means no indexed evidence. Each row links to its source. The `topic` is the primary category. `basis` identifies the source type and `strength` describes what it can establish. These labels are qualitative and have no numeric ordering. Filter `basis` equal to `Lab observation` to isolate controlled tests.
 
 `event` is the documented event date when known. `reviewed` dates the underlying record or review. `platform` may identify a browser host. `build` scopes the finding and may describe a branch. `fix` records reported remediation. A null field conveys no conclusion. Use `sha256` with platform and build for exact artifact matching. A published digest alone does not prove authorship. The same product may have overlapping notices, reports and policy statements. Count distinct IDs for coverage.
+
+## Editorial research register
+
+[backlog.json](https://browsers.osintech.dev/downloads/backlog.json) mirrors the `backlog` object in the site download `downloads/catalog.json`. Its own schema is 1. Published v1 and v2 product snapshots stay independent of this editorial queue. Join using a task's `products` array of public IDs. The site catalog adds `researchTasks` on products with pending tasks.
+
+Each task includes a permanent `id`, plain-text `title`, `section`, work `kind`, editorial `priority`, `status`, `products`, optional revisit date (null when unset) and a one-based `line` in the corresponding release tag's TODO.md. Resolve links against that tag. A task can span multiple products or have no confirmed match. Do not count product links as separate questions.
+
+`pending` and `byKind` exclude closed items. `byStatus` counts all registered items, including closures since tracking began. `linkedProducts` counts distinct products with pending work. The `trend` array lists documented field counts and resource totals from available release reports in version order. An empty status bucket can be omitted.

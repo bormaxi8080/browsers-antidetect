@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.1.0) · 2026-12-30
+
+- Publish the [Research Dashboard](https://browsers.osintech.dev/#research) and [register](https://browsers.osintech.dev/downloads/backlog.json). Link 320 products to outstanding tasks. Separate documentary research, controlled tests and development. A pending question does not establish a finding.
+- Filter the catalog by open research needs, missing metadata, missing artwork and unverified evidence. Track documented fields over six releases and verified coverage across applicable fields.
+- Consolidate earlier milestones into the [2.1–2.24 plan](TODO.md#delivery-plan-through-2240). Preserve completed editorial history and maintain stable task IDs across moves and closures.
+
 ## [2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0.0) · 2026-12-30
 
 - Introduce [Browser Intelligence Database](https://browsers.osintech.dev/#database) with offline SQLite, per-resource JSON and a machine-readable [schema](schemas/database.json). Schema 2 replaces the flat product array with a keyed resource map and grouped fields. Follow the [migration guide](MIGRATION.md) before switching endpoints.
