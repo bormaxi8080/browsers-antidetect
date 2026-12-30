@@ -2865,8 +2865,8 @@
   inventory: []
   details:
     publisher: SiteKiosk
-    summary: The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android uses the system WebView. New Android sales ended on September 15, 2026. Windows support ends on December
-      31, 2030.
+    summary: The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android 2.11.8554 uses the system WebView and supports up to Android 10. The vendor plans no further Android updates.
+      New Android sales ended on September 15, 2026. Windows support ends on December 31, 2030.
     channels:
     - Windows standalone
     - Android legacy installations
@@ -2892,6 +2892,8 @@
     - https://www.sitekiosk.com/eu/software-downloads/
     - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=24020
     - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25784
+    - https://www.sitekiosk.com/eu/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26865
+    - https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26922
     deviceFamily: Standalone kiosk terminals
     integration: Installable
     kioskType: Dedicated app

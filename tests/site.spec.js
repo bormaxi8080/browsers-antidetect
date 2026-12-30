@@ -1257,3 +1257,12 @@ test("SiteKiosk Classic explains when the Windows skins clear storage", async ({
   await page.goto("./#resource/sitekiosk-online")
   await expect(main).not.toContainText("Only IE offered logout on last window close")
 })
+
+test("Classic Android compatibility stays distinct from Windows support", async ({page}) => {
+  await page.goto("./#resource/sitekiosk-classic")
+  await expect(page.locator("main")).toContainText("up to Android 10")
+  await page.goto("./#compare?ids=sitekiosk-classic,sitekiosk-online")
+  for (const label of ["no further Android updates", "Windows support ends on December 31, 2030"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+})

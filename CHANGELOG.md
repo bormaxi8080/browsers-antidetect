@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.61.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.61.0) · 2026-12-30
+
+- Separate SiteKiosk Classic Android compatibility and update policy from the Windows support deadline.
+
 ## [1.60.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.60.0) · 2026-12-30
 
 - Compare documented Windows logout triggers and HTML5 storage cleanup settings in SiteKiosk Classic Chrome and IE skins.

@@ -90,3 +90,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.58.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.58.0) | Embedded & Device Browsers | Cross-check SureFox for iPhone and iPad in three storefronts and separate Apple’s WebKit policy from verified engine data. |
 | [1.59.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.59.0) | Embedded & Device Browsers | Compare the SureFox direct APK manifest with Google Play metadata and scope the reboot cache claim to the listing. |
 | [1.60.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.60.0) | Embedded & Device Browsers | Compare documented Windows logout triggers and HTML5 storage cleanup settings in SiteKiosk Classic Chrome and IE skins. |
+| [1.61.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.61.0) | Embedded & Device Browsers | Separate SiteKiosk Classic Android compatibility and update policy from the Windows support deadline. |

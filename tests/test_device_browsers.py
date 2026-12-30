@@ -386,3 +386,11 @@ class DeviceBrowserTests(unittest.TestCase):
         for phrase in ("Windows 9.8", "Only IE", "temporary file deletion in Chrome", "restart in IE from 9.7"):
             self.assertIn(phrase, details["sessionControl"])
             self.assertNotIn(phrase, self.rows["sitekiosk-online"]["details"]["sessionControl"])
+
+    def test_classic_android_update_policy_is_separate_from_windows_support(self):
+        details = self.rows["sitekiosk-classic"]["details"]
+        for ticket in ("26865", "26922"):
+            self.assertTrue(any(url.endswith("ArticleID=" + ticket) for url in details["sources"]))
+        for text in ("2.11.8554", "up to Android 10", "no further Android updates", "Windows support ends on December 31, 2030"):
+            self.assertIn(text, details["summary"])
+        self.assertNotIn("no further Android updates", self.rows["sitekiosk-online"]["details"]["summary"])

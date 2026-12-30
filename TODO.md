@@ -62,7 +62,9 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Test a named Classic Windows build per supported skin with synthetic data. Compare last-window close, logout, screensaver and restart. Record cookie, cache and DOM storage settings, then check cookies, HTTP cache, localStorage, IndexedDB and service worker caches where supported. Check Android separately.
 - [x] Trace the SiteKiosk Classic icon to the Android launcher resource in build 8554.
 - [x] Separate SiteKiosk Classic and KioWare Classic from the current product profiles.
-- [ ] Check SiteKiosk Classic Android maintenance separately from its sales cutoff. Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.
+- [x] Check SiteKiosk Classic Android compatibility and update policy independently of the sales cutoff.
+- [ ] Find a dated vendor policy for assistance under existing Classic Android contracts. Keep the Windows 2030 deadline separate.
+- [ ] Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.

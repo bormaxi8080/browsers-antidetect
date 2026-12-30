@@ -689,9 +689,15 @@ The storefront responses do not expose signed entitlements. Regional eligibility
 
 The catalog uses the Android 2.11 build 8554 launcher icon. The Windows installer has separate setup artwork.
 
-The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android uses the system WebView. New Android sales ended on September 15, 2026. Windows support ends on December 31, 2030. Classic Windows 9.8 guidance lists logout by button or screensaver for Chrome. Only IE offered logout on last window close. HTML5 storage cleanup uses temporary file deletion in Chrome and a separate DOM storage option with restart in IE from 9.7.
+The Windows Chrome skin uses Chromium. Older Windows releases also documented Internet Explorer. Android 2.11.8554 uses the system WebView and supports up to Android 10. The vendor plans no further Android updates. New Android sales ended on September 15, 2026. Windows support ends on December 31, 2030. Classic Windows 9.8 guidance lists logout by button or screensaver for Chrome. Only IE offered logout on last window close. HTML5 storage cleanup uses temporary file deletion in Chrome and a separate DOM storage option with restart in IE from 9.7.
 
 [Source 1](https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/) · [Source 2](https://www.sitekiosk.com/eu/sitekiosk-classic-android-version-history/) · [Source 3](https://www.sitekiosk.com/eu/news/sitekiosk-classic-pricing-portfolio-adjustments-2026/) · [Source 4](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26351) · [Source 5](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=25910) · [Source 6](https://www.sitekiosk.com/eu/software-downloads/)
+
+#### Android compatibility and maintenance
+
+The [Android release history](https://www.sitekiosk.com/eu/sitekiosk-classic-android-version-history/) lists 2.11.8554 dated July 9, 2021 as its latest entry. That release added Android 10 support. [Support confirmed the Android 10 ceiling](https://www.sitekiosk.com/eu/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26865) in August 2025 when asked about Android 11. In a [March 2026 reply about Android 13](https://www.sitekiosk.com/web/CustomerSupportCenter/ArticleDetails.aspx?ArticleID=26922), the vendor ruled out further Classic Android updates or adaptations.
+
+The [portfolio notice](https://www.sitekiosk.com/eu/news/sitekiosk-classic-pricing-portfolio-adjustments-2026/) ended new Android purchases on September 15, 2026. It gives a maintenance and support deadline of December 31, 2030 for Windows only. The Android download remains listed. Neither its availability nor the sales cutoff establishes when assistance under an existing Android contract ends.
 
 #### Windows session cleanup by browser skin
 
