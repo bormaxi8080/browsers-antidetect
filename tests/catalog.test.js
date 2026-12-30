@@ -333,3 +333,18 @@ test("publication search combines DOI, affiliation and material", () => {
   assert.ok(lookup({topic:"agents",material:"Dataset"}).includes("popets-2026-0140"))
   assert.equal(lookup({year:"2024",topic:"agents",material:"Dataset"}).length,0)
 })
+
+test("research gaps distinguish unresolved records, topic art and field evidence", () => {
+  const rules = {
+    "Needs research":r => r.researchTasks?.length,
+    "Missing artwork":r => !r.icon?.src,
+    "Missing metadata":r => Object.values(r.fieldStatus).includes("Unknown"),
+    "Unverified evidence":r => Object.values(r.fieldStatus).includes("Unverified")
+  }
+  for (const [researchGap, rule] of Object.entries(rules)) {
+    const rows = select(records,{researchGap})
+    assert.ok(rows.length)
+    assert.deepEqual(new Set(rows.map(r => r.id)),new Set(records.filter(rule).map(r => r.id)))
+  }
+  assert.ok(select(records,{researchGap:"Needs research",group:"browsers"}).every(r => r.group === "browsers"))
+})

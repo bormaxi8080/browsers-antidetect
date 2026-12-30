@@ -28,7 +28,9 @@ let dark = read("dark", matchMedia("(prefers-color-scheme: dark)").matches) === 
 document.documentElement.dataset.theme = dark ? "dark" : "light"
 const pageSize = 12
 const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
-const back = () => route.startsWith("resource/") && params.view === "privacy" ?
+const back = () => route.startsWith("resource/") && params.view === "backlog" ?
+  `<a class="back" href="${h(link("research",{...params,view:""}))}">${icon("arrow-left")} Back to research</a>` :
+  route.startsWith("resource/") && params.view === "privacy" ?
   `<a class="back" href="${h(link("library",{...params,section:""}))}">${icon("arrow-left")} Back to evidence</a>` :
   route.startsWith("resource/") && params.view === "sources" ?
   `<a class="back" href="${h(link("library",params))}">${icon("arrow-left")} Back to sources</a>` :
@@ -461,7 +463,8 @@ function detail(r) {
       `<p><a href="#ecosystem?view=tv&amp;browser=${h(r.id)}">TV engines by year</a></p>` : ""}
     ${connections.releaseEvents?.some(row => row.product === r.id) ?
       `<p><a href="${h(link("ecosystem",{view:"releases",tab:"events",product:r.id}))}">Product updates</a></p>` : ""}
-    <p><a href="#quality">${coverage(r)} · Data quality</a></p>${advisory(r)}
+    <p><a href="#quality">${coverage(r)} · Data quality</a>
+      ${r.researchTasks?.length ? ` · <a href="#research?product=${r.id}">Research tasks (${r.researchTasks.length})</a>` : ""}</p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
     <div class="links">${d.homepage ? ext(d.homepage,"Website") : ""}${ext(r.website, r.website === r.github ? "Primary source · GitHub" : "Primary source")}
@@ -696,7 +699,7 @@ function databasePage() {
 }
 
 function downloads() {
-  const files = ["catalog.json","privacy.json","directories.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","backlog.json","privacy.json","directories.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1>
     <a class="item" href="#database"><strong>Browser Intelligence Database</strong>
       <p>Download SQLite or JSON, compare releases and migrate from API v1.</p></a><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
@@ -752,6 +755,7 @@ function render() {
     <p><a href="guide/research/glossary/">Browser glossary</a> · ${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
     <nav class="links" aria-label="Library views"><a href="#library">Field guide</a>
       <a href="#library?view=papers">Publications (${db.records.filter(r => r.citation).length})</a>
+      <a href="#research">Research Dashboard</a>
       <a href="#library?view=sources">External sources</a>
       <a href="#library?view=privacy">Privacy &amp; supply chain</a></nav>
     ${params.view === "papers" ? citationDownloads() : ""}
@@ -760,6 +764,7 @@ function render() {
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "changes") $("#main").innerHTML = changesPage()
   else if (route === "pricing") $("#main").innerHTML = pricingPage()
+  else if (route === "research") $("#main").innerHTML = researchPage()
   else if (route === "quality") $("#main").innerHTML = qualityPage()
   else if (route === "database") $("#main").innerHTML = databasePage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
@@ -776,7 +781,7 @@ function render() {
 function updateQuery(patch) {
   history.replaceState(null, "", go(patch))
   params = {...params, ...patch, page: ""}
-  $("#results").innerHTML = route === "library" ? library() : results()
+  $("#results").innerHTML = route === "research" ? researchResults() : route === "library" ? library() : results()
   updateMarkCredit()
 }
 
@@ -903,13 +908,78 @@ function auditOverview(a) {
     </details></section>`
 }
 
+const taskLabels = {research:"Source research",lab:"Lab work",development:"Development",
+  planned:"Planned",deferred:"Deferred",open:"Open",recheck:"Recheck",closed:"Closed"}
+
+function researchResults() {
+  const tasks = db.backlog.tasks
+  const filters = [["kind","Work type"],["status","Status"],["priority","Priority"],["section","Area"]]
+  const terms = (params.q || "").trim().toLowerCase().split(/\s+/)
+  const hits = tasks.filter(t => {
+    if (params.product && !t.products.includes(params.product)) return false
+    if (!params.status && t.status === "closed") return false
+    if (!filters.every(([k]) => !params[k] || t[k] === params[k])) return false
+    const text = [t.id,t.title,t.section,...t.products.flatMap(k => [k,index.get(k)?.name])].join(" ").toLowerCase()
+    return terms.every(q => text.includes(q))
+  })
+  const page = pageOf(hits)
+  const product = index.get(params.product)
+  return `<div class="filter-grid">${filters.map(([key,label]) =>
+    `<label>${label}<select data-task="${key}"><option value="">${key === "status" ? "All pending" : "All"}</option>
+      ${[...new Set(tasks.map(t => t[key]))].sort().map(v =>
+        `<option value="${h(v)}" ${v === params[key] ? "selected" : ""}>${h(Object.hasOwn(taskLabels,v) ? taskLabels[v] : v)}</option>`).join("")}
+    </select></label>`).join("")}</div>
+    ${params.product ? `<p>Product · ${h(product?.name || "Unknown product")} · <a href="${h(go({product:""}))}">Clear product</a></p>` : ""}
+    <div class="toolbar"><h2 aria-live="polite">${hits.length} tasks</h2><a href="#research">Reset filters</a></div>
+    ${slice(hits,page).map(t => `<article class="item task">
+      <div class="tags"><a href="${h(link("research",{q:t.id,status:t.status === "closed" ? "closed" : ""}))}">${t.id}</a>
+        <span>${h(t.priority)}</span><span>${taskLabels[t.kind]}</span><span>${taskLabels[t.status]}</span></div>
+      <h3>${h(t.section)}</h3><p>${h(t.title)}</p>
+      ${t.revisit ? `<small>Revisit from ${h(t.revisit)}</small>` : ""}
+      <div class="links">${t.products.map(id => {
+        const r = index.get(id)
+        return `<a href="${h(link("resource/"+id,{...params,view:"backlog"}))}">${mark(r)}${h(r.name)} · Reviewed ${h(r.reviewed)}</a>`
+      }).join("")}${ext(repo+"/blob/v"+db.version+"/TODO.md#L"+t.line,"Source task")}</div>
+    </article>`).join("") || "<p>No tasks match. Try fewer filters.</p>"}${pager(hits.length,page)}`
+}
+
+function researchPage() {
+  const b = db.backlog
+  if (!b) return empty("Reload to get the research register")
+  const a = db.audit
+  const applicable = Object.values(a.byGroup).reduce((sum,r) => sum+r.applicable,0)
+  const verified = a.states.Verified
+  const latest = db.records.map(r => r.reviewed).sort().at(-1)
+  const trend = b.trend.slice(-6)
+  const max = Math.max(1,...trend.map(r => r.documented))
+  return `<section class="wrap inner research">${back()}<h1>Research Dashboard</h1>
+    <p>Register v${h(b.version)} · Latest product review ${h(latest)} · Editorial priorities describe work, not product risk.</p>
+    <div class="research-stats">
+      <div><strong>${b.pending}</strong>Pending tasks</div>
+      <div><strong>${b.linkedProducts}</strong>Linked products</div>
+      <div><strong>${(100*verified/applicable).toFixed(1)}%</strong>Verified fields</div>
+      <a href="#research?status=recheck"><strong>${b.byStatus.recheck || 0}</strong>Due for recheck</a>
+    </div>
+    <p>${verified} of ${applicable} applicable fields have verified evidence. Missing metadata covers unknown values.
+    Missing artwork indicates a topic symbol. Each product may appear in multiple groups.</p>
+    <nav class="links" aria-label="Research gaps">${options(db.records,"researchGap").map(value =>
+      `<a href="${h(link("catalog",{researchGap:value}))}">${h(value)} ${count(select(db.records,{researchGap:value}).length)}</a>`).join("")}</nav>
+    <details class="panel trend"><summary>Documented fields over the last ${trend.length} releases</summary>
+      <p>Counts include uncited values and grow when products are added.</p>
+      ${trend.map(r => `<div><span>v${h(r.version)}</span><meter aria-label="Documented fields in ${h(r.version)}" value="${r.documented}" max="${max}"></meter><span>${r.documented} fields · ${r.resources} products</span></div>`).join("")}</details>
+    <div class="links"><a href="#quality">Field evidence</a><a href="downloads/backlog.json" download>Download register</a>
+      ${ext(repo+"/blob/v"+db.version+"/TODO.md","Editorial plan")}</div>
+    ${input(params.q,"Search by task ID, question or product…")}
+    <div id="results">${researchResults()}</div></section>`
+}
+
 function qualityPage() {
   const rows = [...db.records].sort((a,b) => a.reviewed.localeCompare(b.reviewed))
   if (!rows[0]?.quality) return empty("Reload to get the latest coverage data")
   const stale = rows.filter(r => Date.now() - Date.parse(r.reviewed) >= 180 * 86400000)
   const fields = {publisher:"Publisher", website:"Source", model:"Source model", engine:"Engine notes",
     variants:"Editions", channels:"Channels", storage:"Storage", license:"License"}
-  return `<section class="wrap inner">${back()}<h1>Data Quality &amp; Freshness</h1>
+  return `<section class="wrap inner">${back()}<h1>Data Quality &amp; Freshness</h1><p><a href="#research">Research Dashboard</a></p>
     <p>${rows.length} resources · Latest editorial review ${h(rows.at(-1).reviewed)} · ${stale.length} reviewed at least 180 days ago</p>
     ${auditOverview(db.audit)}
     <h2>Artwork &amp; platform coverage</h2>
@@ -1005,7 +1075,7 @@ function setup() {
   document.addEventListener("input", e => {
     if (e.target.id === "query") {
       // A reset link can change the hash before its render event arrives.
-      if (route === "library" && location.hash.startsWith("#library")) {
+      if (["library","research"].includes(route) && location.hash.startsWith("#"+route)) {
         params = Object.fromEntries(new URLSearchParams(location.hash.split("?")[1]))
       }
       updateQuery({q:e.target.value})
@@ -1016,6 +1086,7 @@ function setup() {
       const form = e.target.closest(".snapshot-picker")
       location.hash = link("database",Object.fromEntries([...form.querySelectorAll("select")].map(s => [s.dataset.snapshot,s.value])))
     }
+    if (e.target.dataset.task) location.hash = go({[e.target.dataset.task]:e.target.value})
     if (e.target.dataset.paper) location.hash = go({[e.target.dataset.paper]:e.target.value})
     if (e.target.id === "group") location.hash = go({group:e.target.value})
     if (e.target.dataset.eventFilter) {

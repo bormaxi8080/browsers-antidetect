@@ -464,3 +464,23 @@ main.directory dd {margin:0;font-weight:600}
 .database .item.row{display:flex;justify-content:flex-start;gap:14px}
 .database .row div{min-width:0}
 .database .row h3{margin:3px 0}
+
+.research{overflow-wrap:anywhere}
+.research-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.research-stats>*{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.research-stats strong{display:block;color:var(--green);font-size:1.7rem}
+.research .trend{padding:16px}
+.trend summary{cursor:pointer;font-weight:650}
+.trend>div{display:grid;grid-template-columns:5em 1fr 13em;gap:12px;align-items:center;margin-block:10px}
+.trend meter{width:100%;min-width:0}
+.research .task{display:block}
+.task .links a{display:inline-flex;align-items:center;gap:7px;max-width:100%}
+.task .links .mark{width:26px;height:26px}
+.task .tags a{color:var(--green);font-weight:700}
+.research .filter-grid label{min-width:0}
+@media(max-width:640px){
+  .research-stats{grid-template-columns:repeat(2,1fr)}
+  .research-stats>*{padding:10px}
+  .trend>div{grid-template-columns:5em minmax(0,1fr)}
+  .trend>div span:last-child{grid-column:1/-1}
+}

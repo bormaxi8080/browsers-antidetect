@@ -88,7 +88,7 @@ export function matchingPlans(row, filters) {
 
 export const facets = {
   ...accessFacets,
-  qualityField:"Catalog field", fieldStatus:"Evidence status",
+  researchGap:"Research gap", qualityField:"Catalog field", fieldStatus:"Evidence status",
   useCase:"Use case", hosting:"Hosting evidence", api:"API evidence", docs:"Documentation link", releaseLink:"Release link", notice:"Catalog notice",
   getRedirects:"GET redirects",
   extractionWorkflow:"Extraction workflow", resultType:"Example result",
@@ -104,6 +104,11 @@ export const facets = {
 
 function values(r, key) {
   const d = r.details
+  if (key === "researchGap") {
+    const states = Object.values(r.fieldStatus || {})
+    return [r.researchTasks?.length && "Needs research", states.includes("Unknown") && "Missing metadata",
+      !r.icon?.src && "Missing artwork", states.includes("Unverified") && "Unverified evidence"].filter(Boolean)
+  }
   if (key === "artwork") return [r.icon?.src ? "Project image" : "Topic symbol"]
   if (key === "badge") return [d.countryCode && "Country flag", d.variants?.length && "Platform",
     d.extensionHosts?.length && "Extension host"].filter(Boolean)
