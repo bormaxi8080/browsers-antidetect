@@ -1673,5 +1673,35 @@
     "basis": "publisher",
     "discovered": "2026-12-30",
     "verified": "2026-12-30"
+  },
+  {
+    "id": "kernel-2026-12-17-packs",
+    "product": "kernel",
+    "kind": "plan",
+    "summary": "Eligible Start-Up organizations can add browser concurrency in packs through billing.",
+    "published": "2026-12-17",
+    "basis": "metadata",
+    "discovered": "2026-12-30",
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "kernel-2026-10-16-policy",
+    "product": "kernel",
+    "kind": "api",
+    "summary": "Kernel added API key policies and expiry options alongside GPU browser tiers.",
+    "published": "2026-10-16",
+    "basis": "metadata",
+    "discovered": "2026-12-30",
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "kernel-2026-10-06-executors",
+    "product": "kernel",
+    "kind": "feature",
+    "summary": "Named Playwright executors can run independent calls in separate tabs of one browser.",
+    "published": "2026-10-06",
+    "basis": "metadata",
+    "discovered": "2026-12-30",
+    "verified": "2026-12-30"
   }
 ]

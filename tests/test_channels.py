@@ -107,3 +107,20 @@ class Channels(TestCase):
             channels.syndicate(rows, Path(tmp))
             self.assertEqual(len(ET.parse(Path(tmp)/"releases.rss").findall(".//item")), 2)
             self.assertEqual(len(ET.parse(Path(tmp)/"releases.atom").findall("{*}entry")), 2)
+
+    def test_edge_targets_do_not_mix_platforms_or_channels(self):
+        payload = [{"Product": "Dev", "Releases": [
+            dict(Platform="Windows", Architecture="x64", ProductVersion="8.1", PublishedTime="2026-01-03"),
+            dict(Platform="Windows", Architecture="arm64", ProductVersion="7.1", PublishedTime="2026-01-01"),
+            dict(Platform="Linux", Architecture="x64", ProductVersion="7.2", PublishedTime="2026-01-02")]}]
+        def fetch(url):
+            if url == channels.EDGE:
+                return 200, payload
+            return 503, None
+        rows = {r["id"]: r for r in channels.refresh([], date(2026,1,4), fetch)}
+        self.assertEqual(rows["edge-dev-win-arm64"]["version"], "7.1")
+        self.assertEqual(rows["edge-dev-linux"]["version"], "7.2")
+        self.assertTrue(rows["edge-dev-mac"]["stale"])
+        self.assertTrue(rows["edge-stable-linux"]["stale"])
+        for ch in ("beta","dev","canary"):
+            self.assertIn("/win64/channels/" + ch + "/", rows["chrome-win64-" + ch]["source"])

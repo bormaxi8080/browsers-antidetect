@@ -64,7 +64,7 @@ For automated tests, read [Playwright’s release notes](https://playwright.dev/
 
 ## Product updates
 
-[Browse product updates](https://browsers.osintech.dev/#ecosystem?view=releases&tab=events) or [download event data](https://browsers.osintech.dev/downloads/release-events.json). The December 30 review used [CrawlRoute](https://crawlroute.com/updates/) for discovery and checked 200 entries against 137 publisher pages. The tracker includes 161 events for 36 profiles. The [review queue](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/discovery/updates.md) explains the remaining 39.
+[Browse product updates](https://browsers.osintech.dev/#ecosystem?view=releases&tab=events) or [download event data](https://browsers.osintech.dev/downloads/release-events.json). The December 30 review used [CrawlRoute](https://crawlroute.com/updates/) for discovery and checked 200 entries against 137 publisher pages. The tracker includes 164 events for 36 profiles. The [review queue](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/discovery/updates.md) explains the remaining 36.
 
 - **Published** records the date on the official notice or release notes. A month stays a month when the publisher gives no day. Two Anchor posts use publisher metadata. Four selectolax releases use the first PyPI file upload, labeled separately.
 - **Discovered** records when this project collected the lead. **Verified** records when an editor checked the publisher evidence. Verification covers the announcement, without testing the product or confirming rollout to individual accounts.

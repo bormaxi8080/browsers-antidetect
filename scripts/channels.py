@@ -33,6 +33,8 @@ SNAPS = "https://storage.googleapis.com/chromium-browser-snapshots/"
 TARGETS = {"Linux_x64": "Linux x64", "Win_x64": "Windows x64", "Mac": "Mac Intel", "Mac_Arm": "Mac ARM"}
 XML = {OPERA, VIVALDI, GTK, MAC, *ANDROID}
 PLATFORMS = {"mac": "macOS x64", "mac_arm64": "macOS ARM64", "linux": "Linux", "android": "Android"}
+EDGE_TARGETS = {"win-arm64": ("Windows", "arm64"), "mac": ("MacOS", "universal"),
+                "linux": ("Linux", "x64")}
 FEEDS = {
     "chrome-for-testing": ("Chrome for Testing · Stable", CHROME, ("channels", "Stable", "version")),
     "firefox": ("Firefox · Release", FIREFOX, ("LATEST_FIREFOX_VERSION",)),
@@ -45,6 +47,11 @@ FEEDS = {
     "chrome-win64": ("Chrome · Stable · Windows x64", WIN64, ()),
     **{"edge-" + ch.lower(): ("Edge · " + ch + " · Windows x64", EDGE, (ch,))
        for ch in ("Stable", "Beta", "Dev")},
+    **{f"chrome-win64-{ch}": (f"Chrome · {ch.title()} · Windows x64",
+                              WIN64.replace("/stable/", f"/{ch}/"), ())
+       for ch in ("beta", "dev", "canary")},
+    **{f"edge-{ch.lower()}-{target}": (f"Edge · {ch} · {platform} {arch}", EDGE, (ch, platform, arch))
+       for target, (platform, arch) in EDGE_TARGETS.items() for ch in ("Stable", "Beta", "Dev")},
     "brave": ("Brave · Latest GitHub release", BRAVE, ()),
     **{"chrome-" + platform.replace("_", "-"): ("Chrome · Stable · " + label, WIN64.replace("win64", platform), ())
        for platform, label in PLATFORMS.items()},
@@ -174,8 +181,9 @@ def parse(url, payload, path):
     if url in XML:
         return announcement(url, payload, path)
     if url == EDGE:
+        platform, arch = path[1:] if len(path) == 3 else ("Windows", "x64")
         rows = [r for product in payload if product["Product"] == path[0] for r in product["Releases"]
-                if r["Platform"] == "Windows" and r["Architecture"] == "x64"]
+                if r["Platform"] == platform and r["Architecture"] == arch]
         latest = max(rows, key=lambda r: datetime.fromisoformat(r["PublishedTime"]))
         return latest["ProductVersion"], {"published": latest["PublishedTime"][:10]}
     if url.startswith("https://versionhistory.googleapis.com/"):

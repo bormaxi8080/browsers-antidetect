@@ -1628,7 +1628,7 @@ test("Release Tracker separates publisher events, archive labels and channel obs
   await page.getByRole("link", {name:/Product updates ·/}).click()
   const events = page.locator(".release-event")
   await expect(events).toHaveCount(12)
-  await expect(page.locator(".event-results > h3")).toHaveText("161 events")
+  await expect(page.locator(".event-results > h3")).toHaveText("164 events")
   await page.getByRole("link", {name:"Next →"}).click()
   await expect(page.locator(".event-results")).toContainText("Page 2 of")
   const filter = key => page.locator('[data-event-filter="' + key + '"]')

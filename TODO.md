@@ -297,7 +297,7 @@ Proposed milestones. Verify each product against primary sources, check reposito
 - [ ] Extend [access coverage](data/access.json) beyond the first 31 products. Recheck the 32 missing account decisions and 24 missing card decisions by offer. Document regional taxes, renewal dates, automatic top-ups, annual commitments, checkout currencies and changes to credit limits. Keep missing quotes separate from free plans. Confirm Kameleo, GoLogin, AdsPower and Octo deployment scope and the cost of self-managed Firecrawl. Check eligibility against official written terms without creating accounts or making purchases.
 - [ ] Verify maintenance policies per edition with dated primary sources. Check custom documentation paths and deployment options without explicit channel or storage labels. Review unmatched resources before adding further scenarios.
 - [x] 1.85.0 — Evaluate scheduled GitHub Actions after checking permissions. Consider daily update checks, weekly sitemap and changed-page discovery, monthly full comparisons and link checks. Add caching, retry windows, snapshot diffs and review gates. Never publish candidates automatically.
-- [ ] Review the first scheduled weekly and monthly reports for cache misses, archive rotation, rate limits and sitemap coverage. Verify changed dates and source ownership manually. Revisit text-only changes and new feed formats before expanding the metadata comparison. Keep the 39 held release leads in the [review queue](reports/discovery/updates.md).
+- [ ] Review the first scheduled weekly and monthly reports for cache misses, archive rotation, rate limits and sitemap coverage. Verify changed dates and source ownership manually. Revisit text-only changes and new feed formats before expanding the metadata comparison. Keep the 36 remaining release leads in the [review queue](reports/discovery/updates.md).
 - [ ] Investigate the eight proxy entries separately for provenance, jurisdiction and privacy evidence before considering inclusion.
 - [ ] Review related directories independently, starting with [Best Antidetect Browser](https://bestantidetectbrowser.com/), then [CloudPhoneNav](https://cloudphonenav.com/), [Useful MCP Hub](https://usefulmcphub.com/), [ProxyVendors](https://proxyvendors.com/), [SocialKit](https://socialkitlist.com/) and [SEO GEO Nav](https://seogeonav.com/).
 
@@ -792,10 +792,10 @@ Track verified parent companies, forks and successors in [Browser Intelligence](
 
 - [ ] No catalog profile. Review provider scope, jurisdiction and provenance before inclusion. (26 entries) [Review links](reports/discovery/updates.md#proxy)
 - [ ] Verify the hosted Crawl4AI service separately from the Python package. (6 entries) [Review links](reports/discovery/updates.md#cloud)
-- [ ] Confirm the year of the individual Kernel entry. Month and day alone are insufficient. (3 entries) [Review links](reports/discovery/updates.md#year)
+- [x] Confirmed three Kernel entries using the full dates in the publisher’s HTML. [Decisions](reports/discovery/updates.md)
 - [ ] Reconcile the visible day with publisher metadata before assigning a date. (2 entries) [Review links](reports/discovery/updates.md#conflict)
 - [ ] Separate the November edit from the original October article and confirm the edit year. (1 entries) [Review links](reports/discovery/updates.md#edit)
-- [ ] Find a written release note for Zyte Agent with sufficient detail. No video playback. (1 entries) [Review links](reports/discovery/updates.md#text)
+- [ ] Review a separate Zyte Agent profile before attaching the [written launch notice](reports/discovery/updates.md#scope). The current profile covers Zyte API.
 - [ ] Recheck Browserless and Tavily month-only entries if dated publisher notices become available. Confirm exact package publication separately from repository announcements. Require explicit publisher evidence for repository moves, license changes and acquisitions. A removed capability does not mean product retirement.
 
 ### 1.14.0 — Release Tracker

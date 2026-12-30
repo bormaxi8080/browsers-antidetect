@@ -5,7 +5,7 @@
     "label": "Chrome for Testing · Stable",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "159.0.8154.112",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -20,7 +20,7 @@
     "label": "Firefox · Release",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "162.0.2",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -35,7 +35,7 @@
     "label": "Firefox · ESR",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "153.9.0esr",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -50,7 +50,7 @@
     "label": "Firefox · Beta",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "163.0b7",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -65,7 +65,7 @@
     "label": "Firefox · Developer Edition",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "163.0b7",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -80,7 +80,7 @@
     "label": "Firefox · Nightly",
     "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
     "version": "164.0a1",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -95,7 +95,7 @@
     "label": "Chrome for Testing · Beta",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "161.0.8219.4",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -110,7 +110,7 @@
     "label": "Chrome for Testing · Dev",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
     "version": "162.0.8222.0",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -124,10 +124,18 @@
     "product": "chrome-for-testing",
     "label": "Chrome for Testing · Canary",
     "source": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
-    "version": "162.0.8246.0",
-    "checked": "2026-12-29",
+    "version": "162.0.8248.0",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "162.0.8248.0"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "162.0.8247.0"
+      },
       {
         "seen": "2026-12-29",
         "version": "162.0.8246.0"
@@ -140,7 +148,7 @@
     "label": "Chrome · Stable · Windows x64",
     "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/stable/versions/all/releases?pageSize=5",
     "version": "159.0.8154.113",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "servingSince": "2026-12-21",
     "fraction": 0.99,
@@ -157,7 +165,7 @@
     "label": "Edge · Stable · Windows x64",
     "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
     "version": "159.0.4402.78",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "published": "2026-12-21",
     "history": [
@@ -173,7 +181,7 @@
     "label": "Edge · Beta · Windows x64",
     "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
     "version": "160.0.4443.35",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "published": "2026-12-22",
     "history": [
@@ -189,7 +197,7 @@
     "label": "Edge · Dev · Windows x64",
     "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
     "version": "161.0.4465.0",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "published": "2026-12-16",
     "history": [
@@ -200,13 +208,209 @@
     ]
   },
   {
+    "id": "chrome-win64-beta",
+    "product": "google-chrome",
+    "label": "Chrome · Beta · Windows x64",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/beta/versions/all/releases?pageSize=5",
+    "version": "161.0.8219.4",
+    "checked": "2026-12-30",
+    "stale": false,
+    "servingSince": "2026-12-16",
+    "fraction": 1,
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "161.0.8219.4"
+      }
+    ]
+  },
+  {
+    "id": "chrome-win64-dev",
+    "product": "google-chrome",
+    "label": "Chrome · Dev · Windows x64",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/dev/versions/all/releases?pageSize=5",
+    "version": "162.0.8222.0",
+    "checked": "2026-12-30",
+    "stale": false,
+    "servingSince": "2026-12-18",
+    "fraction": 1,
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "162.0.8222.0"
+      }
+    ]
+  },
+  {
+    "id": "chrome-win64-canary",
+    "product": "google-chrome",
+    "label": "Chrome · Canary · Windows x64",
+    "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/canary/versions/all/releases?pageSize=5",
+    "version": "162.0.8248.0",
+    "checked": "2026-12-30",
+    "stale": false,
+    "servingSince": "2026-12-30",
+    "fraction": 1,
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "162.0.8248.0"
+      }
+    ]
+  },
+  {
+    "id": "edge-stable-win-arm64",
+    "product": "microsoft-edge",
+    "label": "Edge · Stable · Windows arm64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "159.0.4402.78",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-21",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "159.0.4402.78"
+      }
+    ]
+  },
+  {
+    "id": "edge-beta-win-arm64",
+    "product": "microsoft-edge",
+    "label": "Edge · Beta · Windows arm64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "160.0.4443.35",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-22",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "160.0.4443.35"
+      }
+    ]
+  },
+  {
+    "id": "edge-dev-win-arm64",
+    "product": "microsoft-edge",
+    "label": "Edge · Dev · Windows arm64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "161.0.4465.0",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-17",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "161.0.4465.0"
+      }
+    ]
+  },
+  {
+    "id": "edge-stable-mac",
+    "product": "microsoft-edge",
+    "label": "Edge · Stable · MacOS universal",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "159.0.4402.72",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-18",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "159.0.4402.72"
+      }
+    ]
+  },
+  {
+    "id": "edge-beta-mac",
+    "product": "microsoft-edge",
+    "label": "Edge · Beta · MacOS universal",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "160.0.4443.35",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-22",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "160.0.4443.35"
+      }
+    ]
+  },
+  {
+    "id": "edge-dev-mac",
+    "product": "microsoft-edge",
+    "label": "Edge · Dev · MacOS universal",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "161.0.4465.0",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-16",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "161.0.4465.0"
+      }
+    ]
+  },
+  {
+    "id": "edge-stable-linux",
+    "product": "microsoft-edge",
+    "label": "Edge · Stable · Linux x64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "159.0.4402.72",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-18",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "159.0.4402.72"
+      }
+    ]
+  },
+  {
+    "id": "edge-beta-linux",
+    "product": "microsoft-edge",
+    "label": "Edge · Beta · Linux x64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "160.0.4443.35",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-22",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "160.0.4443.35"
+      }
+    ]
+  },
+  {
+    "id": "edge-dev-linux",
+    "product": "microsoft-edge",
+    "label": "Edge · Dev · Linux x64",
+    "source": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "version": "161.0.4465.0",
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-16",
+    "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "161.0.4465.0"
+      }
+    ]
+  },
+  {
     "id": "brave",
     "product": "brave",
     "label": "Brave · Latest GitHub release",
     "source": "https://api.github.com/repos/brave/brave-browser/releases/latest",
     "version": "1.101.68",
-    "checked": "2026-12-29",
-    "stale": true,
+    "checked": "2026-12-30",
+    "stale": false,
+    "published": "2026-12-22",
     "history": [
       {
         "seen": "2026-12-29",
@@ -220,7 +424,7 @@
     "label": "Chrome · Stable · macOS x64",
     "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/mac/channels/stable/versions/all/releases?pageSize=5",
     "version": "159.0.8154.113",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "servingSince": "2026-12-21",
     "fraction": 0.99,
@@ -237,7 +441,7 @@
     "label": "Chrome · Stable · macOS ARM64",
     "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/mac_arm64/channels/stable/versions/all/releases?pageSize=5",
     "version": "159.0.8154.113",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "servingSince": "2026-12-21",
     "fraction": 0.99,
@@ -254,7 +458,7 @@
     "label": "Chrome · Stable · Linux",
     "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/linux/channels/stable/versions/all/releases?pageSize=5",
     "version": "159.0.8154.112",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "servingSince": "2026-12-17",
     "fraction": 1,
@@ -271,7 +475,7 @@
     "label": "Chrome · Stable · Android",
     "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/android/channels/stable/versions/all/releases?pageSize=5",
     "version": "159.0.8154.112",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "servingSince": "2026-12-21",
     "fraction": 0.995,
@@ -288,7 +492,7 @@
     "label": "Iceraven · Android · GitHub tag",
     "source": "https://github.com/fork-maintainers/iceraven-browser/releases.atom",
     "version": "2.55.0",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "entryUpdated": "2026-12-14",
     "releaseUrl": "https://github.com/fork-maintainers/iceraven-browser/releases/tag/iceraven-2.55.0",
@@ -305,7 +509,7 @@
     "label": "Lightning Browser · Android · GitHub tag",
     "source": "https://github.com/anthonycr/Lightning-Browser/releases.atom",
     "version": "5.1.0",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "entryUpdated": "2019-10-01",
     "releaseUrl": "https://github.com/anthonycr/Lightning-Browser/releases/tag/v5.1.0",
@@ -322,7 +526,7 @@
     "label": "Opera · Desktop · Stable posts",
     "source": "https://blogs.opera.com/desktop/feed/",
     "version": "142.0.6098.63",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "published": "2026-12-22",
     "releaseUrl": "https://blogs.opera.com/desktop/2026/12/opera-142-0-6098-63-stable-update/",
@@ -339,7 +543,7 @@
     "label": "Opera · Desktop · Developer posts",
     "source": "https://blogs.opera.com/desktop/feed/",
     "version": "144.0.6129.0",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "published": "2026-12-29",
     "releaseUrl": "https://blogs.opera.com/desktop/2026/12/opera-144-0-6129-0-developer-update/",
@@ -356,7 +560,7 @@
     "label": "Vivaldi · Desktop Snapshot posts",
     "source": "https://vivaldi.com/blog/desktop/feed/",
     "version": "4255.6",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "published": "2026-12-18",
     "releaseUrl": "https://vivaldi.com/blog/desktop/friday-fixes-desktop-snapshot-4255-6/",
@@ -372,13 +576,129 @@
     "product": "chromium",
     "label": "Chromium · Snapshot revision · Linux x64",
     "source": "https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/LAST_CHANGE",
-    "version": "1783581",
-    "checked": "2026-12-29",
+    "version": "1784401",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
+        "seen": "2026-12-30",
+        "version": "1784412"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784401"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784395"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784384"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784380"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784371"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784359"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784351"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784342"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784335"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784331"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784322"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784300"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784288"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784271"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784262"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784248"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784244"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784243"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784238"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784231"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784224"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784218"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784204"
+      },
+      {
         "seen": "2026-12-29",
-        "version": "1783581"
+        "version": "1783786"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783769"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783752"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783737"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783706"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783695"
       }
     ]
   },
@@ -387,10 +707,62 @@
     "product": "chromium",
     "label": "Chromium · Snapshot revision · Windows x64",
     "source": "https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/LAST_CHANGE",
-    "version": "1783536",
-    "checked": "2026-12-29",
+    "version": "1784384",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "1784384"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784357"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784325"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784297"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784261"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784244"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784224"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784192"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784171"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783754"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783680"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783613"
+      },
+      {
+        "seen": "2026-12-29",
+        "version": "1783568"
+      },
       {
         "seen": "2026-12-29",
         "version": "1783536"
@@ -402,13 +774,129 @@
     "product": "chromium",
     "label": "Chromium · Snapshot revision · Mac Intel",
     "source": "https://storage.googleapis.com/chromium-browser-snapshots/Mac/LAST_CHANGE",
-    "version": "1783588",
-    "checked": "2026-12-29",
+    "version": "1784444",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
-        "seen": "2026-12-29",
-        "version": "1783588"
+        "seen": "2026-12-30",
+        "version": "1784444"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784431"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784416"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784402"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784397"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784384"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784382"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784380"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784376"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784370"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784360"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784352"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784345"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784341"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784337"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784331"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784328"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784322"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784317"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784314"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784306"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784297"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784287"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784279"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784272"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784252"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784248"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784246"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784245"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784243"
       }
     ]
   },
@@ -417,13 +905,129 @@
     "product": "chromium",
     "label": "Chromium · Snapshot revision · Mac ARM",
     "source": "https://storage.googleapis.com/chromium-browser-snapshots/Mac_Arm/LAST_CHANGE",
-    "version": "1783589",
-    "checked": "2026-12-29",
+    "version": "1784444",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
-        "seen": "2026-12-29",
-        "version": "1783589"
+        "seen": "2026-12-30",
+        "version": "1784444"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784436"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784426"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784405"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784398"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784392"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784385"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784380"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784374"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784360"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784350"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784343"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784341"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784334"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784330"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784326"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784322"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784318"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784309"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784308"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784288"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784280"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784275"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784265"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784262"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784252"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784249"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784246"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784245"
+      },
+      {
+        "seen": "2026-12-30",
+        "version": "1784243"
       }
     ]
   },
@@ -433,7 +1037,7 @@
     "label": "Safari · Release notes",
     "source": "https://developer.apple.com/tutorials/data/documentation/safari-release-notes.json",
     "version": "27.3",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "releaseUrl": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
     "published": "2026-12-14",
@@ -450,7 +1054,7 @@
     "label": "Safari Technology Preview · macOS · Release number",
     "source": "https://developer.apple.com/tutorials/data/documentation/safari-technology-preview-release-notes.json",
     "version": "259",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "releaseUrl": "https://developer.apple.com/documentation/safari-technology-preview-release-notes/stp-release-259",
     "history": [
@@ -466,7 +1070,7 @@
     "label": "WebKitGTK · Port release",
     "source": "https://webkitgtk.org/atom.xml",
     "version": "2.54.6",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "entryUpdated": "2026-12-23",
     "releaseUrl": "https://webkitgtk.org/2026/12/23/webkitgtk2.54.6-released.html",
@@ -482,12 +1086,16 @@
     "product": "vivaldi",
     "label": "Vivaldi · Stable · macOS",
     "source": "https://update.vivaldi.com/update/1.0/mac/appcast.xml",
-    "version": "8.3.4191.64",
-    "checked": "2026-12-29",
+    "version": "8.3.4191.69",
+    "checked": "2026-12-30",
     "stale": false,
-    "releaseUrl": "https://update.vivaldi.com/update/1.0/relnotes/8.3.4191.64.html",
-    "published": "2026-12-18",
+    "releaseUrl": "https://update.vivaldi.com/update/1.0/relnotes/8.3.4191.69.html",
+    "published": "2026-12-22",
     "history": [
+      {
+        "seen": "2026-12-30",
+        "version": "8.3.4191.69"
+      },
       {
         "seen": "2026-12-29",
         "version": "8.3.4191.64"
@@ -500,7 +1108,7 @@
     "label": "Vivaldi · Stable · Debian amd64",
     "source": "https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-amd64/Packages",
     "version": "8.3.4191.64",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "packageRevision": "1",
     "history": [
@@ -516,7 +1124,7 @@
     "label": "Vivaldi · Stable · Debian arm64",
     "source": "https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-arm64/Packages",
     "version": "8.3.4191.64",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "packageRevision": "1",
     "history": [
@@ -532,7 +1140,7 @@
     "label": "Tor Browser · Linux x64",
     "source": "https://aus1.torproject.org/torbrowser/update_3/release/download-linux-x86_64.json",
     "version": "16.0.4",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {
@@ -547,7 +1155,7 @@
     "label": "Tor Browser · Windows x64",
     "source": "https://aus1.torproject.org/torbrowser/update_3/release/download-windows-x86_64.json",
     "version": "16.0.4",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "stale": false,
     "history": [
       {

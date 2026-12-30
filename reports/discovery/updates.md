@@ -6,11 +6,15 @@ The review checked 200 directory entries against 137 distinct publisher pages. T
 
 [Reviewed events](../../data/release-events.json) · [All source identifiers](../../data/discovery/updates.json) · [Pending decisions](../../TODO.md#release-tracker-source-checks--1830)
 
+## 1.93.0 follow-up · 30 December 2026
+
+All 39 holds were reconsidered. Three [Kernel changelog](https://www.kernel.sh/changelog) headings have full ISO dates in their HTML time elements. The scaling packs (17 December), scoped keys (16 October) and named Playwright executors (6 October) are included as publisher metadata. This brings the total to 164 reviewed events and 36 holds.
+
 ## Pending evidence
 
 ### Proxy
 
-No catalog profile. Review provider scope, jurisdiction and provenance before inclusion.
+No catalog profile for these providers. The Oxylabs release notes cover multiple services. The Bright Data post names a specific integration. ScrapeOps metadata gives page creation dates in January 2026 and July 2022, with later edits. Those timestamps do not establish release dates for individual features. Keep all 26 pending scope and provenance review.
 
 - [scrapeops-undated-transport](https://scrapeops.io/product-updates/mcp-server/)
 - [scrapeops-undated-credits](https://scrapeops.io/product-updates/proxy-api-aggregator/)
@@ -41,7 +45,7 @@ No catalog profile. Review provider scope, jurisdiction and provenance before in
 
 ### Cloud
 
-Verify the hosted Crawl4AI service separately from the Python package.
+The six dated entries describe Crawl4AI Cloud. The existing Python package profile cannot represent a separate hosted product.
 
 - [crawl4ai-2026-11-14-site](https://crawl4ai.com/changelog/)
 - [crawl4ai-2026-10-30-schema](https://crawl4ai.com/changelog/)
@@ -50,29 +54,19 @@ Verify the hosted Crawl4AI service separately from the Python package.
 - [crawl4ai-2026-10-17-region](https://crawl4ai.com/changelog/)
 - [crawl4ai-2026-10-08-serp](https://crawl4ai.com/changelog/)
 
-### Year
-
-Confirm the year of the individual Kernel entry. Month and day alone are insufficient.
-
-- [kernel-2026-12-17-packs](https://www.kernel.sh/changelog)
-- [kernel-2026-10-16-policy](https://www.kernel.sh/changelog)
-- [kernel-2026-10-06-executors](https://www.kernel.sh/changelog)
-
 ### Conflict
 
-Reconcile the visible day with publisher metadata before assigning a date.
+Scrapeless metadata gives 3 November and 8 October respectively, conflicting with the reported 2 November and 5 October dates. Confirm which day denotes publication.
 
 - [scrapeless-2026-11-02-places](https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-october-26-november-01-2026)
 - [scrapeless-2026-10-05-links](https://www.scrapeless.com/en/blog/scrapeless-weekly-changelog-september-28-october-04-2026)
 
 ### Edit
 
-Separate the November edit from the original October article and confirm the edit year.
+Browse AI’s article and publication metadata give 1 October 2026. The later November edit needs its own dated evidence.
 
 - [browse-ai-2026-11-10-inputs](https://www.browse.ai/blog/table-studio-clicks-types-and-moves-between-pages)
 
-### Text
+### Scope
 
-Find a written release note for Zyte Agent with sufficient detail. No video playback.
-
-- [zyte-2026-12-09-agent](https://www.zyte.com/videos/product-announcement/zyte-agent-is-here/)
+[Zyte’s written announcement](https://forum.zyte.com/t/zyte-agent-is-now-live/64) confirms 9 December 2026 for Zyte Agent. The catalog profile covers Zyte API. Keep zyte-2026-12-09-agent separate until an Agent profile exists.
