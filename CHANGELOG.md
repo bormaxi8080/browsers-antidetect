@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.99.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.99.0) · 2026-12-30
+
+- Publish [Privacy & Supply Chain Intelligence](https://browsers.osintech.dev/#library?view=privacy) with 275 evidence entries across 208 products. Separate lab observations from the main review and link each finding to its source.
+- Bind 15 archived signature checks to specific versions and digests. Include all 63 package records, 172 editorial notices and 12 documented account requirements. Search historical fixes, identifiers and build notes.
+- Add Sigstore Cosign and SLSA with official account artwork, bringing the catalog to 546 records. Export evidence in product API v1 and a standalone JSON file.
+
 ## [1.98.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.98.0) · 2026-12-30
 
 - Review six discovery directories and publish [36 listing decisions](reports/discovery/directories.md) with operator, commercial disclosures, reuse limits and source links.

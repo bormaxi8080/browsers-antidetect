@@ -161,3 +161,9 @@ Read the `citation` object in [product JSON](https://browsers.osintech.dev/api/v
 ## Discovery reviews
 
 [directories.json](https://browsers.osintech.dev/downloads/directories.json) mirrors the catalog's `directories` array. Each directory supplies its base URL, policies, operator, scope, terms, bias, review date, local logo metadata and selected decisions. Resolve each decision's `path` against the directory URL. The `target` is a catalog ID for `existing` and `added`, a contextual ID for `related`, and null for `held` or `excluded`. Only count distinct target IDs when measuring product coverage.
+
+## Privacy evidence
+
+[privacy.json](https://browsers.osintech.dev/downloads/privacy.json) contains one row per finding with a catalog `product` ID. Product API v1 exposes the same rows without that ID in the optional `privacyEvidence` array. Absence means no indexed evidence. Each row links to its source. The `topic` is the primary category. `basis` identifies the source type and `strength` describes what it can establish. These labels are qualitative and have no numeric ordering. Filter `basis` equal to `Lab observation` to isolate controlled tests.
+
+`event` is the documented event date when known. `reviewed` dates the underlying record or review. `platform` may identify a browser host. `build` scopes the finding and may describe a branch. `fix` records reported remediation. A null field conveys no conclusion. Use `sha256` with platform and build for exact artifact matching. A published digest alone does not prove authorship. The same product may have overlapping notices, reports and policy statements. Count distinct IDs for coverage.

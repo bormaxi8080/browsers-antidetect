@@ -43,7 +43,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 
 ### Phase IV — Privacy and user tools
 
-- [ ] **1.99.0 — Privacy & Supply Chain Intelligence.** Organize notices, advisories, telemetry, retention, account requirements, provenance, signatures, update infrastructure, dependencies and incidents. Record evidence strength, affected builds, platforms, dates and fixes. Keep lab work separate.
+- [x] **1.99.0 — Privacy & Supply Chain Intelligence.** Organize notices, advisories, telemetry, retention, account requirements, provenance, signatures, update infrastructure, dependencies and incidents. Record evidence strength, affected builds, platforms, dates and fixes. Keep lab work separate.
 - [ ] **1.100.0 — Compare & Collections.** Implement the [comparison and ten editorial collection requirements](#1170--compare--collections), including differences only, empty-row controls, editions, cell citations, saved comparisons and CSV, Markdown and print-to-PDF output.
 - [ ] **1.101.0 — Personal Workspace & Offline Mode.** Add local collections, notes, filters, favorites, verified JSON import/export, backups and an optional offline PWA with cached version, update and recovery controls. No accounts or server storage.
 - [ ] **1.102.0 — Public Data API 2.0.** Extend static datasets to companies, relationships, engines, history, collections, publications and confirmed notices. Publish JSON Schema, OpenAPI, versioned archives, examples, compatibility checks and checksums.
@@ -52,6 +52,8 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 
 - [ ] **1.103.0 — Community & Open Research.** Add CITATION.cff, SECURITY.md, CONTRIBUTORS.md, EDITORIAL_POLICY.md and docs/architecture.md. Introduce GitHub Issue Forms for submissions and corrections, Discussions and Releases with tested data, notes, licenses and checksums.
 - [ ] **1.104.0 — Accessibility, SEO & Performance.** Check VoiceOver, NVDA, keyboard navigation, mobile layouts, Schema.org, indexing, individual social previews, catalog and image loading, permanent links and legacy URLs.
+- [ ] Extend the [privacy evidence register](https://browsers.osintech.dev/#library?view=privacy) with complete affected ranges for historical bulletins and the Leo sharing fix, a dated fixed Android build for the Local Mess finding, pinned Brave release references and additional downstream dependency mappings. Do not infer exposure from a shared engine.
+- [ ] Keep lab follow-up separate. Check actual deletion after telemetry opt-out, live revocation and newly distributed signed packages only in a future approved environment. Preserve earlier digests and audit dates when replacing builds. Document policy changes and unverified retention windows before adding more platform-specific claims.
 - [ ] **2.0.0 — Browser Intelligence Database.** Publish the data model, stable identifiers, historical snapshots, migration guide and field mappings. Verify API compatibility and complete a full quality audit before any breaking change.
 
 ### Editorial targets for 2.0

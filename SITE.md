@@ -208,3 +208,11 @@ The 2026-12-30 release passed independent parsing with bibtexparser 1.4.3 and ri
 ## External sources
 
 Open [External sources](https://browsers.osintech.dev/#library?view=sources) in the library. Search by directory, product, operator or review notes. Choose Added to see new catalog entries. Existing points to a previously listed product. Related points to a different edition or component. Held and excluded items have no catalog link. Counts refer to selected listings and include repeat appearances across directories. Directory marks are local and search works without contacting providers.
+
+## Privacy and supply chain
+
+Open [Privacy & supply chain](https://browsers.osintech.dev/#library?view=privacy) from the research library. Search for a CVE, product, SHA-256 digest or phrase. Combine topic, source type and platform filters. Open a product to see all findings in its Privacy tab and use Back to evidence to return. The [lab view](https://browsers.osintech.dev/#library?view=privacy&lab=yes) isolates controlled observations. The download includes both views.
+
+The main review combines overlapping evidence. Filter by Notice for editorial summaries, including mixed access and retention topics. Select Advisory for specific security bulletins. Dates distinguish a release or incident from the review. A fixed build does not identify every affected version. Historical fixes are included for research. Use a currently supported release.
+
+Maintainers edit `data/privacy.json` for individually sourced findings. The build also reads existing notices, documented account fields, package inventories and archived signature results. Test with `python -m unittest discover -s tests -p test_privacy.py`. A changed digest or version requires a fresh review before associating a proof. Builds run offline and perform no new package or behavioral tests.
