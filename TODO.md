@@ -9,7 +9,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 ### Phase I — Catalog quality
 
 - [x] **1.86.0 — Catalog Data Quality 2.0.** Audit all 418 profiles, reconcile duplicate and completed tasks, and report coverage by category. Distinguish Verified, Unknown, Not applicable, Unverified, Conflicting and Outdated. Filter by field and state together and compare coverage across releases.
-- [ ] **1.87.0 — Product Profiles 2.0.** Connect official sites, developers, legal entities, owners, parents, origin, jurisdiction, launch and retirement years, repositories, licenses, documentation, distribution channels, platforms and alternatives. Show field sources, verification dates and profile history.
+- [x] **1.87.0 — Product Profiles 2.0.** Connect official sites, developers, legal entities, owners, parents, origin, jurisdiction, launch and retirement years, repositories, licenses, documentation, distribution channels, platforms and alternatives. Show field sources, verification dates and profile history.
 - [ ] **1.88.0 — Pricing & Access.** Separate free, freemium, trials, paid, subscriptions and pay-as-you-go from open-source licensing and self-hosting. Verify optional or required registration and payment cards. Record edition, price, currency, date and pricing URL.
 - [ ] **1.89.0 — Artwork & Platform Coverage.** Revisit 33 topic symbols, historical logos, rights and image quality. Verify flags, platform badges and regional differences. Test small screens and dark mode. Retain unresolved artwork questions.
 
@@ -752,6 +752,8 @@ Track [outstanding bookmark decisions](#first-review-after-0120) there. Keep his
 - [x] Add [individual documentation reviews](docs/antidetect/comparison.md) for Camoucat, Firefox Multi-Account Containers, Ghost Browser, MoreLogin and SessionBox. Identify the product type, data boundaries and recovery limitations.
 - [ ] Defer controlled recovery checks for Camoucat interrupted writes, Firefox assignment deletion, Ghost Browser reset residue, MoreLogin upload interruption and SessionBox device revocation. Use synthetic profiles in an isolated environment.
 - [x] Provide applicable profile sections and keep advisories visible throughout.
+- [x] Introduce [Product Profiles 2.0](SITE.md#product-profiles) across the interactive catalog and permanent pages. Verify API output and distinguish catalog edits from release events.
+- [ ] Extend the initial 28 profiles with dated background evidence across remaining products. Check legal entities, regional contracting terms, formation jurisdiction, direct versus ultimate parents and current control independently. Recheck the Google restructuring against current filings. Verify first releases versus betas and desktop retirement versus ongoing mobile support. Preserve edition scope. Review documentation links inferred from URL paths and products without eligible alternatives.
 - [ ] Expand evidence for developer, ownership and platform fields. Use Overview, Technical, Privacy, Releases, Research and Sources. Include the developer, ownership, platforms, license, release information, official links, documentation, repository, last review and evidence coverage.
 - [x] Link related resources by shared publisher, edition engine and category. Show documented family and ownership edges on the profile.
 Track verified parent companies, forks and successors in [Browser Intelligence](#1130--browser-intelligence).

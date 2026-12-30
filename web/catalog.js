@@ -26,7 +26,7 @@ export function select(records, params, saved) {
     accepts(r, params) && (!params.group || r.group === params.group) && (!params.saved || saved.has(r.id)) &&
     matches([r.name, r.category, r.id, ...r.aliases || [], r.engine, r.license, r.status,
       labels[r.group][0], ...Object.values(r.details), JSON.stringify(r.details.variants || []),
-      ...Object.values(r.citation || {})].join(" "), params.q))
+      ...Object.values(r.profileFacts || {}).map(f => f.value), ...Object.values(r.citation || {})].join(" "), params.q))
   const rank = r => featured.includes(r.id) ? featured.indexOf(r.id) : featured.length
   const alpha = (a, b) => a.name.localeCompare(b.name, "en")
   const score = r => params.q && r.name.toLowerCase().includes(params.q.trim().toLowerCase()) ? -1 : 0
@@ -70,7 +70,7 @@ export const useCases = [
 ].map(([id,title,note,matches]) => ({id,title,note,matches}))
 
 export function documentation(r) {
-  return [r.website, r.details.homepage, ...r.details.sources || []].find(url =>
+  return r.profileFacts?.Documentation?.source || [r.website, r.details.homepage, ...r.details.sources || []].find(url =>
     typeof url === "string" && /^https?:\/\/(?:docs?\.|[^?#]+\/docs?(?:umentation)?(?:[/?#]|$))/i.test(url))
 }
 

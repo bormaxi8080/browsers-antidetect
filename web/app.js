@@ -300,6 +300,39 @@ const inAppFields = Object.entries({
   "verifiedVersion": "Last verified app version"
 })
 
+function identity(r) {
+  const entries = Object.entries(r.profileFacts || {})
+  if (!entries.length) return ""
+  return `<section class="identity" aria-label="Product background">
+    <h2>Product background</h2>
+    <dl>${entries.map(([key,f]) => `<dt>${h(key)}</dt><dd><strong>${h(f.value)}</strong>
+      <span>${h(f.scope)}</span><small>${ext(f.source,"Source")} · Reviewed ${h(f.reviewed)}</small></dd>`).join("")}</dl>
+  </section>`
+}
+
+function alternatives(r) {
+  if (!r.alternatives?.length) return ""
+  return `<section aria-label="Alternatives to compare"><h2>Alternatives to compare</h2>
+    <p>Same specialty · ${h(r.category)}. Shared platforms are listed where documented. Check features and notices before choosing.</p>
+    <ul class="alternatives">${r.alternatives.map(a =>
+      `<li><div><a href="${h(link("resource/"+a.id,{...params,section:""}))}">${h(a.name)}</a>
+        <small>${h(a.platforms.join(", ") || "Specialty match only")}</small></div>
+        <a href="${h(link("compare",{ids:r.id+","+a.id}))}">Compare with ${h(a.name)} ${icon("arrow-right")}</a></li>`
+    ).join("")}</ul></section>`
+}
+
+function profileHistory(r, history, expanded) {
+  if (!history.length) return ""
+  const visible = expanded ? history : history.slice(0,3)
+  return `<section aria-label="Profile history"><h2>Profile history</h2>
+    <p>Catalog edits by version. Dates refer to this guide’s releases.</p>
+    <ul class="edit-log">${visible.map(s =>
+      `<li>${ext(repo+"/compare/"+s.base+"...v"+s.version,"v"+s.version)} <time>${h(s.date)}</time>
+        <span>${changeLine(s.changes[r.id])}</span></li>`).join("")}</ul>
+    ${visible.length < history.length ? `<a href="${h(link("resource/"+r.id,{...params,section:"history"}))}">View all ${history.length} edits</a>` : ""}
+    </section>`
+}
+
 function detail(r) {
   if (!r) return empty("Unknown resource")
   const d = r.details
@@ -316,8 +349,9 @@ function detail(r) {
   const relatedFields = keys => inAppFields.filter(([key]) => keys.includes(key)).map(([, label]) => label)
   const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
+  const history = (db.changes || []).filter(s => s.changes[r.id])
   const sections = {overview:true,technical:tech.length || d.variants,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
-    releases:d.releases || d.channels,research:r.citation,sources:true}
+    releases:d.releases || d.channels,research:r.citation,sources:true,history:history.length}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
   const visible = current === "overview" ? fields : current === "technical" ? tech :
@@ -345,6 +379,7 @@ function detail(r) {
     ${r.icon.artwork === "provider" ? "<p>The icon identifies the provider or host. A separate component logo remains unverified.</p>" : ""}
     ${current === "sources" && r.icon.artwork === "readme" ? "<p>The thumbnail shows artwork from the project README. A standalone logo remains unverified.</p>" : ""}
     <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+    ${show("sources") ? identity(r) : ""}
     ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h([v.platforms.join(", "), v.engine, v.javascript].filter(Boolean).join(" · "))}</p>`).join("")}` : ""}
     ${show("research") && r.citation ? `<h2>${h(r.citation.venue)} · ${r.citation.year}</h2><p>${h(r.citation.authors.join(", "))}</p>
@@ -353,8 +388,8 @@ function detail(r) {
     ${show("sources") && Object.keys(r.fieldSources || {}).length > 1 ? `<h2>Field sources</h2>
       <ul>${Object.entries(r.fieldSources).map(([k,u]) => `<li>${ext(u,k)}</li>`).join("")}</ul>` : ""}
     ${show("sources") ? recordAudit(r) : ""}
-    ${current === "overview" ? profileCases(r) + related(r) : ""}
-    ${(db.changes || []).filter(s => s.changes[r.id]).map(s => `<p><a href="#changes">v${h(s.version)}</a> · ${changeLine(s.changes[r.id])}</p>`).join("")}
+    ${current === "overview" ? profileCases(r) + alternatives(r) + related(r) : ""}
+    ${show("history") ? profileHistory(r,history,current === "history") : ""}
     <p>Only documented fields are shown. Repository licenses apply to the linked code. Inclusion does not imply endorsement.</p>
     </article></div>`
 }
@@ -513,7 +548,7 @@ function coverage(r) {
 }
 
 function changeLine(item) {
-  return item.kind === "updated" ? "Updated · " + h(item.fields.join(", ")) : h(item.kind)
+  return item.kind === "updated" ? "Updated · " + h(item.fields.map(f => f.replace(/^profile\./,"Product background · ").replace(/^citation\./,"Source · ")).join(", ")) : h(item.kind)
 }
 
 function changesPage() {

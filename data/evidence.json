@@ -56,6 +56,9 @@
   "camoucat": {
     "storage": "https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"
   },
+  "chrome-for-testing": {
+    "channels": "https://googlechromelabs.github.io/chrome-for-testing/"
+  },
   "chromium-dash": {
     "variants": "https://chromiumdash.appspot.com/releases"
   },
@@ -151,6 +154,7 @@
     "variants": "https://www.maxthon.com/download/"
   },
   "microsoft-edge": {
+    "channels": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-channels",
     "variants": "https://explore.microsoft.com/en-us/edge/mobile"
   },
   "microsoft-edge-legacy": {
@@ -166,6 +170,7 @@
     "variants": "https://www.morelogin.com/download/"
   },
   "mozilla-firefox": {
+    "storage": "https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data",
     "variants": "https://www.firefox.com/en-US/mobile/"
   },
   "n-eko": {

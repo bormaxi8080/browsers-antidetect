@@ -39,6 +39,13 @@ def snapshot(tag, day):
             current[key] = r
             states = quality.assess(dict(r, group=group))
             documented[key] = sorted(k for k, state in states.items() if state == "Documented")
+    evidence_path = "data/evidence.json"
+    old_evidence = json.loads(subprocess.check_output(
+        ["git", "show", f"refs/tags/{tag}:{evidence_path}"], cwd=catalog.ROOT)) if evidence_path in old_paths else {}
+    for rows, evidence in ((previous, old_evidence), (current, json.loads((catalog.ROOT / evidence_path).read_text()))):
+        for key, fields in evidence.items():
+            for field, source in fields.items():
+                rows[key]["citation." + field] = source
     facts_path = "data/profile-facts.json"
     old_facts = json.loads(subprocess.check_output(
         ["git", "show", f"refs/tags/{tag}:{facts_path}"], cwd=catalog.ROOT)) if facts_path in old_paths else {}

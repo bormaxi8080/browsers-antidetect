@@ -202,3 +202,10 @@ test("evidence and field filters match the same field and allow explicit exclusi
   assert.equal(select(rows,{fieldStatus:"Unknown"}).length,1)
   assert.equal(select(rows,{qualityField:"website",fieldStatus:"Verified",q:"impossibleQuery"}).length,0)
 })
+
+test("explicit support links and scoped ownership are discoverable", () => {
+  const firefox = records.find(r => r.id === "mozilla-firefox")
+  assert.equal(documentation(firefox),"https://support.mozilla.org/en-US/products/firefox")
+  assert.ok(select(records,{q:"Atlassian Corporation"}).some(r => r.id === "dia"))
+  assert.ok(select(records,{q:"Mozilla Foundation",docs:"Linked"}).includes(firefox))
+})

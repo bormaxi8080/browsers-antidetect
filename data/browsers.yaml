@@ -138,7 +138,7 @@
     releases: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
     advisoryType: Historical finding
     advisory: "Historical privacy concern (2020). Researchers observed transmission of a device identifier."
-    sources: ["https://www.microsoft.com/en-us/edge/download", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/userdatadir", "https://explore.microsoft.com/en-us/edge/mobile"]
+    sources: ["https://www.microsoft.com/en-us/edge/download", "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-channels", "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/", "https://www.scss.tcd.ie/Doug.Leith/pubs/browser_privacy.pdf", "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/userdatadir", "https://explore.microsoft.com/en-us/edge/mobile"]
 
 - id: opera
   name: Opera

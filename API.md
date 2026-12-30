@@ -115,3 +115,9 @@ Use [the API index](https://browsers.osintech.dev/api/v1/release-events/index.js
 - `published` is YYYY-MM-DD for a publisher notice, publisher metadata or initial package upload. A YYYY-MM string preserves month precision. Read `basis` as publisher, metadata, package or month. Month-only entries sort after dated entries of that month.
 - `discovered` and `verified` are project review dates. `directoryChecked`, `archiveAddition` and `discoveryUrl` describe the directory entry. Never parse the ID as a date.
 - `source` is the primary reference. Optional `evidence` narrows a rolling log to a release tag or package. The `summary` describes what the publisher announced.
+
+## Product background
+
+The optional additive fields `profileFacts` and `alternatives` appear in [products](https://browsers.osintech.dev/api/v1/products/mozilla-firefox.json) and catalog JSON. Each [reviewed fact](data/profile-facts.json) supplies a string value, scope, source and ISO review date. Missing facts remain absent. A launch year can denote a named generation or stable milestone. Each comparison candidate supplies its ID, name and common platforms. An empty platform list indicates a specialty-only match. See the [selection rules](SITE.md#product-profiles).
+
+Join [catalog changes](https://browsers.osintech.dev/downloads/changes.json) by product ID to reconstruct the list of recorded edits. From 1.87.0, `profile.` and `citation.` identify changed background and field-source entries. Derived comparison lists can change when another record changes. The eight-field quality denominator and CSV columns remain stable.

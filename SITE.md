@@ -19,6 +19,14 @@ Open **Browse by use case** above the results. Counts reflect your current searc
 
 Scenarios overlap. The privacy view includes resources with advisories. Check the profile for sources, review date, related resources and available release events. Hosting uses explicit hosted channels and self-hosted channel or storage labels. API evidence requires the Hosted API channel. Documentation links use doc or docs subdomains and doc, docs or documentation paths in catalog sources. Release links record available references only. Missing evidence does not rule out a feature or establish support status.
 
+## Product profiles
+
+Open [Firefox](https://browsers.osintech.dev/#resource/mozilla-firefox), [Dia](https://browsers.osintech.dev/resources/dia/) or [Internet Explorer 11](https://browsers.osintech.dev/#resource/internet-explorer-11). Product background identifies the scope, source and review date for each new claim. Registration, headquarters, project origin and service terms have different meanings. A company acquisition describes ownership of the developer. It need not identify the owner of every trademark or component.
+
+The History tab shows catalog edits with links to release comparisons. Product updates lead to publisher events. Permanent pages retain the history without JavaScript. Search includes background values. Explicit documentation takes precedence over links inferred from documentation paths.
+
+Alternatives share a group and specialty. If either profile lists platforms, the pair must share at least one. The list shows up to three listed products ordered by shared platform count then name. Historical, outdated and sensitive-use warning candidates are excluded. Publications and research references are outside this comparison. Review notices and feature differences before use.
+
 ## Catalog Data Quality 2.0
 
 The [quality report](https://browsers.osintech.dev/#quality) compares field presence with the previous release and breaks it down by group and specialty. Select a status to open matching profiles. Use Filters to select a field such as License. Open Field evidence in a profile for individual sources. [Evidence rules](DATA_DICTIONARY.md#evidence-status) explain the distinction between missing data and uncited values.

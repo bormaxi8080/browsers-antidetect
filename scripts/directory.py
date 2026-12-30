@@ -91,6 +91,7 @@ def publish_directory(out, data):
         for row in rows:
             rid = row["id"]
             summary, details = profile(data, row)
+            details += profile_context(data, row)
             if related[rid]:
                 details += "<h2>Comparisons</h2>" + " · ".join(related[rid])
             entries.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
@@ -190,6 +191,34 @@ def advisory(row):
     ref = link("../../guide/research/privacy-advisories/#" + row["id"], "Evidence and scope")
     kind = esc(row["details"]["advisoryType"])
     return f'<div class="advisory" data-kind="{kind}"><strong>{kind}</strong> {esc(note)} {ref}</div>'
+
+
+def profile_context(data, row):
+    parts = []
+    if row.get("profileFacts"):
+        parts.append("<h2>Product background</h2><dl>")
+        for field, fact in row["profileFacts"].items():
+            parts.append(f'<dt>{esc(field)}</dt><dd><strong>{esc(fact["value"])}</strong> · '
+                         f'{esc(fact["scope"])} · {link(fact["source"], "Source")} · '
+                         f'Reviewed {esc(fact["reviewed"])}</dd>')
+        parts.append("</dl>")
+    if row.get("alternatives"):
+        parts.append(f'<h2>Alternatives to compare</h2><p>Same specialty · {esc(row["category"])}. '
+                     'Check features and notices before choosing.</p><ul>')
+        for item in row["alternatives"]:
+            label = ", ".join(item["platforms"]) or "Specialty match only"
+            parts.append("<li>" + link("../../resources/" + item["id"] + "/", item["name"])
+                         + " · " + esc(label) + "</li>")
+        parts.append("</ul>")
+    history = [s for s in data.get("changes", []) if row["id"] in s["changes"]]
+    if history:
+        parts.append("<h2>Profile history</h2><p>Catalog edits by guide release date.</p><ul>")
+        for s in history:
+            change = s["changes"][row["id"]]
+            label = " · ".join(filter(None, (s["date"], change["kind"], ", ".join(change["fields"]))))
+            parts.append("<li>" + link("../../#changes", "v" + s["version"]) + " · " + esc(label) + "</li>")
+        parts.append("</ul>")
+    return "".join(parts)
 
 
 def profile(data, row):

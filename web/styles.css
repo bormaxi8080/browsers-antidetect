@@ -365,3 +365,16 @@ main.directory dd {margin:0;font-weight:600}
 .audit-box summary{cursor:pointer}
 .audit-box ul{padding:0;margin-bottom:0}
 .audit-box li{border-top:1px solid var(--line);padding:10px 0;font-size:14px;font-variant-numeric:tabular-nums}
+
+.identity dd span,.identity dd small,.alternatives small{display:block;margin-top:4px;color:var(--dim)}
+.alternatives,.edit-log{list-style:none;padding:0}
+.alternatives li,.edit-log li{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.alternatives li{justify-content:space-between}
+.alternatives li>div,.edit-log li span{flex:1 1 230px;min-width:0}
+.edit-log time{font-size:14px;font-variant-numeric:tabular-nums;color:var(--dim)}
+
+@media(max-width:540px){
+  .panel dl,.directory dl{grid-template-columns:minmax(0,1fr)}
+  .panel dt,.directory dt{border-bottom:0;padding:12px 4px 2px;font-size:14px}
+  .panel dd,.directory dd{padding:2px 4px 12px}
+}
