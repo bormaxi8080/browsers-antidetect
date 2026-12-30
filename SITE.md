@@ -81,7 +81,7 @@ The same build generates the [static JSON API](API.md) and [checksums](https://b
 | `downloads/icon-coverage.json` | Counts by group and resource IDs with topic symbols. See the [icon report](reports/icon-coverage.md). |
 | `downloads/statistics.json` | Counts by group and status, plus numbers with a linked repository or documented platform variants. Counts describe coverage. |
 | `downloads/{group}.yaml` | Original [reviewed data](data/README.md) for each group. |
-| `downloads/references.bib` | Citations generated from the publications dataset. |
+| `downloads/references.bib`, `downloads/references.ris`, `downloads/references.csl.json` | Complete bibliography with matching citation keys. |
 | `sections.json` | Searchable guide sections with text, article titles and anchor links. Regenerated on each build. |
 
 The [draft archive](drafts/README.md) and unreviewed items stay in the repository. They are excluded from site packaging. Generated pages and downloads are build artifacts. Change their sources and run the build again.
@@ -196,3 +196,11 @@ Use the [BSD filter](https://browsers.osintech.dev/#catalog?group=browsers&platf
 [Compare a local binding, a hosted browser and a cluster](https://browsers.osintech.dev/#compare?ids=playwright-python,browsercat,moon). The compatibility row keeps each execution model beside its targets and interfaces. Open a technical profile and follow an interface to filter the catalog. [Hosted Playwright](https://browsers.osintech.dev/#catalog?execution=Hosted&interface=Playwright) requires both attributes in one documented configuration.
 
 Local identifies the client or browser running on the user's machine. It can still call a remote model. Self-hosted refers to a service managed by the operator. Hosted means provider infrastructure. Specification, Reference and Historical distinguish documentation and past implementations from deployment options. The catalog describes selected configurations and makes no guarantee of interoperability, pricing or service availability.
+
+## Research Library 2.0
+
+[Publications](https://browsers.osintech.dev/#library?view=papers) and [field guide sections](https://browsers.osintech.dev/#library) have separate search views. Paste a DOI or combine an author or institution with year, topic, venue and material. The download links export the entire bibliography.
+
+The publication profile pairs authors with affiliations in source order. Missing affiliations remain unverified. W3C entries name editors. Editorial abstracts summarize the research question and result. The methods and limitations describe scope. Product links suggest related reading without implying a product was evaluated. Publication marks identify a venue or source.
+
+The 2026-12-30 release passed independent parsing with bibtexparser 1.4.3 and rispy 0.10.0 and validation against the [CSL data schema](https://github.com/citation-style-language/schema/blob/master/schemas/input/csl-data.json). Automated offline tests check key, author, title, DOI and year consistency without external dependencies.

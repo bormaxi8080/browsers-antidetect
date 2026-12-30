@@ -35,7 +35,10 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
   - [x] Review 89 configurations for 60 automation and AI resources and 25 cloud and infrastructure resources. Include specifications and retired examples as distinct filter values.
   - [ ] Review more client and server combinations by version. Document plan-specific limits, data residency, recording defaults and pricing separately. Validate session cleanup and actual compatibility later in authorized environments.
   - [ ] Look for dedicated marks for BrowserGym, Chrome DevTools MCP, Playwright for Python, Selenium Grid, Browser Run, Automate, Sauce Labs Selenium and Vitest Browser Mode. Verify Capybara artwork and TestingBot documentation before adding them.
-- [ ] **1.97.0 — Research Library 2.0.** Expand from eight to 50+ publications. Include DOI, authors, affiliations, year, venue, abstract, methods, results, limitations, datasets, code and related products. Validate BibTeX, RIS and CSL JSON exports.
+- [x] **1.97.0 — Research Library 2.0.** Expand from eight to 50+ publications. Include DOI, authors, affiliations, year, venue, abstract, methods, results, limitations, datasets, code and related products. Validate BibTeX, RIS and CSL JSON exports.
+  - [x] Publish 55 entries with 49 DOI links, 51 full text links, 11 code links and four verified dataset links. Validate BibTeX, RIS and CSL JSON with shared IDs.
+  - [ ] Check missing affiliations in the W3C fingerprinting note, Ethical Web Principles, FP-STALKER, Taming the Shape Shifter and Missed by Filter Lists. Use publication-time records. Check the three remaining source icons separately.
+  - [ ] Broaden the sample beyond PoPETs. Verify alternate full texts, persistent identifiers, disclosures, author name boundaries, related editions and sampling frames against originals. Keep unclassified artifacts separate from datasets and source code. A missing DOI does not imply one was assigned.
 - [ ] **1.98.0 — External Sources & Discovery.** Review the six [directory leads](#crawlroute-follow-up-plan) independently. Check scope, terms, reuse, attribution, bias and duplicates before importing any candidate.
 
 ### Phase IV — Privacy and user tools
@@ -897,9 +900,9 @@ Track verified parent companies, forks and successors in [Browser Intelligence](
 
 **Medium priority.** Expand from eight papers toward 50–100 verified works.
 
-- [ ] Cover browser fingerprinting, privacy, web tracking, measurement, TLS fingerprinting, architecture, web extraction, archiving, research ethics and reproducibility.
+- [x] Cover browser fingerprinting, privacy, web tracking, measurement, TLS fingerprinting, architecture, web extraction, archiving, research ethics and reproducibility.
 - [ ] Include DOI and other identifiers, authors, affiliations, year, venue, full text when available, datasets, code, methods, sampling frame, findings, limitations and disclosed conflicts. Link related versions under a shared citation key.
-- [ ] Offer RIS alongside BibTeX. Validate identifiers, links, duplicates and both citation exports.
+- [x] Offer RIS alongside BibTeX. Validate identifiers, links, duplicates and both citation exports.
 
 ### 1.16.0 — Extensions Intelligence
 

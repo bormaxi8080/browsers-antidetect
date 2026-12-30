@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.97.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.97.0) · 2026-12-30
+
+- Grow the [Research Library](https://browsers.osintech.dev/#library?view=papers) from eight to 55 works. Cover 42 PoPETs articles, web architecture, ethics, RDFa, Memento and a TLS study. The catalog now contains 537 resources.
+- Search titles, DOIs, authors, affiliations and methods. Combine year, topic, venue and material filters. Link related products in both directions and identify venue marks separately from product logos.
+- Publish validated BibTeX, RIS and CSL JSON with shared keys. Keep editorial abstracts distinct from publisher text and link full text, code and data where verified.
+
 ## [1.96.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.96.0) · 2026-12-30
 
 - Grow to 490 resources with 60 automation and AI entries and 25 cloud browser and infrastructure entries. Add 26 local marks with provenance, including eight parent or provider marks.

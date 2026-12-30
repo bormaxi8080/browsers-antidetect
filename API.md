@@ -151,3 +151,9 @@ The optional `extensionPackages` map in [product JSON](https://browsers.osintech
 ## Automation configurations
 
 [Moon product JSON](https://browsers.osintech.dev/api/v1/products/moon.json) illustrates the optional `automationConfigs` array, also available in catalog JSON and serialized in the corresponding CSV field. Each object contains `deployment`, `compatibility`, `interfaces`, `source` and `reviewed`. Match multiple properties within the same object. Interfaces include programming languages, client libraries, protocols and human interfaces. A missing combination means it was not recorded. License and repository scope remain product fields.
+
+## Publication metadata
+
+Read the `citation` object in [product JSON](https://browsers.osintech.dev/api/v1/products/popets-2025-0038.json) or catalog JSON. The `authors` and `affiliations` arrays align by index. A null affiliation indicates missing evidence. The `related` list contains contextual catalog IDs. The `abstract` is an editorial summary. Follow `fullText` for the original. The optional `artifact` link can cover several materials. A null `code` or `dataset` does not establish absence.
+
+[CSL JSON](https://browsers.osintech.dev/downloads/references.csl.json), [BibTeX](https://browsers.osintech.dev/downloads/references.bib) and [RIS](https://browsers.osintech.dev/downloads/references.ris) use the catalog ID. Guidance editors use the RIS secondary author field.
