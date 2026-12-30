@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.85.0) · 2026-12-30
+
+- Schedule daily CrawlRoute feed checks, weekly directory and sitemap comparisons and monthly full detail and citation checks. Add cached comparisons, retry windows, read-only review reports and [site access](https://browsers.osintech.dev/#downloads) to workflow history.
+
 ## [1.84.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.84.0) · 2026-12-30
 
 - Add ten overlapping [use cases](SITE.md#browse-by-use-case), filtered counts, profile links and evidence filters for hosting, hosted APIs, documentation, releases and notices.

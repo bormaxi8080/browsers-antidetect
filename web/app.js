@@ -376,6 +376,13 @@ function downloads() {
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
     <p><a href="#changes">What’s new in the catalog</a></p>
+    <section aria-labelledby="scheduled-checks">
+      <h2 id="scheduled-checks">Scheduled checks</h2>
+      <p>Daily update checks, weekly directory comparisons and monthly full reviews flag items for editors. New entries require manual verification.</p>
+      <div class="links">${ext(repo+"/actions/workflows/discovery.yml","Discovery runs")}
+        ${ext(repo+"/actions/workflows/maintenance.yml","Source checks")}
+        ${ext(repo+"/blob/main/scripts/discovery/README.md#scheduled-review","Review guide")}</div>
+    </section>
     <h2>Release history</h2><p>Open the source snapshot for each tagged edition.</p>
     <div class="files">${db.history.map(v => `<a class="item" href="${h(v.url)}">v${v.version} · ${v.date} ${icon("arrow-up-right")}</a>`).join("")}</div>
     </section>`

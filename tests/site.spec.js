@@ -1708,3 +1708,14 @@ test("use case navigation fits a narrow screen and supports keyboard selection",
   await nav.getByRole("link",{name:/Historical browsers/}).press("Enter")
   await expect(page.locator(".results > .toolbar h2")).toContainText("28")
 })
+
+test("downloads separates scheduled review reports from published records", async ({page}) => {
+  await page.goto("./#downloads")
+  const review = page.getByRole("region",{name:"Scheduled checks"})
+  await expect(review).toContainText("manual verification")
+  const base = "https://github.com/bormaxi8080/browsers-antidetect/"
+  for (const [name,path] of [["Discovery runs","actions/workflows/discovery.yml"],
+    ["Source checks","actions/workflows/maintenance.yml"],["Review guide","blob/main/scripts/discovery/README.md#scheduled-review"]]) {
+    await expect(review.getByRole("link",{name})).toHaveAttribute("href",base+path)
+  }
+})
