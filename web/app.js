@@ -225,6 +225,7 @@ function related(r) {
     return {x,reasons}
   }).filter(c => c.reasons.length).sort((a,b) => b.reasons.length - a.reasons.length).slice(0,4)
   return `${(r.group === "browsers" || r.id === "webkit") ? `<h2><a href="${h(link("ecosystem",{view:"dna",browser:r.id}))}">Browser DNA</a></h2>` : ""}
+    ${r.id === "webkitgtk" ? `<h2><a href="${h(link("ecosystem",{view:"releases",browser:"webkit"}))}">Release tracker</a></h2>` : ""}
     ${direct.length ? `<ul>${direct.map(rel =>
     `<li><a href="${h(link("ecosystem",{view:rel.view,node:rel.node}))}">${h(rel.text)}</a></li>`).join("")}</ul>` : ""}
     ${candidates.length ? `<h2>Related resources</h2><ul>${candidates.map(({x,reasons}) =>

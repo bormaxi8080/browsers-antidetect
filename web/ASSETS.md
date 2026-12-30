@@ -307,3 +307,5 @@ The chip outline represents the platform. The following notes distinguish launch
 - [Qt WebEngine](https://github.com/qt.png?size=192) · The Qt Company · Qt project mark from the official GitHub organization.
 - [Electron](https://www.electronjs.org/assets/img/logo.svg) · Electron Project · Electron project logo from the official website.
 - [WPE WebKit](https://wpewebkit.org/assets/img/logo-blue.svg) · WebKit Project · WPE project logo from its official site.
+- [WebKitGTK](https://webkit.org/apple-touch-icon.png) · WebKitGTK Project · WebKit project mark for the GTK port. Dedicated port artwork remains unverified.
+- [Ultralight](https://ultralig.ht/apple-touch-icon.png) · Ultralight · Ultralight touch icon from the official site.

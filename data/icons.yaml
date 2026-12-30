@@ -2337,3 +2337,20 @@ logos:
     usage: identification
     note: WPE project logo from its official site.
     plate: light
+
+  webkitgtk:
+    format: png
+    source: https://webkit.org/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 57efad9d254211633443796bb5e474af1e8ee9a0c0c6d1fc2270bb58567f2599
+    usage: identification
+    note: WebKit project mark for the GTK port. Dedicated port artwork remains unverified.
+    artwork: provider
+
+  ultralight:
+    format: png
+    source: https://ultralig.ht/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: d742d8bd4fee4acae394627410472dc5c1b16e5eb4edaaeaf9f0eaeea3225301
+    usage: identification
+    note: Ultralight touch icon from the official site.

@@ -600,6 +600,10 @@ Administrators can assign a website, progressive web app or isolated web app to 
 
 [Compare Android components and Amazon WebView](https://browsers.osintech.dev/#compare?ids=android-system-webview,geckoview,amazon-webview) · [Compare platform controls](https://browsers.osintech.dev/#compare?ids=android-system-webview,wkwebview,webview2)
 
+[Compare three WebKit integrations](https://browsers.osintech.dev/#compare?ids=webkitgtk,wpe-webkit,ultralight) · [WebKitGTK release tracker](https://browsers.osintech.dev/#ecosystem?view=releases&browser=webkit)
+
+WebKitGTK integrates with GTK applications. WPE targets embedded devices, while Ultralight offers a rendering SDK for custom interfaces. Each has its own release process. The WebKitGTK feed reports upstream releases and cannot identify the libraries installed on a particular system.
+
 [Compare Chromium integrations](https://browsers.osintech.dev/#compare?ids=cef,qt-webengine,electron) · [WPE WebKit](https://browsers.osintech.dev/#resource/wpe-webkit)
 
 Use **Runtime type** to narrow the list. A platform WebView exposes a system or shared control. An embeddable library lets an application integrate an engine. An application framework also provides the app environment. An embedded port adapts an engine to a device platform.
@@ -659,3 +663,15 @@ Electron packages Chromium and Node.js for desktop applications. A host can choo
 WPE brings WebKit to embedded Linux systems with hardware-accelerated rendering. The integrating application supplies the user interface. Compare the device package with WPE releases and vendor patches. A Safari release number does not identify a WPE build.
 
 [Source 1](https://wpewebkit.org/) · [Source 2](https://webkit.org/wpe/) · [Source 3](https://wpewebkit.org/release/) · [Source 4](https://github.com/WebKit/WebKit)
+
+### WebKitGTK
+
+WebKitGTK brings WebKit to GTK applications, from embedded interfaces to desktop browsers. The GTK 4 API supports persistent and ephemeral network sessions. Compare the installed WebKitGTK package with upstream releases and the distribution’s patch history.
+
+[Source 1](https://webkitgtk.org/) · [Source 2](https://webkitgtk.org/reference/webkitgtk/stable/class.NetworkSession.html) · [Source 3](https://webkitgtk.org/atom.xml) · [Source 4](https://github.com/WebKit/WebKit)
+
+### Ultralight
+
+Ultralight renders HTML interfaces in a single process and exposes JavaScriptCore to native code. This profile covers the public desktop SDKs. Check the SDK shipped with the host application. The renderer follows Ultralight releases independently of system WebKit.
+
+[Source 1](https://ultralig.ht/) · [Source 2](https://docs.ultralig.ht/docs/about-javascript-interop) · [Source 3](https://ultralig.ht/download) · [Source 4](https://github.com/ultralight-ux/Ultralight)

@@ -88,6 +88,7 @@ function releases(db, data, params) {
       <p>Checked · ${h(item.checked || "Awaiting check")}${item.stale || Date.now()-Date.parse(item.checked)>172800000 ? " · Stale" : ""}</p>
       <a class="more" href="${h(item.source)}">Official feed ↗</a>
       ${item.releaseUrl ? ` · <a href="${h(item.releaseUrl)}">Release post ↗</a>` : ""}
+      ${item.id === "webkit-gtk" ? ` · <a href="#resource/webkitgtk">WebKitGTK profile</a>` : ""}
       ${item.product ? ` · <a href="${h(link("ecosystem",{view:"dna",browser:item.product}))}">Browser DNA</a>` : ""}</article>`).join("")}</div>
     <p><a href="downloads/releases.rss">RSS</a> · <a href="downloads/releases.atom">Atom</a> · <a href="downloads/releases.json">Download observations</a> · <a href="guide/browsers/releases/">Release sources</a></p>
     <details><summary>Observation history</summary>

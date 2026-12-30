@@ -2497,3 +2497,75 @@
     repositoryScope: WebKit source tree including the WPE port
     model: Open source
     releases: https://wpewebkit.org/release/
+- id: webkitgtk
+  name: WebKitGTK
+  category: Embedded Runtimes
+  website: https://webkitgtk.org/
+  github: https://github.com/WebKit/WebKit
+  engine: WebKit
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: WebKitGTK Project
+    summary: WebKitGTK brings WebKit to GTK applications, from embedded interfaces to desktop browsers. The GTK 4 API supports persistent and ephemeral network sessions.
+    channels:
+    - Upstream source releases
+    - Distribution packages
+    variants:
+    - platforms:
+      - Linux
+      engine: WebKit
+      javascript: JavaScriptCore
+    sources:
+    - https://webkitgtk.org/
+    - https://webkitgtk.org/reference/webkitgtk/stable/class.NetworkSession.html
+    - https://webkitgtk.org/atom.xml
+    - https://github.com/WebKit/WebKit
+    deviceFamily: GTK applications
+    integration: Web runtime
+    runtimeType: Embedded port
+    updateMethod: Compare the installed WebKitGTK package with upstream releases and the distribution’s patch history.
+    repositoryScope: WebKit source tree including the GTK port
+    model: Open source
+    storage:
+    - Persistent or ephemeral WebKitNetworkSession (GTK 4)
+    releases: https://webkitgtk.org/atom.xml
+- id: ultralight
+  name: Ultralight
+  category: Embedded Runtimes
+  website: https://ultralig.ht/
+  github: https://github.com/ultralight-ux/Ultralight
+  engine: WebKit-based renderer
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: Ultralight
+    summary: Ultralight renders HTML interfaces in a single process and exposes JavaScriptCore to native code. This profile covers the public desktop SDKs.
+    channels:
+    - Desktop SDK
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: WebKit-based renderer
+      javascript: JavaScriptCore
+    sources:
+    - https://ultralig.ht/
+    - https://docs.ultralig.ht/docs/about-javascript-interop
+    - https://ultralig.ht/download
+    - https://github.com/ultralight-ux/Ultralight
+    deviceFamily: Native apps and games
+    integration: Web runtime
+    runtimeType: Embeddable library
+    updateMethod: Check the SDK shipped with the host application. The renderer follows Ultralight releases independently of system WebKit.
+    model: Mixed
+    repositoryScope: SDK project and component references
+    licenseNote: The project lists separate licenses for its components. Ultralight and UltralightCore are proprietary.
+    releases: https://ultralig.ht/download

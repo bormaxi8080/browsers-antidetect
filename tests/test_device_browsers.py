@@ -275,3 +275,13 @@ class DeviceBrowserTests(unittest.TestCase):
             self.assertEqual(row["details"]["variants"][0]["engine"], engine)
             self.assertIn(row["github"], row["details"]["sources"])
             self.assertEqual(row["details"]["integration"], "Web runtime")
+
+    def test_webkit_integrations_have_separate_delivery(self):
+        gtk = self.rows["webkitgtk"]["details"]
+        sdk = self.rows["ultralight"]["details"]
+        self.assertEqual(gtk["releases"], "https://webkitgtk.org/atom.xml")
+        self.assertIn("ephemeral", gtk["storage"][0])
+        self.assertEqual(sdk["model"], "Mixed")
+        self.assertIn("proprietary", sdk["licenseNote"])
+        self.assertNotEqual(gtk["runtimeType"], sdk["runtimeType"])
+        self.assertEqual(self.rows["webkitgtk"]["icon"]["artwork"], "provider")

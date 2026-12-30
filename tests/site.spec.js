@@ -1097,13 +1097,25 @@ test("runtime images decode and Linux ports stay distinct from desktop framework
   const url = "./#catalog?group=device-browsers&category=Embedded+Runtimes"
   await page.goto(url)
   const marks = page.locator(".card img.mark")
-  await expect(marks).toHaveCount(9)
+  await expect(marks).toHaveCount(11)
   await marks.evaluateAll(items => Promise.all(items.map(i => i.decode())))
   await page.goto(url + "&platform=Linux&runtimeType=Embedded+port")
-  await expect(page.locator(".card")).toHaveCount(1)
-  await expect(page.locator(".card")).toContainText("WPE WebKit")
+  await expect(page.locator(".card")).toHaveCount(2)
+  for (const port of ["WPE WebKit", "WebKitGTK"]) {
+    await expect(page.locator(".card").filter({hasText:port})).toHaveCount(1)
+  }
   await page.goto("./#compare?ids=cef,qt-webengine,electron")
   for (const label of ["Application framework", "Embeddable library", "Chromium baseline", "Node.js"]) {
     await expect(page.locator("table")).toContainText(label)
   }
+})
+
+test("WebKitGTK connects its profile to the port feed and back", async ({page}) => {
+  await page.goto("./#resource/webkitgtk")
+  await page.getByRole("link", {name:"Release tracker", exact:true}).first().click()
+  await expect(page.locator("main article")).toContainText("WebKitGTK")
+  await page.getByRole("link", {name:"WebKitGTK profile"}).click()
+  await expect(page.locator("main h1")).toHaveText("WebKitGTK")
+  await page.goto("./#compare?ids=webkitgtk,wpe-webkit,ultralight")
+  await expect(page.locator("table")).toContainText("UltralightCore")
 })

@@ -49,7 +49,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify download retention, crash recovery, permission prompts and relaunch on managed hardware. Review Porteus Kiosk, SiteKiosk, KioWare, SureFox and current iCab kiosk controls separately.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.
 - [x] Compare Chromium embedding in CEF, Electron and Qt WebEngine with the WPE port of WebKit for embedded Linux.
-- [ ] Check vendor backports and downstream WPE builds on specific devices. Verify the distribution of Qt WebEngine modules and licenses per build. Look for a dedicated module mark. Review WebKitGTK, Ultralight, Tauri and NW.js separately.
+- [ ] Check vendor backports and downstream WPE builds on specific devices. Verify the distribution of Qt WebEngine modules and licenses per build. Look for a dedicated module mark.
+- [x] Add WebKitGTK and Ultralight with a WebKit port comparison and a link to the existing WebKitGTK release channel.
+- [ ] Find dedicated WebKitGTK artwork. Verify distribution backports, Ultralight console SDK availability by target and storage behavior in current host builds.
+- [ ] Review Tauri and NW.js separately.
 - [ ] Confirm current Amazon WebView coverage and update paths per Fire OS build. Check host-specific profile isolation and storage removal on physical devices. Find dedicated WKWebView and AWV artwork if published.
 - [ ] Confirm whether HiBrowser and Odin share code. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.

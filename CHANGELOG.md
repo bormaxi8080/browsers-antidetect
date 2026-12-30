@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.49.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.49.0) · 2026-12-30
+
+- Connect WebKitGTK to the existing port release feed and compare it with WPE WebKit and the Ultralight SDK.
+
 ## [1.48.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.48.0) · 2026-12-30
 
 - Add CEF, Qt WebEngine, Electron and WPE WebKit with upstream release links and profile notes.
