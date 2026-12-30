@@ -10,7 +10,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
+from scripts import release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
 from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
@@ -324,6 +324,8 @@ def assemble(out):
     write_json(downloads / "release-events.json", network["releaseEvents"])
     write_json(downloads / "releases.json", network["releases"])
     channels.syndicate(network["releases"], downloads)
+    network["releaseCalendar"] = release_calendar.publish(downloads, data["records"], network)
+    write_json(downloads / "release-calendar.json", network["releaseCalendar"])
     write_json(out / "ecosystem.json", network)
     public_api.publish(out, data, network, statistics(data))
     for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js", "ecosystem.js"):
