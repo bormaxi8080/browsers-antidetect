@@ -83,6 +83,18 @@ class PortalTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     portal.validate_dna([dict(edge, kind="engine")], rows)
 
+    def test_dna_diffs_include_both_endpoints(self):
+        from scripts.release_diff import attach_dna, changes
+        rows = {key: {"id": key} for key in ("webkit", "blink", "chromium")}
+        edges = [{"parent": "webkit", "child": "blink", "kind": "fork"}]
+        events = [{"products": ["blink", "chromium"], "date": "2013-04"}]
+        before = {key: row.copy() for key, row in rows.items()}
+        attach_dna(rows, edges, events)
+        diff = changes(before, rows)
+        self.assertEqual(diff["webkit"]["fields"], ["dna.fork"])
+        self.assertEqual(diff["blink"]["fields"], ["dna.fork", "dna.history"])
+        self.assertEqual(diff["chromium"]["fields"], ["dna.history"])
+
     def test_dna_separates_integrations_from_lineage(self):
         records = portal.dataset()["records"]
         edges = portal.ecosystem(records)["dna"]

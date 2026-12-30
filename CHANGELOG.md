@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.91.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.91.0) · 2026-12-30
+
+- Publish [Browser DNA 2.0](https://browsers.osintech.dev/#ecosystem?view=dna) with 102 profiles, 54 sourced connections and 21 dated milestones. Link developers and corporate control separately from components and lineage.
+- Add eight filters, a keyboard-accessible [event history](https://browsers.osintech.dev/#ecosystem?view=dna&mode=history), a JSON download and release comparisons for both endpoints. Scope six developer entries to US App Store editions.
+
 ## [1.90.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.90.0) · 2026-12-30
 
 - Link 11 organizations to nine products in the [ownership map](https://browsers.osintech.dev/#ecosystem?view=ownership). Separate four control relationships from product roles and show five dated events.

@@ -162,3 +162,9 @@ A country flag identifies the entity and basis shown on the profile. For example
 ## Browser Ownership Intelligence
 
 Open [Ownership map](https://browsers.osintech.dev/#ecosystem?view=ownership) under Ecosystem. Choose an organization or open it from a product. Share the resulting URL to preserve the selected company. Check each event's date and source before interpreting an announcement as a transfer of control. The [guide](docs/browsers/ownership.md) explains the distinctions.
+
+## Browser DNA 2.0
+
+Open [Browser DNA](https://browsers.osintech.dev/#ecosystem?view=dna) and expand Filter DNA. Set the rendering engine, JavaScript runtime, publisher or origin country, developer, publisher, event period, status and relationship as needed. Apply filters and choose a profile or switch to [Event history](https://browsers.osintech.dev/#ecosystem?view=dna&mode=history). Bookmark the URL to repeat the selection.
+
+The period is a year or decade containing a recorded event. A timeline can include the developer's corporate history. Product characteristics reflect the catalog snapshot. A filtered view cannot establish which builds existed or which engine shipped in a given year. Relationship filters select either endpoint. The event list includes all matching products' milestones with related products shown for context.

@@ -27,6 +27,10 @@ Credit the project and preserve the [reuse terms](RIGHTS.md). External sources a
 
 ## Browser DNA
 
+[Download DNA](https://browsers.osintech.dev/downloads/dna.json) for the dna and dnaHistory arrays also published in ecosystem.json. Each history entry links products by catalog ID and includes date, kind, note, source and reviewed. Dates preserve year, month or day precision. An optional company slug points to the organization affected by a corporate event. A year-only entry does not establish order within that year.
+
+In 1.91.0 a fork can join two rendering engines. A runtime edge identifies a JavaScript engine. A replacement edge identifies a recommended alternative. Development and control remain in organizations. A product's platform variants determine engine and runtime filter matches within one edition.
+
 [Browser DNA](https://browsers.osintech.dev/#ecosystem?view=dna) reads the same `dna` array as `api/v1/ecosystem.json`. Join `parent` and `child` to catalog IDs. Read `kind` from child to parent. A `base` denotes an upstream codebase, a `fork` records explicit fork attribution and an `edition` identifies a product variant. Check `scope` and `source` before applying the relationship to another platform. The `reviewed` date records an evidence check, not the start of the relationship. Missing edges are unresolved.
 
 Automation edges use the same child-to-parent direction. An `integration` connects a tool to a supported platform, protocol or library. A `target` identifies a documented browser option. A `migration` links a recommended destination (child) to an earlier tool (parent). These relations make no claim about code ancestry, ownership or exclusive dependencies. Read the scope for optional and archived integrations.

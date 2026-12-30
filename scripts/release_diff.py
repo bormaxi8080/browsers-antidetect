@@ -31,6 +31,19 @@ def attach_ownership(rows, data):
             rows[product]["organization." + key] = [org["name"], role, control]
 
 
+def attach_dna(rows, edges, events):
+    for edge in edges:
+        for side in ("parent", "child"):
+            rows[edge[side]].setdefault("dna." + edge["kind"], []).append(edge)
+    for event in events:
+        for product in event["products"]:
+            rows[product].setdefault("dna.history", []).append(event)
+    for row in rows.values():
+        for key in row:
+            if key.startswith("dna."):
+                row[key].sort(key=lambda item: json.dumps(item, sort_keys=True))
+
+
 def snapshot(tag, day):
     previous, current, documented = {}, {}, {}
     old_paths = set(subprocess.check_output(
@@ -66,6 +79,14 @@ def snapshot(tag, day):
         for key, fields in facts.items():
             for field, value in fields.items():
                 rows[key]["profile." + field] = value
+    def prior(path):
+        if path not in old_paths:
+            return []
+        return json.loads(subprocess.check_output(
+            ["git", "show", f"refs/tags/{tag}:{path}"], cwd=catalog.ROOT))
+
+    attach_dna(previous, prior("data/dna.json"), prior("data/dna-history.json"))
+    attach_dna(current, catalog.read_yaml("data/dna.json"), catalog.read_yaml("data/dna-history.json"))
     ownership_path = "data/ownership.json"
     if ownership_path in old_paths:
         attach_ownership(previous, json.loads(subprocess.check_output(
