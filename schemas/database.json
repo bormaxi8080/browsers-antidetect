@@ -1,0 +1,472 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://browsers.osintech.dev/api/v2/schema.json",
+  "title": "Browser Intelligence Database v2",
+  "type": "object",
+  "required": [
+    "schema",
+    "version",
+    "resources"
+  ],
+  "properties": {
+    "schema": {
+      "const": 2
+    },
+    "version": {
+      "type": "string"
+    },
+    "resources": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/resource"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "resource": {
+      "type": "object",
+      "required": [
+        "key",
+        "identity",
+        "classification",
+        "links",
+        "attributes",
+        "review",
+        "editions"
+      ],
+      "properties": {
+        "identity": {
+          "type": "object",
+          "required": [
+            "id",
+            "name"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "aliases": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "classification": {
+          "type": "object",
+          "required": [
+            "group",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "group": {
+              "type": "string",
+              "minLength": 1
+            },
+            "category": {
+              "type": "string",
+              "minLength": 1
+            },
+            "status": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "links": {
+          "type": "object",
+          "required": [
+            "website",
+            "profile",
+            "guide"
+          ],
+          "properties": {
+            "website": {
+              "type": "string",
+              "format": "uri"
+            },
+            "github": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "profile": {
+              "type": "string",
+              "format": "uri"
+            },
+            "guide": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "additionalProperties": false
+        },
+        "attributes": {
+          "type": "object",
+          "required": [
+            "details"
+          ],
+          "properties": {
+            "engine": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "license": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "details": {
+              "type": "object",
+              "required": [
+                "summary",
+                "publisher"
+              ]
+            },
+            "citation": {
+              "type": "object"
+            },
+            "profileFacts": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "required": [
+                  "value",
+                  "scope",
+                  "source",
+                  "reviewed"
+                ],
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  },
+                  "scope": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "reviewed": {
+                    "type": "string",
+                    "format": "date"
+                  }
+                }
+              }
+            },
+            "alternatives": {
+              "type": "array",
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "platforms"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "platforms": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "review": {
+          "type": "object",
+          "required": [
+            "reviewed",
+            "quality",
+            "fieldSources"
+          ],
+          "properties": {
+            "reviewed": {
+              "type": "string",
+              "format": "date"
+            },
+            "quality": {
+              "type": "object",
+              "additionalProperties": {
+                "enum": [
+                  "Documented",
+                  "Not reviewed",
+                  "Unknown",
+                  "Not applicable"
+                ]
+              }
+            },
+            "fieldSources": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "editions": {
+          "type": "object",
+          "required": [],
+          "properties": {
+            "access": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "edition",
+                  "pricing",
+                  "billing",
+                  "deployment",
+                  "account",
+                  "card",
+                  "amount",
+                  "currency",
+                  "unit",
+                  "scope",
+                  "source",
+                  "reviewed"
+                ],
+                "properties": {
+                  "accountSource": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "edition": {
+                    "type": "string"
+                  },
+                  "scope": {
+                    "type": "string"
+                  },
+                  "pricing": {
+                    "enum": [
+                      "Free",
+                      "Freemium",
+                      "Free trial",
+                      "Intro credits",
+                      "Paid",
+                      "Unverified"
+                    ]
+                  },
+                  "billing": {
+                    "enum": [
+                      "No charge",
+                      "Subscription",
+                      "Pay as you go",
+                      "Unverified"
+                    ]
+                  },
+                  "deployment": {
+                    "enum": [
+                      "Local",
+                      "Hosted",
+                      "Self-hosted",
+                      "Unverified"
+                    ]
+                  },
+                  "account": {
+                    "enum": [
+                      "Required",
+                      "Optional",
+                      "Not required",
+                      null
+                    ]
+                  },
+                  "card": {
+                    "enum": [
+                      "Required",
+                      "Optional",
+                      "Not required",
+                      null
+                    ]
+                  },
+                  "amount": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "currency": {
+                    "enum": [
+                      "USD",
+                      "EUR",
+                      null
+                    ]
+                  },
+                  "unit": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "source": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "reviewed": {
+                    "type": "string",
+                    "format": "date"
+                  }
+                }
+              }
+            },
+            "extensionPackages": {
+              "type": "object"
+            },
+            "automationConfigs": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^resource:[a-z0-9][a-z0-9-]*$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "topic",
+              "basis",
+              "strength",
+              "title",
+              "note",
+              "reviewed",
+              "source",
+              "event",
+              "platform",
+              "build",
+              "fix",
+              "sha256"
+            ],
+            "properties": {
+              "topic": {
+                "type": "string",
+                "enum": [
+                  "Notice",
+                  "Advisory",
+                  "Telemetry",
+                  "Retention",
+                  "Account",
+                  "Provenance",
+                  "Signature",
+                  "Updates",
+                  "Dependency",
+                  "Incident"
+                ]
+              },
+              "basis": {
+                "type": "string",
+                "enum": [
+                  "Vendor bulletin",
+                  "Vendor documentation",
+                  "Independent research",
+                  "Artifact audit",
+                  "Lab observation",
+                  "Catalog review",
+                  "Access terms",
+                  "Package inventory"
+                ]
+              },
+              "strength": {
+                "type": "string",
+                "enum": [
+                  "Release-specific statement",
+                  "Documented policy",
+                  "Published observation",
+                  "Direct file evidence",
+                  "Controlled observation",
+                  "Editorial summary",
+                  "Documented edition",
+                  "Recorded artifact"
+                ]
+              },
+              "title": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "reviewed": {
+                "type": "string",
+                "format": "date"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              },
+              "event": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "platform": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "build": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "fix": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

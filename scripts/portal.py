@@ -10,7 +10,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import privacy, release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
+from scripts import database, privacy, release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
 from scripts.discovery import directories
 from scripts.directory import publish_directory, social_preview
 
@@ -390,6 +390,7 @@ def assemble(out):
     for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")
+    database.publish(out, data)
     publish_directory(out, data)
     (out / ".nojekyll").touch()
     from scripts.verify_pages import verify
