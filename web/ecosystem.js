@@ -179,29 +179,94 @@ function statistics(db) {
     <a class="more" href="downloads/statistics.json" download>Download statistics ↓</a>`
 }
 
-function dna(records, edges, params, releases = []) {
+const dnaFields = {engine:"Rendering engine",runtime:"JavaScript runtime",country:"Publisher or origin country",
+  developer:"Documented developer",publisher:"Publisher or project",period:"Event period",status:"Status or lifecycle",kind:"Relationship"}
+
+function periods(event) {
+  return [event.date.slice(0,4),event.date.slice(0,3)+"0s"]
+}
+
+export function dnaSelection(records, data, params) {
+  const {dna:edges,dnaHistory:history = [],organizations} = data
   const linked = new Set(edges.flatMap(e => [e.parent, e.child]))
-  const browsers = records.filter(r => r.group === "browsers" || r.id === "webkit" || linked.has(r.id))
-  const byId = new Map(browsers.map(r => [r.id,r]))
-  const r = byId.get(params.browser) || byId.get("mozilla-firefox") || browsers[0]
-  const profile = id => `<a href="${h(link("ecosystem",{view:"dna",browser:id}))}">${h(byId.get(id).name)}</a>`
-  const tools = new Set(["integration", "migration", "target"])
+  const all = records.filter(r => r.group === "browsers" || linked.has(r.id))
+  const byId = new Map(all.map(r => [r.id,r]))
+  const options = Object.fromEntries(Object.keys(dnaFields).map(key => [key,new Set()]))
+  const browsers = all.filter(r => {
+    const d = r.details
+    const variants = d.variants || []
+    const roles = Object.values(organizations?.entities || {}).filter(org => org.products[r.id]?.[0].startsWith("Developer"))
+    const fields = {
+      engine: variants.map(v => v.engine), runtime:variants.map(v => v.javascript),
+      country:[d.country], publisher:[d.publisher], status:[r.status,...d.lifecycle || []],
+      developer:roles.length ? roles.map(org => org.name) : [r.profileFacts?.Developer?.value],
+      kind:edges.filter(e => e.parent === r.id || e.child === r.id).map(e => e.kind),
+      period:history.filter(e => e.products.includes(r.id)).flatMap(periods)
+    }
+    for (const [key,values] of Object.entries(fields)) for (const value of values) if (value) options[key].add(value)
+    if (params.engine && params.runtime && !variants.some(v => v.engine === params.engine && v.javascript === params.runtime)) return false
+    return Object.keys(fields).every(key => !params[key] || fields[key].includes(params[key]))
+  })
+  const ids = new Set(browsers.map(r => r.id))
+  const events = history.filter(e => (!params.period || periods(e).includes(params.period)) && e.products.some(id => ids.has(id)))
+  return {browsers,byId,options,events}
+}
+
+function dna(records, data, params) {
+  const {dna:edges,releases = [],organizations} = data
+  const {browsers,byId,options,events} = dnaSelection(records,data,params)
+  const historical = params.mode === "history"
+  const url = patch => h(link("ecosystem",{...params,...patch}))
+  const reset = h(link("ecosystem",{view:"dna",mode:historical ? "history" : ""}))
+  const controls = `<div class="chips"><a href="${url({mode:""})}" aria-current="${!historical}">Profiles</a>
+    <a href="${url({mode:"history"})}" aria-current="${historical}">Event history</a><a href="downloads/dna.json">Download DNA</a></div>
+    <details class="dna-options" ${Object.keys(dnaFields).some(k => params[k]) ? "open" : ""}><summary>Filter DNA · ${browsers.length} profiles · ${events.length} events</summary>
+    <form id="dna-filters"><div class="filter-grid">${Object.entries(dnaFields).map(([key,label]) =>
+      `<label>${label}<select name="${key}"><option value="">All</option>${[...options[key]].sort().map(v =>
+        `<option value="${h(v)}" ${params[key] === v ? "selected" : ""}>${h(v)}</option>`).join("")}</select></label>`).join("")}</div>
+    <div class="links"><button class="primary">Apply filters</button><a href="${reset}">Reset DNA filters</a>
+    </div></form>
+    <p><small>Period selects dated milestones, including changes at a product’s developer. Engine and runtime must match one documented edition.
+    Other filters describe catalog records. They do not reconstruct past versions.</small></p></details>`
+  if (!browsers.length) return controls + "<p>No profiles match these filters.</p>"
+  const r = browsers.find(b => b.id === params.browser) || browsers.find(b => b.id === "mozilla-firefox") || browsers[0]
+  const profile = id => {
+    const target = browsers.some(b => b.id === id) ? url({browser:id,mode:""}) : h(link("ecosystem",{view:"dna",browser:id}))
+    return `<a href="${target}">${h(byId.get(id).name)}</a>`
+  }
+  const timeline = items => items.length ? `<ol class="control-events">${items.map(e =>
+    `<li><time>${h(e.date)}</time><div><strong>${h(e.kind)}</strong> · <a href="${h(e.source)}">Source</a> · Reviewed ${h(e.reviewed)}<br>
+      ${h(e.note)}<br>${historical ? e.products.map(profile).join(" · ") : ""}
+      ${e.company ? organizationLink(organizations,e.company) : ""}</div></li>`).join("")}</ol>` : "<p>No dated milestones in this selection.</p>"
+  if (historical) return controls + `<section class="panel"><h3>Event history</h3>
+    <p>Events include related products for context. Opening a profile outside the selection clears filters.</p>${timeline(events)}</section>`
+  const local = events.filter(e => e.products.includes(r.id))
+  const roles = Object.entries(organizations?.entities || {}).filter(([,org]) => org.products[r.id])
+  const control = roles.flatMap(([id]) => organizations.relationships.filter(e => e.child === id)).map(e =>
+    `<li>${organizationLink(organizations,e.child)} · Group parent · ${organizationLink(organizations,e.parent)}
+      · ${h(e.basis)} · <a href="${h(e.source)}">Source</a></li>`).join("")
+  const group = kind => ["integration","migration","target"].includes(kind) ? "tool" :
+    ["engine","runtime"].includes(kind) ? "component" : "lineage"
   const verbs = {integration:"integrates with", migration:"is the recommended migration path from",
-    target:"can use", successor:"succeeds", engine:"uses the engine", base:"is based on", fork:"is a fork of", edition:"is an edition of"}
-  const section = (field,title,toolLinks = false) => {
-    const matches = edges.filter(e => e[field] === r.id && tools.has(e.kind) === toolLinks)
+    target:"can use", runtime:"uses the JavaScript runtime", replacement:"is the recommended replacement for", successor:"succeeds", engine:"uses the engine", base:"is based on", fork:"is a fork of", edition:"is an edition of"}
+  const section = (field,title,type = "lineage") => {
+    const matches = edges.filter(e => e[field] === r.id && (!params.kind || params.kind === e.kind) && group(e.kind) === type)
     return matches.length ? `<h3>${title}</h3><ul>${matches.map(e =>
       `<li>${profile(e.child)} ${verbs[e.kind]} ${profile(e.parent)} · ${h(e.scope)}
+        ${type === "lineage" && ["base","fork"].includes(e.kind) && byId.get(e.parent).github ?
+          ` · <a href="${h(byId.get(e.parent).github)}">Upstream GitHub</a>` : ""}
         · <a href="${h(e.source)}">Source</a> · Reviewed ${h(e.reviewed)}</li>`).join("")}</ul>` : ""
   }
   const tracked = releases.filter(row => row.product === r.id)
   const lineage = section("child","Upstream and predecessors") + section("parent","Downstream and successors")
-  const integrations = section("child","Tools and platforms",true) + section("parent","Connected projects",true)
+  const integrations = section("child","Tools and platforms","tool") + section("parent","Connected projects","tool")
+  const components = section("child","Components","component") + section("parent","Used by","component")
+  const developer = r.profileFacts?.Developer
   const variants = r.details.variants || []
-  return `<label>Browser, engine or tool <select class="box" id="dna-browser">${browsers.map(b =>
+  return controls + `<label>Browser, engine or tool <select class="box" id="dna-browser">${browsers.map(b =>
     `<option value="${h(b.id)}" ${b === r ? "selected" : ""}>${h(b.name)}</option>`).join("")}</select></label>
     <section class="panel"><h2>${h(r.name)}</h2>
-    <p>${h(r.details.publisher || "Publisher unverified")} · ${h(r.status)} · Reviewed ${h(r.reviewed)}</p>
+    <p>${h(r.details.publisher || "Publisher unverified")} · ${h([r.status,...r.details.lifecycle || []].join(" · "))} · Reviewed ${h(r.reviewed)}</p>
     <div class="links"><a href="#resource/${h(r.id)}">Product profile</a>
     ${r.github ? `<a href="${h(r.github)}">GitHub</a>` : ""}
     <a href="${h(r.guide)}">Field guide</a></div>
@@ -209,10 +274,15 @@ function dna(records, edges, params, releases = []) {
     <ul>${tracked.map(row => `<li>${h(row.label)} · ${h(row.version || "No observation")} · ${h(row.checked || "Awaiting check")}${row.stale || Date.now()-Date.parse(row.checked)>172800000 ? " · Stale" : ""}</li>`).join("")}</ul>` : ""}
     <h3>Rendering and JavaScript</h3>
     ${variants.length ? `<ul>${variants.map(v => `<li>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unverified")} · ${h(v.javascript || "JavaScript runtime unverified")}</li>`).join("")}</ul>` : h(r.engine || "No reviewed platform data.")}
-    ${lineage}${integrations}
-    ${lineage || integrations ? "" : "<p>No reviewed upstream or downstream links yet.</p>"}
+    ${components}${lineage}${integrations}
+    ${developer ? `<p>Developer · ${h(developer.value)} · ${h(developer.scope)} · <a href="${h(developer.source)}">Source</a> · Reviewed ${h(developer.reviewed)}</p>` : ""}
+    ${organizationLinks(organizations,r.id)}${control ? `<ul>${control}</ul>` : ""}
+    ${local.length ? `<h3>Product and organization milestones</h3>${timeline(local)}` : ""}
+    ${r.details.supportSource ? `<p>${h(r.details.supportNote)} <a href="${h(r.details.supportSource)}">Support notice</a></p>` : ""}
+    ${r.details.country ? `<p>${h(r.details.countryBasis)} · ${h(r.details.countryEntity)} · <a href="${h(r.details.countrySource)}">${h(r.details.country)}</a></p>` : ""}
+    ${lineage || integrations || components ? "" : "<p>No matching upstream or downstream links.</p>"}
     ${integrations ? "<p>Integration and migration links describe documented use or recommendations. They do not establish code ancestry.</p>" : ""}
-    <p>Shared engines alone do not establish a fork or common ownership.</p></section>`
+    <p>Shared engines alone do not establish a fork or common ownership. Related profiles outside the selection open without filters.</p></section>`
 }
 
 const organizationLink = (data,id) =>
@@ -268,7 +338,7 @@ export function ecosystem(db, data, params) {
   const content = view === "ownership" ?
     organizations(data.organizations, db.records, params.company) +
     (params.company ? "" : graph(view,data[view],params,db.records)) :
-    view === "dna" ? dna(db.records,data.dna,params,data.releases) : view === "statistics" ? statistics(db) :
+    view === "dna" ? dna(db.records,data,params) : view === "statistics" ? statistics(db) :
     view === "tv" ? tvEngines(data.tv || [],params) : view === "releases" ? releaseTracker(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
   return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
     <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>

@@ -8,6 +8,12 @@
     }
   },
   "apple-safari": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "US App Store developer · iOS edition only",
+      "source": "https://apps.apple.com/us/app/safari/id1146562112",
+      "value": "Apple"
+    },
     "Documentation": {
       "reviewed": "2026-12-30",
       "scope": "Publisher documentation",
@@ -48,6 +54,12 @@
     }
   },
   "brave": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "US App Store developer · iOS edition only",
+      "source": "https://apps.apple.com/us/app/brave-browser-search-engine/id1052879175",
+      "value": "Brave Software"
+    },
     "Documentation": {
       "reviewed": "2026-12-30",
       "scope": "Publisher documentation",
@@ -137,6 +149,14 @@
       "value": "Atlassian Corporation"
     }
   },
+  "duckduckgo": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "US App Store developer · iOS edition only",
+      "source": "https://apps.apple.com/us/app/duckduckgo-duck-ai/id663592361",
+      "value": "DuckDuckGo, Inc."
+    }
+  },
   "firefox-developer-edition": {
     "Documentation": {
       "reviewed": "2026-12-30",
@@ -146,6 +166,12 @@
     }
   },
   "google-chrome": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "US App Store developer · iOS edition only",
+      "source": "https://apps.apple.com/us/app/google-chrome/id535886823",
+      "value": "Google"
+    },
     "Documentation": {
       "reviewed": "2026-12-30",
       "scope": "Publisher documentation",
@@ -210,6 +236,12 @@
     }
   },
   "microsoft-edge": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "US App Store developer · iOS edition only",
+      "source": "https://apps.apple.com/us/app/microsoft-edge-ai-browser/id1288723196",
+      "value": "Microsoft Corporation"
+    },
     "Documentation": {
       "reviewed": "2026-12-30",
       "scope": "Publisher documentation",
@@ -310,6 +342,12 @@
     }
   },
   "vivaldi": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "US App Store developer · iOS edition only",
+      "source": "https://apps.apple.com/us/app/vivaldi-powerful-web-browser/id1633234600",
+      "value": "Vivaldi Technologies"
+    },
     "Documentation": {
       "reviewed": "2026-12-30",
       "scope": "Publisher documentation",
