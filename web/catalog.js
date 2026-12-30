@@ -43,7 +43,39 @@ export function sectionsFor(sections, query) {
   return [...hits.filter(exact), ...hits.filter(s => !exact(s))]
 }
 
+// Editorial routes derived from the same reviewed fields as the catalog.
+const historical = r => r.details.lifecycle?.includes("Historical")
+const category = (...names) => r => names.includes(r.category)
+export const useCases = [
+  ["browser", "Choose a browser", "Compare desktop and mobile editions by platform and engine. Historical entries have a separate route.",
+    r => r.group === "browsers" && !historical(r)],
+  ["privacy", "Research privacy", "Check storage, fingerprinting research and privacy notices. A match is not a safety rating.",
+    r => r.details.advisory || category("Privacy and storage","Privacy research")(r) || r.group === "publications" && /fingerprinting|fp-|shape-shifter/.test(r.id)],
+  ["engines", "Explore engines", "Find engine documentation and embedded runtimes. Host applications can use different runtime versions.",
+    category("Engine documentation","Embedded Runtimes")],
+  ["automation", "Automate browsers", "Compare frameworks, protocols and remote automation. Check platform support before choosing a tool.",
+    r => r.group === "automation" || r.category === "Hosted automation"],
+  ["agents", "Build AI agents", "Explore agent tools, interfaces and integrations. Examples may cover only one workflow.",
+    category("AI workspace","Agent or integration","Agent SDK","Hosted browser agent","Agent interface","AI browser agent","Computer use","AI browser","MCP server","Agent integration")],
+  ["extraction", "Extract web data", "Find crawlers, parsers and data services. HTTP clients alone do not render pages.",
+    r => r.group === "scraping" && r.category !== "Screenshot service"],
+  ["capture", "Capture pages", "Compare screenshots, web archives and evidence tools. Archive lookup depends on prior captures.",
+    r => category("Screenshot service","Screenshot API","Research capture","Web archive","Archive lookup")(r) || r.id === "stillio"],
+  ["monitoring", "Monitor changes", "Track page changes. Check scheduling and alert options with each provider.",
+    category("Change monitoring")],
+  ["cloud", "Run remote browsers", "Explore remote sessions and hosted agents. Some tools require your own infrastructure.",
+    r => r.group === "cloud-browsers" || r.category === "Hosted browser agent"],
+  ["history", "Historical browsers", "Study earlier browsers and device editions. Historical status does not establish a support end date.",
+    r => ["browsers","device-browsers","in-app-browsers","antidetect"].includes(r.group) && historical(r)]
+].map(([id,title,note,matches]) => ({id,title,note,matches}))
+
+export function documentation(r) {
+  return [r.website, r.details.homepage, ...r.details.sources || []].find(url =>
+    typeof url === "string" && /^https?:\/\/(?:docs?\.|[^?#]+\/docs?(?:umentation)?(?:[/?#]|$))/i.test(url))
+}
+
 export const facets = {
+  useCase:"Use case", hosting:"Hosting evidence", api:"API evidence", docs:"Documentation link", releaseLink:"Release link", notice:"Catalog notice",
   getRedirects:"GET redirects",
   extractionWorkflow:"Extraction workflow", resultType:"Example result",
   pdfOutput:"PDF output", captureSchedule:"Scheduled capture",
@@ -57,6 +89,17 @@ export const facets = {
 
 function values(r, key) {
   const d = r.details
+  if (key === "useCase") return useCases.filter(c => c.matches(r)).map(c => c.id)
+  if (key === "hosting") {
+    const tags = []
+    if (d.channels?.some(c => ["Hosted API","Hosted service"].includes(c))) tags.push("Hosted")
+    if (d.channels?.includes("Self-hosted") || d.storage?.some(s => s.startsWith("Self-hosted"))) tags.push("Self-hosted")
+    return tags
+  }
+  if (key === "api") return d.channels?.includes("Hosted API") ? ["Hosted API"] : []
+  if (key === "docs") return documentation(r) ? ["Linked"] : []
+  if (key === "releaseLink") return d.releases ? ["Linked"] : []
+  if (key === "notice") return d.advisory ? [d.advisoryType || "Privacy notice"] : []
   if (key === "coverage") {
     const states = Object.values(r.quality || {})
     return states.length ? [states.some(v => v === "Unknown" || v === "Not reviewed") ? "Has gaps" : "Complete"] : []

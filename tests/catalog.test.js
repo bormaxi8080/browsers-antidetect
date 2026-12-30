@@ -1,7 +1,7 @@
 import test from "node:test"
 import assert from "node:assert/strict"
 import {readFileSync} from "node:fs"
-import {link, select, escapeHtml, sectionsFor} from "../web/catalog.js"
+import {useCases, documentation, options, link, select, escapeHtml, sectionsFor} from "../web/catalog.js"
 
 const {records} = JSON.parse(readFileSync("dist/downloads/catalog.json"))
 const sections = JSON.parse(readFileSync("dist/sections.json"))
@@ -176,4 +176,19 @@ test("library returns exact glossary titles ahead of incidental references", () 
   for (const [query, id] of [["CDP","cdp"], ["rAg","rag"], ["HTTP 429","http-429"]]) {
     assert.equal(sectionsFor(sections, query)[0].href, "guide/research/glossary/#" + id)
   }
+})
+
+test("use cases are distinct, overlap and compose with reviewed filters", () => {
+  const examples = {browser:"google-chrome",privacy:"privacytests",engines:"webkit",automation:"playwright",
+    agents:"browser-use",extraction:"selectolax",capture:"stillio",monitoring:"stillio",cloud:"steel",history:"internet-explorer-11"}
+  assert.deepEqual(useCases.map(c => c.id),Object.keys(examples))
+  for (const [useCase,id] of Object.entries(examples))
+    assert.ok(select(records,{useCase}).some(r => r.id === id),useCase)
+  assert.ok(select(records,{useCase:"browser"}).every(r => !r.details.lifecycle?.includes("Historical")))
+  const both = select(records,{useCase:"cloud",hosting:"Self-hosted",api:"Hosted API",docs:"Linked",github:"Linked"})
+  assert.ok(both.some(r => r.id === "steel"))
+  assert.ok(both.every(r => documentation(r) && r.github && r.details.channels.includes("Hosted API")))
+  assert.equal(select(records,{useCase:"unknown"}).length,0)
+  for (const key of ["docs","notice","hosting","releaseLink","api"]) assert.ok(options(records,key).length)
+  assert.equal(documentation({website:"https://example.org/?next=/docs/",details:{}}),undefined)
 })

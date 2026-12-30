@@ -1,5 +1,5 @@
 import {ecosystem, relations} from "./ecosystem.js"
-import {labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
+import {useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
 const $ = sel => document.querySelector(sel)
@@ -199,7 +199,7 @@ function results() {
       <div class="box views">${action("grid", "Grid view", "layout-grid", !list)}${action("list", "List view", "list", list)}</div>
       ${exportMenu()}</div>
     </div>
-    ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || (k === "evidence" ? "Unconfirmed editions" : "Since")} · ${h(params[k])} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
+    ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || (k === "evidence" ? "Unconfirmed editions" : "Since")} · ${h(facetLabel(k,params[k]))} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
     ${chosen().length ? `<a class="hits" href="${h(toCompare())}">Compare selected (${chosen().length}) ${icon("arrow-right")}</a>` : ""}
     ${filterPanel()}
     ${hits ? `<a class="hits" href="${h(link("library",{q:params.q}))}">Search the field guide · ${hits.length} matching sections ${icon("arrow-right")}</a>` : ""}
@@ -423,6 +423,7 @@ function updateQuery(patch) {
 const chosen = () => comparison(params.ids, index)
 const toCompare = () => link("compare", params)
 const selection = () => chosen().map(id => index.get(id))
+const facetLabel = (key,v) => key === "useCase" ? useCases.find(c => c.id === v)?.title || v : v
 const filterKeys = [...Object.keys(facets), "since", "evidence"]
 
 function compareButton(r) {
@@ -440,7 +441,7 @@ function filterPanel() {
     <p>Platform, engine and runtime must match a single documented edition. Strict matching excludes missing values. Include unconfirmed editions to see partial matches with a missing engine or runtime. Conflicting values are always excluded.</p>
     <div class="filter-grid">${Object.entries(facets).map(([key, label]) =>
       `<label>${label}<select name="${key}"><option value="">Any</option>${options(db.records,key).map(v =>
-        `<option value="${h(v)}" ${params[key] === v ? "selected" : ""}>${h(v)}</option>`).join("")}</select></label>`).join("")}
+        `<option value="${h(v)}" ${params[key] === v ? "selected" : ""}>${h(facetLabel(key,v))}</option>`).join("")}</select></label>`).join("")}
       <label>Edition evidence<select name="evidence"><option value="">Strict matches only</option>
         <option value="include" ${params.evidence === "include" ? "selected" : ""}>Include unconfirmed editions</option>
       </select></label>
