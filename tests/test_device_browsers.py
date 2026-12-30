@@ -412,3 +412,17 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("first purchase anniversary", details["supportNote"])
         self.assertIn("https://www.kioware.com/renew-kioware-support/", details["sources"])
         self.assertIn("https://account.kioware.com/supportrenewal.aspx", details["sources"])
+
+    def test_classic_factory_values_are_scoped_to_each_edition(self):
+        details = self.rows["kioware-classic"]["details"]
+        self.assertIn("Historical Lite 6.3.0", details["sessionControl"])
+        self.assertIn("Lite and Basic 6.5.0", details["sessionControl"])
+        guide = (catalog.ROOT / "docs/browsers/device-browsers.md").read_text()
+        section = guide.split("#### Factory settings by Classic edition", 1)[1].split("### ", 1)[0]
+        for edition in ("Lite 7.5.0", "Basic 7.6.0", "Full 7.6.0"):
+            self.assertIn(f"| {edition} | Unverified | Unverified |", section)
+        for path in ("new_versions_of_kioware_lite_and_basic_ship", "kioware_lite_version_650_released",
+                     "kioware_kiosk_basic_version_650_released"):
+            url = f"https://www.kioware.com/{path}/"
+            self.assertIn(url, details["sources"])
+            self.assertIn(url, section)

@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client. The IE-based Lite FAQ documents cache and cookie clearing. Earlier KioWare guidance also lists print queue cleanup and an optional session-end URL when returning to the attract screen. Classic 7.x defaults remain unverified.
+The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client. Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported a session time limit.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -742,7 +742,17 @@ The reviewed terms give no separate retirement dates for Lite, Basic or Full. An
 
 The [IE-based Lite FAQ](https://sales.kioware.com/faqs.aspx?id=2144795532) references clearing cache and cookies. The [2011 session-end guidance](https://www.kioware.com/security-features-for-self-service-deployments/) describes returning to the attract screen, clearing cache, cookies and the print queue, and optionally visiting a cleanup URL. It predates the Classic name. Neither source specifies the factory settings for 7.5.0 or 7.6.0.
 
-For a named installation, record the edition, build, idle timeout, session-end trigger and enabled cleanup actions. Check cookie retention, cached pages and server sign-out separately. No runtime test or inference from the newer Chromium client is included here.
+#### Factory settings by Classic edition
+
+| Classic edition reviewed | Session duration and inactivity defaults | Cache and cookie defaults | Evidence from earlier releases |
+| --- | --- | --- | --- |
+| Lite 7.5.0 | Unverified | Unverified | [Lite 6.3.0](https://www.kioware.com/new_versions_of_kioware_lite_and_basic_ship/) offered a choice to remove only HTTPS data or retain only media files in the cache. [Lite 6.5.0](https://www.kioware.com/kioware_lite_version_650_released/) supported a session time limit. |
+| Basic 7.6.0 | Unverified | Unverified | [Kiosk Basic 6.5.0](https://www.kioware.com/kioware_kiosk_basic_version_650_released/) supported a session time limit. The release note gives no preset duration. |
+| Full 7.6.0 | Unverified | Unverified | The [Classic 7.4.0 announcement](https://www.kioware.com/kioware_classic_for_windows_new_release_/) describes inherited features. It gives no initial cleanup values for Full. |
+
+A maximum session duration limits even an active session. An inactivity timer responds to a lack of input. Neither value tells an operator which data is removed. The [Windows attract screen instructions](https://www.kioware.com/attract-screens-on-your-kiosk/) describe the timer, session-end actions and display mode separately. The stated default of local folder contents refers to what the screen displays. It gives no evidence about a Classic cleanup preset.
+
+For each edition, use the original versioned manual or a pristine settings record from the named build. Check cookie and cache exceptions, print queue cleanup and the session-end URL separately. The [8.38 importer](https://sales.kioware.com/docs.aspx?p=3&t=4&u=configtool.html&v=8.38#KWCLSettImport) can transfer Classic settings to a newer client. A migrated configuration cannot establish Classic factory values. Actual retention and server sign-out still require separate tests.
 
 ### KioWare OS for Linux
 

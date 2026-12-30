@@ -68,7 +68,11 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Disambiguate the Android Lite reference in the 2017 announcement and check the annual support renewal rule.
 - [ ] Find a Windows Lite 7.6.0 release record or identified Lite installer. The trade reprint repeats the joint Android and Windows notice.
 - [ ] Confirm the final installer build and product support cutoff for each Classic edition. A customer contract expiry cannot establish retirement.
-- [ ] Check an original Classic manual or clean configuration for each edition’s timeout, default cache and cookie actions, exceptions, print queue and session-end URL. Keep runtime checks separate.
+- [x] Separate historical cache options, session duration and attract screen behavior from Classic factory settings.
+- [ ] Lite 7.5.0 — verify default cache and cookie actions, including whether the 6.3.0 selective rules survived and which were enabled.
+- [ ] Basic 7.6.0 — find a factory settings record for cache and cookie removal and exceptions, independent of Lite.
+- [ ] Full 7.6.0 — verify initial cache and cookie settings before any management policy or imported configuration.
+- [ ] For each edition, verify the maximum session duration, inactivity timer, print queue and session-end URL from a matching manual or clean configuration. Keep runtime retention tests separate.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.

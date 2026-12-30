@@ -2939,11 +2939,16 @@
     - https://www.kioware.com/renew-kioware-support/
     - https://account.kioware.com/supportrenewal.aspx
     - https://kioskindustry.org/kiosk-software-new-release-kioware-android-kioware-classic-windows/
+    - https://www.kioware.com/new_versions_of_kioware_lite_and_basic_ship/
+    - https://www.kioware.com/kioware_lite_version_650_released/
+    - https://www.kioware.com/kioware_kiosk_basic_version_650_released/
+    - https://www.kioware.com/attract-screens-on-your-kiosk/
+    - https://sales.kioware.com/docs.aspx?p=3&t=4&u=configtool.html&v=8.38#KWCLSettImport
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app
-    sessionControl: The IE-based Lite FAQ documents cache and cookie clearing. Earlier KioWare guidance also lists print queue cleanup and an optional session-end URL when returning to the attract screen. Classic 7.x defaults
-      remain unverified.
+    sessionControl: Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported
+      a session time limit.
     lifecycle:
     - Historical
     supportSource: https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/
