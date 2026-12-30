@@ -2802,7 +2802,7 @@
   category: Kiosk Browsers
   website: https://docs.42gears.com/v2/surefox-android/introduction/
   github: null
-  engine: Android WebView (provider unverified) and historical WKWebView support on iOS
+  engine: Android app 16.00000 uses android.webkit.WebView (provider unverified). The iOS 2.19 notes mention WKWebView. The engine in 3.25.1 remains unconfirmed on both iOS and iPadOS.
   license: null
   status: listed
   reviewed: '2026-12-30'
@@ -2810,19 +2810,19 @@
   inventory: []
   details:
     publisher: 42Gears Mobility Systems
-    summary: SureFox limits browsing to approved websites on Android, iPhone and iPad. In October 2026, 42Gears documented WebView cache clearing on Android. The iOS 2.19 release notes mention WKWebView. Current Apple builds
-      remain unverified.
+    summary: SureFox restricts browsing to approved sites. SureFox 16.00000 for Android uses the platform WebView API. The iPhone and iPad listing covers one universal app, version 3.25.1.
     channels:
+    - 42Gears direct APK
     - Google Play
     - App Store
     variants:
     - platforms:
       - Android
-      engine: Android WebView (provider unverified)
+      engine: Android WebView
       javascript: null
     - platforms:
       - iOS
-      engine: WKWebView (iOS app 2.19)
+      engine: null
       javascript: null
     - platforms:
       - iPadOS
@@ -2836,6 +2836,9 @@
     - https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer
     - https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828
     - https://www.42gears.com/blog/feature-roundup-android-october-2026/
+    - https://docs.42gears.com/v2/surefox-android/getting-started/get-started
+    - https://developer.android.com/reference/android/webkit/WebView#getCurrentWebViewPackage()
+    - https://itunes.apple.com/lookup?id=672615828&country=us
     deviceFamily: Mobile kiosks
     integration: Installable
     kioskType: Dedicated app

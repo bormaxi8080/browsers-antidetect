@@ -634,9 +634,23 @@ KioWare restricts access to the desktop and browser. The vendor identifies Chrom
 
 ### SureFox Kiosk Browser
 
-SureFox limits browsing to approved websites on Android, iPhone and iPad. In October 2026, 42Gears documented WebView cache clearing on Android. The iOS 2.19 release notes mention WKWebView. Current Apple builds remain unverified. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
+SureFox restricts browsing to approved sites. SureFox 16.00000 for Android uses the platform WebView API. The iPhone and iPad listing covers one universal app, version 3.25.1. Android idle actions include returning home, turning off the screen or exiting SureFox. On iOS, separate options clear cookies and the app cache when returning home.
 
 [Source 1](https://docs.42gears.com/v2/surefox-android/introduction/) · [Source 2](https://play.google.com/store/apps/details?id=com.gears42.surefox) · [Source 3](https://docs.42gears.com/v2/surefox-android/configure-surefox-settings/configure-browser-preferences/idle-timeout) · [Source 4](https://docs.42gears.com/v2/surefox-ios/introduction) · [Source 5](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) · [Source 6](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828) · [Android release note](https://www.42gears.com/blog/feature-roundup-android-october-2026/)
+
+#### SureFox engine evidence, 30 December 2026
+
+| Platform | Reviewed material | Finding |
+| --- | --- | --- |
+| Android | 42Gears direct APK 16.00000, version code 4000 | A SureFox class extends the platform WebView. The provider depends on the device. |
+| iOS | App Store 3.25.1 | The only explicit WKWebView reference found in the release history was for 2.19 on 14 July 2017. |
+| iPadOS | Same universal App Store release | The iPad listing confirms compatibility. The rendering implementation remains unverified. |
+
+**Android.** The [42Gears installation page](https://docs.42gears.com/v2/surefox-android/getting-started/get-started) linked to `https://mars.astrouploads.com/support/inout/surefox.apk`. The manifest identifies `com.gears42.surefox`. The reviewed package has SHA-256 `feb69c44be8e84661482594128edd8142c2ce569215420aee266942786c32650`.
+
+In `classes.dex`, the superclass of `com.gears42.surefox.l2` is `android.webkit.WebView`. Its method references include `loadUrl` and `clearCache`. The app also defines a WebViewClient subclass. This static check identifies the API in this package. It cannot establish which provider runs on a given device, when the cache is cleared or whether every page uses this path. The [Android package API](https://developer.android.com/reference/android/webkit/WebView#getCurrentWebViewPackage()) explains how the active provider is identified. The Google Play binary was not tested.
+
+**Apple devices.** [Apple’s public lookup](https://itunes.apple.com/lookup?id=672615828&country=us) identifies the universal app `com.gears42.SureFox` and release 3.25.1 dated 1 October 2026. [Browser preferences](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) describe WebView scrolling behavior without naming the class. The [release history](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828) does not confirm which engine 3.25.1 uses. The catalog keeps both current engine fields open so a historical reference cannot match a current engine filter.
 
 ### SiteKiosk Classic
 

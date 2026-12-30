@@ -85,3 +85,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.53.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.53.0) | Embedded & Device Browsers | Separate the Classic editions of SiteKiosk and KioWare from their successors. Record platform-specific sales and support dates. |
 | [1.54.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.54.0) | Embedded & Device Browsers | Document the Debian-based KioWare OS for Linux and distinguish dated SureFox WebView evidence by platform. |
 | [1.55.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.55.0) | Embedded & Device Browsers | Replace the SiteKiosk family mark with the original Classic Android launcher icon from build 8554. |
+| [1.56.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.56.0) | Embedded & Device Browsers | Verify Android WebView in the SureFox 16.00000 APK and separate current Apple metadata from historical WKWebView evidence. |

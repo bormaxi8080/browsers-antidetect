@@ -313,8 +313,8 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertEqual(engines("kioware", "Windows"), {"Chromium Embedded Framework"})
         for key in ("sitekiosk-online", "kioware"):
             self.assertEqual(engines(key, "Android"), {"Android WebView"})
-        self.assertEqual(engines("surefox", "Android"), {"Android WebView (provider unverified)"})
-        self.assertEqual(engines("surefox", "iOS"), {"WKWebView (iOS app 2.19)"})
+        self.assertEqual(engines("surefox", "Android"), {"Android WebView"})
+        self.assertEqual(engines("surefox", "iOS"), {None})
         self.assertEqual(engines("surefox", "iPadOS"), {None})
         self.assertTrue(all(v["javascript"] is None for v in self.rows["surefox"]["details"]["variants"]))
 
@@ -341,3 +341,13 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("print queue", os["sessionControl"])
         self.assertEqual(len({self.rows[k]["icon"]["src"] for k in
                               ("kioware-classic", "kioware", "kioware-os")}), 3)
+
+    def test_surefox_evidence_distinguishes_artifacts(self):
+        row = self.rows["surefox"]
+        self.assertIn("16.00000", row["engine"])
+        self.assertIn("3.25.1", row["engine"])
+        self.assertIn("2.19", row["engine"])
+        self.assertIn("provider unverified", row["engine"])
+        sources = row["details"]["sources"]
+        self.assertIn("https://docs.42gears.com/v2/surefox-android/getting-started/get-started", sources)
+        self.assertIn("https://itunes.apple.com/lookup?id=672615828&country=us", sources)

@@ -1210,7 +1210,20 @@ test("kiosk artwork spans both pages and SureFox evidence stays dated", async ({
   }
   expect(ids.size).toBe(14)
   await page.goto("./#compare?ids=kioware-os,surefox")
-  for (const label of ["Debian", "Chromium", "provider unverified", "WKWebView (iOS app 2.19)"]) {
+  for (const label of ["Debian", "Chromium", "provider unverified", "iOS 2.19 notes mention WKWebView", "3.25.1"]) {
     await expect(page.locator("table")).toContainText(label)
   }
+})
+
+test("SureFox exposes Android WebView without matching it on Apple devices", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&q=SureFox&engine=Android+WebView&platform="
+  await page.goto(url + "Android")
+  await expect(page.locator('.card [data-mark="surefox"]')).toHaveCount(1)
+  for (const platform of ["iOS", "iPadOS"]) {
+    await page.goto(url + platform)
+    await expect(page.locator('.card [data-mark="surefox"]')).toHaveCount(0)
+  }
+  await page.goto("./#resource/surefox?section=technical")
+  await expect(page.locator("main")).toContainText("android.webkit.WebView")
+  await expect(page.locator("main")).toContainText("3.25.1 remains unconfirmed")
 })

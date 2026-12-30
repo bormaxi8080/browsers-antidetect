@@ -51,7 +51,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Verify persistence after timeout and restart on physical kiosks. Check iCab 6 tab controls and session cleanup with a fresh Mac profile.
 - [x] Compare SiteKiosk Online, KioWare for Windows and Android, and SureFox for Android and Apple mobile devices.
 - [x] Record the October 2026 SureFox Android WebView cache note and WKWebView support in iOS 2.19.
-- [ ] Verify the active Android provider and current iPhone and iPad engines per SureFox build. Check whether the selected SiteKiosk engine changes cleanup.
+- [x] Confirm the platform WebView subclass in the official SureFox 16.00000 Android package. Check the universal iPhone and iPad listing for release 3.25.1.
+- [ ] Record the active Android WebView provider and version per device. Confirm the actual browser class and rendering path for iPhone and iPad in 3.25.1 or a later identified build. Check the Play build separately from the direct APK. Check whether the selected SiteKiosk engine changes cleanup.
 - [x] Trace the SiteKiosk Classic icon to the Android launcher resource in build 8554.
 - [x] Separate SiteKiosk Classic and KioWare Classic from the current product profiles.
 - [ ] Check SiteKiosk Classic Android maintenance separately from its sales cutoff. Confirm the final KioWare Classic build, support dates and reset defaults with the vendor.
