@@ -11,6 +11,7 @@ import tempfile
 from urllib.parse import unquote
 
 from scripts import release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
+from scripts.discovery import directories
 from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
@@ -123,7 +124,7 @@ def dataset():
     changes.sort(key=lambda item: tuple(map(int, item["version"].split("."))), reverse=True)
     catalog.require(baseline is not None, "Missing previous release coverage snapshot")
     return {"audit": quality.audit(records, baseline, version, as_of), "changes": changes, "schema": 1, "version": version, "groups": catalog.GROUPS, "history": history,
-            "columns": FIELDS, "records": records}
+            "columns": FIELDS, "records": records, "directories": directories.load({r["id"]: r for r in records})}
 
 
 def statistics(data):
@@ -354,6 +355,7 @@ def assemble(out):
     downloads = out / "downloads"
     downloads.mkdir()
     write_json(downloads / "catalog.json", data)
+    write_json(downloads / "directories.json", data["directories"])
     write_json(downloads / "changes.json", data["changes"])
     write_json(downloads / "quality.json", quality.summary(data["records"]) | {"audit": data["audit"]})
     write_json(downloads / "statistics.json", statistics(data))

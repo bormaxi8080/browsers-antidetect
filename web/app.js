@@ -28,7 +28,9 @@ let dark = read("dark", matchMedia("(prefers-color-scheme: dark)").matches) === 
 document.documentElement.dataset.theme = dark ? "dark" : "light"
 const pageSize = 12
 const go = (patch, path = route) => link(path, {...params, page: "", ...patch})
-const back = () => route.startsWith("resource/") && params.view === "papers" ?
+const back = () => route.startsWith("resource/") && params.view === "sources" ?
+  `<a class="back" href="${h(link("library",params))}">${icon("arrow-left")} Back to sources</a>` :
+  route.startsWith("resource/") && params.view === "papers" ?
   `<a class="back" href="${h(link("library",{...params,section:""}))}">${icon("arrow-left")} Back to publications</a>` : `<a class="back" href="${h(link("catalog", {...params,section:""}))}">${icon("arrow-left")} Back to catalog</a>`
 const groupLabel = group => Object.hasOwn(labels,group) ? labels[group][0] : "All resources"
 const count = text => `<span class="count">${text}</span>`
@@ -538,7 +540,37 @@ function paperLibrary() {
     }).join("") : '<p>No publications match. Try another topic or clear the filters.</p>') + pager(hits.length,page)
 }
 
+function sourceLibrary() {
+  const query = (params.q || "").trim().toLowerCase()
+  const options = ["added","existing","related","held","excluded"]
+  let count = 0
+  const cards = (db.directories || []).map(d => {
+    const context = [d.name,d.url,d.scope,d.operator,d.bias,d.terms].join(" ")
+    const matches = d.decisions.filter(item =>
+      (!params.decision || item.status === params.decision) &&
+      [context,item.label,item.target,item.reason,item.status].join(" ").toLowerCase().includes(query))
+    if (!matches.length) return ""
+    count += matches.length
+    return `<article class="panel source-review">
+      <h3><img width="42" height="42" alt="" src="${h(d.logo.path)}">${ext(d.url,d.name)}</h3>
+      <small>Operator · ${h(d.operator)} · Reviewed ${h(d.reviewed)}</small>
+      <p>${h(d.scope)} ${h(d.bias)} ${h(d.terms)}</p>
+      <div class="links">${d.policies.map(url => ext(url,url.split("/").filter(Boolean).pop().replaceAll("-"," "))).join("")}</div>
+      <ul>${matches.map(m => `<li><strong>${h(m.status)}</strong> ${ext(d.url.slice(0,-1)+m.path,m.label)}
+        ${m.target ? ` · <a href="${h(go({},"resource/"+m.target))}">${m.status === "related" ? "Related record" : "Catalog record"} · ${h(index.get(m.target).name)}</a>` : ""}
+        <small>${h(m.reason)}</small></li>`).join("")}</ul></article>`
+  }).join("")
+  return `<h2>External sources · ${count} listings</h2>
+    <p>Selected listings can refer to the same product. Shared operators may repeat the same claims.
+    Related records cover different editions or components. Held listings need more evidence.</p>
+    <div class="links"><label>Decision<select class="box" data-paper="decision"><option value="">All decisions</option>
+    ${options.map(value => `<option value="${value}" ${params.decision === value ? "selected" : ""}>${value}</option>`).join("")}</select></label>
+    <a href="#library?view=sources">Reset filters</a><a href="downloads/directories.json" download>Download JSON</a></div>
+    ${cards || "<p>No listings match these filters.</p>"}`
+}
+
 function library() {
+  if (params.view === "sources") return sourceLibrary()
   if (params.view === "papers") return paperLibrary()
   const hits = sectionsFor(sections, params.q)
   const page = pageOf(hits)
@@ -552,7 +584,7 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","directories.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
@@ -605,9 +637,10 @@ function render() {
   else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
     <p><a href="guide/research/glossary/">Browser glossary</a> · ${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
     <nav class="links" aria-label="Library views"><a href="#library">Field guide</a>
-      <a href="#library?view=papers">Publications (${db.records.filter(r => r.citation).length})</a></nav>
+      <a href="#library?view=papers">Publications (${db.records.filter(r => r.citation).length})</a>
+      <a href="#library?view=sources">External sources</a></nav>
     ${params.view === "papers" ? citationDownloads() : ""}
-    ${input(params.q,params.view === "papers" ? "Search by title, author, affiliation, DOI or method…" : "Search every guide section…")}<div id="results">${library()}</div></section>`
+    ${input(params.q,params.view === "papers" ? "Search by title, author, affiliation, DOI or method…" : params.view === "sources" ? "Search directories, products or review notes…" : "Search every guide section…")}<div id="results">${library()}</div></section>`
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "changes") $("#main").innerHTML = changesPage()
@@ -854,7 +887,13 @@ function setup() {
     else window.scrollTo(0, 0)
   })
   document.addEventListener("input", e => {
-    if (e.target.id === "query") updateQuery({q:e.target.value})
+    if (e.target.id === "query") {
+      // A reset link can change the hash before its render event arrives.
+      if (route === "library" && location.hash.startsWith("#library")) {
+        params = Object.fromEntries(new URLSearchParams(location.hash.split("?")[1]))
+      }
+      updateQuery({q:e.target.value})
+    }
   })
   document.addEventListener("change", e => {
     if (e.target.dataset.paper) location.hash = go({[e.target.dataset.paper]:e.target.value})
