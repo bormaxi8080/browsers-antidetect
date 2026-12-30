@@ -203,5 +203,143 @@
         "displaySize": "9.1 MB"
       }
     ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2019-05-25T12:34:00Z",
+    "record": "<urn:uuid:c0412262-e73a-4be8-bc59-41e2bfbec55c>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-22/segments/1558232258003.30/warc/CC-MAIN-20190525104725-20190525130725-00389.warc.gz",
+    "offset": 831224982,
+    "length": 8095,
+    "recordSha256": "6c2bc70d37d762df6869d04bbb1793fe2e66c423c823d0bb7062b0e68b3c527c",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2019-07-22T11:11:28Z",
+    "record": "<urn:uuid:26012ab8-921f-4656-8b7f-0296f3333104>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-30/segments/1563195527907.70/warc/CC-MAIN-20190722092824-20190722114824-00389.warc.gz",
+    "offset": 737700172,
+    "length": 8084,
+    "recordSha256": "003d0ee74436259a2282b3f0b3963f84e3d333003d6456fd33bd3ece0cd47537",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2019-11-14T04:21:58Z",
+    "record": "<urn:uuid:9554fb53-131a-45c1-93b8-2263d39cd1db>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-47/segments/1573496667945.28/warc/CC-MAIN-20191114030315-20191114054315-00389.warc.gz",
+    "offset": 868376377,
+    "length": 8063,
+    "recordSha256": "33fe392cfe0adcba79118ab4ad7afcc6123c30dd49992eba6a8c3a569c8e1d17",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2020-05-31T11:45:18Z",
+    "record": "<urn:uuid:aecc4a94-0835-47b9-b479-2ba853089ea1>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-24/segments/1590347413097.49/warc/CC-MAIN-20200531085047-20200531115047-00269.warc.gz",
+    "offset": 771912124,
+    "length": 8079,
+    "recordSha256": "c61a2786bff58db97acb5b23f7fcf16fc45258792f7f7e217c7402fef95ba60b",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2021-05-06T07:53:01Z",
+    "record": "<urn:uuid:85546b91-b360-4520-8f18-8917aadf6b8d>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-21/segments/1620243988741.20/warc/CC-MAIN-20210506053729-20210506083729-00069.warc.gz",
+    "offset": 879246156,
+    "length": 8097,
+    "recordSha256": "6d5273a3b1d9b0a938362cb529dc6d2e7cce929612e5e39aa955a9154137a0e7",
+    "advertisedTrials": [
+      {
+        "edition": "Lite",
+        "version": "7.7.0",
+        "displaySize": "11.8 MB"
+      },
+      {
+        "edition": "Basic/Full",
+        "version": "7.7.0",
+        "displaySize": "14.1 MB"
+      }
+    ]
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWClassic",
+    "captured": "2021-09-17T01:52:19Z",
+    "record": "<urn:uuid:abba7f20-c015-4acd-acc4-2a9c604f10aa>",
+    "status": 301,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-39/segments/1631780053918.46/crawldiagnostics/CC-MAIN-20210916234514-20210917024514-00389.warc.gz",
+    "offset": 22937421,
+    "length": 584,
+    "recordSha256": "85b7c68209e67ef8f6aa37d3492848c4bd432d65e26060fd69ca9eeb9d86ae08",
+    "location": "https://www.kioware.com/download.aspx?m=Download&cat=KWWindows"
+  },
+  {
+    "source": "https://www.kioware.com/download.aspx?m=Download&cat=KWWindows",
+    "captured": "2021-09-17T01:40:57Z",
+    "record": "<urn:uuid:0e443b0f-c73b-41ea-8f94-c7ad158f0d96>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-39/segments/1631780053918.46/warc/CC-MAIN-20210916234514-20210917024514-00246.warc.gz",
+    "offset": 802337970,
+    "length": 7795,
+    "recordSha256": "ba688d4a08767d63fef5525b85f49b16be4448644bb8a56af4014cd701af809b",
+    "advertisedTrials": [
+      {
+        "edition": "Windows",
+        "version": "8.29",
+        "displaySize": "121.5 MB"
+      }
+    ]
   }
 ]

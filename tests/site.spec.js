@@ -1316,3 +1316,12 @@ test("Classic groups Basic and Full under one trial download", async ({page}) =>
   await expect(page.locator("main")).toContainText("Basic/Full share a 14.1 MB package")
   await expect(page.locator("main")).not.toContainText("9.1 MB")
 })
+
+test("Classic signature status stays with the historical product", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  const main = page.locator("main")
+  await expect(main).toContainText("Authenticode signatures remain unverified")
+  await page.goto("./#resource/kioware")
+  await expect(main.locator("h1")).toContainText("KioWare")
+  await expect(main).not.toContainText("Authenticode signatures remain unverified")
+})

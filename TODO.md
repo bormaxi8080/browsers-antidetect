@@ -69,7 +69,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Trace Arquivo.pt’s 2020 vendor feed, 2021 Classic order form and 2022 mobile redirect. Distinguish the mobile 404 from the www download category.
 - [x] Recover the www KWClassic trial page in CC-MAIN-2020-05 with edition-specific sizes and versions.
 - [x] Match the public 7.7.0 trial listings to the manual filenames and exclude the separate Classic Browser 7.3.0 download.
-- [ ] Verify original 7.7.0 Lite (`KioWareLiteSetup.exe`) and Basic/Full (`KioWareSetup.exe`) installers independently. The captured form has no direct installer URLs. Check publisher signatures, build numbers and file digests.
+- [x] Compare nine vendor trial listings and trace the September 2021 redirect to Windows 8.29. Keep the redirect separate from retirement dates.
+- [ ] Find a vendor-published digest and Authenticode report for each 7.7.0 trial, Lite (`KioWareLiteSetup.exe`) and shared Basic/Full (`KioWareSetup.exe`). Match the exact build, signer, timestamp and verification date. No installer signature has been established from the archived pages.
 - [x] Identify the legacy Lite help paths from the archived guide index link and vendor FAQ. Record archive coverage in the [guide](docs/browsers/device-browsers.md#finding-the-original-lite-manual).
 - [x] Retry both archives. The Common Crawl API timed out, but the public cluster indexes and WARC ranges yielded vendor histories and trial metadata.
 - [ ] Revisit Wayback Machine for independent captures when available. The December 30 retry returned HTTP 429.

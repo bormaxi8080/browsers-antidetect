@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. Archived Windows pages list 7.7.0 for Lite and Basic/Full as two downloads. Lite is 11.8 MB and Basic/Full share a 14.1 MB package. Final builds are unconfirmed. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. Nine captures list 7.7.0 for Lite and Basic/Full. Lite is 11.8 MB and Basic/Full share a 14.1 MB package. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -764,6 +764,14 @@ The [dated captures](https://github.com/bormaxi8080/browsers-antidetect/blob/mai
 | Basic and Full | 7.7.0 | 14.1 MB | [KioWareSetup.exe](https://account.kioware.com/docs.aspx?u=manualinstallation.html&p=1&v=7.7.0&t=4) |
 
 The links open installation chapters. The filenames come from those manuals and the sizes are rounded values from the trial listings. Neither field uniquely identifies a file.
+
+#### Where the Classic download link led
+
+Nine [Common Crawl captures](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) of the same vendor URL from March 21, 2019 through May 6, 2021 list the two 7.7.0 trials above. A September 17, 2021 capture records an HTTP 301 redirect from `cat=KWClassic` to `cat=KWWindows`. A separate capture of that destination on the same day lists **KioWare for Windows 8.29** (121.5 MB). The redirect cannot date the end of Classic sales or support.
+
+On December 30, 2026 the original www route returned HTTP 404. The [customer upgrade page](https://account.kioware.com/downloadupgrade.aspx) requires sign-in and does not publicly identify which historical packages are available. The Wayback Machine index returned HTTP 429.
+
+**Signature status.** Neither trial has a verified publisher signature in this review. We found no published Authenticode report tied to either specific 7.7.0 file. The SHA-256 values in the manifest cover archived web records only. They cannot identify the signer, timestamp or contents of a Windows package. An unverified file should not be classified as unsigned.
 
 #### Finding the original Lite manual
 

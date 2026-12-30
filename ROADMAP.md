@@ -99,3 +99,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.67.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.67.0) | Embedded & Device Browsers | Confirm Classic Lite 7.2.1, 7.6.0 and 7.7.0 in archived KioWare histories and record the Windows trial listings. |
 | [1.68.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.68.0) | Embedded & Device Browsers | Link the original KioWare Classic manuals and document the relationship between cache and cookie removal. |
 | [1.69.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.69.0) | Embedded & Device Browsers | Distinguish the two Classic 7.7.0 trial packages from the separate Classic Browser download. |
+| [1.70.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.70.0) | Embedded & Device Browsers | Trace the Classic trial redirect to Windows 8.29 and separate archived listing evidence from signature status. |

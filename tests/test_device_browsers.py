@@ -471,7 +471,7 @@ class DeviceBrowserTests(unittest.TestCase):
         captures = json.loads((catalog.ROOT / "reports/2026-12-30/kioware-classic.json").read_text())
         groups = set()
         for entry in captures:
-            if "cat=KWClassic" not in entry["source"]:
+            if entry["status"] != 200 or "cat=KWClassic" not in entry["source"]:
                 continue
             browser = "kwb=true" in entry["source"]
             groups.add(browser)
@@ -481,3 +481,20 @@ class DeviceBrowserTests(unittest.TestCase):
             else:
                 self.assertEqual(trials, [("Lite", "7.7.0", "11.8 MB"), ("Basic/Full", "7.7.0", "14.1 MB")])
         self.assertEqual(groups, {True, False})
+
+    def test_classic_download_redirect_is_not_package_evidence(self):
+        import json
+        entries = json.loads((catalog.ROOT / "reports/2026-12-30/kioware-classic.json").read_text())
+        classic = [e for e in entries if e["source"].endswith("cat=KWClassic")]
+        dates = sorted(e["captured"][:10] for e in classic if e["status"] == 200)
+        self.assertEqual((len(set(dates)), dates[0], dates[-1]), (9, "2019-03-21", "2021-05-06"))
+        redirect, = [e for e in classic if e["status"] == 301]
+        self.assertNotIn("advertisedTrials", redirect)
+        self.assertEqual(redirect["captured"][:10], "2021-09-17")
+        destination, = [e for e in entries if e["source"] == redirect["location"]]
+        self.assertEqual(destination["captured"][:10], redirect["captured"][:10])
+        self.assertEqual(destination["advertisedTrials"],
+                         [{"edition": "Windows", "version": "8.29", "displaySize": "121.5 MB"}])
+        summary = self.rows["kioware-classic"]["details"]["summary"]
+        self.assertIn("Authenticode signatures remain unverified", summary)
+        self.assertNotIn("8.29", summary)

@@ -2913,8 +2913,8 @@
   inventory: []
   details:
     publisher: Analytical Design Solutions, Inc.
-    summary: KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. Archived Windows pages list 7.7.0 for Lite and Basic/Full as two downloads.
-      Lite is 11.8 MB and Basic/Full share a 14.1 MB package. Final builds are unconfirmed.
+    summary: KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. Nine captures list 7.7.0 for Lite and Basic/Full. Lite is 11.8 MB and Basic/Full
+      share a 14.1 MB package. Final builds are unconfirmed. Authenticode signatures remain unverified.
     channels:
     - Classic Lite
     - Classic Basic
