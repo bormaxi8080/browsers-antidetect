@@ -56,6 +56,14 @@
   "browsertrix-crawler": {
     "variants": "https://crawler.docs.browsertrix.com/"
   },
+  "browsh": {
+    "channels": "https://www.brow.sh/docs/installation/",
+    "engine": "https://www.brow.sh/docs/introduction/",
+    "license": "https://github.com/browsh-org/browsh",
+    "model": "https://github.com/browsh-org/browsh",
+    "publisher": "https://www.brow.sh/docs/introduction/",
+    "variants": "https://www.brow.sh/docs/installation/"
+  },
   "camoucat": {
     "storage": "https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"
   },
@@ -79,6 +87,14 @@
   },
   "curl": {
     "variants": "https://curl.se/download.html"
+  },
+  "dillo": {
+    "channels": "https://dillo-browser.github.io/",
+    "engine": "https://dillo-browser.github.io/",
+    "license": "https://github.com/dillo-browser/dillo",
+    "model": "https://github.com/dillo-browser/dillo",
+    "publisher": "https://dillo-browser.github.io/",
+    "variants": "https://dillo-browser.github.io/"
   },
   "duckduckgo": {
     "variants": "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/get-duckduckgo-browser-on-windows"
@@ -104,6 +120,13 @@
   "ghost-browser": {
     "storage": "https://support.ghostbrowser.com/article/320-identities",
     "variants": "https://support.ghostbrowser.com/article/316-downloading-and-installing-the-browser"
+  },
+  "ghostery-browser": {
+    "engine": "https://github.com/ghostery/user-agent-desktop",
+    "license": "https://github.com/ghostery/user-agent-desktop",
+    "model": "https://github.com/ghostery/user-agent-desktop",
+    "publisher": "https://github.com/ghostery/user-agent-desktop",
+    "variants": "https://github.com/ghostery/user-agent-desktop/releases"
   },
   "gnu-icecat": {
     "variants": "https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html"
@@ -132,6 +155,12 @@
   "internet-explorer-11": {
     "variants": "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support"
   },
+  "ironfox": {
+    "channels": "https://ironfoxoss.org/download",
+    "engine": "https://ironfoxoss.org/",
+    "publisher": "https://ironfoxoss.org/",
+    "variants": "https://ironfoxoss.org/"
+  },
   "jq": {
     "variants": "https://jqlang.org/download/"
   },
@@ -149,6 +178,14 @@
   },
   "lightpanda": {
     "variants": "https://github.com/lightpanda-io/browser"
+  },
+  "luakit": {
+    "channels": "https://luakit.github.io/",
+    "engine": "https://luakit.github.io/",
+    "license": "https://github.com/luakit/luakit",
+    "model": "https://github.com/luakit/luakit",
+    "publisher": "https://luakit.github.io/",
+    "variants": "https://luakit.github.io/"
   },
   "lunascape": {
     "variants": "https://www.lunascape.org/en/download"
@@ -229,6 +266,14 @@
   "qutebrowser": {
     "variants": "https://qutebrowser.org/INSTALL.html"
   },
+  "responsively": {
+    "channels": "https://github.com/responsively-org/responsively-app/releases",
+    "engine": "https://github.com/responsively-org/responsively-app",
+    "license": "https://github.com/responsively-org/responsively-app",
+    "model": "https://github.com/responsively-org/responsively-app",
+    "publisher": "https://responsively.app/",
+    "variants": "https://responsively.app/download"
+  },
   "rsshub": {
     "variants": "https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml"
   },
@@ -270,6 +315,22 @@
   },
   "testmu-ai": {
     "variants": "https://www.testmuai.com/cross-browser-testing/"
+  },
+  "thorium": {
+    "channels": "https://github.com/Alex313031/thorium/releases",
+    "engine": "https://github.com/Alex313031/thorium",
+    "license": "https://github.com/Alex313031/thorium",
+    "model": "https://github.com/Alex313031/thorium",
+    "publisher": "https://github.com/Alex313031/thorium",
+    "variants": "https://github.com/Alex313031/thorium"
+  },
+  "vieb": {
+    "channels": "https://github.com/Jelmerro/Vieb/releases",
+    "engine": "https://github.com/Jelmerro/Vieb",
+    "license": "https://github.com/Jelmerro/Vieb",
+    "model": "https://github.com/Jelmerro/Vieb",
+    "publisher": "https://vieb.dev/",
+    "variants": "https://vieb.dev/download"
   },
   "visualping": {
     "variants": "https://visualping.io/"

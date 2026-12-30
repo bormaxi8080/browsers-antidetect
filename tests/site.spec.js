@@ -1706,7 +1706,10 @@ test("use case navigation fits a narrow screen and supports keyboard selection",
   await expect(nav).toBeVisible()
   expect(await nav.evaluate(n => n.scrollWidth <= n.clientWidth && n.getBoundingClientRect().right <= innerWidth)).toBeTruthy()
   await nav.getByRole("link",{name:/Historical browsers/}).press("Enter")
-  await expect(page.locator(".results > .toolbar h2")).toContainText("28")
+  const catalog = await (await page.request.get("downloads/catalog.json")).json()
+  const past = catalog.records.filter(r => ["browsers","device-browsers","in-app-browsers","antidetect"].includes(r.group)
+    && r.details.lifecycle?.includes("Historical"))
+  await expect(page.locator(".results > .toolbar h2")).toContainText(String(past.length))
 })
 
 test("downloads separates scheduled review reports from published records", async ({page}) => {

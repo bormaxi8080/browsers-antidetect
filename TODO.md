@@ -571,6 +571,14 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [SiteKiosk Classic](https://www.sitekiosk.com/eu/sitekiosk-classic-windows-version-history/) — Which site data remains after logout in each Windows skin and on existing Android installations?
 - [ ] [KioWare Classic for Windows](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) — Which cookies and cached pages survive a Classic session reset?
 - [ ] [KioWare OS for Linux](https://account.kioware.com/news.aspx?nid=254) — Which site data survives a timeout, forced restart or power loss on each Linux image?
+- [ ] [Dillo](https://dillo-browser.github.io/) — Which cookie settings and cache paths apply to each distribution?
+- [ ] [Luakit](https://luakit.github.io/) — Which WebKit data stores are shared across windows and Lua configurations?
+- [ ] [Browsh](https://www.brow.sh/docs/introduction/) — What page data remains in the Firefox profile after a terminal session?
+- [ ] [Vieb](https://vieb.dev/) — How do configured containers separate cookies and local storage?
+- [ ] [Responsively App](https://responsively.app/) — Do mirrored viewports share authentication cookies and browser storage?
+- [ ] [Thorium](https://github.com/Alex313031/thorium) — Which upstream services are enabled by default in Linux packages?
+- [ ] [IronFox](https://ironfoxoss.org/) — How do optional sync and push services affect network requests?
+- [ ] [Ghostery Desktop Browser](https://github.com/ghostery/user-agent-desktop) — Which profile data can users export before migrating to Firefox?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 418 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 426 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 188 |
+| Open question | 196 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -38,6 +38,14 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [Dillo](https://dillo-browser.github.io/) | Open question | Which cookie settings and cache paths apply to each distribution? |
+| [Luakit](https://luakit.github.io/) | Open question | Which WebKit data stores are shared across windows and Lua configurations? |
+| [Browsh](https://www.brow.sh/docs/introduction/) | Open question | What page data remains in the Firefox profile after a terminal session? |
+| [Vieb](https://vieb.dev/) | Open question | How do configured containers separate cookies and local storage? |
+| [Responsively App](https://responsively.app/) | Open question | Do mirrored viewports share authentication cookies and browser storage? |
+| [Thorium](https://github.com/Alex313031/thorium) | Open question | Which upstream services are enabled by default in Linux packages? |
+| [IronFox](https://ironfoxoss.org/) | Open question | How do optional sync and push services affect network requests? |
+| [Ghostery Desktop Browser](https://github.com/ghostery/user-agent-desktop) | Open question | Which profile data can users export before migrating to Firefox? |
 | [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) | Open question | Which current builds share storage with the system browser? |
 | [Instagram In-App Browser](https://help.instagram.com/1076828371437103/) | Open question | Do current iOS and Android builds handle external links and cookies differently? |
 | [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) | Open question | Which implementation handles links on each current platform? |

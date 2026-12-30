@@ -2466,3 +2466,241 @@
   aliases:
   - 360 Chrome
   - 360 Speed Browser
+
+- id: dillo
+  name: Dillo
+  category: Alternative interface or engine
+  website: https://dillo-browser.github.io/
+  github: https://github.com/dillo-browser/dillo
+  engine: Dillo
+  license: GPL-3.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Dillo project
+    summary: Compact FLTK browser with its own layout engine. The Windows port requires Cygwin.
+    variants:
+    - platforms:
+      - Linux
+      - BSD
+      - macOS
+      engine: Dillo
+      javascript: null
+    sources:
+    - https://dillo-browser.github.io/
+    - https://github.com/dillo-browser/dillo
+    model: Open source
+    channels:
+    - Release
+
+- id: luakit
+  name: Luakit
+  category: Alternative interface or engine
+  website: https://luakit.github.io/
+  github: https://github.com/luakit/luakit
+  engine: WebKit
+  license: GPL-3.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Luakit project
+    summary: Keyboard-driven GTK browser with a Lua configuration layer for navigation and interface behavior.
+    variants:
+    - platforms:
+      - Linux
+      - BSD
+      engine: WebKit
+      javascript: null
+    sources:
+    - https://luakit.github.io/
+    - https://github.com/luakit/luakit
+    model: Open source
+    channels:
+    - Release
+
+- id: browsh
+  name: Browsh
+  category: Terminal browser
+  website: https://www.brow.sh/docs/introduction/
+  github: https://github.com/browsh-org/browsh
+  engine: Gecko
+  license: LGPL-2.1
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Browsh project
+    summary: A Firefox extension renders pages for a text terminal. The command-line client also runs in a container.
+    variants:
+    - platforms:
+      - Linux
+      - macOS
+      - Docker
+      engine: Gecko
+      javascript: null
+    sources:
+    - https://www.brow.sh/docs/introduction/
+    - https://github.com/browsh-org/browsh
+    - https://www.brow.sh/docs/installation/
+    model: Open source
+    channels:
+    - Release
+    - Container
+
+- id: vieb
+  name: Vieb
+  category: Alternative interface or engine
+  website: https://vieb.dev/
+  github: https://github.com/Jelmerro/Vieb
+  engine: Blink via Electron
+  license: GPL-3.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Vieb project
+    summary: Vim-style modes and keyboard commands drive this Electron browser.
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://vieb.dev/
+    - https://github.com/Jelmerro/Vieb
+    - https://vieb.dev/download
+    - https://github.com/Jelmerro/Vieb/releases
+    - https://www.electronjs.org/docs/latest/tutorial/process-model
+    - https://developer.chrome.com/docs/web-platform/blink?hl=en
+    model: Open source
+    releases: https://github.com/Jelmerro/Vieb/releases
+    channels:
+    - Release
+
+- id: responsively
+  name: Responsively App
+  category: Development and testing
+  website: https://responsively.app/
+  github: https://github.com/responsively-org/responsively-app
+  engine: Blink via Electron
+  license: AGPL-3.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Responsively
+    summary: Displays a site at several viewport sizes side by side and mirrors interactions for responsive layout testing.
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://responsively.app/
+    - https://github.com/responsively-org/responsively-app
+    - https://responsively.app/download
+    - https://github.com/responsively-org/responsively-app/releases
+    - https://www.electronjs.org/docs/latest/tutorial/process-model
+    - https://developer.chrome.com/docs/web-platform/blink?hl=en
+    model: Open source
+    releases: https://github.com/responsively-org/responsively-app/releases
+    channels:
+    - Release
+
+- id: thorium
+  name: Thorium
+  category: Alternative interface or engine
+  website: https://github.com/Alex313031/thorium
+  github: https://github.com/Alex313031/thorium
+  engine: Blink via Chromium
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Thorium project
+    summary: A Chromium fork with its own build options and defaults. This repository publishes Linux builds and links to other platform repositories.
+    variants:
+    - platforms:
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://github.com/Alex313031/thorium
+    - https://github.com/Alex313031/thorium/releases
+    - https://developer.chrome.com/docs/web-platform/blink?hl=en
+    model: Open source
+    releases: https://github.com/Alex313031/thorium/releases
+    channels:
+    - Release
+
+- id: ironfox
+  name: IronFox
+  category: Privacy and storage
+  website: https://ironfoxoss.org/
+  github: null
+  engine: Gecko
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: IronFox project
+    summary: Android browser built from Firefox releases with changes to bundled libraries and privacy settings.
+    variants:
+    - platforms:
+      - Android
+      engine: Gecko
+      javascript: null
+    sources:
+    - https://ironfoxoss.org/
+    - https://ironfoxoss.org/download
+    - https://gitlab.com/ironfox-oss/IronFox
+    model: Open source
+    releases: https://ironfoxoss.org/download
+    channels:
+    - Release
+
+- id: ghostery-browser
+  name: Ghostery Desktop Browser
+  category: Historical distribution
+  website: https://github.com/ghostery/user-agent-desktop
+  github: https://github.com/ghostery/user-agent-desktop
+  engine: Gecko
+  license: MPL-2.0
+  status: retired
+  reviewed: '2026-12-30'
+  article: docs/browsers/directory.md
+  inventory: []
+  details:
+    publisher: Ghostery
+    summary: Discontinued Firefox fork with built-in tracker blocking. Ghostery now points users to its extension for Firefox.
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Gecko
+      javascript: null
+    sources:
+    - https://github.com/ghostery/user-agent-desktop
+    - https://github.com/ghostery/user-agent-desktop/releases
+    model: Open source
+    lifecycle:
+    - Historical
+    - Outdated
+    supportNote: The desktop browser was discontinued. The Ghostery extension has a separate lifecycle.
+    supportSource: https://github.com/ghostery/user-agent-desktop

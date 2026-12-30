@@ -419,3 +419,7 @@ TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Des
 The [Bing manifest](https://www.bing.com/manifest.json) lists the 144 × 144 touch icon.
 [Mojeek](https://www.mojeek.com/logos/) provides the 156 × 96 linking image.
 Both files are unchanged and identify the respective services. The source registry records the exact URLs and hashes. No general redistribution license is implied.
+
+## Standalone browser expansion
+
+The BSD platform badge is an original terminal pictogram for the OS family. It represents no specific BSD distribution. Dillo, Luakit, Vieb, Thorium and Ghostery use pinned project files. Browsh, Responsively App and IronFox use publisher touch icons. See the registry for individual URLs and checksums.

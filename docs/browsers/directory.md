@@ -195,3 +195,29 @@ For example, [Blisk](https://blisk.io/product) emulates mobile layouts on deskto
 | [Atom Browser](https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po) | Desktop browser from Mail.ru Group, later VK. The Windows beta was announced in 2019. [Country evidence](https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po) |
 | [URAN](https://forum.ucoz.ru/forum/41-67178-5) | Browser associated with the uCoz site builder. The uCoz team confirmed that support had ended by June 2021. [Country evidence](https://www.ucoz.ru/details) |
 | [Chromium-Gost](https://github.com/deemru/chromium-gost) | Community Chromium derivative with contributions from CryptoPro specialists. CryptoPro disclaims ownership. [Country evidence](https://cryptopro.ru/contacts) |
+
+## Independent engines and keyboard navigation
+
+Reviewed 30 December 2026. The BSD badge follows the project's family-level description. Check packages for a particular system and release. A terminal interface may still use a graphical browser for rendering.
+
+- **[Dillo](https://dillo-browser.github.io/)** — Compact FLTK browser with its own layout engine. The Windows port requires Cygwin. [Repository](https://github.com/dillo-browser/dillo)
+
+- **[Luakit](https://luakit.github.io/)** — Keyboard-driven GTK browser with a Lua configuration layer for navigation and interface behavior. [Repository](https://github.com/luakit/luakit)
+
+- **[Browsh](https://www.brow.sh/docs/introduction/)** — A Firefox extension renders pages for a text terminal. The command-line client also runs in a container. [Platform evidence](https://www.brow.sh/docs/installation/) [Repository](https://github.com/browsh-org/browsh)
+
+- **[Vieb](https://vieb.dev/)** — Vim-style modes and keyboard commands drive this Electron browser. [Platform evidence](https://vieb.dev/download) [Repository](https://github.com/Jelmerro/Vieb) [Release history](https://github.com/Jelmerro/Vieb/releases)
+
+## Development tools and alternative distributions
+
+- **[Responsively App](https://responsively.app/)** — Displays a site at several viewport sizes side by side and mirrors interactions for responsive layout testing. [Platform evidence](https://responsively.app/download) [Repository](https://github.com/responsively-org/responsively-app) [Release history](https://github.com/responsively-org/responsively-app/releases)
+
+- **[Thorium](https://github.com/Alex313031/thorium)** — A Chromium fork with its own build options and defaults. This repository publishes Linux builds and links to other platform repositories. [Release history](https://github.com/Alex313031/thorium/releases)
+
+- **[IronFox](https://ironfoxoss.org/)** — Android browser built from Firefox releases with changes to bundled libraries and privacy settings. [Release history](https://ironfoxoss.org/download)
+
+## Discontinued desktop browsers
+
+Use archived notices for historical comparison. These editions no longer receive maintenance.
+
+- **[Ghostery Desktop Browser](https://github.com/ghostery/user-agent-desktop)** — Discontinued Firefox fork with built-in tracker blocking. Ghostery now points users to its extension for Firefox. [Platform evidence](https://github.com/ghostery/user-agent-desktop/releases)

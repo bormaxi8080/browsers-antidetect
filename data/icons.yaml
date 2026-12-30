@@ -2990,3 +2990,75 @@ logos:
     usage: identification
     plate: light
     note: Official jq touch icon.
+
+  dillo:
+    format: png
+    source: https://raw.githubusercontent.com/dillo-browser/dillo/6856c5016de8cc15d077ec8d785bac1a38b4a813/icons/128x128/dillo.png
+    reviewed: '2026-12-30'
+    sha256: 72ecb57983117b17f0777caf6cf935a2ad5d72aca7b07b11f5b75562cb420778
+    usage: identification
+    plate: light
+    note: Application icon from the Dillo repository.
+
+  luakit:
+    format: png
+    source: https://raw.githubusercontent.com/luakit/luakit/f796017791d53cfafd368b6e893137b0868daa9a/extras/luakit.png
+    reviewed: '2026-12-30'
+    sha256: f372b49b1e4cf753ce3ec6a087d2d326114acdaac335d981af7df218ac4fd473
+    usage: identification
+    plate: light
+    note: Luakit application icon from the project repository.
+
+  browsh:
+    format: png
+    source: https://www.brow.sh/assets/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 4ae5054720f180b8823cf370d1a3f5f24712398dd13e1d64cdeaa5e0e15c46be
+    usage: identification
+    plate: light
+    note: Unmodified Browsh icon from the project website.
+
+  vieb:
+    format: png
+    source: https://raw.githubusercontent.com/Jelmerro/Vieb/10c639a0511d3ed3db515fc40174bb4d077cf487/app/img/icons/128x128.png
+    reviewed: '2026-12-30'
+    sha256: ea5b5ae6638ff55402e0b6bd7c5bbb4e4e9a70905e7a2105f7c2a1df71c26b81
+    usage: identification
+    plate: light
+    note: Application icon from the Vieb repository.
+
+  responsively:
+    format: png
+    source: https://responsively.app/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: fc10c53d74b75cbe1f72f3ea980cdc5867cde673352236872c6b7472c4bfa627
+    usage: identification
+    plate: light
+    note: Unmodified Responsively App icon from the project website.
+
+  thorium:
+    format: png
+    source: https://raw.githubusercontent.com/Alex313031/thorium/74ee6abd13970881b0673ba404df7a0eb67c7238/logos/NEW/mac/icon_128.png
+    reviewed: '2026-12-30'
+    sha256: a41263044e13f68e6911f9aaf73893a39be6c7430605b67c4f337ea17c9a690c
+    usage: identification
+    plate: light
+    note: Thorium application icon from the macOS branding directory of the upstream repository.
+
+  ironfox:
+    format: png
+    source: https://ironfoxoss.org/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 5ef18aee044691fd7bfa642a62eea9efbddd4471ae033e9bba10120485bbcb93
+    usage: identification
+    plate: light
+    note: Unmodified IronFox icon from the project website.
+
+  ghostery-browser:
+    format: png
+    source: https://raw.githubusercontent.com/ghostery/user-agent-desktop/a6a819df5f919af399229bf4869bb1046bc4cbb8/brands/ghostery/branding/default128.png
+    reviewed: '2026-12-30'
+    sha256: df859715538873c11d4b6f547089f56c4ec8ecf667909e4b2a01650f7a4bdbd5
+    usage: identification
+    plate: light
+    note: Default desktop icon from Ghostery’s historical browser branding directory.

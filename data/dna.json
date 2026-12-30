@@ -430,5 +430,37 @@
     "scope": "Vendor recommendation for former Arc desktop users",
     "source": "https://arc.net/",
     "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chromium",
+    "child": "thorium",
+    "kind": "fork",
+    "scope": "Linux project repository",
+    "source": "https://github.com/Alex313031/thorium",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "ghostery-browser",
+    "kind": "fork",
+    "scope": "Discontinued desktop line",
+    "source": "https://github.com/ghostery/user-agent-desktop",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "mozilla-firefox",
+    "child": "ironfox",
+    "kind": "base",
+    "scope": "Firefox release base for Android",
+    "source": "https://ironfoxoss.org/",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "webkit",
+    "child": "luakit",
+    "kind": "engine",
+    "scope": "GTK and Lua interface",
+    "source": "https://luakit.github.io/",
+    "reviewed": "2026-12-30"
   }
 ]
