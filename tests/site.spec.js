@@ -1224,6 +1224,8 @@ test("SureFox exposes Android WebView without matching it on Apple devices", asy
     await expect(page.locator('.card [data-mark="surefox"]')).toHaveCount(0)
   }
   await page.goto("./#resource/surefox?section=technical")
-  await expect(page.locator("main")).toContainText("android.webkit.WebView")
+  for (const label of ["android.webkit.WebView", "Google Mobile Services", "AOSP WebView", "active provider unverified"]) {
+    await expect(page.locator("main")).toContainText(label)
+  }
   await expect(page.locator("main")).toContainText("3.25.1 remains unconfirmed")
 })

@@ -650,6 +650,16 @@ SureFox restricts browsing to approved sites. SureFox 16.00000 for Android uses 
 
 In `classes.dex`, the superclass of `com.gears42.surefox.l2` is `android.webkit.WebView`. Its method references include `loadUrl` and `clearCache`. The app also defines a WebViewClient subclass. This static check identifies the API in this package. It cannot establish which provider runs on a given device, when the cache is cleared or whether every page uses this path. The [Android package API](https://developer.android.com/reference/android/webkit/WebView#getCurrentWebViewPackage()) explains how the active provider is identified. The Google Play binary was not tested.
 
+**Which package supplies WebView?** [Chromium’s provider table](https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/webview-providers.md) distinguishes two common Android 10+ configurations. [42Gears describes the older Chrome arrangement](https://techblogs.42gears.com/webkit-provider-changes-in-various-android-versions/) for Android 7–9.
+
+| Android configuration | Default provider | What can differ |
+| --- | --- | --- |
+| 10+ with Google Mobile Services | Google Android System WebView Stable (`com.google.android.webview`) | Beta, Dev or Canary may be selected. |
+| 10+ stock AOSP | AOSP WebView (`com.android.webview`) | Device vendors can customize the list of eligible packages. |
+| 7–9 with Chrome as provider | Google Chrome | Android System WebView can take over when Chrome is disabled. |
+
+On a device under review, read **Current WebView package** in `adb shell dumpsys webviewupdate`. Record its package name and version alongside the OS build and SureFox distribution. An installed package or a preferred provider alone does not establish the current selection. To confirm what the app loaded, obtain an in-process `getCurrentWebViewPackage()` result after WebView initialization. No device observation is included here.
+
 **Apple devices.** [Apple’s public lookup](https://itunes.apple.com/lookup?id=672615828&country=us) identifies the universal app `com.gears42.SureFox` and release 3.25.1 dated 1 October 2026. [Browser preferences](https://docs.42gears.com/v2/surefox-ios/configure-surefox-settings/browser-preferences/browser-prefer) describe WebView scrolling behavior without naming the class. The [release history](https://apps.apple.com/us/app/surefox-kiosk-browser/id672615828) does not confirm which engine 3.25.1 uses. The catalog keeps both current engine fields open so a historical reference cannot match a current engine filter.
 
 ### SiteKiosk Classic

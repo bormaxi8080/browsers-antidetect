@@ -351,3 +351,12 @@ class DeviceBrowserTests(unittest.TestCase):
         sources = row["details"]["sources"]
         self.assertIn("https://docs.42gears.com/v2/surefox-android/getting-started/get-started", sources)
         self.assertIn("https://itunes.apple.com/lookup?id=672615828&country=us", sources)
+
+
+    def test_surefox_provider_defaults_are_not_device_observations(self):
+        row = self.rows["surefox"]
+        self.assertIn("active provider unverified", row["engine"])
+        self.assertIn("Android 10+", row["engine"])
+        self.assertTrue(any(url.endswith("/webview-providers.md") for url in row["details"]["sources"]))
+        android = [v for v in row["details"]["variants"] if "Android" in v["platforms"]]
+        self.assertEqual([v["engine"] for v in android], ["Android WebView"])
