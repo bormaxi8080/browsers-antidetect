@@ -1470,3 +1470,20 @@ test("screenshot filters, local marks and comparison distinguish the two Screens
   await page.goto("./#resource/screenshotapi-to?section=technical")
   await expect(page.locator(".panel")).toContainText("Change detection")
 })
+
+test("visual extraction exercise preserves list membership before URL deduplication", async ({page}) => {
+  await page.goto("./guide/extraction/web-data/")
+  const guide = page.locator("article")
+  const expected = await guide.locator("table").last().locator("tbody tr").evaluateAll(rows =>
+    rows.map(row => Array.from(row.cells).slice(1).map(cell => Number(cell.innerText))))
+  expect(expected).toEqual([[13,12],[110,109]])
+  await guide.getByRole("link", {name:"synthetic bookmark page"}).click()
+  for (const [count, unique] of expected) {
+    const rows = await page.locator("ol a").evaluateAll(links =>
+      links.map(link => ({list:link.closest("ol").id, url:link.href})))
+    expect(rows).toHaveLength(count)
+    expect(new Set(rows.map(r => r.url)).size).toBe(unique)
+    expect(rows.filter(r => r.url.endsWith("/007")).map(r => r.list)).toEqual(["browsers","reading"])
+    if (count === 13) await page.getByRole("button", {name:"Show 97 more"}).click()
+  }
+})

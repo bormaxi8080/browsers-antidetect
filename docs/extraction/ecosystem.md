@@ -2,6 +2,8 @@
 
 A crawler finds pages. A renderer constructs a page state. A parser identifies fields. A workflow service can schedule the whole process. Several projects span more than one role, so evaluate them against the output you actually need.
 
+[Compare visual tasks and web data APIs](web-data.md) and check row coverage on a synthetic page.
+
 ## Where each tool fits
 
 | Task | Candidates and sources | What to verify |

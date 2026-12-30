@@ -73,6 +73,7 @@ nav:
       - Updates and maintenance: browsers/update-maintenance.md
   - Web intelligence:
       - Scraping ecosystem: extraction/ecosystem.md
+      - Visual extraction and web data APIs: extraction/web-data.md
       - Research extensions: research/extensions.md
       - Web archiving: preservation/archiving.md
       - Screenshots and rendering: preservation/screenshots.md
