@@ -4,6 +4,13 @@
 
 See the [source metadata](../../data/discovery/crawlroute.json) and [decision rules](../../scripts/discovery/README.md). All matches require review. No products are imported.
 
+## Reviewed coverage (2)
+
+| Resource | Category | Display domain | Catalog IDs | Evidence |
+| --- | --- | --- | --- | --- |
+| Mozilla Readability | parse | github.com | readability | Mozilla library reviewed against https://github.com/mozilla/readability |
+| Selenium | browser | selenium.dev | selenium-webdriver | WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/ |
+
 ## Likely duplicates (17)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
@@ -26,12 +33,10 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Thunderbit | platform | thunderbit.com | thunderbit | name/id + domain |
 | [Trafilatura](https://crawlroute.com/tools/trafilatura/) | parse | trafilatura.readthedocs.io | trafilatura | name/id + domain + repository |
 
-## Ambiguous matches (2)
+## Ambiguous matches (0)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
-| Mozilla Readability | parse | github.com | readability | readability (name/id) |
-| Selenium | browser | selenium.dev | selenium-webdriver | selenium-webdriver (domain) |
 
 ## Related resources (7)
 

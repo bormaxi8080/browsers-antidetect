@@ -76,3 +76,10 @@ class DiscoveryTests(unittest.TestCase):
                                     for url in card["references"]))
         for path, expected in review.outputs().items():
             self.assertEqual(path.read_text(), expected, path.name)
+
+    def test_reviewed_scope_requires_same_identity(self):
+        for key, (name, domain, target, url) in review.COVERED.items():
+            card = dict(id=key, name=name, domain=domain)
+            records = {target: dict(self.row, website=url)}
+            self.assertEqual(review.compare(card, records)[:2], ("covered", [target]))
+            self.assertNotEqual(review.compare(dict(card, domain="example.org"), records)[0], "covered")

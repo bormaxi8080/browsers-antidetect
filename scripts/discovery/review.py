@@ -12,6 +12,11 @@ from .crawlroute import BASE, SLUG
 DATA = ROOT / "data/discovery"
 REPORT = ROOT / "reports/discovery/crawlroute.md"
 SHARED = {"github.com", "gitlab.com", "pypi.org", "npmjs.com", "developer.mozilla.org"}
+# Only apply a manual decision while both the source identity and target match.
+COVERED = {
+    "readability": ("Mozilla Readability", "github.com", "readability", "https://github.com/mozilla/readability"),
+    "selenium": ("Selenium", "selenium.dev", "selenium-webdriver", "https://www.selenium.dev/documentation/webdriver/"),
+}
 RELATED = {
     "browserbase": ("browserbase-mcp-example", "Platform versus MCP example"),
     "browser-use": ("browser-harness", "Agent versus browser harness"),
@@ -40,6 +45,11 @@ def repo(url):
 
 def compare(card, records):
     key = card["id"]
+    if key in COVERED:
+        name, domain, target, source = COVERED[key]
+        if (card["name"], card["domain"]) == (name, domain) and records.get(target, {}).get("website") == source:
+            scope = "WebDriver scope" if key == "selenium" else "Mozilla library"
+            return "covered", [target], f"{scope} reviewed against {source}"
     if key in RELATED:
         target, reason = RELATED[key]
         if target not in records:
@@ -93,7 +103,7 @@ def report(snapshot, rows):
              "", "See the [source metadata](../../data/discovery/crawlroute.json) and "
              "[decision rules](../../scripts/discovery/README.md). "
              "All matches require review. No products are imported.", ""]
-    for status, title in [("likely", "Likely duplicates"), ("review", "Ambiguous matches"),
+    for status, title in [("covered", "Reviewed coverage"), ("likely", "Likely duplicates"), ("review", "Ambiguous matches"),
                           ("related", "Related resources"), ("candidate", "Unmatched candidates")]:
         lines.extend([f"## {title} ({counts[status]})", "",
                       "| Resource | Category | Display domain | Catalog IDs | Evidence |",

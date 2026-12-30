@@ -401,11 +401,11 @@
   },
   {
     "id": "readability",
-    "status": "review",
+    "status": "covered",
     "targets": [
       "readability"
     ],
-    "reason": "readability (name/id)"
+    "reason": "Mozilla library reviewed against https://github.com/mozilla/readability"
   },
   {
     "id": "remote-browser",
@@ -555,11 +555,11 @@
   },
   {
     "id": "selenium",
-    "status": "review",
+    "status": "covered",
     "targets": [
       "selenium-webdriver"
     ],
-    "reason": "selenium-webdriver (domain)"
+    "reason": "WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/"
   },
   {
     "id": "skyvern",
