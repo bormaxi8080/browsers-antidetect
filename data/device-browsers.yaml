@@ -2947,6 +2947,7 @@
     - https://arquivo.pt/noFrame/replay/20210101092636id_/https://m.kioware.com/
     - https://arquivo.pt/noFrame/replay/20200416221355id_/https://www.kioware.com/news.rss
     - https://arquivo.pt/noFrame/replay/20220501194935id_/https://m.kioware.com/Windows/Version_History
+    - https://arquivo.pt/noFrame/replay/20191011094126id_/https://www.kioware.com/
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app

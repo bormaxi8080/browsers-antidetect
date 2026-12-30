@@ -743,6 +743,17 @@ The [July 2015 policy](https://www.kioware.com/original_kioware_for_windows_now_
 
 The archive links identify historical documents. No executable was recovered or run.
 
+#### Finding the original Lite manual
+
+The [October 2019 vendor homepage](https://arquivo.pt/noFrame/replay/20191011094126id_/https://www.kioware.com/) linked **User Guides** to `www.kioware.com/docs.aspx`. The [legacy Lite FAQ](https://sales.kioware.com/faqs.aspx?id=2144795532) preserves two more precise addresses. The table records historical paths for archive searches.
+
+| Help topic | Original path on www.kioware.com |
+| --- | --- |
+| Browser emulation | `/docs/kwl/?u=ConfigBrowserTab.html--browserEmulationMode` |
+| Session-end browser cleanup | `/docs/kwl/?u=ConfigAttractTab.html--sessionEndBrowser` |
+
+On December 30, 2026, searches of [Arquivo.pt’s KioWare index](https://arquivo.pt/wayback/cdx?url=kioware.com&matchType=domain&output=json) and exact URL histories returned no copy of those help pages. Among 4,742 indexed records reviewed, no successful capture identified a Classic installer by an EXE, MSI or ZIP extension. This check cannot exclude files behind forms, on other hosts or under extensionless URLs. The surviving links do not identify a manual revision or a default setting.
+
 #### Annual coverage and retirement
 
 The [2016 renewal instructions](https://www.kioware.com/renew-kioware-support/) set the annual renewal date to the anniversary of the first purchase. The account’s maintenance status shows the actual contract end date separately. [Annual coverage](https://account.kioware.com/supportrenewal.aspx) included technical assistance and upgrade access. The December 2017 announcement required current coverage for upgrades.

@@ -433,3 +433,15 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("Final builds are unconfirmed", details["summary"])
         for capture in ("20200416221355", "20210101092636", "20220501194935"):
             self.assertTrue(any(f"replay/{capture}id_/" in url for url in details["sources"]))
+
+    def test_kioware_archive_leads_stay_out_of_release_data(self):
+        row = self.rows["kioware-classic"]
+        todo = (catalog.ROOT / "TODO.md").read_text()
+        for version, page in (("7.2.1", 27), ("7.7.0", 21)):
+            self.assertNotIn(version, str(row))
+            self.assertIn(f"#page={page}) lists Lite {version}", todo)
+        guide = (catalog.ROOT / "docs/browsers/device-browsers.md").read_text()
+        self.assertIn("ConfigBrowserTab.html--browserEmulationMode", guide)
+        self.assertIn("ConfigAttractTab.html--sessionEndBrowser", guide)
+        self.assertIn("https://arquivo.pt/noFrame/replay/20191011094126id_/https://www.kioware.com/",
+                      row["details"]["sources"])

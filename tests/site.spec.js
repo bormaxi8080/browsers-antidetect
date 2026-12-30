@@ -1302,3 +1302,11 @@ test("Classic order form does not establish the Lite build", async ({page}) => {
   await expect(page.locator("main")).toContainText("without build numbers")
   await expect(page.locator("main")).toContainText("Final builds are unconfirmed")
 })
+
+test("Classic comparison excludes unconfirmed exam requirements", async ({page}) => {
+  await page.goto("./#compare?ids=kioware-classic,kioware")
+  const table = page.locator("table")
+  await expect(table).toContainText("7.5.0 for Classic Lite")
+  await expect(table).not.toContainText("7.7.0")
+  await expect(table).not.toContainText("7.2.1")
+})

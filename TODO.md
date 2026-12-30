@@ -68,6 +68,12 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [x] Disambiguate the Android Lite reference in the 2017 announcement and check the annual support renewal rule.
 - [x] Trace Arquivo.pt’s 2020 vendor feed, 2021 Classic order form and 2022 mobile redirect. Distinguish the mobile 404 from the www download category.
 - [ ] Recover a dated capture of the www KWClassic download page and its actual file links. Keep the original hostname and query parameters.
+- [x] Identify the legacy Lite help paths from the archived guide index link and vendor FAQ. Record archive coverage in the [guide](docs/browsers/device-browsers.md#finding-the-original-lite-manual).
+- [ ] Retry Wayback Machine after HTTP 429 and Common Crawl after index timeouts. Check the original www host, preserving the Lite help queries and KWClassic download category. Verify edition, version, publisher signature and digest before treating any recovered installer as a release.
+- [ ] Corroborate two Dutch IFV exam requirements with vendor records. The documents list minimum workstation requirements, not release or installation records. Neither resolves Lite 7.6.0.
+    - [IFV 2019, p. 27, item 11](https://arquivo.pt/noFrame/replay/20210224011701id_/https://ifv.nl/examens/documents/20190805-uitvoeringregeling-accreditatie.pdf#page=27) lists Lite 7.2.1 alongside Windows 7 and IE9. PDF SHA-256 `61a9a1ffa5a955c05557a8ebf4e1e2273c224a3b401ce21348832119233744a7`.
+    - [IFV 2020, p. 21, item 11](https://arquivo.pt/noFrame/replay/20210224011616id_/https://ifv.nl/examens/documents/202007-uitv-reg-accreditatie-brandweeronderwijs.pdf#page=21) lists Lite 7.7.0 alongside Windows 10 and IE11. Check for a local label or transcription error. PDF SHA-256 `095275c7da7ab1ba6deed71ff988240c62405d866f83ef5c083419e0757ca60f`.
+    - [IFV 2021, p. 21, item 11](https://arquivo.pt/noFrame/replay/20210911140544id_/https://ifv.nl/examens/documents/202105-uitvoeringsregeling-accreditatie-brwonderwijs.pdf#page=21) recommends a Chromium-based KioWare option without a Classic version.
 - [ ] Find a Windows Lite 7.6.0 release record or identified Lite installer. The trade reprint repeats the joint Android and Windows notice.
 - [ ] Confirm the final installer build and product support cutoff for each Classic edition. A customer contract expiry cannot establish retirement.
 - [x] Separate historical cache options, session duration and attract screen behavior from Classic factory settings.
