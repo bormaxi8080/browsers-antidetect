@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.72.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.72.0) · 2026-12-30
+
+- Explain Classic 7.7.0 idle timers, session-end redirects, print queue limits and configuration resets for Lite, Basic and Full.
+
 ## [1.71.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.71.0) · 2026-12-30
 
 - Distinguish optional annual Classic client support, the Lite purchase window and separate Full management coverage.

@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for Lite, Basic and Full.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. A maximum of zero leaves a configured inactivity timer active. Queue cleanup targets the default printer and can miss locked jobs. Classic 7.x defaults remain unverified for Lite, Basic and Full.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -813,11 +813,26 @@ The archived January 2020 and September 2021 annual policies say that later purc
 
 #### Classic session cleanup evidence
 
-**Cache and cookies.** All the linked session chapters describe the same dependency. Enabling cache removal also removes cookies, even when the cookie checkbox is clear. Cache rules can retain media or target HTTPS content. The print queue and session-end URL have separate controls. The manuals warn that a job already sent to a printer may survive queue cleanup.
+**Cache and cookies.** All the linked session chapters describe the same dependency. Enabling cache removal also removes cookies, even when the cookie checkbox is clear. Cache rules can retain media or target HTTPS content. The print queue and session-end URL have separate controls. The Windows spooler option targets the default printer. Jobs locked by the spooler or already sent to the printer may survive. Ending a session immediately after submitting a job can also cancel a wanted printout.
 
 **Illustrations and defaults.** The [Lite example](https://account.kioware.com/documentation/windowsclassic/kwl/7.7.0/pages/attractTab.png) shows a 120-second inactivity timer, no maximum duration and unchecked cache and cookie boxes. The [Basic/Full example](https://account.kioware.com/documentation/windowsclassic/kwf/7.7.0/pages/attractTab.png) shows a disabled inactivity control, a 10,000-second maximum and a checked cache box with the cookie box unchecked. Under the documented rule, that second configuration still clears cookies. The illustrations recur across versions and do not establish factory settings.
 
 The [IE-based Lite FAQ](https://sales.kioware.com/faqs.aspx?id=2144795532) references clearing cache and cookies. The [2011 session-end guidance](https://www.kioware.com/security-features-for-self-service-deployments/) describes returning to the attract screen, clearing cache, cookies and the print queue, and optionally visiting a cleanup URL. It predates the Classic name. Neither source specifies the factory settings for 7.5.0 or 7.6.0.
+
+#### Session timers and reset behavior
+
+The [Lite session chapter](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.7.0&t=2) and [shared Basic and Full chapter](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.7.0&t=4) describe these controls for Windows Classic 7.7.0.
+
+| Control | Effect in Lite, Basic and Full |
+| --- | --- |
+| Max Session Time | Zero removes the total time limit. A configured inactivity timer can still end the session. |
+| Activate Timer | The idle timeout works without attract screens. In that configuration the kiosk returns to the start page. Operators can set different timeouts for individual pages. |
+| Use Session End URL | Loading this page clears screen session variables. Operators can set the display duration and prevent user input from interrupting it. The manuals do not promise that visiting the page invalidates a remote login. |
+| Reset Volume | Restores the configured system volume independently of browser cleanup. |
+
+The shared Basic and Full chapter also describes **Session End Devices**, including paper retraction on compatible printers. This physical action is separate from deleting a queued job. The shared example does not establish which devices each license supports.
+
+The [Lite File menu](https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=2) and [Basic and Full File menu](https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=4) describe **Reset to Defaults** as starting a clean configuration in the configuration tool. Both distinguish saving kiosk settings from saving an XML file. Neither lists the resulting checkbox values. A configuration reset and the cleanup performed after a visitor leaves are separate operations.
 
 #### Factory settings by Classic edition
 

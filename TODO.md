@@ -88,7 +88,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Lite 7.5.0 — verify which cache and cookie options were enabled by default.
 - [ ] Basic 7.6.0 — find a factory settings record for cache and cookie removal and exceptions, independent of Lite.
 - [ ] Full 7.6.0 — verify initial cache and cookie settings before any management policy or imported configuration.
-- [ ] For each edition, verify the maximum session duration, inactivity timer, print queue and session-end URL from a matching manual or clean configuration. Keep runtime retention tests separate.
+- [x] Compare [7.7.0 session controls](docs/browsers/device-browsers.md#session-timers-and-reset-behavior) across the Lite and shared Basic/Full manuals, including timer interactions, session-end redirects and default printer limitations.
+- [ ] Find edition-specific initial values for duration, inactivity, print queue and session-end URL. Verify Basic and Full device entitlements separately. Keep runtime retention and server logout tests separate from documentation review.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.

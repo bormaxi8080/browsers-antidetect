@@ -512,3 +512,16 @@ class DeviceBrowserTests(unittest.TestCase):
             self.assertEqual(years, {"2018", "2021"})
         for faq in ("-2060584041", "-576862307"):
             self.assertIn(f"https://account.kioware.com/faqs.aspx?id={faq}", details["sources"])
+
+    def test_classic_cleanup_controls_and_reset_evidence(self):
+        details = self.rows["kioware-classic"]["details"]
+        guide = (catalog.ROOT / "docs/browsers/device-browsers.md").read_text()
+        for edition in (2, 4):
+            for chapter in ("configattracttab", "configfilemenu"):
+                url = f"https://account.kioware.com/docs.aspx?u={chapter}.html&p=1&v=7.7.0&t={edition}"
+                self.assertIn(url, details["sources"])
+                self.assertIn(url, guide)
+        self.assertIn("inactivity timer active", details["sessionControl"])
+        self.assertIn("default printer", details["sessionControl"])
+        for name in ("Lite", "Basic", "Full"):
+            self.assertIn(f"| {name} 7.7.0 | Unverified | Unverified |", guide)

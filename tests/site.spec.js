@@ -1334,3 +1334,11 @@ test("Classic client support is scoped to the historical editions", async ({page
   await expect(main.locator("h1")).toContainText("KioWare")
   await expect(main).not.toContainText("optional annual client support")
 })
+
+test("Classic distinguishes idle timeout and print limits from defaults", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  const main = page.locator("main")
+  await expect(main).toContainText("A maximum of zero leaves a configured inactivity timer active")
+  await expect(main).toContainText("default printer and can miss locked jobs")
+  await expect(main).toContainText("defaults remain unverified for Lite, Basic and Full")
+})

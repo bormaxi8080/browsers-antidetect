@@ -2960,11 +2960,13 @@
     - https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.5.0&t=2
     - https://account.kioware.com/faqs.aspx?id=-576862307
     - https://account.kioware.com/faqs.aspx?id=-2060584041
+    - https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=2
+    - https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=4
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app
-    sessionControl: The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. Classic 7.x defaults remain unverified for
-      Lite, Basic and Full.
+    sessionControl: The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. A maximum of zero leaves a configured inactivity
+      timer active. Queue cleanup targets the default printer and can miss locked jobs. Classic 7.x defaults remain unverified for Lite, Basic and Full.
     lifecycle:
     - Historical
     supportSource: https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/
