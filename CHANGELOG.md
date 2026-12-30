@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.96.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.96.0) · 2026-12-30
+
+- Grow to 490 resources with 60 automation and AI entries and 25 cloud browser and infrastructure entries. Add 26 local marks with provenance, including eight parent or provider marks.
+- Compare 89 documented configurations across 85 resources. Follow interface links, filter by execution and interface together, and export configurations through the API, JSON and CSV.
+
 ## [1.95.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.95.0) · 2026-12-30
 
 - Add 30 [extensions](docs/research/extensions.md) and original icons across ten tasks. The 464 records include 41 extensions with package evidence, a discovery directory and a historical plug-in.

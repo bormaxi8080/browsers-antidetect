@@ -4,16 +4,18 @@
 
 See the [source metadata](../../data/discovery/crawlroute.json) and [decision rules](../../scripts/discovery/README.md). All matches require review. No products are imported.
 
-## Reviewed coverage (4)
+## Reviewed coverage (6)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
 | [Context.dev](https://crawlroute.com/tools/context-dev/) | api | context.dev | context-dev | Hosted service reviewed against https://www.context.dev/ |
+| [Playwright](https://crawlroute.com/tools/playwright/) | browser | playwright.dev | playwright | Framework reviewed against https://playwright.dev/docs/browsers |
+| Playwright Python documentation | learn | playwright.dev | playwright-python | Python binding reviewed against https://github.com/microsoft/playwright-python |
 | Mozilla Readability | parse | github.com | readability | Mozilla library reviewed against https://github.com/mozilla/readability |
 | ScrapeGraphAI | api | scrapegraphai.com | scrapegraphai-api | Hosted service reviewed against https://scrapegraphai.com/ |
 | Selenium | browser | selenium.dev | selenium-webdriver | WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/ |
 
-## Likely duplicates (78)
+## Likely duplicates (77)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
@@ -62,7 +64,6 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Olostep | api | olostep.com | olostep | name/id + domain |
 | Parse | api | parse.bot | parse-bot | name/id + domain |
 | ParseHub | platform | parsehub.com | parsehub | name/id + domain |
-| [Playwright](https://crawlroute.com/tools/playwright/) | browser | playwright.dev | playwright | name/id + domain + repository |
 | Puppeteer | browser | pptr.dev | puppeteer | name/id + domain |
 | Remote Browser | browser | remote-browser.dev | remote-browser | name/id + domain |
 | Requests | http | requests.readthedocs.io | requests | name/id + domain |
@@ -108,11 +109,10 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | scrapy-redis | framework | github.com | scrapy-redis | scrapy-redis (name/id) |
 | selectolax | parse | github.com | selectolax | selectolax (name/id) |
 
-## Related resources (2)
+## Related resources (1)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
-| Playwright Python documentation | learn | playwright.dev | playwright | Language documentation |
 | Scrapy Getting Started Tutorial | learn | docs.scrapy.org | scrapy | Tutorial |
 
 ## Field guide references (3)

@@ -56,3 +56,9 @@ These rows cover selected documented configurations. Verify the exact client ver
 | [Playwright for Python](https://github.com/microsoft/playwright-python) | Chromium, Firefox and WebKit | Python, Playwright | Local |
 | [PuppeteerSharp](https://github.com/hardkoded/puppeteer-sharp) | Chrome | .NET | Local |
 | [Vitest Browser Mode](https://vitest.dev/guide/browser/) | Playwright and WebdriverIO providers | JavaScript | Local |
+
+## Choosing an execution model
+
+Start with a browser target and a documented client. For example, [Playwright for Python](https://github.com/microsoft/playwright-python) is a binding. [BrowserCat](https://www.browsercat.com/docs) supplies managed sessions. [Moon](https://aerokube.com/moon/latest/) runs on a cluster managed by the operator. Their release schedules and support boundaries differ.
+
+[Compare all three](https://browsers.osintech.dev/#compare?ids=playwright-python,browsercat,moon). For repeatable results record the client and browser versions, endpoint type, session lifetime and artifact policy. An open source client license says nothing about hosted service terms.

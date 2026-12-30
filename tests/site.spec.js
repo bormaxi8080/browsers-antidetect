@@ -1369,15 +1369,18 @@ test("CrawlRoute review links to the versioned queue outside the catalog", async
 test("cloud infrastructure cards and details keep the same local marks", async ({page}) => {
   const ids = ["browserbase","anchor-browser","browsercloud","steel","kernel","adscrawl","remote-browser","lexmount-browser","headlessbrowserapi","stealthbrowser","surfsky","scrapeless"]
   const seen = new Set()
-  for (const number of [1, 2]) {
+  const catalog = await (await page.request.get("./downloads/catalog.json")).json()
+  const cloudIds = catalog.records.filter(r => r.group === "cloud-browsers").map(r => r.id)
+  for (let number = 1; number <= Math.ceil(cloudIds.length / 12); number++) {
     await page.goto("./#catalog?group=cloud-browsers&page=" + number)
     const images = page.locator(".card img.mark")
-    await expect(images).toHaveCount(number === 1 ? 12 : 7)
+    await expect(images).toHaveCount(Math.min(12, cloudIds.length - (number - 1) * 12))
     for (const image of await images.all()) {
       await image.evaluate(el => el.decode())
       seen.add(await image.getAttribute("data-mark"))
     }
   }
+  expect(seen).toEqual(new Set(cloudIds))
   for (const id of ids) {
     expect(seen.has(id)).toBe(true)
     await page.goto("./#resource/" + id)
@@ -1679,7 +1682,8 @@ test("use case counts respect filters and profiles link back to full scenarios",
   await picker.locator("summary").click()
   await expect(picker.locator("a")).toHaveCount(10)
   const cloud = picker.getByRole("link",{name:/Run remote browsers/})
-  await expect(cloud).toContainText("19")
+  const catalog = await (await page.request.get("./downloads/catalog.json")).json()
+  await expect(cloud).toContainText(String(catalog.records.filter(r => r.group === "cloud-browsers").length))
   await cloud.click()
   await expect(page).toHaveURL(/group=cloud-browsers&useCase=cloud$/)
   await page.locator('[data-act="filter"]').click()

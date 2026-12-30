@@ -446,19 +446,19 @@
   },
   {
     "id": "playwright",
-    "status": "likely",
+    "status": "covered",
     "targets": [
       "playwright"
     ],
-    "reason": "name/id + domain + repository"
+    "reason": "Framework reviewed against https://playwright.dev/docs/browsers"
   },
   {
     "id": "playwright-python",
-    "status": "related",
+    "status": "covered",
     "targets": [
-      "playwright"
+      "playwright-python"
     ],
-    "reason": "Language documentation"
+    "reason": "Python binding reviewed against https://github.com/microsoft/playwright-python"
   },
   {
     "id": "puppeteer",

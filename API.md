@@ -147,3 +147,7 @@ The snapshots array lists dated checkpoints available under downloads/channel-ar
 ## Extension packages
 
 The optional `extensionPackages` map in [product JSON](https://browsers.osintech.dev/api/v1/products/single-file.json), catalog JSON and the matching CSV column is keyed by Chrome or Firefox. Each entry includes distribution, listing, identifier, version, manifest number, package SHA-256, review date and four permission arrays. Firefox Add-ons entries also have a slug. Publisher and policy can be null. Missing hosts have no reviewed snapshot. Empty arrays describe the selected manifest fields only.
+
+## Automation configurations
+
+[Moon product JSON](https://browsers.osintech.dev/api/v1/products/moon.json) illustrates the optional `automationConfigs` array, also available in catalog JSON and serialized in the corresponding CSV field. Each object contains `deployment`, `compatibility`, `interfaces`, `source` and `reviewed`. Match multiple properties within the same object. Interfaces include programming languages, client libraries, protocols and human interfaces. A missing combination means it was not recorded. License and repository scope remain product fields.

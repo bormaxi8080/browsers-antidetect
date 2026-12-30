@@ -190,3 +190,9 @@ Use the [BSD filter](https://browsers.osintech.dev/#catalog?group=browsers&platf
 [Browse extensions](https://browsers.osintech.dev/#catalog?group=extensions) or [filter Firefox MV3](https://browsers.osintech.dev/#catalog?group=extensions&host=Firefox&manifest=MV3). Search by Chrome ID, Firefox GUID or listing slug. Compare up to four products. For a single product, open the technical section to see its editions side by side.
 
 [SingleFile](https://browsers.osintech.dev/#resource/single-file?section=technical) shows why package version alone is ambiguous. Both reviewed builds are 1.52.0. Chrome MV3 declares identity as optional while Firefox MV2 declares it as required. See the [extension review method](docs/research/extensions.md#reading-package-evidence).
+
+## Automation, AI and cloud infrastructure
+
+[Compare a local binding, a hosted browser and a cluster](https://browsers.osintech.dev/#compare?ids=playwright-python,browsercat,moon). The compatibility row keeps each execution model beside its targets and interfaces. Open a technical profile and follow an interface to filter the catalog. [Hosted Playwright](https://browsers.osintech.dev/#catalog?execution=Hosted&interface=Playwright) requires both attributes in one documented configuration.
+
+Local identifies the client or browser running on the user's machine. It can still call a remote model. Self-hosted refers to a service managed by the operator. Hosted means provider infrastructure. Specification, Reference and Historical distinguish documentation and past implementations from deployment options. The catalog describes selected configurations and makes no guarantee of interoperability, pricing or service availability.

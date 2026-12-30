@@ -14,6 +14,9 @@ REPORT = ROOT / "reports/discovery/crawlroute.md"
 SHARED = {"github.com", "gitlab.com", "pypi.org", "npmjs.com", "developer.mozilla.org"}
 # Only apply a manual decision while both the source identity and target match.
 COVERED = {
+    "playwright": ("Playwright", "playwright.dev", "playwright", "https://playwright.dev/docs/browsers"),
+    "playwright-python": ("Playwright Python documentation", "playwright.dev", "playwright-python",
+                          "https://github.com/microsoft/playwright-python"),
     "context-dev": ("Context.dev", "context.dev", "context-dev", "https://www.context.dev/"),
     "scrapegraphai": ("ScrapeGraphAI", "scrapegraphai.com", "scrapegraphai-api", "https://scrapegraphai.com/"),
     "readability": ("Mozilla Readability", "github.com", "readability", "https://github.com/mozilla/readability"),
@@ -28,7 +31,6 @@ GUIDE_PATH = "docs/extraction/http-data.md#when-a-page-needs-more-work"
 RELATED = {
     "context-dev": ("blood-browser", "Service versus browser project"),
     "scrapegraphai": ("scrapegraphai", "Hosted API versus library"),
-    "playwright-python": ("playwright", "Language documentation"),
     "scrapy-tutorial": ("scrapy", "Tutorial"),
 }
 
@@ -56,7 +58,8 @@ def compare(card, records):
     if key in COVERED:
         name, domain, target, source = COVERED[key]
         if (card["name"], card["domain"]) == (name, domain) and records.get(target, {}).get("website") == source:
-            scope = {"selenium": "WebDriver scope", "readability": "Mozilla library"}.get(key, "Hosted service")
+            scope = {"playwright": "Framework", "playwright-python": "Python binding",
+                     "selenium": "WebDriver scope", "readability": "Mozilla library"}.get(key, "Hosted service")
             return "covered", [target], f"{scope} reviewed against {source}"
     if key in RELATED and (key not in COVERED or COVERED[key][2] not in records):
         target, reason = RELATED[key]
