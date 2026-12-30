@@ -426,3 +426,10 @@ class DeviceBrowserTests(unittest.TestCase):
             url = f"https://www.kioware.com/{path}/"
             self.assertIn(url, details["sources"])
             self.assertIn(url, section)
+
+    def test_kioware_archived_order_form_cannot_identify_a_build(self):
+        details = self.rows["kioware-classic"]["details"]
+        self.assertIn("without build numbers", details["summary"])
+        self.assertIn("Final builds are unconfirmed", details["summary"])
+        for capture in ("20200416221355", "20210101092636", "20220501194935"):
+            self.assertTrue(any(f"replay/{capture}id_/" in url for url in details["sources"]))

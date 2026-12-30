@@ -66,6 +66,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Find a dated vendor policy for assistance under existing Classic Android contracts. Keep the Windows 2030 deadline separate.
 - [x] Trace Classic 7.4.0 through 7.6.0 announcements, the IE support policy and historical session-end options.
 - [x] Disambiguate the Android Lite reference in the 2017 announcement and check the annual support renewal rule.
+- [x] Trace Arquivo.pt’s 2020 vendor feed, 2021 Classic order form and 2022 mobile redirect. Distinguish the mobile 404 from the www download category.
+- [ ] Recover a dated capture of the www KWClassic download page and its actual file links. Keep the original hostname and query parameters.
 - [ ] Find a Windows Lite 7.6.0 release record or identified Lite installer. The trade reprint repeats the joint Android and Windows notice.
 - [ ] Confirm the final installer build and product support cutoff for each Classic edition. A customer contract expiry cannot establish retirement.
 - [x] Separate historical cache options, session duration and attract screen behavior from Classic factory settings.

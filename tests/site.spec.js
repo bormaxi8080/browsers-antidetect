@@ -1296,3 +1296,9 @@ test("KioWare historical options are separate from Classic factory values", asyn
   await expect(page.locator("main h1")).toContainText("KioWare")
   await expect(main).not.toContainText("Historical Lite 6.3.0")
 })
+
+test("Classic order form does not establish the Lite build", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  await expect(page.locator("main")).toContainText("without build numbers")
+  await expect(page.locator("main")).toContainText("Final builds are unconfirmed")
+})

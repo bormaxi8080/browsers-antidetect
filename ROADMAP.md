@@ -94,3 +94,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.62.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.62.0) | Embedded & Device Browsers | Trace KioWare Classic releases by edition and distinguish historical cleanup options from verified defaults. |
 | [1.63.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.63.0) | Embedded & Device Browsers | Clarify the scope of the KioWare 7.6.0 announcement and distinguish annual coverage from product retirement. |
 | [1.64.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.64.0) | Embedded & Device Browsers | Document KioWare cleanup evidence by edition and distinguish session limits, attract screens and cache rules. |
+| [1.65.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.65.0) | Embedded & Device Browsers | Trace the archived KioWare Classic download category and distinguish edition listings from installer evidence. |

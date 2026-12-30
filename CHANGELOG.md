@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.65.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.65.0) · 2026-12-30
+
+- Trace the archived KioWare Classic download category and distinguish edition listings from installer evidence.
+
 ## [1.64.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.64.0) · 2026-12-30
 
 - Document KioWare cleanup evidence by edition and distinguish session limits, attract screens and cache rules.

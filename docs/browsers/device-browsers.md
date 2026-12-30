@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client. Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported a session time limit.
+An archived 2021 KioWare order form lists Classic Lite, Basic and Full without build numbers. The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client. Classic 7.x defaults remain unverified for Lite, Basic and Full. The IE-based Lite FAQ documents cache and cookie clearing. Historical Lite 6.3.0 offered selective cache removal. Lite and Basic 6.5.0 supported a session time limit.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -731,6 +731,17 @@ The latest releases identified by edition in vendor notices are 7.5.0 for Classi
 The [current version history](https://www.kioware.com/support/kioware-version-history/) does not establish a final installer build for any Classic edition. These are the latest edition-specific notices found in this review. A later maintenance build could exist.
 
 The [July 2015 policy](https://www.kioware.com/original_kioware_for_windows_now_kioware_classic/) linked Classic maintenance to Internet Explorer support. [KioWare’s IE guidance](https://www.kioware.com/news_about_internet_explorer_end_of_support/) identifies 7.1.0 as the first Classic release supporting IE11. [Microsoft’s June 15, 2022 deadline](https://learn.microsoft.com/en-us/lifecycle/announcements/internet-explorer-11-end-of-support) concerned the IE11 desktop app on certain Windows versions. It cannot establish a single end date for KioWare Classic or an individual support agreement.
+
+#### Archived Classic download records
+
+| Capture (UTC) | Evidence | Limitation |
+| --- | --- | --- |
+| [April 16, 2020 · vendor RSS](https://arquivo.pt/noFrame/replay/20200416221355id_/https://www.kioware.com/news.rss) | Item 307 reports Classic for Windows 7.6.0. Item 287 reports 7.5.0. | The short descriptions omit edition names. These dates identify captures, not releases. |
+| [January 1, 2021 · mobile homepage](https://arquivo.pt/noFrame/replay/20210101092636id_/https://m.kioware.com/) | The order form lists Windows Classic Lite, Basic and Full. The Classic link uses `www.kioware.com/download.aspx?m=Download&cat=KWClassic`. | The form contains no build numbers. This is a download category, not an installer. |
+| [May 1, 2022 · mobile site index](https://arquivo.pt/wayback/cdx?url=m.kioware.com&matchType=host&output=json) | At 19:49:11 the **mobile** host returned HTTP 404 for the KWClassic path. At 19:49:39 its Classic history redirected to `/windows/Version_History` (HTTP 301). | The mobile 404 says nothing about the original **www** link. Neither response establishes a retirement date. |
+| [May 1, 2022 · Windows history](https://arquivo.pt/noFrame/replay/20220501194935id_/https://m.kioware.com/Windows/Version_History) | The destination describes importing Classic XML settings into the newer Windows client. | The importer entry supplies no Classic installer version or factory settings. |
+
+The archive links identify historical documents. No executable was recovered or run.
 
 #### Annual coverage and retirement
 

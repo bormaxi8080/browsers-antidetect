@@ -2913,8 +2913,8 @@
   inventory: []
   details:
     publisher: Analytical Design Solutions, Inc.
-    summary: The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full. The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed.
-      KioWare for Windows 8.0 introduced a separate Chromium client.
+    summary: An archived 2021 KioWare order form lists Classic Lite, Basic and Full without build numbers. The latest releases identified by edition in vendor notices are 7.5.0 for Classic Lite and 7.6.0 for Basic and Full.
+      The Lite reference in the 2017 announcement concerns Android 3.14. Final builds are unconfirmed. KioWare for Windows 8.0 introduced a separate Chromium client.
     channels:
     - Classic Lite
     - Classic Basic
@@ -2944,6 +2944,9 @@
     - https://www.kioware.com/kioware_kiosk_basic_version_650_released/
     - https://www.kioware.com/attract-screens-on-your-kiosk/
     - https://sales.kioware.com/docs.aspx?p=3&t=4&u=configtool.html&v=8.38#KWCLSettImport
+    - https://arquivo.pt/noFrame/replay/20210101092636id_/https://m.kioware.com/
+    - https://arquivo.pt/noFrame/replay/20200416221355id_/https://www.kioware.com/news.rss
+    - https://arquivo.pt/noFrame/replay/20220501194935id_/https://m.kioware.com/Windows/Version_History
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app
