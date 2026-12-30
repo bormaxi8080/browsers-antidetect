@@ -34,3 +34,25 @@ For the exercise, a test passes when it reaches the displayed state and checks t
 [Linked Helper](https://www.linkedhelper.com/) is a desktop application for LinkedIn outreach. It combines invitations and follow-ups with [contact management](https://www.linkedhelper.com/features/contact-management-crm) and [CSV export](https://www.linkedhelper.com/features/data-export). The [Linked Helper 2 downloads](https://www.linkedhelper.com/downloads) cover Windows, macOS and Linux, including Ubuntu.
 
 When reviewing an authorized export, distinguish fields supplied by LinkedIn from notes and tags added in the CRM. Record the export date and field selection. Use synthetic contacts in shared examples.
+
+## Additional integration choices
+
+These rows cover selected documented configurations. Verify the exact client version, provider and deployment before comparing results.
+
+| Product | Compatibility | Interface | Deployment |
+| --- | --- | --- | --- |
+| [Cypress](https://github.com/cypress-io/cypress) | Chrome, Edge and Firefox | JavaScript | Local |
+| [WebdriverIO](https://github.com/webdriverio/webdriverio) | WebDriver browsers | WebDriver | Local |
+| [Nightwatch.js](https://github.com/nightwatchjs/nightwatch) | WebDriver browsers | WebDriver | Local |
+| [TestCafe](https://github.com/DevExpress/testcafe) | Desktop browsers | JavaScript | Local |
+| [CodeceptJS](https://github.com/codeceptjs/CodeceptJS) | Playwright and Puppeteer helpers | JavaScript | Local |
+| [Appium](https://github.com/appium/appium) | Driver-specific mobile web contexts | WebDriver | Self-hosted |
+| [Selenide](https://github.com/selenide/selenide) | Selenium WebDriver | Java | Local |
+| [Watir](https://github.com/watir/watir) | Chrome, Edge and Firefox via Selenium | Ruby | Local |
+| [Robot Framework Browser](https://github.com/MarketSquare/robotframework-browser) | Playwright | Robot Framework | Local |
+| [Taiko](https://github.com/getgauge/taiko) | Chromium browsers | JavaScript | Local |
+| [chromedp](https://github.com/chromedp/chromedp) | Chrome | Go, CDP | Local |
+| [Rod](https://github.com/go-rod/rod) | CDP endpoints | Go, CDP | Local |
+| [Playwright for Python](https://github.com/microsoft/playwright-python) | Chromium, Firefox and WebKit | Python, Playwright | Local |
+| [PuppeteerSharp](https://github.com/hardkoded/puppeteer-sharp) | Chrome | .NET | Local |
+| [Vitest Browser Mode](https://vitest.dev/guide/browser/) | Playwright and WebdriverIO providers | JavaScript | Local |

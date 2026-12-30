@@ -962,3 +962,447 @@
     - https://github.com/g1879/DrissionPage/blob/master/LICENSE
     - https://www.drissionpage.cn/get_start/installation/
     licenseNote: The repository limits personal use and distribution to learning and lawful nonprofit purposes. Commercial use requires authorization.
+
+- id: cypress
+  name: Cypress
+  category: Testing framework
+  website: https://github.com/cypress-io/cypress
+  github: https://github.com/cypress-io/cypress
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Cypress.io
+    summary: Runs browser tests with an interactive runner and retryable assertions.
+    sources:
+    - https://github.com/cypress-io/cypress
+    - https://docs.cypress.io/app/references/launching-browsers
+    - https://www.cypress.io/
+    model: Open source
+    releases: https://github.com/cypress-io/cypress/releases
+    repositoryScope: Project repository
+    homepage: https://www.cypress.io/
+
+- id: webdriverio
+  name: WebdriverIO
+  category: Testing framework
+  website: https://github.com/webdriverio/webdriverio
+  github: https://github.com/webdriverio/webdriverio
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: WebdriverIO
+    summary: Provides a Node.js test runner and bindings for browser and mobile automation.
+    sources:
+    - https://github.com/webdriverio/webdriverio
+    - https://webdriver.io/
+    model: Open source
+    releases: https://github.com/webdriverio/webdriverio/releases
+    repositoryScope: Project repository
+    homepage: https://webdriver.io/
+
+- id: nightwatch
+  name: Nightwatch.js
+  category: Testing framework
+  website: https://github.com/nightwatchjs/nightwatch
+  github: https://github.com/nightwatchjs/nightwatch
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Nightwatch.js
+    summary: Runs end-to-end tests in Node.js through browser drivers.
+    sources:
+    - https://github.com/nightwatchjs/nightwatch
+    - https://nightwatchjs.org/
+    model: Open source
+    releases: https://github.com/nightwatchjs/nightwatch/releases
+    repositoryScope: Project repository
+    homepage: https://nightwatchjs.org/
+
+- id: testcafe
+  name: TestCafe
+  category: Testing framework
+  website: https://github.com/DevExpress/testcafe
+  github: https://github.com/DevExpress/testcafe
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: DevExpress
+    summary: Runs JavaScript and TypeScript tests against browsers selected by the runner.
+    sources:
+    - https://github.com/DevExpress/testcafe
+    - https://testcafe.io/
+    model: Open source
+    releases: https://github.com/DevExpress/testcafe/releases
+    repositoryScope: Project repository
+    homepage: https://testcafe.io/
+
+- id: codeceptjs
+  name: CodeceptJS
+  category: Testing framework
+  website: https://github.com/codeceptjs/CodeceptJS
+  github: https://github.com/codeceptjs/CodeceptJS
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: CodeceptJS
+    summary: Organizes browser tests as scenario steps implemented by interchangeable helpers.
+    sources:
+    - https://github.com/codeceptjs/CodeceptJS
+    - https://codecept.io/
+    model: Open source
+    releases: https://github.com/codeceptjs/CodeceptJS/releases
+    repositoryScope: Project repository
+    homepage: https://codecept.io/
+
+- id: appium
+  name: Appium
+  category: Testing framework
+  website: https://github.com/appium/appium
+  github: https://github.com/appium/appium
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Appium
+    summary: Routes mobile web and native application tests to platform drivers. Web context support depends on the selected driver.
+    sources:
+    - https://github.com/appium/appium
+    - https://appium.io/docs/en/latest/guides/context/
+    - https://appium.io/
+    model: Open source
+    releases: https://github.com/appium/appium/releases
+    repositoryScope: Project repository
+    homepage: https://appium.io/
+
+- id: selenide
+  name: Selenide
+  category: Testing framework
+  website: https://github.com/selenide/selenide
+  github: https://github.com/selenide/selenide
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Selenide
+    summary: Adds concise selectors and waiting assertions to Java tests built on Selenium.
+    sources:
+    - https://github.com/selenide/selenide
+    - https://selenide.org/
+    model: Open source
+    releases: https://github.com/selenide/selenide/releases
+    repositoryScope: Project repository
+    homepage: https://selenide.org/
+
+- id: watir
+  name: Watir
+  category: Testing framework
+  website: https://github.com/watir/watir
+  github: https://github.com/watir/watir
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Watir
+    summary: Offers a Ruby interface to browser elements and actions through Selenium.
+    sources:
+    - https://github.com/watir/watir
+    - https://watir.com/
+    model: Open source
+    releases: https://github.com/watir/watir/releases
+    repositoryScope: Project repository
+    homepage: https://watir.com/
+
+- id: robot-framework-browser
+  name: Robot Framework Browser
+  category: Testing framework
+  website: https://github.com/MarketSquare/robotframework-browser
+  github: https://github.com/MarketSquare/robotframework-browser
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: MarketSquare
+    summary: Exposes Playwright browser actions as Robot Framework keywords.
+    sources:
+    - https://github.com/MarketSquare/robotframework-browser
+    - https://robotframework-browser.org/
+    model: Open source
+    releases: https://github.com/MarketSquare/robotframework-browser/releases
+    repositoryScope: Project repository
+    homepage: https://robotframework-browser.org/
+
+- id: taiko
+  name: Taiko
+  category: Browser automation
+  website: https://github.com/getgauge/taiko
+  github: https://github.com/getgauge/taiko
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Gauge
+    summary: Provides a Node.js library and interactive shell for writing browser checks.
+    sources:
+    - https://github.com/getgauge/taiko
+    - https://taiko.dev/
+    model: Open source
+    releases: https://github.com/getgauge/taiko/releases
+    repositoryScope: Project repository
+    homepage: https://taiko.dev/
+
+- id: chromedp
+  name: chromedp
+  category: Browser SDK
+  website: https://github.com/chromedp/chromedp
+  github: https://github.com/chromedp/chromedp
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: chromedp
+    summary: Controls Chrome from Go through the DevTools protocol.
+    sources:
+    - https://github.com/chromedp/chromedp
+    - https://pkg.go.dev/github.com/chromedp/chromedp
+    model: Open source
+    releases: https://github.com/chromedp/chromedp/releases
+    repositoryScope: Project repository
+    homepage: https://pkg.go.dev/github.com/chromedp/chromedp
+
+- id: rod
+  name: Rod
+  category: Browser SDK
+  website: https://github.com/go-rod/rod
+  github: https://github.com/go-rod/rod
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: go-rod
+    summary: Provides a Go client for the Chrome DevTools Protocol with browser and page abstractions.
+    sources:
+    - https://github.com/go-rod/rod
+    - https://go-rod.github.io/
+    model: Open source
+    releases: https://github.com/go-rod/rod/releases
+    repositoryScope: Project repository
+    homepage: https://go-rod.github.io/
+
+- id: playwright-python
+  name: Playwright for Python
+  category: Browser SDK
+  website: https://github.com/microsoft/playwright-python
+  github: https://github.com/microsoft/playwright-python
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Microsoft
+    summary: Python binding for Playwright with synchronous and asynchronous APIs. The parent framework has a separate profile.
+    sources:
+    - https://github.com/microsoft/playwright-python
+    - https://playwright.dev/python/
+    model: Open source
+    releases: https://github.com/microsoft/playwright-python/releases
+    repositoryScope: Python binding
+    homepage: https://playwright.dev/python/
+
+- id: puppeteer-sharp
+  name: PuppeteerSharp
+  category: Browser SDK
+  website: https://github.com/hardkoded/puppeteer-sharp
+  github: https://github.com/hardkoded/puppeteer-sharp
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Hardkoded
+    summary: Drives Chrome from .NET with a Puppeteer-style asynchronous API.
+    sources:
+    - https://github.com/hardkoded/puppeteer-sharp
+    - https://www.puppeteersharp.com/
+    model: Open source
+    releases: https://github.com/hardkoded/puppeteer-sharp/releases
+    repositoryScope: Project repository
+    homepage: https://www.puppeteersharp.com/
+
+- id: chrome-devtools-mcp
+  name: Chrome DevTools MCP
+  category: MCP server
+  website: https://github.com/ChromeDevTools/chrome-devtools-mcp
+  github: https://github.com/ChromeDevTools/chrome-devtools-mcp
+  engine: null
+  license: BSD-3-Clause
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agents-and-mcp.md
+  inventory: []
+  details:
+    publisher: Chrome DevTools
+    summary: Connects coding assistants to Chrome for page inspection and performance analysis.
+    sources:
+    - https://github.com/ChromeDevTools/chrome-devtools-mcp
+    - https://developer.chrome.com/
+    model: Open source
+    releases: https://github.com/ChromeDevTools/chrome-devtools-mcp/releases
+    repositoryScope: Project repository
+    homepage: https://developer.chrome.com/
+
+- id: agent-browser
+  name: agent-browser
+  category: Agent interface
+  website: https://github.com/vercel-labs/agent-browser
+  github: https://github.com/vercel-labs/agent-browser
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agents-and-mcp.md
+  inventory: []
+  details:
+    publisher: Vercel Labs
+    summary: Presents a page as an accessibility tree with references for agent actions.
+    sources:
+    - https://github.com/vercel-labs/agent-browser
+    - https://agent-browser.dev/
+    model: Open source
+    releases: https://github.com/vercel-labs/agent-browser/releases
+    repositoryScope: Project repository
+    homepage: https://agent-browser.dev/
+
+- id: midscene
+  name: Midscene.js
+  category: Agent SDK
+  website: https://github.com/web-infra-dev/midscene
+  github: https://github.com/web-infra-dev/midscene
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agents-and-mcp.md
+  inventory: []
+  details:
+    publisher: Web Infra
+    summary: Uses visual instructions for UI tests and integrates with Playwright for web tasks.
+    sources:
+    - https://github.com/web-infra-dev/midscene
+    - https://midscenejs.com/
+    model: Open source
+    releases: https://github.com/web-infra-dev/midscene/releases
+    repositoryScope: Project repository
+    homepage: https://midscenejs.com/
+
+- id: browsergym
+  name: BrowserGym
+  category: Agent evaluation
+  website: https://github.com/ServiceNow/BrowserGym
+  github: https://github.com/ServiceNow/BrowserGym
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agents-and-mcp.md
+  inventory: []
+  details:
+    publisher: ServiceNow
+    summary: Provides a Gym environment for evaluating web agents on browser tasks.
+    sources:
+    - https://github.com/ServiceNow/BrowserGym
+    - https://github.com/ServiceNow/BrowserGym/blob/main/LICENSE
+    - https://browsergym.readthedocs.io/
+    model: Open source
+    releases: https://github.com/ServiceNow/BrowserGym/releases
+    repositoryScope: Project repository
+    homepage: https://browsergym.readthedocs.io/
+
+- id: browser-mcp
+  name: Browser MCP
+  category: MCP server
+  website: https://github.com/BrowserMCP/mcp
+  github: https://github.com/BrowserMCP/mcp
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/agents-and-mcp.md
+  inventory: []
+  details:
+    publisher: Browser MCP
+    summary: Connects an assistant to tabs in an existing Chrome profile through a local server.
+    sources:
+    - https://github.com/BrowserMCP/mcp
+    - https://browsermcp.io/
+    model: Open source
+    releases: https://github.com/BrowserMCP/mcp/releases
+    repositoryScope: Project repository
+    homepage: https://browsermcp.io/
+
+- id: vitest
+  name: Vitest Browser Mode
+  category: Testing framework
+  website: https://vitest.dev/guide/browser/
+  github: https://github.com/vitest-dev/vitest
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/frameworks.md
+  inventory: []
+  details:
+    publisher: Vitest
+    summary: Runs tests in a browser through a provider such as Playwright or WebdriverIO.
+    sources:
+    - https://vitest.dev/guide/browser/
+    - https://github.com/vitest-dev/vitest
+    - https://vitest.dev/
+    model: Open source
+    releases: https://github.com/vitest-dev/vitest/releases
+    repositoryScope: Vitest repository including Browser Mode
+    homepage: https://vitest.dev/

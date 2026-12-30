@@ -454,3 +454,127 @@
     repositoryScope: Node.js SDK
     licenseNote: MIT covers the Node.js SDK repository only. Hosted service terms are separate.
     model: Mixed
+
+- id: browserstack
+  name: BrowserStack Automate
+  category: Remote testing
+  website: https://www.browserstack.com/docs/automate/selenium
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: BrowserStack
+    summary: Runs Selenium tests on a managed browser grid. This entry covers Automate sessions.
+    sources:
+    - https://www.browserstack.com/docs/automate/selenium
+    - https://www.browserstack.com/
+    channels:
+    - Hosted API
+
+- id: sauce-labs
+  name: Sauce Labs Selenium
+  category: Remote testing
+  website: https://docs.saucelabs.com/web-apps/automated-testing/selenium/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Sauce Labs
+    summary: Accepts remote Selenium sessions for web application tests on hosted browsers.
+    sources:
+    - https://docs.saucelabs.com/web-apps/automated-testing/selenium/
+    - https://saucelabs.com/
+    channels:
+    - Hosted API
+
+- id: browsercat
+  name: BrowserCat
+  category: Hosted automation
+  website: https://www.browsercat.com/docs
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: BrowserCat
+    summary: Provides managed browser sessions for Playwright and CDP clients.
+    sources:
+    - https://www.browsercat.com/docs
+    - https://www.browsercat.com/
+    channels:
+    - Hosted API
+
+- id: cloudflare-browser
+  name: Cloudflare Browser Run
+  category: Rendering API
+  website: https://developers.cloudflare.com/browser-rendering/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Cloudflare
+    summary: Provides rendering endpoints and programmable browser sessions. Earlier documentation calls the service Browser Rendering.
+    sources:
+    - https://developers.cloudflare.com/browser-rendering/
+    channels:
+    - Hosted API
+  aliases:
+  - Cloudflare Browser Rendering
+
+- id: selenium-grid
+  name: Selenium Grid
+  category: Browser infrastructure
+  website: https://www.selenium.dev/documentation/grid/
+  github: https://github.com/SeleniumHQ/selenium
+  engine: null
+  license: Apache-2.0
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Selenium
+    summary: Routes WebDriver sessions to browser nodes on different machines. The WebDriver client has a separate profile.
+    sources:
+    - https://www.selenium.dev/documentation/grid/
+    - https://github.com/SeleniumHQ/selenium
+    model: Open source
+    releases: https://github.com/SeleniumHQ/selenium/releases
+    repositoryScope: Selenium monorepo including Grid
+    channels:
+    - Self-hosted
+
+- id: moon
+  name: Moon
+  category: Browser infrastructure
+  website: https://aerokube.com/moon/latest/
+  github: null
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/automation/remote-browsers.md
+  inventory: []
+  details:
+    publisher: Aerokube
+    summary: Schedules browser sessions on Kubernetes or OpenShift. Supported clients depend on the configured images.
+    sources:
+    - https://aerokube.com/moon/latest/
+    - https://aerokube.com/moon/
+    channels:
+    - Self-hosted

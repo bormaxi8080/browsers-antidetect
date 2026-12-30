@@ -624,6 +624,32 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [Search by Image](https://addons.mozilla.org/en-US/firefox/addon/search_by_image/) — Which providers receive a URL or the image itself?
 - [ ] [Update Scanner](https://addons.mozilla.org/en-US/firefox/addon/update-scanner/) — How long are prior page snapshots retained?
 - [ ] [PageProbe](https://addons.mozilla.org/en-US/firefox/addon/pageprobe/) — What content is included in external alerts?
+- [ ] [Cypress](https://github.com/cypress-io/cypress) — Which test artifacts are uploaded when recording is enabled?
+- [ ] [WebdriverIO](https://github.com/webdriverio/webdriverio) — What request details appear in reporter logs?
+- [ ] [Nightwatch.js](https://github.com/nightwatchjs/nightwatch) — How are screenshots retained after failed assertions?
+- [ ] [TestCafe](https://github.com/DevExpress/testcafe) — How does proxy mode affect test traffic logs?
+- [ ] [CodeceptJS](https://github.com/codeceptjs/CodeceptJS) — Which failure artifacts include page content?
+- [ ] [Appium](https://github.com/appium/appium) — Which device logs survive a driver session?
+- [ ] [Selenide](https://github.com/selenide/selenide) — Which failure reports contain page source?
+- [ ] [Watir](https://github.com/watir/watir) — What session information enters Ruby logs?
+- [ ] [Robot Framework Browser](https://github.com/MarketSquare/robotframework-browser) — Which keyword arguments appear in reports?
+- [ ] [Taiko](https://github.com/getgauge/taiko) — Does command history retain entered values?
+- [ ] [chromedp](https://github.com/chromedp/chromedp) — What data enters protocol debug logs?
+- [ ] [Rod](https://github.com/go-rod/rod) — Which trace options record page contents?
+- [ ] [Playwright for Python](https://github.com/microsoft/playwright-python) — What context data is included in trace archives?
+- [ ] [PuppeteerSharp](https://github.com/hardkoded/puppeteer-sharp) — Where does the library store downloaded browser binaries?
+- [ ] [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — What diagnostic information can reach a connected model?
+- [ ] [agent-browser](https://github.com/vercel-labs/agent-browser) — Which snapshots persist after a session ends?
+- [ ] [Midscene.js](https://github.com/web-infra-dev/midscene) — Which screenshots are sent to the chosen model?
+- [ ] [BrowserGym](https://github.com/ServiceNow/BrowserGym) — Which benchmark traces retain observations?
+- [ ] [Browser MCP](https://github.com/BrowserMCP/mcp) — How is access to existing tab content scoped?
+- [ ] [Vitest Browser Mode](https://vitest.dev/guide/browser/) — Which data is retained by browser test reporters?
+- [ ] [BrowserStack Automate](https://www.browserstack.com/docs/automate/selenium) — How long are session logs kept under each plan?
+- [ ] [Sauce Labs Selenium](https://docs.saucelabs.com/web-apps/automated-testing/selenium/) — Which test artifacts can team members download?
+- [ ] [BrowserCat](https://www.browsercat.com/docs) — What is retained after disconnecting a client?
+- [ ] [Cloudflare Browser Run](https://developers.cloudflare.com/browser-rendering/) — How long are rendered results and request logs retained?
+- [ ] [Selenium Grid](https://www.selenium.dev/documentation/grid/) — How are node profiles cleaned between sessions?
+- [ ] [Moon](https://aerokube.com/moon/latest/) — Which artifacts remain on persistent cluster volumes?
 - [ ] [ChromeOS web kiosk](https://support.google.com/chrome/a/answer/9781496?hl=en) — How do origin grants and stored site data change after a managed device restarts?
 - [ ] [Firefox kiosk mode](https://support.mozilla.org/en-US/kb/firefox-enterprise-kiosk-mode) — What persists if the kiosk process terminates before a private session closes?
 - [ ] [Microsoft Edge kiosk mode](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-configure-kiosk-mode) — Which downloads remain after timeout under each Windows policy?

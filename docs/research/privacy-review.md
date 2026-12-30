@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 464 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 490 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 234 |
+| Open question | 260 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -84,6 +84,32 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [Search by Image](https://addons.mozilla.org/en-US/firefox/addon/search_by_image/) | Open question | Which providers receive a URL or the image itself? |
 | [Update Scanner](https://addons.mozilla.org/en-US/firefox/addon/update-scanner/) | Open question | How long are prior page snapshots retained? |
 | [PageProbe](https://addons.mozilla.org/en-US/firefox/addon/pageprobe/) | Open question | What content is included in external alerts? |
+| [Cypress](https://github.com/cypress-io/cypress) | Open question | Which test artifacts are uploaded when recording is enabled? |
+| [WebdriverIO](https://github.com/webdriverio/webdriverio) | Open question | What request details appear in reporter logs? |
+| [Nightwatch.js](https://github.com/nightwatchjs/nightwatch) | Open question | How are screenshots retained after failed assertions? |
+| [TestCafe](https://github.com/DevExpress/testcafe) | Open question | How does proxy mode affect test traffic logs? |
+| [CodeceptJS](https://github.com/codeceptjs/CodeceptJS) | Open question | Which failure artifacts include page content? |
+| [Appium](https://github.com/appium/appium) | Open question | Which device logs survive a driver session? |
+| [Selenide](https://github.com/selenide/selenide) | Open question | Which failure reports contain page source? |
+| [Watir](https://github.com/watir/watir) | Open question | What session information enters Ruby logs? |
+| [Robot Framework Browser](https://github.com/MarketSquare/robotframework-browser) | Open question | Which keyword arguments appear in reports? |
+| [Taiko](https://github.com/getgauge/taiko) | Open question | Does command history retain entered values? |
+| [chromedp](https://github.com/chromedp/chromedp) | Open question | What data enters protocol debug logs? |
+| [Rod](https://github.com/go-rod/rod) | Open question | Which trace options record page contents? |
+| [Playwright for Python](https://github.com/microsoft/playwright-python) | Open question | What context data is included in trace archives? |
+| [PuppeteerSharp](https://github.com/hardkoded/puppeteer-sharp) | Open question | Where does the library store downloaded browser binaries? |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Open question | What diagnostic information can reach a connected model? |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | Open question | Which snapshots persist after a session ends? |
+| [Midscene.js](https://github.com/web-infra-dev/midscene) | Open question | Which screenshots are sent to the chosen model? |
+| [BrowserGym](https://github.com/ServiceNow/BrowserGym) | Open question | Which benchmark traces retain observations? |
+| [Browser MCP](https://github.com/BrowserMCP/mcp) | Open question | How is access to existing tab content scoped? |
+| [Vitest Browser Mode](https://vitest.dev/guide/browser/) | Open question | Which data is retained by browser test reporters? |
+| [BrowserStack Automate](https://www.browserstack.com/docs/automate/selenium) | Open question | How long are session logs kept under each plan? |
+| [Sauce Labs Selenium](https://docs.saucelabs.com/web-apps/automated-testing/selenium/) | Open question | Which test artifacts can team members download? |
+| [BrowserCat](https://www.browsercat.com/docs) | Open question | What is retained after disconnecting a client? |
+| [Cloudflare Browser Run](https://developers.cloudflare.com/browser-rendering/) | Open question | How long are rendered results and request logs retained? |
+| [Selenium Grid](https://www.selenium.dev/documentation/grid/) | Open question | How are node profiles cleaned between sessions? |
+| [Moon](https://aerokube.com/moon/latest/) | Open question | Which artifacts remain on persistent cluster volumes? |
 | [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) | Open question | Which current builds share storage with the system browser? |
 | [Instagram In-App Browser](https://help.instagram.com/1076828371437103/) | Open question | Do current iOS and Android builds handle external links and cookies differently? |
 | [X In-App Browser](https://www.fastcompany.com/91425207/xs-ux-update-wants-to-save-your-links-from-social-medias-black-hole) | Open question | Which implementation handles links on each current platform? |

@@ -3404,3 +3404,245 @@ logos:
     usage: identification
     plate: light
     note: Original extension icon from Firefox Add-ons.
+
+  cypress:
+    format: png
+    source: https://www.cypress.io/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 4cbd0ca9b02246a999916b621578d7931a6de85b636d636075527651f1284d78
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  webdriverio:
+    format: png
+    source: https://avatars.githubusercontent.com/u/6512473?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: 3b5b15b73402c0f04335e0c7798c324e2514ad9bcff1552bf501c13bd62f13af
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  nightwatch:
+    format: png
+    source: https://avatars.githubusercontent.com/u/12559275?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: 108ba761d5f1b4d25ce3320d7c4cff647811a0a8f3aee243559a8baff7cb52e5
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  testcafe:
+    format: png
+    source: https://testcafe.io/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: e0565fff0d55c77daa0246c8d629206ea692cf842ad3a502eab7f7695c572366
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  codeceptjs:
+    format: png
+    source: https://codecept.io/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 358f17e786fe5827bc515caa821cfd68393ff6cfcc6099ec2bb90d45b1cabad7
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  appium:
+    format: png
+    source: https://avatars.githubusercontent.com/u/3221291?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: cad8ccfb74e801a4e4ff3a4219ea054a2eb4e01b82488b8c30bd950e62b8ce82
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  selenide:
+    format: png
+    source: https://selenide.org/favicons/android-icon-192x192.png
+    reviewed: '2026-12-30'
+    sha256: 35f65b061e47a5d419e633abf4767f37d95846984ff46f0997d764095cff468d
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  watir:
+    format: png
+    source: https://avatars.githubusercontent.com/u/1331009?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: e4d4dcca9b700c54d041f2a5b4e7dbe5d0defb3d5d9d71c2e22babfb5f3382c9
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  robot-framework-browser:
+    format: svg
+    source: https://robotframework-browser.org/logo/browser.svg
+    reviewed: '2026-12-30'
+    sha256: 1c6fe1e4e9c1fced4786c5e0ac7a7f92fae245da7fc5a3c6a568f20c5a5ef504
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  taiko:
+    format: ico
+    source: https://taiko.dev/taiko_favicon.24ba5c4e.ico
+    reviewed: '2026-12-30'
+    sha256: 87c70b3ac640e0da1fd4dcfbc44dd045ad55d18efdd504d60764abcd4a84032a
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  chromedp:
+    format: png
+    source: https://avatars.githubusercontent.com/u/33149672?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: 20d693fec064db10cf13324ac4c544ff1f94dc993c74d929bc8aafabc392d369
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  rod:
+    format: png
+    source: https://go-rod.github.io/favicon.png
+    reviewed: '2026-12-30'
+    sha256: fd372b9601bb2ae021be08525d55113988aab4f8142c2a03b5c89f6ba78b8886
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  playwright-python:
+    format: svg
+    source: https://playwright.dev/img/playwright-logo.svg
+    reviewed: '2026-12-30'
+    sha256: 6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for Playwright for Python.
+    artwork: provider
+
+  puppeteer-sharp:
+    format: png
+    source: https://www.puppeteersharp.com/favicon.png
+    reviewed: '2026-12-30'
+    sha256: 9e9f57b62358aa0ff599f67b39887ce6aa5af506b102d960acee0f58ce33f7a4
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  chrome-devtools-mcp:
+    format: png
+    source: https://avatars.githubusercontent.com/u/11260967?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: a4697934e9220b7d03f4398f2e142d3f95bf9a694d7f8478d850c5304b56236c
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for Chrome DevTools MCP.
+    artwork: provider
+
+  agent-browser:
+    format: ico
+    source: https://agent-browser.dev/favicon.ico?favicon.3fpu2ql9ns1a0.ico
+    reviewed: '2026-12-30'
+    sha256: 2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  midscene:
+    format: png
+    source: https://www.midscenejs.com/favicon.png?v=20260929
+    reviewed: '2026-12-30'
+    sha256: 78cd10d75a210800374d0da424584fff7e25fc93ffe85d12aec05322fe8ac944
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  browsergym:
+    format: png
+    source: https://avatars.githubusercontent.com/u/6577392?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: a12b382688daeb52a75c79eb626c53b317f66be7daff49a3efafd80b6a88ffdc
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for BrowserGym.
+    artwork: provider
+
+  browser-mcp:
+    format: png
+    source: https://avatars.githubusercontent.com/u/206284192?v=4&s=128
+    reviewed: '2026-12-30'
+    sha256: 06bc09399b4f2c10c3b99e699cd0e096eb587fb1cb431da28f45310dc4385a7d
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  vitest:
+    format: png
+    source: https://vitest.dev/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 5fa00838ad36a6399f31811bcbef9a0371bc74b4314aea0da2e2714809112c82
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for Vitest Browser Mode.
+    artwork: provider
+
+  browserstack:
+    format: png
+    source: https://bstackprod.kinsta.cloud/wp-content/themes/browserstack/img/brand-v2/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: c4d1db821e115d04d8dc6aa3e885344bdd7b958d84017d3b37de8ce87e766cdd
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for BrowserStack Automate.
+    artwork: provider
+
+  sauce-labs:
+    format: png
+    source: https://cdn.prod.website-files.com/6a23c6059a4ce400627c8a99/6a4f46b1b78e9a1c4927378f_olive-logo.png
+    reviewed: '2026-12-30'
+    sha256: 504dcaea2e474eb39a2a6ad9f38b19030aaf521cd16715d978bf5542338d84f4
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for Sauce Labs Selenium.
+    artwork: provider
+
+  browsercat:
+    format: png
+    source: https://www.browsercat.com/icon/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 9e9880b695860ef6de82ff9ddcfbc19c5d04d103879491d0a9d657b105068b21
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.
+
+  cloudflare-browser:
+    format: png
+    source: https://developers.cloudflare.com/favicon.png
+    reviewed: '2026-12-30'
+    sha256: a0b50612a24de2d0fbe05e9af46366ff466c2ed879de947e27d557165f0117be
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for Cloudflare Browser Run.
+    artwork: provider
+
+  selenium-grid:
+    format: png
+    source: https://www.selenium.dev/favicons/pwa-192x192.png
+    reviewed: '2026-12-30'
+    sha256: b82098603f0fae2de8f2041f18653a40e7b9b52b754798ce2a28c12e2b0bf0ea
+    usage: identification
+    plate: light
+    note: Official parent project or provider mark for Selenium Grid.
+    artwork: provider
+
+  moon:
+    format: png
+    source: https://aerokube.com/moon/images/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 0dc70d3ad1acfb4d2a5c67e6d369b520c065565fa97c7dc3e7ccdd224b4b4e49
+    usage: identification
+    plate: light
+    note: Original mark from the project website or official project account.

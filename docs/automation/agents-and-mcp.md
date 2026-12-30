@@ -36,3 +36,15 @@ Use the [synthetic bookmark page](../examples/bookmarks.html) in a clean test en
 A useful transcript records the starting state, permitted action, observed transition, final assertion and any skipped steps. Stop the trial if a page requests unrelated permissions, asks to open other destinations or proposes an external action. The text displayed by a web page is part of the test input.
 
 [Control protocols](protocols.md) · [Frameworks](frameworks.md) · [Remote browser boundaries](remote-browsers.md)
+
+## Additional integration choices
+
+These rows cover selected documented configurations. Verify the exact client version, provider and deployment before comparing results.
+
+| Product | Compatibility | Interface | Deployment |
+| --- | --- | --- | --- |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome | MCP | Local |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | Chrome | CLI | Local |
+| [Midscene.js](https://github.com/web-infra-dev/midscene) | Playwright | JavaScript, Playwright | Local |
+| [BrowserGym](https://github.com/ServiceNow/BrowserGym) | Chromium via Playwright | Python | Local |
+| [Browser MCP](https://github.com/BrowserMCP/mcp) | Chrome | MCP | Local |

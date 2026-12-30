@@ -2,6 +2,11 @@
   "adobe-flash-player": {
     "variants": "https://helpx.adobe.com/ca/security/products/flash-player/apsb20-06.html"
   },
+  "agent-browser": {
+    "license": "https://github.com/vercel-labs/agent-browser",
+    "model": "https://github.com/vercel-labs/agent-browser",
+    "publisher": "https://github.com/vercel-labs/agent-browser"
+  },
   "amiunique": {
     "variants": "https://amiunique.org/"
   },
@@ -10,6 +15,11 @@
   },
   "apify": {
     "variants": "https://docs.apify.com/account/console"
+  },
+  "appium": {
+    "license": "https://github.com/appium/appium",
+    "model": "https://github.com/appium/appium",
+    "publisher": "https://github.com/appium/appium"
   },
   "arc": {
     "engine": "https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes"
@@ -38,11 +48,25 @@
   "browser-lol": {
     "variants": "https://browser.lol/en"
   },
+  "browser-mcp": {
+    "license": "https://github.com/BrowserMCP/mcp",
+    "model": "https://github.com/BrowserMCP/mcp",
+    "publisher": "https://github.com/BrowserMCP/mcp"
+  },
   "browser-release-calendar": {
     "variants": "https://browsercalendar.com/"
   },
   "browser-versions": {
     "variants": "https://patrickbrosset.com/lab/browser-versions/"
+  },
+  "browsercat": {
+    "channels": "https://www.browsercat.com/docs",
+    "publisher": "https://www.browsercat.com/docs"
+  },
+  "browsergym": {
+    "license": "https://github.com/ServiceNow/BrowserGym/blob/main/LICENSE",
+    "model": "https://github.com/ServiceNow/BrowserGym",
+    "publisher": "https://github.com/ServiceNow/BrowserGym"
   },
   "browserless": {
     "variants": "https://docs.browserless.io/overview/intro"
@@ -52,6 +76,10 @@
   },
   "browsersl-ist": {
     "variants": "https://browsersl.ist/"
+  },
+  "browserstack": {
+    "channels": "https://www.browserstack.com/docs/automate/selenium",
+    "publisher": "https://www.browserstack.com/docs/automate/selenium"
   },
   "browsertrix-crawler": {
     "variants": "https://crawler.docs.browsertrix.com/"
@@ -72,17 +100,36 @@
   "camoucat": {
     "storage": "https://github.com/CamouBrowser/camoucore/blob/main/python/camoucat/docs/README.md"
   },
+  "chrome-devtools-mcp": {
+    "license": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "model": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "publisher": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
   "chrome-for-testing": {
     "channels": "https://googlechromelabs.github.io/chrome-for-testing/"
   },
+  "chromedp": {
+    "license": "https://github.com/chromedp/chromedp",
+    "model": "https://github.com/chromedp/chromedp",
+    "publisher": "https://github.com/chromedp/chromedp"
+  },
   "chromium-dash": {
     "variants": "https://chromiumdash.appspot.com/releases"
+  },
+  "cloudflare-browser": {
+    "channels": "https://developers.cloudflare.com/browser-rendering/",
+    "publisher": "https://developers.cloudflare.com/browser-rendering/"
   },
   "coc-coc": {
     "channels": "https://coccoc.com/",
     "engine": "https://coccoc.com/en",
     "publisher": "https://coccoc.com/en",
     "variants": "https://coccoc.com/"
+  },
+  "codeceptjs": {
+    "license": "https://github.com/codeceptjs/CodeceptJS",
+    "model": "https://github.com/codeceptjs/CodeceptJS",
+    "publisher": "https://github.com/codeceptjs/CodeceptJS"
   },
   "comet": {
     "variants": "https://www.perplexity.ai/en-GB/comet"
@@ -101,6 +148,11 @@
   },
   "curl": {
     "variants": "https://curl.se/download.html"
+  },
+  "cypress": {
+    "license": "https://github.com/cypress-io/cypress",
+    "model": "https://github.com/cypress-io/cypress",
+    "publisher": "https://github.com/cypress-io/cypress"
   },
   "darkreader": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/darkreader/"
@@ -258,8 +310,17 @@
   "microsoft-playwright-mcp": {
     "variants": "https://github.com/microsoft/playwright-mcp"
   },
+  "midscene": {
+    "license": "https://github.com/web-infra-dev/midscene",
+    "model": "https://github.com/web-infra-dev/midscene",
+    "publisher": "https://github.com/web-infra-dev/midscene"
+  },
   "mojeek": {
     "variants": "https://www.mojeek.com/"
+  },
+  "moon": {
+    "channels": "https://aerokube.com/moon/latest/",
+    "publisher": "https://aerokube.com/moon/latest/"
   },
   "morelogin": {
     "variants": "https://www.morelogin.com/download/"
@@ -284,6 +345,11 @@
   },
   "netsurf": {
     "variants": "https://www.netsurf-browser.org/downloads/"
+  },
+  "nightwatch": {
+    "license": "https://github.com/nightwatchjs/nightwatch",
+    "model": "https://github.com/nightwatchjs/nightwatch",
+    "publisher": "https://github.com/nightwatchjs/nightwatch"
   },
   "noi": {
     "variants": "https://github.com/lencx/noi/releases"
@@ -322,6 +388,11 @@
   "perma-cc": {
     "variants": "https://perma.cc/about"
   },
+  "playwright-python": {
+    "license": "https://github.com/microsoft/playwright-python",
+    "model": "https://github.com/microsoft/playwright-python",
+    "publisher": "https://github.com/microsoft/playwright-python"
+  },
   "privacy-badger": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/"
   },
@@ -335,6 +406,11 @@
   },
   "puppeteer": {
     "variants": "https://pptr.dev/guides/docker"
+  },
+  "puppeteer-sharp": {
+    "license": "https://github.com/hardkoded/puppeteer-sharp",
+    "model": "https://github.com/hardkoded/puppeteer-sharp",
+    "publisher": "https://github.com/hardkoded/puppeteer-sharp"
   },
   "qutebrowser": {
     "variants": "https://qutebrowser.org/INSTALL.html"
@@ -356,11 +432,25 @@
     "publisher": "https://responsively.app/",
     "variants": "https://responsively.app/download"
   },
+  "robot-framework-browser": {
+    "license": "https://github.com/MarketSquare/robotframework-browser",
+    "model": "https://github.com/MarketSquare/robotframework-browser",
+    "publisher": "https://github.com/MarketSquare/robotframework-browser"
+  },
+  "rod": {
+    "license": "https://github.com/go-rod/rod",
+    "model": "https://github.com/go-rod/rod",
+    "publisher": "https://github.com/go-rod/rod"
+  },
   "rsshub": {
     "variants": "https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml"
   },
   "samsung-browser": {
     "variants": "https://news.samsung.com/us/samsung-takes-browser-beyond-mobile-extending-agentic-ai-devices/"
+  },
+  "sauce-labs": {
+    "channels": "https://docs.saucelabs.com/web-apps/automated-testing/selenium/",
+    "publisher": "https://docs.saucelabs.com/web-apps/automated-testing/selenium/"
   },
   "save-page-we": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/save-page-we/"
@@ -370,6 +460,17 @@
   },
   "search-by-image": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/search_by_image/"
+  },
+  "selenide": {
+    "license": "https://github.com/selenide/selenide",
+    "model": "https://github.com/selenide/selenide",
+    "publisher": "https://github.com/selenide/selenide"
+  },
+  "selenium-grid": {
+    "channels": "https://www.selenium.dev/documentation/grid/",
+    "license": "https://github.com/SeleniumHQ/selenium",
+    "model": "https://github.com/SeleniumHQ/selenium",
+    "publisher": "https://www.selenium.dev/documentation/grid/"
   },
   "seleniumbase": {
     "variants": "https://seleniumbase.io/"
@@ -416,6 +517,16 @@
   "tab-session-manager": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/"
   },
+  "taiko": {
+    "license": "https://github.com/getgauge/taiko",
+    "model": "https://github.com/getgauge/taiko",
+    "publisher": "https://github.com/getgauge/taiko"
+  },
+  "testcafe": {
+    "license": "https://github.com/DevExpress/testcafe",
+    "model": "https://github.com/DevExpress/testcafe",
+    "publisher": "https://github.com/DevExpress/testcafe"
+  },
   "testmu-ai": {
     "variants": "https://www.testmuai.com/cross-browser-testing/"
   },
@@ -450,6 +561,11 @@
   "visualping": {
     "variants": "https://visualping.io/"
   },
+  "vitest": {
+    "license": "https://github.com/vitest-dev/vitest",
+    "model": "https://github.com/vitest-dev/vitest",
+    "publisher": "https://vitest.dev/guide/browser/"
+  },
   "vivaldi": {
     "variants": "https://vivaldi.com/android/"
   },
@@ -458,6 +574,11 @@
   },
   "waterfox": {
     "variants": "https://www.waterfox.com/download/"
+  },
+  "watir": {
+    "license": "https://github.com/watir/watir",
+    "model": "https://github.com/watir/watir",
+    "publisher": "https://github.com/watir/watir"
   },
   "wave-evaluation-tool": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/"
@@ -470,6 +591,11 @@
   },
   "web-developer": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/web-developer/"
+  },
+  "webdriverio": {
+    "license": "https://github.com/webdriverio/webdriverio",
+    "model": "https://github.com/webdriverio/webdriverio",
+    "publisher": "https://github.com/webdriverio/webdriverio"
   },
   "webscrapbook": {
     "publisher": "https://addons.mozilla.org/en-US/firefox/addon/webscrapbook/"

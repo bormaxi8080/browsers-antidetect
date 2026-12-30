@@ -57,3 +57,16 @@ An expanded list after reconnection is evidence of page continuity. It does not 
 In an interactive test, the laptop’s screenshot can include the viewer controls. A remote screenshot can contain only the tested page. Record both the capture location and the viewport before comparing layouts. For a network observation, name the connection being measured using the [JA3 and JA4 guide](../fingerprinting/ja3-ja4.md).
 
 [Browser releases](../browsers/releases.md) · [Testing WebKit and Safari](webkit-and-safari.md) · [Source inventory](https://github.com/bormaxi8080/browsers-antidetect/blob/main/drafts/2026-12-15/osintech-source-inventory.md#remote-browsers-and-testing)
+
+## Additional integration choices
+
+These rows cover selected documented configurations. Verify the exact client version, provider and deployment before comparing results.
+
+| Product | Compatibility | Interface | Deployment |
+| --- | --- | --- | --- |
+| [BrowserStack Automate](https://www.browserstack.com/docs/automate/selenium) | Selenium WebDriver | WebDriver | Hosted |
+| [Sauce Labs Selenium](https://docs.saucelabs.com/web-apps/automated-testing/selenium/) | Selenium WebDriver | WebDriver | Hosted |
+| [BrowserCat](https://www.browsercat.com/docs) | Playwright and CDP clients | Playwright, CDP | Hosted |
+| [Cloudflare Browser Run](https://developers.cloudflare.com/browser-rendering/) | Playwright, Puppeteer and CDP clients | HTTP, CDP, Playwright, Puppeteer | Hosted |
+| [Selenium Grid](https://www.selenium.dev/documentation/grid/) | WebDriver nodes | WebDriver | Self-hosted |
+| [Moon](https://aerokube.com/moon/latest/) | Selenium, Playwright and Puppeteer | WebDriver, Playwright, Puppeteer | Self-hosted |

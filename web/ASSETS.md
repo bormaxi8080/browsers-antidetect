@@ -427,3 +427,7 @@ The BSD platform badge is an original terminal pictogram for the OS family. It r
 Camino and Cốc Cốc use unmodified marks from the pinned Browser Logos archive and collection respectively. Island, Wavebox, NAVER Whale, Opera Mini, Dolphin Browser and Puffin use publisher site icons. The Dolphin icon is specific to Android.
 
 The 30 extension icons introduced in 1.95.0 use the largest PNG supplied by each Firefox Add-ons listing. The registry pins each image URL and SHA-256. The mark identifies the extension across reviewed hosts.
+
+Version 1.96.0 uses original project site icons and project account marks. BrowserGym, Chrome DevTools MCP, the Playwright binding, Selenium Grid, Cloudflare Browser Run, BrowserStack Automate, Sauce Labs Selenium and Vitest Browser Mode use provider or parent marks. Their metadata preserves this distinction.
+
+The Robot Framework Browser SVG has trailing spaces removed. Its shapes and colors are unchanged.
