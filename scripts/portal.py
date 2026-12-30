@@ -10,7 +10,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import ownership, profiles, catalog, channels, icons, quality, public_api, release_events
+from scripts import history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
 from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
@@ -244,11 +244,12 @@ def ecosystem(records=None):
     if records is None:
         records = dataset()["records"]
     organizations = ownership.load(records)
-    return {"organizations": organizations,
+    archive = history.load(records, events(article("timeline")), organizations)
+    return {"organizations": organizations, "graveyard": archive["entries"], "historyReviewed": archive["reviewed"],
             "dnaHistory": dna_history(catalog.read_yaml("data/dna-history.json"), records, edges, organizations),
             "releaseEvents": release_events.load(records), "dna": validate_dna(edges, records), "tv": tv_engines(records),
             "family": graph(article("family-tree")), "ownership": graph(article("ownership")),
-            "timeline": events(article("timeline"))}
+            "timeline": archive["timeline"]}
 
 
 def assemble(out):
@@ -316,6 +317,7 @@ def assemble(out):
     write_json(out / "sections.json", sections)
     network = ecosystem(data["records"])
     network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
+    write_json(downloads / "history.json", {k: network[k] for k in ("timeline", "graveyard", "historyReviewed")})
     write_json(downloads / "dna.json", {key: network[key] for key in ("dna", "dnaHistory")})
     write_json(downloads / "ownership.json", network["organizations"])
     write_json(downloads / "tv-engines.json", network["tv"])

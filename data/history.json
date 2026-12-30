@@ -1,0 +1,214 @@
+{
+  "reviewed": "2026-12-30",
+  "entries": [
+    {
+      "id": "mozilla-suite",
+      "name": "Mozilla Suite 1.7.x",
+      "product": null,
+      "date": "2006-04-21",
+      "kind": "Branch ended",
+      "engine": "Gecko",
+      "note": "Mozilla marked the 1.7.x line end of life in the 1.7.13 release notes.",
+      "source": "https://www-archive.mozilla.org/releases/mozilla1.7.13/",
+      "version": [
+        "1.7.13 · final 1.7.x release",
+        "https://www-archive.mozilla.org/releases/"
+      ],
+      "reason": null,
+      "next": [
+        "mozilla-firefox",
+        "Mozilla recommended Firefox 1.5 and Thunderbird 1.5 at the time.",
+        "https://www-archive.mozilla.org/releases/mozilla1.7.13/"
+      ]
+    },
+    {
+      "id": "navigator",
+      "name": "Netscape Navigator 9",
+      "product": "netscape-navigator-9",
+      "date": "2008-03-01",
+      "kind": "Support ended",
+      "engine": "Gecko",
+      "note": "AOL extended support to March. The development announcement came earlier.",
+      "source": "https://arstechnica.com/uncategorized/2008/02/aol-ending-all-support-for-netscape-on-march-1/",
+      "version": [
+        "9.0.0.6 · documented late update",
+        "https://tweakers.net/downloads/17172/netscape-navigator-9006.html"
+      ],
+      "reason": [
+        "Contemporary reporting cites AOL’s shift toward advertising and limited gains against Internet Explorer.",
+        "https://www.latimes.com/archives/la-xpm-2007-dec-29-fi-netscape29-story.html"
+      ],
+      "next": [
+        "mozilla-firefox",
+        "AOL recommended switching to Firefox.",
+        "https://blog.mozilla.org/community/2013/07/08/milestone-aol-announces-end-of-netscape-releases-and-recommends-firefox/"
+      ]
+    },
+    {
+      "id": "camino",
+      "name": "Camino for Mac",
+      "product": null,
+      "date": "2013-05-30",
+      "kind": "Development ended",
+      "engine": "Gecko",
+      "note": "The project announced the end of development and advised users to move to a maintained browser.",
+      "source": "https://caminobrowser.org/blog/2013/",
+      "version": [
+        "2.1.2 · last stable release",
+        "https://caminobrowser.org/download/"
+      ],
+      "reason": [
+        "The project cited falling behind web changes and the absence of security updates.",
+        "https://caminobrowser.org/blog/2013/"
+      ],
+      "next": null
+    },
+    {
+      "id": "opera-presto",
+      "name": "Opera desktop · Presto generation",
+      "product": "opera",
+      "date": "2013-07",
+      "kind": "Engine transition",
+      "engine": "Presto",
+      "note": "Opera explained the Opera 15 redesign in July 2013. Older branches had separate maintenance schedules.",
+      "source": "https://blogs.opera.com/desktop/2013/07/the-vision-behind-opera-15-and-beyond/",
+      "version": null,
+      "reason": [
+        "Opera cited compatibility and the decision to concentrate on browser features instead of maintaining its own rendering engine.",
+        "https://blogs.opera.com/desktop/2013/07/the-vision-behind-opera-15-and-beyond/"
+      ],
+      "next": [
+        "opera",
+        "The desktop line continued on Chromium. The transition did not close Opera.",
+        "https://blogs.opera.com/desktop/2013/07/the-vision-behind-opera-15-and-beyond/"
+      ]
+    },
+    {
+      "id": "edge-legacy",
+      "name": "Microsoft Edge Legacy",
+      "product": "microsoft-edge-legacy",
+      "date": "2021-03-09",
+      "kind": "Support ended",
+      "engine": "EdgeHTML",
+      "note": "Microsoft ended desktop support. The replacement update followed in April.",
+      "source": "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/",
+      "version": null,
+      "reason": [
+        "Microsoft moved Windows users to the new Edge generation.",
+        "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/"
+      ],
+      "next": [
+        "microsoft-edge",
+        "The replacement keeps the Edge name and uses Chromium.",
+        "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/"
+      ]
+    },
+    {
+      "id": "ie11",
+      "name": "Internet Explorer 11",
+      "product": "internet-explorer-11",
+      "date": "2022-06-15",
+      "kind": "Support ended",
+      "engine": "MSHTML",
+      "note": "Only the desktop app on specified Windows 10 editions. Server, some LTSC editions and IE mode have separate support boundaries.",
+      "source": "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support",
+      "version": [
+        "11 · last major Internet Explorer version",
+        "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support"
+      ],
+      "reason": [
+        "Microsoft cited compatibility, productivity and security in its decision to consolidate on Edge.",
+        "https://blogs.windows.com/windowsexperience/2021/05/19/the-future-of-internet-explorer-on-windows-10-is-in-microsoft-edge/"
+      ],
+      "next": [
+        "microsoft-edge",
+        "Microsoft recommends Edge with IE mode for legacy sites.",
+        "https://blogs.windows.com/windowsexperience/2021/05/19/the-future-of-internet-explorer-on-windows-10-is-in-microsoft-edge/"
+      ]
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi Browser for Android",
+      "product": "kiwi-browser",
+      "date": "2025-01",
+      "kind": "Maintenance ended",
+      "engine": "Blink",
+      "note": "January was the final maintenance month. The notice gives no precise shutdown day.",
+      "source": "https://github.com/kiwibrowser/src.next",
+      "version": null,
+      "reason": null,
+      "next": [
+        "microsoft-edge",
+        "The project described an Edge migration option for extension users.",
+        "https://github.com/kiwibrowser/src.next"
+      ]
+    },
+    {
+      "id": "arc",
+      "name": "Arc for macOS and Windows",
+      "product": "arc",
+      "date": "2026-12-22",
+      "kind": "Desktop retirement",
+      "engine": "Blink",
+      "note": "The publisher confirmed desktop retirement. The earlier acquisition is a separate event.",
+      "source": "https://arc.net/",
+      "version": null,
+      "reason": null,
+      "next": [
+        "dia",
+        "The publisher directs desktop users to Dia.",
+        "https://arc.net/"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "1996-04-30",
+      "topic": "Browser wars",
+      "event": "Internet Explorer expanded across platforms.",
+      "note": "Microsoft promoted platform coverage and language support during competition with Netscape.",
+      "url": "https://news.microsoft.com/source/1996/04/30/microsoft-internet-explorer-web-browser-available-on-all-major-platforms-offers-broadest-international-support/",
+      "entry": "ie11"
+    },
+    {
+      "date": "1998-05-18",
+      "topic": "Browser wars",
+      "event": "The US Justice Department filed its Microsoft suit.",
+      "note": "The complaint challenged browser distribution practices involving Internet Explorer and Netscape. This event records allegations.",
+      "url": "https://www.justice.gov/archive/atr/public/press_releases/1998/1764.htm",
+      "entry": "navigator"
+    },
+    {
+      "date": "1999-03",
+      "topic": "Corporate history",
+      "event": "AOL and Netscape completed their merger.",
+      "note": "The corporate transaction preceded the retirement of the browser by nearly nine years.",
+      "url": "https://www.washingtonpost.com/archive/business/1999/03/18/aol-netscape-merger-official/1443fa83-6b64-43d9-9c6a-d88e5961e6b9/",
+      "entry": "navigator"
+    },
+    {
+      "date": "2007-12-28",
+      "topic": "Browser wars",
+      "event": "AOL announced the end of Netscape releases.",
+      "note": "Mozilla records AOL’s recommendation to switch to Firefox. The support deadline was later extended.",
+      "url": "https://blog.mozilla.org/community/2013/07/08/milestone-aol-announces-end-of-netscape-releases-and-recommends-firefox/",
+      "entry": "navigator"
+    },
+    {
+      "date": "2009-12",
+      "topic": "Browser wars",
+      "event": "The European Commission accepted browser choice commitments.",
+      "note": "The commitments addressed browser distribution in the European Economic Area.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+      "entry": "ie11"
+    },
+    {
+      "date": "2018-12-06",
+      "topic": "Engines",
+      "event": "Microsoft announced a desktop move to Chromium.",
+      "note": "The announcement preceded the launch of the new Edge and the retirement of EdgeHTML desktop builds.",
+      "url": "https://blogs.windows.com/windowsexperience/2018/12/06/microsoft-edge-making-the-web-better-through-more-open-source-collaboration/",
+      "entry": "edge-legacy"
+    }
+  ]
+}
