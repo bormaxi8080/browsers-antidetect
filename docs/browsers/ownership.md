@@ -32,6 +32,15 @@ An address does not establish where contributors live, where data is processed, 
 
 ## Reading historical addresses
 
-The [Arc terms](https://start.arc.net/terms-of-use) and [Dia terms](https://www.diabrowser.com/termsofuse) identify a Brooklyn address for The Browser Company. The address field describes those agreements. The acquisition timeline answers a different question. For Netscape Navigator 9, the [2007 headquarters move](https://www.washingtonpost.com/archive/national/2007/09/18/aol-moving-executives-headquarters-to-new-york/696dd05d-3b93-4e3c-b6a9-0a256d47d573/) describes AOL during the product’s lifetime.
+The [Arc privacy notice](https://arc.net/privacy) and [Dia terms](https://www.diabrowser.com/termsofuse) identify a Brooklyn address for The Browser Company. The address field describes those documents. The acquisition timeline answers a different question. For Netscape Navigator 9, the [2007 headquarters move](https://www.washingtonpost.com/archive/national/2007/09/18/aol-moving-executives-headquarters-to-new-york/696dd05d-3b93-4e3c-b6a9-0a256d47d573/) describes AOL during the product’s lifetime.
 
 [Floorp](https://docs.floorp.app/docs/other/faq/) describes the main location of a community. [KDE e.V.](https://ev.kde.org/whatiskdeev/) describes a representative association. Its registration alone cannot establish a single developer country for every KDE browser.
+
+## Company profiles and control dates
+
+The [organization directory](https://browsers.osintech.dev/#ecosystem?view=ownership) links the parties in a transaction to each other and to the affected catalog products. Each entry identifies the role and the source. An absent parent or date means that the directory has no verified entry.
+
+- [Atlassian](https://www.atlassian.com/blog/company-news/atlassian-acquires-the-browser-company) announced an agreement on 4 September 2025. Its [annual filing](https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm) confirms completion on 20 October. Follow [The Browser Company](https://browsers.osintech.dev/#ecosystem?view=ownership&company=browser-company) to Arc and Dia.
+- [Alphabet's 2015 filing](https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm) distinguishes the August plan from the October reorganization of Google Inc. The [2025 filing](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm) identifies Google LLC as a subsidiary. A group parent can sit above intermediate entities.
+- [Mozilla](https://www-archive.mozilla.org/press/mozilla-2005-08-03.html) announced the formation of a subsidiary on 3 August 2005. The date belongs to the announcement.
+- [Mullvad](https://mullvad.net/en/about) names Amagicom AB as its parent. The [Tor Project](https://support.torproject.org/mullvad-browser/faqs/what-is-mullvad-browser/) documents a development partnership with Mullvad. These relationships have different scopes.

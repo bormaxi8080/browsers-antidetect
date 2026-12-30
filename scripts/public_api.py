@@ -63,7 +63,19 @@ def publish(out, data, graph, statistics):
         require(edges, f"Missing ownership diagram entry for {name}")
         companies.append({"id": key, "name": name, "relationships": edges,
                           "guide": BASE + "guide/browsers/ownership/"})
-    directory("companies", companies)
+    snapshot = graph["organizations"]
+    existing = {row["id"]: row for row in companies}
+    for slug, entity in snapshot["entities"].items():
+        # Preserve the original API path and graph labels for existing clients.
+        key = "the-browser-company" if slug == "browser-company" else slug
+        if key not in existing:
+            existing[key] = {"id": key, "name": entity["name"], "relationships": [],
+                             "guide": BASE + "guide/browsers/ownership/"}
+        existing[key].update(slug=slug, entity=entity, reviewed=snapshot["reviewed"],
+                             profile=BASE + "#ecosystem?view=ownership&company=" + slug,
+                             control=[r for r in snapshot["relationships"]
+                                      if slug in (r["parent"], r["child"])])
+    directory("companies", existing.values())
     directory("releases", graph["releases"])
     directory("release-events", graph["releaseEvents"])
     directory("changes", [dict(snapshot, id=snapshot["version"]) for snapshot in data["changes"]])

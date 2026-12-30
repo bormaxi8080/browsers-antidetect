@@ -13,7 +13,7 @@ curl --fail --silent --show-error https://browsers.osintech.dev/api/v1/products/
 | products/index.json | All resources, including publications |
 | browsers/index.json, publications/index.json | Subsets by group |
 | engines/index.json | Resources classified as engine documentation |
-| companies/index.json | Selected organizations and labeled edges from the ownership guide. A collaboration does not establish ownership. |
+| companies/index.json | Organization profiles with dated control evidence and legacy diagram edges. Use slug to resolve control links. The original the-browser-company.json path maps to browser-company. |
 | release-events/index.json | Reviewed publisher events keyed by stable discovery ID |
 | releases/index.json | Channel observations and last successful UTC check dates |
 | changes/index.json | Historical field differences by release. Changes can refer to retired IDs. |
@@ -125,3 +125,7 @@ Join [catalog changes](https://browsers.osintech.dev/downloads/changes.json) by 
 ## Pricing and access
 
 The optional `access` array in [product JSON](https://browsers.osintech.dev/api/v1/products/firecrawl.json) and catalog exports represents individual offers. A missing or empty list means no offers have been documented. Match all constraints against the same array item. See the [field dictionary](DATA_DICTIONARY.md#pricing-and-access) and [schema](schemas/product.json).
+
+## Ownership evidence
+
+[Download ownership.json](https://browsers.osintech.dev/downloads/ownership.json) or read the organizations member of [ecosystem.json](https://browsers.osintech.dev/api/v1/ecosystem.json). The snapshot review date covers all entries. Entities are keyed by stable slug. Facts and product roles pair a value with an evidence URL. Product keys are catalog IDs. Relationships connect a group parent to a child. Each event stores its ISO date, stage, description and source in order. Empty events indicate an undated relationship. Missing links imply no conclusion. The legacy ownership diagram remains available separately.

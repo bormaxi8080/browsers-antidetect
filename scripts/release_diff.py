@@ -24,6 +24,13 @@ def changes(old, current):
     return result
 
 
+def attach_ownership(rows, data):
+    for key, org in data["entities"].items():
+        control = [rel for rel in data["relationships"] if rel["child"] == key]
+        for product, role in org["products"].items():
+            rows[product]["organization." + key] = [org["name"], role, control]
+
+
 def snapshot(tag, day):
     previous, current, documented = {}, {}, {}
     old_paths = set(subprocess.check_output(
@@ -59,6 +66,11 @@ def snapshot(tag, day):
         for key, fields in facts.items():
             for field, value in fields.items():
                 rows[key]["profile." + field] = value
+    ownership_path = "data/ownership.json"
+    if ownership_path in old_paths:
+        attach_ownership(previous, json.loads(subprocess.check_output(
+            ["git", "show", f"refs/tags/{tag}:{ownership_path}"], cwd=catalog.ROOT)))
+    attach_ownership(current, json.loads((catalog.ROOT / ownership_path).read_text()))
     old_icons = yaml.safe_load(subprocess.check_output(
         ["git", "show", f"refs/tags/{tag}:data/icons.yaml"], cwd=catalog.ROOT))
     for rows, registry in ((previous, old_icons), (current, catalog.read_yaml("data/icons.yaml"))):

@@ -15,7 +15,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 
 ### Phase II — Browser intelligence
 
-- [ ] **1.90.0 — Browser Ownership Intelligence.** Create linked company profiles with legal names, headquarters, jurisdiction, founding date, parents, subsidiaries, acquisitions, products, official sites, GitHub organizations and evidence. Map ownership changes over time.
+- [x] **1.90.0 — Browser Ownership Intelligence.** Create linked company profiles with legal names, headquarters, jurisdiction, founding date, parents, subsidiaries, acquisitions, products, official sites, GitHub organizations and evidence. Map ownership changes over time.
 - [ ] **1.91.0 — Browser DNA 2.0.** Distinguish forks, upstream bases, engines, runtimes, development, ownership, acquisitions, succession and replacement. Add historical views, accessible text and filters for engine, country, developer, period and status.
 - [ ] **1.92.0 — Browser History & Graveyard.** Connect the timeline, browser wars, historical engines, acquisitions, mergers and discontinued products. Document shutdown reasons, final versions, successors and archived sources.
 - [ ] **1.93.0 — Release Tracker 2.0.** Revisit the [39 held events](reports/discovery/updates.md). Expand official monitoring, dated archives, platform histories, latest confirmed updates and Stable, Beta, Dev, Canary, Nightly and ESR channels. Add a calendar and ICS. Retain the existing RSS and Atom feeds. Never infer abandonment from release age alone.
@@ -781,7 +781,8 @@ Track verified parent companies, forks and successors in [Browser Intelligence](
 - [ ] Extend **Browser DNA** with parent projects, upstream repositories, rendering and JavaScript engines, first releases, forks, developers, owners, engine transitions, end of support and successors. Distinguish forks, engine use, editions and corporate relationships.
 - [x] Add graph text scaling, exact timeline year filtering and product links.
 - [ ] Add dated historical graph views and expand the text equivalents.
-- [ ] Build **Browser Ownership Intelligence** with company pages, developer, legal entity, parent, jurisdiction, founding year, acquisitions, related products, privacy policy, terms and dated sources. Preserve conflicting evidence and historical ownership.
+- [ ] Extend the initial 11 profiles. Verify Amagicom AB's control date and independent corporate site, The Browser Company's incorporation, headquarters and founding date, Mozilla Corporation's incorporation, intermediate Google entities and regional contracting parties. Locate archived Arc terms after the redirect. Keep privacy notices scoped to their effective dates. Verify Waterfox's ownership chain and dates against corporate records before using the [2023 independence post](https://www.waterfox.com/blog/a-new-chapter-for-waterfox/). Keep unresolved policy and GitHub affiliations open.
+- [x] Build **Browser Ownership Intelligence** with company pages, developer, legal entity, parent, jurisdiction, founding year, acquisitions, related products, privacy policy, terms and dated sources. Preserve conflicting evidence and historical ownership.
 
 ### Release Tracker source checks · 1.83.0
 

@@ -120,3 +120,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.87.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.87.0) | Product Profiles 2.0 | Link scoped developer, corporate and lifecycle sources with dated profile histories and comparable products. |
 | [1.88.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.88.0) | Pricing & Access | Compare dated offers, billing units, registration, payment cards and deployment. |
 | [1.89.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.89.0) | Artwork & Platform Coverage | Review source artwork, document publisher and platform evidence and filter by badge. |
+| [1.90.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.90.0) | Browser Ownership Intelligence | Trace product roles, corporate control and dated changes through linked organization profiles. |

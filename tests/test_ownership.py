@@ -50,3 +50,12 @@ class OwnershipTests(unittest.TestCase):
         event[0] = "2015-08-10"
         event[3] = ""
         self.invalid()
+
+    def test_release_history_scopes_control_changes(self):
+        from scripts.release_diff import attach_ownership, changes
+        before = {row["id"]: {} for row in self.records}
+        after = {row["id"]: {} for row in self.records}
+        attach_ownership(before, self.data)
+        self.data["relationships"] = [e for e in self.edges if e["parent"] != "atlassian"]
+        attach_ownership(after, self.data)
+        self.assertEqual(set(changes(before, after)), {"arc", "dia"})

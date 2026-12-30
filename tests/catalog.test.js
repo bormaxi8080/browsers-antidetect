@@ -248,3 +248,19 @@ test("organization views link only documented roles and handle stale snapshots",
   }
   assert.match(ecosystem({records},data,{view:"ownership",company:"__proto__"}),/Unknown organization/)
 })
+
+test("company API preserves diagram IDs and resolves profile and control links", () => {
+  const read = file => JSON.parse(readFileSync("dist/api/v1/" + file))
+  const snapshot = read("ecosystem.json").organizations
+  const companies = read("companies/index.json").map(row => read(row.path))
+  assert.deepEqual(companies.map(c => c.slug).sort(),Object.keys(snapshot.entities).sort())
+  for (const c of companies) {
+    assert.deepEqual(c.entity,snapshot.entities[c.slug])
+    assert.equal(c.reviewed,snapshot.reviewed)
+    assert.equal(new URL(c.profile).hash,"#ecosystem?view=ownership&company="+c.slug)
+    assert.deepEqual(c.control,snapshot.relationships.filter(r => [r.parent,r.child].includes(c.slug)))
+  }
+  const legacy = read("companies/the-browser-company.json")
+  assert.equal(legacy.slug,"browser-company")
+  assert.ok(legacy.relationships.length)
+})

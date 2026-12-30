@@ -859,9 +859,9 @@
     country: United States
     countryCode: us
     countryBasis: Publisher address
-    countryEntity: The Browser Company of New York Inc. (Arc terms)
-    countrySource: https://start.arc.net/terms-of-use
-    countryReviewed: '2026-12-29'
+    countryEntity: The Browser Company (Arc privacy notice, October 2025)
+    countrySource: https://arc.net/privacy
+    countryReviewed: '2026-12-30'
     lifecycle:
     - Historical
     - Outdated

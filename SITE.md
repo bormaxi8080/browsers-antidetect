@@ -158,3 +158,7 @@ The portal loads glossary assets only on this page. Search matches exact titles 
 Open [Data Quality](https://browsers.osintech.dev/#quality) to filter by project image, topic symbol, country flag, platform or extension host. Combine a badge with any existing catalog filter. The badges in downloads/icon-coverage.json count records once per badge type within each group. They overlap. References can intentionally have no platform.
 
 A country flag identifies the entity and basis shown on the profile. For example, Google's registration uses US terms. Regional operators and storefronts may differ. Docker on Steel and Crawl4AI refers to self-hosting. Web on Browse AI refers to its dashboard. The curl download directory includes third-party builds. A platform badge alone implies no upstream support guarantee.
+
+## Browser Ownership Intelligence
+
+Open [Ownership map](https://browsers.osintech.dev/#ecosystem?view=ownership) under Ecosystem. Choose an organization or open it from a product. Share the resulting URL to preserve the selected company. Check each event's date and source before interpreting an announcement as a transfer of control. The [guide](docs/browsers/ownership.md) explains the distinctions.

@@ -4,6 +4,11 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.90.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.90.0) · 2026-12-30
+
+- Link 11 organizations to nine products in the [ownership map](https://browsers.osintech.dev/#ecosystem?view=ownership). Separate four control relationships from product roles and show five dated events.
+- Publish ownership evidence as JSON and track product role and parent changes in release comparisons. Replace a redirected Arc terms link with the privacy notice for the address and the acquisition filing for the developer.
+
 ## [1.89.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.89.0) · 2026-12-30
 
 - Add artwork and badge filters to [Data Quality](https://browsers.osintech.dev/#quality) and the catalog. Export badge counts by group.
