@@ -59,7 +59,9 @@ def attach_access(rows, registry, as_of):
         require(isinstance(plans, list) and (plans or key not in registry), key)
         seen = set()
         for p in plans:
-            require(isinstance(p, dict) and set(p) == expected, key)
+            require(isinstance(p, dict) and set(p) - {"accountSource"} == expected, key)
+            if "accountSource" in p:
+                require(p["account"] and source_url(p["accountSource"]), key)
             require(plain(p["edition"]) and p["edition"].casefold() not in seen and plain(p["scope"])
                     and source_url(p["source"]) and date.fromisoformat(p["reviewed"]) <= as_of, key)
             seen.add(p["edition"].casefold())

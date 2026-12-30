@@ -118,3 +118,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.85.0) | Scheduled discovery | Compare public metadata on standard runners and require manual source review. |
 | [1.86.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.86.0) | Catalog Data Quality 2.0 | Separate field evidence from coverage. Link filters, specialty totals, profiles and snapshot differences. |
 | [1.87.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.87.0) | Product Profiles 2.0 | Link scoped developer, corporate and lifecycle sources with dated profile histories and comparable products. |
+| [1.88.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.88.0) | Pricing & Access | Compare dated offers, billing units, registration, payment cards and deployment. |

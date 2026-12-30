@@ -1,7 +1,7 @@
 import test from "node:test"
 import assert from "node:assert/strict"
 import {readFileSync} from "node:fs"
-import {useCases, documentation, options, link, select, escapeHtml, sectionsFor} from "../web/catalog.js"
+import {matchingPlans, useCases, documentation, options, link, select, escapeHtml, sectionsFor} from "../web/catalog.js"
 
 const {records} = JSON.parse(readFileSync("dist/downloads/catalog.json"))
 const sections = JSON.parse(readFileSync("dist/sections.json"))
@@ -208,4 +208,18 @@ test("explicit support links and scoped ownership are discoverable", () => {
   assert.equal(documentation(firefox),"https://support.mozilla.org/en-US/products/firefox")
   assert.ok(select(records,{q:"Atlassian Corporation"}).some(r => r.id === "dia"))
   assert.ok(select(records,{q:"Mozilla Foundation",docs:"Linked"}).includes(firefox))
+})
+
+test("eligibility, price and deployment must belong to one offer", () => {
+  const cloud = records.find(r => r.id === "firecrawl")
+  assert.equal(matchingPlans(cloud,{pricing:"Freemium",card:"Required"}).length,0)
+  assert.equal(matchingPlans(cloud,{deployment:"Self-hosted",billing:"No charge"}).length,0)
+  assert.equal(matchingPlans(cloud,{billing:"Pay as you go",card:"Required"})[0].amount,"5")
+  assert.equal(select([cloud],{billing:"No charge",card:"Required"}).length,0)
+  assert.equal(select([cloud],{pricing:"Freemium",card:"Not required"}).length,1)
+  const firefox = records.find(r => r.id === "mozilla-firefox")
+  assert.equal(matchingPlans(firefox,{account:"Not required"}).length,1)
+  assert.equal(matchingPlans(firefox,{card:"Not required"}).length,0)
+  assert.equal(select([{...firefox,access:[]}],{pricing:"Free"}).length,0)
+  assert.equal(select(records,{pricing:"Free trial",card:"Not required"}).some(r=>r.id==="stillio"),true)
 })

@@ -21,12 +21,13 @@
       "pricing": "Free",
       "billing": "No charge",
       "deployment": "Local",
-      "account": null,
+      "account": "Optional",
       "card": null,
       "amount": "0",
       "currency": null,
       "unit": null,
-      "scope": "Browser only. Optional services have separate terms.",
+      "scope": "Browsing does not require an account. Sync across devices does.",
+      "accountSource": "https://www.mozilla.org/en-GB/privacy/faq/",
       "source": "https://www.mozilla.org/en-US/firefox/faq/",
       "reviewed": "2026-12-30"
     }

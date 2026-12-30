@@ -51,3 +51,13 @@ Version 1.9.0 omits missing release channels from the denominator for remote ses
 ## In-App Browsers
 
 The `in-app-browsers` group requires `details.hostApp`, `implementation`, platform variants and sources. The optional notes `userAgent`, `isolation`, `injection`, `externalBrowser`, `linkHistory`, `telemetry`, `miniApps` and `verifiedVersion` describe the scoped evidence. Omitted fields are unconfirmed. Review dates describe editorial checks. Only use a version when the browsing behavior was documented for that build. The download uses `icon.artwork: host` for host icons. Filter the interactive catalog with `hostApp`. The API includes these records in products and categories, outside the standalone browser index.
+
+## Pricing and access
+
+The [offer registry](data/access.json) feeds catalog JSON, the appended JSON-valued `access` CSV column, public product records and profile history. Each offer records edition, scope, source and review date. The optional `accountSource` cites a separate account policy. Dates refer to inspection of public terms. They do not change the product review date.
+
+- `pricing` distinguishes Free software, Freemium tiers, Free trial, Intro credits, Paid and Unverified. A trial has a time limit. Intro credits have no assumed renewal.
+- `billing` distinguishes No charge for the stated allowance, Subscription, Pay as you go and Unverified. A zero price applies only within the stated scope. Check overage rules separately.
+- `amount` is a decimal string, including "0" for no charge. A missing price is null. Positive quotes include currency and unit. USD denotes US dollar rates, EUR denotes euros. Monthly equivalents paid annually retain the commitment in the unit.
+- `account` and `card` are Required, Optional, Not required or null for insufficient evidence. Optional matches Not required. No payment requirement is inferred from the price.
+- `deployment` is Local, Hosted, Self-hosted or Unverified for the selected offer. Product source model, repository license and hosting evidence remain separate fields. The pricing filters do not infer licensing.

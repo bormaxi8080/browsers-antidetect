@@ -19,6 +19,12 @@ Open **Browse by use case** above the results. Counts reflect your current searc
 
 Scenarios overlap. The privacy view includes resources with advisories. Check the profile for sources, review date, related resources and available release events. Hosting uses explicit hosted channels and self-hosted channel or storage labels. API evidence requires the Hosted API channel. Documentation links use doc or docs subdomains and doc, docs or documentation paths in catalog sources. Release links record available references only. Missing evidence does not rule out a feature or establish support status.
 
+## Pricing and access
+
+[Browse dated offers](https://browsers.osintech.dev/#pricing) or combine Pricing, Billing, Registration, Payment card and Plan deployment in Filters. A product matches when one offer meets all five conditions. The product page keeps other plans visible for context. The no-registration filter includes optional accounts. Unconfirmed requirements do not match either confirmed answer.
+
+Compare [Firecrawl and Tavily](https://browsers.osintech.dev/#compare?ids=firecrawl,tavily) or open [Firefox account terms](https://browsers.osintech.dev/#resource/mozilla-firefox?section=pricing). Check the linked provider before relying on any price. The catalog samples offers and omits checkout taxes, regional conversions and negotiated agreements. A free trial can expire. Starting credits can run out. Self-hosting may incur operating costs.
+
 ## Product profiles
 
 Open [Firefox](https://browsers.osintech.dev/#resource/mozilla-firefox), [Dia](https://browsers.osintech.dev/resources/dia/) or [Internet Explorer 11](https://browsers.osintech.dev/#resource/internet-explorer-11). Product background identifies the scope, source and review date for each new claim. Registration, headquarters, project origin and service terms have different meanings. A company acquisition describes ownership of the developer. It need not identify the owner of every trademark or component.

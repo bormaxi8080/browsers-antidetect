@@ -121,3 +121,7 @@ Use [the API index](https://browsers.osintech.dev/api/v1/release-events/index.js
 The optional additive fields `profileFacts` and `alternatives` appear in [products](https://browsers.osintech.dev/api/v1/products/mozilla-firefox.json) and catalog JSON. Each [reviewed fact](data/profile-facts.json) supplies a string value, scope, source and ISO review date. Missing facts remain absent. A launch year can denote a named generation or stable milestone. Each comparison candidate supplies its ID, name and common platforms. An empty platform list indicates a specialty-only match. See the [selection rules](SITE.md#product-profiles).
 
 Join [catalog changes](https://browsers.osintech.dev/downloads/changes.json) by product ID to reconstruct the list of recorded edits. From 1.87.0, `profile.` and `citation.` identify changed background and field-source entries. Derived comparison lists can change when another record changes. The eight-field quality denominator and CSV columns remain stable.
+
+## Pricing and access
+
+The optional `access` array in [product JSON](https://browsers.osintech.dev/api/v1/products/firecrawl.json) and catalog exports represents individual offers. A missing or empty list means no offers have been documented. Match all constraints against the same array item. See the [field dictionary](DATA_DICTIONARY.md#pricing-and-access) and [schema](schemas/product.json).

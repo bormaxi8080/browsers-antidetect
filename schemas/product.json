@@ -23,6 +23,7 @@
       "type":"object","additionalProperties":false,
       "required":["edition","pricing","billing","deployment","account","card","amount","currency","unit","scope","source","reviewed"],
       "properties":{
+        "accountSource":{"type":"string","format":"uri"},
         "edition":{"type":"string"},"scope":{"type":"string"},
         "pricing":{"enum":["Free","Freemium","Free trial","Intro credits","Paid","Unverified"]},
         "billing":{"enum":["No charge","Subscription","Pay as you go","Unverified"]},

@@ -1,5 +1,5 @@
 import {ecosystem, relations} from "./ecosystem.js"
-import {useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
+import {matchingPlans, useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
 const $ = sel => document.querySelector(sel)
@@ -101,6 +101,7 @@ function sidebar() {
     <select id="group" aria-label="Category">${entries.map(([key,n]) => `<option value="${key}" ${params.group === key ? "selected" : ""}>${groupLabel(key)} (${n})</option>`).join("")}</select>${icon("chevron-down")}</label>
     <h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
     <a class="aside-link" href="${h(go({saved: params.saved ? "" : "1"}))}">${icon("bookmark")}Saved${count(saved.size)}</a>
+    <a class="aside-link" href="#pricing">${icon("list")}Pricing &amp; access</a>
     <a class="aside-link" href="#downloads">${icon("download")}Download data</a></aside>`
 }
 
@@ -163,7 +164,7 @@ function card(r) {
     <div class="row">${mark(r)}<div class="name"><h3><a href="${url}">${h(r.name)}</a></h3>
       <small>${country(r)}${h(groupLabel(r.group))}</small>${platforms(r)}${extensionHosts(r)}${lifecycle(r)}</div>${save(r)}</div>
     <p>${editionNotice(r)}${h(r.details.summary)}</p>${advisory(r)}
-    <div class="tags">${[r.details.consoleType || engine || r.category, r.details.integration, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
+    <div class="tags">${[...new Set(matchingPlans(r,params).map(p => p.pricing).filter(s => s !== "Unverified")),r.details.consoleType || engine || r.category, r.details.integration, r.details.model, r.status !== "listed" && !(r.status === "retired" && r.details.lifecycle) ? r.status : ""].filter(Boolean).map(v =>
       `<span>${h(v)}</span>`).join("")}${coverage(r)}</div>
     <div class="bottom">${compareButton(r)}<a class="more" href="${url}">Details ${icon("arrow-right")}</a></div>
   </article>`
@@ -217,6 +218,7 @@ function results() {
       <div class="box views">${action("grid", "Grid view", "layout-grid", !list)}${action("list", "List view", "list", list)}</div>
       ${exportMenu()}</div>
     </div>
+    <a class="pricing-mobile" href="#pricing">Pricing &amp; access ${icon("arrow-right")}</a>
     ${browseByUseCase()}
     ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || (k === "evidence" ? "Unconfirmed editions" : "Since")} · ${h(facetLabel(k,params[k]))} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
     ${chosen().length ? `<a class="hits" href="${h(toCompare())}">Compare selected (${chosen().length}) ${icon("arrow-right")}</a>` : ""}
@@ -300,6 +302,50 @@ const inAppFields = Object.entries({
   "verifiedVersion": "Last verified app version"
 })
 
+function price(p) {
+  if (p.amount === null) return "Price unverified"
+  return p.amount === "0" ? "No charge" : p.currency+" "+p.amount+" / "+p.unit
+}
+
+function planSummary(p) {
+  return [p.edition, p.pricing, price(p), p.billing === "No charge" ? "" : p.billing,
+    "Registration · "+(p.account || "Unverified"), "Card · "+(p.card || "Unverified")].filter(Boolean).join(" · ")
+}
+
+function accessPanel(r) {
+  if (!r.access?.length) return ""
+  const matches = matchingPlans(r,params)
+  return `<section class="access-panel" aria-label="Pricing and access">
+    <h2>Pricing &amp; access</h2>
+    <p>Selected offers at the review date. Check current terms before signing up. <a href="#pricing">Browse all reviewed plans</a></p>
+    ${r.access.map(p => `<div class="offer">
+      <div class="offer-heading"><h3>${h(p.edition)}</h3><strong>${h(price(p))}</strong></div>
+      <div class="tags">${[p.pricing,p.billing !== "No charge" && p.billing !== "Unverified" && p.billing,
+        p.deployment !== "Unverified" && p.deployment,matches.length < r.access.length && matches.includes(p) && "Matches filters"]
+        .filter(Boolean).map(label => `<span>${h(label)}</span>`).join("")}</div>
+      <p>${h(p.scope)}</p>
+      <div>Registration · ${h(p.account || "Unverified")}<br>Payment card · ${h(p.card || "Unverified")}</div>
+      <small>${ext(p.source,"Provider terms")}${p.accountSource ? " · "+ext(p.accountSource,"Account policy") : ""} · Reviewed ${h(p.reviewed)}</small>
+    </div>`).join("")}</section>`
+}
+
+function pricingPage() {
+  const rows = db.records.filter(r => r.access?.length).sort((a,b) => a.name.localeCompare(b.name,"en"))
+  const links = [["Free software",{pricing:"Free"}],["Free tiers",{pricing:"Freemium"}],
+    ["Trials",{pricing:"Free trial"}],["Intro credits",{pricing:"Intro credits"}],
+    ["No card required",{card:"Not required"}],["No registration required",{account:"Not required"}],
+    ["Subscription",{billing:"Subscription"}],["Pay as you go",{billing:"Pay as you go"}],
+    ["Self-hosted",{deployment:"Self-hosted"}]]
+  return `<section class="wrap inner">${back()}<h1>Pricing &amp; access</h1>
+    <p>${rows.reduce((n,r) => n+r.access.length,0)} reviewed offers across ${rows.length} products. Free tiers can have limits. Trials expire and introductory credits may run out. Hosting costs and software licenses are separate.</p>
+    <nav class="audit-states" aria-label="Access filters">${links.map(([label,filters]) =>
+      `<a href="${h(link("catalog",filters))}">${h(label)} ${count(rows.filter(r => matchingPlans(r,filters).length).length)}</a>`).join("")}</nav>
+    <p>Counts refer to products. Combine filters in the catalog to match one offer. Select a product for sources, limits and review dates.</p>
+    <div class="plan-list">${rows.map(r => `<a href="${h(link("resource/"+r.id,{section:"pricing"}))}">
+      <strong>${h(r.name)}</strong><span>${r.access.map(p => h(p.edition+" · "+price(p))).join("<br>")}</span></a>`).join("")}</div>
+    </section>`
+}
+
 function identity(r) {
   const entries = Object.entries(r.profileFacts || {})
   if (!entries.length) return ""
@@ -351,7 +397,7 @@ function detail(r) {
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
   const history = (db.changes || []).filter(s => s.changes[r.id])
   const sections = {overview:true,technical:tech.length || d.variants,privacy:d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
-    releases:d.releases || d.channels,research:r.citation,sources:true,history:history.length}
+    pricing:r.access?.length, releases:d.releases || d.channels,research:r.citation,sources:true,history:history.length}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
   const visible = current === "overview" ? fields : current === "technical" ? tech :
@@ -379,6 +425,7 @@ function detail(r) {
     ${r.icon.artwork === "provider" ? "<p>The icon identifies the provider or host. A separate component logo remains unverified.</p>" : ""}
     ${current === "sources" && r.icon.artwork === "readme" ? "<p>The thumbnail shows artwork from the project README. A standalone logo remains unverified.</p>" : ""}
     <dl>${visible.filter(([,v]) => v).map(([k,v]) => `<dt>${k}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+    ${show("pricing") ? accessPanel(r) : ""}
     ${show("sources") ? identity(r) : ""}
     ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h([v.platforms.join(", "), v.engine, v.javascript].filter(Boolean).join(" · "))}</p>`).join("")}` : ""}
@@ -411,6 +458,7 @@ function downloads() {
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
+    <p><a href="#pricing">Pricing &amp; access</a></p>
     <p><a href="#changes">What’s new in the catalog</a></p>
     <section aria-labelledby="scheduled-checks">
       <h2 id="scheduled-checks">Scheduled checks</h2>
@@ -462,6 +510,7 @@ function render() {
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()
   else if (route === "changes") $("#main").innerHTML = changesPage()
+  else if (route === "pricing") $("#main").innerHTML = pricingPage()
   else if (route === "quality") $("#main").innerHTML = qualityPage()
   else if (route === "downloads") $("#main").innerHTML = downloads()
   else if (route.startsWith("resource/")) {
@@ -501,6 +550,7 @@ function filterPanel() {
     <p>Historical marks past generations. Outdated marks editions with documented end of support or maintenance. Unmarked entries may still need review.</p>
     <p>Extension browser identifies a documented host. Web indicates a browser interface and Docker a container deployment.</p>
     <p>Platform, engine and runtime must match a single documented edition. Strict matching excludes missing values. Include unconfirmed editions to see partial matches with a missing engine or runtime. Conflicting values are always excluded.</p>
+    <p>Pricing, billing, registration, payment card and plan deployment must match one offer. Unverified means the provider terms did not establish the answer. <a href="#pricing">Browse reviewed offers</a></p>
     <p>Catalog field alone selects applicable records. Add an evidence status to match that specific field. Outdated evidence refers to the review date.</p>
     <div class="filter-grid">${Object.entries(facets).map(([key, label]) =>
       `<label>${label}<select name="${key}"><option value="">Any</option>${(key === "fieldStatus" && db.audit ? Object.keys(db.audit.states) : options(db.records,key)).map(v =>
@@ -659,6 +709,8 @@ function comparePage() {
       <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button></th>`).join("")}</tr></thead>
     <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r =>
       `<td>${h(value(r) || r.quality?.[comparisonKeys[key]] || "Not reviewed")}</td>`).join("")}</tr>`).join("")}
+      ${rows.some(r => r.access?.length) ? `<tr><th scope="row">Pricing &amp; access</th>${rows.map(r =>
+        `<td>${r.access?.length ? r.access.map(p => `<p>${h(planSummary(p))} · ${h(p.scope)} · ${ext(p.source,p.reviewed)}</p>`).join("") : "Not reviewed"}</td>`).join("")}</tr>` : ""}
       ${rows.some(r => r.details.advisory) ? `<tr><th scope="row">Advisory</th>${rows.map(r =>
         `<td>${advisory(r) || "No assessment recorded"}</td>`).join("")}</tr>` : ""}
       <tr><th scope="row">Sources</th>${rows.map(r => `<td>${r.details.homepage ? ext(r.details.homepage,"Website") : ""} ${ext(r.website,"Primary source")} ${ext(r.guide,"Guide")}

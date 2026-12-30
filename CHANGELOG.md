@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.88.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.88.0) · 2026-12-30
+
+- Publish [Pricing & access](https://browsers.osintech.dev/#pricing) with 44 dated offers across 31 products. Match filters within one offer. Include terms in comparisons, profiles, catalog exports and API v1.
+
 ## [1.87.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.87.0) · 2026-12-30
 
 - Add [Product Profiles 2.0](SITE.md#product-profiles) with catalog edit history, 46 dated facts on 28 profiles, comparison candidates on 253 profiles and three more field citations. Publish background and alternatives in API v1 and on permanent pages.

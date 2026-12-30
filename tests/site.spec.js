@@ -1787,3 +1787,32 @@ test("static profile and API share attributed ownership without scripts", async 
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
   } finally { await page.close() }
 })
+
+test("pricing links, combined filters and shared product views", async ({page}) => {
+  await page.setViewportSize({width:375,height:800})
+  await page.goto("./#catalog")
+  await page.locator(".pricing-mobile").click()
+  await expect(page.locator("h1")).toHaveText("Pricing & access")
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+  await page.getByRole("link",{name:/No registration required/}).click()
+  await page.locator('[data-act="filter"]').click()
+  await page.locator('select[name="card"]').selectOption("Not required")
+  await page.getByRole("button",{name:"Apply filters"}).click()
+  await page.reload()
+  await expect(page.locator(".card h3")).toHaveCount(1)
+  await page.locator(".card h3 a").click()
+  await page.locator(".profile-sections").getByText("Pricing").click()
+  await page.reload()
+  await expect(page.locator(".offer").first()).toContainText("Matches filters")
+  await expect(page.locator(".offer").last()).toContainText("EUR 59 / month")
+  await expect(page.locator(".offer a").first()).toHaveAttribute("href","https://kameleo.io/pricing")
+  await page.goto("./#compare?ids=firecrawl,tavily")
+  await expect(page.locator("tr").filter({hasText:"Pricing & access"})).toContainText("USD 0.008 / credit")
+})
+
+test("access terms on permanent pages keep account citations and price scope", async ({page}) => {
+  await page.goto("./resources/mozilla-firefox/")
+  await expect(page.getByText("Account policy",{exact:true})).toHaveAttribute("href","https://www.mozilla.org/en-GB/privacy/faq/")
+  await page.goto("./resources/browserless/")
+  await expect(page.locator("main")).toContainText("USD 25 / month billed annually")
+})

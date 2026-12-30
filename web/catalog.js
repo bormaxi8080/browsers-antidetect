@@ -74,7 +74,18 @@ export function documentation(r) {
     typeof url === "string" && /^https?:\/\/(?:docs?\.|[^?#]+\/docs?(?:umentation)?(?:[/?#]|$))/i.test(url))
 }
 
+const accessFacets = {pricing:"Pricing", billing:"Billing", account:"Registration", card:"Payment card", deployment:"Plan deployment"}
+const accessKeys = Object.keys(accessFacets)
+const accessValue = (plan,key) => plan[key] ?? "Unverified"
+
+export function matchingPlans(row, filters) {
+  return (row.access || []).filter(plan =>
+    accessKeys.every(key => !filters[key] || accessValue(plan,key) === filters[key] ||
+      (filters[key] === "Not required" && plan[key] === "Optional")))
+}
+
 export const facets = {
+  ...accessFacets,
   qualityField:"Catalog field", fieldStatus:"Evidence status",
   useCase:"Use case", hosting:"Hosting evidence", api:"API evidence", docs:"Documentation link", releaseLink:"Release link", notice:"Catalog notice",
   getRedirects:"GET redirects",
@@ -90,6 +101,7 @@ export const facets = {
 
 function values(r, key) {
   const d = r.details
+  if (accessKeys.includes(key)) return (r.access || []).map(plan => accessValue(plan,key))
   if (key === "qualityField") return Object.keys(r.fieldStatus || {}).filter(k => r.fieldStatus[k] !== "Not applicable")
   if (key === "fieldStatus") return Object.values(r.fieldStatus || {})
   if (key === "useCase") return useCases.filter(c => c.matches(r)).map(c => c.id)
@@ -138,12 +150,13 @@ export function editionMatch(r, p) {
 }
 
 function accepts(r, p) {
+  if (accessKeys.some(key => p[key]) && !matchingPlans(r,p).length) return false
   if (p.qualityField && p.fieldStatus && r.fieldStatus?.[p.qualityField] !== p.fieldStatus) return false
   if (p.since && r.reviewed < p.since) return false
   const match = editionMatch(r, p)
   if (!match || (match === "Unconfirmed" && p.evidence !== "include")) return false
   return Object.keys(facets).every(k =>
-    (k === "qualityField" && p.fieldStatus) || ["platform","engine","runtime"].includes(k) || !p[k] || values(r,k).includes(p[k]))
+    accessKeys.includes(k) || (k === "qualityField" && p.fieldStatus) || ["platform","engine","runtime"].includes(k) || !p[k] || values(r,k).includes(p[k]))
 }
 
 export function comparison(input, index) {

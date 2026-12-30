@@ -195,6 +195,21 @@ def advisory(row):
 
 def profile_context(data, row):
     parts = []
+    if row.get("access"):
+        parts.append("<h2>Pricing &amp; access</h2><p>Selected offers. Check current terms with the provider.</p>")
+        for plan in row["access"]:
+            price = "Price unverified"
+            if plan["amount"] == "0":
+                price = "No charge"
+            elif plan["amount"]:
+                price = f'{plan["currency"]} {plan["amount"]} / {plan["unit"]}'
+            parts.append("<h3>" + esc(plan["edition"]) + "</h3>")
+            parts.append(facts([("Pricing", plan["pricing"]), ("Price", price), ("Billing", plan["billing"]),
+                                ("Deployment", plan["deployment"]), ("Registration", plan["account"] or "Unverified"),
+                                ("Payment card", plan["card"] or "Unverified"), ("Scope", plan["scope"])]))
+            if "accountSource" in plan:
+                parts.append(link(plan["accountSource"], "Account policy") + " · ")
+            parts.append(link(plan["source"], "Provider terms") + " · Reviewed " + esc(plan["reviewed"]))
     if row.get("profileFacts"):
         parts.append("<h2>Product background</h2><dl>")
         for field, fact in row["profileFacts"].items():
