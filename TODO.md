@@ -18,7 +18,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
 - [x] **1.90.0 — Browser Ownership Intelligence.** Create linked company profiles with legal names, headquarters, jurisdiction, founding date, parents, subsidiaries, acquisitions, products, official sites, GitHub organizations and evidence. Map ownership changes over time.
 - [x] **1.91.0 — Browser DNA 2.0.** Distinguish forks, upstream bases, engines, runtimes, development, ownership, acquisitions, succession and replacement. Add historical views, accessible text and filters for engine, country, developer, period and status.
 - [x] **1.92.0 — Browser History & Graveyard.** Connect the timeline, browser wars, historical engines, acquisitions, mergers and discontinued products. Document shutdown reasons, final versions, successors and archived sources.
-- [ ] **1.93.0 — Release Tracker 2.0.** Revisit the [39 held events](reports/discovery/updates.md). Expand official monitoring, dated archives, platform histories, latest confirmed updates and Stable, Beta, Dev, Canary, Nightly and ESR channels. Add a calendar and ICS. Retain the existing RSS and Atom feeds. Never infer abandonment from release age alone.
+- [x] **1.93.0 — Release Tracker 2.0.** Revisit the [39 held events](reports/discovery/updates.md). Expand official monitoring, dated archives, platform histories, latest confirmed updates and Stable, Beta, Dev, Canary, Nightly and ESR channels. Add a calendar and ICS. Retain the existing RSS and Atom feeds. Never infer abandonment from release age alone.
 
 ### Phase III — Catalog expansion
 
@@ -808,7 +808,8 @@ Track verified parent companies, forks and successors in [Browser Intelligence](
 - [x] Add Chromium snapshot revisions, Safari release notes, Safari Technology Preview numbers, WebKitGTK and Vivaldi Stable for macOS and Debian amd64 and arm64.
 - [ ] Verify Vivaldi Windows Stable separately from Snapshot appcasts, Opera major announcements, other WebKit ports and distribution-specific Chromium releases. Do not infer installed versions from tag dates.
 - [x] Publish [35 channels](https://browsers.osintech.dev/#ecosystem?view=releases), rolling observation history, RSS, Atom and JSON with freshness indicators.
-- [ ] Add a separate release calendar and durable archives. Verify stable feeds for Chromium, Vivaldi, Opera, Safari and WebKit before replacing manual links.
+- [x] Add a separate [publication calendar](https://browsers.osintech.dev/#ecosystem?view=releases&tab=calendar), JSON, ICS and [dated archives](https://github.com/bormaxi8080/browsers-antidetect/tree/main/data/channel-archive). Preserve manual checks for ambiguous feeds.
+- [ ] Capture additional dated snapshots at release reviews. The rolling history can lose observations beyond 30 versions per target between snapshots. Verify Windows Vivaldi Stable, partial Chrome rollouts and missing publication dates separately. Review additional channels only when official platform metadata is explicit. Do not infer abandonment from age.
 
 ### 1.15.0 — Research Library
 

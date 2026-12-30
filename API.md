@@ -137,3 +137,9 @@ The optional `access` array in [product JSON](https://browsers.osintech.dev/api/
 ## Browser history
 
 [Download history.json](https://browsers.osintech.dev/downloads/history.json) or use the timeline, graveyard and historyReviewed fields in ecosystem.json. The timeline keeps its display dates, with topic and optional entry, related archive IDs or company slug. Graveyard dates retain day or month precision. Each record has a stable id, a nullable catalog product ID, the historical engine, event kind, note and source. Optional version and reason pairs contain scoped text and a URL. The next tuple contains the target catalog ID, the migration scope and the source. An engine transition can point to the same product. A missing value makes no claim.
+
+## Release calendar and archives
+
+[release-calendar.json](https://browsers.osintech.dev/downloads/release-calendar.json) matches releaseCalendar in ecosystem.json. Publications have stable IDs, product IDs, dates, evidence basis, titles, descriptions, URLs and verification days. The channel basis denotes publisher-dated channel updates. Observations join targets by channel ID and preserve the earliest retained UTC day for each version. Several versions can share a day. Channel history entries can include published and checked when the feed identified a publication date.
+
+The snapshots array lists dated checkpoints available under downloads/channel-archive/YYYY-MM-DD.json. The [ICS file](https://browsers.osintech.dev/downloads/releases.ics) contains transparent all-day events with exclusive end dates. DTSTAMP uses midnight UTC on the recorded verification day. UIDs distinguish platform releases and product updates. Calendar membership can change as rolling versions expire. RSS and Atom remain observation feeds.

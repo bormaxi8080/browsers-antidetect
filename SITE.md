@@ -172,3 +172,9 @@ The period is a year or decade containing a recorded event. A timeline can inclu
 ## Browser History & Graveyard
 
 Open [Graveyard](https://browsers.osintech.dev/#ecosystem?view=graveyard) under Ecosystem. Filter by historical engine and transition type. Select a heading for a permanent link or use Related events to open its timeline. Year, decade and topic selections are shareable. The timeline includes broader product-family history, including events that predate a particular edition. Archive-only entries can exist without an active catalog listing.
+
+## Release calendar and channel archives
+
+The existing Pages job refreshes public metadata. Additional Edge targets share one response. Chrome adds three public VersionHistory requests. No extra job, paid service, installer or browser account is required. Use [the calendar](https://browsers.osintech.dev/#ecosystem?view=releases&tab=calendar) to browse by publication month, product and day. Select the active day again to see the whole month.
+
+Each refresh retains up to 30 observations per target. At a release review, verify data/channels.json, then preserve a new dated copy under data/channel-archive/YYYY-MM-DD.json. Keep prior files unchanged. These checkpoints cover reviewed snapshots only. Scheduled builds reuse published history and never write to Git. RSS and Atom continue to use first observation dates.

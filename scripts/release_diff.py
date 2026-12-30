@@ -91,6 +91,10 @@ def snapshot(tag, day):
         return json.loads(subprocess.check_output(
             ["git", "show", f"refs/tags/{tag}:{path}"], cwd=catalog.ROOT))
 
+    for rows, releases in ((previous, prior("data/release-events.json")),
+                           (current, catalog.read_yaml("data/release-events.json"))):
+        for event in releases:
+            rows[event["product"]]["update." + event["id"]] = event
     attach_dna(previous, prior("data/dna.json"), prior("data/dna-history.json"))
     attach_dna(current, catalog.read_yaml("data/dna.json"), catalog.read_yaml("data/dna-history.json"))
     if "data/history.json" in old_paths:

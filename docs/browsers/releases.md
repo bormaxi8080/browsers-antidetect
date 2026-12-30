@@ -66,7 +66,7 @@ For automated tests, read [Playwright’s release notes](https://playwright.dev/
 
 [Browse product updates](https://browsers.osintech.dev/#ecosystem?view=releases&tab=events) or [download event data](https://browsers.osintech.dev/downloads/release-events.json). The December 30 review used [CrawlRoute](https://crawlroute.com/updates/) for discovery and checked 200 entries against 137 publisher pages. The tracker includes 164 events for 36 profiles. The [review queue](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/discovery/updates.md) explains the remaining 36.
 
-- **Published** records the date on the official notice or release notes. A month stays a month when the publisher gives no day. Two Anchor posts use publisher metadata. Four selectolax releases use the first PyPI file upload, labeled separately.
+- **Published** records the date on the official notice or release notes. A month stays a month when the publisher gives no day. Two Anchor posts and three Kernel entries use publisher metadata. Four selectolax releases use the first PyPI file upload, labeled separately.
 - **Discovered** records when this project collected the lead. **Verified** records when an editor checked the publisher evidence. Verification covers the announcement, without testing the product or confirming rollout to individual accounts.
 - **Archive addition** preserves the directory's backfill label. Its own check date appears on the directory link. Neither date establishes when a feature became available.
 
@@ -89,3 +89,13 @@ Browser channel feeds below retain their original update schedule. Product updat
 - [Safari](https://developer.apple.com/documentation/safari-release-notes) requires a dated release note. The tracker skips beta entries. [Technology Preview](https://developer.apple.com/documentation/safari-technology-preview-release-notes) has its own release counter.
 - [WebKitGTK](https://webkitgtk.org/atom.xml) publishes releases for the GTK port. Its version does not identify the WebKit build in Safari.
 - Vivaldi Stable uses the [macOS appcast](https://update.vivaldi.com/update/1.0/mac/appcast.xml) and the vivaldi-stable package in the [amd64](https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-amd64/Packages) and [arm64](https://repo.vivaldi.com/stable/deb/dists/stable/main/binary-arm64/Packages) indexes. Both indexes also carry Snapshot packages.
+
+## Release Tracker 2.0
+
+Choose a product, channel and platform in [Browser channels](https://browsers.osintech.dev/#ecosystem?view=releases). For example, compare [Edge Dev on Linux x64](https://browsers.osintech.dev/#ecosystem?view=releases&browser=microsoft-edge&channel=Dev&platform=Linux+x64) with the Windows ARM64 feed. The [Edge Enterprise API](https://edgeupdates.microsoft.com/api/products?view=enterprise) identifies separate Windows x64, Windows ARM64, macOS universal and Linux x64 releases. The latest publication time is evaluated independently for Stable, Beta and Dev on each platform.
+
+The [Chrome VersionHistory API](https://developer.chrome.com/docs/web-platform/versionhistory/reference) supplies Windows x64 Beta, Dev and Canary in addition to Stable. Chrome for Testing has separate artifacts. Mozilla Release, ESR, Beta, Developer Edition and Nightly describe Firefox channels. Where a feed does not specify an operating system, the filter names its scope.
+
+[Calendar](https://browsers.osintech.dev/#ecosystem?view=releases&tab=calendar) shows dated channel publications alongside reviewed product updates. Select a day for its agenda. [Download ICS](https://browsers.osintech.dev/downloads/releases.ics) includes the full collection regardless of filters. An entry is an all-day publication record. This is a retrospective calendar. It excludes future plans, month-only evidence, observation dates, article modifications and rollout start times. Check the publisher before drawing conclusions about installed versions.
+
+Observation history combines retained versions and dated snapshots. Multiple versions on one UTC day may lack an exact order. A missing or old observation alone gives no maintenance verdict.

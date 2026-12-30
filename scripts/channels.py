@@ -212,7 +212,18 @@ def refresh(previous, day, fetch=read_feed):
     results, cache = [], {}
     for key, (label, url, path) in FEEDS.items():
         row = dict(id=key, product=product(key), label=label, source=url, version=None, checked=None, stale=True)
-        history = set()
+        history, publications = set(), {}
+
+        def remember(entry):
+            try:
+                version = entry["version"]
+                published = date.fromisoformat(entry["published"])
+                verified = date.fromisoformat(entry["checked"])
+                if valid_for(key, version) and published <= verified <= day:
+                    publications[version] = dict(published=published.isoformat(), checked=verified.isoformat())
+            except ERRORS:
+                pass
+
         for old in previous:
             if not isinstance(old, dict) or old.get("id") != key or not valid_for(key, old.get("version")):
                 continue
@@ -222,10 +233,13 @@ def refresh(previous, day, fetch=read_feed):
                 continue
             if checked <= day and checked.isoformat() >= (row["checked"] or ""):
                 row.update(checked=checked.isoformat(), version=old["version"])
+            if not old.get("stale"):
+                remember(old)
             if isinstance(old.get("history"), list):
                 for entry in old["history"]:
                     try:
                         if valid_for(key, entry["version"]) and date.fromisoformat(entry["seen"]) <= day:
+                            remember(entry)
                             history.add((date.fromisoformat(entry["seen"]).isoformat(), entry["version"]))
                     except ERRORS:
                         continue
@@ -246,7 +260,9 @@ def refresh(previous, day, fetch=read_feed):
             history.add((row["checked"], row["version"]))
         first = {v: d for d, v in sorted(history, reverse=True)}
         ordered = sorted(first.items(), key=lambda pair: (pair[1], pair[0]), reverse=True)
-        row["history"] = [dict(seen=d, version=v) for v,d in ordered[:30]]
+        if not row["stale"]:
+            remember(row)
+        row["history"] = [dict(seen=d, version=v, **publications.get(v, {})) for v,d in ordered[:30]]
         results.append(row)
     return results
 

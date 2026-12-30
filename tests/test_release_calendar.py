@@ -41,3 +41,19 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(cal.dimensions("edge-dev-linux"), ("Dev","Linux x64"))
         self.assertEqual(cal.dimensions("testing-dev"), ("Dev","Testing builds"))
         self.assertEqual(cal.dimensions("firefox-esr")[0], "ESR")
+
+    def test_publication_survives_new_versions_and_feed_failure(self):
+        from datetime import date
+
+        def sample(version, day):
+            def fetch(url):
+                if url != channels.BRAVE:
+                    return 503, None
+                return 200, dict(tag_name="v"+version, draft=False, prerelease=False, published_at=day)
+            return fetch
+
+        first = channels.refresh([],date(2026,1,2),sample("1.0","2026-01-01"))
+        second = channels.refresh(first,date(2026,1,4),sample("1.1","2026-01-03"))
+        failed = channels.refresh(second,date(2026,1,5),lambda url: (503,None))
+        days = cal.build([],[],[failed])["publications"]
+        self.assertEqual([e["date"] for e in days], ["2026-01-01","2026-01-03"])

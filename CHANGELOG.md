@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.93.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.93.0) · 2026-12-30
+
+- Expand [Release Tracker](https://browsers.osintech.dev/#ecosystem?view=releases) from 35 to 47 channel targets. Filter observations by product, channel and platform. Preserve dated snapshots alongside rolling history, RSS and Atom.
+- Publish a [calendar](https://browsers.osintech.dev/#ecosystem?view=releases&tab=calendar), daily agendas, JSON and [ICS](https://browsers.osintech.dev/downloads/releases.ics) for exact publication dates.
+- Review 39 held leads. Add three dated Kernel updates, bringing the total to 164 product events. Keep 36 entries in the review queue.
+
 ## [1.92.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.92.0) · 2026-12-30
 
 - Add eight [transition records](https://browsers.osintech.dev/#ecosystem?view=graveyard) including Camino and Mozilla Suite. Filter by historical engine and type of transition.

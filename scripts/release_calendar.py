@@ -74,19 +74,26 @@ def build(records, events, snapshots):
                                  title=names[e["product"]] + " · " + e.get("version", e["kind"]),
                                  description=e["summary"], url=e.get("evidence", e["source"]),
                                  verified=e["verified"], basis=e["basis"])
-    seen = {}
+    seen, retained = {}, {}
     for rows in snapshots:
         for row in rows:
             channel = row["id"]
             for event in row["history"]:
                 key = channel, event["version"]
                 seen[key] = min(event["seen"], seen.get(key, event["seen"]))
+                if event.get("published"):
+                    uid = "channel-" + channel + "-" + event["version"]
+                    retained[uid] = dict(id=uid, date=event["published"], product=row["product"],
+                        title=row["label"] + " · " + event["version"], description="Published channel update",
+                        url=row["source"], verified=event["checked"], basis="channel")
             if row["stale"] or not row.get("published") or not row.get("version"):
                 continue
             key = "channel-" + channel + "-" + row["version"]
             publications.setdefault(key, dict(id=key, date=row["published"], product=row["product"],
                 title=row["label"] + " · " + row["version"], description="Published channel update",
                 url=row.get("releaseUrl", row["source"]), verified=row["checked"], basis="channel"))
+    for uid, item in retained.items():
+        publications.setdefault(uid, item)
     archive = [dict(channel=k, version=v, seen=d) for (k,v),d in sorted(seen.items())]
     return {"publications": sorted(publications.values(), key=lambda e: (e["date"], e["id"])),
             "observations": sorted(archive, key=lambda e: e["seen"], reverse=True)}
