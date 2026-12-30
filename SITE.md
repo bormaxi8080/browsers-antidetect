@@ -2,6 +2,23 @@
 
 [Open the catalog](https://browsers.osintech.dev/) · [Read the guide](https://browsers.osintech.dev/guide/) · [Download versioned data](https://browsers.osintech.dev/#downloads) · [View the deployment workflow](.github/workflows/guide.yml)
 
+## Browse by use case
+
+Open **Browse by use case** above the results. Counts reflect your current search, category, saved scope and other filters. Switching scenarios resets pagination. Remove the use case chip to keep the other filters. Profile links open the full scenario.
+
+- [Choose a browser](https://browsers.osintech.dev/#catalog?useCase=browser) — Compare desktop and mobile editions by platform and engine. Historical entries have a separate route.
+- [Research privacy](https://browsers.osintech.dev/#catalog?useCase=privacy) — Check storage, fingerprinting research and privacy notices. A match is not a safety rating.
+- [Explore engines](https://browsers.osintech.dev/#catalog?useCase=engines) — Find engine documentation and embedded runtimes. Host applications can use different runtime versions.
+- [Automate browsers](https://browsers.osintech.dev/#catalog?useCase=automation) — Compare frameworks, protocols and remote automation. Check platform support before choosing a tool.
+- [Build AI agents](https://browsers.osintech.dev/#catalog?useCase=agents) — Explore agent tools, interfaces and integrations. Examples may cover only one workflow.
+- [Extract web data](https://browsers.osintech.dev/#catalog?useCase=extraction) — Find crawlers, parsers and data services. HTTP clients alone do not render pages.
+- [Capture pages](https://browsers.osintech.dev/#catalog?useCase=capture) — Compare screenshots, web archives and evidence tools. Archive lookup depends on prior captures.
+- [Monitor changes](https://browsers.osintech.dev/#catalog?useCase=monitoring) — Track page changes. Check scheduling and alert options with each provider.
+- [Run remote browsers](https://browsers.osintech.dev/#catalog?useCase=cloud) — Explore remote sessions and hosted agents. Some tools require your own infrastructure.
+- [Historical browsers](https://browsers.osintech.dev/#catalog?useCase=history) — Study earlier browsers and device editions. Historical status does not establish a support end date.
+
+Scenarios overlap. The privacy view includes resources with advisories. Check the profile for sources, review date, related resources and available release events. Hosting uses explicit hosted channels and self-hosted channel or storage labels. API evidence requires the Hosted API channel. Documentation links use doc or docs subdomains and doc, docs or documentation paths in catalog sources. Release links record available references only. Missing evidence does not rule out a feature or establish support status.
+
 ## Local build
 
 Use Python 3.12 with [the pinned documentation dependencies](requirements-docs.txt). Run from the repository root.

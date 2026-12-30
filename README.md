@@ -4,11 +4,11 @@
 
 A field guide to browser fingerprinting, antidetect claims, automation and reliable web extraction. For privacy researchers, QA engineers and investigators who need to explain what they observed and what they might have missed.
 
-**[Open the live catalog](https://browsers.osintech.dev/)** · [Compare resources](https://browsers.osintech.dev/#compare) · [Product updates](https://browsers.osintech.dev/#ecosystem?view=releases&tab=events) · [Explore the ecosystem](https://browsers.osintech.dev/#ecosystem) · [Search the library](https://browsers.osintech.dev/#library) · [Download data](https://browsers.osintech.dev/#downloads) · [Read the guide](https://browsers.osintech.dev/guide/)
+**[Open the live catalog](https://browsers.osintech.dev/)** · [Compare resources](https://browsers.osintech.dev/#compare) · [Browse by use case](SITE.md#browse-by-use-case) · [Product updates](https://browsers.osintech.dev/#ecosystem?view=releases&tab=events) · [Explore the ecosystem](https://browsers.osintech.dev/#ecosystem) · [Search the library](https://browsers.osintech.dev/#library) · [Download data](https://browsers.osintech.dev/#downloads) · [Read the guide](https://browsers.osintech.dev/guide/)
 
 **[Start with the case study](docs/research/dashboard-coverage.md)** · [Browse the catalog](docs/research/catalog.md) · [Tool index](docs/index.md) · [Explore the research](docs/research/reading-list.md) · [BibTeX](docs/research/references.bib) · [Contribute](CONTRIBUTING.md)
 
-[Version 1.83.0](VERSION) · [API v1](API.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [CrawlRoute discovery](reports/discovery/crawlroute.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
+[Version 1.84.0](VERSION) · [API v1](API.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [TODO](TODO.md) · [Maintenance reports](reports/README.md) · [CrawlRoute discovery](reports/discovery/crawlroute.md) · [Icon coverage](reports/icon-coverage.md) · [Release policy](CONTRIBUTING.md#releases)
 
 [![Search, categories and product cards in the Browsers & Antidetect catalog](img/catalogue.png)](https://browsers.osintech.dev/)
 

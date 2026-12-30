@@ -183,6 +183,24 @@ const pageOf = arr => Math.max(1, Math.min(parseInt(params.page, 10) || 1, Math.
 const slice = (arr, p) => arr.slice((p - 1) * pageSize, p * pageSize)
 const empty = message => `<div class="empty"><h2>${message}</h2><a href="#catalog">Browse all resources</a></div>`
 
+function browseByUseCase() {
+  const current = useCases.find(c => c.id === params.useCase)
+  const pool = select(db.records,{...params,useCase:""},saved)
+  return `<details class="case-picker"><summary>Browse by use case</summary>
+    <nav aria-label="Browse by use case">${useCases.map(c =>
+      `<a href="${h(go({useCase:c.id}))}" ${c === current ? 'aria-current="true"' : ""}>
+        ${h(c.title)} ${count(pool.filter(c.matches).length)}</a>`).join("")}</nav>
+    <small>Counts include your other filters. A resource can appear in several use cases.</small>
+    </details>${current ? `<p class="case-note">${h(current.note)}</p>` : ""}`
+}
+
+function profileCases(r) {
+  const cases = useCases.filter(c => c.matches(r))
+  if (!cases.length) return ""
+  return `<h2>Use cases</h2><ul class="profile-cases">${cases.map(c =>
+    `<li><a href="${h(link("catalog",{useCase:c.id}))}">${h(c.title)}</a> · ${h(c.note)}</li>`).join("")}</ul>`
+}
+
 function results() {
   const rows = select(db.records, params, saved)
   const page = pageOf(rows)
@@ -199,6 +217,7 @@ function results() {
       <div class="box views">${action("grid", "Grid view", "layout-grid", !list)}${action("list", "List view", "list", list)}</div>
       ${exportMenu()}</div>
     </div>
+    ${browseByUseCase()}
     ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || (k === "evidence" ? "Unconfirmed editions" : "Since")} · ${h(facetLabel(k,params[k]))} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
     ${chosen().length ? `<a class="hits" href="${h(toCompare())}">Compare selected (${chosen().length}) ${icon("arrow-right")}</a>` : ""}
     ${filterPanel()}
@@ -317,7 +336,7 @@ function detail(r) {
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
     <div class="links">${d.homepage ? ext(d.homepage,"Website") : ""}${ext(r.website, r.website === r.github ? "Primary source · GitHub" : "Primary source")}
     ${r.github && r.github !== r.website ? ext(r.github,"GitHub") : ""}
-    ${d.releases && d.releases !== r.website ? ext(d.releases,"Releases") : ""}${ext(r.guide,"Read the guide")}
+    ${d.releases && d.releases !== r.website ? ext(d.releases,"Releases") : ""}${documentation(r) ? ext(documentation(r),"Documentation") : ""}${ext(r.guide,"Read the guide")}
     <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
     <nav class="links profile-sections" aria-label="Profile sections">${Object.keys(sections).filter(k => sections[k]).map(k =>
       `<a href="${h(link("resource/"+r.id,{...params,section:k === "overview" ? "" : k}))}"
@@ -333,7 +352,7 @@ function detail(r) {
     ${show("sources") && supporting.length ? `<h2>Supporting sources</h2><ol>${supporting.map(url => `<li>${ext(url,url)}</li>`).join("")}</ol>` : ""}
     ${show("sources") && Object.keys(r.fieldSources || {}).length > 1 ? `<h2>Field sources</h2>
       <ul>${Object.entries(r.fieldSources).map(([k,u]) => `<li>${ext(u,k)}</li>`).join("")}</ul>` : ""}
-    ${current === "overview" ? related(r) : ""}
+    ${current === "overview" ? profileCases(r) + related(r) : ""}
     ${(db.changes || []).filter(s => s.changes[r.id]).map(s => `<p><a href="#changes">v${h(s.version)}</a> · ${changeLine(s.changes[r.id])}</p>`).join("")}
     <p>Only documented fields are shown. Repository licenses apply to the linked code. Inclusion does not imply endorsement.</p>
     </article></div>`

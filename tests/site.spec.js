@@ -1597,7 +1597,11 @@ test("category names and counts stay inside the sidebar at both desktop widths",
   await expect(device).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
   for (const selected of [false,true]) {
-    if (selected) await device.click()
+    if (selected) {
+      await device.click()
+      // Wait for the hash route to replace the sidebar before measuring its links.
+      await expect(device).toHaveAttribute("aria-current","true")
+    }
     for (const width of [1440,1191,1190,1024,791]) {
       await page.setViewportSize({width,height:900})
       await expect(device).toContainText("Embedded & Device Browsers")
@@ -1667,4 +1671,40 @@ test("product history opens on mobile and matches the event API", async ({page})
   expect(await api.json()).toEqual(row)
   await expect(events).toContainText(row.summary)
   await expect(events.getByText("Release evidence ↗")).toHaveAttribute("href", row.evidence)
+})
+
+test("use case counts respect filters and profiles link back to full scenarios", async ({page}) => {
+  await page.goto("./#catalog?group=cloud-browsers&page=2")
+  const picker = page.locator(".case-picker")
+  await picker.locator("summary").click()
+  await expect(picker.locator("a")).toHaveCount(10)
+  const cloud = picker.getByRole("link",{name:/Run remote browsers/})
+  await expect(cloud).toContainText("19")
+  await cloud.click()
+  await expect(page).toHaveURL(/group=cloud-browsers&useCase=cloud$/)
+  await page.locator('[data-act="filter"]').click()
+  await expect(page.locator('select[name=useCase]')).toHaveValue("cloud")
+  await page.locator('select[name=hosting]').selectOption("Self-hosted")
+  await page.locator('select[name=api]').selectOption("Hosted API")
+  await page.getByRole("button",{name:"Apply filters"}).click()
+  await page.reload()
+  await page.locator('.card a[href^="#resource/steel?"]').first().click()
+  await expect(page.locator(".panel").getByText("Documentation",{exact:true})).toHaveAttribute("href","https://steel.dev/docs")
+  await expect(page.locator(".profile-cases a")).toHaveCount(2)
+  await page.locator(".profile-cases").getByRole("link",{name:"Run remote browsers"}).click()
+  await expect(page).toHaveURL(/#catalog\?useCase=cloud$/)
+  await expect(page.locator(".case-note")).toContainText("infrastructure")
+  await page.locator(".chips a").filter({hasText:"Run remote browsers"}).click()
+  await expect(page.locator(".case-note")).toHaveCount(0)
+})
+
+test("use case navigation fits a narrow screen and supports keyboard selection", async ({page}) => {
+  await page.setViewportSize({width:320,height:640})
+  await page.goto("./#catalog")
+  await page.locator(".case-picker summary").press("Enter")
+  const nav = page.getByRole("navigation",{name:"Browse by use case"})
+  await expect(nav).toBeVisible()
+  expect(await nav.evaluate(n => n.scrollWidth <= n.clientWidth && n.getBoundingClientRect().right <= innerWidth)).toBeTruthy()
+  await nav.getByRole("link",{name:/Historical browsers/}).press("Enter")
+  await expect(page.locator(".results > .toolbar h2")).toContainText("28")
 })

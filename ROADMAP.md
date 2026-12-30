@@ -114,3 +114,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.82.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.82.0) | Browser Glossary | Cover 25 CrawlRoute topics in 49 entries with A–Z navigation, local search and references. |
 | [1.82.1](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.82.1) | Catalog layout | Keep long category labels and counts visible on desktop and mobile. |
 | [1.83.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.83.0) | Release Tracker | Compare 200 CrawlRoute leads with official notices. Publish verified product updates separately from browser channel observations. |
+| [1.84.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.84.0) | Browse by use case | Link ten catalog scenarios, scope notes and evidence filters. |
