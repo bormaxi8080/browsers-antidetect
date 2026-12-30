@@ -40,6 +40,115 @@
     }},
     "alternatives": {"type":"array","maxItems":3,"items":{"type":"object","required":["id","name","platforms"],
       "properties":{"id":{"type":"string"},"name":{"type":"string"},"platforms":{"type":"array","items":{"type":"string"}}}}},
+    "privacyEvidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "topic",
+          "basis",
+          "strength",
+          "title",
+          "note",
+          "reviewed",
+          "source",
+          "event",
+          "platform",
+          "build",
+          "fix",
+          "sha256"
+        ],
+        "properties": {
+          "topic": {
+            "type": "string",
+            "enum": [
+              "Notice",
+              "Advisory",
+              "Telemetry",
+              "Retention",
+              "Account",
+              "Provenance",
+              "Signature",
+              "Updates",
+              "Dependency",
+              "Incident"
+            ]
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "Vendor bulletin",
+              "Vendor documentation",
+              "Independent research",
+              "Artifact audit",
+              "Lab observation",
+              "Catalog review",
+              "Access terms",
+              "Package inventory"
+            ]
+          },
+          "strength": {
+            "type": "string",
+            "enum": [
+              "Release-specific statement",
+              "Documented policy",
+              "Published observation",
+              "Direct file evidence",
+              "Controlled observation",
+              "Editorial summary",
+              "Documented edition",
+              "Recorded artifact"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "reviewed": {
+            "type": "string",
+            "format": "date"
+          },
+          "source": {
+            "type": "string",
+            "format": "uri"
+          },
+          "event": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "platform": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "build": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fix": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
     "fieldSources": {"type":"object","additionalProperties":{"type":"string","format":"uri"}}
   }
 }

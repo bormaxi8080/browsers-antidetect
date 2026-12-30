@@ -10,7 +10,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
+from scripts import privacy, release_calendar, history, ownership, profiles, catalog, channels, icons, quality, public_api, release_events
 from scripts.discovery import directories
 from scripts.directory import publish_directory, social_preview
 
@@ -105,6 +105,7 @@ def dataset():
     as_of = date.fromisoformat(history[0]["date"])
     attach_automation(records, json.loads((ROOT / "data/automation-configs.json").read_text()), as_of)
     profiles.attach_access(records, json.loads((ROOT / "data/access.json").read_text()), as_of)
+    privacy.attach(records, as_of)
     profiles.attach(records, json.loads((ROOT / "data/profile-facts.json").read_text()), as_of)
     conflicts = json.loads((ROOT / "data/field-conflicts.json").read_text())
     catalog.require(conflicts.keys() <= {r["id"] for r in records}, "Unknown conflict ID")
@@ -355,6 +356,7 @@ def assemble(out):
     downloads = out / "downloads"
     downloads.mkdir()
     write_json(downloads / "catalog.json", data)
+    write_json(downloads / "privacy.json", privacy.export(data["records"]))
     write_json(downloads / "directories.json", data["directories"])
     write_json(downloads / "changes.json", data["changes"])
     write_json(downloads / "quality.json", quality.summary(data["records"]) | {"audit": data["audit"]})
