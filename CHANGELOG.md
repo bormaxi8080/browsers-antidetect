@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.73.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.73.0) · 2026-12-30
+
+- Compare KioWare Classic Basic and Full client features, management options and the limits of the documented cleanup defaults.
+
 ## [1.72.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.72.0) · 2026-12-30
 
 - Explain Classic 7.7.0 idle timers, session-end redirects, print queue limits and configuration resets for Lite, Basic and Full.

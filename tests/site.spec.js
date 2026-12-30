@@ -1342,3 +1342,11 @@ test("Classic distinguishes idle timeout and print limits from defaults", async 
   await expect(main).toContainText("default printer and can miss locked jobs")
   await expect(main).toContainText("defaults remain unverified for Lite, Basic and Full")
 })
+
+test("Classic distinguishes shared client features from Full management", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  const main = page.locator("main")
+  await expect(main).toContainText("Basic and Full shared client features, including printer retraction")
+  await expect(main).toContainText("Full added centralized management through KioWare Server or KioCloud")
+  await expect(main).toContainText("defaults remain unverified")
+})

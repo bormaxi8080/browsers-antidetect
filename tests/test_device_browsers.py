@@ -525,3 +525,18 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("default printer", details["sessionControl"])
         for name in ("Lite", "Basic", "Full"):
             self.assertIn(f"| {name} 7.7.0 | Unverified | Unverified |", guide)
+
+    def test_classic_client_parity_and_configuration_evidence(self):
+        import json
+        details = self.rows["kioware-classic"]["details"]
+        self.assertIn("Basic and Full shared client features", details["summary"])
+        self.assertIn("Full added centralized management", details["summary"])
+        self.assertIn("https://account.kioware.com/docs.aspx?u=confighelpmenu.html&p=1&v=7.7.0&t=4", details["sources"])
+        records = json.loads((catalog.ROOT / "reports/2026-12-30/kioware-classic.json").read_text())
+        sources = {c["source"].split("/")[-1].lower() for c in records
+                   if c["status"] == 200 and c["captured"].startswith("2021-")}
+        for route in ("kwk_basicclassic.aspx", "kwfwsclassic.aspx"):
+            self.assertIn(route, sources)
+        for route in ("kwlclassic.aspx", "kwk_basicclassic.aspx", "kwfwsclassic.aspx"):
+            self.assertTrue(any(s.startswith(route + "?") and s.endswith("configtool") for s in sources), route)
+        self.assertIn("defaults remain unverified", details["sessionControl"])

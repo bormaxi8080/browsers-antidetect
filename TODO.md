@@ -84,12 +84,14 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Confirm the final build and a dated end-of-support notice for each Classic edition. Check whether contracts for Classic Basic and Full explicitly include the general 30-day period. Neither purchase coverage nor IE desktop retirement dates establish Classic retirement.
 - [x] Separate historical cache options, session duration and attract screen behavior from Classic factory settings.
 - [x] Locate the [original installation and session chapters](docs/browsers/device-browsers.md#original-windows-manuals-and-trial-packages). Verify selective cache rules and automatic cookie removal when clearing cache.
+- [x] Verify [Classic Basic and Full client features](docs/browsers/device-browsers.md#classic-basic-and-full-licenses) against both product pages and distinguish XML configuration from central management.
+- [x] Check the Lite, Basic and Full Configuration Tool descriptions for initial cleanup values. Only the required start page is identified.
 - [ ] Confirm factory settings in clean 7.7.0 configurations for Lite, Basic and Full separately. The manual images are examples.
 - [ ] Lite 7.5.0 — verify which cache and cookie options were enabled by default.
 - [ ] Basic 7.6.0 — find a factory settings record for cache and cookie removal and exceptions, independent of Lite.
 - [ ] Full 7.6.0 — verify initial cache and cookie settings before any management policy or imported configuration.
 - [x] Compare [7.7.0 session controls](docs/browsers/device-browsers.md#session-timers-and-reset-behavior) across the Lite and shared Basic/Full manuals, including timer interactions, session-end redirects and default printer limitations.
-- [ ] Find edition-specific initial values for duration, inactivity, print queue and session-end URL. Verify Basic and Full device entitlements separately. Keep runtime retention and server logout tests separate from documentation review.
+- [ ] Find edition-specific initial values for duration, inactivity, print queue and session-end URL. Keep individual printer and driver compatibility and the separate Remote Monitoring model open pending model-specific documentation. Keep runtime retention and server logout tests separate from documentation review.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.

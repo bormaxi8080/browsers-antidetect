@@ -2914,7 +2914,8 @@
   details:
     publisher: Analytical Design Solutions, Inc.
     summary: KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full
-      shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Final builds are unconfirmed. Authenticode signatures remain unverified.
+      shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Basic and Full shared client features, including printer retraction. Full added centralized management through KioWare Server or
+      KioCloud. Final builds are unconfirmed. Authenticode signatures remain unverified.
     channels:
     - Classic Lite
     - Classic Basic
@@ -2962,6 +2963,7 @@
     - https://account.kioware.com/faqs.aspx?id=-2060584041
     - https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=2
     - https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=4
+    - https://account.kioware.com/docs.aspx?u=confighelpmenu.html&p=1&v=7.7.0&t=4
     deviceFamily: Windows kiosk terminals
     integration: Installable
     kioskType: Dedicated app

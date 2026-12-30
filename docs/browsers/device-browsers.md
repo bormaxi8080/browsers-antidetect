@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. A maximum of zero leaves a configured inactivity timer active. Queue cleanup targets the default printer and can miss locked jobs. Classic 7.x defaults remain unverified for Lite, Basic and Full.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Basic and Full shared client features, including printer retraction. Full added centralized management through KioWare Server or KioCloud. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. A maximum of zero leaves a configured inactivity timer active. Queue cleanup targets the default printer and can miss locked jobs. Classic 7.x defaults remain unverified for Lite, Basic and Full.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -811,6 +811,19 @@ The [2016 renewal instructions](https://www.kioware.com/renew-kioware-support/) 
 
 The archived January 2020 and September 2021 annual policies say that later purchases were prorated to the first renewal date. After a lapse, access to upgrades required payment for missed years. These historical terms give no separate retirement dates for Lite, Basic or Full. An expired agreement establishes the customer’s coverage status only. The historical renewal instructions do not establish that Classic renewals are available today.
 
+#### Classic Basic and Full licenses
+
+The [7.7.0 licensing chapter](https://account.kioware.com/docs.aspx?u=confighelpmenu.html&p=1&v=7.7.0&t=4) lists Basic, Remote Monitoring and Full as distinct model choices. A shared download alone cannot identify the licensed model. The [archived product descriptions](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) captured on March 5, 2021 explain what the two editions offered.
+
+| Capability | Classic Basic | Classic Full |
+| --- | --- | --- |
+| Local session cleanup | Cache, cookies and print queue | Same client features as Basic |
+| Peripheral support | Automatic printer retraction, security mats, proximity switches, magnetic stripe and barcode readers | Same client features as Basic |
+| Remote XML configuration | Available | Available |
+| Central management console | Outside the advertised Basic feature set | Self-hosted KioWare Server or hosted KioCloud for health monitoring, usage reports and content delivery |
+
+The Full product page explicitly says its client had the same features as Basic. A remote XML update alone therefore cannot identify Full. The [pricing terms](#annual-coverage-and-retirement) distinguish a Full client license from the cost of the management service. The product pages describe capabilities across the Classic line. They do not guarantee compatibility with a particular printer or driver.
+
 #### Classic session cleanup evidence
 
 **Cache and cookies.** All the linked session chapters describe the same dependency. Enabling cache removal also removes cookies, even when the cookie checkbox is clear. Cache rules can retain media or target HTTPS content. The print queue and session-end URL have separate controls. The Windows spooler option targets the default printer. Jobs locked by the spooler or already sent to the printer may survive. Ending a session immediately after submitting a job can also cancel a wanted printout.
@@ -830,11 +843,13 @@ The [Lite session chapter](https://account.kioware.com/docs.aspx?u=configattract
 | Use Session End URL | Loading this page clears screen session variables. Operators can set the display duration and prevent user input from interrupting it. The manuals do not promise that visiting the page invalidates a remote login. |
 | Reset Volume | Restores the configured system volume independently of browser cleanup. |
 
-The shared Basic and Full chapter also describes **Session End Devices**, including paper retraction on compatible printers. This physical action is separate from deleting a queued job. The shared example does not establish which devices each license supports.
+The shared Basic and Full chapter also describes **Session End Devices**, including paper retraction on compatible printers. This physical action is separate from deleting a queued job. Both editions advertised this capability. The manual gives no factory selection for a particular device.
 
 The [Lite File menu](https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=2) and [Basic and Full File menu](https://account.kioware.com/docs.aspx?u=configfilemenu.html&p=1&v=7.7.0&t=4) describe **Reset to Defaults** as starting a clean configuration in the configuration tool. Both distinguish saving kiosk settings from saving an XML file. Neither lists the resulting checkbox values. A configuration reset and the cleanup performed after a visitor leaves are separate operations.
 
 #### Factory settings by Classic edition
+
+The [archived Configuration Tool pages](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) for Lite and Full (March 5, 2021) and Basic (April 14, 2021) identify the start page URL as the only required entry. They describe all other entries as optional or prefilled without naming which cleanup boxes are checked. All three editions could load a shared XML configuration at startup. A kiosk observed after that update reflects deployment settings. To establish a factory value, look for an explicit initial value for the matching edition and version before an XML import or management policy.
 
 | Classic edition reviewed | Session duration and inactivity defaults | Cache and cookie defaults | Evidence from earlier releases |
 | --- | --- | --- | --- |
