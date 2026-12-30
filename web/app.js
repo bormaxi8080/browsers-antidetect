@@ -224,7 +224,7 @@ function related(r) {
     if (x.category === r.category) reasons.push("Category · "+x.category)
     return {x,reasons}
   }).filter(c => c.reasons.length).sort((a,b) => b.reasons.length - a.reasons.length).slice(0,4)
-  return `${(r.group === "browsers" || r.id === "webkit") ? `<h2><a href="${h(link("ecosystem",{view:"dna",browser:r.id}))}">Browser DNA</a></h2>` : ""}
+  return `${(r.group === "browsers" || r.id === "webkit" || connections.dna.some(e => e.child === r.id || e.parent === r.id)) ? `<h2><a href="${h(link("ecosystem",{view:"dna",browser:r.id}))}">Browser DNA</a></h2>` : ""}
     ${r.id === "icab" ? '<p><a href="#resource/icab-kiosk">Kiosk mode for Mac</a></p>' : ""}
     ${r.id === "icab-kiosk" ? '<p><a href="#resource/icab">iCab for Mac and iCloud sync notice</a></p>' : ""}
     ${r.id === "webkitgtk" ? `<h2><a href="${h(link("ecosystem",{view:"releases",browser:"webkit"}))}">Release tracker</a></h2>` : ""}

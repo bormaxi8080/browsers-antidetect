@@ -28,6 +28,8 @@ Credit the project and preserve the [reuse terms](RIGHTS.md). External sources a
 
 [Browser DNA](https://browsers.osintech.dev/#ecosystem?view=dna) reads the same `dna` array as `api/v1/ecosystem.json`. Join `parent` and `child` to catalog IDs. Read `kind` from child to parent. A `base` denotes an upstream codebase, a `fork` records explicit fork attribution and an `edition` identifies a product variant. Check `scope` and `source` before applying the relationship to another platform. The `reviewed` date records an evidence check, not the start of the relationship. Missing edges are unresolved.
 
+Automation edges use the same child-to-parent direction. An `integration` connects a tool to a supported platform, protocol or library. A `target` identifies a documented browser option. A `migration` links a recommended destination (child) to an earlier tool (parent). These relations make no claim about code ancestry, ownership or exclusive dependencies. Read the scope for optional and archived integrations.
+
 The `engine` relationship links a WebKit consumer to the WebKit engine record. This parent is in research tools. It does not imply a fork. For release data, Chromium snapshot versions are revision numbers and Safari Technology Preview uses release numbers. Vivaldi Debian rows separate the upstream version from `packageRevision`.
 
 ## Lifecycle evidence

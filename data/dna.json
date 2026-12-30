@@ -222,5 +222,29 @@
     "scope": "Windows desktop edition",
     "source": "https://browser.360.cn/ee/",
     "reviewed": "2026-12-29"
+  },
+  {
+    "parent": "browserbase",
+    "child": "browserbase-mcp-example",
+    "kind": "integration",
+    "scope": "Archived MCP server example",
+    "source": "https://github.com/browserbase/mcp-server-browserbase",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chrome-devtools-protocol",
+    "child": "browser-harness",
+    "kind": "integration",
+    "scope": "Python helpers for Chrome sessions",
+    "source": "https://github.com/browser-use/browser-harness",
+    "reviewed": "2026-12-30"
+  },
+  {
+    "parent": "chrome-devtools-protocol",
+    "child": "browser-harness-js",
+    "kind": "integration",
+    "scope": "JavaScript and TypeScript reference bridge",
+    "source": "https://github.com/browser-use/browser-harness-js",
+    "reviewed": "2026-12-30"
   }
 ]

@@ -142,19 +142,28 @@ def events(markdown):
 def validate_dna(edges, records):
     from urllib.parse import urlsplit
 
-    browsers = {r["id"] for r in records if r["group"] == "browsers"}
+    groups = {r["id"]: r["group"] for r in records}
     seen = set()
     for edge in edges:
-        pair = edge["parent"], edge["child"]
+        pair = parent, child = edge["parent"], edge["child"]
+        kind = edge["kind"]
         url = urlsplit(edge["source"])
-        catalog.require(len(set(pair)) == 2 and edge["child"] in browsers
-                        and ((edge["kind"] == "engine" and edge["parent"] == "webkit"
-                              and any(r["id"] == "webkit" for r in records))
-                             or (edge["kind"] != "engine" and edge["parent"] in browsers))
-                        and pair not in seen,
+        if kind in {"base", "fork", "edition", "successor"}:
+            valid = groups.get(parent) == groups.get(child) == "browsers"
+        elif kind == "engine":
+            valid = parent == "webkit" and parent in groups and groups.get(child) == "browsers"
+        elif kind == "integration":
+            valid = groups.get(parent) in {"automation", "cloud-browsers"} and groups.get(child) == "automation"
+        elif kind == "migration":
+            valid = groups.get(parent) == groups.get(child) == "automation"
+        elif kind == "target":
+            valid = groups.get(parent) == "browsers" and groups.get(child) == "automation"
+        else:
+            valid = False
+        catalog.require(valid and parent != child and pair not in seen,
                         f"Invalid browser relationship {pair}")
-        catalog.require(edge["kind"] in {"base", "fork", "edition", "engine", "successor"} and edge["scope"].strip()
-                        and url.scheme == "https" and url.hostname, f"Invalid evidence for {pair}")
+        catalog.require(catalog.plain(edge["scope"]) and url.scheme == "https" and url.hostname,
+                        f"Invalid evidence for {pair}")
         date.fromisoformat(edge["reviewed"])
         seen.add(pair)
     return edges

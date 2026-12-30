@@ -58,12 +58,22 @@ class PortalTests(unittest.TestCase):
     def test_dna_evidence(self):
         records = portal.dataset()["records"]
         edges = portal.ecosystem(records)["dna"]
-        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition", "engine", "successor"})
+        self.assertEqual({e["kind"] for e in edges}, {"base", "fork", "edition", "engine", "successor", "integration"})
         edge = edges[0]
         for patch in ({}, {"parent": "missing"}, {"child": edge["parent"]},
                       {"source": "http://example.org"}, {"kind": "owns"}, {"reviewed": "unknown"}):
             with self.assertRaises(ValueError):
                 portal.validate_dna([edge, dict(edge, **patch)] if not patch else [dict(edge, **patch)], records)
+
+    def test_dna_separates_integrations_from_lineage(self):
+        records = portal.dataset()["records"]
+        edges = portal.ecosystem(records)["dna"]
+        example = next(e for e in edges if e["child"] == "browserbase-mcp-example")
+        self.assertEqual((example["parent"], example["kind"]), ("browserbase", "integration"))
+        for patch in (dict(kind="fork"), dict(kind="target"), dict(parent="unknown"),
+                      dict(child="browserbase"), dict(scope=" ")):
+            with self.assertRaises(ValueError):
+                portal.validate_dna([dict(example, **patch)], records)
 
     def test_reject_unparsed_new_relationships(self):
         with self.assertRaises(ValueError):

@@ -121,21 +121,25 @@ function statistics(db) {
 }
 
 function dna(records, edges, params, releases = []) {
-  const browsers = records.filter(r => r.group === "browsers" || r.id === "webkit")
+  const linked = new Set(edges.flatMap(e => [e.parent, e.child]))
+  const browsers = records.filter(r => r.group === "browsers" || r.id === "webkit" || linked.has(r.id))
   const byId = new Map(browsers.map(r => [r.id,r]))
   const r = byId.get(params.browser) || byId.get("mozilla-firefox") || browsers[0]
   const profile = id => `<a href="${h(link("ecosystem",{view:"dna",browser:id}))}">${h(byId.get(id).name)}</a>`
-  const verbs = {successor:"succeeds", engine:"uses the engine", base:"is based on", fork:"is a fork of", edition:"is an edition of"}
-  const section = (field,title) => {
-    const matches = edges.filter(e => e[field] === r.id)
+  const tools = new Set(["integration", "migration", "target"])
+  const verbs = {integration:"integrates with", migration:"is the recommended migration path from",
+    target:"can use", successor:"succeeds", engine:"uses the engine", base:"is based on", fork:"is a fork of", edition:"is an edition of"}
+  const section = (field,title,toolLinks = false) => {
+    const matches = edges.filter(e => e[field] === r.id && tools.has(e.kind) === toolLinks)
     return matches.length ? `<h3>${title}</h3><ul>${matches.map(e =>
       `<li>${profile(e.child)} ${verbs[e.kind]} ${profile(e.parent)} · ${h(e.scope)}
         · <a href="${h(e.source)}">Source</a> · Reviewed ${h(e.reviewed)}</li>`).join("")}</ul>` : ""
   }
   const tracked = releases.filter(row => row.product === r.id)
   const lineage = section("child","Upstream and predecessors") + section("parent","Downstream and successors")
+  const integrations = section("child","Tools and platforms",true) + section("parent","Connected projects",true)
   const variants = r.details.variants || []
-  return `<label>Browser or engine <select class="box" id="dna-browser">${browsers.map(b =>
+  return `<label>Browser, engine or tool <select class="box" id="dna-browser">${browsers.map(b =>
     `<option value="${h(b.id)}" ${b === r ? "selected" : ""}>${h(b.name)}</option>`).join("")}</select></label>
     <section class="panel"><h2>${h(r.name)}</h2>
     <p>${h(r.details.publisher || "Publisher unverified")} · ${h(r.status)} · Reviewed ${h(r.reviewed)}</p>
@@ -146,7 +150,9 @@ function dna(records, edges, params, releases = []) {
     <ul>${tracked.map(row => `<li>${h(row.label)} · ${h(row.version || "No observation")} · ${h(row.checked || "Awaiting check")}${row.stale || Date.now()-Date.parse(row.checked)>172800000 ? " · Stale" : ""}</li>`).join("")}</ul>` : ""}
     <h3>Rendering and JavaScript</h3>
     ${variants.length ? `<ul>${variants.map(v => `<li>${h(v.platforms.join(", "))} · ${h(v.engine || "Engine unverified")} · ${h(v.javascript || "JavaScript runtime unverified")}</li>`).join("")}</ul>` : h(r.engine || "No reviewed platform data.")}
-    ${lineage || "<p>No reviewed upstream or downstream links yet.</p>"}
+    ${lineage}${integrations}
+    ${lineage || integrations ? "" : "<p>No reviewed upstream or downstream links yet.</p>"}
+    ${integrations ? "<p>Integration and migration links describe documented use or recommendations. They do not establish code ancestry.</p>" : ""}
     <p>Shared engines alone do not establish a fork or common ownership.</p></section>`
 }
 
