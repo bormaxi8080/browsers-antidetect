@@ -309,3 +309,7 @@ The chip outline represents the platform. The following notes distinguish launch
 - [WPE WebKit](https://wpewebkit.org/assets/img/logo-blue.svg) · WebKit Project · WPE project logo from its official site.
 - [WebKitGTK](https://webkit.org/apple-touch-icon.png) · WebKitGTK Project · WebKit project mark for the GTK port. Dedicated port artwork remains unverified.
 - [Ultralight](https://ultralig.ht/apple-touch-icon.png) · Ultralight · Ultralight touch icon from the official site.
+- [Tauri](https://github.com/tauri-apps.png?size=192) · The Tauri Programme · Unmodified Tauri organization icon. Original designs by Alve Larsson, Daniel Thompson-Yvetot and Guillaume Chau (CC-BY-NC-ND).
+- [NW.js](https://nwjs.io/img/logo.png) · NW.js Authors · Original NW.js logo from the project homepage.
+
+TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Design credits and logo terms](https://github.com/tauri-apps/tauri#licenses) · [Trademark guidelines](https://tauri.app/about/trademark/)

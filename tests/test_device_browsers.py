@@ -285,3 +285,13 @@ class DeviceBrowserTests(unittest.TestCase):
         self.assertIn("proprietary", sdk["licenseNote"])
         self.assertNotEqual(gtk["runtimeType"], sdk["runtimeType"])
         self.assertEqual(self.rows["webkitgtk"]["icon"]["artwork"], "provider")
+
+    def test_framework_engine_variants(self):
+        tauri = self.rows["tauri"]["details"]
+        engines = {p: v["engine"] for v in tauri["variants"] for p in v["platforms"]}
+        self.assertEqual(engines, {"Linux": "WebKitGTK", "Windows": "Blink", "Android": "Blink",
+                                   "iOS": "WebKit", "macOS": "WebKit"})
+        self.assertIn("fixed WebView2", tauri["updateMethod"])
+        nw = self.rows["nwjs"]["details"]
+        self.assertEqual(nw["channels"], ["Normal", "SDK"])
+        self.assertEqual(nw["variants"][0]["javascript"], "V8")

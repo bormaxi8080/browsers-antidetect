@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 337 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 339 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -25,7 +25,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Reference | 27 |
 | Telemetry or logs | 26 |
 | Scope limitation | 24 |
-| Component | 24 |
+| Component | 26 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
 | Open question | 114 |
@@ -352,6 +352,8 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | [WPE WebKit](https://wpewebkit.org/) | Component | Compare the device package with WPE releases and vendor patches. A Safari release number does not identify a WPE build. |
 | [WebKitGTK](https://webkitgtk.org/) | Component | Compare the installed WebKitGTK package with upstream releases and the distribution’s patch history. |
 | [Ultralight](https://ultralig.ht/) | Component | Check the SDK shipped with the host application. The renderer follows Ultralight releases independently of system WebKit. |
+| [Tauri](https://v2.tauri.app/) | Component | Check the platform WebView separately from Tauri. A Windows installer can also ship a fixed WebView2 runtime. |
+| [NW.js](https://nwjs.io/) | Component | Match the packaged NW.js version to its Chromium and Node.js versions in the project release notes. |
 | [Blink](https://www.chromium.org/blink/) | Component | Attribute collection to the embedding application and version before warning about an engine. |
 | [Brave Search](https://search.brave.com/) | Data transfer | [Optional local results use your IP address to estimate location.](privacy-advisories.md#brave-search) |
 | [Browser Release Calendar](https://browsercalendar.com/) | Reference | Specification, release reference or reading resource. Assess the implementation or host separately. |

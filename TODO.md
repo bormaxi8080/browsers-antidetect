@@ -52,7 +52,8 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Check vendor backports and downstream WPE builds on specific devices. Verify the distribution of Qt WebEngine modules and licenses per build. Look for a dedicated module mark.
 - [x] Add WebKitGTK and Ultralight with a WebKit port comparison and a link to the existing WebKitGTK release channel.
 - [ ] Find dedicated WebKitGTK artwork. Verify distribution backports, Ultralight console SDK availability by target and storage behavior in current host builds.
-- [ ] Review Tauri and NW.js separately.
+- [x] Compare Tauri 2 system WebViews and the Windows fixed runtime option with NW.js SDK and Normal builds.
+- [ ] Verify runtime overrides and data-store locations in packaged Tauri and NW.js apps. Keep results specific to the host version, OS and packaging method.
 - [ ] Confirm current Amazon WebView coverage and update paths per Fire OS build. Check host-specific profile isolation and storage removal on physical devices. Find dedicated WKWebView and AWV artwork if published.
 - [ ] Confirm whether HiBrowser and Odin share code. Check the regional availability of JioSphere and TV Bro package variants.
 - [ ] Check exact firmware builds, JavaScript capabilities, user agents, update paths and storage only with model-specific evidence. Defer device lab work.

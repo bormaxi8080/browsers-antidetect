@@ -1082,7 +1082,9 @@ test("kiosk modes and managed apps retain distinct scopes on reload", async ({pa
 test("Android runtime filtering keeps the system provider separate from GeckoView", async ({page}) => {
   const url = "./#catalog?group=device-browsers&category=Embedded+Runtimes&platform=Android"
   await page.goto(url)
-  await expect(page.locator(".card")).toHaveCount(2)
+  for (const id of ["android-system-webview", "geckoview", "tauri"]) {
+    await expect(page.locator(`.card img[data-mark="${id}"]`)).toHaveCount(1)
+  }
   await page.goto(url + "&runtimeType=Platform+WebView")
   await page.reload()
   await expect(page.locator(".card")).toHaveCount(1)
@@ -1097,8 +1099,18 @@ test("runtime images decode and Linux ports stay distinct from desktop framework
   const url = "./#catalog?group=device-browsers&category=Embedded+Runtimes"
   await page.goto(url)
   const marks = page.locator(".card img.mark")
-  await expect(marks).toHaveCount(11)
-  await marks.evaluateAll(items => Promise.all(items.map(i => i.decode())))
+  const seen = new Set()
+  for (const [number, count] of [[1, 12], [2, 1]]) {
+    await page.goto(url + "&page=" + number)
+    await expect(marks).toHaveCount(count)
+    const ids = await marks.evaluateAll(items => Promise.all(items.map(async i => {
+      await i.decode()
+      return i.dataset.mark
+    })))
+    ids.forEach(id => seen.add(id))
+  }
+  expect(seen.size).toBe(13)
+  for (const id of ["webkitgtk", "ultralight", "tauri", "nwjs"]) expect(seen.has(id)).toBe(true)
   await page.goto(url + "&platform=Linux&runtimeType=Embedded+port")
   await expect(page.locator(".card")).toHaveCount(2)
   for (const port of ["WPE WebKit", "WebKitGTK"]) {
@@ -1118,4 +1130,20 @@ test("WebKitGTK connects its profile to the port feed and back", async ({page}) 
   await expect(page.locator("main h1")).toHaveText("WebKitGTK")
   await page.goto("./#compare?ids=webkitgtk,wpe-webkit,ultralight")
   await expect(page.locator("table")).toContainText("UltralightCore")
+})
+
+test("framework filters match the same platform and engine", async ({page}) => {
+  const url = "./#catalog?group=device-browsers&category=Embedded+Runtimes&runtimeType=Application+framework&platform=Linux"
+  await page.goto(url + "&engine=WebKitGTK")
+  await expect(page.locator(".card")).toHaveCount(1)
+  await expect(page.locator(".card")).toContainText("Tauri")
+  await expect(page.locator(".mark-credit")).toContainText("The Tauri Programme")
+  await page.goto(url + "&engine=Blink")
+  await expect(page.locator(".card")).toHaveCount(2)
+  await expect(page.locator(".mark-credit")).toHaveCount(0)
+  await page.goto("./#compare?ids=tauri,nwjs,electron")
+  for (const label of ["WebView2", "Normal", "Node.js", "JavaScriptCore"]) {
+    await expect(page.locator("table")).toContainText(label)
+  }
+  await expect(page.locator(".mark-credit")).toHaveCount(1)
 })

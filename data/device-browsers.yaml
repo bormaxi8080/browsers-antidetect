@@ -2569,3 +2569,90 @@
     repositoryScope: SDK project and component references
     licenseNote: The project lists separate licenses for its components. Ultralight and UltralightCore are proprietary.
     releases: https://ultralig.ht/download
+- id: tauri
+  name: Tauri
+  category: Embedded Runtimes
+  website: https://v2.tauri.app/
+  github: https://github.com/tauri-apps/tauri
+  engine: Platform-dependent WebView
+  license: Apache-2.0 OR MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: The Tauri Programme
+    summary: Tauri 2 uses WebView2 on Windows, WebKitGTK on Linux, WKWebView on Apple platforms and Android System WebView on Android.
+    channels:
+    - Rust crates
+    - JavaScript packages
+    variants:
+    - platforms:
+      - Windows
+      engine: Blink
+      javascript: V8
+    - platforms:
+      - Android
+      engine: Blink
+      javascript: V8
+    - platforms:
+      - macOS
+      - iOS
+      engine: WebKit
+      javascript: JavaScriptCore
+    - platforms:
+      - Linux
+      engine: WebKitGTK
+      javascript: JavaScriptCore
+    sources:
+    - https://v2.tauri.app/
+    - https://v2.tauri.app/reference/webview-versions/
+    - https://v2.tauri.app/distribute/windows-installer/
+    - https://github.com/tauri-apps/tauri/blob/dev/publiccode.yml
+    - https://github.com/tauri-apps/tauri
+    deviceFamily: Desktop and mobile applications
+    integration: Web runtime
+    runtimeType: Application framework
+    updateMethod: Check the platform WebView separately from Tauri. A Windows installer can also ship a fixed WebView2 runtime.
+    model: Open source
+    licenseNote: Project-level SPDX declaration. Check the license of each crate and bundled component.
+    releases: https://github.com/tauri-apps/tauri/releases
+- id: nwjs
+  name: NW.js
+  category: Embedded Runtimes
+  website: https://nwjs.io/
+  github: https://github.com/nwjs/nw.js
+  engine: Blink
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/browsers/device-browsers.md
+  inventory: []
+  details:
+    publisher: NW.js Authors
+    summary: NW.js combines Chromium and Node.js in a desktop runtime. The SDK build includes DevTools and the Normal build omits them.
+    channels:
+    - Normal
+    - SDK
+    variants:
+    - platforms:
+      - Windows
+      - macOS
+      - Linux
+      engine: Blink
+      javascript: V8
+    sources:
+    - https://nwjs.io/
+    - https://nwjs.io/downloads/
+    - https://docs.nwjs.io/For%20Users/Advanced/Build%20Flavors/
+    - https://docs.nwjs.io/References/App/
+    - https://github.com/nwjs/nw.js/blob/main/LICENSE
+    - https://github.com/nwjs/nw.js
+    deviceFamily: Desktop applications
+    integration: Web runtime
+    runtimeType: Application framework
+    updateMethod: Match the packaged NW.js version to its Chromium and Node.js versions in the project release notes.
+    model: Open source
+    storage:
+    - App.dataPath identifies the application data directory
+    releases: https://nwjs.io/downloads/

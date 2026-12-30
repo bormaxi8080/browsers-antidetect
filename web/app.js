@@ -360,9 +360,18 @@ async function refreshResource(id) {
     index = new Map(fresh.records.map(r => [r.id, r]))
     db = fresh
     main.innerHTML = detail(index.get(id))
+    updateMarkCredit()
     document.title = (index.get(id)?.name || "Unknown resource") + " · Browsers & Antidetect"
   } catch {
     if (pending.isConnected) main.innerHTML = empty("Could not refresh the catalog. Reload to try again.")
+  }
+}
+
+function updateMarkCredit() {
+  const main = $("#main")
+  main.querySelector(".mark-credit")?.remove()
+  if (main.querySelector('[data-mark="tauri"]')) {
+    main.insertAdjacentHTML("beforeend", `<p class="wrap mark-credit"><small>TAURI is a trademark of The Tauri Programme within the Commons Conservancy. ${ext("https://github.com/tauri-apps/tauri#licenses","Logo credits and terms")}</small></p>`)
   }
 }
 
@@ -386,6 +395,7 @@ function render() {
     else refreshResource(id)
   }
   else $("#main").innerHTML = empty("Page not found")
+  updateMarkCredit()
   document.title = ($("#main h1")?.textContent || "Catalog") + " · Browsers & Antidetect"
 }
 
@@ -393,6 +403,7 @@ function updateQuery(patch) {
   history.replaceState(null, "", go(patch))
   params = {...params, ...patch, page: ""}
   $("#results").innerHTML = route === "library" ? library() : results()
+  updateMarkCredit()
 }
 
 

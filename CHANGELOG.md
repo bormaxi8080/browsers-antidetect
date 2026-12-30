@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.50.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.50.0) · 2026-12-30
+
+- Compare Tauri platform WebViews with NW.js and Electron. Test framework filters across platforms and both runtime pages.
+
 ## [1.49.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.49.0) · 2026-12-30
 
 - Connect WebKitGTK to the existing port release feed and compare it with WPE WebKit and the Ultralight SDK.

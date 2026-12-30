@@ -604,6 +604,10 @@ Administrators can assign a website, progressive web app or isolated web app to 
 
 WebKitGTK integrates with GTK applications. WPE targets embedded devices, while Ultralight offers a rendering SDK for custom interfaces. Each has its own release process. The WebKitGTK feed reports upstream releases and cannot identify the libraries installed on a particular system.
 
+[Compare Tauri, NW.js and Electron](https://browsers.osintech.dev/#compare?ids=tauri,nwjs,electron)
+
+For Tauri, start with the target OS and identify the selected WebView. For NW.js and Electron, start with the runtime distributed with the app. For example, updating the default desktop browser cannot establish which Chromium build an NW.js app uses.
+
 [Compare Chromium integrations](https://browsers.osintech.dev/#compare?ids=cef,qt-webengine,electron) · [WPE WebKit](https://browsers.osintech.dev/#resource/wpe-webkit)
 
 Use **Runtime type** to narrow the list. A platform WebView exposes a system or shared control. An embeddable library lets an application integrate an engine. An application framework also provides the app environment. An embedded port adapts an engine to a device platform.
@@ -675,3 +679,15 @@ WebKitGTK brings WebKit to GTK applications, from embedded interfaces to desktop
 Ultralight renders HTML interfaces in a single process and exposes JavaScriptCore to native code. This profile covers the public desktop SDKs. Check the SDK shipped with the host application. The renderer follows Ultralight releases independently of system WebKit.
 
 [Source 1](https://ultralig.ht/) · [Source 2](https://docs.ultralig.ht/docs/about-javascript-interop) · [Source 3](https://ultralig.ht/download) · [Source 4](https://github.com/ultralight-ux/Ultralight)
+
+### Tauri
+
+Tauri 2 uses WebView2 on Windows, WebKitGTK on Linux, WKWebView on Apple platforms and Android System WebView on Android. Check the platform WebView separately from Tauri. A Windows installer can also ship a fixed WebView2 runtime.
+
+[Source 1](https://v2.tauri.app/) · [Source 2](https://v2.tauri.app/reference/webview-versions/) · [Source 3](https://v2.tauri.app/distribute/windows-installer/) · [Source 4](https://github.com/tauri-apps/tauri/blob/dev/publiccode.yml) · [Source 5](https://github.com/tauri-apps/tauri)
+
+### NW.js
+
+NW.js combines Chromium and Node.js in a desktop runtime. The SDK build includes DevTools and the Normal build omits them. Match the packaged NW.js version to its Chromium and Node.js versions in the project release notes.
+
+[Source 1](https://nwjs.io/) · [Source 2](https://nwjs.io/downloads/) · [Source 3](https://docs.nwjs.io/For%20Users/Advanced/Build%20Flavors/) · [Source 4](https://docs.nwjs.io/References/App/) · [Source 5](https://github.com/nwjs/nw.js/blob/main/LICENSE) · [Source 6](https://github.com/nwjs/nw.js)

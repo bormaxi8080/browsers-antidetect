@@ -79,3 +79,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [1.47.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.47.0) | Embedded & Device Browsers | Compare five embedded web views by engine, host platform and update method. Identify Amazon WebView separately from Silk. |
 | [1.48.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.48.0) | Embedded & Device Browsers | Add CEF, Qt WebEngine, Electron and WPE WebKit with upstream release links and profile notes. |
 | [1.49.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.49.0) | Embedded & Device Browsers | Connect WebKitGTK to the existing port release feed and compare it with WPE WebKit and the Ultralight SDK. |
+| [1.50.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.50.0) | Embedded & Device Browsers | Compare Tauri platform WebViews with NW.js and Electron. Test framework filters across platforms and both runtime pages. |

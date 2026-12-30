@@ -2354,3 +2354,19 @@ logos:
     sha256: d742d8bd4fee4acae394627410472dc5c1b16e5eb4edaaeaf9f0eaeea3225301
     usage: identification
     note: Ultralight touch icon from the official site.
+
+  tauri:
+    format: png
+    source: https://github.com/tauri-apps.png?size=192
+    reviewed: '2026-12-30'
+    sha256: 0d8ad0203977188c855394176dcac97fca37fb1ad8658b0cff15f21d9397c8b3
+    usage: identification
+    note: Unmodified Tauri organization icon. Original designs by Alve Larsson, Daniel Thompson-Yvetot and Guillaume Chau (CC-BY-NC-ND).
+
+  nwjs:
+    format: png
+    source: https://nwjs.io/img/logo.png
+    reviewed: '2026-12-30'
+    sha256: 0f1643f16302b2e7de66fdf91ae370a65c3811052e0c43a2908d49f60ee5a5e4
+    usage: identification
+    note: Original NW.js logo from the project homepage.
