@@ -1,0 +1,334 @@
+{
+  "apify": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Apify Technologies s.r.o.",
+      "source": "https://apify.com/contact",
+      "value": "Czechia"
+    }
+  },
+  "apple-safari": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Publisher documentation",
+      "source": "https://support.apple.com/guide/safari/welcome/mac",
+      "value": "Safari User Guide for Mac"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-30",
+      "scope": "Safari 1.0 for Mac",
+      "source": "https://www.apple.com/newsroom/2003/06/23Apple-Releases-Safari-1-0/",
+      "value": "2003"
+    }
+  },
+  "arc": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "Developer identified in the FY2026 filing",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "value": "The Browser Company of New York Inc."
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-30",
+      "scope": "Product terms",
+      "source": "https://start.arc.net/terms-of-use",
+      "value": "The Browser Company of New York Inc."
+    },
+    "Owner": {
+      "reviewed": "2026-12-30",
+      "scope": "Acquired all outstanding equity of the developer on 20 October 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "value": "Atlassian Corporation"
+    },
+    "Retirement year": {
+      "reviewed": "2026-12-30",
+      "scope": "Arc for macOS and Windows retired in December 2026. The publisher directs users to Dia.",
+      "source": "https://arc.net/",
+      "value": "2026"
+    }
+  },
+  "brave": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Publisher documentation",
+      "source": "https://support.brave.com/",
+      "value": "Brave Help Center"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-30",
+      "scope": "Brave 1.0",
+      "source": "https://brave.com/blog/the-road-to-brave-one-dot-zero/",
+      "value": "2019"
+    }
+  },
+  "chrome-for-testing": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Google LLC",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    }
+  },
+  "chrome-for-testing-data": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Google LLC",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    }
+  },
+  "chrome-releases": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Google LLC",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    }
+  },
+  "chrome-versionhistory-api": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Google LLC",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    }
+  },
+  "chromium": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Publisher documentation",
+      "source": "https://www.chromium.org/developers/",
+      "value": "Chromium developer resources"
+    }
+  },
+  "crawlee": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Apify Technologies s.r.o.",
+      "source": "https://apify.com/contact",
+      "value": "Czechia"
+    }
+  },
+  "crawlee-python": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-30",
+      "scope": "Registered entity · Apify Technologies s.r.o.",
+      "source": "https://apify.com/contact",
+      "value": "Czechia"
+    }
+  },
+  "dia": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "Developer identified in the FY2026 filing",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "value": "The Browser Company of New York Inc."
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-30",
+      "scope": "Product terms",
+      "source": "https://www.diabrowser.com/termsofuse",
+      "value": "The Browser Company of New York Inc."
+    },
+    "Owner": {
+      "reviewed": "2026-12-30",
+      "scope": "Acquired all outstanding equity of the developer on 20 October 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "value": "Atlassian Corporation"
+    }
+  },
+  "firefox-developer-edition": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Firefox family on MDN",
+      "source": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox",
+      "value": "Firefox developer documentation"
+    }
+  },
+  "google-chrome": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Publisher documentation",
+      "source": "https://support.google.com/chrome/",
+      "value": "Chrome Help"
+    },
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Google LLC",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-30",
+      "scope": "Chrome announcement for Windows",
+      "source": "https://googleblog.blogspot.com/2008/09/fresh-take-on-browser.html",
+      "value": "2008"
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-30",
+      "scope": "US service provider under Google terms",
+      "source": "https://policies.google.com/terms?hl=en-US",
+      "value": "Google LLC"
+    },
+    "Parent company": {
+      "reviewed": "2026-12-30",
+      "scope": "Google group restructuring announced in 2015",
+      "source": "https://abc.xyz/",
+      "value": "Alphabet Inc."
+    }
+  },
+  "google-search": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Google LLC",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    }
+  },
+  "internet-explorer-11": {
+    "Retirement year": {
+      "reviewed": "2026-12-30",
+      "scope": "Desktop support ended on 15 June 2022 on specified Windows 10 editions. IE mode in Edge, some LTSC editions and Windows Server have separate lifecycles.",
+      "source": "https://learn.microsoft.com/lifecycle/announcements/internet-explorer-11-end-of-support",
+      "value": "2022"
+    }
+  },
+  "kiwi-browser": {
+    "Retirement year": {
+      "reviewed": "2026-12-30",
+      "scope": "The Android browser stopped receiving maintenance after January 2025.",
+      "source": "https://github.com/kiwibrowser/src.next/blob/kiwi/README.md",
+      "value": "2025"
+    }
+  },
+  "ladybird": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Ladybird Browser Initiative",
+      "source": "https://ladybird.org/organization/",
+      "value": "United States"
+    }
+  },
+  "microsoft-edge": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Publisher documentation",
+      "source": "https://support.microsoft.com/en-us/edge/",
+      "value": "Microsoft Edge support"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-30",
+      "scope": "Chromium-based Edge general availability",
+      "source": "https://blogs.windows.com/msedgedev/2020/01/15/upgrading-new-microsoft-edge-79-chromium/",
+      "value": "2020"
+    }
+  },
+  "microsoft-edge-legacy": {
+    "Retirement year": {
+      "reviewed": "2026-12-30",
+      "scope": "Microsoft ended support on 9 March 2021. Current Edge is a separate product generation.",
+      "source": "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/",
+      "value": "2021"
+    }
+  },
+  "mozilla-firefox": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "Firefox development",
+      "source": "https://www.mozilla.org/en-US/about/governance/organizations/",
+      "value": "Mozilla Corporation and community contributors"
+    },
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "User support",
+      "source": "https://support.mozilla.org/en-US/products/firefox",
+      "value": "Firefox Help"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-30",
+      "scope": "Firefox 1.0",
+      "source": "https://www.mozilla.org/en-US/about/history/",
+      "value": "2004"
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-30",
+      "scope": "Firefox terms of use",
+      "source": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
+      "value": "Mozilla Corporation"
+    },
+    "Parent company": {
+      "reviewed": "2026-12-30",
+      "scope": "Wholly owns Mozilla Corporation",
+      "source": "https://www.mozilla.org/en-US/about/governance/organizations/",
+      "value": "Mozilla Foundation"
+    }
+  },
+  "mullvad-browser": {
+    "Developer": {
+      "reviewed": "2026-12-30",
+      "scope": "Mullvad distributes the joint browser",
+      "source": "https://support.torproject.org/mullvad-browser/faqs/what-is-mullvad-browser/",
+      "value": "Tor Project with Mullvad VPN"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-30",
+      "scope": "Public launch",
+      "source": "https://blog.torproject.org/releasing-mullvad-browser/",
+      "value": "2023"
+    }
+  },
+  "polypane": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Firstversionist B.V.",
+      "source": "https://polypane.app/docs/data-processing-agreement/",
+      "value": "Netherlands"
+    }
+  },
+  "sigmaos": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · SigmaOS (company 13201691)",
+      "source": "https://docs.sigmaos.com/terms-conditions",
+      "value": "United Kingdom"
+    }
+  },
+  "tor-browser": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Publisher documentation",
+      "source": "https://support.torproject.org/tor-browser/",
+      "value": "Tor Browser support"
+    }
+  },
+  "visualping": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · Visualping",
+      "source": "https://visualping.io/terms",
+      "value": "Canada"
+    }
+  },
+  "vivaldi": {
+    "Documentation": {
+      "reviewed": "2026-12-30",
+      "scope": "Publisher documentation",
+      "source": "https://help.vivaldi.com/",
+      "value": "Vivaldi Help"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-30",
+      "scope": "Vivaldi 1.0",
+      "source": "https://vivaldi.com/blog/vivaldi-finale-1-0/",
+      "value": "2016"
+    }
+  },
+  "waterfox": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-29",
+      "scope": "Registered entity · BrowserWorks Ltd",
+      "source": "https://www.waterfox.com/docs/policies/company-information/",
+      "value": "United Kingdom"
+    }
+  }
+}

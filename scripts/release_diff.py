@@ -39,6 +39,13 @@ def snapshot(tag, day):
             current[key] = r
             states = quality.assess(dict(r, group=group))
             documented[key] = sorted(k for k, state in states.items() if state == "Documented")
+    facts_path = "data/profile-facts.json"
+    old_facts = json.loads(subprocess.check_output(
+        ["git", "show", f"refs/tags/{tag}:{facts_path}"], cwd=catalog.ROOT)) if facts_path in old_paths else {}
+    for rows, facts in ((previous, old_facts), (current, json.loads((catalog.ROOT / facts_path).read_text()))):
+        for key, fields in facts.items():
+            for field, value in fields.items():
+                rows[key]["profile." + field] = value
     old_icons = yaml.safe_load(subprocess.check_output(
         ["git", "show", f"refs/tags/{tag}:data/icons.yaml"], cwd=catalog.ROOT))
     for rows, registry in ((previous, old_icons), (current, catalog.read_yaml("data/icons.yaml"))):

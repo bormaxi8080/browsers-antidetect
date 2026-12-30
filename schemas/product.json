@@ -19,6 +19,12 @@
     "status": {"type":"string"},
     "details": {"type":"object","required":["summary","publisher"]},
     "quality": {"type":"object","additionalProperties":{"enum":["Documented","Not reviewed","Unknown","Not applicable"]}},
+    "profileFacts": {"type":"object","additionalProperties":{
+      "type":"object","required":["value","scope","source","reviewed"],
+      "properties":{"value":{"type":"string"},"scope":{"type":"string"},"source":{"type":"string","format":"uri"},"reviewed":{"type":"string","format":"date"}}
+    }},
+    "alternatives": {"type":"array","maxItems":3,"items":{"type":"object","required":["id","name","platforms"],
+      "properties":{"id":{"type":"string"},"name":{"type":"string"},"platforms":{"type":"array","items":{"type":"string"}}}}},
     "fieldSources": {"type":"object","additionalProperties":{"type":"string","format":"uri"}}
   }
 }

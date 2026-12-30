@@ -10,7 +10,7 @@ import shutil
 import tempfile
 from urllib.parse import unquote
 
-from scripts import catalog, channels, icons, quality, public_api, release_events
+from scripts import profiles, catalog, channels, icons, quality, public_api, release_events
 from scripts.directory import publish_directory, social_preview
 
 ROOT = catalog.ROOT
@@ -49,6 +49,7 @@ def dataset():
     version = (ROOT / "VERSION").read_text().strip()
     catalog.require(history and history[0]["version"] == version, "Missing release history")
     as_of = date.fromisoformat(history[0]["date"])
+    profiles.attach(records, json.loads((ROOT / "data/profile-facts.json").read_text()), as_of)
     conflicts = json.loads((ROOT / "data/field-conflicts.json").read_text())
     catalog.require(conflicts.keys() <= {r["id"] for r in records}, "Unknown conflict ID")
     for row in records:
