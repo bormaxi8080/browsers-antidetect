@@ -2641,3 +2641,51 @@ logos:
     sha256: 54535a1e9095688b174360bc525d11aa0bc5fb54dd1ec170a072be5b49ea1d0d
     usage: identification
     plate: light
+
+  apiflash:
+    format: png
+    source: https://apiflash.com/static/favicons/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 88569e24095612bf49c58dcb8acd557ab2ed0798d1677ccffcba0af2ffca7ae8
+    usage: identification
+    plate: light
+
+  screenshot-machine:
+    format: png
+    source: https://www.screenshotmachine.com/assets/img/favicon.png
+    reviewed: '2026-12-30'
+    sha256: 6d0a3c15964796886ae601c3d7d706884a5fb3a428a7a86c6b4baf91eca7209a
+    usage: identification
+    plate: light
+
+  screenshotapi-to:
+    format: png
+    source: https://screenshotapi.to/apple-icon
+    reviewed: '2026-12-30'
+    sha256: b78a44a2854be3b9d754604b04a3f35e66260e8d577391506db136e88abdc66d
+    usage: identification
+    plate: light
+
+  screenshotlayer:
+    format: png
+    source: https://screenshotlayer.com/images/icons/screenshotlayer_icon.png
+    reviewed: '2026-12-30'
+    sha256: 7fdfd1e70a72dee4f7a52b7ab1accd7fdd34adc960fe879077749b37e086b3f2
+    usage: identification
+    plate: light
+
+  screenshotone:
+    format: png
+    source: https://screenshotone.com/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 2026fb723907e9c048fcf9a8e08c549e6f9dff2bca88aedbcaa47d78f4c65070
+    usage: identification
+    plate: light
+
+  screenshotapi-net:
+    format: png
+    source: https://www.screenshotapi.net/icons/apple-touch-icon.png
+    reviewed: '2026-12-30'
+    sha256: 6df7f1f95d2b666eaec55aa06aa6f37515fd7ad368c5db4217853feb9b04fb51
+    usage: identification
+    plate: light

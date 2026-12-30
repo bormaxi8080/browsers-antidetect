@@ -1450,3 +1450,23 @@ test("local capture control distinguishes viewport, document and expanded conten
   await page.getByRole("button", {name:"Show 97 more"}).click()
   expect(await height(true)).toBeGreaterThan(Math.max(480, collapsed))
 })
+
+test("screenshot filters, local marks and comparison distinguish the two ScreenshotAPI services", async ({page}) => {
+  const url = "./#catalog?group=research-tools&category=Screenshot+API"
+  await page.goto(url)
+  const icons = page.locator(".card img[data-mark]")
+  await expect(icons).toHaveCount(6)
+  await icons.evaluateAll(items => Promise.all(items.map(img => img.decode())))
+  for (const [query, count] of [["pdfOutput=Documented",4], ["captureSchedule=External",2],
+    ["captureSchedule=Built-in+%28eligible+plans%29",1]]) {
+    await page.goto(url + "&" + query)
+    await expect(page.locator(".card")).toHaveCount(count)
+  }
+  await expect(page.locator('.card img[data-mark="screenshotapi-net"]')).toHaveCount(1)
+  await page.goto("./#compare?ids=screenshotapi-to,screenshotapi-net")
+  const schedule = page.locator("tr").filter({hasText:"Scheduled capture"})
+  await expect(schedule).toContainText("External")
+  await expect(schedule).toContainText("Built-in (eligible plans)")
+  await page.goto("./#resource/screenshotapi-to?section=technical")
+  await expect(page.locator(".panel")).toContainText("Change detection")
+})

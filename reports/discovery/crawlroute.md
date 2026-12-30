@@ -11,12 +11,13 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Mozilla Readability | parse | github.com | readability | Mozilla library reviewed against https://github.com/mozilla/readability |
 | Selenium | browser | selenium.dev | selenium-webdriver | WebDriver scope reviewed against https://www.selenium.dev/documentation/webdriver/ |
 
-## Likely duplicates (37)
+## Likely duplicates (43)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
 | [AdsCrawl](https://crawlroute.com/tools/adscrawl/) | browser | adscrawl.net | adscrawl | name/id + domain |
 | [Anchor Browser](https://crawlroute.com/tools/anchor-browser/) | browser | anchorbrowser.io | anchor-browser | name/id + domain |
+| [ApiFlash](https://crawlroute.com/tools/apiflash/) | screenshot | apiflash.com | apiflash | name/id + domain |
 | [Apify](https://crawlroute.com/tools/apify/) | platform | apify.com | apify | name/id + domain |
 | [Beautiful Soup](https://crawlroute.com/tools/beautifulsoup/) | parse | crummy.com | beautiful-soup | name/id + domain |
 | [Browser Use](https://crawlroute.com/tools/browser-use/) | agent | browser-use.com | browser-use | name/id + domain + repository |
@@ -45,6 +46,11 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | Scrapeless | browser | scrapeless.com | scrapeless | name/id + domain |
 | [Scrapling](https://crawlroute.com/tools/scrapling/) | framework | scrapling.readthedocs.io | scrapling | name/id + domain + repository |
 | [Scrapy](https://crawlroute.com/tools/scrapy/) | framework | scrapy.org | scrapy | name/id + domain + repository |
+| Screenshot Machine | screenshot | screenshotmachine.com | screenshot-machine | name/id + domain |
+| ScreenshotAPI.net | screenshot | screenshotapi.net | screenshotapi-net | name/id + domain |
+| ScreenshotAPI | screenshot | screenshotapi.to | screenshotapi-to | name/id + domain |
+| Screenshotlayer | screenshot | screenshotlayer.com | screenshotlayer | name/id + domain |
+| ScreenshotOne | screenshot | screenshotone.com | screenshotone | name/id + domain |
 | Skyvern | agent | skyvern.com | skyvern | name/id + domain |
 | Stagehand | agent | stagehand.dev | stagehand | name/id + domain |
 | StealthBrowser | browser | stealthbrowser.cloud | stealthbrowser | name/id + domain |
@@ -74,12 +80,11 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | ScrapeGraphAI | api | scrapegraphai.com | scrapegraphai | Hosted API versus library |
 | Scrapy Getting Started Tutorial | learn | docs.scrapy.org | scrapy | Tutorial |
 
-## Unmatched candidates (52)
+## Unmatched candidates (46)
 
 | Resource | Category | Display domain | Catalog IDs | Evidence |
 | --- | --- | --- | --- | --- |
 | [aiohttp](https://crawlroute.com/tools/aiohttp/) | http | docs.aiohttp.org | — | No match |
-| [ApiFlash](https://crawlroute.com/tools/apiflash/) | screenshot | apiflash.com | — | No match |
 | [Axiom.ai](https://crawlroute.com/tools/axiom/) | platform | axiom.ai | — | No match |
 | [Bright Data](https://crawlroute.com/tools/brightdata/) | proxy | brightdata.com | — | No match |
 | [Browse AI](https://crawlroute.com/tools/browse-ai/) | platform | browse.ai | — | No match |
@@ -116,11 +121,6 @@ See the [source metadata](../../data/discovery/crawlroute.json) and [decision ru
 | ScrapingAnt | api | scrapingant.com | — | No match |
 | ScrapingBee | api | scrapingbee.com | — | No match |
 | Scrapingdog | api | scrapingdog.com | — | No match |
-| Screenshot Machine | screenshot | screenshotmachine.com | — | No match |
-| ScreenshotAPI.net | screenshot | screenshotapi.net | — | No match |
-| ScreenshotAPI | screenshot | screenshotapi.to | — | No match |
-| Screenshotlayer | screenshot | screenshotlayer.com | — | No match |
-| ScreenshotOne | screenshot | screenshotone.com | — | No match |
 | SOAX | proxy | soax.com | — | No match |
 | Spider | api | spider.cloud | — | No match |
 | Tavily | api | tavily.com | — | No match |

@@ -77,3 +77,13 @@ Filter `category=Kiosk Browsers` by `kioskType` (Dedicated app, Browser mode, Ma
 The `Kiosk OS` integration and deployment identify a dedicated operating system. Each supported browser choice has a separate variant. The `Browser mode` integration refers to a configuration of an existing browser. ChromeOS web kiosks use `Web runtime` integration with the `Managed web app` deployment. Count deployment profiles separately from distinct browser products.
 
 The `Physical media` integration value identifies a browser distributed on a cartridge or disc. Check `hardwareRequirements` for required accessories.
+
+## Website screenshots and rendering
+
+Since 1.79.0, records in the Screenshot API category include five fields under `details` and in the flat CSV. Other categories leave the columns empty.
+
+- `fullPage` and `pdfOutput` use `Documented` or `Unverified`.
+- `captureSchedule` and `changeDetection` use `External`, `Built-in (eligible plans)` or `Unverified`. External means the documented workflow delegates the step to the caller.
+- `captureNotes` describes service-specific behavior. Job history alone does not establish archival replay.
+
+Unverified indicates an evidence gap. See the [capture guide](docs/preservation/screenshots.md) for the comparison and sources.

@@ -1,6 +1,6 @@
 # Catalog privacy review
 
-Snapshot of 375 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
+Snapshot of 381 records on 30 December 2026. See the open questions below for pending privacy checks. The ten new editorial precautions describe provenance and support risks, without new behavioral measurements. Each row describes a catalog entry. Several entries refer to the same software family. Counts measure coverage, not the prevalence of spyware.
 
 ## Findings worth checking first
 
@@ -28,7 +28,7 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 | Component | 31 |
 | Historical finding | 12 |
 | Sensitive use warning | 13 |
-| Open question | 145 |
+| Open question | 151 |
 
 **Sensitive use warning** is an editorial recommendation. **Historical finding** includes corrected defects and prior measurements. **Scope limitation** describes trust boundaries or product lifecycle. Other linked notices describe specific data handling. One main label is shown per record. Open questions and source gaps need further research. References and components are separated because applying a browser verdict to them would be misleading.
 
@@ -373,6 +373,12 @@ We screened catalog descriptions and reviewed public documentation, privacy noti
 
 | Entry and primary link | Review result | Evidence or remaining question |
 | --- | --- | --- |
+| [ApiFlash](https://apiflash.com/) | Open question | Does a fresh request invalidate older cached images and their URLs? |
+| [Screenshot Machine](https://www.screenshotmachine.com/) | Open question | How long are PDF conversions retained compared with cached images? |
+| [ScreenshotAPI.to](https://screenshotapi.to/) | Open question | How long do output URLs remain accessible after a monitoring job ends? |
+| [Screenshotlayer](https://screenshotlayer.com/) | Open question | When are request logs deleted relative to the image cache? |
+| [ScreenshotOne](https://screenshotone.com/) | Open question | What remains in provider storage after delivery to customer storage? |
+| [ScreenshotAPI.net](https://www.screenshotapi.net/) | Open question | Does deleting a scheduled job remove its capture history and exports? |
 | [AmIUnique](https://amiunique.org/) | Telemetry or logs | [AmIUnique uses a four-month cookie to link visits and a five-minute cookie to avoid repeat measurements.](privacy-advisories.md#amiunique) |
 | [ArchiveBox](https://archivebox.io/) | Access or retention | [Authenticated captures and browser profile material can expose private account data.](privacy-advisories.md#archivebox) |
 | [Bing](https://www.bing.com/) | Access or retention | [Bing search history can include queries, dates and sites visited from results.](privacy-advisories.md#bing) |

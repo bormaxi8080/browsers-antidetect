@@ -41,6 +41,7 @@ export function sectionsFor(sections, query) {
 }
 
 export const facets = {
+  pdfOutput:"PDF output", captureSchedule:"Scheduled capture",
   runtimeType:"Runtime type",
   kioskType:"Kiosk deployment",
   renderingMode:"Rendering mode", handheldType:"Handheld application", consoleType:"Console type", deviceMaker:"Device manufacturer", deviceFamily:"Device family", integration:"Integration type",

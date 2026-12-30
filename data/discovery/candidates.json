@@ -23,9 +23,11 @@
   },
   {
     "id": "apiflash",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "apiflash"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "apify",
@@ -558,33 +560,43 @@
   },
   {
     "id": "screenshot-machine",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "screenshot-machine"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "screenshotapi-net",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "screenshotapi-net"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "screenshotapi-to",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "screenshotapi-to"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "screenshotlayer",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "screenshotlayer"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "screenshotone",
-    "status": "candidate",
-    "targets": [],
-    "reason": "No match"
+    "status": "likely",
+    "targets": [
+      "screenshotone"
+    ],
+    "reason": "name/id + domain"
   },
   {
     "id": "selectolax",

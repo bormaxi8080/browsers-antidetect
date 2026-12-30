@@ -8,12 +8,12 @@ Use a viewport image to show what was initially visible. Use a full-page image t
 
 | Service | Full page | PDF output | Scheduling |
 | --- | --- | --- | --- |
-| [ApiFlash](https://apiflash.com/documentation) | `full_page` | Unverified | Unverified |
-| [Screenshot Machine](https://www.screenshotmachine.com/website-screenshot-api.php) | Width with `xfull` | [Separate API](https://www.screenshotmachine.com/website-to-pdf-api.php) | Unverified |
-| [ScreenshotAPI.to](https://screenshotapi.to/docs) | Supported | [PDF generation](https://screenshotapi.to/use-cases/pdf-generation) | [Caller schedules requests](https://screenshotapi.to/use-cases/website-monitoring) |
-| [Screenshotlayer](https://docs.apilayer.com/screenshotlayer/docs/api-features) | `fullpage=1` | Unverified | Unverified |
-| [ScreenshotOne](https://screenshotone.com/docs/guides/full-page-screenshots/) | Can scroll to load content | [Print or screen styles](https://screenshotone.com/docs/options/) | [External scheduler](https://screenshotone.com/) |
-| [ScreenshotAPI.net](https://www.screenshotapi.net/docs/getStarted) | Supported | [Tall or paginated PDF](https://www.screenshotapi.net/docs/renderScreenshot/file-type-and-quality) | [Built-in on eligible plans](https://www.screenshotapi.net/docs/scheduleScreenshots) |
+| [ApiFlash](https://apiflash.com/) · [Docs](https://apiflash.com/documentation) | `full_page` | Unverified | Unverified |
+| [Screenshot Machine](https://www.screenshotmachine.com/) · [Docs](https://www.screenshotmachine.com/website-screenshot-api.php) | Width with `xfull` | [Separate API](https://www.screenshotmachine.com/website-to-pdf-api.php) | Unverified |
+| [ScreenshotAPI.to](https://screenshotapi.to/) · [Docs](https://screenshotapi.to/docs) | Supported | [PDF generation](https://screenshotapi.to/use-cases/pdf-generation) | [Caller schedules requests](https://screenshotapi.to/use-cases/website-monitoring) |
+| [Screenshotlayer](https://screenshotlayer.com/) · [Docs](https://docs.apilayer.com/screenshotlayer/docs/api-features) | `fullpage=1` | Unverified | Unverified |
+| [ScreenshotOne](https://screenshotone.com/) · [Docs](https://screenshotone.com/docs/guides/full-page-screenshots/) | Can scroll to load content | [Print or screen styles](https://screenshotone.com/docs/options/) | [External scheduler](https://screenshotone.com/) |
+| [ScreenshotAPI.net](https://www.screenshotapi.net/) · [Docs](https://www.screenshotapi.net/docs/getStarted) | Supported | [Tall or paginated PDF](https://www.screenshotapi.net/docs/renderScreenshot/file-type-and-quality) | [Built-in on eligible plans](https://www.screenshotapi.net/docs/scheduleScreenshots) |
 
 ## From capture to monitoring
 

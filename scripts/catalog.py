@@ -86,7 +86,14 @@ DEVICE_FIELDS = {
     "scriptSupport": "JavaScript support",
     "deviceUserAgent": "User-Agent evidence"
 }
-DETAIL_KEYS = DEVICE_FIELDS.keys() | IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
+CAPTURE_FIELDS = {
+    "fullPage": "Full-page capture",
+    "pdfOutput": "PDF output",
+    "captureSchedule": "Scheduled capture",
+    "changeDetection": "Change detection",
+    "captureNotes": "Capture notes"
+}
+DETAIL_KEYS = CAPTURE_FIELDS.keys() | DEVICE_FIELDS.keys() | IAB_FIELDS.keys() | COUNTRY_FIELDS | {"extensionHosts", "lifecycle", "supportNote", "supportSource", "homepage", "repositoryScope", "licenseNote", "licenseFollowUp", "publisher", "model", "variants", "channels", "storage", "releases", "sources", "summary", "advisory", "advisoryType"}
 
 
 def source_url(value):
@@ -120,6 +127,12 @@ def check_details(info, label):
                 ("Desktop browser", "Enterprise browser", "Web client"), f"{label} invalid handheld application")
     if "consoleType" in info:
         require(info["consoleType"] in ("Home console", "Handheld", "Hybrid"), f"{label} invalid console type")
+    if CAPTURE_FIELDS.keys() & info.keys():
+        require(CAPTURE_FIELDS.keys() <= info.keys() and info.get("sources")
+                and all(info[k] in ("Documented", "Unverified") for k in ("fullPage", "pdfOutput"))
+                and all(info[k] in ("External", "Built-in (eligible plans)", "Unverified")
+                        for k in ("captureSchedule", "changeDetection"))
+                and plain(info["captureNotes"]), f"{label} invalid capture evidence")
     if DEVICE_FIELDS.keys() & info.keys():
         require({"deviceFamily", "integration"} <= info.keys() and info.get("sources") and info.get("variants")
                 and info["integration"] in {"Built-in", "Platform app", "Installable", "Physical media", "Web runtime", "Browser mode", "Kiosk OS"}
@@ -189,6 +202,8 @@ def check_details(info, label):
 def check_record(row, label):
     require(isinstance(row, dict) and FIELDS <= row.keys() <= FIELDS | {"aliases", "citation", "details"},
             f"{label} has missing or unknown fields")
+    require(("fullPage" in (row.get("details") or {})) == (row["category"] == "Screenshot API"),
+            f"{label} inconsistent screenshot category")
     if "details" in row:
         check_details(row["details"], label)
         if "lifecycle" in row["details"]:

@@ -1240,3 +1240,176 @@
     countryReviewed: '2026-12-29'
   aliases:
   - WindVane
+
+- id: apiflash
+  name: ApiFlash
+  category: Screenshot API
+  website: https://apiflash.com/
+  github: https://github.com/ApiFlash/python-client
+  engine: Chrome on Linux
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/preservation/screenshots.md
+  inventory: []
+  details:
+    publisher: ApiFlash
+    summary: Capture a webpage as JPEG, PNG or WebP with Chrome on AWS Lambda.
+    channels:
+    - Hosted API
+    sources:
+    - https://apiflash.com/documentation
+    - https://apiflash.com/faq
+    - https://github.com/ApiFlash/python-client
+    fullPage: Documented
+    pdfOutput: Unverified
+    captureSchedule: Unverified
+    changeDetection: Unverified
+    captureNotes: Use fresh to bypass the cache. The default cache lifetime is 24 hours.
+    repositoryScope: Python client
+    licenseNote: MIT covers the Python client only. Hosted service terms are separate.
+
+- id: screenshot-machine
+  name: Screenshot Machine
+  category: Screenshot API
+  website: https://www.screenshotmachine.com/
+  github: https://github.com/screenshotmachine/screenshotmachine-nodejs
+  engine: null
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/preservation/screenshots.md
+  inventory: []
+  details:
+    publisher: Devtica s.r.o.
+    summary: Render desktop, tablet or phone views and convert pages to PDF with a separate API.
+    channels:
+    - Hosted API
+    sources:
+    - https://www.screenshotmachine.com/website-screenshot-api.php
+    - https://www.screenshotmachine.com/website-to-pdf-api.php
+    - https://github.com/screenshotmachine/screenshotmachine-nodejs
+    fullPage: Documented
+    pdfOutput: Documented
+    captureSchedule: Unverified
+    changeDetection: Unverified
+    captureNotes: Use a size such as 1366xfull for a full-page image. Check cacheLimit before repeat requests.
+    repositoryScope: Node.js example
+    licenseNote: MIT covers the Node.js example only. Hosted service terms are separate.
+
+- id: screenshotapi-to
+  name: ScreenshotAPI.to
+  category: Screenshot API
+  website: https://screenshotapi.to/
+  github: https://github.com/miketromba/screenshotapi-js
+  engine: Chromium
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/preservation/screenshots.md
+  inventory: []
+  details:
+    publisher: ScreenshotAPI.to
+    summary: Render pages as PNG, JPG, WebP or PDF for a caller-managed monitoring workflow.
+    channels:
+    - Hosted API
+    sources:
+    - https://screenshotapi.to/docs
+    - https://screenshotapi.to/use-cases/website-monitoring
+    - https://screenshotapi.to/use-cases/pdf-generation
+    - https://screenshotapi.to/docs/sdks/javascript
+    - https://github.com/miketromba/screenshotapi-js
+    fullPage: Documented
+    pdfOutput: Documented
+    captureSchedule: External
+    changeDetection: External
+    captureNotes: The caller schedules requests, compares images and sends alerts.
+    repositoryScope: JavaScript and TypeScript SDK
+    licenseNote: MIT covers the JavaScript and TypeScript SDK only. Hosted service terms are separate.
+
+- id: screenshotlayer
+  name: Screenshotlayer
+  category: Screenshot API
+  website: https://screenshotlayer.com/
+  github: https://github.com/apilayer/screenshotlayer-API
+  engine: null
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/preservation/screenshots.md
+  inventory: []
+  details:
+    publisher: APILayer
+    summary: Create page previews or full-length images using the APILayer screenshot API.
+    channels:
+    - Hosted API
+    sources:
+    - https://docs.apilayer.com/screenshotlayer/docs/api-documentation
+    - https://docs.apilayer.com/screenshotlayer/docs/api-features
+    - https://screenshotlayer.com/faq
+    - https://github.com/apilayer/screenshotlayer-API
+    fullPage: Documented
+    pdfOutput: Unverified
+    captureSchedule: Unverified
+    changeDetection: Unverified
+    captureNotes: Set fullpage=1 for the entire page. The documented default cache lifetime is 30 days.
+    repositoryScope: Archived API reference
+    licenseNote: The archived reference does not establish a license for the hosted service.
+    licenseFollowUp: Verify the license of the archived APILayer reference.
+
+- id: screenshotone
+  name: ScreenshotOne
+  category: Screenshot API
+  website: https://screenshotone.com/
+  github: https://github.com/screenshotone/jssdk
+  engine: Google Chrome
+  license: MIT
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/preservation/screenshots.md
+  inventory: []
+  details:
+    publisher: ScreenshotOne
+    summary: Scroll to load offscreen content or render PDFs with print or screen styles.
+    channels:
+    - Hosted API
+    sources:
+    - https://screenshotone.com/docs/options/
+    - https://screenshotone.com/docs/guides/full-page-screenshots/
+    - https://screenshotone.com/docs/code-examples/javascript-and-typescript-nodejs/
+    - https://github.com/screenshotone/jssdk
+    fullPage: Documented
+    pdfOutput: Documented
+    captureSchedule: External
+    changeDetection: Unverified
+    captureNotes: Use an external scheduler for repeat captures. Record the scroll settings for each run.
+    repositoryScope: JavaScript and TypeScript SDK
+    licenseNote: MIT covers the JavaScript and TypeScript SDK only. Hosted service terms are separate.
+
+- id: screenshotapi-net
+  name: ScreenshotAPI.net
+  category: Screenshot API
+  website: https://www.screenshotapi.net/
+  github: null
+  engine: Chromium
+  license: null
+  status: listed
+  reviewed: '2026-12-30'
+  article: docs/preservation/screenshots.md
+  inventory: []
+  details:
+    publisher: ScreenshotAPI.net
+    summary: Schedule recurring screenshots on eligible plans and review job history or export captures.
+    channels:
+    - Hosted API
+    sources:
+    - https://www.screenshotapi.net/schedule-website-screenshot
+    - https://www.screenshotapi.net/docs/getStarted
+    - https://www.screenshotapi.net/docs/scheduleScreenshots
+    - https://www.screenshotapi.net/docs/renderScreenshot/file-type-and-quality
+    - https://www.screenshotapi.net/docs/historyAndExport
+    fullPage: Documented
+    pdfOutput: Documented
+    captureSchedule: Built-in (eligible plans)
+    changeDetection: Unverified
+    captureNotes: Full-page PDF produces one tall page. A job completion email alone does not establish change detection.

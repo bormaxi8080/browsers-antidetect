@@ -361,3 +361,12 @@ TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Des
 - [selectolax](https://selectolax.readthedocs.io/en/latest/_static/logo.png) · rushter · Original artwork for identification.
 - [jsoup](https://jsoup.org/favicon@0nJgOf.ico) · jhy · Original artwork for identification. Official favicon served as PNG bytes under an ICO filename.
 - [Nokogiri](https://nokogiri.org/images/nokogiri-serif-black.png) · Sparkle Motion · Original artwork for identification.
+
+## Website screenshots and rendering
+
+- [ApiFlash](https://apiflash.com/static/favicons/apple-touch-icon.png) · ApiFlash · Original site icon for identification.
+- [Screenshot Machine](https://www.screenshotmachine.com/assets/img/favicon.png) · Devtica s.r.o. · Original site icon for identification.
+- [ScreenshotAPI.to](https://screenshotapi.to/apple-icon) · ScreenshotAPI.to · Original site icon for identification.
+- [Screenshotlayer](https://screenshotlayer.com/images/icons/screenshotlayer_icon.png) · APILayer · Original site icon for identification.
+- [ScreenshotOne](https://screenshotone.com/apple-touch-icon.png) · ScreenshotOne · Original site icon for identification.
+- [ScreenshotAPI.net](https://www.screenshotapi.net/icons/apple-touch-icon.png) · ScreenshotAPI.net · Original site icon for identification.

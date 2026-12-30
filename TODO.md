@@ -209,7 +209,9 @@ Proposed milestones. Verify each product against primary sources, check reposito
 - [ ] Find dedicated project marks for scrapy-redis, goquery and Parsel. The reviewed project trees and documentation did not establish independent marks. Do not substitute a sponsor, package host or upstream project.
 - [ ] Check release-specific terms for Crawl4AI, DrissionPage and feapder against packaged notices. Extend the parser exercise to conflicting encoding declarations and additional malformed inputs. Retain the original UTF-8 control.
 - [ ] Reconcile CrawlRoute source identities for DrissionPage, goquery, jsoup, Parsel, scrapy-redis and selectolax. The snapshot has only a shared GitHub host and a name match. Preserve both implementations for the Crawlee entry and verify multi-target matching separately.
-- [ ] 1.79.0 — Web capture and preservation. Compare ApiFlash, Screenshot Machine, ScreenshotAPI, Screenshotlayer, ScreenshotOne and ScreenshotAPI.net. Distinguish full-page capture, PDF rendering, scheduled capture, change monitoring and archives.
+- [x] 1.79.0 — Web capture and preservation. Compare ApiFlash, Screenshot Machine, ScreenshotAPI, Screenshotlayer, ScreenshotOne and ScreenshotAPI.net. Distinguish full-page capture, PDF rendering, scheduled capture, change monitoring and archives.
+- [ ] Verify PDF support for ApiFlash and Screenshotlayer, native schedules for both and Screenshot Machine, and provider-side image comparisons for services other than ScreenshotAPI.to. Verify replay separately from job history.
+- [ ] Confirm Screenshot Machine and Screenshotlayer engines, Screenshotlayer WebP support and archived reference license, and any official ScreenshotAPI.net repository. Defer hosted tests to an authorized synthetic fixture.
 - [ ] 1.80.0 — Visual extraction and web data APIs. Triage the platform and API rows, including Browse AI, Axiom.ai, Octoparse, ParseHub, Zyte, Jina Reader, Context.dev, Diffbot and Tavily. Verify the Blood Browser relationship and distinguish ScrapeGraphAI hosted service from library.
 - [ ] 1.81.0 — HTTP and data processing. Evaluate HTTPX, aiohttp, curl and jq. Route tutorials and standards to the field guide.
 - [ ] 1.82.0 — Compare all 25 [glossary topics](https://crawlroute.com/glossary/) with the browser glossary. Write original definitions, examples, ambiguities, standards references and product links. Add search and alphabetical navigation.
@@ -317,6 +319,13 @@ See the [dated coverage table](docs/research/privacy-review.md). Retain the pack
 - [ ] [DrissionPage](https://www.drissionpage.cn/) — How is session data handled when switching between browser and HTTP modes?
 - [ ] [feapder](https://feapder.com/) — Which fields reach shared queues and monitoring logs?
 - [ ] [scrapy-redis](https://scrapy-redis.readthedocs.io/en/latest/) — Who can read queued requests and how long do completed runs remain in Redis?
+
+- [ ] [ApiFlash](https://apiflash.com/) — Does a fresh request invalidate older cached images and their URLs?
+- [ ] [Screenshot Machine](https://www.screenshotmachine.com/) — How long are PDF conversions retained compared with cached images?
+- [ ] [ScreenshotAPI.to](https://screenshotapi.to/) — How long do output URLs remain accessible after a monitoring job ends?
+- [ ] [Screenshotlayer](https://screenshotlayer.com/) — When are request logs deleted relative to the image cache?
+- [ ] [ScreenshotOne](https://screenshotone.com/) — What remains in provider storage after delivery to customer storage?
+- [ ] [ScreenshotAPI.net](https://www.screenshotapi.net/) — Does deleting a scheduled job remove its capture history and exports?
 
 - [ ] [Facebook In-App Browser](https://engineering.fb.com/2022/09/30/android/launching-a-new-chromium-based-webview-for-android/) — Which current builds share storage with the system browser?
 

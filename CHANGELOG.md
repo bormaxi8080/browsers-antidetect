@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.79.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.79.0) · 2026-12-30
+
+- Add six screenshot APIs with original icons, PDF and scheduling filters, comparison fields and a local capture exercise.
+
 ## [1.78.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.78.0) · 2026-12-30
 
 - Add eleven crawling, automation and parsing tools and compare six parser configurations on the same malformed document.
