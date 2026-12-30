@@ -1350,3 +1350,10 @@ test("Classic distinguishes shared client features from Full management", async 
   await expect(main).toContainText("Full added centralized management through KioWare Server or KioCloud")
   await expect(main).toContainText("defaults remain unverified")
 })
+
+test("Classic scopes remote monitoring to the chart and keeps model rights open", async ({page}) => {
+  await page.goto("./#resource/kioware-classic")
+  const main = page.locator("main")
+  await expect(main).toContainText("2019 chart marks remote monitoring for Full only")
+  await expect(main).toContainText("separate Remote Monitoring model remain unverified")
+})

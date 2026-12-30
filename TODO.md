@@ -91,7 +91,10 @@ Use the [roadmap](ROADMAP.md) for released work. Keep the [dated drafts](drafts/
 - [ ] Basic 7.6.0 — find a factory settings record for cache and cookie removal and exceptions, independent of Lite.
 - [ ] Full 7.6.0 — verify initial cache and cookie settings before any management policy or imported configuration.
 - [x] Compare [7.7.0 session controls](docs/browsers/device-browsers.md#session-timers-and-reset-behavior) across the Lite and shared Basic/Full manuals, including timer interactions, session-end redirects and default printer limitations.
-- [ ] Find edition-specific initial values for duration, inactivity, print queue and session-end URL. Keep individual printer and driver compatibility and the separate Remote Monitoring model open pending model-specific documentation. Keep runtime retention and server logout tests separate from documentation review.
+- [x] Compare [Classic monitoring](docs/browsers/device-browsers.md#remote-monitoring-in-classic) in the 2019 Windows chart with the license selector and server settings. Separate printer output, queue monitoring, PJL status and paper retraction.
+- [ ] Locate an order sheet or license matrix naming Remote Monitoring as a separate model. Verify local client features, reports, content delivery and server rights independently.
+- [ ] Match each [Classic printer](docs/browsers/device-browsers.md#classic-printer-support) to driver versions, connection types, sensor support and retraction. Keep network PJL support open for any documented exceptions.
+- [ ] Find edition-specific initial values for duration, inactivity, print queue and session-end URL. Keep runtime retention and server logout tests separate from documentation review.
 - [x] Document KioWare OS for Linux separately with its Chromium browser and configurable session-end actions.
 - [ ] Verify current Linux image versions, browser builds and cleanup on hardware. Clarify ChromeOS packaging before adding a deployment profile. Check current KioWare client engines against the vendor example.
 - [x] Cover Android System WebView, GeckoView, WKWebView, Microsoft Edge WebView2 and Amazon WebView as components.

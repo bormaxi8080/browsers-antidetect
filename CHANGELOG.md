@@ -4,6 +4,10 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.74.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.74.0) · 2026-12-30
+
+- Distinguish Classic Remote Monitoring licensing from the Full feature and document printer output, monitoring and retraction.
+
 ## [1.73.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.73.0) · 2026-12-30
 
 - Compare KioWare Classic Basic and Full client features, management options and the limits of the documented cleanup defaults.

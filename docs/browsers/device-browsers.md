@@ -714,7 +714,7 @@ These Windows instructions do not establish what survives on disk, whether Index
 
 ### KioWare Classic for Windows
 
-KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Basic and Full shared client features, including printer retraction. Full added centralized management through KioWare Server or KioCloud. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. A maximum of zero leaves a configured inactivity timer active. Queue cleanup targets the default printer and can miss locked jobs. Classic 7.x defaults remain unverified for Lite, Basic and Full.
+KioWare lists Classic Lite 7.2.1 (May 2014), 7.6.0 (December 2017) and 7.7.0 (December 2018). The 7.2.1 fix did not affect Lite or Basic. The vendor listed 7.7.0 for Lite and Basic/Full. Lite was 11.8 MB and Basic/Full shared a 14.1 MB package. Lite, Basic and Full offered optional annual client support. Basic and Full shared client features, including printer retraction. Full added centralized management through KioWare Server or KioCloud. The 2019 chart marks remote monitoring for Full only. Entitlements for the separate Remote Monitoring model remain unverified. Final builds are unconfirmed. Authenticode signatures remain unverified. The 7.7.0 Lite and Basic/Full guides say clearing the cache at session end also clears cookies. Operators can limit cache removal to HTTPS or retain media files. A maximum of zero leaves a configured inactivity timer active. Queue cleanup targets the default printer and can miss locked jobs. Classic 7.x defaults remain unverified for Lite, Basic and Full.
 
 [Source 1](https://www.kioware.com/new_releases_of_kioware_for_android__classic/) · [Source 2](https://account.kioware.com/news.aspx?nid=228) · [Source 3](https://account.kioware.com/examples.aspx?id=6)
 
@@ -823,6 +823,25 @@ The [7.7.0 licensing chapter](https://account.kioware.com/docs.aspx?u=confighelp
 | Central management console | Outside the advertised Basic feature set | Self-hosted KioWare Server or hosted KioCloud for health monitoring, usage reports and content delivery |
 
 The Full product page explicitly says its client had the same features as Basic. A remote XML update alone therefore cannot identify Full. The [pricing terms](#annual-coverage-and-retirement) distinguish a Full client license from the cost of the management service. The product pages describe capabilities across the Classic line. They do not guarantee compatibility with a particular printer or driver.
+
+#### Remote Monitoring in Classic
+
+The [Windows Product Comparison archived on February 16, 2019](https://github.com/bormaxi8080/browsers-antidetect/blob/main/reports/2026-12-30/kioware-classic.json) has separate columns for Chromium and Internet Explorer. In the **Classic** columns on page 3, only Full has checkmarks for remote monitoring and server-side management. Basic and Lite have blank cells. On page 1, automatic printer retraction is marked for Basic and Full.
+
+The [7.2.0 license dialog](https://account.kioware.com/docs.aspx?u=confighelpmenu.html&p=1&v=7.2.0&t=4) and [7.7.0 license dialog](https://account.kioware.com/docs.aspx?u=confighelpmenu.html&p=1&v=7.7.0&t=4) list **Remote Monitoring** alongside Basic and Full. The chart has no separate column for this model. Its name alone does not establish whether it included the Basic client features, content delivery or the full management console.
+
+The [7.7.0 Kiosk Management tab](https://account.kioware.com/docs.aspx?u=configservertab.html&p=1&v=7.7.0&t=4) also uses **Remote Monitoring** as a checkbox. When enabled, the kiosk can send health heartbeats, urgent equipment alerts such as low paper, and Windows Event Log entries to KioWare Server. This describes the control. It does not define the rights of the similarly named license.
+
+#### Classic printer support
+
+| Task | Documented scope in the shared 7.7.0 manual |
+| --- | --- |
+| Print output | [External Devices](https://account.kioware.com/docs.aspx?u=configextdevicestab.html&p=1&v=7.7.0&t=4) lists Boca Lemur USB, Hengstler C-56, Stimare STIMA-OEM and Zebra ZXP Series 8 among output types. The Raw Windows Printer option names FutureLogic and Zebra series. |
+| Monitor a queue | [Windows Print Queue](https://account.kioware.com/docs.aspx?u=configservertab.html&p=1&v=7.7.0&t=4) watches the selected queue, using the default printer if the name is blank. Queue monitoring alone cannot establish paper levels. |
+| Monitor printer status | The [Printer Language Monitor](https://account.kioware.com/docs.aspx?u=configtoolsmenu.html&p=1&v=7.7.0&t=4) uses Printer Job Language (PJL) for local printers and reports status through heartbeats. The Tools chapter excludes network printers from this feature. This restriction concerns PJL monitoring specifically. |
+| Retract paper | [Session End Devices](https://account.kioware.com/docs.aspx?u=configattracttab.html&p=1&v=7.7.0&t=4) requires a printer with programmable retraction. Windows identifies the printer by its spooler name. Clearing queued jobs cannot pull back a printed sheet. |
+
+An output entry does not guarantee a matching driver, a low-paper sensor, PJL reporting or retraction. Check each capability against the exact hardware and connection.
 
 #### Classic session cleanup evidence
 

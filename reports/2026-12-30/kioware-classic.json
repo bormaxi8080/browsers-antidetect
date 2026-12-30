@@ -491,5 +491,15 @@
     "offset": 844771310,
     "length": 9126,
     "recordSha256": "77f1a803844ef0cbeda736fde8a34da8866486b07c15a8c903541443d865f4b7"
+  },
+  {
+    "source": "https://www.kioware.com/kw_downloads/kioware-comparison-chart-windowsclassic.pdf",
+    "captured": "2019-02-16T05:37:14Z",
+    "record": "<urn:uuid:f614e7c9-9e8d-48f7-8f70-877f8d008966>",
+    "status": 200,
+    "archive": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-09/segments/1550247479885.8/warc/CC-MAIN-20190216045013-20190216071013-00197.warc.gz",
+    "offset": 842809487,
+    "length": 966264,
+    "recordSha256": "0e175522de78d2a1a8bfdc586e8f17611b45c5ec763f294121e70b9a50f5e10e"
   }
 ]

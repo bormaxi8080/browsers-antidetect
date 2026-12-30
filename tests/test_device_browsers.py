@@ -540,3 +540,19 @@ class DeviceBrowserTests(unittest.TestCase):
         for route in ("kwlclassic.aspx", "kwk_basicclassic.aspx", "kwfwsclassic.aspx"):
             self.assertTrue(any(s.startswith(route + "?") and s.endswith("configtool") for s in sources), route)
         self.assertIn("defaults remain unverified", details["sessionControl"])
+
+    def test_classic_monitoring_scope_and_printer_evidence(self):
+        import json
+        details = self.rows["kioware-classic"]["details"]
+        self.assertIn("chart marks remote monitoring for Full only", details["summary"])
+        self.assertIn("separate Remote Monitoring model remain unverified", details["summary"])
+        records = json.loads((catalog.ROOT / "reports/2026-12-30/kioware-classic.json").read_text())
+        self.assertTrue(any(r["source"].endswith("/kioware-comparison-chart-windowsclassic.pdf")
+                            and r["captured"].startswith("2019-02-16") and r["status"] == 200 for r in records))
+        guide = (catalog.ROOT / "docs/browsers/device-browsers.md").read_text()
+        for chapter in ("configservertab", "configextdevicestab", "configtoolsmenu"):
+            url = f"https://account.kioware.com/docs.aspx?u={chapter}.html&p=1&v=7.7.0&t=4"
+            self.assertIn(url, details["sources"])
+            self.assertIn(url, guide)
+        for term in ("Boca Lemur USB", "Hengstler C-56", "PJL", "programmable retraction"):
+            self.assertIn(term, guide.split("#### Classic printer support")[1].split("####")[0])
