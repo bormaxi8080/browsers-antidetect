@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [1.98.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.98.0) · 2026-12-30
+
+- Review six discovery directories and publish [36 listing decisions](reports/discovery/directories.md) with operator, commercial disclosures, reuse limits and source links.
+- Add Lighthouse, PageSpeed Insights, Rich Results Test, Schema Markup Validator, Nu Html Checker, lychee and MarkItDown MCP. The catalog now contains 544 resources.
+- Search external sources in the library, filter by decision and download the review as JSON. Preserve filters when returning from product records.
+
 ## [1.97.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.97.0) · 2026-12-30
 
 - Grow the [Research Library](https://browsers.osintech.dev/#library?view=papers) from eight to 55 works. Cover 42 PoPETs articles, web architecture, ethics, RDFa, Memento and a TLS study. The catalog now contains 537 resources.

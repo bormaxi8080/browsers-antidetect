@@ -204,3 +204,7 @@ Local identifies the client or browser running on the user's machine. It can sti
 The publication profile pairs authors with affiliations in source order. Missing affiliations remain unverified. W3C entries name editors. Editorial abstracts summarize the research question and result. The methods and limitations describe scope. Product links suggest related reading without implying a product was evaluated. Publication marks identify a venue or source.
 
 The 2026-12-30 release passed independent parsing with bibtexparser 1.4.3 and rispy 0.10.0 and validation against the [CSL data schema](https://github.com/citation-style-language/schema/blob/master/schemas/input/csl-data.json). Automated offline tests check key, author, title, DOI and year consistency without external dependencies.
+
+## External sources
+
+Open [External sources](https://browsers.osintech.dev/#library?view=sources) in the library. Search by directory, product, operator or review notes. Choose Added to see new catalog entries. Existing points to a previously listed product. Related points to a different edition or component. Held and excluded items have no catalog link. Counts refer to selected listings and include repeat appearances across directories. Directory marks are local and search works without contacting providers.

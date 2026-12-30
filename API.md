@@ -157,3 +157,7 @@ The optional `extensionPackages` map in [product JSON](https://browsers.osintech
 Read the `citation` object in [product JSON](https://browsers.osintech.dev/api/v1/products/popets-2025-0038.json) or catalog JSON. The `authors` and `affiliations` arrays align by index. A null affiliation indicates missing evidence. The `related` list contains contextual catalog IDs. The `abstract` is an editorial summary. Follow `fullText` for the original. The optional `artifact` link can cover several materials. A null `code` or `dataset` does not establish absence.
 
 [CSL JSON](https://browsers.osintech.dev/downloads/references.csl.json), [BibTeX](https://browsers.osintech.dev/downloads/references.bib) and [RIS](https://browsers.osintech.dev/downloads/references.ris) use the catalog ID. Guidance editors use the RIS secondary author field.
+
+## Discovery reviews
+
+[directories.json](https://browsers.osintech.dev/downloads/directories.json) mirrors the catalog's `directories` array. Each directory supplies its base URL, policies, operator, scope, terms, bias, review date, local logo metadata and selected decisions. Resolve each decision's `path` against the directory URL. The `target` is a catalog ID for `existing` and `added`, a contextual ID for `related`, and null for `held` or `excluded`. Only count distinct target IDs when measuring product coverage.

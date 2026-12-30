@@ -39,7 +39,7 @@ Baseline: [v1.85.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v1.8
   - [x] Publish 55 entries with 49 DOI links, 51 full text links, 11 code links and four verified dataset links. Validate BibTeX, RIS and CSL JSON with shared IDs.
   - [ ] Check missing affiliations in the W3C fingerprinting note, Ethical Web Principles, FP-STALKER, Taming the Shape Shifter and Missed by Filter Lists. Use publication-time records. Check the three remaining source icons separately.
   - [ ] Broaden the sample beyond PoPETs. Verify alternate full texts, persistent identifiers, disclosures, author name boundaries, related editions and sampling frames against originals. Keep unclassified artifacts separate from datasets and source code. A missing DOI does not imply one was assigned.
-- [ ] **1.98.0 — External Sources & Discovery.** Review the six [directory leads](#crawlroute-follow-up-plan) independently. Check scope, terms, reuse, attribution, bias and duplicates before importing any candidate.
+- [x] **1.98.0 — External Sources & Discovery.** Review the six [directory leads](#crawlroute-follow-up-plan) independently. Check scope, terms, reuse, attribution, bias and duplicates before importing any candidate.
 
 ### Phase IV — Privacy and user tools
 
