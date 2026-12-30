@@ -413,3 +413,9 @@ TAURI is a trademark of The Tauri Programme within the Commons Conservancy. [Des
 - [aiohttp](https://docs.aiohttp.org/en/stable/_static/aiohttp-plain.svg) · aio-libs · Official aiohttp documentation logo.
 - [curl](https://curl.se/logo/curl-symbol.svg) · curl project · Official curl symbol.
 - [jq](https://jqlang.org/icon.png) · jq project · Official jq touch icon.
+
+### Search icons reviewed in 1.89.0
+
+The [Bing manifest](https://www.bing.com/manifest.json) lists the 144 × 144 touch icon.
+[Mojeek](https://www.mojeek.com/logos/) provides the 156 × 96 linking image.
+Both files are unchanged and identify the respective services. The source registry records the exact URLs and hashes. No general redistribution license is implied.

@@ -122,7 +122,7 @@ class IconTests(unittest.TestCase):
     def test_small_icon_upgrades(self):
         logos = self.registry["logos"]
         self.assertEqual((logos["arc"]["format"], logos["arc"]["plate"]), ("svg", "dark"))
-        for key in ("morelogin", "lxml", "google-search", "chrome-versionhistory-api"):
+        for key in ("bing", "mojeek", "morelogin", "lxml", "google-search", "chrome-versionhistory-api"):
             with self.subTest(key=key):
                 self.assertEqual(logos[key]["format"], "png")
                 path, = icons.MARKS.glob(f"*/{key}.png")

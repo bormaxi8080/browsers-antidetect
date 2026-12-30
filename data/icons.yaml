@@ -1064,13 +1064,13 @@ logos:
     note: "Official site icon for Brave Search."
 
   mojeek:
-    format: ico
-    source: "https://www.mojeek.com/favicon.ico"
-    reviewed: "2026-12-27"
-    sha256: 29aaa5b4d0b0f61f90902c7d0b731326de99ee931bb55998cacfa81ba60bbf93
+    format: png
+    source: "https://www.mojeek.com/logos/icon_cc_156x96.png"
+    reviewed: "2026-12-30"
+    sha256: 7a28038bbc9fcc3daeb4ecf0094921292cb63e0e3f5792393c5ac5e0c2d45a22
     usage: identification
     plate: light
-    note: "Official site icon for Mojeek."
+    note: "Unmodified link icon from the Mojeek logos page."
 
   marginalia:
     format: png
@@ -1101,12 +1101,12 @@ logos:
 
   bing:
     format: png
-    source: "https://www.bing.com/sa/simg/favicon-trans-bg-blue-mg-png.png"
-    reviewed: "2026-12-27"
-    sha256: 5cbda906c7db6d50c7e200d73841a7bb7404bcff1b3c9121aa5bc79dbc608b9a
+    source: "https://www.bing.com/apple-touch-icon-144x144.png"
+    reviewed: "2026-12-30"
+    sha256: a414058ea277ad3cc4db4cce6ef512e5a3c1ee7ea5193e8f5ce9d121c72360cc
     usage: identification
     plate: light
-    note: "Official site icon for Bing."
+    note: "Official Bing touch icon listed in the web app manifest."
 
   yandex-search:
     format: png
