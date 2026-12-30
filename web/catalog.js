@@ -36,8 +36,11 @@ export function select(records, params, saved) {
 }
 
 export function sectionsFor(sections, query) {
-  return sections.filter(s => (!query && !s.href.includes("#")) ||
-    (query && matches([s.page, s.title, s.text].join(" "), query)))
+  if (!query) return sections.filter(s => !s.href.includes("#"))
+  const hits = sections.filter(s => matches([s.page, s.title, s.text].join(" "), query))
+  const term = query.trim().toLowerCase()
+  const exact = s => s.title.toLowerCase() === term
+  return [...hits.filter(exact), ...hits.filter(s => !exact(s))]
 }
 
 export const facets = {

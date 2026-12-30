@@ -393,7 +393,7 @@ function render() {
   header()
   if (route === "catalog") $("#main").innerHTML = hero() + `<div id="results" class="wrap layout">${results()}</div>`
   else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
-    <p>${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
+    <p><a href="guide/research/glossary/">Browser glossary</a> · ${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
     ${input(params.q,"Search every guide section…")}<div id="results">${library()}</div></section>`
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
   else if (route === "compare") $("#main").innerHTML = comparePage()

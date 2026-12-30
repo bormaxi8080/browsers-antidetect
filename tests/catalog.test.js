@@ -171,3 +171,9 @@ test("historical and outdated labels have independent evidence", () => {
   for (const id of ["microsoft-edge","lightning-browser","bromite","sigmaos"])
     assert.ok(!unsupported.includes(id))
 })
+
+test("library returns exact glossary titles ahead of incidental references", () => {
+  for (const [query, id] of [["CDP","cdp"], ["rAg","rag"], ["HTTP 429","http-429"]]) {
+    assert.equal(sectionsFor(sections, query)[0].href, "guide/research/glossary/#" + id)
+  }
+})

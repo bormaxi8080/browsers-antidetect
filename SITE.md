@@ -107,3 +107,9 @@ Playwright decodes the local files, simulates a missing image and examines every
 ### Comparison pages
 
 [Comparisons](https://browsers.osintech.dev/compare/) reuse reviewed catalog profiles. The curated questions, test suggestions and stable resource IDs live in `scripts/directory.py`. Keep existing slugs stable. Build with `python -m scripts.portal` after the guide build. Check the sitemap, category index and profile backlinks. The interactive comparison remains available in the catalog.
+
+## Browser glossary
+
+Edit [the glossary](docs/research/glossary.md) in English. Keep level-two headings for letters and level-three headings for terms. The first paragraph contains the definition, example and interpretation limits. Put links in the next paragraph. Maintain the alphabet links and [review map](reports/discovery/glossary.md).
+
+The portal loads glossary assets only on this page. Search matches exact titles first, otherwise each query word must match a word prefix in the title or definition. Related links stay outside this local search. A [saved query](https://browsers.osintech.dev/guide/research/glossary/?q=browser+context) can be shared. Escape clears it. Markdown links and anchors also work without JavaScript. The library searches all indexed guide sections.

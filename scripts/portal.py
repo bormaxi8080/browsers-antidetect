@@ -231,6 +231,11 @@ def assemble(out):
         catalog.require(marker in html, f"Missing guide header in {path}")
         back = "../" * len(page.parent.relative_to(out).parts)
         html = html.replace("</head>", f'<link rel="stylesheet" href="{back}network.css"></head>', 1)
+        if path == "docs/research/glossary.md":
+            for asset in ("glossary.js", "glossary.css"):
+                shutil.copyfile(WEB / asset, page.parent / asset)
+            html = html.replace("</head>", '<link rel="stylesheet" href="glossary.css">'
+                                '<script type="module" src="glossary.js"></script></head>', 1)
         html = html.replace("</main>", "</main>" + switcher, 1)
         link = f'<a class="md-header__button" style="font-size:.72rem" href="{back}">← Catalog</a>'
         badge = (f'<a class="os-coffee" href="https://buymeacoffee.com/osintech" target="_blank" '
