@@ -1,4 +1,4 @@
-import {ecosystem, relations} from "./ecosystem.js"
+import {ecosystem, relations, organizationLinks} from "./ecosystem.js"
 import {matchingPlans, useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
 
 const repo = "https://github.com/bormaxi8080/browsers-antidetect"
@@ -407,6 +407,7 @@ function detail(r) {
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
     ${country(r,true)}${platforms(r,true)}${extensionHosts(r,true)}${lifecycle(r,true)}
     <p>${editionNotice(r)}${h(d.summary)}</p>
+    ${organizationLinks(connections.organizations,r.id)}
     ${connections.tv?.some(row => row.profile === r.id) ?
       `<p><a href="#ecosystem?view=tv&amp;browser=${h(r.id)}">TV engines by year</a></p>` : ""}
     ${connections.releaseEvents?.some(row => row.product === r.id) ?
@@ -454,7 +455,7 @@ function library() {
 }
 
 function downloads() {
-  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
+  const files = ["catalog.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","references.bib",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
     <div class="files">${files.map(file => `<a class="item" href="downloads/${file}" download>${icon("download")} ${file}</a>`).join("")}</div>
@@ -520,7 +521,7 @@ function render() {
   }
   else $("#main").innerHTML = empty("Page not found")
   updateMarkCredit()
-  document.title = ($("#main h1")?.textContent || "Catalog") + " · Browsers & Antidetect"
+  document.title = ($(".organizations h3")?.textContent || $("#main h1")?.textContent || "Catalog") + " · Browsers & Antidetect"
 }
 
 function updateQuery(patch) {

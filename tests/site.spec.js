@@ -1841,3 +1841,34 @@ for (const colorScheme of ["light","dark"]) {
     }
   })
 }
+
+test("follow Arc through its developer to the acquisition and back", async ({page}) => {
+  await page.goto("./#resource/arc")
+  await page.locator(".org-links a").click()
+  const org = page.locator(".organizations")
+  await expect(org.locator("h3").first()).toContainText("The Browser Company")
+  await expect(org.locator("time")).toHaveText(["2025-10-20","2025-09-04"])
+  await org.locator("dd a").filter({hasText:"Atlassian Corporation"}).click()
+  await page.reload()
+  await expect(org.locator("h3").first()).toHaveText("Atlassian Corporation")
+  await expect(org.locator("dl")).toContainText("Delaware")
+  await org.getByRole("link",{name:"Dia",exact:true}).click()
+  await expect(page.locator("h1")).toHaveText("Dia")
+})
+
+test("ownership timeline and collaborators fit narrow screens", async ({page}) => {
+  await page.setViewportSize({width:320,height:740})
+  await page.emulateMedia({colorScheme:"dark"})
+  await page.goto("./#ecosystem?view=ownership")
+  const org = page.locator(".organizations")
+  await expect(org.locator("time")).toHaveCount(5)
+  await org.getByRole("link",{name:"Mullvad VPN AB"}).click()
+  await expect(org.locator("dl")).toContainText("Amagicom AB")
+  await expect(org.locator("dl")).not.toContainText("Tor Project")
+  await expect(org.locator("time")).toHaveCount(0)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+  await org.getByRole("link",{name:"Mullvad Browser"}).click()
+  await expect(page.locator(".org-links a")).toHaveCount(2)
+  await page.goto("./#ecosystem?view=ownership&company=constructor")
+  await expect(page.locator("main")).toContainText("Unknown organization")
+})

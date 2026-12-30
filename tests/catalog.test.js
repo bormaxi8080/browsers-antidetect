@@ -232,3 +232,19 @@ test("artwork partitions records and badge filters compose with platforms", () =
   }
   assert.ok(select(records,{badge:"Platform",platform:"Docker",artwork:"Project image"}).some(r => r.id === "steel"))
 })
+
+test("organization views link only documented roles and handle stale snapshots", async () => {
+  const {ecosystem,organizationLinks} = await import("../web/ecosystem.js")
+  const data = JSON.parse(readFileSync("dist/ecosystem.json"))
+  assert.equal(organizationLinks(data.organizations,"chromium"),"")
+  assert.equal(organizationLinks(undefined,"arc"),"")
+  for (const [company,org] of Object.entries(data.organizations.entities)) {
+    const html = ecosystem({records},data,{view:"ownership",company})
+    assert.ok(html.includes(escapeHtml(org.name)))
+    for (const id of Object.keys(org.products)) {
+      assert.ok(html.includes("#resource/"+id))
+      assert.ok(organizationLinks(data.organizations,id).includes("company="+company))
+    }
+  }
+  assert.match(ecosystem({records},data,{view:"ownership",company:"__proto__"}),/Unknown organization/)
+})

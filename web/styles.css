@@ -394,3 +394,16 @@ main.directory dd {margin:0;font-weight:600}
 @media(max-width:790px){
   .pricing-mobile{display:inline-flex;align-items:center;gap:6px;margin-bottom:16px;color:var(--green);font-weight:650}
 }
+
+/* Organization profiles and control history */
+.organizations,.org-links{overflow-wrap:anywhere}
+.org-links{display:grid;gap:5px;margin-block:16px}
+.organizations h3{font-size:1.25rem;margin-block:24px 10px}
+.organizations a{color:var(--green);font-weight:650}
+.organizations dl>div,.control-events li{display:grid;grid-template-columns:minmax(10rem,24%) 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.organizations dd,.control-events{margin:0;padding:0}
+.organizations dt,.control-events time{color:var(--dim);font-weight:600}
+.control-events time{font-variant-numeric:tabular-nums}
+@media(max-width:640px){
+  .organizations dl>div,.control-events li{grid-template-columns:1fr;gap:4px}
+}

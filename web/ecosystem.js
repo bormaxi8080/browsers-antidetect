@@ -215,9 +215,60 @@ function dna(records, edges, params, releases = []) {
     <p>Shared engines alone do not establish a fork or common ownership.</p></section>`
 }
 
+const organizationLink = (data,id) =>
+  `<a href="${h(link("ecosystem",{view:"ownership",company:id}))}">${h(data.entities[id].name)}</a>`
+
+export function organizationLinks(data,productId) {
+  if (!data) return ""
+  const matches = Object.entries(data.entities).filter(([,org]) => Object.hasOwn(org.products,productId))
+  return matches.length ? `<div class="org-links"><strong>Organizations</strong>
+    ${matches.map(([key,org]) => `<span>${organizationLink(data,key)} · ${h(org.products[productId][0])}</span>`).join("")}</div>` : ""
+}
+
+function organizations(data,records,company) {
+  if (!data) return "<p>Reload to get organization profiles.</p>"
+  const {entities,relationships,reviewed} = data
+  const org = Object.hasOwn(entities,company) ? entities[company] : null
+  const relevant = relationships.filter(r => !org || [r.parent,r.child].includes(company))
+  const history = relevant.flatMap(r => r.events.map(([date,label,text,url]) =>
+    ({date,label,text,url,...r}))).sort((a,b) => b.date.localeCompare(a.date))
+  const profile = id => organizationLink(data,id)
+  const evidence = (url,label="Source") => `<a href="${h(url)}" rel="noreferrer">${h(label)} ↗</a>`
+  const productLinks = id => Object.entries(entities[id].products).map(([key,[role,url]]) =>
+    `<li><a href="#resource/${h(key)}">${h(records.find(r => r.id === key)?.name || key)}</a> · ${h(role)} · ${evidence(url)}</li>`).join("")
+  const back = '<a href="#ecosystem?view=ownership">All organizations</a>'
+  if (company && !org) return `<p>Unknown organization. ${back}</p>`
+  const directory = Object.keys(entities).sort((a,b) => entities[a].name.localeCompare(entities[b].name,"en"))
+  const children = relevant.filter(r => r.parent === company)
+  return `<section class="organizations">
+    ${org ? `<p>${back}</p><h3>${h(org.name)}</h3>
+      <div class="links">${evidence(org.website,org.website === org.source ? "Official profile" : "Website")}
+      ${org.website === org.source ? "" : evidence(org.source,"Entity evidence")}
+      ${Object.entries(org.links).map(([name,url]) => evidence(url,name)).join("")}</div>
+      <dl>${Object.entries(org.facts).map(([name,[value,url]]) =>
+        `<div><dt>${h(name)}</dt><dd>${h(value)} · ${evidence(url)}</dd></div>`).join("")}
+      ${relevant.map(r => `<div><dt>${r.child === company ? "Group parent" : "Subsidiary"}</dt>
+        <dd>${profile(r.child === company ? r.parent : r.child)} · ${h(r.basis)} · ${evidence(r.source)}</dd></div>`).join("")}</dl>
+      <h3>Catalog products</h3><ul>${productLinks(company)}</ul>
+      ${children.map(r => `<p>Through ${profile(r.child)}</p><ul>${productLinks(r.child)}</ul>`).join("")}` :
+      `<h3>Organizations</h3><p>Follow a product to its developer or publisher and check who controls that organization.
+      Collaboration and distribution alone do not establish ownership.</p>
+      <div class="audit-states">${directory.map(profile).join("")}</div>`}
+    <p><small>Reviewed ${h(reviewed)} · Only documented relationships are shown. Policies and terms apply to the named service or site.
+    GitHub links identify project or company accounts. <a href="downloads/ownership.json">Download evidence</a></small></p>
+    ${history.length ? `<h3>Ownership history</h3><ol class="control-events">${history.map(e =>
+      `<li><time>${h(e.date)}</time><div><strong>${h(e.label)}</strong> · ${evidence(e.url)}<br>
+      ${profile(e.parent)} → ${profile(e.child)}<br>${h(e.text)}</div></li>`).join("")}</ol>` :
+      relevant.length ? "<p>No verified change date is recorded.</p>" : ""}
+    ${org ? "" : "<h3>Relationship diagram</h3>"}</section>`
+}
+
 export function ecosystem(db, data, params) {
   const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
-  const content = view === "dna" ? dna(db.records,data.dna,params,data.releases) : view === "statistics" ? statistics(db) :
+  const content = view === "ownership" ?
+    organizations(data.organizations, db.records, params.company) +
+    (params.company ? "" : graph(view,data[view],params,db.records)) :
+    view === "dna" ? dna(db.records,data.dna,params,data.releases) : view === "statistics" ? statistics(db) :
     view === "tv" ? tvEngines(data.tv || [],params) : view === "releases" ? releaseTracker(db,data,params) : view === "timeline" ? timeline(data.timeline,params) : graph(view,data[view],params,db.records)
   return `<div class="wrap inner ecosystem"><h1>Browser ecosystem</h1>
     <nav aria-label="Ecosystem" class="links">${Object.entries(tabs).map(([key,label]) =>
