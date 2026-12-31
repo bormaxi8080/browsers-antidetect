@@ -1,3 +1,4 @@
+import {editions, permalink, rowState, matrixFile} from "./compare.js"
 import {ecosystem, relations, organizationLinks} from "./ecosystem.js"
 import {publicationSearch, matchingPlans, useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
 
@@ -769,7 +770,10 @@ function render() {
     ${params.view === "papers" ? citationDownloads() : ""}
     ${input(params.q,params.view === "papers" ? "Search by title, author, affiliation, DOI or method…" : params.view === "privacy" ? "Search products, CVEs, builds or SHA-256…" : params.view === "sources" ? "Search directories, products or review notes…" : "Search every guide section…")}<div id="results">${library()}</div></section>`
   else if (route === "ecosystem") $("#main").innerHTML = ecosystem(db,connections,params)
-  else if (route === "compare") $("#main").innerHTML = comparePage()
+  else if (route === "compare") {
+    $("#main").innerHTML = comparePage()
+    comparisonTable()
+  }
   else if (route === "changes") $("#main").innerHTML = changesPage()
   else if (route === "pricing") $("#main").innerHTML = pricingPage()
   else if (route === "research") $("#main").innerHTML = researchPage()
@@ -829,7 +833,7 @@ function filterPanel() {
 
 function exportMenu() {
   return `<details class="export"><summary class="box" title="Export results" aria-label="Export results">${icon("download")}</summary>
-    <div><button data-act="csv">Download CSV</button><button data-act="json">Download JSON</button></div></details>`
+    <div>${route === "compare" ? '<button data-act="matrix:csv">Download CSV</button><button data-act="matrix:md">Download Markdown</button>' : '<button data-act="csv">Download CSV</button>'}<button data-act="json">Download JSON</button></div></details>`
 }
 
 function exportRows(format) {
@@ -1023,6 +1027,92 @@ function qualityPage() {
     <a href="#resource/${h(r.id)}">${h(r.name)}</a> · ${coverage(r)}</li>`).join("")}</ol></section>`
 }
 
+function comparisonSets() {
+  const items = read("comparisons", [])
+  return Array.isArray(items) ? items.filter(item => typeof item?.name === "string" &&
+    typeof item.url === "string" && item.url.startsWith("#compare?ids=")) : []
+}
+
+function comparisonTools(rows) {
+  const sets = comparisonSets()
+  return `<div class="compare-tools">
+    ${rows.length ? `<div class="compare-switches">
+      ${[["diff","Differences only"],["compact","Hide empty rows"]].map(([key,label]) =>
+        `<label><input data-view="${key}" type="checkbox" ${params[key] === "1" ? "checked" : ""}> ${label}</label>`).join("")}
+      <button class="box" data-act="print">Print / PDF</button></div>
+      <form id="save-set"><input aria-label="Set name" required maxlength="60" placeholder="Name this comparison">
+        <button class="box">Save set</button></form>` : ""}
+    ${sets.length ? `<div class="saved-sets"><strong>Saved on this device</strong>
+      ${sets.map((item,i) => `<span><a href="${h(item.url)}">${h(item.name)}</a>
+        <button data-act="forget:${i}" aria-label="Delete set ${h(item.name)}">${icon("x")}</button></span>`).join("")}</div>` : ""}
+    </div>`
+}
+
+function editionPicker(r) {
+  const choices = editions(r)
+  if (!choices.length) return ""
+  const key = "edition-"+r.id
+  return `<select data-view="${key}" aria-label="Edition for ${h(r.name)}">
+    <option value="">All editions</option>${choices.map(v =>
+    `<option value="${h(v.label)}" ${params[key] === v.label ? "selected" : ""}>${h(v.label)}</option>`).join("")}</select>`
+}
+
+function comparisonTable() {
+  const table = $(".compare-view table")
+  if (!table) return
+  const rows = selection()
+  let count = 0
+  for (const tr of table.tBodies[0].rows) {
+    const label = tr.cells[0].textContent
+    const values = [...tr.cells].slice(1).map((td,i) => {
+      const r = rows[i]
+      const value = td.textContent.trim()
+      if (td.dataset.empty === "true" || !value || ["Not verified","Not reviewed","No assessment recorded"].includes(value)) return null
+      if (!td.querySelector("a")) {
+        const variantField = (picked(r) && label === "Engine notes") || label === "Runtime"
+        const field = variantField ? "variants" : comparisonKeys[label]
+        const url = (label === "Publisher or origin" && r.details.countrySource) ||
+          (label === "Lifecycle" && r.details.supportSource) ||
+          (label === "License" && r.profileFacts?.["Repository license"]?.source) ||
+          (field && r.fieldSources?.[field])
+        const a = document.createElement("a")
+        a.className = "cell-source"
+        a.href = url || "resources/"+r.id+"/"
+        a.textContent = url ? "Source" : "Catalog profile"
+        td.append(a)
+      }
+      return label === "Sources" ? [...td.querySelectorAll("a")].map(a => a.href).join(" ") : value
+    })
+    const state = rowState(values,params)
+    tr.hidden = state.hidden
+    if (!state.hidden) count++
+    if (state.different) {
+      tr.classList.add("different")
+      const tag = document.createElement("small")
+      tag.textContent = "Different"
+      tr.cells[0].append(tag)
+    }
+  }
+  $("#comparison-summary").textContent = count ? count+" rows shown" : "No rows match. Clear the filters or add another product."
+}
+
+function downloadMatrix(format) {
+  const rows = selection()
+  const table = $(".compare-view table")
+  const headers = ["Field",...rows.map(r => r.name+" ["+r.id+"]"+(picked(r) ? " · "+picked(r).label : ""))]
+  const records = [...table.tBodies[0].rows].filter(tr => !tr.hidden).map(tr =>
+    [...tr.cells].map(cell => [cell.innerText.trim(), ...[...cell.querySelectorAll("a")].map(a => a.href)].join("\n")))
+  const a = document.createElement("a")
+  const type = format === "csv" ? "text/csv" : "text/markdown"
+  a.href = URL.createObjectURL(new Blob([matrixFile(headers,records,format)],{type:type+";charset=utf-8"}))
+  a.download = "comparison-"+db.version+"."+format
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href),5000)
+  $("details.export").open = false
+}
+
+const picked = r => editions(r).find(v => v.label === params["edition-"+r.id])
+
 function comparePage() {
   const rows = selection()
   const fields = [
@@ -1032,8 +1122,11 @@ function comparePage() {
     ...(rows.some(r => r.automationConfigs) ? [["Execution · compatibility · interfaces", r =>
       r.automationConfigs?.map(c => [c.deployment,c.compatibility,c.interfaces.join(", ")].join(" · ")).join("\n")]] : []),
     ["Extension browsers", r => r.details.extensionHosts?.join(", ")],
-    ["Editions", r => r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],
-    ["Engine notes", r => r.engine], ["Source model", r => r.details.model], ["Repository scope", r => r.details.repositoryScope],
+    ["Editions", r => picked(r)?.label || r.details.variants?.map(v => [v.platforms.join(", "),v.engine || "Unknown engine",v.javascript || "Unknown runtime"].join(" · ")).join("\n")],
+    ["Engine notes", r => picked(r) ? picked(r).engine || "Unknown engine" : r.engine],
+    ["Runtime", r => picked(r) ? picked(r).runtime || "Unknown runtime" :
+      [...new Set((r.details.variants || []).map(v => v.javascript).filter(Boolean))].join(", ")],
+    ["Source model", r => r.details.model], ["Repository scope", r => r.details.repositoryScope],
     ["License", r => [r.license, r.details.licenseNote].filter(Boolean).join(" · ")],
     ["Release channels", r => r.details.channels?.join(", ")], ["Profile storage", r => r.details.storage?.join(", ")],
     ["Publisher or origin", r => r.details.country && [r.details.country,r.details.countryBasis,r.details.countryEntity].join(" · ")], ["Lifecycle", r => r.details.lifecycle?.join(", ")], ["Status", r => r.status], ["Reviewed", r => r.reviewed]
@@ -1041,12 +1134,17 @@ function comparePage() {
   return `<div class="wrap compare-view">${back()}<div class="toolbar"><h1>Compare resources</h1>
     <div class="tools">${rows.length ? `<button class="box" data-act="share">${icon("link")}Copy link</button>${exportMenu()}` : ""}</div></div>
     <p>Choose up to four records. See <a href="#quality">field coverage and missing values</a>.</p>
+    ${comparisonTools(rows)}
+    ${rows.length ? `<p class="compare-note">Edition choices narrow Editions, Engine notes and Runtime. Other rows cover the product. Links reopen the current catalog.</p>
+    <p id="comparison-summary" role="status"></p>` : ""}
     ${!rows.length ? empty("Select Compare on a resource card") : `<div class="table-wrap" tabindex="0" role="region" aria-label="Comparison">
     <table><thead><tr><th scope="col">Field</th>${rows.map(r =>
       `<th scope="col">${mark(r)}<a href="${h(link("resource/"+r.id,params))}">${h(r.name)}</a>
-      <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button></th>`).join("")}</tr></thead>
-    <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r =>
-      `<td>${h(value(r) || r.quality?.[comparisonKeys[key]] || "Not reviewed")}</td>`).join("")}</tr>`).join("")}
+      <button data-act="compare:${r.id}" aria-label="Remove ${h(r.name)}">${icon("x")}</button>${editionPicker(r)}<span class="print-edition">${h(picked(r)?.label || "")}</span></th>`).join("")}</tr></thead>
+    <tbody>${fields.map(([key,value]) => `<tr><th scope="row">${key}</th>${rows.map(r => {
+      const text = value(r)
+      return `<td data-empty="${!text}">${h(text || r.quality?.[comparisonKeys[key]] || "Not reviewed")}</td>`
+    }).join("")}</tr>`).join("")}
       ${rows.some(r => r.extensionPackages || r.automationConfigs) ? '<tr><th scope="row">Repository</th>' +
         rows.map(r => "<td>" + (r.github ? ext(r.github,"GitHub") : "Not verified") + "</td>").join("") + "</tr>" +
         ["Chrome","Firefox"].filter(host => rows.some(r => r.extensionPackages?.[host])).map(host => {
@@ -1065,6 +1163,19 @@ function comparePage() {
 
 function setup() {
   document.addEventListener("submit", e => {
+    if (e.target.id === "save-set") {
+      e.preventDefault()
+      const input = e.target.querySelector("input")
+      const name = input.value.trim()
+      if (!name) return notify("Enter a name")
+      const sets = comparisonSets()
+      if (sets.some(s => s.name === name)) return notify("Choose another name")
+      sets.push({name,url:permalink(selection(),params)})
+      persist("comparisons",sets)
+      render()
+      if (comparisonSets().some(s => s.name === name)) notify("Comparison saved on this device")
+      return
+    }
     if (e.target.id === "dna-filters") {
       e.preventDefault()
       location.hash = go({...Object.fromEntries(new FormData(e.target)),browser:""})
@@ -1092,6 +1203,17 @@ function setup() {
     }
   })
   document.addEventListener("change", e => {
+    if (route === "compare" && e.target.dataset.view) {
+      const key = e.target.dataset.view
+      const value = e.target.type === "checkbox" ? (e.target.checked ? "1" : "") : e.target.value
+      const wrap = $(".compare-view .table-wrap")
+      const left = wrap.scrollLeft
+      history.replaceState(null,"",go({[key]:value}))
+      render()
+      $(".compare-view .table-wrap").scrollLeft = left
+      $(`[data-view="${CSS.escape(key)}"]`)?.focus({preventScroll:true})
+      return
+    }
     if (e.target.dataset.snapshot) {
       const form = e.target.closest(".snapshot-picker")
       location.hash = link("database",Object.fromEntries([...form.querySelectorAll("select")].map(s => [s.dataset.snapshot,s.value])))
@@ -1156,9 +1278,18 @@ function setup() {
     if (act === "reset") for (const name of filterKeys) $("#facets").elements[name].value = ""
     if (act === "clear") updateQuery(Object.fromEntries(filterKeys.map(k => [k,""])))
     if (act === "csv" || act === "json") exportRows(act)
+    if (act === "matrix") downloadMatrix(id)
+    if (act === "print") window.print()
+    if (act === "forget") {
+      persist("comparisons",comparisonSets().filter((_,i) => i !== Number(id)))
+      render()
+    }
     if (act === "compare") {
       const ids = new Set(chosen())
-      if (ids.has(id)) ids.delete(id)
+      if (ids.has(id)) {
+        ids.delete(id)
+        delete params["edition-"+id]
+      }
       else if (ids.size < 4) ids.add(id)
       else return notify("Select up to four resources")
       history.replaceState(null, "", link(route,{...params, ids:[...ids].join(",")}))
@@ -1175,7 +1306,8 @@ function setup() {
       notify(saved.has(id) ? "Saved on this device" : "Removed from saved")
     }
     if (act === "share") {
-      try { await navigator.clipboard.writeText(location.href); notify("Link copied") }
+      try { await navigator.clipboard.writeText(route === "compare" ?
+        new URL(permalink(selection(),params),document.baseURI).href : location.href); notify("Link copied") }
       catch { notify("Copy the URL from your address bar") }
     }
     if (["grid","list"].includes(act)) {

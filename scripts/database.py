@@ -157,6 +157,7 @@ def publish(out, data):
     # Versions 2.0 and 2.1 retained the same product records. Keep both snapshots
     # reproducible after later releases without duplicating the baseline file.
     snapshots = {"1.99.0": baseline, **{v: dict(baseline, version=v) for v in ("2.0.0", "2.1.0")}}
+    snapshots["2.2.0"] = json.loads((ARCHIVE / "2.2.0.json").read_text())
     if version in snapshots:
         require(catalog == snapshots[version], "Frozen product snapshot changed")
     snapshots[version] = catalog

@@ -487,3 +487,47 @@ main.directory dd {margin:0;font-weight:600}
 
 .profile-coverage meter { width: 5rem; vertical-align: middle; }
 .identity dd { overflow-wrap: anywhere; }
+
+/* Compare product editions */
+.compare-tools,.compare-switches,#save-set,.saved-sets,.saved-sets span{
+  display:flex;align-items:center;flex-wrap:wrap;gap:12px
+}
+.compare-tools{justify-content:space-between;padding:14px;background:var(--soft);border-radius:12px}
+.compare-switches label{cursor:pointer;font-weight:600}
+.compare-switches input{accent-color:var(--green)}
+#save-set input,.compare-view select{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:8px;min-width:0;max-width:100%}
+.saved-sets{width:100%;overflow-wrap:anywhere}
+.saved-sets span{background:var(--paper);padding:6px 10px;border-radius:16px;gap:6px;max-width:100%}
+.saved-sets a,.cell-source{font-weight:600;color:var(--green)}
+.compare-note,#comparison-summary,.cell-source{font-size:14px;color:var(--dim)}
+.compare-view .table-wrap{max-height:72vh;margin-top:10px;isolation:isolate}
+.compare-view table{border-collapse:separate;border-spacing:0}
+.compare-view thead th{position:sticky;top:0;z-index:2}
+.compare-view thead th:first-child{z-index:3}
+.compare-view select{display:block;width:100%;max-width:200px;margin-top:8px;font-size:14px}
+.compare-view .different th{border-inline-start:3px solid var(--green)}
+.different th small{display:block;color:var(--green);font-weight:700}
+.compare-view .different td{background:var(--sky)}
+.compare-view .cell-source{font-size:12px;text-decoration:underline;margin-top:6px}
+@media(max-width:620px){
+  .compare-view .toolbar{flex-wrap:wrap;gap:8px}
+  .compare-view th:first-child{max-width:105px;overflow-wrap:anywhere}
+  .compare-view select{max-width:175px}
+}
+@media print{
+  @page{size:landscape;margin:10mm}
+  body:has(.compare-view) :is(header,footer,.back,.tools,.compare-tools,button,select,.skip){display:none!important}
+  .compare-view.wrap,.compare-view .table-wrap{width:100%;max-width:none;max-height:none;overflow:visible;margin:0;padding:0;background:white;color:black}
+  .compare-view table{table-layout:fixed}
+  .compare-view tr{break-inside:avoid}
+  .compare-view :is(th,td,thead th:first-child){position:static!important;min-width:0;max-width:none;padding:5px;font-size:9pt;background:white!important;color:black;overflow-wrap:anywhere}
+  .compare-view :is(a,small){color:black!important}
+  .compare-view td a[href]::after{content:" (" attr(href) ")";font-size:7pt}
+}
+
+@media screen{.print-edition{display:none}}
+@media print{.print-edition{display:block}}
+
+.compare-view thead th button{position:absolute;top:10px;right:10px;padding:4px}
+.compare-tools{margin:12px 0}
+#comparison-summary{margin-top:6px}

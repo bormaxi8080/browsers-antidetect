@@ -234,3 +234,9 @@ Verified coverage divides Verified fields by all applicable fields. The six-rele
 ## Reading a product profile
 
 The meter counts documented catalog fields among applicable fields. It excludes optional background facts and does not measure safety. Open [Falkon](https://browsers.osintech.dev/#resource/falkon) for name history and [Vieb](https://browsers.osintech.dev/#resource/vieb?section=releases) for a dated tag. Check the scope before comparing editions. A free download can include purchases, and store sellers can vary by country.
+
+## Compare 2.0
+
+Choose Compare on up to four cards and open Compare selected. Each column can show a documented platform edition. This narrows Editions, Engine notes and Runtime together. Other fields retain product-level scope. Different marks unequal values across columns, including gaps. Hide empty rows removes rows without recorded values. Source links point to field evidence when available. Catalog profile opens the corresponding record for context.
+
+Save set stores a named comparison in this browser. Copy link shares products, editions and filters. Names and search terms stay private. Links resolve against the current catalog. If the edition label changes, the column returns to all editions. Export the visible table to CSV or Markdown to preserve the values. Download JSON retains full records. Print / PDF uses the browser print dialog and its Save as PDF destination.

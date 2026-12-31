@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.3.0) · 2026-12-31
+
+- [Compare up to four products](https://browsers.osintech.dev/#compare?ids=google-chrome,mozilla-firefox) by edition. Filter differences and gaps, follow citations and keep the headers in view.
+- Save named sets locally, copy links and export filtered comparisons to Markdown, CSV or print. Keep the 2.2.0 snapshot available.
+- Use the official Brave and Waterfox SVGs in the catalog and comparisons.
+
 ## [2.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.2.0) · 2026-12-31
 
 - Extend dated product background to all 100 standalone browsers. Separate organization history, store sellers, product names, jurisdiction and repository scope.
