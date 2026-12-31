@@ -379,6 +379,9 @@ def assemble(out):
         catalog.require(not fragment or unquote(fragment) in anchors[path], f"Missing anchor {section['href']}")
     write_json(out / "sections.json", sections)
     network = ecosystem(data["records"])
+    from scripts.family_tree import build as build_family
+    network["tree"] = build_family(network, data["records"], date.fromisoformat(data["history"][0]["date"]))
+    write_json(downloads / "family-tree.json", dict(version=data["version"], **network["tree"]))
     from scripts.world_map import build as build_map
     network["world"] = build_map(data["records"], network["organizations"], date.fromisoformat(data["history"][0]["date"]))
     write_json(downloads / "world-map.json", dict(version=data["version"], items=network["world"]["items"]))
