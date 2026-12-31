@@ -28,7 +28,7 @@ Start from [v2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0
 
 ### II. Browser intelligence and visual analysis
 
-- [ ] **2.7.0 — Browser World Map.** Use local geography and SVG. Distinguish origin, developer location, registration, headquarters, parent, regional presence, engine distribution and historical projects. Link country selections to products, companies and evidence. <!-- B0007 development P2 planned - -->
+- [x] **2.7.0 — Browser World Map.** Use local geography and SVG. Distinguish origin, developer location, registration, headquarters, parent, regional presence, engine distribution and historical projects. Link country selections to products, companies and evidence. <!-- B0007 development P2 planned - -->
 - [ ] **2.8.0 — Browser Family Tree.** Add chronological zoom and family filters alongside the DNA graph. Distinguish forks, shared code, engine dependencies, component integration, succession, renaming and acquisitions. Include text equivalents. <!-- B0008 development P2 planned - -->
 - [ ] **2.9.0 — Ownership Intelligence 2.0.** Extend 11 company profiles with dated parent and subsidiary relationships, acquisitions, legal names, jurisdiction changes and documented financing. Link each company to browsers, infrastructure and extensions in both directions. <!-- B0009 development P2 planned - -->
 - [ ] **2.10.0 — Browser Independence.** Publish a dependency matrix for engines, upstream updates, distribution, hosted services, sync, third-party components and source access. Require a reproducible methodology and limitations before scoring. <!-- B0010 development P2 planned - -->
@@ -362,6 +362,9 @@ These are targets, not release gates. Count unique records and prioritize docume
 - [ ] Review historical mobile browser editions and earlier Netscape generations with dated evidence. <!-- B1260 research P2 open - -->
 
 ## Catalog metadata follow-up
+
+- [ ] Verify parent jurisdiction for Amagicom separately from the distributor’s postal address. Check additional regional offices and development locations against dated first-party sources before mapping them. <!-- B3009 research P2 open mullvad-browser,tor-browser,vivaldi -->
+
 
 - [ ] Check standalone installation, icon crops, offline cold starts, interrupted writes and quota eviction on physical iOS and Android devices. Confirm storage sharing with the browser before promising workspace portability. <!-- B3008 lab P3 deferred - -->
 

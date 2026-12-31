@@ -161,6 +161,7 @@ def publish(out, data):
     snapshots["2.3.0"] = dict(snapshots["2.2.0"], version="2.3.0")
     snapshots["2.4.0"] = dict(snapshots["2.2.0"], version="2.4.0")
     snapshots["2.5.0"] = dict(snapshots["2.2.0"], version="2.5.0")
+    snapshots["2.6.0"] = dict(snapshots["2.2.0"], version="2.6.0")
     if version in snapshots:
         require(catalog == snapshots[version], "Frozen product snapshot changed")
     snapshots[version] = catalog

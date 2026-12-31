@@ -89,6 +89,7 @@ function mark(r) {
 // The capture listener also covers cards added after a search or route change.
 document.addEventListener("error", event => {
   const image = event.target
+  if (image.matches?.(".world img")) { image.hidden = true; return }
   if (!image.matches?.("img[data-mark]")) return
   const record = index.get(image.dataset.mark)
   if (!record || !image.isConnected) return
@@ -142,6 +143,7 @@ function sidebar() {
     <h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
     <a class="aside-link" href="${h(go({saved: params.saved ? "" : "1"}))}">${icon("bookmark")}Saved${count(saved.size)}</a>
     <a class="aside-link" href="#workspace">${icon("bookmark")}Workspace</a>
+    <a class="aside-link" href="#ecosystem?view=world">${icon("globe")}World map</a>
     <a class="aside-link" href="collections/">${icon("layout-grid")}Collections</a>
     <a class="aside-link" href="#pricing">${icon("list")}Pricing &amp; access</a>
     <a class="aside-link" href="#offline">${icon("download")}Offline mode</a>
@@ -168,7 +170,7 @@ function country(r, expanded = false) {
     title="${label}" alt="${expanded ? "" : label}">`
   if (!expanded) return flag
   return `<p class="country-note">${flag} <strong>${h(d.country)}</strong> · ${h(d.countryBasis)} · ${h(d.countryEntity)}
-    · ${ext(d.countrySource,"Source")} · Reviewed ${h(d.countryReviewed)}</p>`
+    · ${ext(d.countrySource,"Source")} · Reviewed ${h(d.countryReviewed)}</p><a href="#ecosystem?view=world&amp;place=${d.countryCode}">World map</a>`
 }
 
 function extensionHosts(r, expanded = false) {
@@ -1233,7 +1235,8 @@ function setup() {
   window.addEventListener("hashchange", () => {
     render()
     $("#main").focus({preventScroll:true})
-    if (params.page) $("#results")?.scrollIntoView()
+    if (params.view === "world" && params.place && $(".world h3")) $(".world h3").scrollIntoView()
+    else if (params.page) $("#results")?.scrollIntoView()
     else window.scrollTo(0, 0)
   })
   document.addEventListener("input", e => {
@@ -1255,6 +1258,13 @@ function setup() {
       render()
       $(".compare-view .table-wrap").scrollLeft = left
       $(`[data-view="${CSS.escape(key)}"]`)?.focus({preventScroll:true})
+      return
+    }
+    if (e.target.dataset.world) {
+      const key = e.target.dataset.world
+      history.replaceState(null,"",go({[key]:e.target.value,place:""}))
+      render()
+      $(`[data-world="${key}"]`).focus({preventScroll:true})
       return
     }
     if (e.target.dataset.snapshot) {

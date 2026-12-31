@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.7.0) · 2026-12-31
+
+- Explore the [Browser World Map](https://browsers.osintech.dev/#ecosystem?view=world) with local SVG geography. Follow 137 country links across 131 resources and 17 countries.
+- Filter by evidence, resource type, documented edition engine and historical status. Link each selection to products, supporting sources and available organization profiles.
+- Add the official Vivaldi site icon, flags for Iceland, Ireland and Sweden, a [country evidence download](https://browsers.osintech.dev/downloads/world-map.json) and the 2.6.0 database snapshot.
+
 ## [2.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.6.0) · 2026-12-31
 
 - Add [Offline mode](https://browsers.osintech.dev/#offline), a web app manifest and four installation icons based on the original project globe.

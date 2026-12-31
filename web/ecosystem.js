@@ -1,6 +1,7 @@
+import {worldMap} from "./world.js"
 import {escapeHtml as h, link, labels} from "./catalog.js"
 
-const tabs = {family:"Family tree",dna:"Browser DNA",ownership:"Ownership map",timeline:"Timeline",graveyard:"Graveyard",releases:"Release tracker",tv:"TV engines",statistics:"Statistics"}
+const tabs = {family:"Family tree",world:"Browser World Map",dna:"Browser DNA",ownership:"Ownership map",timeline:"Timeline",graveyard:"Graveyard",releases:"Release tracker",tv:"TV engines",statistics:"Statistics"}
 const product = {Firefox:"mozilla-firefox", Chrome:"google-chrome", Edge:"microsoft-edge",
   IceCat:"gnu-icecat", Safari:"apple-safari", "Mullvad Browser":"mullvad-browser"}
 
@@ -444,7 +445,7 @@ function organizations(data,records,company) {
 
 export function ecosystem(db, data, params) {
   const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
-  const content = view === "ownership" ?
+  const content = view === "world" ? worldMap(db,data,params) : view === "ownership" ?
     organizations(data.organizations, db.records, params.company) +
     (params.company ? "" : graph(view,data[view],params,db.records)) :
     view === "dna" ? dna(db.records,data,params) : view === "statistics" ? statistics(db) :

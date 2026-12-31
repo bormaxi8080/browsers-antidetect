@@ -272,3 +272,11 @@ The browser needs Cache Storage, service workers and Web Locks. Allow room for a
 ### Building and testing
 
 The portal generates `offline.json` from the static tree. Each group lists relative paths, byte lengths and SHA-256 digests. Exclude generated social previews and personal storage. The service worker serves only same-scope files saved by the explicit download. Network responses never enter a runtime cache automatically. Run `npx playwright test offline.spec.js` after the portal build to exercise cold launches, interrupted downloads, cache isolation, version mismatches and rollback.
+
+## Browser World Map
+
+Open [the map](https://browsers.osintech.dev/#ecosystem?view=world) from Ecosystem. Pick a shape or country name, or zoom to Europe. Use the controls to separate project origins, developer bases, registrations, headquarters, parent registrations, regional presence and specific address types. Each country list links back to the relevant profiles and sources.
+
+The total counts distinct products across the filtered records. A product can appear in multiple countries. Engine distribution counts each documented edition engine once per product, preserving names such as WebKitGTK. An empty area means no matching evidence. Counts do not estimate usage or market share. Historical labels describe a product generation. Country boundaries come from [Natural Earth](https://www.naturalearthdata.com/) and do not reconstruct historical borders.
+
+The base offline pack includes the SVG paths and evidence. Add the artwork pack for flags and logos. No tile server or location permission is required.

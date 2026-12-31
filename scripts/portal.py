@@ -379,6 +379,9 @@ def assemble(out):
         catalog.require(not fragment or unquote(fragment) in anchors[path], f"Missing anchor {section['href']}")
     write_json(out / "sections.json", sections)
     network = ecosystem(data["records"])
+    from scripts.world_map import build as build_map
+    network["world"] = build_map(data["records"], network["organizations"], date.fromisoformat(data["history"][0]["date"]))
+    write_json(downloads / "world-map.json", dict(version=data["version"], items=network["world"]["items"]))
     network["releases"] = json.loads((ROOT / "data/channels.json").read_text())
     write_json(downloads / "history.json", {k: network[k] for k in ("timeline", "graveyard", "historyReviewed")})
     write_json(downloads / "dna.json", {key: network[key] for key in ("dna", "dnaHistory")})
@@ -391,7 +394,7 @@ def assemble(out):
     write_json(downloads / "release-calendar.json", network["releaseCalendar"])
     write_json(out / "ecosystem.json", network)
     public_api.publish(out, data, network, statistics(data))
-    for name in ("index.html", "manifest.webmanifest", "sw.js", "offline.js", "brand.svg", "styles.css", "catalog.js", "compare.js", "workspace.js", "workspace-view.js", "app.js", "ecosystem.js"):
+    for name in ("index.html", "manifest.webmanifest", "sw.js", "offline.js", "brand.svg", "styles.css", "catalog.js", "compare.js", "workspace.js", "workspace-view.js", "world.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")
     database.publish(out, data)

@@ -18,6 +18,8 @@ test("opt-in catalog, guide and images survive a cold offline start",async ({pag
   await cold.goto("./#resource/min")
   await expect(cold.locator("h1")).toHaveText("Min")
   expect(await cold.locator('img[data-mark="min"]').first().evaluate(async img=>{await img.decode();return img.naturalWidth})).toBe(256)
+  await cold.goto("./#ecosystem?view=world&place=is")
+  await expect(cold.locator(".world-cards")).toContainText("Vivaldi")
   await cold.goto("./guide/")
   await expect(cold.locator("h1").first()).toBeVisible()
   await cold.goto("./#offline")

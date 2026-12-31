@@ -185,3 +185,7 @@ Read each optional `profileFacts` entry as a unit with `value`, `scope`, `source
 ## Collections
 
 [collections.json](https://browsers.osintech.dev/downloads/collections.json) is an ordered array. Each entry has a stable `slug`, `title`, `description`, `criteria`, `reviewed` date and ordered `items` containing canonical product IDs. Optional `sections` group the same IDs. Join IDs with the product API for current facts and warnings. The date describes list membership.
+
+## Browser World Map
+
+[world-map.json](https://browsers.osintech.dev/downloads/world-map.json) contains the catalog version and an ordered array named `items`. Join `product` to the catalog ID. The optional `company` identifies an entity in ownership.json. Each item includes a lowercase two-letter country code, evidence basis, entity label, source and review date. A separate `relation` URL can support the connection to the product or parent company. Count distinct products within a country and retain multiple evidence rows. Local geography and country labels are under `world` in ecosystem.json.
