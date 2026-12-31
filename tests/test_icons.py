@@ -261,6 +261,13 @@ class IconTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing local file"):
             icons.check_logo("missing", self.registry["logos"]["brave"], icons.MARKS / "absent.png")
 
+    def test_profile_vector_marks(self):
+        for key in ("onion-browser", "vieb"):
+            self.assertEqual(self.registry["logos"][key]["format"], "svg")
+        for size in ("100%", "-10px", "0px", "1em", "10000px"):
+            with self.assertRaises(ValueError):
+                icons.check_svg(f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="4px"/>'.encode(), size)
+
     def test_topic_decisions_are_exhaustive(self):
         decisions = catalog.read_yaml("reports/artwork-review.yaml")
         self.assertEqual(icons.topic_review(self.rows, decisions),

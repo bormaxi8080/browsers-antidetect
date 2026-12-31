@@ -294,12 +294,13 @@ logos:
     sha256: 905ed750830695c759191dab177c8cd818d076167014c0a4b8c9a6c13b3891f3
     usage: identification
   onion-browser:
-    format: ico
-    source: "https://onionbrowser.com/favicon.ico"
-    reviewed: "2026-12-16"
-    sha256: 1cfd7ce4202fd3e3370e3b6d8fb2bfea3a8e33564a320d327423761367357ca3
+    format: svg
+    source: https://onionbrowser.com/assets/img/logo-svg.svg
+    reviewed: '2026-12-31'
+    sha256: cf644bb37d925d2c835015223818bd692c2a34174004b1fb133c40375abe2f97
     usage: identification
     plate: light
+    note: Original vector mark from the product website.
   opera-gx:
     format: png
     source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/opera-gx/opera-gx_128x128.png"
@@ -3014,13 +3015,13 @@ logos:
     note: Unmodified Browsh icon from the project website.
 
   vieb:
-    format: png
-    source: https://raw.githubusercontent.com/Jelmerro/Vieb/10c639a0511d3ed3db515fc40174bb4d077cf487/app/img/icons/128x128.png
-    reviewed: '2026-12-30'
-    sha256: ea5b5ae6638ff55402e0b6bd7c5bbb4e4e9a70905e7a2105f7c2a1df71c26b81
+    format: svg
+    source: https://vieb.dev/img/icon.svg
+    reviewed: '2026-12-31'
+    sha256: cf956aca5f21f25171038d1ba4f3758a8c33c84e682b0765149a69be5e4331fd
     usage: identification
     plate: light
-    note: Application icon from the Vieb repository.
+    note: Original vector mark from the product website.
 
   responsively:
     format: png

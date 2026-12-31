@@ -21,7 +21,7 @@ def check_svg(raw, key):
                "rect", "polygon", "polyline", "line", "linearGradient", "radialGradient",
                "stop", "mask", "clipPath", "text", "filter", "feDropShadow", "feGaussianBlur", "feOffset",
                "feBlend", "feFlood", "feColorMatrix", "feComposite"}
-    fixed = all(re.fullmatch(r"[1-9][0-9]{0,3}", document.get(k, "")) for k in ("width", "height"))
+    fixed = all(re.fullmatch(r"[1-9][0-9]{0,3}(?:px)?", document.get(k, "")) for k in ("width", "height"))
     require(document.tag == "{http://www.w3.org/2000/svg}svg" and (document.get("viewBox") or fixed),
             f"{key} requires an SVG viewBox or explicit dimensions")
     gradients = {n.get("id") for n in document.iter()
