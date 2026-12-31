@@ -445,3 +445,5 @@ The database download links identify formats with the original [SQLite banner](h
 Brave, Waterfox, Onion Browser and Vieb use the unmodified SVG marks from their official sites. The registry records the URLs and hashes. Static SVG checks accept positive integer pixel dimensions and reject active or external content.
 
 The [Brave mark](https://brave.com/static-assets/images/brave-logo-sans-text.svg) from Brave Software and the [Waterfox favicon](https://www.waterfox.net/favicons/favicon.svg) from Waterfox are unmodified product identifiers. The respective owners retain their rights. The project license does not cover these marks. Comparison downloads contain text and links. Printed views retain the product identifiers.
+
+The [qutebrowser project logo](https://qutebrowser.org/icons/qutebrowser.svg) identifies the browser. Only the Inkscape named view and empty descriptive RDF metadata were removed. The visible paths and colors are unchanged. Original file SHA-256: `03bf311c4cf21a492b03cd7bb767ca227fc772561b76c4154e19f664edaab036`.

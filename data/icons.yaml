@@ -326,10 +326,10 @@ logos:
     sha256: 0ee5831394c6d8faf6d275f839e75259e210971aa6d817d537c1f6c9f9c5a358
     usage: identification
   qutebrowser:
-    format: png
-    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/qutebrowser/qutebrowser_128x128.png"
-    reviewed: "2026-12-16"
-    sha256: 907b428dd88f8479ab5c965517ef2f284df2730bc46366381af450353fb2e7f3
+    format: svg
+    source: https://qutebrowser.org/icons/qutebrowser.svg
+    reviewed: "2026-12-31"
+    sha256: 43a4a578b4f0956bf1db58ec07b50b1ff373c1e7cda94e1c798db73f69e49ee6
     usage: identification
   safari-technology-preview:
     format: png

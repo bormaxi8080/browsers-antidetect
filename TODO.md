@@ -363,7 +363,7 @@ These are targets, not release gates. Count unique records and prioritize docume
 
 ## Catalog metadata follow-up
 
-- [ ] Review the qutebrowser website SVG for a static export compatible with the artwork validator. Retain the existing PNG until verified. <!-- B3004 research P3 open qutebrowser -->
+- [x] Validate the official qutebrowser SVG and replace the PNG with the static mark. <!-- B3004 research P3 open qutebrowser -->
 - [ ] Expand field-level sources for edition claims where Compare links to a catalog profile. Keep unknown mobile runtimes explicit. <!-- B3005 research P2 open google-chrome,mozilla-firefox -->
 
 
