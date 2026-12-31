@@ -262,7 +262,7 @@ class IconTests(unittest.TestCase):
             icons.check_logo("missing", self.registry["logos"]["brave"], icons.MARKS / "absent.png")
 
     def test_profile_vector_marks(self):
-        for key in ("onion-browser", "vieb"):
+        for key in ("onion-browser", "vieb", "brave", "waterfox"):
             self.assertEqual(self.registry["logos"][key]["format"], "svg")
         for size in ("100%", "-10px", "0px", "1em", "10000px"):
             with self.assertRaises(ValueError):

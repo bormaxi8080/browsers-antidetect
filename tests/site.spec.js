@@ -215,7 +215,7 @@ test("reviewed project marks survive comparison and detail navigation", async ({
 
 test("a missing image degrades to a local category symbol", async ({page}) => {
   let attempts = 0
-  await page.route("**/marks/browsers/brave.png", route => {
+  await page.route("**/marks/browsers/brave.svg", route => {
     attempts++
     return route.abort()
   })

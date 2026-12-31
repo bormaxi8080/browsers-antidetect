@@ -442,4 +442,4 @@ SLSA and Sigstore use the official project account images. The Sigstore mark ide
 
 The database download links identify formats with the original [SQLite banner](https://sqlite.org/images/sqlite370_banner.svg) and [JSON logo](https://www.json.org/img/json160.gif). Both images are local, static and unmodified. The projects do not endorse this catalog.
 
-Onion Browser and Vieb use the unmodified SVG marks from their official sites. The registry records the URLs and hashes. Static SVG checks accept positive integer pixel dimensions and reject active or external content.
+Brave, Waterfox, Onion Browser and Vieb use the unmodified SVG marks from their official sites. The registry records the URLs and hashes. Static SVG checks accept positive integer pixel dimensions and reject active or external content.

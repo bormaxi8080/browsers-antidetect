@@ -75,10 +75,10 @@ logos:
     sha256: 789814c1e170886665f8c712a23ceb581fd57035e429b9eef02c28ab100f7325
     usage: identification
   brave:
-    format: png
-    source: https://www.npmjs.com/package/@browser-logos/brave/v/3.0.13
-    reviewed: "2026-12-16"
-    sha256: ed1d23870fffad6a24010d2ad8d93d9eb1c7a42e20e185974fcd6aa76146d759
+    format: svg
+    source: https://brave.com/static-assets/images/brave-logo-sans-text.svg
+    reviewed: "2026-12-31"
+    sha256: 2530f80fdf2144b62f96953a81c6988c9c31a6cc7c9de72e069079485817cbe7
     usage: identification
   chromium:
     format: png
@@ -390,10 +390,10 @@ logos:
     usage: identification
     plate: light
   waterfox:
-    format: png
-    source: "https://www.waterfox.com/favicons/apple-touch-icon.png"
-    reviewed: "2026-12-16"
-    sha256: d2f442b5a2e984e795efecf6714ab828e42785ff10652336fd3cf31914658cdf
+    format: svg
+    source: https://www.waterfox.net/favicons/favicon.svg
+    reviewed: "2026-12-31"
+    sha256: 05294e9a22b85b32fa632657ac3c2258f56d37f30931ababc494fe8a4b86ea7a
     usage: identification
   yandex-browser:
     format: png
