@@ -82,9 +82,9 @@ logos:
     usage: identification
   chromium:
     format: png
-    source: https://www.npmjs.com/package/@browser-logos/chromium/v/2.0.1
-    reviewed: "2026-12-16"
-    sha256: a06cbb809932623cbc31af5533d37c2027de852dbe8b50596179eb9def21733b
+    source: https://raw.githubusercontent.com/chromium/chromium/main/chrome/app/theme/chromium/product_logo_256.png
+    reviewed: "2026-12-31"
+    sha256: e14120fdefb8eb455f44eac572f34bda75c32c9404e5c3745d44793dae217331
     usage: identification
   google-chrome:
     format: png
@@ -175,10 +175,10 @@ logos:
     sha256: 2b15d4d57504e29ab266e3d53bb160d6662228e710f06209a8053e82d9280efb
     usage: identification
   falkon:
-    format: png
-    source: "https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/falkon/falkon_128x128.png"
-    reviewed: "2026-12-16"
-    sha256: 0dbbd39487e51b88f424fd40b6b7dbe3b875d5150a9ddcf3275228e6dc82ebe7
+    format: svg
+    source: https://apps.kde.org/app-icons/org.kde.falkon.svg
+    reviewed: "2026-12-31"
+    sha256: 051f88ce7d2fe437b05bcf5eb1914dcf85bfb2c20f7599d035534bed0ae8a22e
     usage: identification
   firefox-developer-edition:
     format: png

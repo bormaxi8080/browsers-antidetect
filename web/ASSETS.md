@@ -457,3 +457,5 @@ The [Vivaldi site icon](https://vivaldi.com/wp-content/uploads/cropped-favicon-1
 ### Browser World Map
 
 Made with [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) public domain data. The local SVG paths use [1:110m Admin 0 countries, release 5.1.2](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson). Run `python -m scripts.world_map /path/to/ne_110m_admin_0_countries.geojson` with that exact file. The converter verifies its digest and projects polygons and label points to a local equirectangular grid. Boundaries follow this dataset and do not express a political position.
+
+The unmodified [Chromium project PNG](https://raw.githubusercontent.com/chromium/chromium/main/chrome/app/theme/chromium/product_logo_256.png) and [KDE Falkon SVG](https://apps.kde.org/app-icons/org.kde.falkon.svg) identify the respective products. Their owners retain all rights to the marks.
