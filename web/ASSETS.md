@@ -453,3 +453,7 @@ The [Min browser mark](https://minbrowser.org/splash/logo.png) is the unmodified
 The install icons and Apple touch icon render the project’s own globe from `web/brand.svg` with a pale background. Run `node scripts/app-icons.mjs` to reproduce the PNGs. The maskable version adds safe space for platform crops.
 
 The [Vivaldi site icon](https://vivaldi.com/wp-content/uploads/cropped-favicon-192x192.png) is the unmodified 192 px project mark used for identification. The flags for Iceland, Ireland and Sweden come from [flag-icons 7.3.2](https://github.com/lipis/flag-icons/tree/v7.3.2/flags/4x3) by Panayiotis Lipiridis under the [existing MIT notice](assets/flags/LICENSE.txt).
+
+### Browser World Map
+
+Made with [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) public domain data. The local SVG paths use [1:110m Admin 0 countries, release 5.1.2](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson). Run `python -m scripts.world_map /path/to/ne_110m_admin_0_countries.geojson` with that exact file. The converter verifies its digest and projects polygons and label points to a local equirectangular grid. Boundaries follow this dataset and do not express a political position.
