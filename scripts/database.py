@@ -154,9 +154,9 @@ def publish(out, data):
     emit("schema.json", json.loads((ROOT / "schemas/database.json").read_text()))
     emit("audit.json", audit)
     emit("membership.json", history)
-    # The 2.0.0 migration changed the envelope only. Keep both snapshots
+    # Versions 2.0 and 2.1 retained the same product records. Keep both snapshots
     # reproducible after later releases without duplicating the baseline file.
-    snapshots = {"1.99.0": baseline, "2.0.0": dict(baseline, version="2.0.0")}
+    snapshots = {"1.99.0": baseline, **{v: dict(baseline, version=v) for v in ("2.0.0", "2.1.0")}}
     if version in snapshots:
         require(catalog == snapshots[version], "Frozen product snapshot changed")
     snapshots[version] = catalog

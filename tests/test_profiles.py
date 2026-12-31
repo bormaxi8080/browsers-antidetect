@@ -10,6 +10,12 @@ class ProductProfiles(unittest.TestCase):
         cls.data = portal.dataset()
         cls.rows = {row["id"]: row for row in cls.data["records"]}
 
+    def test_organization_can_predate_browser(self):
+        fact = dict(value="1976", source="https://example.org/", scope="Company", reviewed="2026-01-01")
+        profiles.validate({"x":{"Organization founding year":fact}}, {"x"}, date(2026,1,1))
+        with self.assertRaises(ValueError):
+            profiles.validate({"x":{"Launch year":fact}}, {"x"}, date(2026,1,1))
+
     def test_role_and_edition_boundaries(self):
         firefox = self.rows["mozilla-firefox"]["profileFacts"]
         self.assertEqual(firefox["Parent company"]["value"], "Mozilla Foundation")

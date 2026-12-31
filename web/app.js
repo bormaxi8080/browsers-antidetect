@@ -354,8 +354,8 @@ function pricingPage() {
     </section>`
 }
 
-function identity(r) {
-  const entries = Object.entries(r.profileFacts || {})
+function identity(r, field) {
+  const entries = Object.entries(r.profileFacts || {}).filter(([key]) => !field || key === field)
   if (!entries.length) return ""
   return `<section class="identity" aria-label="Product background">
     <h2>Product background</h2>
@@ -445,8 +445,9 @@ function detail(r) {
   const privacyFields = ["Profile storage", ...relatedFields(["isolation","injection","linkHistory","telemetry"])]
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
   const history = (db.changes || []).filter(s => s.changes[r.id])
-  const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages || r.automationConfigs,privacy:r.privacyEvidence?.length || d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
-    pricing:r.access?.length, releases:d.releases || d.channels,research:r.citation,sources:true,history:history.length}
+  const facts = r.profileFacts || {}
+  const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages || r.automationConfigs,privacy:facts["Privacy notice"] || r.privacyEvidence?.length || d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
+    pricing:r.access?.length, releases:facts["Release tag"] || d.releases || d.channels,research:r.citation,sources:true,history:history.length}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
   const visible = current === "overview" ? fields : current === "technical" ? tech :
@@ -463,13 +464,14 @@ function detail(r) {
       `<p><a href="#ecosystem?view=tv&amp;browser=${h(r.id)}">TV engines by year</a></p>` : ""}
     ${connections.releaseEvents?.some(row => row.product === r.id) ?
       `<p><a href="${h(link("ecosystem",{view:"releases",tab:"events",product:r.id}))}">Product updates</a></p>` : ""}
-    <p><a href="#quality">${coverage(r)} · Data quality</a>
+    <p><a href="#quality">${coverage(r,true)} · Data quality</a>
       ${r.researchTasks?.length ? ` · <a href="#research?product=${r.id}">Research tasks (${r.researchTasks.length})</a>` : ""}</p>${advisory(r)}
     ${["mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "yandex-browser"].includes(r.id)
       ? '<p><a href="guide/research/osint-browsers/">Compare browsers for OSINT</a></p>' : ""}
     <div class="links">${d.homepage ? ext(d.homepage,"Website") : ""}${ext(r.website, r.website === r.github ? "Primary source · GitHub" : "Primary source")}
     ${r.github && r.github !== r.website ? ext(r.github,"GitHub") : ""}
-    ${d.releases && d.releases !== r.website ? ext(d.releases,"Releases") : ""}${documentation(r) ? ext(documentation(r),"Documentation") : ""}${ext(r.guide,"Read the guide")}
+    ${d.releases && d.releases !== r.website ? ext(d.releases,"Releases") : ""}${documentation(r) ? ext(documentation(r),"Documentation") : ""}${["GitLab","Privacy notice"].map(k => facts[k] ? ext(facts[k].source,k) : "").join("")}
+    ${ext(r.guide,"Read the guide")}
     <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
     <nav class="links profile-sections" aria-label="Profile sections">${Object.keys(sections).filter(k => sections[k]).map(k =>
       `<a href="${h(link("resource/"+r.id,{...params,section:k === "overview" ? "" : k}))}"
@@ -483,7 +485,8 @@ function detail(r) {
     ${show("technical") && r.automationConfigs ? automationPanel(r) : ""}
     ${show("technical") && r.extensionPackages ? packagePanel(r) : ""}
     ${show("pricing") ? accessPanel(r) : ""}
-    ${show("sources") ? identity(r) : ""}
+    ${show("sources") ? identity(r) : current === "releases" ? identity(r,"Release tag") :
+      current === "privacy" ? identity(r,"Privacy notice") : ""}
     ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>
       `<p>${h([v.platforms.join(", "), v.engine, v.javascript].filter(Boolean).join(" · "))}</p>`).join("")}` : ""}
     ${show("research") && r.citation ? researchProfile(r) : ""}
@@ -847,9 +850,11 @@ function exportRows(format) {
 const comparisonKeys = {"Publisher":"publisher", "Editions":"variants", "Engine notes":"engine",
   "Source model":"model", "License":"license", "Release channels":"channels", "Profile storage":"storage"}
 
-function coverage(r) {
+function coverage(r, showMeter = false) {
   const states = Object.values(r.quality || {}).filter(v => v !== "Not applicable")
-  return states.length ? `<span>${states.filter(v => v === "Documented").length}/${states.length} fields documented</span>` : ""
+  const count = states.filter(v => v === "Documented").length
+  if (!showMeter) return states.length ? `<span>${count}/${states.length} fields documented</span>` : ""
+  return states.length ? `<span class="profile-coverage"><meter aria-label="Documented catalog fields" min="0" max="${states.length}" value="${count}"></meter> ${count}/${states.length} fields documented</span>` : ""
 }
 
 function changeLine(item) {

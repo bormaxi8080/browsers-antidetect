@@ -211,6 +211,11 @@ def profile_context(data, row):
                 parts.append(link(plan["accountSource"], "Account policy") + " · ")
             parts.append(link(plan["source"], "Provider terms") + " · Reviewed " + esc(plan["reviewed"]))
     if row.get("profileFacts"):
+        states = [s for s in row.get("quality", {}).values() if s != "Not applicable"]
+        if states:
+            count = states.count("Documented")
+            parts.append(f'<p><meter aria-label="Documented catalog fields" max="{len(states)}" '
+                         f'value="{count}"></meter> {count}/{len(states)} fields documented</p>')
         parts.append("<h2>Product background</h2><dl>")
         for field, fact in row["profileFacts"].items():
             parts.append(f'<dt>{esc(field)}</dt><dd><strong>{esc(fact["value"])}</strong> · '

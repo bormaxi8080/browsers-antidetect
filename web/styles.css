@@ -484,3 +484,6 @@ main.directory dd {margin:0;font-weight:600}
   .trend>div{grid-template-columns:5em minmax(0,1fr)}
   .trend>div span:last-child{grid-column:1/-1}
 }
+
+.profile-coverage meter { width: 5rem; vertical-align: middle; }
+.identity dd { overflow-wrap: anywhere; }

@@ -4,7 +4,11 @@ import re
 from scripts.catalog import plain, require, source_url
 
 FIELDS = ("Developer", "Legal entity", "Owner", "Parent company", "Jurisdiction",
-          "Launch year", "Retirement year", "Documentation")
+          "Publisher or project", "Store seller", "Project origin", "Headquarters",
+          "Publisher address", "Developer base", "Registration", "Contributor address",
+          "Organization founding year", "Launch year", "Former name", "Acquisition",
+          "Retirement year", "Documentation", "GitLab", "Repository", "Repository license",
+          "Privacy notice", "Release tag")
 
 
 def validate(registry, ids, as_of):
@@ -18,7 +22,7 @@ def validate(registry, ids, as_of):
             checked = date.fromisoformat(item["reviewed"])
             require(checked <= as_of, label)
             if name.endswith(" year"):
-                require(item["value"].isdigit() and 1989 <= int(item["value"]) <= checked.year, label)
+                require(item["value"].isdigit() and (1000 if name == "Organization founding year" else 1989) <= int(item["value"]) <= checked.year, label)
         if "Launch year" in fields and "Retirement year" in fields:
             require(fields["Launch year"]["value"] <= fields["Retirement year"]["value"], key)
 
