@@ -443,3 +443,5 @@ SLSA and Sigstore use the official project account images. The Sigstore mark ide
 The database download links identify formats with the original [SQLite banner](https://sqlite.org/images/sqlite370_banner.svg) and [JSON logo](https://www.json.org/img/json160.gif). Both images are local, static and unmodified. The projects do not endorse this catalog.
 
 Brave, Waterfox, Onion Browser and Vieb use the unmodified SVG marks from their official sites. The registry records the URLs and hashes. Static SVG checks accept positive integer pixel dimensions and reject active or external content.
+
+The [Brave mark](https://brave.com/static-assets/images/brave-logo-sans-text.svg) from Brave Software and the [Waterfox favicon](https://www.waterfox.net/favicons/favicon.svg) from Waterfox are unmodified product identifiers. The respective owners retain their rights. The project license does not cover these marks. Comparison downloads contain text and links. Printed views retain the product identifiers.
