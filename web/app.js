@@ -89,7 +89,7 @@ function mark(r) {
 // The capture listener also covers cards added after a search or route change.
 document.addEventListener("error", event => {
   const image = event.target
-  if (image.matches?.(".world img")) { image.hidden = true; return }
+  if (image.matches?.(".world img, .ft img")) { image.hidden = true; return }
   if (!image.matches?.("img[data-mark]")) return
   const record = index.get(image.dataset.mark)
   if (!record || !image.isConnected) return
@@ -497,6 +497,8 @@ function detail(r) {
     <div class="row">${mark(r)}<h1>${h(r.name)}</h1>${save(r)}</div>
     ${country(r,true)}${platforms(r,true)}${extensionHosts(r,true)}${lifecycle(r,true)}
     <p>${editionNotice(r)}${h(d.summary)}</p>
+    ${connections.tree?.edges.some(e=>[e.parent,e.child].includes(r.id)) || connections.tree?.events.some(e=>e.products.includes(r.id)) ?
+      `<a class="more" href="#ecosystem?view=family&amp;focus=${r.id}">Browser Family Tree</a>` : ""}
     ${organizationLinks(connections.organizations,r.id)}
     ${(connections.graveyard || []).filter(item => item.product === r.id).map(item =>
       `<p><a href="${h(link("ecosystem",{view:"graveyard",entry:item.id}))}">Browser graveyard · ${h(item.name)}</a></p>`).join("")}
@@ -1258,6 +1260,13 @@ function setup() {
       render()
       $(".compare-view .table-wrap").scrollLeft = left
       $(`[data-view="${CSS.escape(key)}"]`)?.focus({preventScroll:true})
+      return
+    }
+    if (e.target.dataset.family) {
+      const key = e.target.dataset.family
+      history.replaceState(null,"",go({view:"family", [key]:e.target.value, period:"",node:""}))
+      render()
+      $(`[data-family="${key}"]`).focus({preventScroll:true})
       return
     }
     if (e.target.dataset.world) {

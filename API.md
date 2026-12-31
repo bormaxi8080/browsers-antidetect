@@ -189,3 +189,7 @@ Read each optional `profileFacts` entry as a unit with `value`, `scope`, `source
 ## Browser World Map
 
 [world-map.json](https://browsers.osintech.dev/downloads/world-map.json) contains the catalog version and an ordered array named `items`. Join `product` to the catalog ID. The optional `company` identifies an entity in ownership.json. Each item includes a lowercase two-letter country code, evidence basis, entity label, source and review date. A separate `relation` URL can support the connection to the product or parent company. Count distinct products within a country and retain multiple evidence rows. Local geography and country labels are under `world` in ecosystem.json.
+
+## Browser Family Tree
+
+[family-tree.json](https://browsers.osintech.dev/downloads/family-tree.json) is a supplemental download. It carries the catalog version and two label dictionaries, `families` and `kinds`. Each edge links `parent` to `child` by catalog ID and explains the relationship in `kind` and `scope`. Events list affected `products`, a `date`, a display label (`kind`) and a filter key (`category`). Both arrays include family memberships, a source and the evidence review date (`reviewed`). A record can belong to multiple families. Count it once across the full dataset. Never infer a start date from the review date.

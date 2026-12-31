@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.8.0) · 2026-12-31
+
+- Explore eight browser families with 63 connections and 24 dated events. Filter by family, relationship or product and zoom from decades to individual years.
+- Share filtered branches, switch to a text view or download the evidence as JSON. The tree works with an offline catalog copy.
+- Add original Chromium and Falkon artwork and document the QupZilla rename and Chromium integration in Electron.
+
 ## [2.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.7.0) · 2026-12-31
 
 - Explore the [Browser World Map](https://browsers.osintech.dev/#ecosystem?view=world) with local SVG geography. Follow 137 country links across 131 resources and 17 countries.

@@ -280,3 +280,9 @@ Open [the map](https://browsers.osintech.dev/#ecosystem?view=world) from Ecosyst
 The total counts distinct products across the filtered records. A product can appear in multiple countries. Engine distribution counts each documented edition engine once per product, preserving names such as WebKitGTK. An empty area means no matching evidence. Counts do not estimate usage or market share. Historical labels describe a product generation. Country boundaries come from [Natural Earth](https://www.naturalearthdata.com/) and do not reconstruct historical borders.
 
 The base offline pack includes the SVG paths and evidence. Add the artwork pack for flags and logos. No tile server or location permission is required.
+
+## Browser Family Tree
+
+Open [Ecosystem → Browser Family Tree](https://browsers.osintech.dev/#ecosystem?view=family). Choose a family, relationship or product, then select a decade and a year. Time selections narrow dated events only. The branch list keeps undated connections visible. A shared engine alone does not establish a fork, and an acquisition records a change in ownership.
+
+Use [the text view](https://browsers.osintech.dev/#ecosystem?view=family&layout=text) for a linear reading order. Copy the address to share selections. The parameters are `line` (family key), `relation` (kind key), `focus` (catalog ID) and `period` (201 for the 2010s or 2018 for one year). Refresh a saved offline copy to include this release.

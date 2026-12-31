@@ -1,3 +1,4 @@
+import {familyTree} from "./family.js"
 import {worldMap} from "./world.js"
 import {escapeHtml as h, link, labels} from "./catalog.js"
 
@@ -445,7 +446,9 @@ function organizations(data,records,company) {
 
 export function ecosystem(db, data, params) {
   const view = Object.hasOwn(tabs,params.view) ? params.view : "family"
-  const content = view === "world" ? worldMap(db,data,params) : view === "ownership" ?
+  const content = view === "family" ?
+    (data.tree ? familyTree(db,data,params) + "<h3>Quick reference</h3>" : "") + graph(view,data.family,params,db.records) :
+    view === "world" ? worldMap(db,data,params) : view === "ownership" ?
     organizations(data.organizations, db.records, params.company) +
     (params.company ? "" : graph(view,data[view],params,db.records)) :
     view === "dna" ? dna(db.records,data,params) : view === "statistics" ? statistics(db) :

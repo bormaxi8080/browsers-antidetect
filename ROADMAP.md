@@ -138,3 +138,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [2.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.5.0) | Personal Workspace | Organize resources locally and recover from JSON imports. |
 | [2.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.6.0) | Offline Mode & PWA | Install the catalog, select offline packs and roll back interrupted upgrades. |
 | [2.7.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.7.0) | Browser World Map | Explore evidence for country links, engine coverage and historical products. |
+| [2.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.8.0) | Browser Family Tree | Explore branches by family, relationship and date. |

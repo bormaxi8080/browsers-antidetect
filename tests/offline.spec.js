@@ -20,6 +20,8 @@ test("opt-in catalog, guide and images survive a cold offline start",async ({pag
   expect(await cold.locator('img[data-mark="min"]').first().evaluate(async img=>{await img.decode();return img.naturalWidth})).toBe(256)
   await cold.goto("./#ecosystem?view=world&place=is")
   await expect(cold.locator(".world-cards")).toContainText("Vivaldi")
+  await cold.goto("./#ecosystem?view=family&relation=rename")
+  await expect(cold.locator(".ft-events")).toContainText("QupZilla")
   await cold.goto("./guide/")
   await expect(cold.locator("h1").first()).toBeVisible()
   await cold.goto("./#offline")

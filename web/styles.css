@@ -595,3 +595,32 @@ main.directory dd {margin:0;font-weight:600}
 .world-cards h4{font-size:18px;margin-top:0}
 .world-cards ul{padding-left:18px;font-size:14px}
 .world-cards li{margin-bottom:10px}
+
+.ft{overflow-wrap:anywhere}
+.ft-filters,.ft-branches{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.ft-filters label{font-weight:600;min-width:0}
+.ft-filters select{appearance:auto;field-sizing:fixed;min-width:0;height:auto;background:var(--paper);border:1px solid var(--line);padding:10px;border-radius:9px}
+.ft h3{font-size:22px;margin:24px 0 8px}
+.ft summary{cursor:pointer;color:var(--green);font-weight:600}
+.ft-time{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ft-time a{padding:8px 13px;border:1px solid var(--line);background:var(--paper);border-radius:10px}
+.ft-time a[aria-current=true]{color:var(--paper);background:var(--green)}
+.ft-time b{font-size:12px;margin-left:6px}
+.ft-branches{grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));align-items:start}
+.ft article{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}
+.ft h4{font-size:18px;margin:0}
+.ft ul,.ft-events{padding:0;margin:0;list-style:none}
+.ft ul{margin-left:12px}
+.ft li{font-size:14px;padding:12px 0}
+.ft ul li{position:relative;border-left:2px solid var(--line);padding-left:20px}
+.ft ul li:before{content:"";position:absolute;top:26px;left:0;width:14px;border-top:2px solid var(--green)}
+.ft ul li:last-child{border-color:transparent}
+.ft ul li:last-child:before{left:-2px;top:0;height:26px;border:solid var(--green);border-width:0 0 2px 2px;border-radius:0 0 0 6px}
+.ft-kind{display:inline-block;padding:3px 7px;margin:3px 4px 3px 0;border-radius:6px;background:var(--blue);color:var(--tag);font-size:12px;font-weight:700}
+.ft-product{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;font-weight:700;max-width:100%}
+.ft-product img{object-fit:contain;flex:none}
+.ft-events li{display:grid;grid-template-columns:105px minmax(0,1fr);gap:12px;border-bottom:1px solid var(--line)}
+.ft-events time{font-weight:700;padding-top:5px}
+.ft small{color:var(--dim)}
+.ft small a{text-decoration:underline}
+@media(max-width:520px){.ft-events li{grid-template-columns:1fr;gap:0}}
