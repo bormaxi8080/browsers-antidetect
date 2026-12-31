@@ -556,3 +556,14 @@ main.directory dd {margin:0;font-weight:600}
 
 .workspace select{appearance:auto;field-sizing:fixed;max-width:none;height:auto}
 .workspace label{grid-template-columns:minmax(0,1fr)}
+
+.offline-page article{background:var(--paper);border:1px solid var(--line);padding:20px;margin:18px 0;border-radius:14px}
+.offline-page h2{margin-top:0}
+.offline-page label{display:block;margin:10px 0;font-weight:600}
+.offline-page input{accent-color:var(--green)}
+.offline-actions{display:flex;gap:10px;flex-wrap:wrap}
+.offline-page button:disabled{opacity:.58;cursor:default}
+.offline-page button[hidden]{display:none}
+.offline-page [role=status]{color:var(--green);font-weight:600}
+
+#offline-notice:not([hidden]){display:block;margin-block:8px;color:var(--green);font-weight:600;text-decoration:underline}

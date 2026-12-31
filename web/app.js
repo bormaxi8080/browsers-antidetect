@@ -1,3 +1,4 @@
+import {offlinePage, setupOffline, offlineNotice} from "./offline.js"
 import {legacy, openWorkspace, transaction, validate, filters as queryFields} from "./workspace.js"
 import {bindWorkspace, workspaceView} from "./workspace-view.js"
 import {editions, permalink, rowState, matrixFile} from "./compare.js"
@@ -143,6 +144,7 @@ function sidebar() {
     <a class="aside-link" href="#workspace">${icon("bookmark")}Workspace</a>
     <a class="aside-link" href="collections/">${icon("layout-grid")}Collections</a>
     <a class="aside-link" href="#pricing">${icon("list")}Pricing &amp; access</a>
+    <a class="aside-link" href="#offline">${icon("download")}Offline mode</a>
     <a class="aside-link" href="#downloads">${icon("download")}Download data</a></aside>`
 }
 
@@ -744,6 +746,7 @@ function databasePage() {
 function downloads() {
   const files = ["catalog.json","backlog.json","privacy.json","directories.json","catalog.csv","statistics.json","changes.json","releases.json","release-events.json","quality.json","icon-coverage.json","ownership.json","dna.json","history.json","release-calendar.json","releases.ics","references.bib","references.ris","references.csl.json",...Object.keys(db.groups).map(g => g+".yaml")]
   return `<section class="wrap inner">${back()}<h1>Downloads</h1>
+    <a class="box" href="#offline">Install app &amp; manage offline copies</a>
     <a class="item" href="#database"><strong>Browser Intelligence Database</strong>
       <p>Download SQLite or JSON, compare releases and migrate from API v1.</p></a><p><a href="api/v1/index.json">Public API v1</a> · ${ext(repo+"/blob/main/API.md","API documentation")}</p><p><a href="#ecosystem?view=releases">Release tracker</a></p><p><a href="#quality">Data Quality &amp; Freshness</a></p>
     <p>Catalog v${db.version} · ${db.records.length} reviewed resources. ${ext(repo+"/blob/v"+db.version+"/SITE.md","Format guide")}</p>
@@ -773,6 +776,8 @@ async function refreshResource(id) {
     index = new Map(fresh.records.map(r => [r.id, r]))
     db = fresh
     main.innerHTML = detail(index.get(id))
+    if (!index.has(id) && navigator.serviceWorker?.controller)
+      main.insertAdjacentHTML("beforeend", '<p class="wrap"><a href="#offline">Check for a newer offline catalog</a></p>')
     updateMarkCredit()
     document.title = (index.get(id)?.name || "Unknown resource") + " · Browsers & Antidetect"
   } catch {
@@ -818,6 +823,7 @@ function render() {
   else if (route === "research") $("#main").innerHTML = researchPage()
   else if (route === "quality") $("#main").innerHTML = qualityPage()
   else if (route === "database") $("#main").innerHTML = databasePage()
+  else if (route === "offline") { $("#main").innerHTML = offlinePage(db.version); setupOffline() }
   else if (route === "downloads") $("#main").innerHTML = downloads()
   else if (route.startsWith("resource/")) {
     const id = route.slice("resource/".length)
@@ -1380,6 +1386,8 @@ async function start() {
   bindWorkspace({get:()=>workspace,update:updateWorkspace,render,state:privateView,notify,catalog:()=>params})
   setup()
   render()
+  offlineNotice(db.version)
+  for (const event of ["online","offline"]) window.addEventListener(event,()=>offlineNotice(db.version))
 }
 
 start().catch(error => {

@@ -24,7 +24,7 @@ Start from [v2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0
 - [x] **2.3.0 — Compare 2.0.** Keep four products. Compare editions and platforms, show differences only, hide empty rows, pin headers and highlight changes with text and color. Cite cells, save multiple sets, share permanent links and export Markdown, CSV and printable PDF. <!-- B0003 development P1 planned - -->
 - [x] **2.4.0 — Collections & Curated Lists.** Publish permanent URLs, criteria, descriptions, review dates, canonical cards and individual previews. Launch Open Source Browsers, Privacy-Oriented Browsers, Browsers for Developers, Independent Browser Engines, Web Archiving Toolkit, Browser Research Toolkit, AI Browser Agents, Historical Browsers, Browser Diagnostics, Academic Research Resources, Chromium Alternatives, Browsers without Google Services, Lightweight Browsers, Terminal Browsers and Self-Hosted Browser Infrastructure. <!-- B0004 development P1 planned - -->
 - [x] **2.5.0 — Personal Workspace.** Store private collections, favorites, notes, tags, saved queries, comparison history and reading lists in IndexedDB without accounts. Validate JSON backups and imports. Handle duplicates, retired IDs and recovery. Keep private state out of URLs and remote services. <!-- B0005 development P1 planned - -->
-- [ ] **2.6.0 — Offline Mode & PWA.** Offer installation and optional offline data, documentation and images. Show cached versions and available updates. Provide manual refresh, cache clearing, safe rollback and recovery from stale records or interrupted upgrades. <!-- B0006 development P1 planned - -->
+- [x] **2.6.0 — Offline Mode & PWA.** Offer installation and optional offline data, documentation and images. Show cached versions and available updates. Provide manual refresh, cache clearing, safe rollback and recovery from stale records or interrupted upgrades. <!-- B0006 development P1 planned - -->
 
 ### II. Browser intelligence and visual analysis
 
@@ -362,6 +362,9 @@ These are targets, not release gates. Count unique records and prioritize docume
 - [ ] Review historical mobile browser editions and earlier Netscape generations with dated evidence. <!-- B1260 research P2 open - -->
 
 ## Catalog metadata follow-up
+
+- [ ] Check standalone installation, icon crops, offline cold starts, interrupted writes and quota eviction on physical iOS and Android devices. Confirm storage sharing with the browser before promising workspace portability. <!-- B3008 lab P3 deferred - -->
+
 
 - [ ] Check IndexedDB eviction and private browsing behavior on mobile Safari and Firefox with disposable profiles. Preserve missing IDs until a replacement is verified. <!-- B3007 lab P3 deferred - -->
 

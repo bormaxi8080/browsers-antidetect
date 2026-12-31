@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.6.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.6.0) · 2026-12-31
+
+- Add [Offline mode](https://browsers.osintech.dev/#offline), a web app manifest and four installation icons based on the original project globe.
+- Save the interactive catalog and optionally include the field guide and local artwork. Show pack sizes, saved versions and published updates.
+- Verify file digests before switching copies. Keep one rollback copy, recover from missing files and clear only project caches. Preserve workspace data and the 2.5.0 database snapshot.
+
 ## [2.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.5.0) · 2026-12-31
 
 - Organize favorites, private collections, reading lists, notes and tags in [Personal workspace](https://browsers.osintech.dev/#workspace). Run saved searches locally and review comparison history.

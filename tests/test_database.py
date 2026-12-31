@@ -42,6 +42,8 @@ class DatabaseTests(unittest.TestCase):
                              read("snapshots/2.2.0.json")["records"])
             self.assertEqual(read("snapshots/2.4.0.json")["records"],
                              read("snapshots/2.3.0.json")["records"])
+            self.assertEqual(read("snapshots/2.5.0.json")["records"],
+                             read("snapshots/2.4.0.json")["records"])
             rows = read("database.json")["resources"]
             audit = read("audit.json")
             self.assertEqual(audit["roundTrips"], len(rows))

@@ -258,3 +258,17 @@ The interactive app loads no analytics script. Static guide and directory pages 
 ### Backups
 
 Export backup creates an unencrypted JSON file. Keep it private. Import accepts a schema 1 file of at most 5 MiB. Exact duplicates collapse. Conflicting IDs or names, unsupported fields and malformed comparison links fail validation. Confirming a valid import replaces the current workspace in one transaction. Restore previous workspace swaps the current and previous copies. The next import replaces that recovery copy. Export separately to preserve older versions.
+
+## Offline mode and installation
+
+Open [Offline mode](https://browsers.osintech.dev/#offline) on HTTPS or localhost. Use Install app when offered, or your browser’s installation menu. Installation and offline downloads are separate choices. In the browser or installed app you intend to use, select the optional field guide and product artwork, choose Save or refresh, wait for confirmation and reload. Open the app once before going offline.
+
+The base pack includes the interactive catalog, local search, comparison tools and download files. Without artwork, product cards can show category symbols. Static profile URLs, collections, standalone directories, database APIs, external references and third-party services need a connection. The field guide pack contains the locally hosted guide files.
+
+The saved edition stays active online until you refresh or clear it. Check for updates reads the published manifest. Refresh downloads the selected set and reuses matching verified files. Reload open tabs after changing versions. Roll back swaps in the previous verified copy. A failed download leaves the active copy in place. After an interruption, retry or clear saved copies to reclaim staging space. Clearing copies keeps IndexedDB workspace data. Export private notes before clearing browser site data.
+
+The browser needs Cache Storage, service workers and Web Locks. Allow room for a saved copy, a previous copy and a temporary download. A browser can evict stored data. When a file is missing on navigation the worker tries a complete previous copy. If neither copy is complete, reconnect and refresh. The manifest hashes check consistency against the same publication. They are not independent signatures.
+
+### Building and testing
+
+The portal generates `offline.json` from the static tree. Each group lists relative paths, byte lengths and SHA-256 digests. Exclude generated social previews and personal storage. The service worker serves only same-scope files saved by the explicit download. Network responses never enter a runtime cache automatically. Run `npx playwright test offline.spec.js` after the portal build to exercise cold launches, interrupted downloads, cache isolation, version mismatches and rollback.
