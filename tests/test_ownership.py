@@ -59,3 +59,13 @@ class OwnershipTests(unittest.TestCase):
         self.data["relationships"] = [e for e in self.edges if e["parent"] != "atlassian"]
         attach_ownership(after, self.data)
         self.assertEqual(set(changes(before, after)), {"arc", "dia"})
+
+    def test_company_artwork_has_a_profile_and_credit(self):
+        from pathlib import Path
+        files = list(Path("web/assets/companies").iterdir())
+        credits = Path("web/ASSETS.md").read_text()
+        self.assertGreaterEqual(len(files), 7)
+        for path in files:
+            self.assertIn(path.stem, self.data["entities"])
+            self.assertIn(f"[{path.name}](https://", credits)
+            self.assertTrue(path.read_bytes().startswith((b"\x89PNG", b"\0\0\1\0")))
