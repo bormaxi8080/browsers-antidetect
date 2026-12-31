@@ -383,7 +383,7 @@ test("project links stay clear of the floating guide controls", async ({page}) =
 test("toolkit groups 25 unique local profiles and links the guide", async ({page}) => {
   await page.goto("./#library")
   await page.getByRole("link", {name: "OSINT Research Toolkit"}).click()
-  const profiles = page.locator('li a[href*="/resources/"]')
+  const profiles = page.locator('article h2 a[href*="/resources/"]')
   await expect(profiles).toHaveCount(25)
   const links = await profiles.evaluateAll(nodes => nodes.map(n => n.href))
   expect(new Set(links).size).toEqual(25)
@@ -2241,4 +2241,47 @@ test("four-column comparison stays scrollable on mobile and expands for PDF", as
   await expect(page.locator("#save-set")).toBeHidden()
   const pdf = await page.pdf({preferCSSPageSize:true})
   expect(pdf.subarray(0,4).toString()).toBe("%PDF")
+})
+
+test("curated lists use canonical records, dated criteria and distinct share cards", async ({page}) => {
+  const lists = await (await page.request.get("./downloads/collections.json")).json()
+  const sitemap = await (await page.request.get("./sitemap.xml")).text()
+  const pictures = new Set()
+  await page.goto("./")
+  await page.locator('aside a[href="collections/"]').click()
+  await expect(page.locator("main article")).toHaveCount(lists.length)
+  for (const list of lists) {
+    const path = "collections/"+list.slug+"/"
+    const canonical = "https://browsers.osintech.dev/"+path
+    expect(sitemap).toContain(canonical)
+    const html = await (await page.request.get("./"+path)).text()
+    expect(html).toContain('rel="canonical" href="'+canonical+'"')
+    expect(html).toContain('property="og:image" content="'+canonical+'preview.png"')
+    expect(html).toContain(list.reviewed)
+    expect(html).toContain("Selection criteria")
+    const schema = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])
+    expect(schema.mainEntity.itemListElement.map(i => i.url)).toEqual(list.items.map(id =>
+      "https://browsers.osintech.dev/resources/"+id+"/"))
+    const image = await (await page.request.get("./"+path+"preview.png")).body()
+    expect([image.readUInt32BE(16),image.readUInt32BE(20)]).toEqual([1200,630])
+    pictures.add((await import("node:crypto")).createHash("sha256").update(image).digest("hex"))
+  }
+  expect(pictures.size).toBe(lists.length)
+})
+
+test("mobile static collections keep artwork, warning labels and backlinks without JavaScript", async ({browser,baseURL}) => {
+  const page = await browser.newPage({baseURL, javaScriptEnabled:false, viewport:{width:375,height:812}})
+  try {
+    await page.goto("./collections/historical-browsers/")
+    await expect(page.locator("article .life-label").filter({hasText:"Historical"})).toHaveCount(4)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
+    await page.goto("./collections/osint-research-toolkit/")
+    await expect(page.locator("article").filter({hasText:"Yandex Browser"}).first()).toContainText("Sensitive use warning")
+    await page.goto("./collections/open-source-browsers/")
+    await expect(page.locator('img[src$="/qutebrowser.svg"]')).toBeVisible()
+    await page.getByRole("link",{name:"qutebrowser",exact:true}).click()
+    await expect(page.getByRole("link",{name:"Open Source Browsers",exact:true})).toBeVisible()
+  } finally {
+    await page.close()
+  }
 })

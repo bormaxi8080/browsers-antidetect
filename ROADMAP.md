@@ -134,3 +134,4 @@ Each release has a [changelog entry](CHANGELOG.md) and a version tag. Follow the
 | [2.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.1.0) | Research Backlog & Data Quality 3.0 | Search questions, filter evidence gaps and follow research links between the register and products. |
 | [2.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.2.0) | Product Profiles 3.0 | Check roles, store offers, repository tags and field coverage for standalone browsers. |
 | [2.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.3.0) | Compare 2.0 | Compare editions, filter differences, save sets and export visible evidence. |
+| [2.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.4.0) | Collections & Curated Lists | Browse reviewed lists with stable links, criteria and share previews. |

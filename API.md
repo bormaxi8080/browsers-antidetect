@@ -181,3 +181,7 @@ Each task includes a permanent `id`, plain-text `title`, `section`, work `kind`,
 ## Profile facts in 2.2
 
 Read each optional `profileFacts` entry as a unit with `value`, `scope`, `source` and `reviewed`. Preserve unfamiliar keys. Organization founding year and Launch year describe different events. Store seller refers to a regional listing. Headquarters and publisher addresses do not establish jurisdiction. Repository license covers only the indicated repository. Release tag captures the GitHub latest pointer at review, including historical or preview tags. Use the release tracker for channel-specific observations.
+
+## Collections
+
+[collections.json](https://browsers.osintech.dev/downloads/collections.json) is an ordered array. Each entry has a stable `slug`, `title`, `description`, `criteria`, `reviewed` date and ordered `items` containing canonical product IDs. Optional `sections` group the same IDs. Join IDs with the product API for current facts and warnings. The date describes list membership.

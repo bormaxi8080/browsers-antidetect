@@ -110,6 +110,7 @@ function sidebar() {
     <select id="group" aria-label="Category">${entries.map(([key,n]) => `<option value="${key}" ${params.group === key ? "selected" : ""}>${groupLabel(key)} (${n})</option>`).join("")}</select>${icon("chevron-down")}</label>
     <h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
     <a class="aside-link" href="${h(go({saved: params.saved ? "" : "1"}))}">${icon("bookmark")}Saved${count(saved.size)}</a>
+    <a class="aside-link" href="collections/">${icon("layout-grid")}Collections</a>
     <a class="aside-link" href="#pricing">${icon("list")}Pricing &amp; access</a>
     <a class="aside-link" href="#downloads">${icon("download")}Download data</a></aside>`
 }
@@ -761,6 +762,7 @@ function render() {
   header()
   if (route === "catalog") $("#main").innerHTML = hero() + `<div id="results" class="wrap layout">${results()}</div>`
   else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
+    <p><a href="collections/">Browse curated collections →</a></p>
     <p><a href="guide/research/glossary/">Browser glossary</a> · ${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
     <nav class="links" aria-label="Library views"><a href="#library">Field guide</a>
       <a href="#library?view=papers">Publications (${db.records.filter(r => r.citation).length})</a>

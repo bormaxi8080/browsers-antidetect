@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.4.0) · 2026-12-31
+
+- Publish [15 new curated collections](https://browsers.osintech.dev/collections/) and preserve the existing OSINT Research Toolkit. Include criteria, review dates, individual social previews and canonical profile links.
+- Share cards across categories and collections, including warnings and lifecycle labels. Add backlinks, structured lists and a [JSON download](https://browsers.osintech.dev/downloads/collections.json).
+- Upgrade qutebrowser to the project SVG and preserve the 2.3.0 database snapshot.
+
 ## [2.3.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.3.0) · 2026-12-31
 
 - [Compare up to four products](https://browsers.osintech.dev/#compare?ids=google-chrome,mozilla-firefox) by edition. Filter differences and gaps, follow citations and keep the headers in view.

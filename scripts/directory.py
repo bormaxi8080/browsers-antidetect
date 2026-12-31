@@ -1,5 +1,7 @@
 """Generate crawlable catalog pages from the same data as the interactive view."""
 from collections import defaultdict
+from datetime import date
+from scripts.curated_lists import load_collections
 from scripts.catalog import CAPTURE_FIELDS, DEVICE_FIELDS, EXTRACTION_FIELDS, HTTP_FIELDS, IAB_FIELDS
 from html import escape as esc
 import json
@@ -35,7 +37,7 @@ def publish_directory(out, data):
     tree = ET.parse(out / "sitemap.xml")
     seen = {node.text for node in tree.iter(f"{{{ns}}}loc")}
 
-    def page(path, name, summary, body, category=None, record=False):
+    def page(path, name, summary, body, category=None, record=False, collection=None):
         url = BASE + path
         if url in seen or not re.fullmatch(r"[a-z0-9/-]+/", path):
             raise ValueError(path)
@@ -58,6 +60,11 @@ def publish_directory(out, data):
                   "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
                       {"@type": "ListItem", "position": i, "name": label, "item": BASE + p}
                       for i, (label, p) in enumerate(trail + [(name, path)], 1)]}}
+        if collection:
+            schema["dateModified"] = collection["reviewed"]
+            schema["mainEntity"] = {"@type": "ItemList", "itemListElement": [
+                {"@type": "ListItem", "position": i, "url": BASE + "resources/" + key + "/"}
+                for i, key in enumerate(collection["items"], 1)]}
         metadata = json.dumps(schema).replace("<", "\\u003c")
         html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -77,6 +84,13 @@ def publish_directory(out, data):
         entry = ET.SubElement(tree.getroot(), f"{{{ns}}}url")
         ET.SubElement(entry, f"{{{ns}}}loc").text = url
 
+    rows_by_id = {r["id"]: r for r in data[ROWS]}
+    collections = load_collections(rows_by_id, date.fromisoformat(data["history"][0]["date"]))
+    memberships = defaultdict(list)
+    resource_cards = {}
+    for entry in collections:
+        for key in entry["items"]:
+            memberships[key].append(link("../../collections/" + entry["slug"] + "/", entry["title"]))
     related = comparisons(page, data)
     groups = defaultdict(list)
     for row in data[ROWS]:
@@ -94,8 +108,10 @@ def publish_directory(out, data):
             details += profile_context(data, row)
             if related[rid]:
                 details += "<h2>Comparisons</h2>" + " · ".join(related[rid])
-            entries.append(f'<article><h2>{link("../../resources/" + rid + "/", row["name"])}</h2>'
-                           f'<p>{esc(summary)}</p>{country(row, True)}{platforms(row, True)}{extension_hosts(data, row, True)}{lifecycle(row)}{advisory(row)}</article>')
+            if memberships[rid]:
+                details += "<h2>Collections</h2>" + " · ".join(memberships[rid])
+            resource_cards[rid] = resource_card(data, row, summary)
+            entries.append(resource_cards[rid])
             page(f"resources/{rid}/", row["name"], summary, details, (label, path), True)
         page(path, label, f"{len(rows)} entries. {about}",
              link("../../" + interactive, "Filter in the interactive catalog →") +
@@ -103,7 +119,7 @@ def publish_directory(out, data):
     page("categories/", "Categories", INTRO,
          link('../compare/', 'Comparisons →') +
          '<div class="entries">' + "".join(cards) + '</div>')
-    publish_toolkit(page, data)
+    publish_collections(page, collections, rows_by_id, resource_cards, out)
     tree.write(out / "sitemap.xml", encoding="utf-8", xml_declaration=True)
 
 
@@ -350,27 +366,41 @@ COMPARISONS = {
         ["brave", "librewolf"]),
 }
 
-TOOLKIT = {
-    "Browser selection": ("mozilla-firefox", "brave", "mullvad-browser", "tor-browser", "the-hound", "yandex-browser"),
-    "Environment and reading": ("tsurugi-linux", "truth-hounds-guide", "hackers-arise-osint"),
-    "Search services": ("brave-search", "mojeek", "marginalia", "startpage", "google-search", "bing", "yandex-search"),
-    "Extensions": ("tampermonkey", "dnslytics", "noscript", "chameleon", "localcdn", "clearurls"),
-    "Preservation": ("hunchly", "archivebox", "perma-cc"),
-}
+def mark(row, root):
+    icon = row["icon"]
+    if not icon.get("src"):
+        return f'<svg class="mark" aria-hidden="true"><use href="{root}assets/icons.svg#{esc(icon["symbol"])}"></use></svg>'
+    credit = {"venue": "Publication venue", "provider": "Provider", "host": "Host application",
+              "readme": "Project README illustration"}.get(icon.get("artwork"), "")
+    return (f'<img class="mark plate-{esc(icon.get("plate", ""))}" width="44" height="44" '
+            f'alt="{credit}" src="{root}{esc(icon["src"])}">')
 
 
-def publish_toolkit(page, data):
-    rows = {r["id"]: r for r in data[ROWS]}
-    title = "OSINT Research Toolkit"
-    slug = "osint-research-toolkit/"
-    page("collections/", "Collections", "Explore catalog resources by research task.", link(slug, title))
-    body = link("../../guide/research/osint-browsers/", "Read the browser selection guide")
-    for heading, ids in TOOLKIT.items():
-        body += f"<h2>{esc(heading)}</h2><ul>"
-        for key in ids:
-            row = rows[key]
-            ref = link("../../resources/" + key + "/", row["name"])
-            body += f'<li>{ref} — {esc(row["details"]["summary"])}{lifecycle(row)}{advisory(row)}</li>'
-        body += "</ul>"
-    page("collections/" + slug, title,
-         "Compare research environments, search providers and capture tools. Inclusion does not imply endorsement.", body)
+def resource_card(data, row, summary):
+    ref = link("../../resources/" + row["id"] + "/", row["name"])
+    return (f'<article><h2>{mark(row, "../../")}{ref}</h2>'
+            f'<p>{esc(summary)}</p>{country(row, True)}{platforms(row, True)}'
+            f'{extension_hosts(data, row, True)}{lifecycle(row)}{advisory(row)}</article>')
+
+
+def publish_collections(page, entries, rows, cards, out):
+    index = []
+    for entry in entries:
+        slug, title, ids = entry["slug"], entry["title"], entry["items"]
+        reviewed = f'<time datetime="{entry["reviewed"]}">{entry["reviewed"]}</time>'
+        count = f'{len(ids)} resources · Reviewed {reviewed}'
+        marks = "".join(mark(rows[key], "../") for key in ids[:4])
+        index.append(f'<article><div class="collection-marks">{marks}</div>'
+                     f'<h2>{link(slug + "/", title)}</h2><p>{esc(entry["description"])}</p>'
+                     f'<small>{count}</small></article>')
+        body = f'<p>{count}</p><h2>Selection criteria</h2><p>{esc(entry["criteria"])}</p>'
+        if slug == "osint-research-toolkit":
+            body += link("../../guide/research/osint-browsers/", "Read the browser selection guide")
+        for heading, members in entry.get("sections", {"Resources": ids}).items():
+            body += f'<h2>{esc(heading)}</h2><div class="entries">'
+            body += "".join(cards[key] for key in members) + "</div>"
+        page("collections/" + slug + "/", title, entry["description"], body, collection=entry)
+    page("collections/", "Collections", "Browse curated lists by task, engine and platform.",
+         link("../downloads/collections.json", "Download collection membership (JSON)") +
+         '<div class="entries">' + "".join(index) + "</div>")
+    (out / "downloads/collections.json").write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")

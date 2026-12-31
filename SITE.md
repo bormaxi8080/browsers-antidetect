@@ -240,3 +240,9 @@ The meter counts documented catalog fields among applicable fields. It excludes 
 Choose Compare on up to four cards and open Compare selected. Each column can show a documented platform edition. This narrows Editions, Engine notes and Runtime together. Other fields retain product-level scope. Different marks unequal values across columns, including gaps. Hide empty rows removes rows without recorded values. Source links point to field evidence when available. Catalog profile opens the corresponding record for context.
 
 Save set stores a named comparison in this browser. Copy link shares products, editions and filters. Names and search terms stay private. Links resolve against the current catalog. If the edition label changes, the column returns to all editions. Export the visible table to CSV or Markdown to preserve the values. Download JSON retains full records. Print / PDF uses the browser print dialog and its Save as PDF destination.
+
+## Collections and curated lists
+
+Open [Collections](https://browsers.osintech.dev/collections/) from the catalog, library or footer. Each static list has a shareable address and works without JavaScript. The project uses the same product cards for categories and lists. The review date covers selection criteria and membership. See the linked profile for the product review date.
+
+Edit `data/collections.json` to change membership. Retain published slugs and reference existing catalog IDs. Check the criteria, dates and warnings before publishing. The portal builds the sitemap, profile backlinks and JSON download. The browser test setup renders a 1200 × 630 local preview for every list.

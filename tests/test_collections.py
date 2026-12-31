@@ -1,6 +1,6 @@
 import unittest
 from datetime import date
-from scripts.collections import load_collections
+from scripts.curated_lists import load_collections
 from scripts.portal import dataset
 
 
@@ -9,7 +9,7 @@ class CollectionTests(unittest.TestCase):
     def setUpClass(cls):
         data = dataset()
         cls.rows = {r["id"]: r for r in data["records"]}
-        cls.entries = load_collections(cls.rows, date(2026,12,31))
+        cls.entries = load_collections(cls.rows, date.fromisoformat(data["history"][0]["date"]))
 
     def test_curated_lists(self):
         self.assertGreaterEqual(len(self.entries), 16)

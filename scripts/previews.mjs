@@ -25,8 +25,13 @@ try {
     await document.fonts.ready
     if (!document.fonts.check("700 36px DM")) throw Error("Missing preview font")
   })
-  for (const {id,name,group} of records) {
-    const dir = "dist/resources/" + id + "/"
+  const collections = JSON.parse(await readFile("dist/downloads/collections.json","utf8"))
+  const pages = [
+    ...records.map(r => ({id:r.id, name:r.name, group:groups[r.group], section:"resources"})),
+    ...collections.map(c => ({id:c.slug, name:c.title, group:"Collection · "+c.items.length+" resources", section:"collections"}))
+  ]
+  for (const {id,name,group,section} of pages) {
+    const dir = "dist/" + section + "/" + id + "/"
     await page.evaluate(({name,group}) => {
       const title = document.querySelector("h1")
       title.textContent = name
@@ -36,10 +41,10 @@ try {
         if (title.scrollHeight <= 335 && title.scrollWidth <= title.clientWidth) return
       }
       throw Error("Preview overflow for " + name)
-    }, {name,group:groups[group]})
+    }, {name,group})
     await page.screenshot({path:dir+"preview.png"})
     const file = dir + "index.html"
-    const url = "https://browsers.osintech.dev/resources/" + id + "/preview.png"
+    const url = "https://browsers.osintech.dev/" + section + "/" + id + "/preview.png"
     const title = name.replaceAll("&","&amp;").replaceAll('"',"&quot;").replaceAll("<","&lt;").replaceAll(">","&gt;")
     const html = (await readFile(file,"utf8"))
       .replaceAll("https://browsers.osintech.dev/assets/brand-preview.png",url)
@@ -50,7 +55,7 @@ try {
     assert.equal(html.split(url).length,3,id)
     await writeFile(file,html)
   }
-  console.log("Rendered",records.length,"profile previews")
+  console.log("Rendered",pages.length,"profile and collection previews")
 } finally {
   await browser.close()
 }
