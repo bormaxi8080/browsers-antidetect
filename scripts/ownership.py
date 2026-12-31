@@ -1,5 +1,6 @@
 """Evidence for organizations, product roles and control events."""
 import re
+from pathlib import Path
 from datetime import date
 
 from scripts.catalog import plain, read_yaml, require, source_url
@@ -20,9 +21,27 @@ def validate(data, records):
     require(isinstance(entities, dict) and entities, "Missing organizations")
     for key, org in entities.items():
         require(re.fullmatch("[a-z0-9-]+", key) and
-                set(org) == {"name", "source", "website", "links", "facts", "products"} and
+                set(org) - {"icon"} == {"name", "source", "website", "links", "facts", "products", "milestones"} and
                 plain(org["name"]) and source_url(org["source"]) and source_url(org["website"]),
                 f"Invalid organization {key}")
+        if "icon" in org:
+            allowed = {f"assets/companies/{key}.{ext}" for ext in ("ico", "png")}
+            if key == "cloudflare":
+                allowed.add("assets/marks/cloud-browsers/cloudflare-browser.png")
+            require(org["icon"] in allowed and (Path(__file__).parents[1] / "web" / org["icon"]).is_file(),
+                    f"Invalid organization icon at {key}")
+        seen = set()
+        require(isinstance(org["milestones"], list) and org["milestones"], f"Missing milestones at {key}")
+        for item in org["milestones"]:
+            require(isinstance(item, dict) and set(item) == {"date", "kind", "note", "source"} and
+                    all(plain(value) for value in item.values()) and source_url(item["source"]),
+                    f"Invalid organization milestone at {key}")
+            when = item["date"]
+            full = when + {4: "-01-01", 7: "-01"}.get(len(when), "")
+            signature = (when, item["kind"])
+            require(valid_date(full) and full <= data["reviewed"] and signature not in seen,
+                    f"Invalid organization milestone date or duplicate at {key}")
+            seen.add(signature)
         for field in ("facts", "products", "links"):
             require(isinstance(org[field], dict), f"Invalid {key} {field}")
         require(org["products"].keys() <= ids, f"Unknown product at {key}")

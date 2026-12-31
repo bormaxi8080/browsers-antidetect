@@ -69,3 +69,27 @@ class OwnershipTests(unittest.TestCase):
             self.assertIn(path.stem, self.data["entities"])
             self.assertIn(f"[{path.name}](https://", credits)
             self.assertTrue(path.read_bytes().startswith((b"\x89PNG", b"\0\0\1\0")))
+
+    def test_separate_financial_and_control_evidence(self):
+        orgs = self.data["entities"]
+        self.assertEqual([e["kind"] for e in orgs["browser-company"]["milestones"]],
+                         ["Announced terms", "Purchase accounting"])
+        self.assertEqual(orgs["alphabet"]["milestones"][0]["date"], "2025-05")
+        self.assertEqual(orgs["tor-project"]["milestones"][0]["date"], "2024")
+        self.assertFalse(next(e for e in self.edges if e["child"] == "mullvad")["events"])
+        for key, product in [("cloudflare","cloudflare-browser"), ("microsoft","playwright"),
+                             ("mozilla-corporation","facebook-container"), ("google","chrome-for-testing")]:
+            self.assertIn(product, orgs[key]["products"])
+
+    def test_invalid_milestones_and_icons(self):
+        apple = self.data["entities"]["apple"]
+        event = apple["milestones"][0]
+        for patch in [{"date":"2025-02-29"}, {"date":"2025-13"}, {"date":"2099"},
+                      {"source":"javascript:alert(1)"}, {"note":""}]:
+            apple["milestones"] = [dict(event, **patch)]
+            self.invalid()
+        apple["milestones"] = [event, event]
+        self.invalid()
+        apple["milestones"] = [event]
+        apple["icon"] = "assets/companies/../app-192.png"
+        self.invalid()

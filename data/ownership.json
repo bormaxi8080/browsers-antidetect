@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-30",
+  "reviewed": "2026-12-31",
   "entities": {
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -20,7 +20,15 @@
         ]
       },
       "products": {},
-      "links": {}
+      "links": {},
+      "milestones": [
+        {
+          "date": "2025-05",
+          "kind": "Debt issuance",
+          "note": "Alphabet issued fixed-rate senior unsecured notes in two currencies, USD 5 billion and EUR 6.75 billion. The totals cover the issuer as a whole.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000344/goog014907-ars.pdf"
+        }
+      ]
     },
     "google": {
       "name": "Google LLC",
@@ -40,13 +48,34 @@
         "google-chrome": [
           "Publisher",
           "https://www.google.com/chrome/"
+        ],
+        "chrome-for-testing": [
+          "Chrome team · test builds",
+          "https://developer.chrome.com/blog/chrome-for-testing"
+        ],
+        "chrome-versionhistory-api": [
+          "Chrome team · service documentation",
+          "https://developer.chrome.com/docs/web-platform/versionhistory/reference"
+        ],
+        "chrome-for-testing-data": [
+          "Chrome team · build data",
+          "https://github.com/GoogleChromeLabs/chrome-for-testing"
         ]
       },
       "links": {
         "Privacy": "https://policies.google.com/privacy",
         "US terms": "https://policies.google.com/terms?hl=en-US",
         "GitHub": "https://github.com/google"
-      }
+      },
+      "icon": "assets/companies/google.ico",
+      "milestones": [
+        {
+          "date": "2017-09",
+          "kind": "Legal form",
+          "note": "Google Inc. converted to a limited liability company, Google LLC. Alphabet reports the conversion separately from the 2015 holding company reorganization.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+        }
+      ]
     },
     "apple": {
       "name": "Apple Inc.",
@@ -76,7 +105,16 @@
         "Privacy": "https://www.apple.com/legal/privacy/en-ww/",
         "Site terms": "https://www.apple.com/legal/internet-services/terms/site.html",
         "GitHub": "https://github.com/apple"
-      }
+      },
+      "icon": "assets/companies/apple.ico",
+      "milestones": [
+        {
+          "date": "2007-01-09",
+          "kind": "Legal name",
+          "note": "Apple Computer, Inc. amended its articles to become Apple Inc.",
+          "source": "https://www.sec.gov/Archives/edgar/data/320193/000110465907001648/a07-1512_18k.htm"
+        }
+      ]
     },
     "microsoft": {
       "name": "Microsoft Corporation",
@@ -108,13 +146,34 @@
         "bing": [
           "Publisher",
           "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+        ],
+        "playwright": [
+          "Microsoft repository host organization",
+          "https://github.com/microsoft/playwright"
+        ],
+        "playwright-python": [
+          "Microsoft repository host organization",
+          "https://github.com/microsoft/playwright-python"
+        ],
+        "microsoft-playwright-mcp": [
+          "Microsoft repository host organization",
+          "https://github.com/microsoft/playwright-mcp"
         ]
       },
       "links": {
         "Privacy": "https://privacy.microsoft.com/en-us/privacystatement",
         "Services agreement": "https://www.microsoft.com/en-us/servicesagreement",
         "GitHub": "https://github.com/microsoft"
-      }
+      },
+      "icon": "assets/companies/microsoft.ico",
+      "milestones": [
+        {
+          "date": "2016-12-08",
+          "kind": "Acquisition",
+          "note": "Microsoft completed its acquisition of LinkedIn Corporation. LinkedIn remained a separate subsidiary.",
+          "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+        }
+      ]
     },
     "atlassian": {
       "name": "Atlassian Corporation",
@@ -139,7 +198,28 @@
         "Privacy": "https://www.atlassian.com/legal/privacy-policy",
         "Customer agreement": "https://www.atlassian.com/legal/atlassian-customer-agreement",
         "GitHub": "https://github.com/atlassian"
-      }
+      },
+      "icon": "assets/companies/atlassian.ico",
+      "milestones": [
+        {
+          "date": "2022-09-30",
+          "kind": "Jurisdiction",
+          "note": "A UK court scheme put Delaware-incorporated Atlassian Corporation above UK-based Atlassian Corporation Plc. The change concerned the holding company.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650372/000119312522256215/d583064dex991.htm"
+        },
+        {
+          "date": "2025-09-04",
+          "kind": "Announced terms",
+          "note": "Atlassian announced about USD 610 million in cash including the target’s cash balance, subject to adjustments.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037225000040/ex991pressrelease.htm"
+        },
+        {
+          "date": "2025-10-20",
+          "kind": "Purchase accounting",
+          "note": "Atlassian reported USD 488.3 million for The Browser Company in its March 2026 quarterly filing. This comprised USD 481.5 million in cash and USD 6.8 million in existing shares settled without cash.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000027/team-20260331.htm"
+        }
+      ]
     },
     "browser-company": {
       "name": "The Browser Company of New York Inc.",
@@ -165,7 +245,22 @@
         "Dia terms": "https://www.diabrowser.com/termsofuse",
         "Arc privacy": "https://arc.net/privacy",
         "GitHub": "https://github.com/thebrowsercompany"
-      }
+      },
+      "icon": "assets/companies/browser-company.png",
+      "milestones": [
+        {
+          "date": "2025-09-04",
+          "kind": "Announced terms",
+          "note": "Atlassian announced about USD 610 million in cash including the target’s cash balance, subject to adjustments.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037225000040/ex991pressrelease.htm"
+        },
+        {
+          "date": "2025-10-20",
+          "kind": "Purchase accounting",
+          "note": "Atlassian reported USD 488.3 million for The Browser Company in its March 2026 quarterly filing. This comprised USD 481.5 million in cash and USD 6.8 million in existing shares settled without cash.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000027/team-20260331.htm"
+        }
+      ]
     },
     "mozilla-foundation": {
       "name": "Mozilla Foundation",
@@ -182,7 +277,16 @@
         ]
       },
       "products": {},
-      "links": {}
+      "links": {},
+      "icon": "assets/companies/mozilla-foundation.png",
+      "milestones": [
+        {
+          "date": "2024",
+          "kind": "Consolidated revenue",
+          "note": "Mozilla Foundation and subsidiaries reported USD 498.218 million in royalties for 2024. The consolidated figure does not isolate Firefox or any one payer.",
+          "source": "https://stateof.mozilla.org/pdf/Mozilla%20Fdn%202024%20-%20AuditedFinancials.pdf#page=6"
+        }
+      ]
     },
     "mozilla-corporation": {
       "name": "Mozilla Corporation",
@@ -198,13 +302,38 @@
         "mozilla-firefox": [
           "Developer with community contributors",
           "https://www-archive.mozilla.org/press/mozilla-2005-08-03.html"
+        ],
+        "firefox-developer-edition": [
+          "Firefox product family",
+          "https://www.firefox.com/en-US/channel/desktop/developer/"
+        ],
+        "firefox-focus": [
+          "Firefox product family",
+          "https://www.firefox.com/en-US/mobile/focus/"
+        ],
+        "multi-account-containers": [
+          "Mozilla project repository · extension",
+          "https://github.com/mozilla/multi-account-containers"
+        ],
+        "facebook-container": [
+          "Mozilla project repository · extension",
+          "https://github.com/mozilla/contain-facebook"
         ]
       },
       "links": {
         "Firefox terms": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
         "Firefox privacy": "https://www.mozilla.org/en-US/privacy/firefox/",
         "GitHub": "https://github.com/mozilla"
-      }
+      },
+      "icon": "assets/companies/mozilla-corporation.png",
+      "milestones": [
+        {
+          "date": "2005-08",
+          "kind": "Legal form",
+          "note": "Mozilla established a taxable, wholly owned subsidiary to serve its nonprofit parent’s public benefit goals.",
+          "source": "https://www.mozilla.org/en-US/foundation/moco/"
+        }
+      ]
     },
     "tor-project": {
       "name": "The Tor Project, Inc.",
@@ -226,15 +355,42 @@
           "https://support.torproject.org/mullvad-browser/faqs/what-is-mullvad-browser/"
         ]
       },
-      "links": {}
+      "links": {},
+      "milestones": [
+        {
+          "date": "2024",
+          "kind": "Fundraising",
+          "note": "The Tor Project reported USD 816,141.70 for the year-end campaign, supported by a USD 300,000 matching challenge from Power Up Privacy. This is a campaign total.",
+          "source": "https://newsletter.torproject.org/archive/2025-03-03-march-2025-tor-news/"
+        }
+      ]
     },
     "amagicom": {
       "name": "Amagicom AB",
       "website": "https://mullvad.net/en/about",
       "source": "https://mullvad.net/en/about",
-      "facts": {},
+      "facts": {
+        "Ownership disclosure": [
+          "Mullvad identifies founders Fredrik Strömberg and Daniel Berntsson as the owners. Individual stakes are unspecified.",
+          "https://mullvad.net/en/about"
+        ]
+      },
       "products": {},
-      "links": {}
+      "links": {},
+      "milestones": [
+        {
+          "date": "2020-02-03",
+          "kind": "Subsidiary",
+          "note": "Amagicom AB disclosed full ownership of Mullvad VPN AB. The announcement does not date the incorporation of the subsidiary.",
+          "source": "https://mullvad.net/en/blog/doing-corporate-shuffle"
+        },
+        {
+          "date": "2020-03-01",
+          "kind": "Operations",
+          "note": "Announced effective date for moving VPN operations from Amagicom AB to Mullvad VPN AB. This date concerns the VPN service.",
+          "source": "https://mullvad.net/en/blog/doing-corporate-shuffle"
+        }
+      ]
     },
     "mullvad": {
       "name": "Mullvad VPN AB",
@@ -260,7 +416,45 @@
         "VPN privacy": "https://mullvad.net/en/help/privacy-policy",
         "VPN terms": "https://mullvad.net/en/help/terms-service",
         "GitHub": "https://github.com/mullvad"
-      }
+      },
+      "milestones": [
+        {
+          "date": "2020-02-03",
+          "kind": "Subsidiary",
+          "note": "Amagicom AB disclosed full ownership of Mullvad VPN AB. The announcement does not date the incorporation of the subsidiary.",
+          "source": "https://mullvad.net/en/blog/doing-corporate-shuffle"
+        },
+        {
+          "date": "2020-03-01",
+          "kind": "Operations",
+          "note": "Announced effective date for moving VPN operations from Amagicom AB to Mullvad VPN AB. This date concerns the VPN service.",
+          "source": "https://mullvad.net/en/blog/doing-corporate-shuffle"
+        }
+      ]
+    },
+    "cloudflare": {
+      "name": "Cloudflare, Inc.",
+      "website": "https://www.cloudflare.com/",
+      "source": "https://www.cloudflare.com/privacypolicy/",
+      "facts": {},
+      "products": {
+        "cloudflare-browser": [
+          "Infrastructure provider · Browser Run, formerly Browser Rendering",
+          "https://developers.cloudflare.com/browser-run/"
+        ]
+      },
+      "links": {
+        "GitHub": "https://github.com/cloudflare"
+      },
+      "icon": "assets/marks/cloud-browsers/cloudflare-browser.png",
+      "milestones": [
+        {
+          "date": "2019-09-12",
+          "kind": "IPO pricing",
+          "note": "Cloudflare announced an offer of 35 million Class A shares at USD 15 each before any underwriter option.",
+          "source": "https://www.cloudflare.com/en-au/press/press-releases/2019/cloudflare-announces-pricing-of-initial-public-offering/"
+        }
+      ]
     }
   },
   "relationships": [
