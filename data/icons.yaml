@@ -264,9 +264,9 @@ logos:
     usage: identification
   min:
     format: png
-    source: "https://raw.githubusercontent.com/minbrowser/min/6a5db58a4dac8b195c48791c697b674572270c21/icons/icon256.png"
-    reviewed: "2026-12-16"
-    sha256: 749fefc90a01483a805ff08798e98d97a3cb337f5af6fc78591bc7fdd239235b
+    source: "https://minbrowser.org/splash/logo.png"
+    reviewed: "2026-12-31"
+    sha256: 02e16ba97be4ac360099a0e4ce603969ce6df8d42cb0a76a6fc81792b7d609a7
     usage: identification
   mullvad-browser:
     format: png

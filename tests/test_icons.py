@@ -261,6 +261,9 @@ class IconTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing local file"):
             icons.check_logo("missing", self.registry["logos"]["brave"], icons.MARKS / "absent.png")
 
+    def test_min_site_mark(self):
+        self.assertEqual(self.registry["logos"]["min"]["source"], "https://minbrowser.org/splash/logo.png")
+
     def test_profile_vector_marks(self):
         for key in ("onion-browser", "vieb", "brave", "waterfox", "qutebrowser"):
             self.assertEqual(self.registry["logos"][key]["format"], "svg")
