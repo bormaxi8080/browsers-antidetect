@@ -1,3 +1,5 @@
+import {legacy, openWorkspace, transaction, validate, filters as queryFields} from "./workspace.js"
+import {bindWorkspace, workspaceView} from "./workspace-view.js"
 import {editions, permalink, rowState, matrixFile} from "./compare.js"
 import {ecosystem, relations, organizationLinks} from "./ecosystem.js"
 import {publicationSearch, matchingPlans, useCases, documentation, labels, escapeHtml as h, link, select, sectionsFor, facets, options, comparison, asCSV, editionMatch} from "./catalog.js"
@@ -25,6 +27,34 @@ function notify(message) {
   timer = setTimeout(() => $("#toast").textContent = "", 2400)
 }
 let db, sections, connections, route, params, index, saved
+let store, workspace
+const privateView = {editor:"",group:"",query:null}
+function applyWorkspace(data) {
+  workspace = data
+  saved = new Set(data.favorites.filter(id=>index.has(id)))
+}
+async function updateWorkspace(edit,mode="edit") {
+  try {
+    if (store) applyWorkspace(await transaction(store,edit,mode))
+    else {
+      if (mode !== "edit") throw Error()
+      const draft = structuredClone(workspace)
+      edit(draft)
+      applyWorkspace(validate(draft))
+    }
+    return true
+  } catch {
+    notify(mode === "restore" ? "No recovery snapshot available" : "Update failed. Check duplicates, size and browser storage.")
+    return false
+  }
+}
+function recordComparison() {
+  if (chosen().length < 2) return
+  const url = permalink(selection(),params)
+  if (workspace.history[0]?.url === url) return
+  const at = Date.now()
+  updateWorkspace(d=>{d.history = [{url,at},...d.history.filter(c=>c.url!==url)].slice(0,50)})
+}
 let dark = read("dark", matchMedia("(prefers-color-scheme: dark)").matches) === true
 document.documentElement.dataset.theme = dark ? "dark" : "light"
 const pageSize = 12
@@ -110,6 +140,7 @@ function sidebar() {
     <select id="group" aria-label="Category">${entries.map(([key,n]) => `<option value="${key}" ${params.group === key ? "selected" : ""}>${groupLabel(key)} (${n})</option>`).join("")}</select>${icon("chevron-down")}</label>
     <h2 class="small">Categories</h2><nav aria-label="Categories">${categories}</nav>
     <a class="aside-link" href="${h(go({saved: params.saved ? "" : "1"}))}">${icon("bookmark")}Saved${count(saved.size)}</a>
+    <a class="aside-link" href="#workspace">${icon("bookmark")}Workspace</a>
     <a class="aside-link" href="collections/">${icon("layout-grid")}Collections</a>
     <a class="aside-link" href="#pricing">${icon("list")}Pricing &amp; access</a>
     <a class="aside-link" href="#downloads">${icon("download")}Download data</a></aside>`
@@ -229,6 +260,8 @@ function results() {
       ${exportMenu()}</div>
     </div>
     <a class="pricing-mobile" href="#pricing">Pricing &amp; access ${icon("arrow-right")}</a>
+    ${params.saved ? '<a class="box" href="#workspace">Open personal workspace</a>' : ""}
+    ${queryFields.some(k=>params[k]) ? '<button class="box" data-ws="catalog-query">Save search to workspace</button>' : ""}
     ${browseByUseCase()}
     ${active.length ? `<div class="chips">${active.map(k => `<a href="${h(go({[k]:""}))}">${facets[k] || (k === "evidence" ? "Unconfirmed editions" : "Since")} · ${h(facetLabel(k,params[k]))} ${icon("x")}</a>`).join("")}<button data-act="clear">Clear all</button></div>` : ""}
     ${chosen().length ? `<a class="hits" href="${h(toCompare())}">Compare selected (${chosen().length}) ${icon("arrow-right")}</a>` : ""}
@@ -475,7 +508,7 @@ function detail(r) {
     ${r.github && r.github !== r.website ? ext(r.github,"GitHub") : ""}
     ${d.releases && d.releases !== r.website ? ext(d.releases,"Releases") : ""}${documentation(r) ? ext(documentation(r),"Documentation") : ""}${["GitLab","Privacy notice"].map(k => facts[k] ? ext(facts[k].source,k) : "").join("")}
     ${ext(r.guide,"Read the guide")}
-    <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-act="share">${icon("link")}Copy link</button></div>
+    <a href="resources/${h(r.id)}/">Profile</a> ${compareButton(r)}<button data-ws="edit" data-id="${r.id}">Notes &amp; lists</button><button data-act="share">${icon("link")}Copy link</button></div>
     <nav class="links profile-sections" aria-label="Profile sections">${Object.keys(sections).filter(k => sections[k]).map(k =>
       `<a href="${h(link("resource/"+r.id,{...params,section:k === "overview" ? "" : k}))}"
       ${current === k ? 'aria-current="page"' : ""}>${k[0].toUpperCase()+k.slice(1)}</a>`).join("")}</nav>
@@ -761,6 +794,9 @@ function render() {
   params = Object.fromEntries(new URLSearchParams(search))
   header()
   if (route === "catalog") $("#main").innerHTML = hero() + `<div id="results" class="wrap layout">${results()}</div>`
+  else if (route === "workspace") $("#main").innerHTML = workspaceView({
+    data:workspace,index,mark,save,available:!!store,...privateView
+  })
   else if (route === "library") $("#main").innerHTML = `<section class="wrap inner">${back()}<h1>Research library</h1>
     <p><a href="collections/">Browse curated collections →</a></p>
     <p><a href="guide/research/glossary/">Browser glossary</a> · ${ext("guide/research/bibliography/","Annotated bibliography")} · ${ext("guide/research/reading-list/","Reading list")}</p>
@@ -775,6 +811,7 @@ function render() {
   else if (route === "compare") {
     $("#main").innerHTML = comparePage()
     comparisonTable()
+    recordComparison()
   }
   else if (route === "changes") $("#main").innerHTML = changesPage()
   else if (route === "pricing") $("#main").innerHTML = pricingPage()
@@ -1030,9 +1067,7 @@ function qualityPage() {
 }
 
 function comparisonSets() {
-  const items = read("comparisons", [])
-  return Array.isArray(items) ? items.filter(item => typeof item?.name === "string" &&
-    typeof item.url === "string" && item.url.startsWith("#compare?ids=")) : []
+  return workspace.comparisons
 }
 
 function comparisonTools(rows) {
@@ -1164,7 +1199,7 @@ function comparePage() {
 }
 
 function setup() {
-  document.addEventListener("submit", e => {
+  document.addEventListener("submit", async e => {
     if (e.target.id === "save-set") {
       e.preventDefault()
       const input = e.target.querySelector("input")
@@ -1172,8 +1207,8 @@ function setup() {
       if (!name) return notify("Enter a name")
       const sets = comparisonSets()
       if (sets.some(s => s.name === name)) return notify("Choose another name")
-      sets.push({name,url:permalink(selection(),params)})
-      persist("comparisons",sets)
+      const url = permalink(selection(),params)
+      if (!await updateWorkspace(d=>d.comparisons.push({name,url}))) return
       render()
       if (comparisonSets().some(s => s.name === name)) notify("Comparison saved on this device")
       return
@@ -1283,7 +1318,8 @@ function setup() {
     if (act === "matrix") downloadMatrix(id)
     if (act === "print") window.print()
     if (act === "forget") {
-      persist("comparisons",comparisonSets().filter((_,i) => i !== Number(id)))
+      const name = comparisonSets()[id].name
+      if (!await updateWorkspace(d=>{d.comparisons=d.comparisons.filter(c=>c.name!==name)})) return
       render()
     }
     if (act === "compare") {
@@ -1299,13 +1335,14 @@ function setup() {
       $(`[data-act="compare:${id}"]`)?.focus({preventScroll:true})
     }
     if (act === "save") {
-      if (saved.has(id)) saved.delete(id)
-      else saved.add(id)
-      persist("saved", [...saved])
+      const remove = saved.has(id)
+      if (!await updateWorkspace(d=>{
+        d.favorites = remove ? d.favorites.filter(i=>i!==id) : [...new Set([...d.favorites,id])]
+      })) return
       render()
       const focusTarget = $(`[data-act="save:${id}"]`) || $("#main")
       focusTarget.focus({preventScroll:true})
-      notify(saved.has(id) ? "Saved on this device" : "Removed from saved")
+      notify(!store ? "Temporary change. Storage unavailable." : saved.has(id) ? "Saved on this device" : "Removed from saved")
     }
     if (act === "share") {
       try { await navigator.clipboard.writeText(route === "compare" ?
@@ -1328,8 +1365,19 @@ async function load(url) {
 async function start() {
   ;[db, sections, connections] = await Promise.all([load("downloads/catalog.json"),load("sections.json"),load("ecosystem.json")])
   index = new Map(db.records.map(r => [r.id, r]))
-  const previous = read("saved", [])
-  saved = new Set(Array.isArray(previous) ? previous.filter(id => index.has(id)) : [])
+  const seed = legacy(read("saved",[]),read("comparisons",[]))
+  try {
+    store = await openWorkspace(seed)
+    applyWorkspace(await transaction(store))
+    try {
+      localStorage.removeItem(key+"saved")
+      localStorage.removeItem(key+"comparisons")
+    } catch { /* Browser blocks legacy storage. */ }
+  } catch {
+    store = null
+    applyWorkspace(seed)
+  }
+  bindWorkspace({get:()=>workspace,update:updateWorkspace,render,state:privateView,notify,catalog:()=>params})
   setup()
   render()
 }

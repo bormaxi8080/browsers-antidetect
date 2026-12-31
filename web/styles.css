@@ -537,3 +537,22 @@ main.directory dd {margin:0;font-weight:600}
 .collection-marks .mark{width:34px;height:34px}
 .directory article small{display:block;margin-top:14px;color:var(--dim)}
 .directory article svg.mark{fill:none;stroke:currentColor;stroke-width:1.7}
+
+.workspace{max-width:900px;padding-block:36px;overflow-wrap:anywhere}
+.workspace form,.ws-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;margin-block:14px}
+.workspace h2{margin-top:28px}
+.workspace form h2{margin-top:0}
+.workspace label{display:grid;gap:6px;margin-bottom:14px;font-weight:600}
+.workspace :is(input,select,textarea){width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;padding:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:400}
+.workspace textarea{min-height:110px;resize:vertical}
+.ws-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}
+.ws-item>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ws-item strong{flex:1}
+.ws-item p{white-space:pre-wrap}
+.ws-item small{color:var(--dim)}
+.ws-results{max-height:280px;overflow:auto}
+.workspace .box{margin:4px 0}
+.workspace [data-ws=run]{color:var(--green);text-decoration:underline;overflow-wrap:anywhere;max-width:100%}
+
+.workspace select{appearance:auto;field-sizing:fixed;max-width:none;height:auto}
+.workspace label{grid-template-columns:minmax(0,1fr)}

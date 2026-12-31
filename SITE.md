@@ -246,3 +246,15 @@ Save set stores a named comparison in this browser. Copy link shares products, e
 Open [Collections](https://browsers.osintech.dev/collections/) from the catalog, library or footer. Each static list has a shareable address and works without JavaScript. The project uses the same product cards for categories and lists. The review date covers selection criteria and membership. See the linked profile for the product review date.
 
 Edit `data/collections.json` to change membership. Retain published slugs and reference existing catalog IDs. Check the criteria, dates and warnings before publishing. The portal builds the sitemap, profile backlinks and JSON download. The browser test setup renders a 1200 × 630 local preview for every list.
+
+## Personal workspace
+
+Choose Notes & lists on a product or open [Workspace](https://browsers.osintech.dev/#workspace). Enter collection names and tags separated by commas. Filter My resources by collection, tag, favorite or reading status. Entries missing from a later catalog remain under Unavailable with their original IDs.
+
+Use Private searches for queries that should stay out of the address bar. Save search to workspace captures existing catalog filters. Ordinary catalog searches and links to public comparisons still use URL fragments. Opening a comparison exposes its selected products and edition settings. Private names and notes stay local. History keeps the 50 most recent distinct comparisons with at least two products.
+
+The interactive app loads no analytics script. Static guide and directory pages retain their existing analytics. IndexedDB belongs to the current site and browser profile. People with access to that profile can read the workspace. There is no account or server copy. Export before clearing site data, using private browsing or changing domains. If storage is blocked, edits last only until reload.
+
+### Backups
+
+Export backup creates an unencrypted JSON file. Keep it private. Import accepts a schema 1 file of at most 5 MiB. Exact duplicates collapse. Conflicting IDs or names, unsupported fields and malformed comparison links fail validation. Confirming a valid import replaces the current workspace in one transaction. Restore previous workspace swaps the current and previous copies. The next import replaces that recovery copy. Export separately to preserve older versions.

@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.5.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.5.0) · 2026-12-31
+
+- Organize favorites, private collections, reading lists, notes and tags in [Personal workspace](https://browsers.osintech.dev/#workspace). Run saved searches locally and review comparison history.
+- Migrate favorites and named comparisons to IndexedDB. Validate JSON backups, retain missing IDs and support rollback after import. Keep analytics out of the interactive app.
+- Use the original Min project website image and retain the 2.4.0 database snapshot.
+
 ## [2.4.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.4.0) · 2026-12-31
 
 - Publish [15 new curated collections](https://browsers.osintech.dev/collections/) and preserve the existing OSINT Research Toolkit. Include criteria, review dates, individual social previews and canonical profile links.

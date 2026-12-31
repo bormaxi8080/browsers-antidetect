@@ -159,6 +159,7 @@ def publish(out, data):
     snapshots = {"1.99.0": baseline, **{v: dict(baseline, version=v) for v in ("2.0.0", "2.1.0")}}
     snapshots["2.2.0"] = json.loads((ARCHIVE / "2.2.0.json").read_text())
     snapshots["2.3.0"] = dict(snapshots["2.2.0"], version="2.3.0")
+    snapshots["2.4.0"] = dict(snapshots["2.2.0"], version="2.4.0")
     if version in snapshots:
         require(catalog == snapshots[version], "Frozen product snapshot changed")
     snapshots[version] = catalog
