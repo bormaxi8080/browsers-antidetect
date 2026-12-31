@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.2.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.2.0) · 2026-12-31
+
+- Extend dated product background to all 100 standalone browsers. Separate organization history, store sellers, product names, jurisdiction and repository scope.
+- Show catalog field coverage, link GitLab projects and privacy notices, and surface dated GitHub tags in Releases. Add 12 US iOS download offers and original Onion Browser and Vieb vector artwork.
+- Preserve the 2.1 database snapshot alongside the new records.
+
 ## [2.1.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.1.0) · 2026-12-30
 
 - Publish the [Research Dashboard](https://browsers.osintech.dev/#research) and [register](https://browsers.osintech.dev/downloads/backlog.json). Link 320 products to outstanding tasks. Separate documentary research, controlled tests and development. A pending question does not establish a finding.

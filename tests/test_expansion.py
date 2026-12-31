@@ -26,7 +26,8 @@ class ExpansionTests(unittest.TestCase):
                     "coc-coc", "naver-whale", "opera-mini", "dolphin-browser", "puffin"):
             with self.subTest(browser=key):
                 row = self.rows[key]
-                self.assertEqual(row["icon"]["src"], f"assets/marks/browsers/{key}.png")
+                extension = "svg" if key == "vieb" else "png"
+                self.assertEqual(row["icon"]["src"], f"assets/marks/browsers/{key}.{extension}")
                 self.assertIn(row["fieldSources"]["variants"], row["details"]["sources"])
         self.assertEqual(self.rows["island"]["engine"], "Blink via Chromium")
         self.assertEqual(self.rows["camino"]["status"], "retired")

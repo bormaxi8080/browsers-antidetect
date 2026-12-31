@@ -13,6 +13,20 @@
       "scope": "Consumer browser download and use",
       "source": "https://support.google.com/chrome/answer/16738344",
       "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/google-chrome/id535886823",
+      "reviewed": "2026-12-31"
     }
   ],
   "mozilla-firefox": [
@@ -30,6 +44,20 @@
       "accountSource": "https://www.mozilla.org/en-GB/privacy/faq/",
       "source": "https://www.mozilla.org/en-US/firefox/faq/",
       "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/firefox-fast-private-browser/id989804926",
+      "reviewed": "2026-12-31"
     }
   ],
   "brave": [
@@ -46,6 +74,20 @@
       "scope": "Base browser, excluding paid services",
       "source": "https://brave.com/",
       "reviewed": "2026-12-30"
+    },
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/brave-browser-search-engine/id1052879175?platform=ipad",
+      "reviewed": "2026-12-31"
     }
   ],
   "waterfox": [
@@ -676,6 +718,150 @@
       "scope": "100 snapshots per month without a trial deadline",
       "source": "https://screenshotlayer.com/product",
       "reviewed": "2026-12-30"
+    }
+  ],
+  "duckduckgo": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/duckduckgo-optional-duck-ai/id663592361",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "epic-privacy-browser": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "firefox-focus": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/firefox-focus-privacy-browser/id1055677337",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "lunascape": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/lunascape-browser/id380065805",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "microsoft-edge": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/microsoft-edge/id1288723196",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "onion-browser": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/onion-browser/id519296448",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "opera": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/opera-browser-with-vpn/id1411869974",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "uc-browser": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Freemium",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/uc-browser/id1048518592",
+      "reviewed": "2026-12-31"
+    }
+  ],
+  "yandex-browser": [
+    {
+      "edition": "US App Store · iOS download",
+      "pricing": "Free",
+      "billing": "No charge",
+      "deployment": "Local",
+      "account": null,
+      "card": null,
+      "amount": "0",
+      "currency": null,
+      "unit": null,
+      "scope": "Free installation only. Check separate purchases and service limits.",
+      "source": "https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?platform=ipad",
+      "reviewed": "2026-12-31"
     }
   ]
 }

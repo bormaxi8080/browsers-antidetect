@@ -177,3 +177,7 @@ Read the `citation` object in [product JSON](https://browsers.osintech.dev/api/v
 Each task includes a permanent `id`, plain-text `title`, `section`, work `kind`, editorial `priority`, `status`, `products`, optional revisit date (null when unset) and a one-based `line` in the corresponding release tag's TODO.md. Resolve links against that tag. A task can span multiple products or have no confirmed match. Do not count product links as separate questions.
 
 `pending` and `byKind` exclude closed items. `byStatus` counts all registered items, including closures since tracking began. `linkedProducts` counts distinct products with pending work. The `trend` array lists documented field counts and resource totals from available release reports in version order. An empty status bucket can be omitted.
+
+## Profile facts in 2.2
+
+Read each optional `profileFacts` entry as a unit with `value`, `scope`, `source` and `reviewed`. Preserve unfamiliar keys. Organization founding year and Launch year describe different events. Store seller refers to a regional listing. Headquarters and publisher addresses do not establish jurisdiction. Repository license covers only the indicated repository. Release tag captures the GitHub latest pointer at review, including historical or preview tags. Use the release tracker for channel-specific observations.

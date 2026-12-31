@@ -230,3 +230,7 @@ Open the [dashboard](https://browsers.osintech.dev/#research) from Library or Da
 Four research filters can be combined with existing catalog filters. Needs research requires an explicit pending task link. Missing metadata means at least one Unknown field. Missing artwork means the card uses a topic symbol. Unverified evidence means at least one populated field lacks a dedicated citation. Groups can overlap. Product review dates refer to the record, not the question.
 
 Verified coverage divides Verified fields by all applicable fields. The six-release chart measures documented values and includes those without field-level citations. Counts may rise when products are added. Historical task counts before 2.1 are unavailable. See the [editorial rules](TODO.md#research-register) for priorities and the [export contract](API.md#editorial-research-register).
+
+## Reading a product profile
+
+The meter counts documented catalog fields among applicable fields. It excludes optional background facts and does not measure safety. Open [Falkon](https://browsers.osintech.dev/#resource/falkon) for name history and [Vieb](https://browsers.osintech.dev/#resource/vieb?section=releases) for a dated tag. Check the scope before comparing editions. A free download can include purchases, and store sellers can vary by country.

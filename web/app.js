@@ -446,8 +446,9 @@ function detail(r) {
   if (d.hostApp) tech.push(...fields.filter(([label,v]) => v && relatedFields(["implementation","userAgent","miniApps","externalBrowser","verifiedVersion"]).includes(label)))
   const history = (db.changes || []).filter(s => s.changes[r.id])
   const facts = r.profileFacts || {}
+  const channels = (connections.releases || []).filter(item => item.product === r.id)
   const sections = {overview:true,technical:tech.length || d.variants || r.extensionPackages || r.automationConfigs,privacy:facts["Privacy notice"] || r.privacyEvidence?.length || d.advisory || fields.some(([label,v]) => v && privacyFields.includes(label)),
-    pricing:r.access?.length, releases:facts["Release tag"] || d.releases || d.channels,research:r.citation,sources:true,history:history.length}
+    pricing:r.access?.length, releases:channels.length || facts["Release tag"] || d.releases || d.channels,research:r.citation,sources:true,history:history.length}
   const current = Object.hasOwn(sections,params.section) && sections[params.section] ? params.section : "overview"
   const show = name => current === "overview" || current === name
   const visible = current === "overview" ? fields : current === "technical" ? tech :
@@ -485,6 +486,10 @@ function detail(r) {
     ${show("technical") && r.automationConfigs ? automationPanel(r) : ""}
     ${show("technical") && r.extensionPackages ? packagePanel(r) : ""}
     ${show("pricing") ? accessPanel(r) : ""}
+    ${current === "releases" && channels.length ? `<section aria-label="Channel observations">
+      <h2>Channel observations</h2><ul>${channels.map(item => `<li>${ext(item.source,item.label)}
+      <strong>${h(item.version)}</strong> · Checked ${h(item.checked)}${item.stale ? " · Recheck due" : ""}</li>`).join("")}</ul>
+      </section>` : ""}
     ${show("sources") ? identity(r) : current === "releases" ? identity(r,"Release tag") :
       current === "privacy" ? identity(r,"Privacy notice") : ""}
     ${show("technical") && d.variants ? `<h2>Documented editions</h2>${d.variants.map(v =>

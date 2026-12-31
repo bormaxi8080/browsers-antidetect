@@ -16,6 +16,22 @@ class ProductProfiles(unittest.TestCase):
         with self.assertRaises(ValueError):
             profiles.validate({"x":{"Launch year":fact}}, {"x"}, date(2026,1,1))
 
+    def test_browser_profiles_and_scoped_evidence(self):
+        browsers = [r for r in self.rows.values() if r["group"] == "browsers"]
+        self.assertGreaterEqual(len(browsers), 100)
+        self.assertTrue(all(r["profileFacts"] for r in browsers))
+        def facts(key):
+            return self.rows[key]["profileFacts"]
+        self.assertEqual(facts("falkon")["Former name"]["value"], "QupZilla")
+        self.assertIn("Wyoming", facts("helium")["Jurisdiction"]["value"])
+        self.assertIn("Phoebe", facts("lunascape")["Release tag"]["scope"])
+        self.assertNotIn("Release tag", facts("firefox-focus"))
+        self.assertIn("Retirement year", facts("ghostery-browser"))
+        seller = facts("yandex-browser")["Store seller"]
+        self.assertIn("US App Store", seller["scope"])
+        self.assertTrue(any(p["source"] == seller["source"] and p["amount"] == "0"
+                            for p in self.rows["yandex-browser"]["access"]))
+
     def test_role_and_edition_boundaries(self):
         firefox = self.rows["mozilla-firefox"]["profileFacts"]
         self.assertEqual(firefox["Parent company"]["value"], "Mozilla Foundation")

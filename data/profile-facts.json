@@ -1,4 +1,48 @@
 {
+  "360-extreme-browser": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "360 privacy office, Beijing · publisher address",
+      "source": "https://browser.360.cn/mac/userx_privacy.html",
+      "value": "China"
+    }
+  },
+  "360-secure-browser": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "360 privacy office, Beijing · publisher address",
+      "source": "https://browser.360.cn/mac/userx_privacy.html",
+      "value": "China"
+    }
+  },
+  "amigo": {
+    "Project origin": {
+      "reviewed": "2026-12-29",
+      "scope": "Mail.ru Group · project origin",
+      "source": "https://hi-tech.mail.ru/news/38926-amigo-vse/",
+      "value": "Russia"
+    }
+  },
+  "angelfish": {
+    "GitLab": {
+      "reviewed": "2026-12-31",
+      "scope": "Project repository",
+      "source": "https://invent.kde.org/network/angelfish",
+      "value": "Angelfish"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "KDE mirror. See KDE Invent for the upstream project.",
+      "source": "https://github.com/KDE/angelfish",
+      "value": "KDE/angelfish"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "KDE mirror. See KDE Invent for the upstream project.. Applies to repository materials only.",
+      "source": "https://github.com/KDE/angelfish",
+      "value": "GPL-2.0-or-later"
+    }
+  },
   "apify": {
     "Jurisdiction": {
       "reviewed": "2026-12-29",
@@ -25,9 +69,27 @@
       "scope": "Safari 1.0 for Mac",
       "source": "https://www.apple.com/newsroom/2003/06/23Apple-Releases-Safari-1-0/",
       "value": "2003"
+    },
+    "Organization founding year": {
+      "reviewed": "2026-12-31",
+      "scope": "Apple Inc.",
+      "source": "https://www.apple.com/newsroom/2026/03/apple-to-celebrate-50-years-of-thinking-different/",
+      "value": "1976"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Apple Inc. · publisher address",
+      "source": "https://www.apple.com/contact/",
+      "value": "United States"
     }
   },
   "arc": {
+    "Acquisition": {
+      "reviewed": "2026-12-31",
+      "scope": "Acquired the developer on 20 October 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "value": "Atlassian Corporation"
+    },
     "Developer": {
       "reviewed": "2026-12-30",
       "scope": "Developer identified in the FY2026 filing",
@@ -46,11 +108,61 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
       "value": "Atlassian Corporation"
     },
+    "Publisher address": {
+      "reviewed": "2026-12-30",
+      "scope": "The Browser Company (Arc privacy notice, October 2025) · publisher address",
+      "source": "https://arc.net/privacy",
+      "value": "United States"
+    },
     "Retirement year": {
       "reviewed": "2026-12-30",
       "scope": "Arc for macOS and Windows retired in December 2026. The publisher directs users to Dia.",
       "source": "https://arc.net/",
       "value": "2026"
+    }
+  },
+  "atom-browser": {
+    "Project origin": {
+      "reviewed": "2026-12-29",
+      "scope": "Mail.ru Group / VK · project origin",
+      "source": "https://www.vedomosti.ru/technology/articles/2023/03/28/968363-brauzer-atom-ot-vk-vklyuchen-v-reestr-otechestvennogo-po",
+      "value": "Russia"
+    }
+  },
+  "aurora-browser": {
+    "Developer base": {
+      "reviewed": "2026-12-29",
+      "scope": "Open Mobile Platform · developer base",
+      "source": "https://auroraos.ru/about",
+      "value": "Russia"
+    }
+  },
+  "basilisk": {
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://www.basilisk-browser.org/privacy.html",
+      "value": "Published policy"
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-29",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.basilisk-browser.org/",
+      "value": "Basilisk Development Team"
+    }
+  },
+  "blisk": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://blisk.io/docs",
+      "value": "Help and reference"
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-29",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://blisk.io/",
+      "value": "Blisk"
     }
   },
   "brave": {
@@ -66,11 +178,89 @@
       "source": "https://support.brave.com/",
       "value": "Brave Help Center"
     },
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Brave Software · headquarters",
+      "source": "https://brave.com/about/",
+      "value": "United States"
+    },
     "Launch year": {
       "reviewed": "2026-12-30",
       "scope": "Brave 1.0",
       "source": "https://brave.com/blog/the-road-to-brave-one-dot-zero/",
       "value": "2019"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/brave/brave-browser/releases/tag/v1.101.68",
+      "value": "v1.101.68"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/brave/brave-browser",
+      "value": "brave/brave-browser"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/brave/brave-browser",
+      "value": "MPL-2.0"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/brave-browser-search-engine/id1052879175?platform=ipad",
+      "value": "Brave Software, Inc."
+    }
+  },
+  "bromite": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/bromite/bromite/releases/tag/108.0.5359.156",
+      "value": "108.0.5359.156"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/bromite/bromite",
+      "value": "bromite/bromite"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/bromite/bromite",
+      "value": "GPL-3.0"
+    }
+  },
+  "browsh": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/browsh-org/browsh/releases/tag/v1.8.3",
+      "value": "v1.8.3"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/browsh-org/browsh",
+      "value": "browsh-org/browsh"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/browsh-org/browsh",
+      "value": "LGPL-2.1"
+    }
+  },
+  "camino": {
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://caminobrowser.org/blog/2013/",
+      "value": "Camino Project"
     }
   },
   "chrome-for-testing": {
@@ -79,6 +269,24 @@
       "scope": "Registered entity · Google LLC",
       "source": "https://policies.google.com/terms",
       "value": "United States"
+    },
+    "Registration": {
+      "reviewed": "2026-12-29",
+      "scope": "Google LLC · registration",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Build and download tooling",
+      "source": "https://github.com/GoogleChromeLabs/chrome-for-testing",
+      "value": "GoogleChromeLabs/chrome-for-testing"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Build and download tooling. Applies to repository materials only.",
+      "source": "https://github.com/GoogleChromeLabs/chrome-for-testing",
+      "value": "Apache-2.0"
     }
   },
   "chrome-for-testing-data": {
@@ -111,6 +319,46 @@
       "scope": "Publisher documentation",
       "source": "https://www.chromium.org/developers/",
       "value": "Chromium developer resources"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/chromium/chromium",
+      "value": "chromium/chromium"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/chromium/chromium",
+      "value": "BSD-3-Clause"
+    }
+  },
+  "chromium-gost": {
+    "Contributor address": {
+      "reviewed": "2026-12-29",
+      "scope": "CryptoPro (contributor) · contributor address",
+      "source": "https://cryptopro.ru/contacts",
+      "value": "Russia"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/deemru/chromium-gost/releases/tag/156.0.8078.159",
+      "value": "156.0.8078.159"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/deemru/chromium-gost",
+      "value": "deemru/chromium-gost"
+    }
+  },
+  "coc-coc": {
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://coccoc.com/en",
+      "value": "Cốc Cốc"
     }
   },
   "crawlee": {
@@ -129,7 +377,33 @@
       "value": "Czechia"
     }
   },
+  "cromite": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/uazo/cromite/releases/tag/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
+      "value": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/uazo/cromite",
+      "value": "uazo/cromite"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/uazo/cromite",
+      "value": "GPL-3.0"
+    }
+  },
   "dia": {
+    "Acquisition": {
+      "reviewed": "2026-12-31",
+      "scope": "Acquired the developer on 20 October 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+      "value": "Atlassian Corporation"
+    },
     "Developer": {
       "reviewed": "2026-12-30",
       "scope": "Developer identified in the FY2026 filing",
@@ -147,6 +421,46 @@
       "scope": "Acquired all outstanding equity of the developer on 20 October 2025",
       "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
       "value": "Atlassian Corporation"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://www.diabrowser.com/privacy",
+      "value": "Published policy"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "The Browser Company of New York Inc. (Dia terms) · publisher address",
+      "source": "https://www.diabrowser.com/termsofuse",
+      "value": "United States"
+    }
+  },
+  "dillo": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/dillo-browser/dillo/releases/tag/v3.2.0",
+      "value": "v3.2.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/dillo-browser/dillo",
+      "value": "dillo-browser/dillo"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/dillo-browser/dillo",
+      "value": "GPL-3.0"
+    }
+  },
+  "dolphin-browser": {
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://dolphin.com/",
+      "value": "Dolphin Browser"
     }
   },
   "duckduckgo": {
@@ -155,6 +469,94 @@
       "scope": "US App Store developer · iOS edition only",
       "source": "https://apps.apple.com/us/app/duckduckgo-duck-ai/id663592361",
       "value": "DuckDuckGo, Inc."
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Duck Duck Go, Inc. · publisher address",
+      "source": "https://duckduckgo.com/duckduckgo-help-pages/company/contact-us",
+      "value": "United States"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "macOS and iOS apps. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/duckduckgo/apple-browsers/releases/tag/7.250.0+ios",
+      "value": "7.250.0+ios"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "macOS and iOS apps",
+      "source": "https://github.com/duckduckgo/apple-browsers",
+      "value": "duckduckgo/apple-browsers"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "macOS and iOS apps. Applies to repository materials only.",
+      "source": "https://github.com/duckduckgo/apple-browsers",
+      "value": "Apache-2.0"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/duckduckgo-optional-duck-ai/id663592361",
+      "value": "Duck Duck Go, Inc."
+    }
+  },
+  "epic-privacy-browser": {
+    "Developer": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811",
+      "value": "Hidden Reflex"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Hidden Reflex · publisher address",
+      "source": "https://epicbrowser.com/contact-us",
+      "value": "United States"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/epic-privacy-browser-w-vpn/id1502032811",
+      "value": "Hidden Reflex"
+    }
+  },
+  "falkon": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://userbase.kde.org/Falkon",
+      "value": "Help and reference"
+    },
+    "Former name": {
+      "reviewed": "2026-12-31",
+      "scope": "Renamed with version 3.0",
+      "source": "https://www.falkon.org/about/",
+      "value": "QupZilla"
+    },
+    "GitLab": {
+      "reviewed": "2026-12-31",
+      "scope": "Project repository",
+      "source": "https://invent.kde.org/network/falkon",
+      "value": "Falkon"
+    },
+    "Launch year": {
+      "reviewed": "2026-12-31",
+      "scope": "First QupZilla version",
+      "source": "https://www.falkon.org/about/",
+      "value": "2010"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "KDE mirror",
+      "source": "https://github.com/KDE/falkon",
+      "value": "KDE/falkon"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "KDE mirror. Applies to repository materials only.",
+      "source": "https://github.com/KDE/falkon",
+      "value": "GPL-3.0"
     }
   },
   "firefox-developer-edition": {
@@ -163,6 +565,182 @@
       "scope": "Firefox family on MDN",
       "source": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox",
       "value": "Firefox developer documentation"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Mozilla Corporation · publisher address",
+      "source": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
+      "value": "United States"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Shared Firefox source tree",
+      "source": "https://github.com/mozilla-firefox/firefox",
+      "value": "mozilla-firefox/firefox"
+    }
+  },
+  "firefox-focus": {
+    "Developer": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/firefox-focus-privacy-browser/id1055677337",
+      "value": "Mozilla"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://www.mozilla.org/en-US/privacy/firefox-focus/",
+      "value": "Published policy"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Mozilla Corporation · publisher address",
+      "source": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
+      "value": "United States"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "iOS monorepo including Focus",
+      "source": "https://github.com/mozilla-mobile/firefox-ios",
+      "value": "mozilla-mobile/firefox-ios"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "iOS monorepo including Focus. Applies to repository materials only.",
+      "source": "https://github.com/mozilla-mobile/firefox-ios",
+      "value": "MPL-2.0"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/firefox-focus-privacy-browser/id1055677337",
+      "value": "Mozilla Corporation"
+    }
+  },
+  "floorp": {
+    "Developer base": {
+      "reviewed": "2026-12-29",
+      "scope": "Ablaze community · developer base",
+      "source": "https://docs.floorp.app/docs/other/faq/",
+      "value": "Japan"
+    },
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://docs.floorp.app/",
+      "value": "Help and reference"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://floorp.app/en/privacy",
+      "value": "Published policy"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.6",
+      "value": "v12.21.6"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/Floorp-Projects/Floorp",
+      "value": "Floorp-Projects/Floorp"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/Floorp-Projects/Floorp",
+      "value": "MPL-2.0"
+    }
+  },
+  "free-browser": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/woheller69/browser/releases/tag/V3.7",
+      "value": "V3.7"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/woheller69/browser",
+      "value": "woheller69/browser"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/woheller69/browser",
+      "value": "GPL-3.0"
+    }
+  },
+  "fulguris": {
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/Slion/Fulguris",
+      "value": "Slion/Fulguris"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/Slion/Fulguris",
+      "value": "CPAL-1.0 and MPL-2.0 by file"
+    }
+  },
+  "ghostery-browser": {
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/ghostery/user-agent-desktop",
+      "value": "ghostery/user-agent-desktop"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/ghostery/user-agent-desktop",
+      "value": "MPL-2.0"
+    },
+    "Retirement year": {
+      "reviewed": "2026-12-31",
+      "scope": "Desktop sunset and final release announcement",
+      "source": "https://github.com/ghostery/user-agent-desktop/releases/tag/2024-12-10",
+      "value": "2024"
+    }
+  },
+  "gnome-web-epiphany": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://help.gnome.org/epiphany/",
+      "value": "Help and reference"
+    },
+    "GitLab": {
+      "reviewed": "2026-12-31",
+      "scope": "Project repository",
+      "source": "https://gitlab.gnome.org/GNOME/epiphany",
+      "value": "GNOME Web / Epiphany"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "GNOME mirror",
+      "source": "https://github.com/GNOME/epiphany",
+      "value": "GNOME/epiphany"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "GNOME mirror. Applies to repository materials only.",
+      "source": "https://github.com/GNOME/epiphany",
+      "value": "GPL-3.0"
+    }
+  },
+  "gnu-icecat": {
+    "Publisher or project": {
+      "reviewed": "2026-12-27",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://packages.fedoraproject.org/pkgs/icecat/icecat/index.html",
+      "value": "GNU Project"
     }
   },
   "google-chrome": {
@@ -201,6 +779,18 @@
       "scope": "Google group restructuring announced in 2015",
       "source": "https://abc.xyz/",
       "value": "Alphabet Inc."
+    },
+    "Registration": {
+      "reviewed": "2026-12-29",
+      "scope": "Google LLC · registration",
+      "source": "https://policies.google.com/terms",
+      "value": "United States"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/google-chrome/id535886823",
+      "value": "Google LLC"
     }
   },
   "google-search": {
@@ -211,7 +801,87 @@
       "value": "United States"
     }
   },
+  "helium": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-31",
+      "scope": "Registration of imput LLC",
+      "source": "https://helium.computer/privacy",
+      "value": "Wyoming, US"
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-31",
+      "scope": "Company named in the privacy policy",
+      "source": "https://helium.computer/privacy",
+      "value": "imput LLC"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://helium.computer/privacy",
+      "value": "Published policy"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Browser repository with separately licensed components. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/imputnet/helium/releases/tag/0.23.4",
+      "value": "0.23.4"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Browser repository with separately licensed components",
+      "source": "https://github.com/imputnet/helium",
+      "value": "imputnet/helium"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Browser repository with separately licensed components. Applies to repository materials only.",
+      "source": "https://github.com/imputnet/helium",
+      "value": "GPL-3.0"
+    }
+  },
+  "huawei-browser": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Huawei · headquarters",
+      "source": "https://www.huawei.com/en/media-center/company-facts",
+      "value": "China"
+    }
+  },
+  "icab": {
+    "Publisher or project": {
+      "reviewed": "2026-12-29",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.icab.de/",
+      "value": "Alexander Clauss"
+    }
+  },
+  "iceraven": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/fork-maintainers/iceraven-browser/releases/tag/iceraven-2.55.0",
+      "value": "iceraven-2.55.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/fork-maintainers/iceraven-browser",
+      "value": "fork-maintainers/iceraven-browser"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/fork-maintainers/iceraven-browser",
+      "value": "MPL-2.0"
+    }
+  },
   "internet-explorer-11": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Microsoft Corporation · headquarters",
+      "source": "https://news.microsoft.com/facts-about-microsoft/",
+      "value": "United States"
+    },
     "Retirement year": {
       "reviewed": "2026-12-30",
       "scope": "Desktop support ended on 15 June 2022 on specified Windows 10 editions. IE mode in Edge, some LTSC editions and Windows Server have separate lifecycles.",
@@ -219,12 +889,66 @@
       "value": "2022"
     }
   },
+  "ironfox": {
+    "GitLab": {
+      "reviewed": "2026-12-31",
+      "scope": "Project repository",
+      "source": "https://gitlab.com/ironfox-oss/IronFox",
+      "value": "IronFox"
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://ironfoxoss.org/",
+      "value": "IronFox project"
+    }
+  },
+  "island": {
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.island.io/product/enterprise-browser",
+      "value": "Island"
+    }
+  },
   "kiwi-browser": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/kiwibrowser/src.next/releases/tag/14310011181",
+      "value": "14310011181"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/kiwibrowser/src.next",
+      "value": "kiwibrowser/src.next"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/kiwibrowser/src.next",
+      "value": "BSD-3-Clause"
+    },
     "Retirement year": {
       "reviewed": "2026-12-30",
       "scope": "The Android browser stopped receiving maintenance after January 2025.",
       "source": "https://github.com/kiwibrowser/src.next/blob/kiwi/README.md",
       "value": "2025"
+    }
+  },
+  "konqueror": {
+    "GitLab": {
+      "reviewed": "2026-12-31",
+      "scope": "Project repository",
+      "source": "https://invent.kde.org/network/konqueror",
+      "value": "Konqueror"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "KDE mirror. See KDE Invent for the upstream project.",
+      "source": "https://github.com/KDE/konqueror",
+      "value": "KDE/konqueror"
     }
   },
   "ladybird": {
@@ -233,6 +957,176 @@
       "scope": "Registered entity · Ladybird Browser Initiative",
       "source": "https://ladybird.org/organization/",
       "value": "United States"
+    },
+    "Registration": {
+      "reviewed": "2026-12-29",
+      "scope": "Ladybird Browser Initiative · registration",
+      "source": "https://ladybird.org/organization/",
+      "value": "United States"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.53.0",
+      "value": "2026.53.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/LadybirdBrowser/ladybird",
+      "value": "LadybirdBrowser/ladybird"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/LadybirdBrowser/ladybird",
+      "value": "BSD-2-Clause"
+    }
+  },
+  "lenovo-browser": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Lenovo Group, Beijing office · publisher address",
+      "source": "https://investor.lenovo.com/en/about/corpinfo.php",
+      "value": "China"
+    }
+  },
+  "librewolf": {
+    "Publisher or project": {
+      "reviewed": "2026-12-29",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://librewolf.net/",
+      "value": "LibreWolf"
+    }
+  },
+  "lightning-browser": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/anthonycr/Lightning-Browser/releases/tag/v5.1.0",
+      "value": "v5.1.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/anthonycr/Lightning-Browser",
+      "value": "anthonycr/Lightning-Browser"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/anthonycr/Lightning-Browser",
+      "value": "MPL-2.0"
+    }
+  },
+  "loona-browser": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Innovative Development LLC (OGRN 1227700160104) · publisher address",
+      "source": "https://www.loonabrowser.ru/legal/agreement",
+      "value": "Russia"
+    }
+  },
+  "luakit": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/luakit/luakit/releases/tag/2.4.0",
+      "value": "2.4.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/luakit/luakit",
+      "value": "luakit/luakit"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/luakit/luakit",
+      "value": "GPL-3.0"
+    }
+  },
+  "lunascape": {
+    "Developer": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/lunascape-browser/id380065805",
+      "value": "Lunascape Corporation"
+    },
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "G.U.Group Inc. · headquarters",
+      "source": "https://www.gu-group.com/news/lunascape-mobile-v15?hsLang=en",
+      "value": "Japan"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Phoebe desktop installers and release notes. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/lunascape/phoebe-installer/releases/tag/v0.50.3",
+      "value": "v0.50.3"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Phoebe desktop installers and release notes",
+      "source": "https://github.com/lunascape/phoebe-installer",
+      "value": "lunascape/phoebe-installer"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/lunascape-browser/id380065805",
+      "value": "Lunascape Corporation"
+    }
+  },
+  "lynx": {
+    "Project origin": {
+      "reviewed": "2026-12-29",
+      "scope": "University of Kansas · project origin",
+      "source": "https://lynx.invisible-island.net/lynx2.8.3/breakout/lynx_help/about_lynx.html",
+      "value": "United States"
+    }
+  },
+  "madify": {
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://getmadify.github.io/privacy.html",
+      "value": "Published policy"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Application source",
+      "source": "https://github.com/madriztra/Madify-Source",
+      "value": "madriztra/Madify-Source"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Application source. Applies to repository materials only.",
+      "source": "https://github.com/madriztra/Madify-Source",
+      "value": "MIT"
+    }
+  },
+  "maxthon": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Release files. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/maxthon/Maxthon/releases/tag/7.5.3.5400",
+      "value": "7.5.3.5400"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Release files",
+      "source": "https://github.com/maxthon/Maxthon",
+      "value": "maxthon/Maxthon"
+    }
+  },
+  "mi-browser": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Xiaomi Corporation · publisher address",
+      "source": "https://ir.mi.com/investor-resources/ir-contacts",
+      "value": "China"
     }
   },
   "microsoft-edge": {
@@ -248,19 +1142,63 @@
       "source": "https://support.microsoft.com/en-us/edge/",
       "value": "Microsoft Edge support"
     },
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Microsoft Corporation · headquarters",
+      "source": "https://news.microsoft.com/facts-about-microsoft/",
+      "value": "United States"
+    },
     "Launch year": {
       "reviewed": "2026-12-30",
       "scope": "Chromium-based Edge general availability",
       "source": "https://blogs.windows.com/msedgedev/2020/01/15/upgrading-new-microsoft-edge-79-chromium/",
       "value": "2020"
+    },
+    "Organization founding year": {
+      "reviewed": "2026-12-31",
+      "scope": "Microsoft Corporation",
+      "source": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "value": "1975"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/microsoft-edge/id1288723196",
+      "value": "Microsoft Corporation"
     }
   },
   "microsoft-edge-legacy": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Microsoft Corporation · headquarters",
+      "source": "https://news.microsoft.com/facts-about-microsoft/",
+      "value": "United States"
+    },
     "Retirement year": {
       "reviewed": "2026-12-30",
       "scope": "Microsoft ended support on 9 March 2021. Current Edge is a separate product generation.",
       "source": "https://blogs.windows.com/msedgedev/2021/03/09/microsoft-edge-legacy-end-of-support/",
       "value": "2021"
+    }
+  },
+  "min": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/minbrowser/min/releases/tag/v1.35.8",
+      "value": "v1.35.8"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/minbrowser/min",
+      "value": "minbrowser/min"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/minbrowser/min",
+      "value": "Apache-2.0"
     }
   },
   "mozilla-firefox": {
@@ -288,11 +1226,41 @@
       "source": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
       "value": "Mozilla Corporation"
     },
+    "Organization founding year": {
+      "reviewed": "2026-12-31",
+      "scope": "Mozilla Corporation",
+      "source": "https://www.mozilla.org/en-US/foundation/moco/",
+      "value": "2005"
+    },
     "Parent company": {
       "reviewed": "2026-12-30",
       "scope": "Wholly owns Mozilla Corporation",
       "source": "https://www.mozilla.org/en-US/about/governance/organizations/",
       "value": "Mozilla Foundation"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "Mozilla Firefox",
+      "source": "https://www.mozilla.org/en-US/privacy/firefox/",
+      "value": "Firefox privacy notice"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Mozilla Corporation · publisher address",
+      "source": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
+      "value": "United States"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/mozilla-firefox/firefox",
+      "value": "mozilla-firefox/firefox"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/firefox-fast-private-browser/id989804926",
+      "value": "Mozilla Corporation"
     }
   },
   "mullvad-browser": {
@@ -307,14 +1275,352 @@
       "scope": "Public launch",
       "source": "https://blog.torproject.org/releasing-mullvad-browser/",
       "value": "2023"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Source on release branches and tags. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/mullvad/mullvad-browser/releases/tag/16.0.4",
+      "value": "16.0.4"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Source on release branches and tags",
+      "source": "https://github.com/mullvad/mullvad-browser",
+      "value": "mullvad/mullvad-browser"
+    }
+  },
+  "naver-whale": {
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://whale.naver.com/en/",
+      "value": "NAVER"
+    }
+  },
+  "netscape-navigator-9": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "AOL (2007 headquarters transition) · headquarters",
+      "source": "https://www.washingtonpost.com/archive/national/2007/09/18/aol-moving-executives-headquarters-to-new-york/696dd05d-3b93-4e3c-b6a9-0a256d47d573/",
+      "value": "United States"
+    }
+  },
+  "netsurf": {
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/netsurf-browser/netsurf",
+      "value": "netsurf-browser/netsurf"
+    }
+  },
+  "nook-browser": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/nook-browser/Nook/releases/tag/v1.8.1",
+      "value": "v1.8.1"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/nook-browser/Nook",
+      "value": "nook-browser/Nook"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/nook-browser/Nook",
+      "value": "GPL-3.0"
+    }
+  },
+  "nyxt": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/atlas-engineer/nyxt/releases/tag/5.4.0",
+      "value": "5.4.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/atlas-engineer/nyxt",
+      "value": "atlas-engineer/nyxt"
+    }
+  },
+  "onion-browser": {
+    "Developer": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/onion-browser/id519296448",
+      "value": "Mike Tigas"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/OnionBrowser/OnionBrowser/releases/tag/v3.5.0",
+      "value": "v3.5.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/OnionBrowser/OnionBrowser",
+      "value": "OnionBrowser/OnionBrowser"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/onion-browser/id519296448",
+      "value": "Mike Tigas"
+    }
+  },
+  "opera": {
+    "Developer": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/opera-browser-with-vpn/id1411869974",
+      "value": "Opera Norway AS"
+    },
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Opera Norway AS · headquarters",
+      "source": "https://www.opera.com/nb/contact",
+      "value": "Norway"
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-31",
+      "scope": "Controller identified in the Opera privacy statement",
+      "source": "https://www.opera.com/legal/privacy",
+      "value": "Opera Norway AS"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://www.opera.com/legal/privacy",
+      "value": "Published policy"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/opera-browser-with-vpn/id1411869974",
+      "value": "Opera Norway AS"
+    }
+  },
+  "opera-gx": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Opera Norway AS · headquarters",
+      "source": "https://www.opera.com/nb/contact",
+      "value": "Norway"
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-31",
+      "scope": "Controller identified in the Opera privacy statement",
+      "source": "https://www.opera.com/legal/privacy",
+      "value": "Opera Norway AS"
+    }
+  },
+  "opera-mini": {
+    "Legal entity": {
+      "reviewed": "2026-12-31",
+      "scope": "Controller identified in the Opera privacy statement",
+      "source": "https://www.opera.com/legal/privacy",
+      "value": "Opera Norway AS"
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.opera.com/browsers/opera-mini",
+      "value": "Opera"
+    }
+  },
+  "orbitum": {
+    "Developer base": {
+      "reviewed": "2026-12-29",
+      "scope": "Orbitum · developer base",
+      "source": "https://spark.ru/startup/orbitum",
+      "value": "Russia"
+    }
+  },
+  "orion": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://help.kagi.com/orion/",
+      "value": "Help and reference"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://browser.kagi.com/privacy.html",
+      "value": "Published policy"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Kagi Inc. · publisher address",
+      "source": "https://help.kagi.com/kagi/company/index.html",
+      "value": "United States"
+    }
+  },
+  "otter-browser": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/OtterBrowser/otter-browser/releases/tag/v1.0.03",
+      "value": "v1.0.03"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/OtterBrowser/otter-browser",
+      "value": "OtterBrowser/otter-browser"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/OtterBrowser/otter-browser",
+      "value": "GPL-3.0"
+    }
+  },
+  "pale-moon": {
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://www.palemoon.org/policies/privacy.shtml",
+      "value": "Published policy"
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-27",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.palemoon.org/",
+      "value": "Moonchild Productions"
     }
   },
   "polypane": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://polypane.app/docs/",
+      "value": "Help and reference"
+    },
     "Jurisdiction": {
       "reviewed": "2026-12-29",
       "scope": "Registered entity · Firstversionist B.V.",
       "source": "https://polypane.app/docs/data-processing-agreement/",
       "value": "Netherlands"
+    },
+    "Registration": {
+      "reviewed": "2026-12-29",
+      "scope": "Firstversionist B.V. · registration",
+      "source": "https://polypane.app/docs/data-processing-agreement/",
+      "value": "Netherlands"
+    }
+  },
+  "puffin": {
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://play.google.com/store/apps/details?id=com.cloudmosa.puffinCloudBrowser",
+      "value": "CloudMosa"
+    }
+  },
+  "qq-browser": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Tencent Group · headquarters",
+      "source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=282",
+      "value": "China"
+    }
+  },
+  "quark-browser": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Alibaba Group, principal executive offices · publisher address",
+      "source": "https://www.alibabagroup.com/en-US/faqs-corporate-information",
+      "value": "China"
+    }
+  },
+  "qutebrowser": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://qutebrowser.org/doc/help/",
+      "value": "Help and reference"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/qutebrowser/qutebrowser/releases/tag/v3.7.0",
+      "value": "v3.7.0"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/qutebrowser/qutebrowser",
+      "value": "qutebrowser/qutebrowser"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/qutebrowser/qutebrowser",
+      "value": "GPL-3.0"
+    }
+  },
+  "rambler-nichrome": {
+    "Project origin": {
+      "reviewed": "2026-12-29",
+      "scope": "Rambler · project origin",
+      "source": "https://3dnews.ru/966085/svoyo-rodnoe-sravnitelniy-obzor-chetiryoh-rossiyskih-brauzerov",
+      "value": "Russia"
+    }
+  },
+  "responsively": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/responsively-org/responsively-app/releases/tag/v2.0.1",
+      "value": "v2.0.1"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/responsively-org/responsively-app",
+      "value": "responsively-org/responsively-app"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/responsively-org/responsively-app",
+      "value": "AGPL-3.0"
+    }
+  },
+  "safari-technology-preview": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "Apple Inc. · publisher address",
+      "source": "https://www.apple.com/contact/",
+      "value": "United States"
+    }
+  },
+  "samsung-browser": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Samsung Electronics · headquarters",
+      "source": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf#page=4",
+      "value": "South Korea"
+    }
+  },
+  "seamonkey": {
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://www.seamonkey-project.org/en/legal/privacy",
+      "value": "Published policy"
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-29",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.seamonkey-project.org/",
+      "value": "SeaMonkey Project"
     }
   },
   "sigmaos": {
@@ -323,6 +1629,102 @@
       "scope": "Registered entity · SigmaOS (company 13201691)",
       "source": "https://docs.sigmaos.com/terms-conditions",
       "value": "United Kingdom"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://docs.sigmaos.com/privacy-policy",
+      "value": "Published policy"
+    },
+    "Registration": {
+      "reviewed": "2026-12-29",
+      "scope": "SigmaOS (company 13201691) · registration",
+      "source": "https://docs.sigmaos.com/terms-conditions",
+      "value": "United Kingdom"
+    }
+  },
+  "smartcookieweb": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/CookieJarApps/SmartCookieWeb/releases/tag/v16.3",
+      "value": "v16.3"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/CookieJarApps/SmartCookieWeb",
+      "value": "CookieJarApps/SmartCookieWeb"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/CookieJarApps/SmartCookieWeb",
+      "value": "MPL-2.0"
+    }
+  },
+  "smartcookieweb-preview": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/CookieJarApps/SmartCookieWeb-Preview/releases/tag/29.1",
+      "value": "29.1"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/CookieJarApps/SmartCookieWeb-Preview",
+      "value": "CookieJarApps/SmartCookieWeb-Preview"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/CookieJarApps/SmartCookieWeb-Preview",
+      "value": "MPL-2.0"
+    }
+  },
+  "sputnik-browser": {
+    "Project origin": {
+      "reviewed": "2026-12-29",
+      "scope": "Sputnik (Rostelecom group) · project origin",
+      "source": "https://www.cnews.ru/news/top/2024-08-02_fsb_rekomendovala_prekratit",
+      "value": "Russia"
+    }
+  },
+  "srware-iron": {
+    "Publisher or project": {
+      "reviewed": "2026-12-27",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.srware.net/forum/topic/4816",
+      "value": "SRWare"
+    }
+  },
+  "the-hound": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Truth Hounds (documented project period) · headquarters",
+      "source": "https://truth-hounds.org/wp-content/uploads/2019/06/Report-Religious-harassment-project-vol.8_AV.pdf#page=3",
+      "value": "Ukraine"
+    }
+  },
+  "thorium": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/Alex313031/thorium/releases/tag/M159.0.8154.74",
+      "value": "M159.0.8154.74"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/Alex313031/thorium",
+      "value": "Alex313031/thorium"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/Alex313031/thorium",
+      "value": "BSD-3-Clause"
     }
   },
   "tor-browser": {
@@ -331,6 +1733,92 @@
       "scope": "Publisher documentation",
       "source": "https://support.torproject.org/tor-browser/",
       "value": "Tor Browser support"
+    },
+    "GitLab": {
+      "reviewed": "2026-12-31",
+      "scope": "Project repository",
+      "source": "https://gitlab.torproject.org/tpo/applications/tor-browser/",
+      "value": "Tor Browser"
+    },
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "The Tor Project, Inc. (mailing address) · publisher address",
+      "source": "https://blog.torproject.org/strength-numbers-double-your-donation-mozillas-match/",
+      "value": "United States"
+    }
+  },
+  "uc-browser": {
+    "Developer": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/uc-browser/id1048518592",
+      "value": "UCWEB SINGAPORE PTE. LTD."
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-29",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://www.ucweb.com/",
+      "value": "UCWeb"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/uc-browser/id1048518592",
+      "value": "UCWEB SINGAPORE PTE. LTD."
+    }
+  },
+  "ungoogled-chromium": {
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/ungoogled-software/ungoogled-chromium/releases/tag/159.0.8154.112-1",
+      "value": "159.0.8154.112-1"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/ungoogled-software/ungoogled-chromium",
+      "value": "ungoogled-software/ungoogled-chromium"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/ungoogled-software/ungoogled-chromium",
+      "value": "BSD-3-Clause"
+    }
+  },
+  "uran": {
+    "Publisher address": {
+      "reviewed": "2026-12-29",
+      "scope": "uCoz Media · publisher address",
+      "source": "https://www.ucoz.ru/details",
+      "value": "Russia"
+    }
+  },
+  "vieb": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://vieb.dev/cheatsheet",
+      "value": "Help and reference"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/Jelmerro/Vieb/releases/tag/12.12.1",
+      "value": "12.12.1"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/Jelmerro/Vieb",
+      "value": "Jelmerro/Vieb"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/Jelmerro/Vieb",
+      "value": "GPL-3.0"
     }
   },
   "visualping": {
@@ -354,11 +1842,23 @@
       "source": "https://help.vivaldi.com/",
       "value": "Vivaldi Help"
     },
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Vivaldi Technologies AS · headquarters",
+      "source": "https://vivaldi.com/contact/",
+      "value": "Norway"
+    },
     "Launch year": {
       "reviewed": "2026-12-30",
       "scope": "Vivaldi 1.0",
       "source": "https://vivaldi.com/blog/vivaldi-finale-1-0/",
       "value": "2016"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://vivaldi.com/privacy/browser/",
+      "value": "Published policy"
     }
   },
   "waterfox": {
@@ -367,6 +1867,116 @@
       "scope": "Registered entity · BrowserWorks Ltd",
       "source": "https://www.waterfox.com/docs/policies/company-information/",
       "value": "United Kingdom"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://www.waterfox.com/docs/policies/privacy/",
+      "value": "Published policy"
+    },
+    "Registration": {
+      "reviewed": "2026-12-29",
+      "scope": "BrowserWorks Ltd · registration",
+      "source": "https://www.waterfox.com/docs/policies/company-information/",
+      "value": "United Kingdom"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/BrowserWorks/Waterfox/releases/tag/6.7.11",
+      "value": "6.7.11"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/BrowserWorks/Waterfox",
+      "value": "BrowserWorks/Waterfox"
+    }
+  },
+  "wavebox": {
+    "Jurisdiction": {
+      "reviewed": "2026-12-31",
+      "scope": "Registration of Bookry Ltd",
+      "source": "https://wavebox.io/privacy",
+      "value": "England and Wales"
+    },
+    "Legal entity": {
+      "reviewed": "2026-12-31",
+      "scope": "Company named in the privacy policy",
+      "source": "https://wavebox.io/privacy",
+      "value": "Bookry Ltd"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://wavebox.io/privacy",
+      "value": "Published policy"
+    },
+    "Publisher or project": {
+      "reviewed": "2026-12-30",
+      "scope": "Project attribution for the listed edition",
+      "source": "https://wavebox.io/platform",
+      "value": "Wavebox"
+    }
+  },
+  "yandex-browser": {
+    "Developer": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?platform=ipad",
+      "value": "Direct Cursus Computer Systems Trading"
+    },
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Yandex LLC · headquarters",
+      "source": "https://nic.yandex.com/contact/",
+      "value": "Russia"
+    },
+    "Store seller": {
+      "reviewed": "2026-12-31",
+      "scope": "US App Store listing for iOS",
+      "source": "https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?platform=ipad",
+      "value": "DIRECT CURSUS COMPUTER SYSTEMS TRADING LLC"
+    }
+  },
+  "yandex-browser-lite": {
+    "Headquarters": {
+      "reviewed": "2026-12-29",
+      "scope": "Yandex LLC · headquarters",
+      "source": "https://nic.yandex.com/contact/",
+      "value": "Russia"
+    }
+  },
+  "zen": {
+    "Documentation": {
+      "reviewed": "2026-12-31",
+      "scope": "Project support or documentation portal",
+      "source": "https://docs.zen-browser.app/",
+      "value": "Help and reference"
+    },
+    "Privacy notice": {
+      "reviewed": "2026-12-31",
+      "scope": "See the provider for covered editions and services.",
+      "source": "https://zen-browser.app/privacy-policy/",
+      "value": "Published policy"
+    },
+    "Release tag": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked repository. GitHub latest at review. May be a preview or historical build.",
+      "source": "https://github.com/zen-browser/desktop/releases/tag/1.28b",
+      "value": "1.28b"
+    },
+    "Repository": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project",
+      "source": "https://github.com/zen-browser/desktop",
+      "value": "zen-browser/desktop"
+    },
+    "Repository license": {
+      "reviewed": "2026-12-31",
+      "scope": "Linked GitHub project. Applies to repository materials only.",
+      "source": "https://github.com/zen-browser/desktop",
+      "value": "MPL-2.0"
     }
   }
 }

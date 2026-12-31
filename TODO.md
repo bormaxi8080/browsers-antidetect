@@ -20,7 +20,7 @@ Start from [v2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0
 ### I. Quality and user tools
 
 - [x] **2.1.0 — Research Backlog & Data Quality 3.0.** Consolidate outdated and overlapping tasks. Give questions stable IDs, priorities, statuses and explicit product links. Separate documentary research, lab work and development. Publish machine-readable data and a Research Dashboard with open counts, coverage, progress, missing documentation, review dates and repeat checks. Filter by Needs research, Missing metadata, Missing artwork and Unverified evidence. <!-- B0001 development P1 planned - -->
-- [ ] **2.2.0 — Product Profiles 3.0.** Extend 100 profiles first. Separate developer, publisher, legal entity, parent, origin, jurisdiction, founding and launch dates, acquisitions and renames. Link official sites, docs, GitHub and GitLab. Cover licensing, platforms, pricing, free limits, privacy, latest confirmed releases and alternatives. Show completeness and cite each material claim. <!-- B0002 development P1 planned - -->
+- [x] **2.2.0 — Product Profiles 3.0.** Extend 100 profiles first. Separate developer, publisher, legal entity, parent, origin, jurisdiction, founding and launch dates, acquisitions and renames. Link official sites, docs, GitHub and GitLab. Cover licensing, platforms, pricing, free limits, privacy, latest confirmed releases and alternatives. Show completeness and cite each material claim. <!-- B0002 development P1 planned - -->
 - [ ] **2.3.0 — Compare 2.0.** Keep four products. Compare editions and platforms, show differences only, hide empty rows, pin headers and highlight changes with text and color. Cite cells, save multiple sets, share permanent links and export Markdown, CSV and printable PDF. <!-- B0003 development P1 planned - -->
 - [ ] **2.4.0 — Collections & Curated Lists.** Publish permanent URLs, criteria, descriptions, review dates, canonical cards and individual previews. Launch Open Source Browsers, Privacy-Oriented Browsers, Browsers for Developers, Independent Browser Engines, Web Archiving Toolkit, Browser Research Toolkit, AI Browser Agents, Historical Browsers, Browser Diagnostics, Academic Research Resources, Chromium Alternatives, Browsers without Google Services, Lightweight Browsers, Terminal Browsers and Self-Hosted Browser Infrastructure. <!-- B0004 development P1 planned - -->
 - [ ] **2.5.0 — Personal Workspace.** Store private collections, favorites, notes, tags, saved queries, comparison history and reading lists in IndexedDB without accounts. Validate JSON backups and imports. Handle duplicates, retired IDs and recovery. Keep private state out of URLs and remote services. <!-- B0005 development P1 planned - -->
@@ -362,6 +362,11 @@ These are targets, not release gates. Count unique records and prioritize docume
 - [ ] Review historical mobile browser editions and earlier Netscape generations with dated evidence. <!-- B1260 research P2 open - -->
 
 ## Catalog metadata follow-up
+
+- [ ] Recheck current Windows notices for both 360 editions and verify the Loona shutdown year when official pages return. <!-- B3001 research P2 recheck 360-extreme-browser,360-secure-browser,loona-browser -->
+- [ ] Verify regional store sellers separately from corporate ownership and compare paid feature limits by market. <!-- B3002 research P2 open uc-browser,yandex-browser,mi-browser -->
+- [ ] Confirm the active LibreWolf forge after the GitLab archive and find Focus-specific release evidence separate from Firefox iOS tags. <!-- B3003 research P2 open librewolf,firefox-focus -->
+
 
 - [x] Trace Lightning 5.1.0 to the F-Droid build recipe and tagged WebView source. Check Iceraven 2.55.0 release metadata, Fenix baseline and artwork.
 - [ ] Confirm Lightning Google Play availability by region and any later distributed builds. Check Iceraven APK signatures and installed identities separately. Confirm Fulguris license exceptions by file and distinguish its three distribution icons. Keep Android profile paths, data removal and runtime comparisons for a separate device study. <!-- B1265 research P2 recheck lightning-browser -->
