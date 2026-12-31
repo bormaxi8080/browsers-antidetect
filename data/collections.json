@@ -1,0 +1,269 @@
+[
+  {
+    "slug": "open-source-browsers",
+    "title": "Open Source Browsers",
+    "description": "Explore browser projects whose code you can inspect, from desktop applications to keyboard-driven interfaces.",
+    "criteria": "The catalog documents an open source model and a public repository. Check the license for each distribution.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "chromium",
+      "mozilla-firefox",
+      "qutebrowser",
+      "min",
+      "netsurf"
+    ]
+  },
+  {
+    "slug": "privacy-oriented-browsers",
+    "title": "Privacy-Oriented Browsers",
+    "description": "Compare tracking protection, fingerprinting defenses and network routing.",
+    "criteria": "Each project documents a privacy feature. The list does not rank protection or guarantee anonymity.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "librewolf",
+      "mullvad-browser",
+      "tor-browser",
+      "firefox-focus",
+      "brave"
+    ]
+  },
+  {
+    "slug": "browsers-for-developers",
+    "title": "Browsers for Developers",
+    "description": "Check upcoming engines, reproduce browser builds and compare responsive layouts.",
+    "criteria": "Each edition targets development, repeatable testing or multi-viewport inspection.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "firefox-developer-edition",
+      "safari-technology-preview",
+      "chrome-for-testing",
+      "responsively"
+    ]
+  },
+  {
+    "slug": "independent-browser-engines",
+    "title": "Independent Browser Engines",
+    "description": "Look beyond Blink and compare rendering projects with distinct implementations.",
+    "criteria": "Includes engine references and browser projects developing their own engines. Development and headless builds have different compatibility limits.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "gecko",
+      "webkit",
+      "ladybird",
+      "netsurf",
+      "dillo",
+      "lightpanda"
+    ]
+  },
+  {
+    "slug": "web-archiving-toolkit",
+    "title": "Web Archiving Toolkit",
+    "description": "Find historical copies, capture a site and preserve a citation.",
+    "criteria": "Each resource supports at least one stage of capture, replay, discovery or citation. Check archive access before submitting sensitive URLs.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "internet-archive-wayback-machine",
+      "archivebox",
+      "browsertrix-crawler",
+      "perma-cc"
+    ]
+  },
+  {
+    "slug": "browser-research-toolkit",
+    "title": "Browser Research Toolkit",
+    "description": "Connect release records, browser behavior and reproducible measurements.",
+    "criteria": "Selected for published release histories, conformance results or inspectable measurement methods.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "chromium-dash",
+      "firefox-release-archive",
+      "web-platform-tests",
+      "privacytests",
+      "openwpm"
+    ]
+  },
+  {
+    "slug": "ai-browser-agents",
+    "title": "AI Browser Agents",
+    "description": "Compare agent frameworks and evaluation environments for browser tasks.",
+    "criteria": "Includes tools that control a browser through a model or evaluate such agents. Hosted services and model access may have separate fees.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "browser-use",
+      "stagehand",
+      "skyvern",
+      "browsergym"
+    ]
+  },
+  {
+    "slug": "historical-browsers",
+    "title": "Historical Browsers",
+    "description": "Trace earlier browser generations and the engines they used.",
+    "criteria": "Every record carries a Historical label. These entries document past releases and are unsuitable for everyday browsing.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "netscape-navigator-9",
+      "camino",
+      "internet-explorer-11",
+      "microsoft-edge-legacy"
+    ]
+  },
+  {
+    "slug": "browser-diagnostics",
+    "title": "Browser Diagnostics",
+    "description": "Explore what a page exposes and how tools report tracking or performance.",
+    "criteria": "Selected for documented browser observations or page audits. A result reflects the tested session and methodology.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "eff-cover-your-tracks",
+      "amiunique",
+      "blacklight",
+      "lighthouse",
+      "privacytests"
+    ]
+  },
+  {
+    "slug": "academic-research-resources",
+    "title": "Academic Research Resources",
+    "description": "Read empirical studies of fingerprinting, user interactions and measurement bias.",
+    "criteria": "Papers include venue and citation details. Consult the original methods and collection dates before generalizing a finding.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "assessing-web-fingerprinting-risk-www-2024",
+      "beyond-the-crawl-www-2025",
+      "fp-scanner-usenix-security-2018"
+    ]
+  },
+  {
+    "slug": "chromium-alternatives",
+    "title": "Chromium Alternatives",
+    "description": "Compare browsers built on other rendering stacks.",
+    "criteria": "At least one documented desktop edition uses an engine outside Chromium. Check each platform separately.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "mozilla-firefox",
+      "gnome-web-epiphany",
+      "apple-safari",
+      "netsurf",
+      "librewolf"
+    ]
+  },
+  {
+    "slug": "browsers-without-google-services",
+    "title": "Browsers without Google Services",
+    "description": "Review approaches to removing or replacing built-in Google integrations.",
+    "criteria": "Projects document reduced dependence on Google services. Helium proxies store requests and offers optional Widevine. Extensions and visited sites may still contact Google.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "ungoogled-chromium",
+      "helium"
+    ]
+  },
+  {
+    "slug": "lightweight-browsers",
+    "title": "Lightweight Browsers",
+    "description": "Explore compact rendering projects and text-first browsing.",
+    "criteria": "Selected for a compact implementation or text interface. No CPU, memory or battery benchmark was performed.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "dillo",
+      "netsurf",
+      "lynx"
+    ]
+  },
+  {
+    "slug": "terminal-browsers",
+    "title": "Terminal Browsers",
+    "description": "Compare a text browser with a terminal client backed by Firefox.",
+    "criteria": "Both display web content in a terminal. Their rendering requirements differ.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "lynx",
+      "browsh"
+    ]
+  },
+  {
+    "slug": "self-hosted-browser-infrastructure",
+    "title": "Self-Hosted Browser Infrastructure",
+    "description": "Explore locally managed sessions, remote views and distributed test nodes.",
+    "criteria": "Each project documents a deployment that runs on infrastructure you control. Check licensing and edition limits before deployment.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "selenium-grid",
+      "n-eko",
+      "browserless",
+      "steel"
+    ]
+  },
+  {
+    "slug": "osint-research-toolkit",
+    "title": "OSINT Research Toolkit",
+    "description": "Compare research environments, search providers and capture tools.",
+    "criteria": "Resources cover browser selection, background reading, discovery, extensions and preservation. Inclusion does not imply endorsement.",
+    "reviewed": "2026-12-31",
+    "items": [
+      "mozilla-firefox",
+      "brave",
+      "mullvad-browser",
+      "tor-browser",
+      "the-hound",
+      "yandex-browser",
+      "tsurugi-linux",
+      "truth-hounds-guide",
+      "hackers-arise-osint",
+      "brave-search",
+      "mojeek",
+      "marginalia",
+      "startpage",
+      "google-search",
+      "bing",
+      "yandex-search",
+      "tampermonkey",
+      "dnslytics",
+      "noscript",
+      "chameleon",
+      "localcdn",
+      "clearurls",
+      "hunchly",
+      "archivebox",
+      "perma-cc"
+    ],
+    "sections": {
+      "Browser selection": [
+        "mozilla-firefox",
+        "brave",
+        "mullvad-browser",
+        "tor-browser",
+        "the-hound",
+        "yandex-browser"
+      ],
+      "Environment and reading": [
+        "tsurugi-linux",
+        "truth-hounds-guide",
+        "hackers-arise-osint"
+      ],
+      "Search services": [
+        "brave-search",
+        "mojeek",
+        "marginalia",
+        "startpage",
+        "google-search",
+        "bing",
+        "yandex-search"
+      ],
+      "Extensions": [
+        "tampermonkey",
+        "dnslytics",
+        "noscript",
+        "chameleon",
+        "localcdn",
+        "clearurls"
+      ],
+      "Preservation": [
+        "hunchly",
+        "archivebox",
+        "perma-cc"
+      ]
+    }
+  }
+]
