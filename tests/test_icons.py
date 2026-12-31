@@ -261,6 +261,10 @@ class IconTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing local file"):
             icons.check_logo("missing", self.registry["logos"]["brave"], icons.MARKS / "absent.png")
 
+    def test_vivaldi_site_mark(self):
+        self.assertEqual(self.registry["logos"]["vivaldi"]["source"],
+                         "https://vivaldi.com/wp-content/uploads/cropped-favicon-192x192.png")
+
     def test_min_site_mark(self):
         self.assertEqual(self.registry["logos"]["min"]["source"], "https://minbrowser.org/splash/logo.png")
 

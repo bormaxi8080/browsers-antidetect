@@ -451,3 +451,5 @@ The [qutebrowser project logo](https://qutebrowser.org/icons/qutebrowser.svg) id
 The [Min browser mark](https://minbrowser.org/splash/logo.png) is the unmodified 256 px PNG from the Min project website. It identifies the product and remains subject to the owner’s rights.
 
 The install icons and Apple touch icon render the project’s own globe from `web/brand.svg` with a pale background. Run `node scripts/app-icons.mjs` to reproduce the PNGs. The maskable version adds safe space for platform crops.
+
+The [Vivaldi site icon](https://vivaldi.com/wp-content/uploads/cropped-favicon-192x192.png) is the unmodified 192 px project mark used for identification. The flags for Iceland, Ireland and Sweden come from [flag-icons 7.3.2](https://github.com/lipis/flag-icons/tree/v7.3.2/flags/4x3) by Panayiotis Lipiridis under the [existing MIT notice](assets/flags/LICENSE.txt).

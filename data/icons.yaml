@@ -112,9 +112,9 @@ logos:
     usage: identification
   vivaldi:
     format: png
-    source: https://www.npmjs.com/package/@browser-logos/vivaldi/v/2.1.10
-    reviewed: "2026-12-16"
-    sha256: d0bb7ef3165d4b0736da3314d25e41f78ce431ce3badd8654483b55628cdbf4f
+    source: https://vivaldi.com/wp-content/uploads/cropped-favicon-192x192.png
+    reviewed: "2026-12-31"
+    sha256: 3dd5292801e7d67d2f69beb268e88cadb8985db8aa02f163d443508930098a22
     usage: identification
   arc:
     format: svg
