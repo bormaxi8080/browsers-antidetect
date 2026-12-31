@@ -449,3 +449,5 @@ The [Brave mark](https://brave.com/static-assets/images/brave-logo-sans-text.svg
 The [qutebrowser project logo](https://qutebrowser.org/icons/qutebrowser.svg) identifies the browser. Only the Inkscape named view and empty descriptive RDF metadata were removed. The visible paths and colors are unchanged. Original file SHA-256: `03bf311c4cf21a492b03cd7bb767ca227fc772561b76c4154e19f664edaab036`.
 
 The [Min browser mark](https://minbrowser.org/splash/logo.png) is the unmodified 256 px PNG from the Min project website. It identifies the product and remains subject to the owner’s rights.
+
+The install icons and Apple touch icon render the project’s own globe from `web/brand.svg` with a pale background. Run `node scripts/app-icons.mjs` to reproduce the PNGs. The maskable version adds safe space for platform crops.

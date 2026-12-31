@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Browsers & Antidetect",
+  "short_name": "Browsers",
+  "description": "Explore the browser catalog, compare editions and organize research locally.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2faf6",
+  "theme_color": "#046b56",
+  "icons": [
+    {"src":"assets/app-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"assets/app-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"assets/app-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ],
+  "shortcuts": [
+    {"name":"Workspace","url":"./#workspace"},
+    {"name":"Offline settings","url":"./#offline"}
+  ]
+}

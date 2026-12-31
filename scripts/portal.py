@@ -391,7 +391,7 @@ def assemble(out):
     write_json(downloads / "release-calendar.json", network["releaseCalendar"])
     write_json(out / "ecosystem.json", network)
     public_api.publish(out, data, network, statistics(data))
-    for name in ("index.html", "brand.svg", "styles.css", "catalog.js", "compare.js", "workspace.js", "workspace-view.js", "app.js", "ecosystem.js"):
+    for name in ("index.html", "manifest.webmanifest", "brand.svg", "styles.css", "catalog.js", "compare.js", "workspace.js", "workspace-view.js", "app.js", "ecosystem.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copytree(WEB / "assets", out / "assets")
     database.publish(out, data)
