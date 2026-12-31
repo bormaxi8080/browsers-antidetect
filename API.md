@@ -193,3 +193,7 @@ Read each optional `profileFacts` entry as a unit with `value`, `scope`, `source
 ## Browser Family Tree
 
 [family-tree.json](https://browsers.osintech.dev/downloads/family-tree.json) is a supplemental download. It carries the catalog version and two label dictionaries, `families` and `kinds`. Each edge links `parent` to `child` by catalog ID and explains the relationship in `kind` and `scope`. Events list affected `products`, a `date`, a display label (`kind`) and a filter key (`category`). Both arrays include family memberships, a source and the evidence review date (`reviewed`). A record can belong to multiple families. Count it once across the full dataset. Never infer a start date from the review date.
+
+## Organization evidence in 2.9.0
+
+[ownership.json](https://browsers.osintech.dev/downloads/ownership.json) and API v1 company entries expose entity `milestones` with `date`, `kind`, `note` and `source`. Preserve year, month or day precision. A transaction can appear on both parties’ profiles. For changes of control use `relationships[].events` in the download or `control[].events` in the company API. A missing event date leaves the date unresolved. Entity `icon` paths are optional and relative to the portal root. Product IDs in `products` map to a role and evidence URL. Join through the child to find a parent.

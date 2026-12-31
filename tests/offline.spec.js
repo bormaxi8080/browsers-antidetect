@@ -22,6 +22,8 @@ test("opt-in catalog, guide and images survive a cold offline start",async ({pag
   await expect(cold.locator(".world-cards")).toContainText("Vivaldi")
   await cold.goto("./#ecosystem?view=family&relation=rename")
   await expect(cold.locator(".ft-events")).toContainText("QupZilla")
+  await cold.goto("./#ecosystem?view=ownership&company=apple")
+  await expect(cold.locator(".milestones")).toContainText("Apple Computer, Inc.")
   await cold.goto("./guide/")
   await expect(cold.locator("h1").first()).toBeVisible()
   await cold.goto("./#offline")

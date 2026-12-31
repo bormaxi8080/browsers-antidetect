@@ -396,8 +396,10 @@ function dna(records, data, params) {
     <p>Shared engines alone do not establish a fork or common ownership. Related profiles outside the selection open without filters.</p></section>`
 }
 
+const orgIcon = src => src ? `<img class="org-icon" width="26" height="26" src="${h(src)}" alt="">` : ""
+
 const organizationLink = (data,id) =>
-  `<a href="${h(link("ecosystem",{view:"ownership",company:id}))}">${h(data.entities[id].name)}</a>`
+  `<a href="${h(link("ecosystem",{view:"ownership",company:id}))}">${orgIcon(data.entities[id].icon)}${h(data.entities[id].name)}</a>`
 
 export function organizationLinks(data,productId) {
   if (!data) return ""
@@ -415,14 +417,23 @@ function organizations(data,records,company) {
     ({date,label,text,url,...r}))).sort((a,b) => b.date.localeCompare(a.date))
   const profile = id => organizationLink(data,id)
   const evidence = (url,label="Source") => `<a href="${h(url)}" rel="noreferrer">${h(label)} ↗</a>`
-  const productLinks = id => Object.entries(entities[id].products).map(([key,[role,url]]) =>
-    `<li><a href="#resource/${h(key)}">${h(records.find(r => r.id === key)?.name || key)}</a> · ${h(role)} · ${evidence(url)}</li>`).join("")
+  const catalog = new Map(records.map(r=>[r.id,r]))
+  const productLinks = id => {
+    const items = Object.entries(entities[id].products)
+    if (!items.length) return ""
+    return `<ul class="org-products">${items.map(([key,[role,url]])=>{
+      const row = catalog.get(key)
+      return `<li><a href="#resource/${h(key)}">${orgIcon(row?.icon?.src)}${h(row?.name || key)}</a>
+        <small>${h(labels[row?.group]?.[0] || row?.group || "")} · ${h(role)} · ${evidence(url)}</small></li>`
+    }).join("")}</ul>`
+  }
+  const milestones = [...(org?.milestones || [])].sort((a,b)=>b.date.localeCompare(a.date))
   const back = '<a href="#ecosystem?view=ownership">All organizations</a>'
   if (company && !org) return `<p>Unknown organization. ${back}</p>`
   const directory = Object.keys(entities).sort((a,b) => entities[a].name.localeCompare(entities[b].name,"en"))
   const children = relevant.filter(r => r.parent === company)
   return `<section class="organizations">
-    ${org ? `<p>${back}</p><h3>${h(org.name)}</h3>
+    ${org ? `<p>${back}</p><h3>${orgIcon(org.icon)}${h(org.name)}</h3>
       <div class="links">${evidence(org.website,org.website === org.source ? "Official profile" : "Website")}
       ${org.website === org.source ? "" : evidence(org.source,"Entity evidence")}
       ${Object.entries(org.links).map(([name,url]) => evidence(url,name)).join("")}</div>
@@ -430,14 +441,24 @@ function organizations(data,records,company) {
         `<div><dt>${h(name)}</dt><dd>${h(value)} · ${evidence(url)}</dd></div>`).join("")}
       ${relevant.map(r => `<div><dt>${r.child === company ? "Group parent" : "Subsidiary"}</dt>
         <dd>${profile(r.child === company ? r.parent : r.child)} · ${h(r.basis)} · ${evidence(r.source)}</dd></div>`).join("")}</dl>
-      <h3>Catalog products</h3><ul>${productLinks(company)}</ul>
-      ${children.map(r => `<p>Through ${profile(r.child)}</p><ul>${productLinks(r.child)}</ul>`).join("")}` :
+      ${milestones.length ? `<h3>Corporate milestones</h3><ol class="control-events milestones">${milestones.map(m=>
+        `<li><time>${h(m.date)}</time><div><strong>${h(m.kind)}</strong> · ${evidence(m.source)}<br>${h(m.note)}</div></li>`).join("")}</ol>` : ""}
+      <h3>Catalog products</h3>
+      <p>Roles describe the cited activity. A repository or collaboration alone does not establish product ownership.</p>
+      ${productLinks(company)}
+      ${children.map(r => `<p>Through ${profile(r.child)}</p>${productLinks(r.child)}`).join("")}` :
       `<h3>Organizations</h3><p>Follow a product to its developer or publisher and check who controls that organization.
       Collaboration and distribution alone do not establish ownership.</p>
-      <div class="audit-states">${directory.map(profile).join("")}</div>`}
+      <ul class="org-grid">${directory.map(id=>{
+        const children = relationships.filter(r=>r.parent===id).map(r=>r.child)
+        const keys = new Set([id,...children].flatMap(k=>Object.keys(entities[k].products)))
+        const groups = new Set([...keys].map(k=>catalog.get(k)?.group).filter(Boolean))
+        return `<li>${profile(id)}<small>${keys.size} linked ${keys.size===1?"product":"products"}${children.length?" via subsidiaries":""}</small>
+          <small>${[...groups].map(k=>h(labels[k]?.[0] || k)).join(" · ")}</small></li>`
+      }).join("")}</ul>`}
     <p><small>Reviewed ${h(reviewed)} · Only documented relationships are shown. Policies and terms apply to the named service or site.
     GitHub links identify project or company accounts. <a href="downloads/ownership.json">Download evidence</a></small></p>
-    ${history.length ? `<h3>Ownership history</h3><ol class="control-events">${history.map(e =>
+    ${history.length ? `<h3>Ownership history</h3><ol class="control-events control-history">${history.map(e =>
       `<li><time>${h(e.date)}</time><div><strong>${h(e.label)}</strong> · ${evidence(e.url)}<br>
       ${profile(e.parent)} → ${profile(e.child)}<br>${h(e.text)}</div></li>`).join("")}</ol>` :
       relevant.length ? "<p>No verified change date is recorded.</p>" : ""}

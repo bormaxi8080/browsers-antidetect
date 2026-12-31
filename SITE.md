@@ -286,3 +286,9 @@ The base offline pack includes the SVG paths and evidence. Add the artwork pack 
 Open [Ecosystem → Browser Family Tree](https://browsers.osintech.dev/#ecosystem?view=family). Choose a family, relationship or product, then select a decade and a year. Time selections narrow dated events only. The branch list keeps undated connections visible. A shared engine alone does not establish a fork, and an acquisition records a change in ownership.
 
 Use [the text view](https://browsers.osintech.dev/#ecosystem?view=family&layout=text) for a linear reading order. Copy the address to share selections. The parameters are `line` (family key), `relation` (kind key), `focus` (catalog ID) and `period` (201 for the 2010s or 2018 for one year). Refresh a saved offline copy to include this release.
+
+## Ownership Intelligence 2.0
+
+Open [Ownership map](https://browsers.osintech.dev/#ecosystem?view=ownership) to browse organizations. Each card counts unique linked products, including those reached through a subsidiary. Follow a product to return to its listed publisher, project or collaborator. A holding company links through the subsidiary that has the product role.
+
+[Atlassian](https://browsers.osintech.dev/#ecosystem?view=ownership&company=atlassian) illustrates the distinction between a change of jurisdiction, announced transaction terms, purchase accounting and the date control passed. Company financial figures describe the scope in the filing. Do not allocate them to individual products without supporting evidence.

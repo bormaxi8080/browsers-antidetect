@@ -624,3 +624,9 @@ main.directory dd {margin:0;font-weight:600}
 .ft small{color:var(--dim)}
 .ft small a{text-decoration:underline}
 @media(max-width:520px){.ft-events li{grid-template-columns:1fr;gap:0}}
+
+.org-icon{display:inline-block;vertical-align:middle;margin-right:8px;object-fit:contain;background:white;padding:3px;border-radius:6px}
+.organizations .org-grid,.organizations .org-products{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;list-style:none;padding:0}
+.organizations .org-grid li,.organizations .org-products li{min-width:0;border:1px solid var(--line);border-radius:12px;padding:16px}
+.organizations .org-grid small,.organizations .org-products small{display:block;color:var(--dim);margin-top:6px}
+.organizations .org-grid li:focus-within,.organizations .org-grid li:hover{border-color:var(--green)}

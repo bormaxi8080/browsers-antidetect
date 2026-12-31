@@ -4,6 +4,12 @@ This log tracks changes to the English field guide and its data. Versions follow
 
 ## Unreleased
 
+## [2.9.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.9.0) · 2026-12-31
+
+- Extend eleven organization profiles and add Cloudflare. Follow 21 documented roles across 20 catalog products, including testing infrastructure and Firefox extensions.
+- Separate legal and financial milestones from control events. Compare the announced terms for The Browser Company with the purchase price reported by Atlassian.
+- Add seven official site icons and reuse the Cloudflare provider mark. Show product artwork alongside each role.
+
 ## [2.8.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.8.0) · 2026-12-31
 
 - Explore eight browser families with 63 connections and 24 dated events. Filter by family, relationship or product and zoom from decades to individual years.

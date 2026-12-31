@@ -89,7 +89,7 @@ function mark(r) {
 // The capture listener also covers cards added after a search or route change.
 document.addEventListener("error", event => {
   const image = event.target
-  if (image.matches?.(".world img, .ft img")) { image.hidden = true; return }
+  if (image.matches?.(".world img, .ft img, .organizations img, .org-links img")) { image.hidden = true; return }
   if (!image.matches?.("img[data-mark]")) return
   const record = index.get(image.dataset.mark)
   if (!record || !image.isConnected) return

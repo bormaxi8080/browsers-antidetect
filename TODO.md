@@ -30,7 +30,7 @@ Start from [v2.0.0](https://github.com/bormaxi8080/browsers-antidetect/tree/v2.0
 
 - [x] **2.7.0 — Browser World Map.** Use local geography and SVG. Distinguish origin, developer location, registration, headquarters, parent, regional presence, engine distribution and historical projects. Link country selections to products, companies and evidence. <!-- B0007 development P2 planned - -->
 - [x] **2.8.0 — Browser Family Tree.** Add chronological zoom and family filters alongside the DNA graph. Distinguish forks, shared code, engine dependencies, component integration, succession, renaming and acquisitions. Include text equivalents. <!-- B0008 development P2 planned - -->
-- [ ] **2.9.0 — Ownership Intelligence 2.0.** Extend 11 company profiles with dated parent and subsidiary relationships, acquisitions, legal names, jurisdiction changes and documented financing. Link each company to browsers, infrastructure and extensions in both directions. <!-- B0009 development P2 planned - -->
+- [x] **2.9.0 — Ownership Intelligence 2.0.** Extend 11 company profiles with dated parent and subsidiary relationships, acquisitions, legal names, jurisdiction changes and documented financing. Link each company to browsers, infrastructure and extensions in both directions. <!-- B0009 development P2 planned - -->
 - [ ] **2.10.0 — Browser Independence.** Publish a dependency matrix for engines, upstream updates, distribution, hosted services, sync, third-party components and source access. Require a reproducible methodology and limitations before scoring. <!-- B0010 development P2 planned - -->
 - [ ] **2.11.0 — Release Tracker 3.0.** Reach 75+ channels and 300+ events. Extend calendar, engine transitions, cadence, upstream lag and end-of-support coverage. Distinguish Stable, Beta, Dev, Nightly, ESR, regional editions and actual rollout. Revisit Chromium, Vivaldi, Safari, WebKit and Opera. Offer static RSS and Atom selections. <!-- B0011 development P2 planned - -->
 - [ ] **2.12.0 — Browser Change Monitor.** Compare 7, 30 or 90 days, custom dates or two releases. Show before and after values and sources for ownership, licensing, engine, status, pricing, platform, warnings and documentation changes. Distinguish corrections from product changes. <!-- B0012 development P2 planned - -->
@@ -362,6 +362,9 @@ These are targets, not release gates. Count unique records and prioritize docume
 - [ ] Review historical mobile browser editions and earlier Netscape generations with dated evidence. <!-- B1260 research P2 open - -->
 
 ## Catalog metadata follow-up
+
+- [ ] Verify dated incorporation records for Mullvad VPN AB, the current intermediate holding structure of Google LLC and the precise legal publisher behind each Mozilla extension. Keep project roles separate from title to software. <!-- B3011 research P2 open mullvad-browser,google-chrome,facebook-container,multi-account-containers -->
+- [ ] Source organization-specific icons for Alphabet, Amagicom, Mullvad VPN and the Tor Project. Review any updated Atlassian purchase allocation before revising the March 2026 filing figures. <!-- B3012 research P2 open google-chrome,mullvad-browser,tor-browser,arc,dia -->
 
 - [ ] Verify fork dates for Cromite, Iceraven and Helium against original announcements or dated upstream references before adding timeline events. <!-- B3010 research P2 open cromite,iceraven,helium -->
 
